@@ -343,6 +343,48 @@
       "keywords": ["-ed と -ing", "-ed / -ing", "-ive / -ible", "-ive と -ing", "-able / -ible", "-ical / -ic"],
       "items": [
         {
+          "heading": "語尾ごとの意味の型と、代表的な対比(表)",
+          "explanation": "語尾を見ると、品詞と意味のおよその型が分かります。ただし、同じ語尾でも例外が多いので、表は「当たりやすい型」として使い、語ごとに例文で確かめてください。表の「対比」の欄は、語尾が少し違うだけで、品詞か意味が変わる組です。下の表は、品詞の判別に使う順に並べています(名詞・形容詞・副詞・動詞の順ではありません)。",
+          "table": {
+            "caption": "語尾ごとの意味の型と、代表的な対比",
+            "headers": ["語尾", "品詞", "意味の型", "例(意味)", "対比"],
+            "rows": [
+              ["-able / -ible", "形容詞", "「~できる」", "comfortable(快適な)", "-ible: possible(可能な)"],
+              ["-ful", "形容詞", "「~に満ちた・~の多い」", "careful(注意深い)", "-less: careless(不注意な)"],
+              ["-ous", "形容詞", "「~に満ちた・~の性質の」", "dangerous(危険な)", "名詞: danger(危険)"],
+              ["-ive", "形容詞", "「~の性質がある・~しがちな」", "effective(効果的な)", "動詞: effect(~をもたらす)"],
+              ["-ic", "形容詞", "「~に関する・~の性質の」", "economic(経済の)", "-ical: economical(節約になる)"],
+              ["-ical", "形容詞", "「~に関する・~に適した」", "historical(歴史上の)", "-ic: historic(歴史的に重要な)"],
+              ["-ly(形容詞)", "形容詞", "「~のような・~らしい」", "friendly(親しみやすい)", "-ly(副詞): quickly(素早く)"],
+              ["-ly(副詞)", "副詞", "「~なやり方で」", "carefully(注意深く)", "形容詞: careful(注意深い)"],
+              ["-ment", "名詞", "「~すること・その結果」", "development(発展)", "動詞: develop(発展する)"],
+              ["-ness", "名詞", "「~の状態・性質」", "kindness(親切)", "形容詞: kind(親切な)"],
+              ["-ity", "名詞", "「~の性質・状態」", "ability(能力)", "形容詞: able(~できる)"],
+              ["-ance / -ence", "名詞", "「~の状態・行為」", "difference(違い)", "形容詞: different(違った)"],
+              ["-er / -or", "名詞", "「~する人・物」", "teacher(教師)", "動詞: teach(教える)"],
+              ["-ee", "名詞", "「~される人・受ける人」", "employee(従業員)", "-er: employer(雇用主)"],
+              ["-en", "動詞", "「~にする」", "shorten(短くする)", "形容詞: short(短い)"]
+            ]
+          },
+          "examples": [
+            {
+              "en": "The **economic** policy changed last year.",
+              "ja": "経済政策は、去年変わった。",
+              "note": "economic(経済の): -ic は、形容詞として名詞の前に置く"
+            },
+            {
+              "en": "The new machine is **economical** to run.",
+              "ja": "その新しい機械は、運転にお金がかからない。",
+              "note": "economical(節約になる): -ical は、意味が違う組として覚える"
+            },
+            {
+              "en": "She listens **carefully** to every question.",
+              "ja": "彼女は、どの質問もよく注意して聞く。",
+              "note": "carefully(副詞): 動詞を修飾する。形容詞の careful とは形が違う"
+            }
+          ]
+        },
+        {
           "heading": "-able と -ible: 意味は同じで、語形が違う",
           "explanation": "-able と -ible は、どちらも「~できる」の意味を持つ形容詞の語尾です。\n\n・-able: 語幹が完全な英単語のとき(reliable は rely + able)\n・-ible: 語幹が単語として使われないとき(responsible、possible、visible など)\n\n語尾の違いは覚えるしかないことが多いので、よく出る語を例文と一緒に覚えます。",
           "examples": [
