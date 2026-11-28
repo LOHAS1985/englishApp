@@ -141,7 +141,7 @@
             { "en": "I **would rather** you didn't tell him about the plan yet.", "ja": "まだ、その計画を彼に話さないでほしい。", "note": "would rather + 人 + 過去形(相手に~してほしい)" }
           ],
           "cautions": [
-            "× I would rather you don't go. → ○ I would rather you didn't go. would rather の後ろに「人 + that 節」が来るとき、that 節の動詞は過去形にする"
+            "× I would rather you don't go. → ○ I would rather you didn't go. would rather の後ろに「人 + that 節」が来るとき、標準的な文法では that 節の動詞は過去形にする(don't もくだけた会話で聞かれるが、標準的な形は didn't)"
           ]
         }
       ],
@@ -222,7 +222,7 @@
         },
         {
           "heading": "shall: 申し出・提案の Shall I ~? と、契約書の shall",
-          "explanation": "shall は、現代英語では主に2つの場面で使われます。一つは、Shall I ~? / Shall we ~? の形で、相手の意向を聞く申し出(~しましょうか)と、提案(~しませんか)です。もう一つは、契約書や規則で、義務を表す shall(~しなければならない)です。\n\nI shall / We shall で未来を表すのは、主にイギリス英語の堅い書き方です。会話や日常の文では will が普通です。shall は、申し出と提案、契約書の義務、の3つを中心に覚えると判断しやすくなります。",
+          "explanation": "shall は、現代英語では主に次の場面で使われます。一つは、Shall I ~? / Shall we ~? の形で、相手の意向を聞く申し出(~しましょうか)と、提案(~しませんか)です。もう一つは、契約書や規則で、義務を表す shall(~しなければならない)です。\n\nI shall / We shall で未来を表すのは、主にイギリス英語の堅い書き方です。会話や日常の文では will が普通です。shall は、申し出と提案、契約書の義務、の3つを中心に覚えると判断しやすくなります。",
           "examples": [
             { "en": "**Shall** I open the window? It is getting hot in here.", "ja": "窓を開けましょうか。中が暑くなってきました。", "note": "Shall I ~? は相手の意向を聞く申し出" },
             { "en": "**Shall** we meet at the station at ten?", "ja": "10時に駅で待ち合わせしましょうか。", "note": "Shall we ~? は提案" },
@@ -296,7 +296,7 @@
         },
         {
           "heading": "can't have + 過去分詞: 過去のことが~のはずがない",
-          "explanation": "can't have + 過去分詞は、「過去に~したはずがない」という否定の推量を表します。現在の「~のはずがない」(can't be)を、過去のことに当てはめた形です。根拠を持って、過去の出来事を否定するときに使います。\n\n・He can't have finished the report already.(彼がもうレポートを終えたはずがない)\n\n肯定の過去の推量は、must have(~したに違いない)や may have(~したかもしれない)で表します。can have を肯定の推量に使うことはありません。",
+          "explanation": "can't have + 過去分詞は、「過去に~したはずがない」という否定の推量を表します。現在の「~のはずがない」(can't be)を、過去のことに当てはめた形です。根拠を持って、過去の出来事を否定するときに使います。\n\n・He can't have finished the report already.(彼がもうレポートを終えたはずがない)\n\n肯定の過去の推量は、must have(~したに違いない)や may have(~したかもしれない)で表すのが普通です。can have は、肯定の平叙文の推量には普通使いません(疑問文 Can he have finished? や否定文で使います)。",
           "examples": [
             { "en": "He **can't have** finished the report already; he only started yesterday.", "ja": "彼がもうレポートを終えたはずがない。昨日始めたばかりなのだから。", "note": "can't have + 過去分詞(過去に~したはずがない)" },
             { "en": "She **can't have** seen the message, because her phone was turned off.", "ja": "彼女がそのメッセージを見たはずがない。電話の電源が切れていたのだから。", "note": "can't have + 過去分詞(否定の推量)" }
@@ -350,50 +350,50 @@
     {
       "id": "modal-q01",
       "sentence": "You ------- not use the printer after 6 p.m.",
-      "choices": [{ "label": "A", "text": "must" }, { "label": "B", "text": "have" }, { "label": "C", "text": "need" }, { "label": "D", "text": "are" }],
+      "choices": [{ "label": "A", "text": "must" }, { "label": "B", "text": "have" }, { "label": "C", "text": "ought" }, { "label": "D", "text": "are" }],
       "answer": "A",
-      "explanation": "must not(~してはならない)は禁止を表す。must が正解。have は、not の前に置いて禁止を表す形にならない。need は not と組むと「~する必要はない」の意味になり、禁止にはならない。are は be 動詞で、助動詞の位置に合わない。",
+      "explanation": "must not(~してはならない)は禁止を表す。must が正解。have は、not と組んで禁止を表す形にならない。ought は後ろに to 不定詞が必要で、ought not use の形にはならない。are は be 動詞で、助動詞の位置に合わない。",
       "translation": "午後6時以降、プリンターを使ってはならない。"
     },
     {
       "id": "modal-q02",
-      "sentence": "You ------- attend the meeting; the notes will be sent to you.",
-      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "do not have to" }, { "label": "C", "text": "should not" }, { "label": "D", "text": "cannot" }],
+      "sentence": "Don't worry, you ------- attend the meeting; the notes will be sent to you.",
+      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "do not have to" }, { "label": "C", "text": "should not" }, { "label": "D", "text": "need to" }],
       "answer": "B",
-      "explanation": "notes will be sent to you(メモが送られる)という文脈から、出席する必要はない、という不要の意味になる。do not have to が正解。must not と cannot は禁止に、should not は助言に当たり、必要がないという文脈に合わない。",
-      "translation": "会議に出席する必要はありません。メモをお送りします。"
+      "explanation": "notes will be sent to you(メモが送られる)という文脈から、出席する必要はない、という不要の意味になる。do not have to が正解。must not は禁止、should not は助言で、「ご心配なく」と言う文脈に合わない。need to は必要を表し、メモが送られるという内容と逆になる。",
+      "translation": "ご心配なく。会議に出席する必要はありません。メモをお送りします。"
     },
     {
       "id": "modal-q03",
       "sentence": "The package ------- arrive by Friday, according to the tracking system.",
-      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "cannot" }, { "label": "C", "text": "should" }, { "label": "D", "text": "might not" }],
+      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "need not" }, { "label": "C", "text": "should" }, { "label": "D", "text": "might not" }],
       "answer": "C",
-      "explanation": "追跡システムという根拠に基づく予想は、should(~のはずだ)で表す。should arrive が正解。must not は禁止や強い否定の推量、cannot は「~のはずがない」で、予想の文脈に合わない。might not は不確かな可能性を表し、根拠のある予想とは違う。",
+      "explanation": "追跡システムという根拠に基づく予想は、should(~のはずだ)で表す。should arrive が正解。must not は禁止で、荷物には当てはまらない。need not は「~する必要はない」の意味で、予想の文脈に合わない。might not は不確かな可能性を表し、根拠のある予想とは違う。",
       "translation": "追跡システムによると、荷物は金曜日までに届くはずだ。"
     },
     {
       "id": "modal-q04",
       "sentence": "The results ------- be correct; they are far too high.",
-      "choices": [{ "label": "A", "text": "should not" }, { "label": "B", "text": "need not" }, { "label": "C", "text": "would not" }, { "label": "D", "text": "cannot" }],
+      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "need not" }, { "label": "C", "text": "would not" }, { "label": "D", "text": "cannot" }],
       "answer": "D",
-      "explanation": "far too high(あまりに高すぎる)という根拠から、正しいはずがない、の強い否定の推量 cannot be が正解。should not は助言、need not は不要、would not は意志・拒否の意味で、推量の文脈に合わない。",
+      "explanation": "far too high(あまりに高すぎる)という根拠から、正しいはずがない、の強い否定の推量 cannot be が正解。must not は禁止の意味で、推量の文脈に合わない。need not は不要、would not は「もし~なら、~ではないだろう」という仮定の結論の形で、ここでは使いにくい。",
       "translation": "その結果は、正しいはずがない。あまりに高すぎる。"
     },
     {
       "id": "modal-q05",
       "sentence": "You ------- have told me about the change earlier.",
-      "choices": [{ "label": "A", "text": "should" }, { "label": "B", "text": "shall" }, { "label": "C", "text": "would" }, { "label": "D", "text": "could" }],
+      "choices": [{ "label": "A", "text": "should" }, { "label": "B", "text": "shall" }, { "label": "C", "text": "ought" }, { "label": "D", "text": "must" }],
       "answer": "A",
-      "explanation": "should have told(~すべきだったのに、教えなかった)という後悔の形が正解。shall は意志や提案で、この後悔の文脈に合わない。would と could は have told と組むと、後悔・推量の意味が変わるので、文の意味が合わない。",
+      "explanation": "should have told(~すべきだったのに、教えなかった)という後悔の形が正解。shall は意志や提案で、この後悔の文脈に合わない。ought は to を続けて ought to have told の形にするので、ought have told とは言えない。must have told は「教えたに違いない」という推量で、後悔の文脈と矛盾する。",
       "translation": "その変更を、前もって私に教えてくれればよかったのに。"
     },
     {
       "id": "modal-q06",
-      "sentence": "The data ------- have been corrupted during the update.",
+      "sentence": "The data ------- have been corrupted during the update; the file is now empty.",
       "choices": [{ "label": "A", "text": "cannot" }, { "label": "B", "text": "must" }, { "label": "C", "text": "need" }, { "label": "D", "text": "can" }],
       "answer": "B",
-      "explanation": "must have been corrupted(壊れたに違いない)の過去の推量が正解。cannot は否定の推量で、壊れたことを確信する文脈に合わない。need と can は、この完了形の推量の形を作らない。",
-      "translation": "更新の間に、データは壊れてしまったに違いない。"
+      "explanation": "the file is now empty(ファイルは今、空だ)という根拠から、壊れたに違いないという過去の推量 must have been corrupted が正解。cannot have been は「壊れたはずがない」の否定の推量で、根拠と矛盾する。need は need have been の形を作らない。can have been は、肯定の過去の推量には普通使わない。",
+      "translation": "更新の間に、データは壊れてしまったに違いない。ファイルは今、空になっている。"
     },
     {
       "id": "modal-q07",
@@ -406,9 +406,9 @@
     {
       "id": "modal-q08",
       "sentence": "You ------- have come so early; the meeting has been moved to next week.",
-      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "should not" }, { "label": "C", "text": "might not" }, { "label": "D", "text": "need not" }],
+      "choices": [{ "label": "A", "text": "must not" }, { "label": "B", "text": "ought not" }, { "label": "C", "text": "might not" }, { "label": "D", "text": "need not" }],
       "answer": "D",
-      "explanation": "need not have come(来る必要はなかったのに)の形が正解。会議が来週に延期されたので、早く来る必要は実際になかった。must not と should not は禁止や助言で、過去の不要だった行動の文脈に合わない。might not は、可能性を表すので合わない。",
+      "explanation": "need not have come(来る必要はなかったのに)の形が正解。会議が来週に延期されたので、早く来る必要は実際になかった。must not は禁止や強い否定の推量で、過去の不要だった行動の文脈に合わない。ought not は to を続けて ought not to have come の形にするので、ought not have come とは言えない。might not は、可能性を表すので合わない。",
       "translation": "そんなに早く来る必要はなかった。会議は来週に延期された。"
     },
     {
@@ -424,7 +424,7 @@
       "sentence": "You ------- check the data before sending it to the client.",
       "choices": [{ "label": "A", "text": "might" }, { "label": "B", "text": "should" }, { "label": "C", "text": "can't" }, { "label": "D", "text": "cannot" }],
       "answer": "B",
-      "explanation": "should(~すべきだ)は、助言を表す。should check が正解。might は「~かもしれない」の可能性で、助言の意味にならない。can't と cannot は「~できない・~のはずがない」で、この文脈には合わない。",
+      "explanation": "should(~すべきだ)は、助言を表す。should check が正解。might は「~かもしれない」の可能性を表すので、助言としては弱く、should のほうが自然。can't と cannot は「~できない・~のはずがない」で、この文脈には合わない。",
       "translation": "顧客に送る前に、データを確認したほうがよい。"
     },
     {
@@ -438,10 +438,34 @@
     {
       "id": "modal-q12",
       "sentence": "We ------- have booked a room; the meeting was canceled.",
-      "choices": [{ "label": "A", "text": "should not" }, { "label": "B", "text": "must not" }, { "label": "C", "text": "cannot" }, { "label": "D", "text": "need not" }],
+      "choices": [{ "label": "A", "text": "ought not" }, { "label": "B", "text": "must not" }, { "label": "C", "text": "cannot" }, { "label": "D", "text": "need not" }],
       "answer": "D",
-      "explanation": "need not have booked(予約する必要はなかった)の形が正解。会議が中止になったので、部屋の予約は実際には不要だった。must not と cannot は、禁止や推量の意味で、この文脈に合わない。should not have booked は「予約すべきでなかった」という非難の意味になり、文の内容とずれる。",
+      "explanation": "need not have booked(予約する必要はなかった)の形が正解。会議が中止になったので、部屋の予約は実際には不要だった。ought not は to を続けて ought not to have booked の形にする必要があり、ought not have booked とは言えない。must not は禁止、cannot は「予約したはずがない」という推量で、どちらも文の内容と合わない。",
       "translation": "会議は中止になったので、部屋を予約する必要はなかった。"
+    },
+    {
+      "id": "modal-q13",
+      "sentence": "Yesterday, the manager said I ------- leave early, so I went home at four.",
+      "choices": [{ "label": "A", "text": "can" }, { "label": "B", "text": "should not" }, { "label": "C", "text": "could" }, { "label": "D", "text": "must not" }],
+      "answer": "C",
+      "explanation": "正解は could。主節の said が過去なので、許可を表す can は時制の一致で could に変わり、「早く帰ってもよい」という許可が伝わる。can のままでは時制が合わない。should not は「早く帰らないほうがよい」、must not は「早く帰ってはいけない」の意味になり、そのあとで「4時に家に帰った」と続く文脈と合わない。",
+      "translation": "昨日、部長に早く帰ってもよいと言われたので、私は4時に家に帰った。"
+    },
+    {
+      "id": "modal-q14",
+      "sentence": "When we were children, my grandfather ------- take us fishing every summer.",
+      "choices": [{ "label": "A", "text": "will" }, { "label": "B", "text": "can" }, { "label": "C", "text": "may" }, { "label": "D", "text": "would" }],
+      "answer": "D",
+      "explanation": "正解は would。would は、過去の繰り返しの動作(子どものころ、よく~したものだ)を表すので、When we were children という過去の場面に合う。will は今の習慣や未来の意志に使い、過去の習慣には使わない。can は能力を表し、習慣の意味にはならない。may は可能性や許可を表すので、毎年の習慣の意味にならない。used to で言い換えることもできる。",
+      "translation": "子どものころ、祖父は毎年夏になると、私たちを釣りに連れて行ってくれたものだった。"
+    },
+    {
+      "id": "modal-q15",
+      "sentence": "She ------- have seen the message, because she was on a plane to Osaka at the time.",
+      "choices": [{ "label": "A", "text": "can't" }, { "label": "B", "text": "may" }, { "label": "C", "text": "must" }, { "label": "D", "text": "should" }],
+      "answer": "A",
+      "explanation": "正解は can't。「大阪行きの飛行機に乗っていた」という理由から、メッセージを見ることはできなかった、と過去のことを否定する推量をする。過去のことの否定の推量は can't have + 過去分詞(~したはずがない)で表す。may have seen は「見たかもしれない」で、理由と話がつながらない。must have seen は「見たに違いない」で、理由と矛盾する。should have seen は「見るべきだった」の意味で、ここでは合わない。",
+      "translation": "彼女はそのメッセージを見たはずがない。その時刻、大阪行きの飛行機に乗っていたのだから。"
     }
   ],
   "related": ["verb", "tense", "mood"]

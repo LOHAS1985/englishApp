@@ -153,22 +153,44 @@ describe("単語帳: 読み方の再生", () => {
     vi.unstubAllGlobals();
   });
 
-  it("4択は問題の英単語を読み上げられ、正解の表示でも再生できる", async () => {
+  it("4択は、問題が出たときに英単語を自動で読み上げ、ボタンでも再生できる", async () => {
     vi.mocked(fetchWordbookChoice)
       .mockResolvedValueOnce(question(1, "defer"))
       .mockReturnValue(new Promise(() => {}));
 
     renderQuiz();
-    await userEvent.click(await screen.findByRole("button", { name: "「defer」の読み方を再生" }));
+    // 問題が出た時点で自動で1回読む
     await waitFor(() => expect(spoken).toEqual(["defer"]));
+
+    await userEvent.click(await screen.findByRole("button", { name: "「defer」の読み方を再生" }));
+    await waitFor(() => expect(spoken).toEqual(["defer", "defer"]));
 
     await userEvent.click(screen.getByRole("button", { name: "延期する" }));
     await screen.findByRole("button", { name: "次の問題" });
-    // 問題の英単語と、正解の表示の2か所にある
+    // 問題の英単語と、正解の表示の2か所にある。解答しても自動では読まない
     const buttons = screen.getAllByRole("button", { name: "「defer」の読み方を再生" });
     expect(buttons).toHaveLength(2);
     await userEvent.click(buttons[1]!);
-    await waitFor(() => expect(spoken).toEqual(["defer", "defer"]));
+    await waitFor(() => expect(spoken).toEqual(["defer", "defer", "defer"]));
+  });
+
+  it("穴埋めは、問題が出ても自動では読み上げない", async () => {
+    vi.mocked(fetchWordbookFill)
+      .mockResolvedValueOnce({
+        wordId: 1,
+        sentence: "Attendance is _____ for all new employees.",
+        translation: "出席は、すべての新入社員に義務づけられている。",
+        hint: "m________ (9文字)",
+      })
+      .mockReturnValue(new Promise(() => {}));
+
+    render(
+      <MemoryRouter initialEntries={["/wordbook/quiz?type=fill"]}>
+        <WordbookQuiz />
+      </MemoryRouter>,
+    );
+    await screen.findByLabelText("英単語");
+    expect(spoken).toEqual([]);
   });
 
   it("読み上げが使えないブラウザでは、再生ボタンを出さない", async () => {

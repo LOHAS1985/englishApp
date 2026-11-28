@@ -15,6 +15,7 @@ import Header from "../../shared/components/Header";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import AnswerResultPanel from "./AnswerResultPanel";
 import PronounceButton from "./PronounceButton";
+import { pronounce } from "./pronounce";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
 
@@ -179,6 +180,11 @@ export default function WordbookQuiz() {
   useEffect(() => {
     if (result) nextButtonRef.current?.focus();
   }, [result]);
+
+  // 4択は、問題が出たときに英単語を自動で読み上げる(穴埋めは答えが分かるので対象外)
+  useEffect(() => {
+    if (question?.kind === "choice") void pronounce(question.data.word);
+  }, [question]);
 
   // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)
   const keyActions = useRef<QuizKeyActions>({});

@@ -89,7 +89,7 @@
         },
         {
           "heading": "yet: 対立(それでも、~だが)",
-          "explanation": "yet は but と同じく「~だが」の意味で、前後の内容を対立させます。but より、予想に反する結果を強調する響きがあります。\n\n・The project is difficult, yet it is worth trying.(そのプロジェクトは難しいが、挑戦する価値はある)\n\n副詞の yet(まだ、not yet)とは別の働きです。2つの節をつなぐ接続詞の yet は、but と同じ位置(カンマの後)に置きます。",
+          "explanation": "yet は but と同じく「~だが」の意味で、前後の内容を対立させます。but より、予想に反する結果を強調する響きがあるとされます。\n\n・The project is difficult, yet it is worth trying.(そのプロジェクトは難しいが、挑戦する価値はある)\n\n副詞の yet(まだ、not yet)とは別の働きです。2つの節をつなぐ接続詞の yet は、but と同じ位置(カンマの後)に置きます。",
           "examples": [
             { "en": "The price was high, **yet** many customers bought the product.", "ja": "価格は高かったが、多くの客がその製品を買った。", "note": "yet は予想に反する結果をつなぐ" },
             { "en": "The plan was risky, **yet** the team decided to go ahead.", "ja": "その計画は危険だったが、チームは進めることにした。", "note": "yet は「それでも」の響きを持つ" }
@@ -178,7 +178,7 @@
             { "en": "The problem is **that** we have no budget left.", "ja": "問題は、予算がもう残っていないことだ。", "note": "that 節が補語(be 動詞の後ろ)" },
             { "en": "The main reason is **that** the software was not tested fully.", "ja": "主な理由は、そのソフトが十分に試験されていなかったことだ。", "note": "主語の reason の中身を that 節が説明する" }
           ],
-          "cautions": ["× The problem is we have no budget left. → ○ The problem is that we have no budget left.(試験や文書では、補語の that を省かない)"]
+          "cautions": ["× The problem is we have no budget left. → ○ The problem is that we have no budget left.(試験や書き言葉では、補語の that を残すのが普通)"]
         },
         {
           "heading": "疑問詞で始まる名詞節: 主語・目的語・補語になる",
@@ -192,7 +192,7 @@
         },
         {
           "heading": "whether と if の使い分け: 位置と、to 不定詞・or not の形",
-          "explanation": "「~かどうか」を表す名詞節は、whether と if のどちらでも作れる場合がありますが、使える位置が違います。\n\n・主語になるとき: whether だけ(if で始めると主語にはならない)\n・補語になるとき: whether が標準\n・前置詞の後ろ: whether だけ(about whether ... は可、about if は不可)\n・to 不定詞の前: whether だけ(whether to go は可、if to go は不可)\n・or not を続けるとき: whether を使う\n\n目的語(動詞の後ろ)では両方使えますが、迷ったら whether を選ぶと安全です。",
+          "explanation": "「~かどうか」を表す名詞節は、whether と if のどちらでも作れる場合がありますが、使える位置が違います。\n\n・主語になるとき: whether だけ(if で始めると主語にはならない)\n・補語になるとき: whether が標準\n・前置詞の後ろ: whether だけ(about whether ... は可。about if は標準的な英語では使わない)\n・to 不定詞の前: whether だけ(whether to go は可、if to go は不可)\n・or not を続けるとき: whether を使うのが標準\n\n目的語(動詞の後ろ)では両方使えますが、迷ったら whether を選ぶと安全です。",
           "examples": [
             { "en": "I have not decided **whether** to accept the offer.", "ja": "その申し出を受けるかどうか、まだ決めていない。", "note": "to 不定詞の前では whether を使う(if は不可)" },
             { "en": "The question is **whether** we can finish by Friday.", "ja": "問題は、金曜日までに終えられるかどうかだ。", "note": "補語の位置では whether が標準" },
@@ -202,7 +202,7 @@
         },
         {
           "heading": "that の省略: 目的語の that 節は省略できる",
-          "explanation": "動詞の目的語になる that 節の that は、省略できます。think、believe、hope、be sure などの後ろでよく省かれ、意味は変わりません。\n\n・I am sure (that) the team will finish on time.(チームが時間どおりに終えると確信している)\n\n省略できないのは、主語になる that 節、同格の that(the fact that ...、the idea that ... など)、補語になる that 節です。同格の that は名詞の内容を説明する役割があるので、省くと名詞と節の関係が分からなくなります。",
+          "explanation": "動詞の目的語になる that 節の that は、省略できます。think、believe、hope、be sure などの後ろでよく省かれ、意味は変わりません。\n\n・I am sure (that) the team will finish on time.(チームが時間どおりに終えると確信している)\n\n省略できないのは、主語になる that 節と、同格の that(the fact that ...、the idea that ... など)です。補語になる that 節は、話し言葉では省かれることもありますが、試験や書き言葉では残すのが普通です。同格の that は名詞の内容を説明する役割があるので、省くと名詞と節の関係が分からなくなります。",
           "examples": [
             { "en": "I am sure **that** the team will finish on time.", "ja": "チームが時間どおりに終えると、私は確信している。", "note": "that は省略できる(I am sure the team will finish ... とも言える)" },
             { "en": "The fact **that** the project was late surprised no one.", "ja": "そのプロジェクトが遅れたという事実は、誰も驚かせなかった。", "note": "同格の that は省略しない" }
@@ -266,7 +266,7 @@
     {
       "id": "condition-concession",
       "title": "条件・譲歩を表す接続詞: if・unless・although・even if など",
-      "intro": "条件を表す接続詞(if、unless、provided that など)と、譲歩を表す接続詞(although、even if など)は、意味が反対になるものがあるので、区別します。",
+      "intro": "条件を表す接続詞(if、unless、provided that など)と、譲歩を表す接続詞(although、even if など)は、意味を取り違えやすいので、区別します。",
       "keywords": ["接続詞(条件)", "接続詞(provided that)", "接続詞(in case)", "接続詞(unless)", "接続詞(in the event that)", "接続詞(as long as", "接続詞(so long as)", "接続表現(so long as)", "接続詞(条件・so long as)", "接続詞(given that)", "接続詞(譲歩)", "接続詞(even if)", "接続詞(even though)", "接続詞(although / despite)", "接続詞(albeit)"],
       "items": [
         {
@@ -288,7 +288,7 @@
         },
         {
           "heading": "although・even though・even if: 譲歩",
-          "explanation": "although と even though は「~だけれども」(事実を述べる)を表します。even if は「たとえ~だとしても」(仮定や、まだ起きていないこと)を表します。\n\n・although / even though: 事実を述べる\n・even if: 仮定を述べる",
+          "explanation": "although と even though は「~だけれども」(事実を述べる)を表します。even if は「たとえ~だとしても」(仮定や、まだ起きていないこと)を表します。\n\n・although / even though: 事実を述べる\n・even if: 仮定を述べることが多い",
           "examples": [
             { "en": "**Although** the plan was costly, we decided to proceed.", "ja": "その計画は費用がかかったが、進めることにした。", "note": "although は事実" },
             { "en": "**Even if** the plan fails, we will learn from it.", "ja": "たとえ計画が失敗しても、そこから学ぶ。", "note": "even if は仮定" }
@@ -313,7 +313,7 @@
       "items": [
         {
           "heading": "so that: 目的と結果",
-          "explanation": "so that は、目的(~するように、~するために)、または結果を表します。目的の場合は、後ろに can、will、could などの助動詞を伴うことが多いです。\n\n・目的: We sent the file early so that the team could review it.(チームが確認できるように、早くファイルを送った)\n・結果: The report was so long that nobody read it fully.(レポートが長すぎて、誰も全部は読まなかった)",
+          "explanation": "so that は、目的(~するように、~するために)を表します。結果は、so ~ that の形で表します(次の項目を参照)。目的の場合は、後ろに can、will、could などの助動詞を伴うことが多いです。\n\n・目的: We sent the file early so that the team could review it.(チームが確認できるように、早くファイルを送った)\n・so ~ that(結果): The report was so long that nobody read it fully.(レポートが長すぎて、誰も全部は読まなかった)",
           "examples": [
             { "en": "We sent the file early **so that** the team **could** review it.", "ja": "チームが確認できるように、早くファイルを送った。", "note": "目的の so that は could・will などを伴う" },
             { "en": "The report was **so** long **that** nobody read it fully.", "ja": "そのレポートは長すぎて、誰も全部は読まなかった。", "note": "so ... that ... は結果" }
@@ -402,7 +402,7 @@
         },
         {
           "heading": "前置詞と接続詞の区別(まとめ)",
-          "explanation": "前置詞と接続詞の区別を、もう一度確認します。\n\n・during(前置詞)/ while(接続詞)\n・despite(前置詞)/ although(接続詞)\n・because of(前置詞)/ because(接続詞)\n・in case of(前置詞)/ in case(接続詞)\n\n空所の後ろが名詞なら前置詞、主語と動詞なら接続詞を選びます。",
+          "explanation": "前置詞と接続詞の区別を、もう一度確認します(詳しくは前置詞の章も参照: 第20章「前置詞」)。\n\n・during(前置詞)/ while(接続詞)\n・despite(前置詞)/ although(接続詞)\n・because of(前置詞)/ because(接続詞)\n・in case of(前置詞)/ in case(接続詞)\n\n空所の後ろが名詞なら前置詞、主語と動詞なら接続詞を選びます。",
           "examples": [
             { "en": "**During** the meeting, several issues were raised.", "ja": "会議の間に、いくつかの問題が提起された。", "note": "during の後ろは名詞 the meeting" },
             { "en": "**While** the meeting was going on, the phone rang.", "ja": "会議が進んでいる間に、電話が鳴った。", "note": "while の後ろは主語 + 動詞" },
@@ -474,7 +474,7 @@
         },
         {
           "heading": "範囲を表す as far as・so far as: ~の限りでは",
-          "explanation": "範囲を表す接続詞は、「~の限りでは」「~に関する限り」の意味を表します。\n\n・as far as: 「~の限りでは」。As far as I know(私の知る限りでは)のように、自分の知っていることの限界を示す。距離(as far as the station、駅まで)にも使う\n・so far as: as far as とほぼ同じ意味。改まった文で使われる\n・insofar as: 同じ範囲の意味(「because・now that・insofar as・in that」の項目を参照)\n\nas long as は、「~である限り」の意味で、条件(as long as you return the key)や期間(as long as I live)を表します。範囲の意味か、条件の意味かは、前後の文脈で判断します。",
+          "explanation": "範囲を表す接続詞は、「~の限りでは」「~に関する限り」の意味を表します。\n\n・as far as: 「~の限りでは」。As far as I know(私の知る限りでは)のように、自分の知っていることの限界を示す。距離(as far as the station、駅まで)にも使う\n・so far as: as far as とほぼ同じ意味。改まった文で使われる\n・insofar as: 同じ範囲の意味(「because・now that・insofar as・in that」の項目を参照)\n\nas long as は、「~である限り」の意味で、条件(as long as you return the key)や期間(as long as I live)を表します。期間の意味か、条件の意味かは、前後の文脈で判断します。",
           "examples": [
             { "en": "**As far as** I know, the meeting has been moved to Monday.", "ja": "私の知る限りでは、会議は月曜日に移された。", "note": "as far as I know は「私の知る限り」" },
             { "en": "The plan is good **so far as** the budget is concerned.", "ja": "予算に関する限り、その計画は良い。", "note": "so far as は改まった文で、範囲を示す" }
@@ -509,18 +509,18 @@
     {
       "id": "conjunction-q02",
       "sentence": "We cannot start the project ------- the budget is approved.",
-      "choices": [{ "label": "A", "text": "because" }, { "label": "B", "text": "until" }, { "label": "C", "text": "although" }, { "label": "D", "text": "as" }],
+      "choices": [{ "label": "A", "text": "because" }, { "label": "B", "text": "until" }, { "label": "C", "text": "despite" }, { "label": "D", "text": "as" }],
       "answer": "B",
-      "explanation": "「予算が承認されるまで始められない」の意味で、until が正解。because は理由、although は譲歩、as は理由や時を表すが、「~まで始められない」の意味にはならない。",
+      "explanation": "「予算が承認されるまで始められない」の意味で、until が正解。because は理由を表すが、承認されたことは始められない理由にならない。despite は前置詞で、後ろに節は続けられない。as は理由や時を表すが、「~まで始められない」の意味にはならない。",
       "translation": "予算が承認されるまで、そのプロジェクトは始められない。"
     },
     {
       "id": "conjunction-q03",
-      "sentence": "The company grew quickly, ------- its competitors struggled.",
+      "sentence": "Tokyo is always crowded, ------- Hokkaido is quiet.",
       "choices": [{ "label": "A", "text": "so" }, { "label": "B", "text": "because" }, { "label": "C", "text": "whereas" }, { "label": "D", "text": "unless" }],
       "answer": "C",
-      "explanation": "「会社は成長した一方で、競合は苦戦した」と対比を表す whereas が正解。so は結果、because は理由、unless は条件の否定で、対比の意味にはならない。",
-      "translation": "その会社は急成長したが、競合他社は苦戦した。"
+      "explanation": "「東京は混雑している一方で、北海道は静かだ」と、対照的な2つを並べる whereas が正解。so は結果、because は理由を表すが、東京の混雑と北海道の静けさの間に因果関係はないので意味が合わない。unless は条件の否定で、対比の意味にはならない。",
+      "translation": "東京はいつも混雑しているが、北海道は静かだ。"
     },
     {
       "id": "conjunction-q04",
@@ -533,9 +533,9 @@
     {
       "id": "conjunction-q05",
       "sentence": "------- you confirm the order by Friday, we cannot ship the goods.",
-      "choices": [{ "label": "A", "text": "Unless" }, { "label": "B", "text": "Although" }, { "label": "C", "text": "Whereas" }, { "label": "D", "text": "Because of" }],
+      "choices": [{ "label": "A", "text": "Unless" }, { "label": "B", "text": "Because" }, { "label": "C", "text": "Whereas" }, { "label": "D", "text": "Because of" }],
       "answer": "A",
-      "explanation": "「金曜日までに注文を確認しない限り、発送できない」の意味で、Unless が正解。Although と Whereas は接続詞で、意味が合わない。Because of は前置詞なので、後ろに you confirm という節は続けられない。",
+      "explanation": "「金曜日までに注文を確認しない限り、発送できない」の意味で、Unless が正解。Because は理由を表すが、注文を確認したことは発送できない理由にならない。Whereas は対比を表すので、意味が合わない。Because of は前置詞なので、後ろに you confirm という節は続けられない。",
       "translation": "金曜日までに注文を確認していただけない限り、商品は発送できません。"
     },
     {
@@ -593,6 +593,30 @@
       "answer": "D",
       "explanation": "not only A but also B(AだけでなくBも)の組を完成させる but also が正解。nor、so、or は、not only と組にならないので、この文には合わない。",
       "translation": "営業チームだけでなく、技術者も会議に出席する。"
+    },
+    {
+      "id": "conjunction-q13",
+      "sentence": "The team did not finish the test, ------- did they report any problems.",
+      "choices": [{ "label": "A", "text": "and" }, { "label": "B", "text": "yet" }, { "label": "C", "text": "nor" }, { "label": "D", "text": "so" }],
+      "answer": "C",
+      "explanation": "前の否定(did not finish)を受けて「~もまた…ない」を表す nor が正解。nor の後ろは「助動詞 + 主語」の倒置(did they report)になる。and は肯定の追加なので否定を続けられず、後ろも倒置しない。yet は「~だが」の対立、so は「だから」の結果を表すので、否定を続ける意味にならず、後ろも倒置の形にならない。",
+      "translation": "チームはテストを終えず、問題も報告しなかった。"
+    },
+    {
+      "id": "conjunction-q14",
+      "sentence": "The sensor failed; ------- , the machine stopped working.",
+      "choices": [{ "label": "A", "text": "however" }, { "label": "B", "text": "nevertheless" }, { "label": "C", "text": "otherwise" }, { "label": "D", "text": "therefore" }],
+      "answer": "D",
+      "explanation": "前の文の故障が原因で、機械が止まったという結果を表す therefore が正解。however と nevertheless は、前の内容と反対の内容を続ける逆接で、故障と停止は対立する関係ではないので合わない。otherwise は「さもないと」の意味で、文の意味が通らない。接続副詞なので、前はセミコロンで区切る。",
+      "translation": "センサーが故障した。そのため、機械は止まった。"
+    },
+    {
+      "id": "conjunction-q15",
+      "sentence": "The board has not yet decided ------- to move the headquarters to Osaka.",
+      "choices": [{ "label": "A", "text": "whether" }, { "label": "B", "text": "if" }, { "label": "C", "text": "that" }, { "label": "D", "text": "unless" }],
+      "answer": "A",
+      "explanation": "「~かどうか」を表し、decided の目的語になる名詞節を作り、後ろに to 不定詞が続く形なので whether が正解。if は to 不定詞の前に置けない(if to move は不可)。that は「~ということ」を表すが、to 不定詞が続く形にはならない。unless は「~でない限り」の条件を表し、名詞節を作れないので合わない。",
+      "translation": "取締役会は、本社を大阪に移すかどうか、まだ決めていない。"
     }
   ],
   "related": ["preposition", "tense", "relative"]

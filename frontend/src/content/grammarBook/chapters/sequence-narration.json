@@ -24,7 +24,7 @@
               ["will", "would"],
               ["can", "could"],
               ["may", "might"],
-              ["must(義務)", "had to"]
+              ["must(義務)", "had to(多くの場合)"]
             ]
           },
           "examples": [
@@ -34,7 +34,7 @@
         },
         {
           "heading": "時制の一致の例外: 普遍の真理・現在も続く事実",
-          "explanation": "次の場合は、主節が過去でも、時制の一致を受けず、現在形のままです。\n\n・普遍の真理・科学的な事実: The teacher said that water boils at 100 degrees.\n・現在も続いている事実: She told me that she lives in Osaka.(今も大阪に住んでいる)\n・歴史上の事実: He told us that World War II ended in 1945.",
+          "explanation": "次の場合は、主節が過去でも、時制の一致を受けず、もとの時制のまま伝えます。\n\n・普遍の真理・科学的な事実: The teacher said that water boils at 100 degrees.\n・現在も続いている事実: She told me that she lives in Osaka.(今も大阪に住んでいる)\n・歴史上の事実: He told us that World War II ended in 1945.(過去の出来事は、もとの過去形のままで伝えることが多い)",
           "examples": [
             { "en": "The teacher said that water **boils** at 100 degrees Celsius.", "ja": "先生は、水は摂氏100度で沸騰すると言った。", "note": "普遍の真理は現在形のまま" },
             { "en": "She told me that she **lives** in Osaka.", "ja": "彼女は私に、今は大阪に住んでいると言った。", "note": "今も続いている事実は現在形" }
@@ -58,7 +58,7 @@
         },
         {
           "heading": "報告の時点で事実が続くなら、現在形のまま言える",
-          "explanation": "時制の一致は、報告する人の立場で決めます。報告の時点でその内容が今も続いている事実なら、that 節の現在形をそのまま使い、今も続いていることを伝えます。\n\n・She told me that she works at the city hospital.(市立病院で今も働いていると、彼女は私に言った)\n・He told me that he had been a nurse before he became a teacher.(教師になる前は看護師だったと、彼は私に言った)\n\n一つ目は、今も続いている仕事なので現在形のままです。二つ目は、今の職業とは違う過去の出来事なので、時制の一致で過去完了にします。報告の時点で事実が今も続いているかどうかを確かめて、現在形と過去完了を選びます。",
+          "explanation": "時制の一致は、報告する人の立場で決めます。報告の時点でその内容が今も続いている事実なら、that 節の現在形をそのまま使えます。今も続いていることを伝える形です。\n\n・She told me that she works at the city hospital.(市立病院で今も働いていると、彼女は私に言った)\n・He told me that he had been a nurse before he became a teacher.(教師になる前は看護師だったと、彼は私に言った)\n\n一つ目は、今も続いている仕事なので現在形のままです。二つ目は、今の職業とは違う過去の出来事なので、時制の一致で過去完了にします。報告の時点で事実が今も続いているかどうかを確かめて、現在形のままにするか、過去完了にするかを考えます。",
           "examples": [
             { "en": "She told me that she **works** at the city hospital.", "ja": "彼女は、市立病院で今も働いていると私に言った。", "note": "今も続いている仕事なので、現在形のまま" },
             { "en": "He told me that he **had been** a nurse before he became a teacher.", "ja": "彼は、教師になる前は看護師だったと私に言った。", "note": "今は教師なので、過去の出来事は過去完了で伝える" }
@@ -66,11 +66,11 @@
         },
         {
           "heading": "must・had better・ought to は、意味によって扱いが違う",
-          "explanation": "時制の一致で形が変わるのは、主に現在形と will・can・may・must です。must は、意味によって扱いが違うので注意します。\n\n・義務の must(〜しなければならない): had to に変わる\n・推量の must(〜に違いない): must のまま使える\n・had better(〜したほうがよい)と ought to(〜すべきだ): 時制の一致を受けず、そのまま使う\n\n直接話法の must が義務か推量かは、文脈で判断します。「〜しなければならない」と言ったのか、「〜に違いない」と推測したのかを見分けましょう。",
+          "explanation": "時制の一致で形が変わるのは、主に現在形と will・can・may・must です。must は、意味によって扱いが違うので注意します。\n\n・義務の must(〜しなければならない): 多くの場合 had to に変わる(義務が今も続いていることを伝えるときは、must のまま使うこともある)\n・推量の must(〜に違いない): must のまま使える\n・had better(〜したほうがよい)と ought to(〜すべきだ): 時制の一致を受けず、そのまま使う\n\n直接話法の must が義務か推量かは、文脈で判断します。「〜しなければならない」と言ったのか、「〜に違いない」と推測したのかを見分けましょう。",
           "examples": [
             { "en": "She said that she **had to** finish the report by noon.", "ja": "彼女は、正午までにレポートを終えなければならないと言った。", "note": "義務の must → had to" },
             { "en": "He said that the answer **must be** wrong.", "ja": "その答えは間違っているに違いないと、彼は言った。", "note": "推量の must はそのまま" },
-            { "en": "He told us that we **had better** leave before the rain starts.", "ja": "雨が降り出す前に出発したほうがよいと、彼は私たちに言った。", "note": "had better は変わらない" }
+            { "en": "He told us that we **had better** leave before the rain started.", "ja": "雨が降り出す前に出発したほうがよいと、彼は私たちに言った。", "note": "had better は変わらない" }
           ]
         }
       ],
@@ -79,7 +79,7 @@
     {
       "id": "direct-to-indirect",
       "title": "直接話法から間接話法へ: that・人称・時の副詞の変化",
-      "intro": "間接話法では、say や tell の後ろに that を置いて、伝える人の立場から書き直します。人称、時の副詞、場所の副詞は、伝える時点に合わせて変わります。",
+      "intro": "間接話法では、say や tell を使い、that 節で伝える人の立場から書き直します。人称、時の副詞、場所の副詞は、伝える時点に合わせて変わります。",
       "keywords": [],
       "items": [
         {
@@ -214,11 +214,11 @@
         },
         {
           "heading": "提案文の間接話法: suggest + -ing・suggest + that 節",
-          "explanation": "Let's ... や Why don't we ... ?、Shall we ... ? などの提案は、間接話法では suggest で表します。suggest の後ろは、次の2つの形のどちらかです。suggest は人を目的語に取らないので、「suggest 人 to 不定詞」とはしません。\n\n・suggest + -ing(〜することを提案する)\n・suggest + that 節(that の後ろの動詞は、原形、または should + 原形)\n\n直接: \"Let's take a short break.\" → 間接: She suggested taking a short break. / She suggested that we take a short break.\n\nthat 節の動詞は、アメリカ英語では原形、イギリス英語では should + 原形がよく使われます。Why don't you ... ? と言われたときも、同じ形で伝えられます。",
+          "explanation": "Let's ... や Why don't we ... ?、Shall we ... ? などの提案は、間接話法では suggest で表します。suggest の後ろは、次の2つの形のどちらかです。suggest は人を目的語に取らないので、「suggest 人 to 不定詞」とはしません。\n\n・suggest + -ing(〜することを提案する)\n・suggest + that 節(that の後ろの動詞は、原形、または should + 原形)\n\n直接: \"Let's take a short break.\" → 間接: She suggested taking a short break. / She suggested that we take a short break.\n\nthat 節の動詞は、一般的に、アメリカ英語では原形、イギリス英語では should + 原形がよく使われると言われます。どちらの地域でも、両方の形が見られます。Why don't you ... ? と言われたときも、同じ形で伝えられます。",
           "examples": [
             { "en": "She **suggested** that we **take** a short break.", "ja": "少し休憩しようと、彼女は提案した。", "note": "that 節の動詞は原形(take)" },
             { "en": "He **suggested** **going** to the museum on Sunday.", "ja": "日曜日に美術館へ行くことを、彼は提案した。", "note": "suggest + 動名詞" },
-            { "en": "The doctor **suggested** that I **should** see a specialist.", "ja": "専門医に診てもらうよう、医師は私に勧めた。", "note": "should + 原形(イギリス英語で多い形)" }
+            { "en": "The doctor **suggested** that I **should** see a specialist.", "ja": "専門医に診てもらうよう、医師は私に勧めた。", "note": "should + 原形(イギリス英語でよく見られる形)" }
           ],
           "cautions": ["× She suggested me to take a break. → ○ She suggested that I take a break.(suggest は人を目的語に取らない)"]
         }
@@ -322,7 +322,7 @@
   ],
   "summary": [
     "主節が過去なら、that 節の時制を過去の形にそろえる(現在形→過去形、will→would、can→could)",
-    "普遍の真理・歴史上の事実・現在も続く事実は、時制の一致を受けず現在形のまま",
+    "普遍の真理・現在も続く事実は、時制の一致を受けず現在形のまま(歴史上の事実は、もとの過去形のままのことが多い)",
     "仮定法(were、would、had done)は、時制の一致の対象にならない",
     "間接話法の副詞の変化: now → then、today → that day、tomorrow → the next day、yesterday → the day before",
     "疑問文の間接話法は、疑問詞や if・whether の後ろが平叙文の語順になる",
@@ -331,15 +331,15 @@
     "伝達動詞: say は that 節、tell は人 + that 節を取る",
     "2文以上の直接話法は、文ごとに転換して and でつなぐ(時制の一致は文ごとに行う)",
     "感嘆文は say how・say what + 平叙文の語順、提案は suggest + -ing か that 節(原形・should)",
-    "報告の時点で事実が今も続くなら現在形、過去の出来事なら過去完了で伝える"
+    "報告の時点で今も続く事実は現在形のまま伝えられる。今は違う過去の出来事は、過去完了に直すのが基本"
   ],
   "quiz": [
     {
       "id": "sequence-narration-q01",
       "sentence": "She said that the report ------- ready.",
-      "choices": [{ "label": "A", "text": "was" }, { "label": "B", "text": "is" }, { "label": "C", "text": "will be" }, { "label": "D", "text": "has been" }],
+      "choices": [{ "label": "A", "text": "was" }, { "label": "B", "text": "were" }, { "label": "C", "text": "will be" }, { "label": "D", "text": "has been" }],
       "answer": "A",
-      "explanation": "主節 said が過去形なので、that 節の時制を過去にそろえ、was が正解。is は現在形のままで、時制の一致に合わない。will be は未来形で、主節が過去のときは would be に変わる。has been は現在完了で、過去にそろえた形とは違う。",
+      "explanation": "主節 said が過去形なので、that 節の時制を過去にそろえ、was が正解。were は複数の主語に使う形で、単数の the report と合わない。will be は未来形で、主節が過去のときは would be に変わる。has been は現在完了で、過去にそろえた形とは違う。",
       "translation": "彼女は、そのレポートの準備ができたと言った。"
     },
     {
@@ -369,9 +369,9 @@
     {
       "id": "sequence-narration-q05",
       "sentence": "He said that if he ------- the manager, he would change the plan.",
-      "choices": [{ "label": "A", "text": "were" }, { "label": "B", "text": "was" }, { "label": "C", "text": "had been" }, { "label": "D", "text": "would be" }],
+      "choices": [{ "label": "A", "text": "were" }, { "label": "B", "text": "is" }, { "label": "C", "text": "had been" }, { "label": "D", "text": "would be" }],
       "answer": "A",
-      "explanation": "仮定法過去の if の節は、時制の一致を受けないので、were のまま。was は口語では使われるが、仮定法の形としては were が正式。had been は仮定法過去完了で、現在の仮定の文には合わない。would be は主節に置く形で、if の節には入らない。",
+      "explanation": "仮定法過去の if の節は、時制の一致を受けないので、were のまま。is は現在の事実を表す形で、仮定法過去の if 節には合わない。had been は仮定法過去完了で、現在の仮定の文には合わない。would be は主節に置く形で、if の節には入らない。",
       "translation": "もし自分が部長なら、その計画を変えるだろうと彼は言った。"
     },
     {
@@ -379,7 +379,7 @@
       "sentence": "He said that he would send the file ------- .",
       "choices": [{ "label": "A", "text": "tomorrow" }, { "label": "B", "text": "the next day" }, { "label": "C", "text": "the day before" }, { "label": "D", "text": "yesterday" }],
       "answer": "B",
-      "explanation": "直接話法の tomorrow(明日)は、間接話法では伝える時点に合わせて the next day(次の日)に変わる。tomorrow は変わらないので誤り。the day before は yesterday の変化、yesterday は変わらないので、ここには合わない。",
+      "explanation": "直接話法の tomorrow(明日)は、間接話法では伝える時点に合わせて the next day(次の日)に変わる。tomorrow は直接話法の語で、間接話法では変わるので誤り。the day before は yesterday の変化後の形で「前の日」の意味になり、未来の予定には合わない。yesterday も間接話法では the day before に変わるので、ここには入らない。",
       "translation": "彼は、次の日にそのファイルを送ると言った。"
     },
     {
@@ -387,7 +387,7 @@
       "sentence": "He asked me where the meeting ------- .",
       "choices": [{ "label": "A", "text": "will be held" }, { "label": "B", "text": "is held" }, { "label": "C", "text": "was held" }, { "label": "D", "text": "held" }],
       "answer": "C",
-      "explanation": "主節 asked が過去形なので、時制の一致で、会議が開かれるという内容も過去形 was held にそろえる。will be held と is held は、時制の一致に合わない。held は動詞の原形ではない過去形で、be 動詞の形としては不完全。",
+      "explanation": "主節 asked が過去形なので、時制の一致で、会議が開かれるという内容も過去形 was held にそろえる。will be held と is held は、時制の一致に合わない。held だけでは受け身(be held)が成り立たず、文が不完全になる。",
       "translation": "会議はどこで開かれるのかと、彼は私に尋ねた。"
     },
     {
@@ -400,19 +400,19 @@
     },
     {
       "id": "sequence-narration-q09",
-      "sentence": "She asked him ------- the report by tomorrow.",
+      "sentence": "She asked him ------- the report by the next day.",
       "choices": [{ "label": "A", "text": "to finish" }, { "label": "B", "text": "finishing" }, { "label": "C", "text": "finish" }, { "label": "D", "text": "finished" }],
       "answer": "A",
       "explanation": "依頼文の間接話法は、ask 人 to 不定詞で表すので、to finish が正解。finishing は動名詞、finish は原形で、人の後ろに直接置けない。finished は過去分詞・過去形で、依頼の形に合わない。",
-      "translation": "彼女は、明日までにそのレポートを終えるよう彼に頼んだ。"
+      "translation": "彼女は、翌日までにそのレポートを終えるよう彼に頼んだ。"
     },
     {
       "id": "sequence-narration-q10",
-      "sentence": "The client suggested ------- the contract next week.",
+      "sentence": "The client suggested ------- the contract the following week.",
       "choices": [{ "label": "A", "text": "us to review" }, { "label": "B", "text": "reviewing" }, { "label": "C", "text": "to review" }, { "label": "D", "text": "review us" }],
       "answer": "B",
       "explanation": "suggest は動名詞を目的語に取るので、reviewing が正解。suggested reviewing the contract(契約を見直すことを提案した)となる。us to review は suggest が人を取らない形なので誤り。to review は不定詞で、suggest の後ろには続かない。review us は語順が誤り。",
-      "translation": "顧客は、来週その契約を見直すことを提案した。"
+      "translation": "顧客は、翌週その契約を見直すことを提案した。"
     },
     {
       "id": "sequence-narration-q11",
@@ -429,6 +429,30 @@
       "answer": "D",
       "explanation": "直接話法の yesterday(昨日)は、間接話法では伝える時点に合わせて the day before(前の日)に変わる。tomorrow と now は、過去の出来事を伝える文には合わない。yesterday は変わるので、間接話法にはそのまま使えない。",
       "translation": "彼らは、前の日に顧客に会ったと言った。"
+    },
+    {
+      "id": "sequence-narration-q13",
+      "sentence": "The teacher said that the sun ------- in the east.",
+      "choices": [{ "label": "A", "text": "rose" }, { "label": "B", "text": "would rise" }, { "label": "C", "text": "rises" }, { "label": "D", "text": "had risen" }],
+      "answer": "C",
+      "explanation": "太陽が東から昇るのは普遍の真理なので、主節が過去でも時制の一致を受けず、現在形 rises のままが正解。rose は時制の一致で過去にそろえた形で、真理を過去の出来事として扱ってしまうので誤り。would rise は will の過去の形で、真理には使わない。had risen は過去完了で、真理を表さない。",
+      "translation": "先生は、太陽は東から昇ると言った。"
+    },
+    {
+      "id": "sequence-narration-q14",
+      "sentence": "He asked her ------- she had been to Paris.",
+      "choices": [{ "label": "A", "text": "that" }, { "label": "B", "text": "what" }, { "label": "C", "text": "how" }, { "label": "D", "text": "if" }],
+      "answer": "D",
+      "explanation": "直接話法の Have you been to Paris? は yes / no で答える疑問文。間接話法では if(または whether)で始め、後ろは平叙文の語順(she had been)にする。現在完了 have been は過去完了 had been に変わる。that は ask の後ろに人を置いたまま続けられないので誤り。what と how は、パリに行ったことがあるかという内容を表せず、文が成り立たない。",
+      "translation": "彼は彼女に、パリに行ったことがあるかと尋ねた。"
+    },
+    {
+      "id": "sequence-narration-q15",
+      "sentence": "He ------- me that he would be late for the meeting.",
+      "choices": [{ "label": "A", "text": "told" }, { "label": "B", "text": "said" }, { "label": "C", "text": "asked" }, { "label": "D", "text": "explained" }],
+      "answer": "A",
+      "explanation": "tell は人を目的語に取り、tell 人 that 節(〜と人に言う)の形で、told me that が正解。will be は時制の一致で would be に変わる。said me は say が人を直接目的語に取れないので誤り。asked me that は ask が「人 + to 不定詞」や「人 + if」の形をとるため不可。explained me も explain が人を直接目的語に取れないので誤り。",
+      "translation": "会議に遅れるだろうと、彼は私に言った。"
     }
   ],
   "related": ["tense", "mood", "infinitive"]

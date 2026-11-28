@@ -264,7 +264,7 @@
       "items": [
         {
           "heading": "The 比較級, the 比較級: ~するほど、…になる",
-          "explanation": "「~すればするほど、…になる」の意味で、二つの比較級を the で始めて並べます。\n\n・The more you practice, the better you get.(練習すればするほど、上達する)\n・The sooner, the better.(早いほどよい)\n\n二つ目の the は、主節の主語の前に付きます。",
+          "explanation": "「~すればするほど、…になる」の意味で、二つの比較級を the で始めて並べます。\n\n・The more you practice, the better you get.(練習すればするほど、上達する)\n・The sooner, the better.(早いほどよい)\n\n二つ目の the は、主節の比較級(the better)の前に付きます。",
           "examples": [
             { "en": "**The more** you **practice**, **the better** your results will be.", "ja": "練習すればするほど、結果は良くなる。", "note": "The 比較級, the 比較級" },
             { "en": "**The earlier** we start, **the sooner** we will finish.", "ja": "早く始めるほど、早く終わる。", "note": "the + 比較級(二つ)" }
@@ -349,7 +349,7 @@
         },
         {
           "heading": "than の後ろの代名詞: than he does・than I am",
-          "explanation": "than の後ろに代名詞が来るとき、文法的には主格(I、he、she、we、they)を使うのが基本です。than の後ろに、主語と動詞(he does、I am など)が省略されていると考えると、主格になる理由が分かります。\n\n・No one works harder than he does.(彼ほど熱心に働く人はいない)\n・more experienced than I am(私より経験が豊富)\n\n日常会話では、than me のように目的格を使うことも多く見られます。",
+          "explanation": "than の後ろに代名詞が来るとき、正式な文法では主格(I、he、she、we、they)を使うとされます。than の後ろに、主語と動詞(he does、I am など)が省略されていると考えると、主格になる理由が分かります。\n\n・No one works harder than he does.(彼ほど熱心に働く人はいない)\n・more experienced than I am(私より経験が豊富)\n\n日常会話では、than me のように目的格を使うことも多く見られます。",
           "examples": [
             { "en": "No one in the team works harder than **he** does.", "ja": "チームの中で、彼ほど熱心に働く人はいない。", "note": "than の後ろに does が続くので、主格 he" },
             { "en": "Our new manager is more experienced than **I** am.", "ja": "新しい部長は、私より経験が豊富だ。", "note": "than I am(私は経験が豊富だ)の am が省略されていない形" }
@@ -391,7 +391,7 @@
           "explanation": "one of the + 最上級 + 複数名詞は、「最も~なもののうちの一つ」を表します。主語の one は単数なので、動詞も単数で受けます。最上級のあとの名詞は、複数形にします。\n\n・one of the best universities(最もよい大学の一つ)\n・one of the most popular products(最も人気のある商品の一つ)\n\n「one of the + 最上級」の後ろに単数名詞を置くのは誤りです。",
           "examples": [
             { "en": "This is **one of the most popular** products in our store.", "ja": "これは、当店で最も人気のある商品の一つだ。", "note": "one of the + 最上級 + 複数名詞" },
-            { "en": "He is **one of the most respected** engineers in the field.", "ja": "彼は、その分野で最も尊敬されているエンジニアの一人だ。", "note": "主語は one なので、動詞は単数(is)" }
+            { "en": "He is **one of the most respected** engineers in the field.", "ja": "彼は、その分野で最も尊敬されているエンジニアの一人だ。", "note": "one of の後ろの engineers は複数形。動詞の is は主語 He に合わせた形" }
           ],
           "cautions": ["× one of the most popular product → ○ one of the most popular products(one of の後ろは複数名詞)"]
         },
@@ -549,9 +549,9 @@
     {
       "id": "comparison-q07",
       "sentence": "Please submit the report ------- later than Friday.",
-      "choices": [{ "label": "A", "text": "not" }, { "label": "B", "text": "nor" }, { "label": "C", "text": "no" }, { "label": "D", "text": "none" }],
+      "choices": [{ "label": "A", "text": "nothing" }, { "label": "B", "text": "nor" }, { "label": "C", "text": "no" }, { "label": "D", "text": "none" }],
       "answer": "C",
-      "explanation": "遅くとも~までに、の意味の no later than が正解。no later than Friday(遅くとも金曜日までに)となる。not later than は、この形としては使わない。nor と none は、この文の形に合わない。",
+      "explanation": "遅くとも~までに、の意味の no later than が正解。no later than Friday(遅くとも金曜日までに)となる。nothing、nor、none は、いずれも no later than の形に合わない。",
       "translation": "遅くとも金曜日までに、報告書を提出してください。"
     },
     {
@@ -573,26 +573,50 @@
     {
       "id": "comparison-q10",
       "sentence": "This report is ------- a summary of old data.",
-      "choices": [{ "label": "A", "text": "nothing" }, { "label": "B", "text": "nothing but" }, { "label": "C", "text": "none but" }, { "label": "D", "text": "anything but" }],
+      "choices": [{ "label": "A", "text": "nothing" }, { "label": "B", "text": "nothing but" }, { "label": "C", "text": "not only" }, { "label": "D", "text": "anything but" }],
       "answer": "B",
-      "explanation": "「~にすぎない」の nothing but が正解。This report is nothing but a summary of old data.(このレポートは古いデータの要約にすぎない)。nothing だけでは but が足りない。none but は意味が違い、anything but は「~どころか」の意味で、この文には合わない。",
+      "explanation": "「~にすぎない」の nothing but が正解。This report is nothing but a summary of old data.(このレポートは古いデータの要約にすぎない)。nothing だけでは but が足りない。not only は but also と組む形で、この文の形に合わない。anything but は「~どころか(決して~ではない)」の意味で、「古いデータの要約にすぎない」と反対の意味になる。",
       "translation": "このレポートは、古いデータの要約にすぎない。"
     },
     {
       "id": "comparison-q11",
       "sentence": "The new product is ------- to all its competitors.",
-      "choices": [{ "label": "A", "text": "superior than" }, { "label": "B", "text": "superior of" }, { "label": "C", "text": "superior to" }, { "label": "D", "text": "more superior" }],
+      "choices": [{ "label": "A", "text": "superior than" }, { "label": "B", "text": "superior of" }, { "label": "C", "text": "superior to" }, { "label": "D", "text": "superiority" }],
       "answer": "C",
-      "explanation": "superior(優れた)は to と組んで、「~より優れている」を表す。superior to が正解。superior than は than と組む誤り、superior of は前置詞が違う、more superior は superior が比較級の形なので二重になる。",
+      "explanation": "superior(優れた)は to と組んで、「~より優れている」を表す。superior to が正解。superior than は than と組む誤り、superior of は前置詞が違う、superiority は名詞なので is の後ろに直接置いても「~より優れている」の意味にならない。",
       "translation": "その新製品は、競合のどの製品よりも優れている。"
     },
     {
       "id": "comparison-q12",
       "sentence": "This is ------- the best option for the project.",
-      "choices": [{ "label": "A", "text": "far" }, { "label": "B", "text": "by the far" }, { "label": "C", "text": "by farther" }, { "label": "D", "text": "by far" }],
+      "choices": [{ "label": "A", "text": "very" }, { "label": "B", "text": "by the far" }, { "label": "C", "text": "by farther" }, { "label": "D", "text": "by far" }],
       "answer": "D",
-      "explanation": "最上級を強める by far が正解。by far the best option(はるかに最もよい選択肢)となる。far だけでは by が足りない。by the far と by farther は、最上級の強調として正しい形ではない。",
+      "explanation": "最上級を強める by far が正解。by far the best option(はるかに最もよい選択肢)となる。very は the very best(まさに最もよい)の形で使うので、is の直後には入らない。by the far と by farther は、最上級の強調として正しい形ではない。",
       "translation": "これは、そのプロジェクトにとって、はるかに最もよい選択肢だ。"
+    },
+    {
+      "id": "comparison-q13",
+      "sentence": "Our new system works ------- than the old one, so we will switch to it.",
+      "choices": [{ "label": "A", "text": "best" }, { "label": "B", "text": "well" }, { "label": "C", "text": "better" }, { "label": "D", "text": "more well" }],
+      "answer": "C",
+      "explanation": "副詞 well の比較級は better と不規則に変わる。works better than the old one(古いシステムより、うまく動く)が正解。best は最上級で、than と組んで比べる文にはならない。well は原級なので、than で比べる形に合わない。more well は well を more で作る誤りで、不規則な better を使う。",
+      "translation": "新しいシステムは古いものよりうまく動くので、私たちはそれに切り替える予定だ。"
+    },
+    {
+      "id": "comparison-q14",
+      "sentence": "This change is ------- a small fix as a complete redesign of the system.",
+      "choices": [{ "label": "A", "text": "not only" }, { "label": "B", "text": "more than" }, { "label": "C", "text": "not" }, { "label": "D", "text": "not so much" }],
+      "answer": "D",
+      "explanation": "not so much A as B(A というより、むしろ B)の not so much が正解。This change is not so much a small fix as a complete redesign of the system.(この変更は、小さな修正というより、システムの全面的な再設計だ)となる。not only は but also と組む形で、as とは続かない。more than は比較の形で、as と続けると成り立たない。not だけでは not A as B の形が成り立たない。",
+      "translation": "この変更は、小さな修正というより、システムの全面的な再設計に近い。"
+    },
+    {
+      "id": "comparison-q15",
+      "sentence": "Nothing is ------- important than customer trust for our company.",
+      "choices": [{ "label": "A", "text": "more" }, { "label": "B", "text": "most" }, { "label": "C", "text": "the most" }, { "label": "D", "text": "as" }],
+      "answer": "A",
+      "explanation": "Nothing is more + 形容詞 + than ~ は、「~ほど…なものはない」の意味で、「~が一番…だ」という最上級の書き換えになる。more が正解で、Nothing is more important than customer trust for our company.(当社にとって、顧客の信頼ほど大切なものはない)となる。most と the most は、than と組める比較級の形ではない。as は as ~ as を作る語で、than とは続かない。",
+      "translation": "当社にとって、顧客の信頼ほど大切なものはない。"
     }
   ],
   "related": ["inversion", "adjective", "adverb"]

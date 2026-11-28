@@ -308,7 +308,7 @@
         },
         {
           "heading": "that 節の動詞の形を決める手順",
-          "explanation": "that 節の動詞の形は、主節の動詞や形容詞の種類で決まります。\n\n・命令・要求・提案・必要を表す語の後: 原形(または should + 原形)\n・仮定法の if の節: 過去形・過去完了形\n\n「that 節が、事実を述べているか、要求や提案を述べているか」を先に見分けます。",
+          "explanation": "that 節の動詞の形は、主節の動詞や形容詞の種類で決まります。\n\n・命令・要求・提案・必要を表す語の後: 原形(または should + 原形)\n・事実・見通しを表す語の後(certain、clear、likely など): 直説法(will や現在形など)\n\n「that 節が、事実を述べているか、要求や提案を述べているか」を先に見分けます。",
           "examples": [
             { "en": "The judge ordered that the witness **be** present at the hearing.", "ja": "裁判官は、証人が審理に出頭するよう命じた。", "note": "命令の that 節は原形" }
           ]
@@ -337,7 +337,7 @@
             { "en": "It is **certain** that the project **will succeed**.", "ja": "そのプロジェクトが成功するのは確かだ。", "note": "certain は事実を述べる形容詞。直説法の will" },
             { "en": "It is **important** that the project **succeed**.", "ja": "そのプロジェクトが成功することが大切だ。", "note": "important は必要を表す形容詞。仮定法現在の原形" }
           ],
-          "cautions": ["× It is important that the project will succeed. → ○ It is important that the project succeed.(必要・重要の形容詞の後ろは原形。標準的な文法では will を使わない)"]
+          "cautions": ["× It is important that the project will succeed. → ○ It is important that the project succeed.(必要・重要の形容詞の後ろは原形か should + 原形。一般的な文法では will は使わない。口語では will が使われることもある)"]
         }
       ],
       "examNote": "TOEIC Part 5 では、suggest・demand などの後ろの that 節で、原形を選ばせる問題がよく出ます。主語が三人称単数でも、s を付けないことに注意します。"
@@ -350,7 +350,7 @@
       "items": [
         {
           "heading": "otherwise: さもないと、そうでなければ",
-          "explanation": "otherwise は「さもないと」「そうでなければ」を表します。前の文で述べた行動を条件とし、それをしなかった場合の結果を後ろで述べます。実際に起こりうる内容なら直説法、事実と違う仮定なら仮定法を使います。\n\n・Hurry up; otherwise, you will miss the train.(急ぎなさい。さもないと、電車に乗り遅れますよ)\n\n前の文を「条件」として読み、後ろの結果が実際に起こりそうかどうかで、時制を決めます。文章では、前の文との間にセミコロン(;)を置き、otherwise の後ろにカンマを置くのが一般的な書き方です。",
+          "explanation": "otherwise は「さもないと」「そうでなければ」を表します。前の文で述べた行動を条件とし、それをしなかった場合の結果を後ろで述べます。実際に起こりうる内容なら直説法、事実と違う仮定なら仮定法を使います。\n\n・Hurry up; otherwise, you will miss the train.(急ぎなさい。さもないと、電車に乗り遅れますよ)\n\n前の文を「条件」として読み、後ろの結果が実際に起こりそうかどうかで、時制を決めます。文章では、前の文との間にセミコロン(;)を置き、otherwise の後ろにカンマを置く書き方がよく使われます(カンマだけで続ける書き方も、略式の文章では見られます)。",
           "examples": [
             { "en": "Hurry up; **otherwise**, you **will miss** the train.", "ja": "急ぎなさい。さもないと、その電車に乗り遅れますよ。", "note": "実際に起こりうる結果なので、直説法の will" },
             { "en": "**Otherwise**, I **would have failed** the exam.", "ja": "そうでなければ、私は試験に落ちていただろう。", "note": "事実と違う仮定なので、would have + 過去分詞" }
@@ -510,11 +510,11 @@
     },
     {
       "id": "mood-q04",
-      "sentence": "She talks ------- she knew everything about the project.",
+      "sentence": "She talks ------- she knew everything about the project, but she has never worked on it.",
       "choices": [{ "label": "A", "text": "because" }, { "label": "B", "text": "unless" }, { "label": "C", "text": "while" }, { "label": "D", "text": "as if" }],
       "answer": "D",
-      "explanation": "「まるで~のように」を表す as if が正解。実際には知らないことを、たとえとして述べているので、後ろは過去形 knew になる。because、unless、while は、この文の意味に合わない。",
-      "translation": "彼女は、そのプロジェクトのことを何でも知っているかのように話す。"
+      "explanation": "「まるで~のように」を表す as if が正解。実際には関わったことがないのに、たとえとして述べているので、後ろは過去形 knew になる。because は「~なので」の理由になり、後半の but(実際は関わっていない)と意味がつながらない。unless と while も、この文の意味に合わない。",
+      "translation": "彼女は、そのプロジェクトのことを何でも知っているかのように話すが、実際は一度も関わっていない。"
     },
     {
       "id": "mood-q05",
@@ -535,9 +535,9 @@
     {
       "id": "mood-q07",
       "sentence": "I would rather you ------- the email until tomorrow.",
-      "choices": [{ "label": "A", "text": "do not send" }, { "label": "B", "text": "will not send" }, { "label": "C", "text": "did not send" }, { "label": "D", "text": "not send" }],
+      "choices": [{ "label": "A", "text": "do not send" }, { "label": "B", "text": "will not send" }, { "label": "C", "text": "did not send" }, { "label": "D", "text": "does not send" }],
       "answer": "C",
-      "explanation": "would rather + 主語 + 過去形は、「(今)~してほしい」を表す。did not send が正解。do not send と will not send は、would rather の後ろの形として合わない。not send だけでは、主語の後ろに動詞の形が足りない。",
+      "explanation": "would rather + 主語 + 過去形は、「(今)~してほしい」を表す。did not send が正解。do not send と will not send は、would rather の後ろの形として合わない。does not send も、主語 you に does は使えないので誤り。",
       "translation": "明日までは、そのメールを送らないでほしい。"
     },
     {
@@ -569,7 +569,7 @@
       "sentence": "It is high time we ------- a new office.",
       "choices": [{ "label": "A", "text": "will move" }, { "label": "B", "text": "have moved" }, { "label": "C", "text": "moved" }, { "label": "D", "text": "move" }],
       "answer": "C",
-      "explanation": "It is (high) time の後ろは、過去形で「もう~すべき時だ」を表す。moved が正解。will move は未来、have moved は現在完了、move は原形で、It is time の後ろの形としては合わない。",
+      "explanation": "It is (high) time の後ろは、過去形で「もう~すべき時だ」を表す。moved が正解。will move は未来、have moved は現在完了、move は原形で、標準的な文法では It is (high) time の後ろの形ではない。",
       "translation": "もう新しいオフィスに移るべき時だ。"
     },
     {
@@ -577,8 +577,32 @@
       "sentence": "Suppose you ------- the manager. What would you do first?",
       "choices": [{ "label": "A", "text": "are" }, { "label": "B", "text": "have been" }, { "label": "C", "text": "will be" }, { "label": "D", "text": "were" }],
       "answer": "D",
-      "explanation": "suppose(仮に~だとしたら)の後ろは、仮定法過去の形になり、be 動詞は were を使う。were が正解。are は直説法の現在形、have been は現在完了、will be は未来で、仮定の形に合わない。",
+      "explanation": "suppose(仮に~だとしたら)の後ろは、事実と違う仮定なので仮定法過去の形になり、be 動詞は were を使う。were が正解。are は実際に起こりうる仮定に使う現在形で、部長ではない相手の仮定には合わない。have been は現在完了、will be は未来で、仮定の形に合わない。",
       "translation": "仮に、あなたが部長だったら、まず何をしますか。"
+    },
+    {
+      "id": "mood-q13",
+      "sentence": "If the flight ------- be delayed, we would contact you immediately.",
+      "choices": [{ "label": "A", "text": "were" }, { "label": "B", "text": "had" }, { "label": "C", "text": "should" }, { "label": "D", "text": "would" }],
+      "answer": "C",
+      "explanation": "「万一~なら」という、起こる可能性は低いが起こりうる未来の仮定(仮定法未来)なので、if の節は should + 原形 be が正解。were は仮定法過去で、were be と並ぶと成り立たない。had と would も、be の前に置くと文法的に成り立たない。were to be を使うと、ほとんど起こらない仮定になり、ここでは「便の遅れ」の意味に合わない。",
+      "translation": "万一、便が遅れたら、すぐにご連絡いたします。"
+    },
+    {
+      "id": "mood-q14",
+      "sentence": "Had I ------- about the traffic jam, I would have taken the train.",
+      "choices": [{ "label": "A", "text": "know" }, { "label": "B", "text": "knew" }, { "label": "C", "text": "knowing" }, { "label": "D", "text": "known" }],
+      "answer": "D",
+      "explanation": "if I had known ... の if を省略し、had を文頭に出した仮定法過去完了の倒置で、Had の後ろは「主語 + 過去分詞」になる。known が正解。know は原形、knew は過去形、knowing は -ing の形で、Had + 主語 + 過去分詞の形に合わない。主節の would have taken が、過去の仮定と対応している。",
+      "translation": "渋滞のことを知っていたら、電車に乗っていただろう。"
+    },
+    {
+      "id": "mood-q15",
+      "sentence": "It is necessary that every visitor ------- an ID card at the gate.",
+      "choices": [{ "label": "A", "text": "show" }, { "label": "B", "text": "shows" }, { "label": "C", "text": "showed" }, { "label": "D", "text": "to show" }],
+      "answer": "A",
+      "explanation": "necessary(必要な)の後ろの that 節では、主語が三人称単数でも動詞は原形(仮定法現在)を使うので show が正解。every visitor は単数扱いだが、動詞に s は付けない。shows は三人称単数の現在形、showed は過去形で、必要を表す形容詞の後ろの形ではない。to show は that 節の動詞として成り立たない。",
+      "translation": "来場者は全員、門で身分証を提示することが必要だ。"
     }
   ],
   "related": ["conjunction", "tense", "inversion"]

@@ -395,7 +395,7 @@
         },
         {
           "heading": "能動態で受動の意味を表す動詞: sell well・read well・wash easily・need -ing",
-          "explanation": "sell(売れる)、read(読まれる・読める)、wash(洗える)、write(書ける)などの動詞は、能動態の形で「~される」「~できる」という受動の意味を表すことがあります。主語は動作をするのではなく、動作を受ける側(商品・本・布など)です。\n\n・This product sells well.(この製品はよく売れる)\n・This fabric washes easily.(この生地は簡単に洗える)\n\nこの形は、well や easily などの副詞と組むことが多いのが特徴です。売れ行きを表すときは、受動態(is sold well)ではなく、能動態で sells well と言うのが普通です。\n\n同じ仕組みで、need、want、require + -ing も「~される必要がある」の意味を表します。The car needs washing.(その車は洗われる必要がある)は、The car needs to be washed. と同じ意味です。need + to 不定詞(能動の意味)とは区別します。",
+          "explanation": "sell(売れる)、read(読まれる・読める)、wash(洗える)、write(書ける)などの動詞は、能動態の形で「~される」「~できる」という受動の意味を表すことがあります。主語は動作をするのではなく、動作を受ける側(商品・本・布など)です。\n\n・This product sells well.(この製品はよく売れる)\n・This fabric washes easily.(この生地は簡単に洗える)\n\nこの形は、well や easily などの副詞と組むことが多いのが特徴です。売れ行きを表すときは、受動態の is sold well より、能動態の sells well を使うのが一般的です。\n\n同じ仕組みで、need、want、require + -ing も「~される必要がある」の意味を表します(want + -ing は主に英国の口語です)。The car needs washing.(その車は洗われる必要がある)は、The car needs to be washed. と同じ意味です。need + to 不定詞(能動の意味)とは区別します。",
           "examples": [
             { "en": "This product **sells well** in Asian markets.", "ja": "この製品は、アジア市場でよく売れる。", "note": "sell + well(主語が売られる側)" },
             { "en": "This short story **reads well** and is easy to follow.", "ja": "この短編は読みやすく、話の流れも追いやすい。", "note": "read + well(読みやすい・読んで面白い)" },
@@ -403,7 +403,7 @@
             { "en": "The car **needs washing** before the trip.", "ja": "その車は、旅行の前に洗う必要がある。", "note": "need + -ing(受動の意味。= needs to be washed)" }
           ],
           "cautions": [
-            "× The product is sold well by the customers. → ○ The product sells well.(「よく売れる」は能動態の形で言い、by を付けない)",
+            "× The product is sold well by the customers. → ○ The product sells well.(「よく売れる」は能動態で言う。by the customers と付けると、客が売る側になってしまう)",
             "× The car needs to wash. → ○ The car needs washing.(need + -ing か、needs to be washed の形にする)"
           ]
         }
@@ -468,11 +468,11 @@
     },
     {
       "id": "voice-q06",
-      "sentence": "The team was ------- to revise the plan by Friday.",
+      "sentence": "The team was ------- by the manager to revise the plan by Friday.",
       "choices": [{ "label": "A", "text": "ask" }, { "label": "B", "text": "asked" }, { "label": "C", "text": "asking" }, { "label": "D", "text": "to ask" }],
       "answer": "B",
-      "explanation": "be asked to(~するよう頼まれている)の受動態の過去分詞 asked が正解。ask は原形で、be 動詞の後ろに置けない。asking は現在分詞で、受動態の形にはならない。to ask は不定詞で、was の後ろに続けると意味が合わない。",
-      "translation": "チームは、金曜日までに計画を修正するよう頼まれた。"
+      "explanation": "be asked to(~するよう頼まれている)の受動態の過去分詞 asked が正解。ask は原形で、be 動詞の後ろに置けない。asking は現在分詞で、by the manager と組むと成り立たない(was asking だと「頼んでいた」という能動の意味になる)。to ask は不定詞で、was の後ろに続けると意味が合わない。",
+      "translation": "チームは、部長から、金曜日までに計画を修正するよう頼まれた。"
     },
     {
       "id": "voice-q07",
@@ -500,11 +500,11 @@
     },
     {
       "id": "voice-q10",
-      "sentence": "The team was ------- the most efficient in the company.",
+      "sentence": "The team was ------- the most efficient by the board.",
       "choices": [{ "label": "A", "text": "consider" }, { "label": "B", "text": "considered" }, { "label": "C", "text": "considering" }, { "label": "D", "text": "considers" }],
       "answer": "B",
-      "explanation": "第5文型の受動態で、補語 the most efficient が残る。was considered the most efficient が正解。consider は原形、considering は現在分詞、considers は三人称単数の現在形で、受動態の過去分詞の形にならない。",
-      "translation": "そのチームは、社内で最も効率的だと考えられていた。"
+      "explanation": "第5文型の受動態で、補語 the most efficient が残り、by the board(取締役会によって)で行為者を示す。was considered the most efficient が正解。consider は原形で、be 動詞の後ろに続かない。considering は現在分詞で、by the board と組むと成り立たない。considers は現在形の能動態で、by the board と合わない。",
+      "translation": "そのチームは、取締役会によって最も効率的だと考えられていた。"
     },
     {
       "id": "voice-q11",
@@ -517,10 +517,34 @@
     {
       "id": "voice-q12",
       "sentence": "The article was ------- by a famous author.",
-      "choices": [{ "label": "A", "text": "write" }, { "label": "B", "text": "writing" }, { "label": "C", "text": "written with" }, { "label": "D", "text": "written by" }],
+      "choices": [{ "label": "A", "text": "write" }, { "label": "B", "text": "writing" }, { "label": "C", "text": "written with" }, { "label": "D", "text": "written" }],
       "answer": "D",
-      "explanation": "受動態の was written by(~によって書かれた)が正解。write は原形で、be 動詞の後ろに続かない。writing は現在分詞、written with は with では行為者を示せず、by を使う。",
+      "explanation": "受動態の was written(書かれた)が正解。文中にすでに by a famous author があるので、written by とすると by が二重になり誤り。written with は with では行為者を示せない。write は原形、writing は現在分詞で、be 動詞の後ろに続かない。",
       "translation": "その記事は、有名な作家によって書かれた。"
+    },
+    {
+      "id": "voice-q13",
+      "sentence": "Don't ------- by the rumors about the merger.",
+      "choices": [{ "label": "A", "text": "being misled" }, { "label": "B", "text": "misled" }, { "label": "C", "text": "be misled" }, { "label": "D", "text": "to be misled" }],
+      "answer": "C",
+      "explanation": "命令文の受動態の否定は、Don't be + 過去分詞(~されないように)の形。be misled が正解。Don't be quiet(静かにしないで)のように be の後ろが形容詞の否定命令と同じ形になるが、過去分詞が続くことで受動態になる。being misled は動名詞・現在分詞で、Don't の後ろに置けない。misled は be がないので、命令文として成り立たない。to be misled は不定詞で、命令文の動詞にはならない。",
+      "translation": "合併についてのうわさに惑わされないように。"
+    },
+    {
+      "id": "voice-q14",
+      "sentence": "The elderly man ------- by his daughter since last spring.",
+      "choices": [{ "label": "A", "text": "has been looked by" }, { "label": "B", "text": "has looked after" }, { "label": "C", "text": "has been looking after" }, { "label": "D", "text": "has been looked after" }],
+      "answer": "D",
+      "explanation": "群動詞 look after(~の世話をする)の受動態 has been looked after が正解。after は動詞と一体なので残す必要があり、since last spring(去年の春から今まで続く)には現在完了の受動態が合う。has been looked by は after が抜けて誤り。has looked after は能動態なので、by his daughter と矛盾する。has been looking after も能動態の進行形で、by と合わない。",
+      "translation": "その年配の男性は、去年の春からずっと娘に世話をしてもらっている。"
+    },
+    {
+      "id": "voice-q15",
+      "sentence": "This brand of coffee ------- well in Europe.",
+      "choices": [{ "label": "A", "text": "sells" }, { "label": "B", "text": "sell" }, { "label": "C", "text": "being sold" }, { "label": "D", "text": "to be sold" }],
+      "answer": "A",
+      "explanation": "sell は「売れる」の意味で、主語は売る人ではなく売られる側になる。能動態の形 sells well(よく売れる)が正解。sell は主語 This brand of coffee(三人称単数)と合わず、being sold と to be sold は、文の動詞として成り立たない。受動の意味は、well と組む能動態で表す。",
+      "translation": "この銘柄のコーヒーは、ヨーロッパでよく売れている。"
     }
   ],
   "related": ["mood", "verb", "tense"]
