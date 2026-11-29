@@ -8,6 +8,7 @@ import WordCapture from "../../features/wordbook/WordCapture";
 import { toHeadword } from "../../features/wordbook/wordbookRules";
 import { useQuizKeys, type QuizKeyActions } from "../quizKeys";
 import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
+import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
@@ -43,9 +44,6 @@ interface ChoiceQuizProps {
   bookLink?: boolean;
 }
 
-/** 出題から解答までの秒数(学習時間の記録用) */
-const secondsSince = (start: number) => Math.round((Date.now() - start) / 1000);
-
 /** 短文の空所に4択で答える問題(文法・語彙)の共通画面。問題文と選択肢だけを表示する */
 export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = false, bookLink = false }: ChoiceQuizProps) {
   const navigate = useNavigate();
@@ -60,7 +58,8 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   const [error, setError] = useState("");
   /** この画面で何問目か */
   const [count, setCount] = useState(1);
-  const shownAtRef = useRef(0);
+  /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
+  const timerRef = useRef<AnswerTimer | null>(null);
   /** 今回の練習の集計と、終了後のまとめの表示 */
   const [tally, setTally] = useState<Tally>(EMPTY_TALLY);
   const [finished, setFinished] = useState(false);
@@ -73,10 +72,21 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   // 解答の前に選ぶと、いま解く問題の正誤が出題(難易度の目標・間違えた問題の出し直し)に反映されない
   const prefetchRef = useRef<Promise<GrammarQuestion | null> | null>(null);
 
+  /** 問題を表示した時点から解答時間を数え直す(前の問題の計測は止める) */
+  const startTimer = () => {
+    timerRef.current?.stop();
+    timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
+  };
+
+  // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
+  useEffect(() => () => {
+    timerRef.current?.stop();
+  }, []);
+
   const showQuestion = (data: GrammarQuestion) => {
     setQuestion(data);
     setChoices(toDisplayChoices(data));
-    shownAtRef.current = Date.now();
+    startTimer();
     prefetchRef.current = null;
   };
 
@@ -111,7 +121,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
           setCount(1);
           setQuestion(data);
           setChoices(toDisplayChoices(data));
-          shownAtRef.current = Date.now();
+          startTimer();
           prefetchRef.current = null;
         }
       } catch (e) {
@@ -133,7 +143,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
     setSelected(choice.label);
     setSubmitting(true);
     try {
-      const seconds = secondsSince(shownAtRef.current);
+      const seconds = timerRef.current?.stop() ?? 0;
       const data = await submitAnswer(question.id, choice.original, seconds);
       setResult(data);
       prefetchRef.current = fetchQuestion(question.id).catch(() => null);

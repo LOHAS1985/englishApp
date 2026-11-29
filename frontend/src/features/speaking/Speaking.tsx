@@ -3,6 +3,7 @@ import { completeSpeakingSet, fetchSpeakingSet, type SpeakingSet } from "../../a
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
+import { AnswerTimer, SPEAKING_SECONDS_LIMIT } from "../../shared/answerTimer";
 import PartPractice from "./PartPractice";
 
 /** 質問文を読み上げる(本番では面接委員が読み上げるため) */
@@ -29,13 +30,22 @@ export default function Speaking() {
   // 「次の問題」で表示中のセットが選ばれないよう、表示中の ID を覚えておく
   const currentIdRef = useRef<string | null>(null);
   // 学習ログ用。最初に模範解答を見た時点で、そのセットに取り組んだものとして記録する
-  const shownAtRef = useRef(0);
+  /** 表示中のセットの解答時間(録音の時間を含む。項目の数 × 1項目の上限)。セットを変えるたびに作り直す */
+  const timerRef = useRef<AnswerTimer | null>(null);
   const loggedRef = useRef(false);
   useEffect(() => {
     currentIdRef.current = set?.id ?? null;
-    shownAtRef.current = Date.now();
+    // 前のセットの計測は止め、いま表示したセットの分だけ数える(模範解答の場面も1項目として数える)
+    timerRef.current?.stop();
+    timerRef.current = set
+      ? new AnswerTimer({ limitSeconds: (1 + set.questions.length) * SPEAKING_SECONDS_LIMIT })
+      : null;
     loggedRef.current = false;
   }, [set]);
+  // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
+  useEffect(() => () => {
+    timerRef.current?.stop();
+  }, []);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -101,7 +111,7 @@ export default function Speaking() {
   const toggle = (key: string) => {
     if (set && !loggedRef.current) {
       loggedRef.current = true;
-      completeSpeakingSet(set.id, Math.round((Date.now() - shownAtRef.current) / 1000)).catch(() => {});
+      completeSpeakingSet(set.id, timerRef.current?.stop() ?? 0).catch(() => {});
     }
     setShown((prev) => ({ ...prev, [key]: !prev[key] }));
   };

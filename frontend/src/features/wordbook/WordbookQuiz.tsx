@@ -13,6 +13,7 @@ import AnswerResultPanel from "./AnswerResultPanel";
 import { type Kind, type Question, fetchQuestion } from "./wordbookQuestion";
 import PronounceButton from "./PronounceButton";
 import { pronounce } from "./pronounce";
+import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
 
@@ -21,9 +22,6 @@ const SEEN_SCOPE = "wordbook";
 
 /** ホームに戻るまでに出した語(サーバーに exclude として渡し、出し直さない) */
 const shownIds = () => [...seenIn(SEEN_SCOPE)].map(Number);
-
-/** 出題から解答までの秒数(学習時間の記録用) */
-const secondsSince = (start: number) => Math.round((Date.now() - start) / 1000);
 
 /** 単語帳の4択・穴埋め。?type=choice(既定)か ?type=fill。問題と結果だけを出す */
 export default function WordbookQuiz() {
@@ -44,7 +42,8 @@ export default function WordbookQuiz() {
   /** 答えずに「答えを見る」を押した(結果を「不正解」ではなく「答え」と出す) */
   const [revealed, setRevealed] = useState(false);
   const [color, setColor] = useState<WordbookColor>("NONE");
-  const shownAtRef = useRef(0);
+  /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
+  const timerRef = useRef<AnswerTimer | null>(null);
 
   /**
    * 次の問題の先読み。問題を出した時点で取りに行き、「次の問題」を押したら待たずに出す
@@ -53,9 +52,16 @@ export default function WordbookQuiz() {
   const prefetchRef = useRef<{ kind: Kind; promise: Promise<Question | null> } | null>(null);
 
   /** 問題を出し、その次の問題を先読みする */
+  // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
+  useEffect(() => () => {
+    timerRef.current?.stop();
+  }, []);
+
   const show = (next: Question) => {
     markSeen(SEEN_SCOPE, next.data.wordId);
-    shownAtRef.current = Date.now();
+    // 問題を表示した時点から解答時間を数え直す(前の問題の計測は止める)
+    timerRef.current?.stop();
+    timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
     setQuestion(next);
     setCount((c) => c + 1);
     // 表示中の語も出した語に入っているので、先読みで同じ語は選ばれない
@@ -121,7 +127,7 @@ export default function WordbookQuiz() {
     setSubmitting(true);
     setActionError("");
     try {
-      const seconds = secondsSince(shownAtRef.current);
+      const seconds = timerRef.current?.stop() ?? 0;
       const data =
         question.kind === "fill"
           ? await submitWordbookFill(question.data.wordId, answer, seconds)

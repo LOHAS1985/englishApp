@@ -16,6 +16,7 @@ import SessionSummary from "./SessionSummary";
 import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
 import { ALL_SEEN_MESSAGE } from "../sessionSeen";
+import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
 
 /** 時間制限モードのオン・オフ(端末に残す。次に開いたときも同じにする) */
 const TIMED_MODE_KEY = "practiceTimedMode";
@@ -86,8 +87,12 @@ export default function PracticeSetPage({
   const [error, setError] = useState("");
   /** この画面で何問目(何セット目)か */
   const [count, setCount] = useState(1);
-  /** セットを表示した時刻(学習時間の記録用) */
-  const shownAtRef = useRef(0);
+  /** 表示中のセットの解答時間(問題の数 × 1問の上限)。表示のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
+  const timerRef = useRef<AnswerTimer | null>(null);
+  // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
+  useEffect(() => () => {
+    timerRef.current?.stop();
+  }, []);
   /** 今回の練習の集計(解いたセット数も数える)と、終了後のまとめの表示 */
   const [tally, setTally] = useState<Tally>(EMPTY_TALLY);
   const [setsDone, setSetsDone] = useState(0);
@@ -105,8 +110,10 @@ export default function PracticeSetPage({
   /** @param failure 出題に失敗した理由(ホームに戻るまでに出し切ったときは、その文言を出す) */
   const showSet = (data: QuestionSetView | null, failure?: unknown) => {
     shownSetIdRef.current = data?.id ?? null;
-    shownAtRef.current = Date.now();
-    setShownAt(shownAtRef.current);
+    // 前のセットの計測は止め、表示したセットの分だけ数える(1問ごとの上限を問題の数に掛ける)
+    timerRef.current?.stop();
+    timerRef.current = data ? new AnswerTimer({ limitSeconds: data.questions.length * CHOICE_SECONDS_LIMIT }) : null;
+    setShownAt(Date.now());
     setSet(data);
     setAnswers(data ? data.questions.map(() => "") : []);
     // 選択肢が音声だけの形式(TOEIC Part 2)は文字が空で届き、音声の (A)〜(C) の順と合わせるため並べ替えない
@@ -174,7 +181,7 @@ export default function PracticeSetPage({
     if (!set) return;
     setSubmitting(true);
     try {
-      const seconds = Math.round((Date.now() - shownAtRef.current) / 1000);
+      const seconds = timerRef.current?.stop() ?? 0;
       if (timedSecondsPerQuestion !== undefined) {
         setTimedSummary({ seconds, limit: timeLimitSeconds(set.questions.length, timedSecondsPerQuestion) });
       }

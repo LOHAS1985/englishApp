@@ -11,6 +11,7 @@ import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import { messageOf } from "../../shared/errorMessage";
+import { AnswerTimer, WRITING_SECONDS_LIMIT } from "../../shared/answerTimer";
 
 const CRITERIA: { key: keyof Omit<ScoreResult, "total">; label: string }[] = [
   { key: "content", label: "内容" },
@@ -32,7 +33,17 @@ export default function Writing() {
   /** この画面で何問目か(お題を出すたびに増える) */
   const [count, setCount] = useState(0);
   /** お題を表示した時刻(学習時間の記録用) */
-  const shownAtRef = useRef(0);
+  /** 表示中のお題の解答時間。お題を出すたびに作り直し、採点のときに秒数を受け取る(学習時間の記録用) */
+  const timerRef = useRef<AnswerTimer | null>(null);
+  /** お題を表示した時点から数え直す(前のお題の計測は止める) */
+  const startTimer = () => {
+    timerRef.current?.stop();
+    timerRef.current = new AnswerTimer({ limitSeconds: WRITING_SECONDS_LIMIT });
+  };
+  // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
+  useEffect(() => () => {
+    timerRef.current?.stop();
+  }, []);
   /** 下書きを復元して始めたか(その旨を一言出す) */
   const [restored, setRestored] = useState(false);
   /** 形式ごとに下書きを1つ持つ(意見論述の途中で要約を開いても、意見論述の下書きは残る) */
@@ -51,7 +62,7 @@ export default function Writing() {
         if (cancelled) return;
         setQuestion(data);
         setCount(1);
-        shownAtRef.current = Date.now();
+        startTimer();
         // 問題集から外れていて別のお題が返ったときは、下書きを使わない
         if (data.id === draft.id) {
           setAnswer(draft.value);
@@ -124,7 +135,7 @@ export default function Writing() {
       setCount((c) => c + 1);
       setAnswer("");
       setRestored(false);
-      shownAtRef.current = Date.now();
+      startTimer();
     } catch {
       alert("取得に失敗しました");
     } finally {
@@ -139,7 +150,7 @@ export default function Writing() {
       const data = await scoreWritingAnswer(
         question.id,
         answer,
-        Math.round((Date.now() - shownAtRef.current) / 1000),
+        timerRef.current?.stop() ?? 0,
       );
       setResult(data);
       clearDraft(draftFeature);
