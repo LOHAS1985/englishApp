@@ -47,7 +47,8 @@ class QuestionExportTests {
 
   /** セット問題(読解・リスニング)。script は Part 2 も組み立て済みのもの */
   record SetExport(String id, String type, String title, String passage, String situation, String graphic,
-      String script, String translation, List<SetQuestionExport> questions, int difficulty, String theme) {
+      String script, String translation, List<SetQuestionExport> questions, int difficulty, String theme,
+      QuestionSetBank.SetImage image) {
   }
 
   @Test
@@ -98,7 +99,7 @@ class QuestionExportTests {
         .toList();
     return new SetExport(s.id(), s.type(), s.title(), s.passage(), s.situation(), s.graphic(),
         bundleTranscript ? s.script() : null, bundleTranscript ? s.translation() : null, questions,
-        bank.difficulty(s.id()), s.theme());
+        bank.difficulty(s.id()), s.theme(), s.image());
   }
 
   /** 1問1行・ID 順にして、問題を足したときの差分を読みやすくする */
