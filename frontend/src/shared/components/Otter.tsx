@@ -5,13 +5,15 @@ import { useId } from "react";
  * mood: normal は普通の顔、happy は目を細めて笑う(終わったとき・ほめるとき)。
  * アイコン(public/icons)は写真を使うので、ここの絵とは別物。
  */
+export type OtterMood = "normal" | "happy" | "sleepy";
+
 export default function Otter({
   size = 96,
   mood = "normal",
   className = "",
 }: {
   size?: number;
-  mood?: "normal" | "happy";
+  mood?: OtterMood;
   className?: string;
 }) {
   // 同じ画面に複数置いても、グラデーションの ID が重ならないように
@@ -75,6 +77,8 @@ export default function Otter({
       {/* 目 */}
       {mood === "happy" ? (
         <path d="M239 84 Q246 76 253 84" stroke="#1f1a17" strokeWidth="3" fill="none" strokeLinecap="round" />
+      ) : mood === "sleepy" ? (
+        <path d="M239 84 Q246 89 253 84" stroke="#1f1a17" strokeWidth="3" fill="none" strokeLinecap="round" />
       ) : (
         <>
           <ellipse cx="246" cy="82" rx="4.5" ry="5.2" fill="#111" />

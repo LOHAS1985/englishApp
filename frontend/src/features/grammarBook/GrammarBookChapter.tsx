@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
+import Otter from "../../shared/components/Otter";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { CHAPTERS, chapterById } from "../../content/grammarBook/chapters";
 import type { Chapter } from "../../content/grammarBook/types";
@@ -204,6 +205,7 @@ function ChapterReader({
                 >
                   {read ? "✓ 読み終えた" : "この章を読み終えた"}
                 </button>
+                {read && <Otter size={56} mood="happy" className="shrink-0" />}
               </div>
 
               {chapter.related && chapter.related.length > 0 && (

@@ -86,7 +86,7 @@ export default function TodayMenuSection() {
   if (!loaded && status === "failed") {
     return (
       <div className="mb-6 flex items-center gap-3 rounded-lg bg-white border border-slate-200 p-4 text-sm text-slate-600">
-        <Otter size={40} className="shrink-0" />
+        <Otter size={48} mood="sleepy" className="shrink-0" />
         <span>今日のメニューを作れませんでした(サーバーが起動中の可能性があります)。
         <button
           onClick={() => {
@@ -104,7 +104,7 @@ export default function TodayMenuSection() {
   if (!loaded) {
     return (
       <div className="mb-6 flex items-center gap-3">
-        <Otter size={40} className="shrink-0" />
+        <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
         <p className="text-sm text-slate-400">今日のメニューを作っています…</p>
       </div>
     );

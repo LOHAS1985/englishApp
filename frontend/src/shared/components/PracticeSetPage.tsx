@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import Otter from "./Otter";
+import { otterMoodFor } from "../otterMood";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   fetchPracticeSet,
@@ -241,8 +243,18 @@ export default function PracticeSetPage({
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          {loading && <p className="text-sm text-slate-400">出題中…</p>}
-          {error && <p className="text-sm text-[#c0392b]">{error}</p>}
+          {loading && (
+            <div className="flex items-center gap-3">
+              <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
+              <p className="text-sm text-slate-400">出題中…</p>
+            </div>
+          )}
+          {error && (
+            <div className="flex items-center gap-3">
+              <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
+              <p className="text-sm text-slate-700">{error}</p>
+            </div>
+          )}
 
           {finished && (
             <SessionSummary

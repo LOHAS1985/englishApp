@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from "react";
+import Otter from "./Otter";
+import { otterMoodFor } from "../otterMood";
 import { Link, useNavigate } from "react-router-dom";
 import { registerReadingWord, type GrammarQuestion, type GrammarAnswerResult } from "../../api/client";
 import { bookPath, chapterOf } from "../../content/grammarBook/chapterOf";
@@ -231,7 +233,10 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
           {loading && <p className="text-sm text-slate-400">出題中…</p>}
           {!loading && error && (
             <div>
-              <p className="text-sm text-slate-600 mb-4">{error}</p>
+              <div className="mb-4 flex items-center gap-3">
+                <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
+                <p className="text-sm text-slate-700">{error}</p>
+              </div>
               <button
                 onClick={handleFinish}
                 className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"

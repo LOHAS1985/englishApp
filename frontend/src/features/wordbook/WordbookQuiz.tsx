@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import Otter from "../../shared/components/Otter";
+import { otterMoodFor } from "../../shared/otterMood";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   setWordbookColor,
@@ -233,11 +235,19 @@ export default function WordbookQuiz() {
             )}
           </div>
 
-          {loading && <p className="text-sm text-slate-400">出題中…</p>}
+          {loading && (
+            <div className="flex items-center gap-3">
+              <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
+              <p className="text-sm text-slate-400">出題中…</p>
+            </div>
+          )}
 
           {!loading && error && (
             <div>
-              <p className="text-sm text-[#c0392b] mb-4">{error}</p>
+              <div className="mb-4 flex items-center gap-3">
+                <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
+                <p className="text-sm text-slate-700">{error}</p>
+              </div>
               <button
                 onClick={() => navigate("/wordbook/list")}
                 className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"

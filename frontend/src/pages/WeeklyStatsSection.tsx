@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Otter from "../shared/components/Otter";
 import { fetchStatsSummary, type Skill } from "../api/client";
 import { SKILL_COLORS, SKILL_LABELS } from "../shared/exams";
 import {
@@ -44,9 +45,16 @@ export default function WeeklyStatsSection() {
 
   if (!report) {
     return (
-      <p className="mt-8 text-sm text-slate-500">
-        {status === "failed" ? "今週の学習を取得できませんでした。" : "今週の学習を読み込んでいます…"}
-      </p>
+      <div className="mt-8 flex items-center gap-3">
+        <Otter
+          size={40}
+          mood={status === "failed" ? "sleepy" : "normal"}
+          className={`shrink-0 ${status === "failed" ? "" : "motion-safe:animate-bounce"}`}
+        />
+        <p className="text-sm text-slate-500">
+          {status === "failed" ? "今週の学習を取得できませんでした。" : "今週の学習を読み込んでいます…"}
+        </p>
+      </div>
     );
   }
 
@@ -66,7 +74,10 @@ export default function WeeklyStatsSection() {
       </div>
 
       {report.totalSeconds === 0 ? (
-        <p className="text-sm text-slate-600">この7日間は、まだ学習の記録がありません。</p>
+        <div className="flex items-center gap-3">
+          <Otter size={56} className="shrink-0" />
+          <p className="text-sm text-slate-600">この7日間は、まだ学習の記録がありません。</p>
+        </div>
       ) : (
         <>
           <table aria-label="技能別" className="w-full text-sm mb-6">

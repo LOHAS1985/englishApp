@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Otter from "../../shared/components/Otter";
 import type { MockPartScore, MockResult, MockSectionScore } from "../../api/client";
 import { TYPE_LABELS } from "../../shared/exams";
 
@@ -12,6 +13,9 @@ export default function MockResultView({ result, onRetry }: { result: MockResult
   return (
     <div>
       <h1 className="font-serif text-2xl text-slate-900 mb-6">模試の結果</h1>
+      <div className="mb-6 flex justify-center">
+        <Otter size={96} mood="happy" />
+      </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
         <ScoreCard label="リスニング" score={result.listening} />
