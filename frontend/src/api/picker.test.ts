@@ -60,7 +60,7 @@ describe("pick", () => {
     }
   });
 
-  it("間違えた問題は約3割の確率で出し直す", () => {
+  it("間違えた問題は約15%の確率で出し直す", () => {
     const candidates = ids(10);
     // 最後の解答が不正解の q5 は、直近3問(q2〜q4)に入っていないので見直し対象になる
     const attempts = [
@@ -69,8 +69,8 @@ describe("pick", () => {
       { itemId: "q4", correct: true },
       { itemId: "q5", correct: false },
     ];
-    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.29)).toBe("q5");
-    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.3)).not.toBe("q5");
+    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.14)).toBe("q5");
+    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.15)).not.toBe("q5");
   });
 
   it("後で正解した問題は見直し対象にしない", () => {

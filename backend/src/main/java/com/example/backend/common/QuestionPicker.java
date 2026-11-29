@@ -21,7 +21,7 @@ import java.util.Set;
 public final class QuestionPicker {
 
   /** 復習(最後に間違えた問題)を出す確率 */
-  static final double REVIEW_RATE = 0.3;
+  static final double REVIEW_RATE = 0.15;
   /** 直近に解いたこの数の問題は、復習でも出さない */
   static final int RECENT_LIMIT = 5;
 

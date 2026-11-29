@@ -52,8 +52,8 @@ class QuestionPickerTests {
         review++;
       }
     }
-    // 復習として約3割、残りは未出題の12問から選ばれる
-    assertThat(review).isBetween(250, 350);
+    // 復習として約15%、残りは未出題の12問から選ばれる
+    assertThat(review).isBetween(110, 190);
   }
 
   @Test

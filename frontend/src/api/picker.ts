@@ -3,7 +3,7 @@
  * もとはサーバーの QuestionPicker の移植で、サーバー側の通常の出題は削除した(サーバーは復習の出題だけ)。
  * ライティング・スピーキングのお題選びはサーバーの QuestionPicker のままなので、下の最初の3つの規則は揃える。
  * - 一巡するまで重複なし(解答回数が最も少ない問題から選ぶ)
- * - 最後に間違えた問題を約3割の確率で出し直す
+ * - 最後に間違えた問題を約15%の確率で出し直す
  * - 直近に解いた問題と、表示中の問題(exclude)は続けて出さない
  * - 難易度の目標があれば、未出題の候補のうち目標に最も近い難易度から選ぶ
  */
@@ -20,7 +20,7 @@ interface Attempt {
   correct: boolean | null;
 }
 
-const REVIEW_RATE = 0.3;
+const REVIEW_RATE = 0.15;
 const RECENT_LIMIT = 5;
 const RECENT_ANSWERS = 30;
 const MIN_ANSWERS = 8;

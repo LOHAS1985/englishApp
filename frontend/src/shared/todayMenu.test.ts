@@ -138,7 +138,7 @@ describe("buildTodayMenu(通常)", () => {
     expect(task?.path).toBe("/reading/practice?review=1");
   });
 
-  it("復習の課題は1日に2つまで。復習の数が多い形式から選び、残りは翌日に回す", () => {
+  it("復習の課題は1日に1つまで。復習の数が多い形式から選び、残りは翌日に回す", () => {
     const menu = normalMenu({
       review: {
         vocab: { feature: "vocab", due: 2, pending: 0 },
@@ -148,7 +148,7 @@ describe("buildTodayMenu(通常)", () => {
       },
     });
     const reviews = menu.tasks.filter((t) => t.review).map((t) => t.id);
-    expect(reviews).toEqual(["review:grammar", "review:reading"]);
+    expect(reviews).toEqual(["review:grammar"]);
   });
 
   it("復習日になった問題があると、復習が最初に並ぶ", () => {
