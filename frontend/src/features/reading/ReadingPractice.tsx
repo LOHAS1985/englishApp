@@ -1,4 +1,5 @@
 import PracticeSetPage from "../../shared/components/PracticeSetPage";
+import { READING_SECONDS_PER_QUESTION } from "../../shared/timedPractice";
 import WordCapture from "../wordbook/WordCapture";
 
 const TYPES = ["toeic-part6", "toeic-part7", "eiken-cloze", "eiken-long"];
@@ -9,6 +10,7 @@ export default function ReadingPractice() {
       feature="reading"
       types={TYPES}
       showTitle
+      timedSecondsPerQuestion={READING_SECONDS_PER_QUESTION}
       renderMaterial={(set, result) => (
         <>
           <WordCapture>

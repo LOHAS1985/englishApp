@@ -5,7 +5,9 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.core.io.ByteArrayResource;
 import org.springframework.stereotype.Component;
+import org.springframework.util.MimeTypeUtils;
 
 import java.time.Duration;
 import java.util.Locale;
@@ -15,6 +17,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
+import java.util.function.Supplier;
 import java.util.regex.Pattern;
 
 /**
@@ -41,9 +44,18 @@ public class GeminiApiClient {
       "\\b(429|500|502|503|504)\\b|RESOURCE_EXHAUSTED|UNAVAILABLE|DEADLINE_EXCEEDED|OVERLOADED|RATE.?LIMIT|TIMED? ?OUT",
       Pattern.CASE_INSENSITIVE);
 
+  /** 音声データ(発音の採点で使う)。mimeType は Gemini が読める形式(例: audio/wav) */
+  public record Audio(byte[] bytes, String mimeType) {
+  }
+
   /** AI への送信。テストでは差し替える */
   interface Transport {
     <T> T entity(String prompt, Class<T> responseType);
+
+    /** 音声を添えて送る。音声を使わない実装では対応していない(呼び出し側が使わない) */
+    default <T> T entity(String prompt, Audio audio, Class<T> responseType) {
+      throw new UnsupportedOperationException("この AI の呼び出しは音声に対応していません");
+    }
   }
 
   /** 再試行の待ち。テストでは差し替える */
@@ -64,6 +76,15 @@ public class GeminiApiClient {
       public <T> T entity(String prompt, Class<T> responseType) {
         return chatClient.prompt().user(prompt).call().entity(responseType);
       }
+
+      @Override
+      public <T> T entity(String prompt, Audio audio, Class<T> responseType) {
+        return chatClient.prompt()
+            .user(u -> u.text(prompt).media(MimeTypeUtils.parseMimeType(audio.mimeType()),
+                new ByteArrayResource(audio.bytes())))
+            .call()
+            .entity(responseType);
+      }
     };
     this.sleeper = Thread::sleep;
     this.callTimeout = CALL_TIMEOUT;
@@ -82,11 +103,20 @@ public class GeminiApiClient {
 
   /** プロンプトを送り、JSON の結果を指定した型にマッピングして受け取る */
   public <T> T generate(String prompt, Class<T> responseType) {
+    return run(() -> transport.entity(prompt, responseType));
+  }
+
+  /** 音声を添えて送る(発音・抑揚の採点)。再試行や待ちの上限は generate と同じ */
+  public <T> T generate(String prompt, Audio audio, Class<T> responseType) {
+    return run(() -> transport.entity(prompt, audio, responseType));
+  }
+
+  private <T> T run(Supplier<T> call) {
     long start = System.nanoTime();
     RuntimeException last = null;
     for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       try {
-        T result = callWithTimeout(prompt, responseType);
+        T result = callWithTimeout(call);
         if (result == null) {
           throw new ExternalApiException("AI の応答が空でした。再度お試しください。", null);
         }
@@ -118,8 +148,8 @@ public class GeminiApiClient {
   }
 
   /** 待ちの上限を超えたら、呼び出しを打ち切る(応答が返らないまま画面を待たせない) */
-  private <T> T callWithTimeout(String prompt, Class<T> responseType) {
-    Future<T> future = executor.submit(() -> transport.entity(prompt, responseType));
+  private <T> T callWithTimeout(Supplier<T> call) {
+    Future<T> future = executor.submit(call::get);
     try {
       return future.get(callTimeout.toMillis(), TimeUnit.MILLISECONDS);
     } catch (TimeoutException e) {

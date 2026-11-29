@@ -13,7 +13,28 @@ import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
+import SetTimer from "./SetTimer";
+import { formatClock, timeLimitSeconds } from "../timedPractice";
 import { ALL_SEEN_MESSAGE } from "../sessionSeen";
+
+/** 時間制限モードのオン・オフ(端末に残す。次に開いたときも同じにする) */
+const TIMED_MODE_KEY = "practiceTimedMode";
+
+function readTimedMode(): boolean {
+  try {
+    return localStorage.getItem(TIMED_MODE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function saveTimedMode(on: boolean) {
+  try {
+    localStorage.setItem(TIMED_MODE_KEY, on ? "1" : "0");
+  } catch {
+    // 保存できなくても練習は続けられる(次に開いたときは既定のオフ)
+  }
+}
 
 interface PracticeSetPageProps {
   feature: "reading" | "listening";
@@ -21,6 +42,8 @@ interface PracticeSetPageProps {
   types: string[];
   /** セットの題名を出すか(リスニングは題名で内容が分かってしまうので出さない) */
   showTitle: boolean;
+  /** 時間制限モードを出すとき、1問あたりの目安の秒数(読解だけ。リスニングは音声の長さで決まるので出さない) */
+  timedSecondsPerQuestion?: number;
   /** 設問の上に表示する教材(読解の本文、リスニングの再生ボタンなど) */
   renderMaterial: (set: QuestionSetView, result: SetAnswerResult | null) => ReactNode;
   /** 解答後に、設問ごとに表示する教材(TOEIC Part 2 の各問題の台本など) */
@@ -39,6 +62,7 @@ export default function PracticeSetPage({
   feature,
   types,
   showTitle,
+  timedSecondsPerQuestion,
   renderMaterial,
   renderQuestionNote,
   renderAfterAnswer,
@@ -68,6 +92,12 @@ export default function PracticeSetPage({
   const [tally, setTally] = useState<Tally>(EMPTY_TALLY);
   const [setsDone, setSetsDone] = useState(0);
   const [finished, setFinished] = useState(false);
+  /** 時間制限モード(オンのとき、設問数に応じた制限時間を表示する。過ぎても解答はできる) */
+  const [timed, setTimed] = useState(() => timedSecondsPerQuestion !== undefined && readTimedMode());
+  /** セットを表示した時刻(制限時間の表示の開始)。shownAtRef と同じ値を state にも持つ */
+  const [shownAt, setShownAt] = useState(0);
+  /** 解答までにかかった秒数と、制限時間(解答後に、制限内だったかを出す) */
+  const [timedSummary, setTimedSummary] = useState<{ seconds: number; limit: number } | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
   /** いま表示しているセットの ID。遅れて届いた台本を、別のセットの結果に付けないために使う */
   const shownSetIdRef = useRef<string | null>(null);
@@ -76,6 +106,7 @@ export default function PracticeSetPage({
   const showSet = (data: QuestionSetView | null, failure?: unknown) => {
     shownSetIdRef.current = data?.id ?? null;
     shownAtRef.current = Date.now();
+    setShownAt(shownAtRef.current);
     setSet(data);
     setAnswers(data ? data.questions.map(() => "") : []);
     // 選択肢が音声だけの形式(TOEIC Part 2)は文字が空で届き、音声の (A)〜(C) の順と合わせるため並べ替えない
@@ -89,6 +120,7 @@ export default function PracticeSetPage({
         : [],
     );
     setResult(null);
+    setTimedSummary(null);
     setError(
       data
         ? ""
@@ -143,6 +175,9 @@ export default function PracticeSetPage({
     setSubmitting(true);
     try {
       const seconds = Math.round((Date.now() - shownAtRef.current) / 1000);
+      if (timedSecondsPerQuestion !== undefined) {
+        setTimedSummary({ seconds, limit: timeLimitSeconds(set.questions.length, timedSecondsPerQuestion) });
+      }
       const submittedId = set.id;
       const data = await submitPracticeAnswers(feature, submittedId, answers, seconds, (reveal) => {
         // 採点結果は先に出していて、台本と和訳は遅れて届く
@@ -226,6 +261,37 @@ export default function PracticeSetPage({
                 <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
                   {set.graphic}
                 </pre>
+              )}
+
+              {timedSecondsPerQuestion !== undefined && (
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  {timed && result && timedSummary ? (
+                    <p className="font-mono text-sm text-slate-500">
+                      解答まで {formatClock(timedSummary.seconds)}(制限 {formatClock(timedSummary.limit)}
+                      {timedSummary.seconds <= timedSummary.limit ? "内" : "を超過"})
+                    </p>
+                  ) : timed && !result ? (
+                    <SetTimer
+                      key={set.id}
+                      limitSeconds={timeLimitSeconds(set.questions.length, timedSecondsPerQuestion)}
+                      startedAt={shownAt}
+                    />
+                  ) : (
+                    <span />
+                  )}
+                  <button
+                    type="button"
+                    aria-pressed={timed}
+                    onClick={() => {
+                      const next = !timed;
+                      setTimed(next);
+                      saveTimedMode(next);
+                    }}
+                    className="text-xs font-semibold text-slate-500 border border-slate-300 rounded px-2 py-1 hover:bg-slate-50"
+                  >
+                    時間制限モード: {timed ? "オン" : "オフ"}
+                  </button>
+                </div>
               )}
 
               {renderMaterial(set, result)}

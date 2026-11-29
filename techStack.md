@@ -28,7 +28,7 @@ english-app/
 
 - ホーム画面:各機能への遷移メニューと、今日の30分メニュー(`pages/TodayMenuSection.tsx`。`GET /api/stats/summary` の学習ログから画面側の純粋関数 `shared/todayMenu.ts` が組み立てる。新しい API は無い。スピーキングなしのメニューも同時に出す)
 - ライティング問題画面:出題 → 回答入力(語数カウント付き)→ AI採点(4観点・16点満点)
-- スピーキング問題画面:出題 → 録音(`features/speaking/Recorder.tsx`)と同時に、ブラウザの音声認識(Web Speech API。無料。Chrome / Edge / Safari)で文字起こし → 文字起こしを直して AI 採点(`PartPractice.tsx`。4観点・16点満点)。音声はブラウザの外に送らず、採点に送るのは文字起こしだけ。音声認識に対応していないブラウザでは文字起こしを手入力する
+- スピーキング問題画面:出題 → 録音(`features/speaking/Recorder.tsx`)と同時に、ブラウザの音声認識(Web Speech API。無料。Chrome / Edge / Safari)で文字起こし → 文字起こしを直して AI 採点(`PartPractice.tsx`。4観点・16点満点)。録音は採点のときだけ 16kHz・モノラルの WAV にして Gemini に送る(発音・抑揚・間の目安を聞かせるため。保存はしない)。採点に送るのは文字起こしと録音。音声認識に対応していないブラウザでは文字起こしを手入力する(録音はできる)
 - 単語帳の読み方の再生:ブラウザの読み上げ(Web Speech API の `speechSynthesis`。無料。米国英語の声を優先)で1語ずつ読む(`features/wordbook/pronounce.ts`)。サーバーの音声は使わない(新しい API は無い)
 - 文法の教科書(`/grammar-book`):章の本文(`content/grammarBook/chapters/<章>.json`)を画面に同梱し、章ごとに読み込む(`features/grammarBook/loadChapter.ts`)。読了・しおり・確認問題の最高点は端末ごとにブラウザへ保存する(`features/grammarBook/bookProgress.ts`)。内容の書き方は `docs/grammar-book.md`。新しい API は無い
 
@@ -49,7 +49,7 @@ english-app/
 | -------- | ----------------------- | ------------------------------------------------------------- |
 | GET      | `/api/writing/question` | Geminiに英検準1級形式の問題を生成させる                       |
 | POST     | `/api/writing/score`    | 回答をGeminiに送り、内容・構成・語彙・文法の4観点で採点させる |
-| POST     | `/api/speaking/score`   | 面接の1パート(ナレーションまたは Q&A の1問)の文字起こしを Gemini に送り、内容・構成・語彙・文法の4観点で採点させる(`speaking_records` に保存) |
+| POST     | `/api/speaking/score`   | 面接の1パート(ナレーションまたは Q&A の1問)の文字起こしを Gemini に送り、内容・構成・語彙・文法の4観点で採点させる(`speaking_records` に保存)。録音(WAV)を添えると発音・抑揚・間の目安も返す(参考値。合計には入らない) |
 | GET      | `/api/speaking/history` | スピーキングの AI 採点の履歴(新しい順に最大30件。MyPage) |
 | GET      | `/api/stats/summary`    | 学習ログ(`study_logs`)を技能別・形式別・日別に集計する(MyPage) |
 | GET      | `/api/stats/history`    | 全技能の最近の学習50件                                         |
@@ -60,6 +60,7 @@ english-app/
 | POST     | `/api/mock/start`       | TOEIC 模試の問題一式を組む(リスニング 94 問・45分、リーディング 100 問・75分) |
 | POST     | `/api/mock/submit`      | 模試の解答を区切りごとに採点し、推定点(参考値)を返して保存する |
 | GET      | `/api/mock/history`     | 過去の模試の結果(新しい順。MyPage の推定点の推移に使う)         |
+| GET      | `/api/backup`          | 学習記録のバックアップ(JSON。端末の鍵ではなく `BACKUP_KEY` と一致するときだけ返す。週次の GitHub Actions が暗号化してメール送信する) |
 | GET      | `/api/vocab/question`(文法も同様) | 復習日になった問題を出題する(1→3→7→14日の間隔反復)。通常の出題は画面が同梱の問題集から行うので、この API は復習だけ |
 | GET      | `/api/wordbook/summary` | 単語帳の語数・色ごとの数・訳の調査が残っている数                 |
 | GET / POST | `/api/wordbook/words` | 単語の一覧(`?color=`・`?q=`)・登録(読解からは `exampleEn` と `exampleAnswer` を付ける。同じ語・変化形があれば追加しない)。各語に品詞ごとの主な意味 `senses` を付ける(同梱語にある語だけ)と、同梱語の水準 `level`(1=600点〜4=930点) |

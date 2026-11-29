@@ -153,3 +153,54 @@ describe("セット問題: ホームに戻るまでに出し切ったとき", ()
     expect(screen.queryByText(/問題の取得に失敗しました/)).toBeNull();
   });
 });
+
+describe("セット問題: 時間制限モード", () => {
+  const renderReading = () =>
+    render(
+      <MemoryRouter initialEntries={["/reading?type=eiken-long"]}>
+        <PracticeSetPage
+          feature="reading"
+          types={["eiken-long"]}
+          showTitle={false}
+          timedSecondsPerQuestion={45}
+          renderMaterial={() => null}
+        />
+      </MemoryRouter>,
+    );
+
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it("初めはオフで、オンにすると設問数に応じた制限時間を出し、次に開いたときも残る", async () => {
+    vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set("r0001")).mockReturnValue(new Promise(() => {}));
+    const first = renderReading();
+
+    await screen.findByText("Q1. Question of r0001");
+    expect(screen.queryByRole("timer")).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: /時間制限モード: オフ/ }));
+    // 設問 1 問 × 45 秒
+    expect(screen.getByRole("timer").textContent).toContain("残り 0:45");
+    expect(localStorage.getItem("practiceTimedMode")).toBe("1");
+
+    first.unmount();
+    vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set("r0002")).mockReturnValue(new Promise(() => {}));
+    renderReading();
+    await screen.findByText("Q1. Question of r0002");
+    expect(screen.getByRole("timer")).toBeTruthy();
+  });
+
+  it("解答後は、かかった時間と制限時間を出す(制限を過ぎても解答はできる)", async () => {
+    vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set("r0001")).mockReturnValue(new Promise(() => {}));
+    localStorage.setItem("practiceTimedMode", "1");
+    renderReading();
+
+    await screen.findByText("Q1. Question of r0001");
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    expect(await screen.findByText(/解答まで .*制限 0:45内/)).toBeTruthy();
+    expect(screen.queryByRole("timer")).toBeNull();
+  });
+});

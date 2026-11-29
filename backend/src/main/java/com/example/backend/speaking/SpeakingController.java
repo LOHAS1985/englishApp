@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-/** 録音はブラウザの中だけで扱い、サーバーには送らない(Render のディスクは再デプロイで消える)。AI 採点には文字起こしだけを送る */
+/** 録音は採点の間だけ使い、保存しない(Render のディスクは再デプロイで消える)。AI 採点には文字起こしと、発音を聞かせるための録音を送る */
 @RestController
 @RequestMapping("/api/speaking")
 public class SpeakingController {

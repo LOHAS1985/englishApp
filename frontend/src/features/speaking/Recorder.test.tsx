@@ -70,4 +70,18 @@ describe("録音機", () => {
     // 録り直しを始めた時点で、前の録音の URL を解放する
     expect(URL.revokeObjectURL).toHaveBeenCalledWith("blob:fake-1");
   });
+
+  it("録音が出来たら、その Blob を採点用に渡す。録り始めるときは前の録音を消す", async () => {
+    const onRecorded = vi.fn();
+    render(<Recorder maxSeconds={60} onRecorded={onRecorded} />);
+
+    await userEvent.click(screen.getByRole("button", { name: /録音開始/ }));
+    await act(async () => resolveMic?.());
+    expect(onRecorded).toHaveBeenLastCalledWith(null);
+
+    await userEvent.click(await screen.findByRole("button", { name: /録音停止/ }));
+    const audio = onRecorded.mock.lastCall?.[0] as Blob;
+    expect(audio).toBeInstanceOf(Blob);
+    expect(audio.type).toBe("audio/webm");
+  });
 });

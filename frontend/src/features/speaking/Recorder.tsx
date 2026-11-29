@@ -7,10 +7,12 @@ interface Props {
   onTranscript?: (text: string) => void;
   /** 録音を止めたとき(自動停止を含む)。録音した秒数を渡す */
   onStop?: (seconds: number) => void;
+  /** 録音データが出来たとき(採点で発音を聞かせるため)。録り始めるときは null を渡して、前の録音を消す */
+  onRecorded?: (audio: Blob | null) => void;
 }
 
-/** 録音して聞き直すための小さな録音機。録音データはブラウザ内だけで扱う。同時に音声認識で文字起こしする */
-export default function Recorder({ maxSeconds, onTranscript, onStop }: Props) {
+/** 録音して聞き直すための小さな録音機。録音データは聞き直しと採点に使うだけで、保存はしない。同時に音声認識で文字起こしする */
+export default function Recorder({ maxSeconds, onTranscript, onStop, onRecorded }: Props) {
   const [url, setUrl] = useState<string | null>(null);
   const [recording, setRecording] = useState(false);
   const [seconds, setSeconds] = useState(0);
@@ -23,9 +25,11 @@ export default function Recorder({ maxSeconds, onTranscript, onStop }: Props) {
   const startingRef = useRef(false);
   const urlRef = useRef<string | null>(null);
   const onStopRef = useRef(onStop);
+  const onRecordedRef = useRef(onRecorded);
   useEffect(() => {
     onStopRef.current = onStop;
-  }, [onStop]);
+    onRecordedRef.current = onRecorded;
+  }, [onStop, onRecorded]);
 
   const stop = useCallback(() => {
     const wasRecording = mediaRef.current !== null;
@@ -102,12 +106,15 @@ export default function Recorder({ maxSeconds, onTranscript, onStop }: Props) {
       recorder.ondataavailable = (e) => chunks.push(e.data);
       recorder.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
-        replaceUrl(URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType })));
+        const audio = new Blob(chunks, { type: recorder.mimeType });
+        onRecordedRef.current?.(audio);
+        replaceUrl(URL.createObjectURL(audio));
       };
       recorder.start();
       mediaRef.current = recorder;
       startedAtRef.current = Date.now();
       replaceUrl(null);
+      onRecordedRef.current?.(null);
       setSeconds(0);
       setRecording(true);
       onTranscript?.("");

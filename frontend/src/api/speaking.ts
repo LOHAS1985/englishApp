@@ -43,10 +43,13 @@ export interface SpeakingScoreResult {
   /** 利用者の答えを直した英語の例 */
   betterAnswer: string;
   total: number;
+  /** 発音・抑揚・間の目安(0〜4)。合計には入らない参考値。録音を送らなかった採点や、古い履歴には無い */
+  pronunciation?: CriterionScore | null;
 }
 
 /**
- * 話した内容の文字起こしを AI で採点する(録音は送らない)。
+ * 話した内容の文字起こしを AI で採点する。録音(WAV の base64)を添えると、発音・抑揚・間の目安も出す。
+ * 録音はこの採点の間だけ使われ、サーバーには保存しない。
  * @param part 1 = ナレーション、2〜4 = Q&A の質問番号
  */
 export async function scoreSpeakingAnswer(
@@ -54,10 +57,11 @@ export async function scoreSpeakingAnswer(
   part: number,
   transcript: string,
   speakingSeconds?: number,
+  audioWavBase64?: string,
 ) {
   return postJson<SpeakingScoreResult>(
     "/api/speaking/score",
-    { setId, part, transcript, speakingSeconds },
+    { setId, part, transcript, speakingSeconds, audioWavBase64 },
     "採点に失敗しました",
   );
 }

@@ -11,7 +11,7 @@ import java.io.IOException;
 
 /**
  * 登録済みの端末(DeviceService)からのリクエストだけ /api/** を通す。
- * 対象外:端末の登録そのもの、/api/access-logs(独自の閲覧キー ACCESS_LOG_KEY で保護)、
+ * 対象外:端末の登録そのもの、/api/access-logs(独自の閲覧キー ACCESS_LOG_KEY で保護)、/api/backup(BACKUP_KEY で保護)、
  * /health と生成音声(/audio/**。死活監視と &lt;audio&gt; 要素はヘッダーを付けられない)。
  * Spring Security のフィルタ(CORS)より後に動くので、401 にも CORS ヘッダーが付き、画面側で端末の登録を促せる。
  */
@@ -35,6 +35,7 @@ public class DeviceFilter extends OncePerRequestFilter {
         || "OPTIONS".equals(request.getMethod())
         || !path.startsWith("/api/")
         || path.startsWith("/api/access-logs")
+        || path.startsWith("/api/backup")
         || path.equals("/api/devices/register");
   }
 

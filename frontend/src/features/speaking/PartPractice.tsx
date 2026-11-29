@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { scoreSpeakingAnswer, type SpeakingScoreResult } from "../../api/client";
 import Recorder from "./Recorder";
+import { recordingToWavBase64 } from "./audioWav";
 import { getRecognitionConstructor } from "./speechRecognition";
 import { messageOf } from "../../shared/errorMessage";
 
@@ -26,7 +27,7 @@ interface Props {
 
 /**
  * 1パートの練習。録音しながら音声認識で文字起こしし、利用者が直した文字起こしを AI で採点する。
- * 採点するのは文字起こしだけで、発音・抑揚・間は採点されない。
+ * 録音も採点に添える。発音・抑揚・間は AI が聞いて目安を出す(参考値。4観点の合計には入らない)。
  */
 export default function PartPractice({
   setId,
@@ -41,6 +42,10 @@ export default function PartPractice({
   const [scoring, setScoring] = useState(false);
   const [result, setResult] = useState<SpeakingScoreResult | null>(null);
   const [error, setError] = useState<string | null>(null);
+  /** 採点に録音を添えられたか(添えられなかったときは、発音の目安が無い理由を画面に出す) */
+  const [audioSent, setAudioSent] = useState(false);
+  /** 最後の録音(採点で使う)。保存はしない */
+  const audioRef = useRef<Blob | null>(null);
   const supported = getRecognitionConstructor() !== null;
 
   const setTranscript = (text: string) => {
@@ -52,7 +57,17 @@ export default function PartPractice({
     setScoring(true);
     setError(null);
     try {
-      setResult(await scoreSpeakingAnswer(setId, part, transcript, seconds));
+      // 録音を WAV に変えられなければ、文字起こしだけで採点する(発音の目安が無いだけで、採点は止めない)
+      let audioWavBase64: string | undefined;
+      if (audioRef.current) {
+        try {
+          audioWavBase64 = await recordingToWavBase64(audioRef.current);
+        } catch {
+          audioWavBase64 = undefined;
+        }
+      }
+      setAudioSent(audioWavBase64 !== undefined);
+      setResult(await scoreSpeakingAnswer(setId, part, transcript, seconds, audioWavBase64));
       onScored?.();
     } catch (e) {
       setError(messageOf(e, "採点に失敗しました"));
@@ -70,6 +85,9 @@ export default function PartPractice({
           setResult(null);
         }}
         onStop={setSeconds}
+        onRecorded={(audio) => {
+          audioRef.current = audio;
+        }}
       />
 
       <div className="mt-4">
@@ -127,6 +145,24 @@ export default function PartPractice({
               );
             })}
           </div>
+          {result.pronunciation ? (
+            <div className="mt-4 border-t border-slate-200 pt-4">
+              <div className="flex items-center justify-between mb-1">
+                <span className="text-sm font-semibold text-slate-900">
+                  発音・抑揚・間
+                  <span className="ml-2 text-xs font-normal text-slate-400">参考・合計には含まない</span>
+                </span>
+                <span className="font-mono text-sm text-slate-500">{result.pronunciation.score} / 4</span>
+              </div>
+              <p className="text-sm text-slate-600 leading-relaxed">{result.pronunciation.feedback}</p>
+            </div>
+          ) : (
+            !audioSent && (
+              <p className="mt-4 text-xs text-slate-400">
+                発音・抑揚・間は、録音を AI に聞かせたときだけ目安を出します。今回は録音を送れなかったため、文字起こしだけで採点しました。
+              </p>
+            )
+          )}
           {result.betterAnswer && (
             <div className="mt-4">
               <p className="text-sm font-semibold text-slate-900 mb-1">あなたの答えを直した例</p>

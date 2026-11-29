@@ -1,0 +1,77 @@
+name: Weekly backup
+
+# 週1回(月曜 6:00 JST)、学習記録のバックアップをバックエンドから取得し、暗号化して Gmail で自分宛てに送る。
+# 平文はディスクにもログにも出さない(暗号化は openssl に標準入力で渡す)。中身を見るには復号が必要。
+# 復号: openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in backup.enc -out backup.json (パスフレーズは BACKUP_PASSPHRASE と同じ値)
+# 必要な secrets: VITE_API_BASE_URL(既存)、BACKUP_KEY、BACKUP_PASSPHRASE、GMAIL_ADDRESS、GMAIL_APP_PASSWORD(GMAIL_* は週次レポートと共通)
+on:
+  schedule:
+    - cron: "0 21 * * 0" # UTC 日曜 21:00 = JST 月曜 6:00(keep-alive の稼働時間内)
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch backup, encrypt, and send email
+        env:
+          API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
+          BACKUP_KEY: ${{ secrets.BACKUP_KEY }}
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: |
+          python3 - <<'PY'
+          import datetime, os, smtplib, subprocess, sys, time, urllib.error, urllib.request
+          from email.message import EmailMessage
+
+          env = {k: os.environ.get(k, "") for k in
+                 ["API_BASE_URL", "BACKUP_KEY", "BACKUP_PASSPHRASE", "GMAIL_ADDRESS", "GMAIL_APP_PASSWORD"]}
+          missing = [k for k, v in env.items() if not v]
+          if missing:
+              sys.exit("missing secrets: " + ", ".join(missing))
+
+          url = env["API_BASE_URL"].rstrip("/") + "/api/backup"
+          req = urllib.request.Request(url, headers={"X-Backup-Key": env["BACKUP_KEY"]})
+          body = None
+          # Render が停止中だと起動に時間がかかるため、間隔を空けて数回試す
+          for attempt in range(1, 5):
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as res:
+                      body = res.read()
+                  break
+              except urllib.error.HTTPError as e:
+                  sys.exit(f"backup request failed: HTTP {e.code}")
+              except Exception as e:
+                  print(f"attempt {attempt} failed: {type(e).__name__}")
+                  time.sleep(30)
+          if body is None:
+              sys.exit("could not reach the backend")
+
+          # 平文は標準入力で openssl に渡し、暗号文だけを受け取る(パスフレーズは環境変数から読ませる)
+          enc = subprocess.run(
+              ["openssl", "enc", "-aes-256-cbc", "-pbkdf2", "-iter", "600000", "-salt",
+               "-pass", "env:BACKUP_PASSPHRASE"],
+              input=body, capture_output=True, env=os.environ, check=False)
+          if enc.returncode != 0 or not enc.stdout:
+              sys.exit("encryption failed")
+
+          today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+          msg = EmailMessage()
+          msg["Subject"] = "英語学習アプリ 週次バックアップ(暗号化)"
+          msg["From"] = env["GMAIL_ADDRESS"]
+          msg["To"] = env["GMAIL_ADDRESS"]
+          msg.set_content(
+              "学習記録のバックアップ(暗号化済み)を添付しました。\n"
+              "復号: openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in <添付ファイル> -out backup.json\n"
+              "パスフレーズは GitHub の Secrets の BACKUP_PASSPHRASE と同じ値です。")
+          msg.add_attachment(enc.stdout, maintype="application", subtype="octet-stream",
+                             filename=f"englishApp-backup-{today}.enc")
+          with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
+              smtp.login(env["GMAIL_ADDRESS"], env["GMAIL_APP_PASSWORD"])
+              smtp.send_message(msg)
+          print(f"backup sent ({len(body)} bytes before encryption)")
+          PY

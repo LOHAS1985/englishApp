@@ -81,6 +81,67 @@ class SpeakingServiceTests {
   }
 
   @Test
+  void pronunciationFromTheAudioIsReportedApartFromTheTotal() {
+    // "RIFF" を base64 にした値(中身は WAV でなくてよい。Gemini に渡すバイト列が一致することを見る)
+    String wav = java.util.Base64.getEncoder().encodeToString("RIFF".getBytes());
+    when(gemini.generate(anyString(), any(GeminiApiClient.Audio.class), eq(SpeakingScoreResult.class)))
+        .thenReturn(withPronunciation(result(3, 2, 4, 1), 1));
+
+    SpeakingScoreResult scored = service.score(
+        new SpeakingScoreRequest(setId(), 1, "One day, a man went out.", 90, wav));
+
+    // 発音は参考値。合計は4観点だけ(10点)
+    assertThat(scored.total()).isEqualTo(10);
+    assertThat(scored.pronunciation().score()).isEqualTo(1);
+    ArgumentCaptor<GeminiApiClient.Audio> sent = ArgumentCaptor.forClass(GeminiApiClient.Audio.class);
+    verify(gemini).generate(anyString(), sent.capture(), eq(SpeakingScoreResult.class));
+    assertThat(sent.getValue().bytes()).isEqualTo("RIFF".getBytes());
+    assertThat(sent.getValue().mimeType()).isEqualTo("audio/wav");
+    ArgumentCaptor<SpeakingRecord> saved = ArgumentCaptor.forClass(SpeakingRecord.class);
+    verify(records).save(saved.capture());
+    // 録音そのものは保存しない(保存するのは採点結果だけ)
+    assertThat(saved.getValue().getFeedbackJson()).contains("pronunciation").doesNotContain(wav);
+  }
+
+  @Test
+  void withoutAudioThePromptDoesNotAskForPronunciationAndNoAudioIsSent() {
+    when(gemini.generate(anyString(), eq(SpeakingScoreResult.class))).thenReturn(result(3, 2, 4, 1));
+
+    SpeakingScoreResult scored = service.score(new SpeakingScoreRequest(setId(), 2, "I think so.", 30));
+
+    assertThat(scored.pronunciation()).isNull();
+    ArgumentCaptor<String> prompt = ArgumentCaptor.forClass(String.class);
+    verify(gemini).generate(prompt.capture(), eq(SpeakingScoreResult.class));
+    assertThat(prompt.getValue()).doesNotContain("An audio recording");
+    verify(gemini, org.mockito.Mockito.never()).generate(anyString(), any(GeminiApiClient.Audio.class), any());
+  }
+
+  @Test
+  void audioPromptAsksForPronunciationOnlyAndKeepsTheJsonFieldList() {
+    String wav = java.util.Base64.getEncoder().encodeToString("RIFF".getBytes());
+    when(gemini.generate(anyString(), any(GeminiApiClient.Audio.class), eq(SpeakingScoreResult.class)))
+        .thenReturn(withPronunciation(result(3, 2, 4, 1), 2));
+
+    service.score(new SpeakingScoreRequest(setId(), 3, "I think so.", 30, wav));
+
+    ArgumentCaptor<String> prompt = ArgumentCaptor.forClass(String.class);
+    verify(gemini).generate(prompt.capture(), any(GeminiApiClient.Audio.class), eq(SpeakingScoreResult.class));
+    assertThat(prompt.getValue())
+        .contains("An audio recording of the answer is attached")
+        .contains("grammar, pronunciation,");
+  }
+
+  @Test
+  void unreadableOrOversizedAudioIsRejectedBeforeCallingTheAi() {
+    assertThatThrownBy(() -> service.score(new SpeakingScoreRequest(setId(), 1, "Hello.", null, "!!!not base64")))
+        .isInstanceOf(IllegalArgumentException.class);
+    assertThatThrownBy(() -> service.score(new SpeakingScoreRequest(setId(), 1, "Hello.", null,
+        "A".repeat(SpeakingService.MAX_AUDIO_BASE64_CHARS + 1))))
+        .isInstanceOf(IllegalArgumentException.class);
+    verifyNoInteractions(gemini, records, studyLog);
+  }
+
+  @Test
   void incompleteAiResultIsRejectedAndNothingIsSaved() {
     when(gemini.generate(anyString(), eq(SpeakingScoreResult.class)))
         .thenReturn(new SpeakingScoreResult(new Criterion(1, "x"), null, null, null, null, 0));
@@ -122,5 +183,11 @@ class SpeakingServiceTests {
   private static SpeakingScoreResult result(int content, int structure, int vocabulary, int grammar) {
     return new SpeakingScoreResult(new Criterion(content, "c"), new Criterion(structure, "s"),
         new Criterion(vocabulary, "v"), new Criterion(grammar, "g"), "A better answer.", 0);
+  }
+
+  /** 音声を聞いたあとの結果(発音の目安が付いたもの) */
+  private static SpeakingScoreResult withPronunciation(SpeakingScoreResult base, int pronunciation) {
+    return new SpeakingScoreResult(base.content(), base.structure(), base.vocabulary(), base.grammar(),
+        base.betterAnswer(), 0, new Criterion(pronunciation, "p"));
   }
 }
