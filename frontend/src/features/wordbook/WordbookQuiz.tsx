@@ -312,6 +312,7 @@ export default function WordbookQuiz() {
           {!loading && !error && result && (
             <AnswerResultPanel
               result={result}
+              kind={kind}
               revealed={revealed}
               color={color}
               onColorChange={changeColor}

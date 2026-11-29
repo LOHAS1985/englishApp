@@ -379,3 +379,17 @@ describe("単語帳: 出題の画面に水準を出す", () => {
     expect(await screen.findByText("860点")).toBeTruthy();
   });
 });
+
+describe("単語帳: 解答後の表示(正誤と正解は単語の領域)", () => {
+  it("4択で不正解のときは、正誤だけを出し、正解の訳を単語の領域で強調する", async () => {
+    vi.mocked(fetchWordbookChoice).mockResolvedValueOnce(question(1, "defer")).mockReturnValue(new Promise(() => {}));
+    vi.mocked(submitWordbookChoice).mockResolvedValue({ ...RESULT, correct: false, correctAnswer: "延期する", meaningJa: "延期する" });
+    renderQuiz();
+    await userEvent.click(await screen.findByRole("button", { name: "延期する" }));
+    expect(await screen.findByText("✗ 不正解")).toBeTruthy();
+    // 「正解: …」の行は出さない
+    expect(screen.queryByText(/^正解:/)).toBeNull();
+    // 正解の訳は、単語の領域の中の強調された語
+    expect(screen.getByText("延期する", { selector: "span" }).className).toContain("bg-[#f1f7e8]");
+  });
+});
