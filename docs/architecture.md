@@ -15,7 +15,7 @@ backend/src/main/java/com/example/backend/
 └── wordbook/    単語帳(4択・穴埋め・色・読解からの登録・訳の調査)
 
 frontend/src/
-├── api/             バックエンド呼び出し(client.ts, audio.ts)
+├── api/             バックエンド呼び出し(機能ごとのファイル。client.ts は再エクスポート)
 ├── features/<技能>/  技能ごとの画面・コンポーネント・ロジック
 ├── pages/           機能横断の画面(Home, MyPage, Admin)
 └── shared/          共通コンポーネント・context

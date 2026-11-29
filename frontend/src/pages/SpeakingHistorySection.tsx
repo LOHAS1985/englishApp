@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
-import { fetchSpeakingHistory, type SpeakingHistoryItem, type SpeakingScoreResult } from "../api/client";
+import { useState } from "react";
+import { fetchSpeakingHistory, type SpeakingScoreResult } from "../api/client";
+import { useLoad } from "../shared/useLoad";
 
 const MAX_SCORE = 16;
 /** 推移の棒に出す件数(新しい順に届いた先頭から) */
@@ -16,15 +17,9 @@ const partLabel = (part: number) => (part === 1 ? "No.1 ナレーション" : `N
 
 /** スピーキングの AI 採点の履歴。点数の推移と、パートごとの採点結果・文字起こしを見返す */
 export default function SpeakingHistorySection() {
-  const [items, setItems] = useState<SpeakingHistoryItem[] | null>(null);
-  const [error, setError] = useState("");
+  const { data: items, error } = useLoad(fetchSpeakingHistory);
   const [openId, setOpenId] = useState<number | null>(null);
 
-  useEffect(() => {
-    fetchSpeakingHistory()
-      .then(setItems)
-      .catch((e: Error) => setError(e.message));
-  }, []);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!items) return null;

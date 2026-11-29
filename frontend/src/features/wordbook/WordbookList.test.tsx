@@ -3,7 +3,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { fetchWordbookWords, setWordbookExample, type WordbookWord } from "../../api/client";
+import { fetchWordbookWords, setWordbookExample, setWordbookMeaning, type WordbookWord } from "../../api/client";
 import WordbookList from "./WordbookList";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
@@ -36,6 +36,7 @@ const word = (overrides: Partial<WordbookWord> = {}): WordbookWord => ({
 beforeEach(() => {
   vi.mocked(fetchWordbookWords).mockReset().mockResolvedValue([word()]);
   vi.mocked(setWordbookExample).mockReset();
+  vi.mocked(setWordbookMeaning).mockReset();
 });
 afterEach(cleanup);
 
@@ -192,5 +193,42 @@ describe("水準", () => {
 
     expect(screen.queryByText("agenda")).toBeNull();
     expect(screen.getByText("cajole")).toBeTruthy();
+  });
+});
+
+describe("単語一覧: 訳を直す", () => {
+  it("保存すると訳が置き換わり、編集欄が閉じる", async () => {
+    vi.mocked(setWordbookMeaning).mockResolvedValue(word({ meaningJa: "捨てる" }));
+    render(
+      <MemoryRouter>
+        <WordbookList />
+      </MemoryRouter>,
+    );
+
+    await userEvent.click(await screen.findByRole("button", { name: "訳を直す" }));
+    const meaning = screen.getByLabelText("訳");
+    expect((meaning as HTMLInputElement).value).toBe("を捨てる");
+    await userEvent.clear(meaning);
+    await userEvent.type(meaning, "捨てる");
+    await userEvent.click(screen.getByRole("button", { name: "保存" }));
+
+    expect(setWordbookMeaning).toHaveBeenCalledWith(1, "捨てる");
+    expect(await screen.findByText("捨てる")).not.toBeNull();
+    expect(screen.queryByLabelText("訳")).toBeNull();
+  });
+
+  it("保存に失敗したら編集欄を残し、入力を消さない", async () => {
+    vi.mocked(setWordbookMeaning).mockRejectedValue(new Error("通信エラー"));
+    render(
+      <MemoryRouter>
+        <WordbookList />
+      </MemoryRouter>,
+    );
+
+    await userEvent.click(await screen.findByRole("button", { name: "訳を直す" }));
+    await userEvent.click(screen.getByRole("button", { name: "保存" }));
+
+    expect(await screen.findByText("通信エラー")).not.toBeNull();
+    expect((screen.getByLabelText("訳") as HTMLInputElement).value).toBe("を捨てる");
   });
 });

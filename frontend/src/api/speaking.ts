@@ -1,0 +1,77 @@
+/** スピーキング(英検二次の面接形式)の API。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
+
+import { excludeParam, fetchHistory } from "./common";
+import { getJson, jsonBody, postJson, send } from "./http";
+import type { CriterionScore } from "./writing";
+
+// スピーキング(英検二次の面接形式)
+interface InterviewQuestion {
+  no: number;
+  question: string;
+  sampleAnswer: string;
+}
+
+export interface SpeakingSet {
+  id: string;
+  title: string;
+  instruction: string;
+  firstSentence: string;
+  scenes: string[];
+  narrationSample: string;
+  questions: InterviewQuestion[];
+}
+
+/** @param resumeId 下書きを復元するとき、前回のセットをそのまま出し直す */
+export async function fetchSpeakingSet(exclude?: string | null, resumeId?: string) {
+  const resume = resumeId ? `&resumeId=${encodeURIComponent(resumeId)}` : "";
+  return getJson<SpeakingSet>(
+    `/api/speaking/question?${excludeParam(exclude)}${resume}`,
+    "問題の取得に失敗しました",
+  );
+}
+
+/** 1セット取り組んだ(模範解答を見た)ことを学習ログに残す */
+export async function completeSpeakingSet(setId: string, durationSeconds: number) {
+  await send("/api/speaking/complete", "記録の保存に失敗しました", jsonBody("POST", { setId, durationSeconds }));
+}
+
+export interface SpeakingScoreResult {
+  content: CriterionScore;
+  structure: CriterionScore;
+  vocabulary: CriterionScore;
+  grammar: CriterionScore;
+  /** 利用者の答えを直した英語の例 */
+  betterAnswer: string;
+  total: number;
+}
+
+/**
+ * 話した内容の文字起こしを AI で採点する(録音は送らない)。
+ * @param part 1 = ナレーション、2〜4 = Q&A の質問番号
+ */
+export async function scoreSpeakingAnswer(
+  setId: string,
+  part: number,
+  transcript: string,
+  speakingSeconds?: number,
+) {
+  return postJson<SpeakingScoreResult>(
+    "/api/speaking/score",
+    { setId, part, transcript, speakingSeconds },
+    "採点に失敗しました",
+  );
+}
+
+export interface SpeakingHistoryItem {
+  id: number;
+  setId: string;
+  title: string;
+  /** 1 = ナレーション、2〜4 = Q&A の質問番号 */
+  part: number;
+  transcript: string;
+  speakingSeconds: number | null;
+  result: SpeakingScoreResult;
+  createdAt: string;
+}
+
+export const fetchSpeakingHistory = () => fetchHistory<SpeakingHistoryItem>("speaking", "採点履歴の取得に失敗しました");

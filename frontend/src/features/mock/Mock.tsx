@@ -1,5 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import {
   startMockExam,
   submitMockExam,
@@ -9,10 +8,9 @@ import {
   type MockSection,
   type MockSubmitSection,
 } from "../../api/client";
-import Header from "../../shared/components/Header";
-import { LETTERS } from "../../shared/shuffle";
 import ListeningPlayer from "../listening/ListeningPlayer";
 import { warmUpListeningAudio } from "../listening/audioPrepare";
+import { MockPage, QuestionBlock } from "./MockParts";
 import MockResultView from "./MockResultView";
 import { formatClock, itemKey, numberOffsets, PART_TITLES } from "./mockFormat";
 import { clearMockSession, loadMockSession, saveMockSession, type MockSession } from "./mockSession";
@@ -212,7 +210,7 @@ export default function Mock() {
 
   if (phase === "intro" || phase === "loading") {
     return (
-      <Page>
+      <MockPage>
         <h1 className="font-serif text-2xl text-slate-900 mb-6">TOEIC 模試</h1>
         {saved && (
           <div className="mb-6 border border-amber-200 bg-amber-50 rounded p-4">
@@ -255,21 +253,21 @@ export default function Mock() {
         >
           {phase === "loading" ? "問題を用意しています…" : "模試を始める"}
         </button>
-      </Page>
+      </MockPage>
     );
   }
 
   if (phase === "submitting") {
     return (
-      <Page>
+      <MockPage>
         <p className="text-sm text-slate-500">採点しています…</p>
-      </Page>
+      </MockPage>
     );
   }
 
   if (phase === "failed") {
     return (
-      <Page>
+      <MockPage>
         <p className="text-sm text-[#c0392b] mb-4">{error}</p>
         <p className="text-sm text-slate-600 mb-6">解答はこの画面に残っています。もう一度送ってください。</p>
         <button
@@ -278,15 +276,15 @@ export default function Mock() {
         >
           もう一度送る
         </button>
-      </Page>
+      </MockPage>
     );
   }
 
   if (phase === "result" && result) {
     return (
-      <Page>
+      <MockPage>
         <MockResultView result={result} onRetry={() => setPhase("intro")} />
-      </Page>
+      </MockPage>
     );
   }
 
@@ -308,7 +306,7 @@ export default function Mock() {
     const offsets = numberOffsets(items);
     const isLast = listeningIndex === items.length - 1;
     return (
-      <Page>
+      <MockPage>
         <div className="flex items-center justify-between mb-4">
           <p className="text-sm font-semibold text-slate-700">
             リスニング {listeningIndex + 1} / {items.length} セット
@@ -348,7 +346,7 @@ export default function Mock() {
             {isLast ? "リスニングを終える" : "次のセット"}
           </button>
         </div>
-      </Page>
+      </MockPage>
     );
   }
 
@@ -360,7 +358,7 @@ export default function Mock() {
     0,
   );
   return (
-    <Page>
+    <MockPage>
       <div className="sticky top-0 z-10 -mx-5 sm:-mx-8 px-5 sm:px-8 py-3 bg-white/95 border-b border-slate-200 flex items-center justify-between mb-6">
         <p className="text-sm font-semibold text-slate-700">リーディング(未解答 {unansweredReading} 問)</p>
         <div className="flex items-center gap-4">
@@ -414,64 +412,6 @@ export default function Mock() {
           );
         })}
       </div>
-    </Page>
-  );
-}
-
-function Page({ children }: { children: ReactNode }) {
-  return (
-    <div className="min-h-screen bg-[#f0f2f5]">
-      <Header />
-      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
-        <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          {children}
-          <p className="mt-10 text-xs text-slate-400">
-            <Link to="/" className="underline">ホームに戻る</Link>
-          </p>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-/** 1問分。音声だけの形式(Part 2)は選択肢の文字が無いので記号だけを出す */
-function QuestionBlock({
-  no,
-  question,
-  choices,
-  value,
-  onChange,
-}: {
-  no: number;
-  question: string;
-  choices: string[];
-  value: string;
-  onChange: (letter: string) => void;
-}) {
-  return (
-    <div className="border border-slate-200 rounded-md p-4">
-      <p className="text-sm font-semibold text-slate-900 mb-3">
-        {question ? `No. ${no}. ${question}` : `No. ${no}`}
-      </p>
-      <div className="space-y-2">
-        {choices.map((text, ci) => {
-          const letter = LETTERS[ci];
-          const selected = value === letter;
-          return (
-            <button
-              key={letter}
-              onClick={() => onChange(letter)}
-              aria-pressed={selected}
-              className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${
-                selected ? "border-[#8fae4e] bg-[#f2f7ea]" : "border-slate-200 hover:border-[#8fae4e]"
-              }`}
-            >
-              <span className="font-mono font-semibold mr-2">({letter})</span>
-              {text}
-            </button>
-          );
-        })}
-      </div>
-    </div>
+    </MockPage>
   );
 }

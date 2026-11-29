@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react";
-import { fetchMockHistory, type MockHistoryItem } from "../../api/client";
+import { fetchMockHistory } from "../../api/client";
 import { TOEIC_TARGET } from "./mockTargets";
+import { useLoad } from "../../shared/useLoad";
 
 /** 推定点の上限(L 495 + R 495)。推移の棒の高さに使う */
 const MAX_TOTAL = 990;
@@ -8,14 +8,7 @@ const SHOWN = 10;
 
 /** 模試の推定点の推移(参考値)。目標 930 点との差を見る */
 export default function MockHistorySection() {
-  const [items, setItems] = useState<MockHistoryItem[] | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    fetchMockHistory()
-      .then(setItems)
-      .catch((e: Error) => setError(e.message));
-  }, []);
+  const { data: items, error } = useLoad(fetchMockHistory);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!items) return null;

@@ -1,17 +1,10 @@
-import { useEffect, useState } from "react";
-import { fetchLevel, type LevelSummary } from "../../api/client";
+import { fetchLevel } from "../../api/client";
 import { levelProgress } from "./levelProgress";
+import { useLoad } from "../../shared/useLoad";
 
 /** マイページのレベル欄:現在のレベル、今日の経験値、直近の経験値 */
 export default function LevelSection() {
-  const [level, setLevel] = useState<LevelSummary | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    fetchLevel()
-      .then(setLevel)
-      .catch((e: Error) => setError(e.message));
-  }, []);
+  const { data: level, error } = useLoad(fetchLevel);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!level) return null;

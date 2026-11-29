@@ -1,25 +1,20 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
-  fetchWordbookChoice,
-  fetchWordbookFill,
   setWordbookColor,
   submitWordbookChoice,
   submitWordbookFill,
   type WordbookAnswerResult,
-  type WordbookChoiceQuestion,
   type WordbookColor,
-  type WordbookFillQuestion,
 } from "../../api/client";
 import Header from "../../shared/components/Header";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import AnswerResultPanel from "./AnswerResultPanel";
+import { type Kind, type Question, fetchQuestion } from "./wordbookQuestion";
 import PronounceButton from "./PronounceButton";
 import { pronounce } from "./pronounce";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
-
-type Kind = "choice" | "fill";
 
 /** ホームに戻るまでに出した語を覚える範囲(4択・穴埋めで共通。同じ語は、ホームに戻るまでどちらにも出さない) */
 const SEEN_SCOPE = "wordbook";
@@ -27,19 +22,8 @@ const SEEN_SCOPE = "wordbook";
 /** ホームに戻るまでに出した語(サーバーに exclude として渡し、出し直さない) */
 const shownIds = () => [...seenIn(SEEN_SCOPE)].map(Number);
 
-type Question =
-  | { kind: "choice"; data: WordbookChoiceQuestion }
-  | { kind: "fill"; data: WordbookFillQuestion };
-
 /** 出題から解答までの秒数(学習時間の記録用) */
 const secondsSince = (start: number) => Math.round((Date.now() - start) / 1000);
-
-/** 直近に出した語(exclude)を避けて1問取る */
-function fetchQuestion(kind: Kind, exclude: number[]): Promise<Question> {
-  return kind === "fill"
-    ? fetchWordbookFill(exclude).then((data) => ({ kind, data }))
-    : fetchWordbookChoice(exclude).then((data) => ({ kind, data }));
-}
 
 /** 単語帳の4択・穴埋め。?type=choice(既定)か ?type=fill。問題と結果だけを出す */
 export default function WordbookQuiz() {

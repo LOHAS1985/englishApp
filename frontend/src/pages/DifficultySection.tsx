@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import { DIFFICULTY_TARGET_PERCENT, fetchDifficultyStats, type DifficultyStat } from "../api/client";
+import { useLoad } from "../shared/useLoad";
 
 const LABELS: Record<DifficultyStat["feature"], string> = {
   grammar: "文法(Part 5)",
@@ -13,14 +13,7 @@ const rateOf = (s: DifficultyStat) => (s.answered === 0 ? null : Math.round((s.c
 
 /** 難易度4(難関)の正答率と、目標(85%)までの差。難易度4は問題集の中で一部の形式にしかないので、ない形式はそう書く */
 export default function DifficultySection() {
-  const [stats, setStats] = useState<DifficultyStat[] | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    fetchDifficultyStats()
-      .then(setStats)
-      .catch((e: Error) => setError(e.message));
-  }, []);
+  const { data: stats, error } = useLoad(fetchDifficultyStats);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!stats) return null;

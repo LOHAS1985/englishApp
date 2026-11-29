@@ -1,9 +1,9 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { fetchWeakness, type WeaknessItem } from "../api/client";
 import { bookPath, chapterOfCategory } from "../content/grammarBook/chapterOf";
 import { writtenChapterId } from "../features/grammarBook/loadChapter";
 import { TYPE_LABELS } from "../shared/exams";
+import { useLoad } from "../shared/useLoad";
 
 /** 1〜2問の結果で苦手と決めつけないよう、この数以上解いた分類だけを苦手に挙げる */
 const MIN_ANSWERS = 5;
@@ -14,14 +14,7 @@ const rate = (i: WeaknessItem) => Math.round((i.correct / i.total) * 100);
 
 /** 文法の分野・語彙の品詞・読解/リスニングの設問タイプ別の正答率(弱点分析) */
 export default function WeaknessSection() {
-  const [items, setItems] = useState<WeaknessItem[] | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    fetchWeakness()
-      .then(setItems)
-      .catch((e: Error) => setError(e.message));
-  }, []);
+  const { data: items, error } = useLoad(fetchWeakness);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!items) return null;

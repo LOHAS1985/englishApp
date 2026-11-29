@@ -1,19 +1,12 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { fetchWordbookStats, type WordbookStats } from "../api/client";
+import { fetchWordbookStats } from "../api/client";
+import { useLoad } from "../shared/useLoad";
 
 const percent = (correct: number, asked: number) => (asked === 0 ? null : Math.round((correct / asked) * 100));
 
 /** MyPage の単語帳の欄。習熟度の分布・直近7日の正答率・苦手な語を出す */
 export default function WordbookStatsSection() {
-  const [stats, setStats] = useState<WordbookStats | null>(null);
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    fetchWordbookStats()
-      .then(setStats)
-      .catch((e: Error) => setError(e.message));
-  }, []);
+  const { data: stats, error } = useLoad(fetchWordbookStats);
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!stats) return null;

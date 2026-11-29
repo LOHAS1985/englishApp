@@ -11,16 +11,15 @@ import {
   type WordbookWord,
 } from "../../api/client";
 import Header from "../../shared/components/Header";
-import ColorButtons from "./ColorButtons";
-import PronounceButton from "./PronounceButton";
-import SenseList from "./SenseList";
+import { messageOf } from "../../shared/errorMessage";
+import WordbookWordRow from "./WordbookWordRow";
+import type { ExampleDraft } from "./WordbookWordRow";
 import {
   COLOR_LABELS,
   COLOR_ORDER,
   FILTER_LABELS,
   PAGE_SIZE,
   SORT_LABELS,
-  dueLabel,
   matchesFilter,
   matchesLevel,
   LEVEL_FILTERS,
@@ -33,18 +32,11 @@ import {
   type WordFilter,
   type WordSort,
 } from "./wordbookRules";
-import { messageOf } from "../../shared/errorMessage";
 
 const FILTERS: WordFilter[] = ["ALL", "DUE", "UNSEEN", ...COLOR_ORDER];
 const SORTS = Object.keys(SORT_LABELS) as WordSort[];
 
 const filterLabel = (f: WordFilter) => (f === "ALL" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f]);
-
-/** 訳が揃うまでの表示。FAILED は翌日の調査で取り直す */
-function translationNote(word: WordbookWord): string | null {
-  if (word.translationStatus === "DONE") return null;
-  return word.translationStatus === "FAILED" ? "訳を取得できず(翌日に再調査)" : "訳を調査中";
-}
 
 /**
  * 単語帳の一覧。色・今日の復習・未学習・水準で絞り込み、検索(語・訳・例文)、並べ替え、色の付け替え、
@@ -62,11 +54,6 @@ export default function WordbookList() {
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [newWord, setNewWord] = useState("");
   const [notice, setNotice] = useState("");
-  const [editingId, setEditingId] = useState<number | null>(null);
-  const [editMeaning, setEditMeaning] = useState("");
-  /** 例文を直している語と、入力中の内容 */
-  const [exampleEditId, setExampleEditId] = useState<number | null>(null);
-  const [exampleDraft, setExampleDraft] = useState({ en: "", answer: "", ja: "" });
 
   const today = useMemo(() => todayJst(), []);
 
@@ -124,26 +111,28 @@ export default function WordbookList() {
     }
   };
 
-  const saveMeaning = async (word: WordbookWord) => {
+  const saveMeaning = async (word: WordbookWord, meaning: string) => {
     try {
-      const updated = await setWordbookMeaning(word.id, editMeaning);
+      const updated = await setWordbookMeaning(word.id, meaning);
       setWords((current) => current.map((w) => (w.id === updated.id ? updated : w)));
-      setEditingId(null);
+      return true;
     } catch (e) {
       setNotice(messageOf(e, "訳の変更に失敗しました"));
+      return false;
     }
   };
 
-  const saveExample = async (word: WordbookWord) => {
+  const saveExample = async (word: WordbookWord, draft: ExampleDraft) => {
     try {
-      const updated = await setWordbookExample(word.id, exampleDraft.en, exampleDraft.answer, exampleDraft.ja);
+      const updated = await setWordbookExample(word.id, draft.en, draft.answer, draft.ja);
       setWords((current) => current.map((w) => (w.id === updated.id ? updated : w)));
-      setExampleEditId(null);
       setNotice(
         updated.exampleJa ? "" : "例文の訳が空なので、翌日の調査で取り直します(それまで穴埋めには出ません)",
       );
+      return true;
     } catch (e) {
       setNotice(messageOf(e, "例文の変更に失敗しました"));
+      return false;
     }
   };
 
@@ -252,120 +241,15 @@ export default function WordbookList() {
 
         <ul className="space-y-3">
           {shown.map((word) => (
-            <li key={word.id} className="rounded-lg bg-white border border-slate-200 p-4">
-              <div className="flex flex-wrap items-start justify-between gap-3">
-                <div className="min-w-0 flex-1">
-                  <p className="font-semibold flex items-center gap-2">
-                    {word.word}
-                    <PronounceButton word={word.word} />
-                    {word.level != null && LEVEL_LABELS[word.level] && (
-                      <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[word.level]}</span>
-                    )}
-                  </p>
-                  {editingId === word.id ? (
-                    <div className="flex gap-2 mt-2">
-                      <input
-                        aria-label="訳"
-                        value={editMeaning}
-                        onChange={(e) => setEditMeaning(e.target.value)}
-                        className="flex-1 border border-slate-300 rounded px-3 py-1 text-sm"
-                      />
-                      <button onClick={() => saveMeaning(word)} className="text-sm text-[#2463a8] hover:underline">
-                        保存
-                      </button>
-                      <button onClick={() => setEditingId(null)} className="text-sm text-slate-500 hover:underline">
-                        キャンセル
-                      </button>
-                    </div>
-                  ) : (
-                    <p className="text-sm text-slate-700">
-                      {word.meaningJa ?? <span className="text-slate-400">{translationNote(word)}</span>}
-                    </p>
-                  )}
-                  <SenseList senses={word.senses} className="mt-1" />
-                  {exampleEditId === word.id ? (
-                    <div className="mt-2 space-y-2">
-                      <input
-                        aria-label="例文(英語)"
-                        value={exampleDraft.en}
-                        onChange={(e) => setExampleDraft({ ...exampleDraft, en: e.target.value })}
-                        className="w-full border border-slate-300 rounded px-3 py-1 text-sm"
-                      />
-                      <input
-                        aria-label="空欄にする語"
-                        value={exampleDraft.answer}
-                        onChange={(e) => setExampleDraft({ ...exampleDraft, answer: e.target.value })}
-                        placeholder="例文の中で空欄にする語(変化形でもよい)"
-                        className="w-full border border-slate-300 rounded px-3 py-1 text-sm"
-                      />
-                      <input
-                        aria-label="例文の訳"
-                        value={exampleDraft.ja}
-                        onChange={(e) => setExampleDraft({ ...exampleDraft, ja: e.target.value })}
-                        placeholder="例文の訳(空なら翌日に自動で調べます)"
-                        className="w-full border border-slate-300 rounded px-3 py-1 text-sm"
-                      />
-                      <div className="flex gap-3 text-sm">
-                        <button onClick={() => saveExample(word)} className="text-[#2463a8] hover:underline">
-                          保存
-                        </button>
-                        <button onClick={() => setExampleEditId(null)} className="text-slate-500 hover:underline">
-                          キャンセル
-                        </button>
-                      </div>
-                    </div>
-                  ) : (
-                    word.exampleEn && (
-                      <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
-                        <p className="flex-1">
-                          {word.exampleEn}
-                          {word.exampleJa && <span className="block text-slate-400">{word.exampleJa}</span>}
-                        </p>
-                        <PronounceButton word={word.exampleEn} label="例文を再生" />
-                      </div>
-                    )
-                  )}
-                  {word.meaningJa && translationNote(word) && (
-                    <p className="text-xs text-slate-400 mt-1">{translationNote(word)}</p>
-                  )}
-                  <p className="text-xs text-slate-400 mt-2">
-                    {word.timesAsked === 0
-                      ? "まだ出していません"
-                      : `出題 ${word.timesAsked}回・正解 ${word.timesCorrect}回・次の復習 ${dueLabel(word.nextDueDate, today)}`}
-                  </p>
-                </div>
-                <div className="flex flex-col items-end gap-2">
-                  <ColorButtons value={word.color} onChange={(c) => changeColor(word, c)} />
-                  <div className="flex gap-3 text-sm">
-                    <button
-                      onClick={() => {
-                        setEditingId(word.id);
-                        setEditMeaning(word.meaningJa ?? "");
-                      }}
-                      className="text-slate-600 hover:underline"
-                    >
-                      訳を直す
-                    </button>
-                    <button
-                      onClick={() => {
-                        setExampleEditId(word.id);
-                        setExampleDraft({
-                          en: word.exampleEn ?? "",
-                          answer: word.exampleAnswer ?? word.word,
-                          ja: word.exampleJa ?? "",
-                        });
-                      }}
-                      className="text-slate-600 hover:underline"
-                    >
-                      例文を直す
-                    </button>
-                    <button onClick={() => remove(word)} className="text-[#c0392b] hover:underline">
-                      削除
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </li>
+            <WordbookWordRow
+              key={word.id}
+              word={word}
+              today={today}
+              onChangeColor={(color) => changeColor(word, color)}
+              onSaveMeaning={(meaning) => saveMeaning(word, meaning)}
+              onSaveExample={(draft) => saveExample(word, draft)}
+              onRemove={() => remove(word)}
+            />
           ))}
         </ul>
 
