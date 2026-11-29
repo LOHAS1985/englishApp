@@ -122,7 +122,7 @@ class QuestionBanksTests {
   private static final java.util.Map<String, Integer> LONGEST_CORRECT_CEILING_PERCENT = java.util.Map.ofEntries(
       java.util.Map.entry("eiken-long", 86),
       java.util.Map.entry("toeic-part1", 60),
-      java.util.Map.entry("toeic-part2", 75),
+      java.util.Map.entry("toeic-part2", 45), // 2026-11-30 に誤答を作り直して 75 → 41%
       java.util.Map.entry("eiken-part1", 56),
       java.util.Map.entry("eiken-part2", 52),
       java.util.Map.entry("eiken-part3", 54),
@@ -155,6 +155,48 @@ class QuestionBanksTests {
       assertThat(percent).as(type + ": 正解が一番長い設問の割合(%) " + counts[0] + "/" + counts[1])
           .isLessThanOrEqualTo(LONGEST_CORRECT_CEILING_PERCENT.get(type));
     });
+  }
+
+  /**
+   * TOEIC Part 2 は音声だけで解くので、正解だけがカンマで区切られた長い文(「〜, so …」)だと、聞き取れなくても
+   * 長さと間で正解が分かってしまう(2026-11-30 に利用者が指摘。当時は「カンマがある選択肢、無ければ一番長い選択肢」
+   * を選ぶだけで 53% 当たった)。誤答も同じ形・長さにそろえて直したので、悪化しないよう上限を置く。
+   * 偶然なら 33%。直した後は、正解にだけカンマがある設問 6%・聞かずに当たる割合 25%。
+   */
+  @Test
+  void toeicPart2AnswersCannotBeGuessedFromTheirShape() {
+    long total = 0;
+    long onlyCorrectHasComma = 0;
+    long guessed = 0;
+    for (QuestionSet s : new ListeningQuestionBank(MAPPER).all()) {
+      if (!s.type().equals("toeic-part2")) {
+        continue;
+      }
+      for (SetQuestion q : s.questions()) {
+        List<String> choices = q.choices();
+        int answer = LETTERS.indexOf(q.answer());
+        List<Integer> withComma = java.util.stream.IntStream.range(0, choices.size())
+            .filter(k -> choices.get(k).contains(",")).boxed().toList();
+        if (withComma.equals(List.of(answer))) {
+          onlyCorrectHasComma++;
+        }
+        // 聞かずに選ぶ: カンマのある選択肢が1つならそれ、無ければ一番長い選択肢
+        int longest = java.util.stream.IntStream.range(0, choices.size()).boxed()
+            .max(java.util.Comparator.comparingInt(k -> choices.get(k).length())).orElseThrow();
+        int guess = withComma.size() == 1 ? withComma.get(0) : longest;
+        if (guess == answer) {
+          guessed++;
+        }
+        total++;
+      }
+    }
+    assertThat(total).isPositive();
+    assertThat(Math.round(onlyCorrectHasComma * 100.0 / total))
+        .as("TOEIC Part 2: 正解にだけカンマがある設問の割合(%) " + onlyCorrectHasComma + "/" + total)
+        .isLessThanOrEqualTo(10);
+    assertThat(Math.round(guessed * 100.0 / total))
+        .as("TOEIC Part 2: 聞かずに形だけで当たる割合(%) " + guessed + "/" + total + "(偶然なら 33%)")
+        .isLessThanOrEqualTo(35);
   }
 
   @Test
