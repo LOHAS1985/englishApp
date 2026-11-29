@@ -35,6 +35,11 @@ function deferred<T>() {
   return { promise, resolve, reject };
 }
 
+async function openMenu() {
+  // 今日のメニューは最初は閉じているので、開いてから課題を見る
+  await userEvent.click(await screen.findByRole("button", { name: "開く ▼" }));
+}
+
 function renderSection() {
   return render(
     <MemoryRouter>
@@ -57,11 +62,14 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("今日のメニュー: 表示するメニューの種類", () => {
-  it("既定はスピーキングなしのメニューで、タブも先頭に並ぶ", () => {
+  it("既定はスピーキングなしのメニューで、タブも先頭に並ぶ", async () => {
     saveTodaysMenu();
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
 
     renderSection();
+
+
+    await openMenu();
 
     const tabs = screen.getAllByRole("tab");
     expect(tabs[0]?.textContent).toContain("スピーキングなし");
@@ -81,6 +89,9 @@ describe("今日のメニュー: 表示するメニューの種類", () => {
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
 
     renderSection();
+
+
+    await openMenu();
     expect(screen.queryByText(/面接練習/)).toBeNull();
 
     await userEvent.click(screen.getByRole("tab", { name: /通常/ }));
@@ -90,11 +101,14 @@ describe("今日のメニュー: 表示するメニューの種類", () => {
 });
 
 describe("今日のメニュー: 保存済みがある日", () => {
-  it("サーバーの応答を待たずに、保存済みのメニューをすぐ出す", () => {
+  it("サーバーの応答を待たずに、保存済みのメニューをすぐ出す", async () => {
     const menu = saveTodaysMenu();
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {})); // 応答は返らない
 
     renderSection();
+
+
+    await openMenu();
 
     // 描画した直後(応答を待たずに)から、メニューと前回の学習時間が見える
     expect(screen.getByText(menu.quiet.tasks[0]!.label)).toBeTruthy();
@@ -103,11 +117,14 @@ describe("今日のメニュー: 保存済みがある日", () => {
     expect(screen.getByText("更新中…")).toBeTruthy();
   });
 
-  it("各課題には、形式と問題数・時間だけを出す(選んだ理由や色の印は出さない)", () => {
+  it("各課題には、形式と問題数・時間だけを出す(選んだ理由や色の印は出さない)", async () => {
     const menu = saveTodaysMenu();
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
 
     const { container } = renderSection();
+
+
+    await openMenu();
 
     for (const task of menu.quiet.tasks) {
       expect(screen.getByText(task.label)).toBeTruthy();
@@ -124,6 +141,9 @@ describe("今日のメニュー: 保存済みがある日", () => {
     vi.mocked(fetchStatsSummary).mockReturnValue(done.promise);
 
     renderSection();
+
+
+    await openMenu();
     expect(screen.queryByText("済 ✓")).toBeNull();
 
     done.resolve(summary({ listening: 3600, reading: 3600, writing: 3600, speaking: 3600, vocab: 3600 }));
@@ -139,13 +159,16 @@ describe("今日のメニュー: 保存済みがある日", () => {
 
     renderSection();
 
+
+    await openMenu();
+
     await waitFor(() => expect(screen.getByText(/最新の状況を取得できませんでした/)).toBeTruthy());
     expect(screen.getByText(menu.quiet.tasks[0]!.label)).toBeTruthy();
     // 「作れませんでした」のエラー表示には切り替えない
     expect(screen.queryByText(/今日のメニューを作れませんでした/)).toBeNull();
   });
 
-  it("昨日のメニューは使わない(日付が変わったら、取得してから作る)", () => {
+  it("昨日のメニューは使わない(日付が変わったら、取得してから作る)", async () => {
     saveTodaysMenu(todaySeed() - 1);
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
 
@@ -156,13 +179,16 @@ describe("今日のメニュー: 保存済みがある日", () => {
 });
 
 describe("今日のメニュー: 日付が変わって最初に開いたとき(前回の記録がある)", () => {
-  it("応答を待たずに、前回の記録から仮のメニューを出す。前回の日の学習で「済」にはしない", () => {
+  it("応答を待たずに、前回の記録から仮のメニューを出す。前回の日の学習で「済」にはしない", async () => {
     saveTodaysMenu(todaySeed() - 1);
     // 前の日に全技能を1時間学習した記録
     saveLastSummary(summary({ listening: 3600, reading: 3600, writing: 3600, speaking: 3600, vocab: 3600 }));
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
 
     renderSection();
+
+
+    await openMenu();
 
     expect(screen.queryByText("今日のメニューを作っています…")).toBeNull();
     expect(screen.getByRole("tablist")).toBeTruthy();
@@ -178,6 +204,9 @@ describe("今日のメニュー: 日付が変わって最初に開いたとき(�
     vi.mocked(fetchStatsSummary).mockReturnValue(pending.promise);
 
     renderSection();
+
+
+    await openMenu();
     expect(screen.queryByText(/文法の復習/)).toBeNull();
 
     // 今日が復習日の問題がある(前回の記録には無かった)
@@ -201,6 +230,7 @@ describe("今日のメニュー: 保存済みが無い日の最初の1回", () =
 
     pending.resolve(summary({ vocab: 600 }));
 
+    await openMenu();
     await waitFor(() => expect(screen.getByRole("tablist")).toBeTruthy());
     expect(screen.queryByText("今日のメニューを作っています…")).toBeNull();
     // 保存した(次に開いたときに、待たずに出せる)。学習時間も一緒に保存している
@@ -213,13 +243,17 @@ describe("今日のメニュー: 保存済みが無い日の最初の1回", () =
     const first = deferred<StatsSummary>();
     vi.mocked(fetchStatsSummary).mockReturnValueOnce(first.promise);
     const { unmount } = renderSection();
+
     first.resolve(summary({ vocab: 600 }));
+    await openMenu();
     await waitFor(() => expect(screen.getByRole("tablist")).toBeTruthy());
     unmount();
 
     // 2回目: 応答は返らないが、メニューは見える
     vi.mocked(fetchStatsSummary).mockReturnValue(new Promise(() => {}));
     renderSection();
+
+    await openMenu();
     expect(screen.getByRole("tablist")).toBeTruthy();
     expect(screen.getByText("10", { selector: "span.font-mono" })).toBeTruthy();
   });
@@ -234,7 +268,22 @@ describe("今日のメニュー: 保存済みが無い日の最初の1回", () =
     await waitFor(() => expect(screen.getByText(/今日のメニューを作れませんでした/)).toBeTruthy());
     await userEvent.click(screen.getByRole("button", { name: "もう一度試す" }));
 
+    await openMenu();
     await waitFor(() => expect(screen.getByRole("tablist")).toBeTruthy());
     expect(fetchStatsSummary).toHaveBeenCalledTimes(2);
+  });
+});
+
+describe("今日のメニュー: 開閉", () => {
+  it("最初は閉じていて、開くと課題が出る", async () => {
+    vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
+    renderSection();
+    const toggle = await screen.findByRole("button", { name: "開く ▼" });
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(screen.queryByRole("tablist")).toBeNull();
+
+    await userEvent.click(toggle);
+    expect(await screen.findByRole("tablist")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "閉じる ▲" }).getAttribute("aria-expanded")).toBe("true");
   });
 });

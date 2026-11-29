@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchStatsSummary } from "../api/client";
+import Otter from "../shared/components/Otter";
 import { loadSavedLevel, withLevel } from "../shared/level";
 import {
   MENU_MINUTES,
@@ -55,6 +56,8 @@ export default function TodayMenuSection() {
   const [loaded, setLoaded] = useState<Loaded | null>(savedLoaded);
   const [status, setStatus] = useState<Status>("loading");
   const [mode, setMode] = useState<Mode>("quiet");
+  /** メニューを開いているか。最初は閉じておき、開いたときだけ課題を出す */
+  const [open, setOpen] = useState(false);
 
   const load = useCallback(() => {
     fetchStatsSummary()
@@ -82,8 +85,9 @@ export default function TodayMenuSection() {
   // 保存済みのメニューが無い日の最初の1回だけは、記録を取得してから作る
   if (!loaded && status === "failed") {
     return (
-      <div className="mb-6 rounded-lg bg-white border border-slate-200 p-4 text-sm text-slate-600">
-        今日のメニューを作れませんでした(サーバーが起動中の可能性があります)。
+      <div className="mb-6 flex items-center gap-3 rounded-lg bg-white border border-slate-200 p-4 text-sm text-slate-600">
+        <Otter size={40} className="shrink-0" />
+        <span>今日のメニューを作れませんでした(サーバーが起動中の可能性があります)。
         <button
           onClick={() => {
             setStatus("loading");
@@ -93,11 +97,17 @@ export default function TodayMenuSection() {
         >
           もう一度試す
         </button>
+        </span>
       </div>
     );
   }
   if (!loaded) {
-    return <p className="mb-6 text-sm text-slate-400">今日のメニューを作っています…</p>;
+    return (
+      <div className="mb-6 flex items-center gap-3">
+        <Otter size={40} className="shrink-0" />
+        <p className="text-sm text-slate-400">今日のメニューを作っています…</p>
+      </div>
+    );
   }
 
   const { menu, todayMinutes } = loaded;
@@ -107,8 +117,11 @@ export default function TodayMenuSection() {
 
   return (
     <section className="mb-8 rounded-lg bg-white border border-slate-200 shadow-sm p-5">
-      <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
-        <h2 className="text-lg font-bold text-slate-900">今日の{MENU_MINUTES}分メニュー</h2>
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div className="flex items-center gap-3">
+          <Otter size={48} mood={allDone ? "happy" : "normal"} className="shrink-0" />
+          <h2 className="text-lg font-bold text-slate-900">今日の{MENU_MINUTES}分メニュー</h2>
+        </div>
         <span className="text-sm text-slate-600">
           今日の学習 <span className="font-mono font-semibold">{todayMinutes}</span> 分 / {MENU_MINUTES}分
           {status === "loading" && (
@@ -120,11 +133,22 @@ export default function TodayMenuSection() {
             <span className="ml-2 text-xs text-[#c0392b]">最新の状況を取得できませんでした(保存した内容を表示中)</span>
           )}
         </span>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls="today-menu-body"
+          onClick={() => setOpen((v) => !v)}
+          className="rounded-md border border-slate-200 px-3 py-1 text-sm text-[#2463a8] hover:bg-slate-50"
+        >
+          {open ? "閉じる ▲" : "開く ▼"}
+        </button>
       </div>
       <div className="h-2 rounded-full bg-slate-100 mb-4" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
         <div className="h-2 rounded-full bg-[#5b9a3c]" style={{ width: `${progress}%` }} />
       </div>
 
+      {open && (
+      <div id="today-menu-body">
       {/* 声を出せない場所(電車内など)では、スピーキングを除いたメニューに切り替える */}
       <div className="mb-4 grid grid-cols-2 gap-2" role="tablist" aria-label="メニューの種類">
         {(Object.keys(MODE_LABELS) as Mode[]).map((m) => (
@@ -170,6 +194,8 @@ export default function TodayMenuSection() {
       )}
 
       {allDone && <p className="mt-3 text-xs text-slate-500">このメニューを全部終えました。</p>}
+      </div>
+      )}
     </section>
   );
 }
