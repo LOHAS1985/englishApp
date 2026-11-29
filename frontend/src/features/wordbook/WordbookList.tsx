@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   addWordbookWord,
@@ -102,12 +102,24 @@ export default function WordbookList() {
     }
   };
 
+  /** 色を保存している単語の ID。保存が終わるまで、同じ単語の色は続けて変えない */
+  const colorPendingRef = useRef(new Set<number>());
+
   const changeColor = async (word: WordbookWord, color: WordbookColor) => {
+    if (word.color === color || colorPendingRef.current.has(word.id)) return;
+    const previous = word.color;
+    colorPendingRef.current.add(word.id);
+    // 保存の応答を待たず、先に画面の色を変える
+    setWords((current) => current.map((w) => (w.id === word.id ? { ...w, color } : w)));
     try {
       const updated = await setWordbookColor(word.id, color);
       setWords((current) => current.map((w) => (w.id === updated.id ? updated : w)));
     } catch (e) {
+      // 保存できなかったら、元の色に戻す
+      setWords((current) => current.map((w) => (w.id === word.id ? { ...w, color: previous } : w)));
       setNotice(messageOf(e, "色の変更に失敗しました"));
+    } finally {
+      colorPendingRef.current.delete(word.id);
     }
   };
 

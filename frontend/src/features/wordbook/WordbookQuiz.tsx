@@ -192,13 +192,23 @@ export default function WordbookQuiz() {
   });
   useQuizKeys(!loading && !error && question !== null && !submitting, keyActions);
 
+  /** 色を保存している途中か。保存が終わるまで、続けて変えない */
+  const colorPendingRef = useRef(false);
+
   const changeColor = async (next: WordbookColor) => {
-    if (!question) return;
+    if (!question || colorPendingRef.current || next === color) return;
+    const previous = color;
+    colorPendingRef.current = true;
+    // 保存の応答を待たず、先に画面の色を変える
+    setColor(next);
     try {
       await setWordbookColor(question.data.wordId, next);
-      setColor(next);
     } catch (e) {
+      // 保存できなかったら、元の色に戻す
+      setColor(previous);
       setActionError(messageOf(e, "色の変更に失敗しました"));
+    } finally {
+      colorPendingRef.current = false;
     }
   };
 

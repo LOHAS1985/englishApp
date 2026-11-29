@@ -3,7 +3,13 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { fetchWordbookWords, setWordbookExample, setWordbookMeaning, type WordbookWord } from "../../api/client";
+import {
+  fetchWordbookWords,
+  setWordbookColor,
+  setWordbookExample,
+  setWordbookMeaning,
+  type WordbookWord,
+} from "../../api/client";
 import WordbookList from "./WordbookList";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
@@ -230,5 +236,25 @@ describe("単語一覧: 訳を直す", () => {
 
     expect(await screen.findByText("通信エラー")).not.toBeNull();
     expect((screen.getByLabelText("訳") as HTMLInputElement).value).toBe("を捨てる");
+  });
+});
+
+describe("単語一覧: 色を変える", () => {
+  it("保存の応答を待たずに色が変わり、保存に失敗したら元の色に戻す", async () => {
+    let reject: (e: Error) => void = () => {};
+    vi.mocked(setWordbookColor).mockReturnValue(new Promise((_, r) => (reject = r)));
+    render(
+      <MemoryRouter>
+        <WordbookList />
+      </MemoryRouter>,
+    );
+    const red = await screen.findByRole("button", { name: "赤(苦手)" });
+    await userEvent.click(red);
+    // 保存の応答はまだなので、色はすでに変わっている
+    expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
+
+    reject(new Error("通信できませんでした"));
+    await screen.findByText("通信できませんでした");
+    expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("false");
   });
 });
