@@ -48,6 +48,8 @@ function usedColorClasses(): Set<string> {
  * 置き換えが要らないと確認できたものだけ、ここに足す。
  */
 const CHECKED_WITHOUT_OVERRIDE = new Set([
+  // マスコットの縁(ダークの背景でも、写真の周りの細い線として見える)
+  "border-[#1e3a8a]",
   // 色付きのボタン・バッジ・棒グラフ(白い文字を乗せるものはコントラストを測って確認済み)
   "bg-[#2463a8]",
   "bg-[#c0392b]",

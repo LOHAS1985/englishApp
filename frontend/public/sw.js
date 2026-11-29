@@ -20,7 +20,7 @@ const CACHE_NAME = "englishApp-v2";
 // 超えたら古い順(保存した順)に消す。消えたファイルは、必要になったときに取り直す
 const MAX_ASSET_ENTRIES = 80;
 // オフラインでも開けるように、install で先に保存する最小限のファイル(app shell)
-const SHELL_URLS = [`${BASE}index.html`, `${BASE}manifest.webmanifest`, `${BASE}favicon.svg`];
+const SHELL_URLS = [`${BASE}index.html`, `${BASE}manifest.webmanifest`, `${BASE}icons/icon-192.png`];
 const SHELL_INDEX = `${BASE}index.html`;
 
 // skipWaiting() と clients.claim() は呼ばない(意図的)。
@@ -72,7 +72,7 @@ function isStaticAsset(pathname) {
   return (
     pathname.startsWith(`${BASE}assets/`) ||
     pathname.startsWith(`${BASE}generated/`) ||
-    pathname === `${BASE}favicon.svg` ||
+    pathname === `${BASE}icons/icon-192.png` ||
     pathname === `${BASE}manifest.webmanifest`
   );
 }
