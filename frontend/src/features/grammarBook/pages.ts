@@ -34,6 +34,12 @@ export function firstPageOfSection(pages: Page[], sectionIndex: number): number 
   return pages.findIndex((p) => p.kind === "section" && p.sectionIndex === sectionIndex);
 }
 
+/** 節の中の項目が載っているページ(0 始まり)。見つからなければ -1 */
+export function pageOfItem(pages: Page[], sectionIndex: number, itemIndex: number, perPage = ITEMS_PER_PAGE): number {
+  const part = Math.floor(itemIndex / perPage);
+  return pages.findIndex((p) => p.kind === "section" && p.sectionIndex === sectionIndex && p.part === part);
+}
+
 /**
  * 章を開いたときのページ(0 始まり)。
  * 問題の解答後のリンク(該当する節)があれば、その節の最初のページ。無ければ、しおりのページ。どちらも無ければ導入。

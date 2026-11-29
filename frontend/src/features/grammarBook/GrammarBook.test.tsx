@@ -1,14 +1,38 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import type { Chapter } from "../../content/grammarBook/types";
 import GrammarBook from "./GrammarBook";
+import { loadChapter } from "./loadChapter";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
 vi.mock("./loadChapter", () => ({
-  loadChapter: vi.fn(),
+  loadChapter: vi.fn(async () => null),
   hasChapter: (id: string) => id === "relative" || id === "tense",
 }));
+
+const RELATIVE: Chapter = {
+  id: "relative",
+  no: 19,
+  title: "関係詞",
+  lead: "関係詞の説明。",
+  sections: [
+    {
+      id: "pronoun",
+      title: "関係代名詞",
+      intro: "関係代名詞の基本。",
+      keywords: [],
+      items: [
+        { heading: "主格の who", explanation: "人を表す先行詞に使う。", examples: [] },
+        { heading: "所有格の whose", explanation: "持ち主を表す。", examples: [] },
+      ],
+    },
+  ],
+  summary: [],
+  quiz: [],
+};
 
 beforeEach(() => localStorage.clear());
 afterEach(cleanup);
@@ -46,5 +70,42 @@ describe("文法の教科書の目次", () => {
     expect(row.textContent).toContain("確認問題 8/10");
     expect(row.textContent).toContain("✓ 読了");
     expect(screen.getByText("読了 1 / 24章")).toBeTruthy();
+  });
+});
+
+describe("文法の教科書の検索", () => {
+  beforeEach(() => {
+    vi.mocked(loadChapter).mockImplementation(async (id) => (id === "relative" ? RELATIVE : null));
+  });
+
+  it("語を入れると、書けている章の本文から当たった場所を出し、項目のページへのリンクにする", async () => {
+    const user = userEvent.setup();
+    renderBook();
+    await user.type(screen.getByRole("searchbox", { name: "教科書を検索" }), "whose");
+
+    const mark = await screen.findByText("whose", { selector: "mark" });
+    expect(mark.closest("a")?.getAttribute("href")).toBe("/grammar-book/relative?section=pronoun&item=1");
+    expect(screen.getByText("1件")).toBeTruthy();
+    // 検索中は目次を出さない
+    expect(screen.queryByText("準備中")).toBeNull();
+  });
+
+  it("当たらないときは、そう出す", async () => {
+    const user = userEvent.setup();
+    renderBook();
+    await user.type(screen.getByRole("searchbox", { name: "教科書を検索" }), "zzz");
+
+    expect(await screen.findByText("「zzz」に当たる箇所はありません。")).toBeTruthy();
+  });
+
+  it("入力を消すと、目次に戻る", async () => {
+    const user = userEvent.setup();
+    renderBook();
+    const box = screen.getByRole("searchbox", { name: "教科書を検索" });
+    await user.type(box, "whose");
+    await screen.findByText("whose", { selector: "mark" });
+
+    await user.clear(box);
+    expect(screen.getAllByRole("listitem")).toHaveLength(24);
   });
 });

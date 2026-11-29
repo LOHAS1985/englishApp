@@ -136,6 +136,21 @@ describe("文法の教科書の章をページで読む", () => {
     expect(await screen.findByRole("heading", { name: "関係副詞" })).toBeTruthy();
     expect(pageLabel()).toBe("4 / 5");
   });
+
+  it("検索結果(?section=&item=)から開くと、その項目のページから始まる", async () => {
+    renderAt("/grammar-book/relative?section=pronoun&item=3");
+
+    expect(await screen.findByRole("heading", { name: "第19章 関係詞" })).toBeTruthy();
+    expect(pageLabel()).toBe("3 / 5");
+    expect(screen.getByRole("heading", { name: "前置詞+which" })).toBeTruthy();
+  });
+
+  it("項目の番号が無い・範囲外なら、節の最初のページから開く", async () => {
+    renderAt("/grammar-book/relative?section=pronoun&item=9");
+
+    expect(await screen.findByRole("heading", { name: "第19章 関係詞" })).toBeTruthy();
+    expect(pageLabel()).toBe("2 / 5");
+  });
 });
 
 describe("しおり", () => {

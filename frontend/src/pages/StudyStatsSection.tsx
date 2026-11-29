@@ -17,20 +17,62 @@ const accuracy = (t: StudyTotals) => (t.total === 0 ? null : Math.round((t.corre
 /** 弱点として出すのは、ある程度解いた形式だけ(1〜2問の結果で決めつけない) */
 const MIN_QUESTIONS_FOR_WEAKNESS = 5;
 
-/** 学習ログの集計(技能別の時間・正答率、日別の学習時間、苦手な形式、最近の履歴) */
-export default function StudyStatsSection() {
+/** 学習記録の見る場所。タブごとに分けて出す */
+export type StudyStatsPart = "overview" | "weak" | "history";
+
+/**
+ * 学習ログの集計。part で出す所を選ぶ。
+ * overview: 今日の学習・技能別・日別の学習時間 / weak: 正答率が低い形式 / history: 最近の学習
+ */
+export default function StudyStatsSection({ part }: { part: StudyStatsPart }) {
   const [summary, setSummary] = useState<StatsSummary | null>(null);
-  const [history, setHistory] = useState<StudyLogItem[]>([]);
+  const [history, setHistory] = useState<StudyLogItem[] | null>(null);
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetchStatsSummary()
-      .then(setSummary)
-      .catch((e: Error) => setError(e.message));
-    fetchStudyHistory()
-      .then(setHistory)
-      .catch(() => setHistory([]));
-  }, []);
+    if (part === "history") {
+      fetchStudyHistory()
+        .then(setHistory)
+        .catch(() => setHistory([]));
+    } else {
+      fetchStatsSummary()
+        .then(setSummary)
+        .catch((e: Error) => setError(e.message));
+    }
+  }, [part]);
+
+  if (part === "history") {
+    return (
+      <section className="mb-8">
+        <h2 className="font-serif text-xl text-slate-900 mb-3">最近の学習</h2>
+        {history === null ? (
+          <p className="text-sm text-slate-400">読み込み中…</p>
+        ) : history.length === 0 ? (
+          <p className="text-sm text-slate-500">まだ記録がありません。</p>
+        ) : (
+          <div className="bg-white border border-slate-200 rounded-md divide-y divide-slate-100">
+            {history.map((h) => (
+              <div key={h.id} className="flex items-center justify-between px-4 py-2 text-sm gap-3">
+                <span className="font-mono text-xs text-slate-400 shrink-0">
+                  {new Date(h.createdAt).toLocaleString("ja-JP", {
+                    month: "numeric",
+                    day: "numeric",
+                    hour: "2-digit",
+                    minute: "2-digit",
+                  })}
+                </span>
+                <span className="flex-1 truncate">{TYPE_LABELS[h.type] ?? h.type}</span>
+                <span className="font-mono text-xs text-slate-500 shrink-0">
+                  {h.correct !== null && h.total !== null ? `${h.correct}/${h.total}・` : ""}
+                  {Math.max(1, minutes(h.durationSeconds))}分
+                </span>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  }
 
   if (error) return <p className="text-sm text-[#c0392b] mb-8">{error}</p>;
   if (!summary) return <p className="text-sm text-slate-400 mb-8">学習記録を読み込み中…</p>;
@@ -44,6 +86,33 @@ export default function StudyStatsSection() {
     .sort((a, b) => a.rate - b.rate)
     .slice(0, 3);
   const reviewDue = Object.values(summary.review).reduce((a, r) => a + r.due, 0);
+
+  if (part === "weak") {
+    return (
+      <section className="mb-8">
+        <h2 className="font-serif text-xl text-slate-900 mb-3">正答率が低い形式(30日)</h2>
+        {weakTypes.length === 0 ? (
+          <p className="text-sm text-slate-500">{MIN_QUESTIONS_FOR_WEAKNESS}問以上で表示されます</p>
+        ) : (
+          <div className="space-y-2">
+            {weakTypes.map((t) => (
+              <div key={t.type} className="bg-white border border-slate-200 rounded-md px-4 py-3">
+                <div className="flex justify-between text-sm mb-1">
+                  <span>{TYPE_LABELS[t.type] ?? t.type}</span>
+                  <span className="font-mono">
+                    {t.rate}%<span className="text-slate-400">({t.total}問)</span>
+                  </span>
+                </div>
+                <div className="h-1.5 bg-slate-100 rounded">
+                  <div className="h-1.5 bg-[#c0392b] rounded" style={{ width: `${t.rate}%` }} />
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  }
 
   return (
     <>
@@ -145,56 +214,6 @@ export default function StudyStatsSection() {
             ))}
           </div>
         </div>
-      </section>
-
-      <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">正答率が低い形式(30日)</h2>
-        {weakTypes.length === 0 ? (
-          <p className="text-sm text-slate-500">{MIN_QUESTIONS_FOR_WEAKNESS}問以上で表示されます</p>
-        ) : (
-          <div className="space-y-2">
-            {weakTypes.map((t) => (
-              <div key={t.type} className="bg-white border border-slate-200 rounded-md px-4 py-3">
-                <div className="flex justify-between text-sm mb-1">
-                  <span>{TYPE_LABELS[t.type] ?? t.type}</span>
-                  <span className="font-mono">
-                    {t.rate}%<span className="text-slate-400">({t.total}問)</span>
-                  </span>
-                </div>
-                <div className="h-1.5 bg-slate-100 rounded">
-                  <div className="h-1.5 bg-[#c0392b] rounded" style={{ width: `${t.rate}%` }} />
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-      </section>
-
-      <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">最近の学習</h2>
-        {history.length === 0 ? (
-          <p className="text-sm text-slate-500">まだ記録がありません。</p>
-        ) : (
-          <div className="bg-white border border-slate-200 rounded-md divide-y divide-slate-100">
-            {history.map((h) => (
-              <div key={h.id} className="flex items-center justify-between px-4 py-2 text-sm gap-3">
-                <span className="font-mono text-xs text-slate-400 shrink-0">
-                  {new Date(h.createdAt).toLocaleString("ja-JP", {
-                    month: "numeric",
-                    day: "numeric",
-                    hour: "2-digit",
-                    minute: "2-digit",
-                  })}
-                </span>
-                <span className="flex-1 truncate">{TYPE_LABELS[h.type] ?? h.type}</span>
-                <span className="font-mono text-xs text-slate-500 shrink-0">
-                  {h.correct !== null && h.total !== null ? `${h.correct}/${h.total}・` : ""}
-                  {Math.max(1, minutes(h.durationSeconds))}分
-                </span>
-              </div>
-            ))}
-          </div>
-        )}
       </section>
     </>
   );

@@ -55,6 +55,18 @@ test.describe("文法の教科書", () => {
     await expect(page.getByLabel("ページ", { exact: true })).not.toHaveText("1 / 28");
   });
 
+  test("目次の検索で語を探し、当たった節のページを開ける", async ({ page }) => {
+    await mockApi(page);
+    await page.goto(`${BASE}/grammar-book`);
+
+    await page.getByRole("searchbox", { name: "教科書を検索" }).fill("先行詞と格");
+    const hit = page.getByRole("link").filter({ hasText: "先行詞と格" }).first();
+    await expect(hit).toBeVisible();
+    await hit.click();
+
+    await expect(page.getByRole("heading", { name: "関係代名詞の基本:先行詞と格" })).toBeVisible();
+  });
+
   test("スマホの幅でも横にはみ出さない", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
     await mockApi(page);

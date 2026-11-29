@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Item, Section } from "../../content/grammarBook/types";
-import { buildPages, firstPageOfSection, itemsOnPage, startPage } from "./pages";
+import { buildPages, firstPageOfSection, itemsOnPage, pageOfItem, startPage } from "./pages";
 
 const item = (n: number): Item => ({ heading: `項目${n}`, explanation: "", examples: [] });
 const section = (id: string, items: number): Section => ({
@@ -39,6 +39,22 @@ describe("itemsOnPage", () => {
     const second = pages[2] as Extract<(typeof pages)[number], { kind: "section" }>;
     expect(itemsOnPage(chapter.sections[0], first).map((i) => i.heading)).toEqual(["項目1", "項目2", "項目3"]);
     expect(itemsOnPage(chapter.sections[0], second).map((i) => i.heading)).toEqual(["項目4"]);
+  });
+});
+
+describe("pageOfItem", () => {
+  const pages = buildPages(chapter);
+
+  it("項目のあるページを返す(3つごとにページが変わる)", () => {
+    expect(pageOfItem(pages, 0, 0)).toBe(1);
+    expect(pageOfItem(pages, 0, 2)).toBe(1);
+    expect(pageOfItem(pages, 0, 3)).toBe(2);
+    expect(pageOfItem(pages, 1, 0)).toBe(3);
+  });
+
+  it("節に無い項目なら -1", () => {
+    expect(pageOfItem(pages, 1, 5)).toBe(-1);
+    expect(pageOfItem(pages, 9, 0)).toBe(-1);
   });
 });
 

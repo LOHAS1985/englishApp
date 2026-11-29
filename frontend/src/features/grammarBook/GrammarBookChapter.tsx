@@ -8,9 +8,15 @@ import { SectionPage } from "./BookParts";
 import ChapterQuiz from "./ChapterQuiz";
 import { loadProgress, setRead, toggleBookmark } from "./bookProgress";
 import { loadChapter } from "./loadChapter";
-import { ITEMS_PER_PAGE, buildPages, firstPageOfSection, itemsOnPage, startPage } from "./pages";
+import { ITEMS_PER_PAGE, buildPages, firstPageOfSection, itemsOnPage, pageOfItem, startPage, type Page } from "./pages";
 import RichText, { Inline } from "./RichText";
 import { sectionForPoint } from "./sectionFor";
+
+/** 検索結果から開くときの場所(?section=節の ID&item=項目の番号) */
+interface SearchTarget {
+  section: string | null;
+  item: string | null;
+}
 
 /** 文法の教科書の1章。ページごとに読む(導入 → 節ごとのページ → まとめ・確認問題)。しおりで読んだところを残せる */
 export default function GrammarBookChapter() {
@@ -18,6 +24,8 @@ export default function GrammarBookChapter() {
   const [searchParams] = useSearchParams();
   // 問題の解答後のリンクは ?point=(文法項目)を付ける。該当する節のページから開く
   const point = searchParams.get("point");
+  // 検索結果のリンクは ?section=&item= を付ける。その項目のページから開く
+  const target: SearchTarget = { section: searchParams.get("section"), item: searchParams.get("item") };
   const info = chapterById(chapterId);
 
   // loaded.chapter が null なら、まだ書かれていない章。loaded が別の章のものなら、読み込み中
@@ -55,7 +63,17 @@ export default function GrammarBookChapter() {
     );
   }
 
-  return <ChapterReader chapter={chapter} point={point} progress={progress} setProgress={setProgress} moved={moved} setMoved={setMoved} />;
+  return (
+    <ChapterReader
+      chapter={chapter}
+      point={point}
+      target={target}
+      progress={progress}
+      setProgress={setProgress}
+      moved={moved}
+      setMoved={setMoved}
+    />
+  );
 }
 
 function Shell({ children }: { children: ReactNode }) {
@@ -72,9 +90,22 @@ function Shell({ children }: { children: ReactNode }) {
   );
 }
 
+/** 検索結果から開いたときのページ。項目が分かればその項目のページ、無ければ節の最初のページ。該当が無ければ null */
+function searchTargetPage(pages: Page[], chapter: Chapter, target: SearchTarget): number | null {
+  if (target.section === null) return null;
+  const sectionIndex = chapter.sections.findIndex((s) => s.id === target.section);
+  if (sectionIndex < 0) return null;
+  const itemIndex = target.item !== null && /^\d+$/.test(target.item) ? Number(target.item) : -1;
+  const itemPage = itemIndex >= 0 ? pageOfItem(pages, sectionIndex, itemIndex) : -1;
+  if (itemPage >= 0) return itemPage;
+  const first = firstPageOfSection(pages, sectionIndex);
+  return first >= 0 ? first : null;
+}
+
 function ChapterReader({
   chapter,
   point,
+  target,
   progress,
   setProgress,
   moved,
@@ -82,6 +113,7 @@ function ChapterReader({
 }: {
   chapter: Chapter;
   point: string | null;
+  target: SearchTarget;
   progress: ReturnType<typeof loadProgress>;
   setProgress: (p: ReturnType<typeof loadProgress>) => void;
   moved: { chapterId: string; index: number } | null;
@@ -93,7 +125,9 @@ function ChapterReader({
   const bookmark = progress[chapter.id]?.bookmark;
   const read = progress[chapter.id]?.read === true;
 
-  const start = startPage(pages, highlightIndex === -1 ? null : highlightIndex, bookmark?.page ?? null);
+  const start =
+    searchTargetPage(pages, chapter, target) ??
+    startPage(pages, highlightIndex === -1 ? null : highlightIndex, bookmark?.page ?? null);
   const current = Math.min(
     moved?.chapterId === chapter.id ? moved.index : start,
     pages.length - 1,
