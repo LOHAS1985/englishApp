@@ -4,7 +4,7 @@ import ListeningPlayer from "./ListeningPlayer";
 import { warmUpListeningAudio } from "./audioPrepare";
 import { splitPart2Script } from "./part2Script";
 
-const TYPES = ["toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
+const TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 const PART2 = "toeic-part2";
 
 export default function Listening() {

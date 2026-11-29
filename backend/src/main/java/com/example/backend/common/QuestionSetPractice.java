@@ -1,6 +1,7 @@
 package com.example.backend.common;
 
 import com.example.backend.common.QuestionSetBank.QuestionSet;
+import com.example.backend.common.QuestionSetBank.SetImage;
 import com.example.backend.common.QuestionSetBank.SetQuestion;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.review.ReviewService;
@@ -32,7 +33,8 @@ public class QuestionSetPractice {
       String graphic,
       List<SetQuestionView> questions,
       int difficulty,
-      String theme) {
+      String theme,
+      SetImage image) {
   }
 
   public record SetQuestionView(String question, List<String> choices) {
@@ -58,8 +60,8 @@ public class QuestionSetPractice {
       String translation) {
   }
 
-  /** 問いかけと選択肢を音声だけで出す形式(TOEIC Part 2)。解答前は文字を渡さない */
-  private static final Set<String> AUDIO_ONLY_TYPES = Set.of("toeic-part2");
+  /** 問いかけと選択肢を音声だけで出す形式(TOEIC Part 1・2)。解答前は文字を渡さない */
+  private static final Set<String> AUDIO_ONLY_TYPES = Set.of("toeic-part1", "toeic-part2");
 
   /** 問いかけと選択肢が音声だけの形式か(解答前に文字を渡さないための判定。模試も同じ判定を使う) */
   public static boolean isAudioOnly(String type) {
@@ -109,7 +111,7 @@ public class QuestionSetPractice {
             : new SetQuestionView(q.question(), q.choices()))
         .toList();
     return new QuestionSetView(set.id(), set.type(), set.title(), set.passage(), set.situation(), set.graphic(),
-        questions, bank.difficulty(set.id()), set.theme());
+        questions, bank.difficulty(set.id()), set.theme(), set.image());
   }
 
   /** この解答を、すでに保存したか(画面の送信待ちの列が再送したとき)。保存済みなら記録を追加しない */

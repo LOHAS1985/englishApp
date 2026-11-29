@@ -41,6 +41,8 @@ export interface LocalQuestionSet {
   passage: string | null;
   situation: string | null;
   graphic: string | null;
+  /** 写真を見る問題(TOEIC Part 1)の写真。無ければ null */
+  image: { src: string; credit: string } | null;
   script: string | null;
   translation: string | null;
   questions: LocalSetQuestion[];
@@ -184,7 +186,7 @@ export async function gradeChoiceQuestion(
 type SetFeature = "reading" | "listening";
 
 /** 問いかけと選択肢を音声だけで出す形式。解答前は文字を渡さない(サーバーの QuestionSetPractice と同じ) */
-const AUDIO_ONLY_TYPES = new Set(["toeic-part2"]);
+const AUDIO_ONLY_TYPES = new Set(["toeic-part1", "toeic-part2"]);
 
 export async function countSetTypes(feature: SetFeature) {
   const counts: Record<string, number> = {};
@@ -231,6 +233,7 @@ export async function pickQuestionSet(
     passage: set.passage,
     situation: set.situation,
     graphic: set.graphic,
+    image: set.image,
     questions: set.questions.map((q) =>
       audioOnly
         ? { question: "", choices: q.choices.map(() => "") }

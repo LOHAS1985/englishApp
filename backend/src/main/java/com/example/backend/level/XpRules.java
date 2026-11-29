@@ -41,6 +41,7 @@ public final class XpRules {
   static final Map<String, Integer> BASE_XP = Map.ofEntries(
       Map.entry("vocab", 8),
       Map.entry("toeic-part5", 8),
+      Map.entry("toeic-part1", 8),
       Map.entry("toeic-part2", 8),
       Map.entry("toeic-part3", 12),
       Map.entry("toeic-part4", 12),

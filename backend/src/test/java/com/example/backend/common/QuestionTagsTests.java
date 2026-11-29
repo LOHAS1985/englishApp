@@ -100,7 +100,7 @@ class QuestionTagsTests {
       }
       byType.forEach((type, counts) -> {
         System.out.println(type + ": " + counts);
-        assertThat(counts).as(type).hasSizeGreaterThanOrEqualTo(type.equals("eiken-cloze") || type.equals("eiken-part3") ? 1 : 2);
+        assertThat(counts).as(type).hasSizeGreaterThanOrEqualTo(type.equals("eiken-cloze") || type.equals("eiken-part3") || type.equals("toeic-part1") ? 1 : 2);
       });
     }
   }

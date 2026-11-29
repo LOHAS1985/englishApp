@@ -17,6 +17,8 @@ export interface QuestionSetView {
   situation: string | null;
   /** TOEIC Part 3/4 の図表問題で見る表・図。等幅フォントで表示する */
   graphic: string | null;
+  /** 写真を見る問題(TOEIC Part 1)の写真。無ければ null。src は public/ からの相対パス */
+  image: { src: string; credit: string } | null;
   questions: SetQuestionView[];
   /** 1=基礎 / 2=標準 / 3=発展 / 4=難関 / 5=最難関 */
   difficulty: number;

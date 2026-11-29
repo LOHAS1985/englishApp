@@ -13,7 +13,7 @@ import { countSetTypes, gradeQuestionSet, pickChoiceQuestion, pickQuestionSet } 
 import { resetSeen } from "../shared/sessionSeen";
 
 const READING_TYPES = ["toeic-part6", "toeic-part7", "eiken-cloze", "eiken-long"];
-const LISTENING_TYPES = ["toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
+const LISTENING_TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 
 describe("セット問題の形式別の問題集", () => {
   beforeEach(() => vi.mocked(enqueueAnswer).mockClear());

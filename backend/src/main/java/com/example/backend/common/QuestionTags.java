@@ -95,6 +95,10 @@ public final class QuestionTags {
   public static String setQuestionType(String type, String question, List<String> choices) {
     String q = question == null ? "" : question.trim();
     String lower = q.toLowerCase(Locale.ROOT);
+    if ("toeic-part1".equals(type)) {
+      // 写真の描写は、問い方が1つだけ(Which statement best describes the picture?)
+      return "写真の描写";
+    }
     if ("toeic-part2".equals(type)) {
       return part2Form(lower);
     }

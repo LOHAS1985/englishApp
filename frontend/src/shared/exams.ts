@@ -29,6 +29,7 @@ export const EXAM_MENUS: ExamMenu[] = [
         skill: "リスニング",
         icon: "🎧",
         items: [
+          { label: "Part 1 写真描写問題", path: "/listening?type=toeic-part1" },
           { label: "Part 2 応答問題", path: "/listening?type=toeic-part2" },
           { label: "Part 3 会話問題", path: "/listening?type=toeic-part3" },
           { label: "Part 4 説明文問題", path: "/listening?type=toeic-part4" },
@@ -94,6 +95,7 @@ export const EXAM_MENUS: ExamMenu[] = [
 
 /** 学習ログの形式(type)の表示名 */
 export const TYPE_LABELS: Record<string, string> = {
+  "toeic-part1": "TOEIC Part 1",
   "toeic-part2": "TOEIC Part 2",
   "toeic-part3": "TOEIC Part 3",
   "toeic-part4": "TOEIC Part 4",

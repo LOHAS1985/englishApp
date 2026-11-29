@@ -257,6 +257,17 @@ export default function PracticeSetPage({
                 </p>
               )}
 
+              {set.image && (
+                <figure className="mb-4">
+                  <img
+                    src={`${import.meta.env.BASE_URL}${set.image.src}`}
+                    alt="問題の写真"
+                    className="w-full max-h-96 object-contain rounded border border-slate-200 bg-white"
+                  />
+                  <figcaption className="mt-1 text-xs text-slate-500">写真: {set.image.credit}</figcaption>
+                </figure>
+              )}
+
               {set.graphic && (
                 <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
                   {set.graphic}

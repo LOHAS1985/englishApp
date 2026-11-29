@@ -16,6 +16,7 @@ const set = (id: string): QuestionSetView => ({
   passage: null,
   situation: null,
   graphic: null,
+  image: null,
   questions: [{ question: `Question of ${id}`, choices: ["one", "two", "three", "four"] }],
   difficulty: 2,
   theme: null,

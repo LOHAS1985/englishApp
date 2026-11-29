@@ -30,7 +30,7 @@ class QuestionBanksTests {
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
   private static final List<String> LETTERS = List.of("A", "B", "C", "D");
   private static final Set<String> READING_TYPES = Set.of("toeic-part6", "toeic-part7", "eiken-cloze", "eiken-long");
-  private static final Set<String> LISTENING_TYPES = Set.of("toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1",
+  private static final Set<String> LISTENING_TYPES = Set.of("toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1",
       "eiken-part2", "eiken-part3");
 
   @Test
@@ -121,6 +121,7 @@ class QuestionBanksTests {
    */
   private static final java.util.Map<String, Integer> LONGEST_CORRECT_CEILING_PERCENT = java.util.Map.ofEntries(
       java.util.Map.entry("eiken-long", 86),
+      java.util.Map.entry("toeic-part1", 60),
       java.util.Map.entry("toeic-part2", 75),
       java.util.Map.entry("eiken-part1", 56),
       java.util.Map.entry("eiken-part2", 52),

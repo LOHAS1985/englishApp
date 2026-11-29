@@ -26,12 +26,19 @@ public class QuestionSetBank {
   }
 
   /**
+   * 写真の問題の写真。src は画面の基準パス(public/ からの相対パス)、credit は出典とライセンス(CC BY 系は表示が必要)
+   */
+  public record SetImage(String src, String credit) {
+  }
+
+  /**
    * @param passage    リーディングの本文(Part 6 の空所は [1] [2] ... と表記)。リスニングでは null
    * @param script     リスニングの台本("Man: ..." のように話者ラベル付き)。リーディングでは null
    * @param situation  英検リスニング Part 3 の状況説明など、画面に先に表示する文。不要なら null
    * @param graphic    TOEIC Part 3/4 の図表問題で見る表・図(等幅フォントで表示するテキスト)。不要なら null
    * @param difficulty 難易度(1〜3)。省略時は Difficulty が形式ごとに推定する
    * @param theme      話題({@link Themes} のいずれか)。英検の大問2・3・リスニング Part 2 は必須(話題の偏りをテストで検査)
+   * @param image      写真を見る問題(TOEIC Part 1)の写真。無ければ null
    */
   public record QuestionSet(
       String id,
@@ -44,7 +51,8 @@ public class QuestionSetBank {
       String translation,
       List<SetQuestion> questions,
       Integer difficulty,
-      String theme) {
+      String theme,
+      SetImage image) {
   }
 
   private final Map<String, QuestionSet> byId;
