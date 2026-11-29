@@ -24,8 +24,10 @@ class BundledWordsTests {
   private final List<BundledWord> all = new BundledWordBank(MAPPER).all();
 
   @Test
-  void bundledListHasSevenHundredWords() {
-    assertThat(all).hasSize(700);
+  void bundledListKeepsAtLeastTheFirstSevenHundredWords() {
+    // 語は words-00N.json を足して増やすので、件数は固定しない(固定すると追加のたびにこのテストが落ちる)。
+    // 既存の語を消していないこと(w0001〜w0700 が残っていること)だけを確かめる。連番の抜けは idsAreSequentialFromW0001 が検出する
+    assertThat(all.size()).isGreaterThanOrEqualTo(700);
   }
 
   @Test
