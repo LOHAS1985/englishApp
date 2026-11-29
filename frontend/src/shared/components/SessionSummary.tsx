@@ -1,4 +1,5 @@
 import { accuracyPercent, formatStudyTime, type Tally } from "../sessionTally";
+import Otter from "./Otter";
 
 interface Props {
   tally: Tally;
@@ -13,6 +14,9 @@ export default function SessionSummary({ tally, extra, onContinue, onHome }: Pro
   const accuracy = accuracyPercent(tally);
   return (
     <div role="status" aria-live="polite">
+      <div className="mb-2 flex justify-center">
+        <Otter size={120} mood="happy" />
+      </div>
       <h2 className="font-serif text-xl text-slate-900 mb-4">今回の練習</h2>
       <dl className="grid grid-cols-3 gap-3 mb-4">
         <div className="border border-slate-200 rounded p-3">
