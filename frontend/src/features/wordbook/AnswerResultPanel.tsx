@@ -18,46 +18,60 @@ interface Props {
 /** 単語帳の解答後の表示。正誤・正解・訳・品詞ごとの意味・例文・色・次の問題 */
 export default function AnswerResultPanel({ result, revealed, color, onColorChange, onNext, nextButtonRef }: Props) {
   return (
-    <div className="mt-6 text-sm leading-relaxed">
-      {!revealed && (
-        <p className={`font-semibold ${result.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
-          {result.correct ? "正解" : "不正解"}
-        </p>
-      )}
-      {!result.correct && (
-        <p className="text-slate-600 mt-1">
-          正解: <span className="font-semibold text-slate-900">{result.correctAnswer}</span>
-        </p>
-      )}
-      <p className="text-slate-700 mt-3 flex flex-wrap items-center gap-2">
-        <PronounceButton word={result.word} />
-        {result.word}
-        {result.meaningJa && <span className="text-slate-500 ml-2">{result.meaningJa}</span>}
-      </p>
-      {result.senses && result.senses.length > 0 && (
-        <div className="mt-3">
-          {/* 出題の意味だけで覚えないよう、ほかの品詞・意味も出す */}
-          <p className="text-xs text-slate-500 mb-1">品詞ごとの意味</p>
-          <SenseList senses={result.senses} />
-        </div>
-      )}
-      {result.exampleEn && (
-        <p className="text-slate-600 mt-2 flex items-start gap-2">
-          <span className="flex-1">{result.exampleEn}</span>
-          <PronounceButton word={result.exampleEn} label="例文を再生" />
-        </p>
-      )}
-      {result.exampleJa && <p className="text-slate-500 mt-1">{result.exampleJa}</p>}
+    <div className="mt-6 space-y-3 text-sm leading-relaxed">
+      {/* 結果: 正誤と正解 */}
+      <section className="rounded border border-slate-200 bg-white p-4">
+        {!revealed && (
+          <p className={`font-semibold ${result.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
+            {result.correct ? "正解" : "不正解"}
+          </p>
+        )}
+        {!result.correct && (
+          <p className={`text-slate-600 ${revealed ? "" : "mt-1"}`}>
+            正解: <span className="font-semibold text-slate-900">{result.correctAnswer}</span>
+          </p>
+        )}
+      </section>
 
-      <div className="mt-5">
+      {/* 単語: 語・訳・品詞ごとの意味 */}
+      <section className="rounded border border-slate-200 bg-white p-4">
+        <p className="text-slate-700 flex flex-wrap items-center gap-2">
+          <PronounceButton word={result.word} />
+          {result.word}
+          {result.meaningJa && <span className="text-slate-500 ml-2">{result.meaningJa}</span>}
+        </p>
+        {result.senses && result.senses.length > 0 && (
+          <div className="mt-3">
+            {/* 出題の意味だけで覚えないよう、ほかの品詞・意味も出す */}
+            <p className="text-xs text-slate-500 mb-1">品詞ごとの意味</p>
+            <SenseList senses={result.senses} />
+          </div>
+        )}
+      </section>
+
+      {/* 例文: 英文と訳 */}
+      {(result.exampleEn || result.exampleJa) && (
+        <section className="rounded border border-slate-200 bg-white p-4">
+          {result.exampleEn && (
+            <p className="text-slate-600 flex items-start gap-2">
+              <span className="flex-1">{result.exampleEn}</span>
+              <PronounceButton word={result.exampleEn} label="例文を再生" />
+            </p>
+          )}
+          {result.exampleJa && <p className="text-slate-500 mt-1">{result.exampleJa}</p>}
+        </section>
+      )}
+
+      {/* この単語の扱い: 色(切り替え方は今のまま) */}
+      <section className="rounded border border-slate-200 bg-white p-4">
         <p className="text-xs text-slate-500 mb-2">この単語の色</p>
         <ColorButtons value={color} onChange={onColorChange} />
-      </div>
+      </section>
 
       <button
         ref={nextButtonRef}
         onClick={onNext}
-        className="mt-6 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
+        className="w-full text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
       >
         次の問題
       </button>
