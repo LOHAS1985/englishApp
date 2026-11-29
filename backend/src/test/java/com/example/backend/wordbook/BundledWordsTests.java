@@ -24,8 +24,12 @@ class BundledWordsTests {
   private final List<BundledWord> all = new BundledWordBank(MAPPER).all();
 
   @Test
-  void bundledListHasSevenHundredWords() {
-    assertThat(all).hasSize(700);
+  void bundledListHasAtLeastSevenHundredWordsWithSequentialIds() {
+    // 毎日100語ずつ足すので、語数は固定しない。id は w0001 からの連番(足すときの番号の付け間違いに気づくため)
+    assertThat(all).hasSizeGreaterThanOrEqualTo(700);
+    for (int i = 0; i < all.size(); i++) {
+      assertThat(all.get(i).id()).as(i + 1 + " 番目の id").isEqualTo("w%04d".formatted(i + 1));
+    }
   }
 
   @Test
