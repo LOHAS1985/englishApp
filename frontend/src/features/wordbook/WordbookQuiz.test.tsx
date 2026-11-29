@@ -28,6 +28,7 @@ const question = (wordId: number, word: string): WordbookChoiceQuestion => ({
   wordId,
   word,
   choices: ["延期する", "促進する", "放棄する", "緩和する"],
+  level: null,
 });
 
 const RESULT: WordbookAnswerResult = {
@@ -181,6 +182,7 @@ describe("単語帳: 読み方の再生", () => {
         sentence: "Attendance is _____ for all new employees.",
         translation: "出席は、すべての新入社員に義務づけられている。",
         hint: "m________ (9文字)",
+        level: null,
       })
       .mockReturnValue(new Promise(() => {}));
 
@@ -213,6 +215,7 @@ describe("単語帳の穴埋め: ヒント", () => {
         sentence: "Attendance is _____ for all new employees.",
         translation: "出席は、すべての新入社員に義務づけられている。",
         hint: "m________ (9文字)",
+        level: null,
       })
       .mockReturnValue(new Promise(() => {}));
 
@@ -302,6 +305,7 @@ describe("単語帳: 答えを見る", () => {
         sentence: "Attendance is _____ for all new employees.",
         translation: "出席は、すべての新入社員に義務づけられている。",
         hint: "m________ (9文字)",
+        level: null,
       })
       .mockReturnValue(new Promise(() => {}));
     vi.mocked(submitWordbookFill).mockReset().mockResolvedValue({
@@ -363,5 +367,15 @@ describe("単語帳: ホームに戻るまで、出した語を出し直さな�
     const last = vi.mocked(fetchWordbookChoice).mock.calls.at(-1)?.[0] ?? [];
     expect(last.length).toBeGreaterThan(5);
     expect(last).toEqual(expect.arrayContaining([1, 2, 3, 4, 5, 6, 7]));
+  });
+});
+
+describe("単語帳: 出題の画面に水準を出す", () => {
+  it("問題番号の横に、水準を点数で出す", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce({ ...question(1, "defer"), level: 3 })
+      .mockReturnValue(new Promise(() => {}));
+    renderQuiz();
+    expect(await screen.findByText("860点")).toBeTruthy();
   });
 });

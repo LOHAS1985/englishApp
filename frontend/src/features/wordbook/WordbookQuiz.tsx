@@ -13,6 +13,7 @@ import AnswerResultPanel from "./AnswerResultPanel";
 import { type Kind, type Question, fetchQuestion } from "./wordbookQuestion";
 import PronounceButton from "./PronounceButton";
 import { pronounce } from "./pronounce";
+import { LEVEL_LABELS } from "./wordbookRules";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
@@ -221,7 +222,15 @@ export default function WordbookQuiz() {
             <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline">
               ← 単語帳へ戻る
             </button>
-            {count > 0 && <span className="text-sm text-slate-500">{count}問目</span>}
+            {count > 0 && (
+              <span className="text-sm text-slate-500">
+                {count}問目
+                {/* 水準(登録した語には無い) */}
+                {question?.data.level != null && LEVEL_LABELS[question.data.level] && (
+                  <span className="ml-2">{LEVEL_LABELS[question.data.level]}</span>
+                )}
+              </span>
+            )}
           </div>
 
           {loading && <p className="text-sm text-slate-400">出題中…</p>}
