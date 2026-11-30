@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Otter from "../../shared/components/Otter";
-import type { MockPartScore, MockResult, MockSectionScore } from "../../api/client";
+import type { MockPartScore, MockResult, MockSectionScore, MockWritingScore } from "../../api/client";
 import { TYPE_LABELS } from "../../shared/exams";
 
 /** 推定点と目標(930 点)の差。プラスなら目標を上回っている */
@@ -10,25 +10,28 @@ const diffText = (value: number, target: number) => (value >= target ? `+${value
  * 模試の結果。推定点は仮の換算による参考値なので、どの画面でも「参考値」と分かる書き方にする。
  */
 export default function MockResultView({ result, onRetry }: { result: MockResult; onRetry: () => void }) {
+  const eiken = result.exam === "eiken";
   return (
     <div>
       <h1 className="font-serif text-2xl text-slate-900 mb-6">模試の結果</h1>
       <div className="mb-6 flex justify-center">
         <Otter size={96} mood="happy" />
       </div>
-
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
-        <ScoreCard label="リスニング" score={result.listening} />
-        <ScoreCard label="リーディング" score={result.reading} />
-        <div className="border border-slate-200 rounded-md p-4 bg-slate-50">
-          <p className="text-xs text-slate-500">合計(推定・参考値)</p>
-          <p className="font-mono text-3xl font-semibold text-slate-900 mt-1">{result.estimatedTotal}</p>
-          <p className="text-xs text-slate-500 mt-1">
-            目標 {result.targetTotal} 点(差 <span className="font-mono">{diffText(result.estimatedTotal, result.targetTotal)}</span>)
-          </p>
+      {eiken ? (
+        <EikenSummary result={result} />
+      ) : (
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+          <ScoreCard label="リスニング" score={result.listening} />
+          <ScoreCard label="リーディング" score={result.reading} />
+          <div className="border border-slate-200 rounded-md p-4 bg-slate-50">
+            <p className="text-xs text-slate-500">合計(推定・参考値)</p>
+            <p className="font-mono text-3xl font-semibold text-slate-900 mt-1">{result.estimatedTotal}</p>
+            <p className="text-xs text-slate-500 mt-1">
+              目標 {result.targetTotal} 点(差 <span className="font-mono">{diffText(result.estimatedTotal, result.targetTotal)}</span>)
+            </p>
+          </div>
         </div>
-      </div>
-
+      )}
       <h2 className="font-serif text-lg text-slate-900 mb-2">形式ごとの正解数</h2>
       <table className="w-full text-sm mb-6">
         <tbody>
@@ -53,6 +56,75 @@ export default function MockResultView({ result, onRetry }: { result: MockResult
         </Link>
       </div>
     </div>
+  );
+}
+
+/** 英検: 筆記(語彙・長文)とリスニングの正答率、ライティングの得点。合格の目安(正答率)は参考値 */
+function EikenSummary({ result }: { result: MockResult }) {
+  const writing = result.writing ?? [];
+  const scored = writing.filter((w) => w.scored);
+  const writingScore = scored.reduce((sum, w) => sum + w.score, 0);
+  const writingMax = scored.reduce((sum, w) => sum + w.max, 0);
+  return (
+    <div className="mb-6">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+        <RateCard label="筆記(語彙・長文)" score={result.reading} />
+        <RateCard label="リスニング" score={result.listening} />
+        <div className="border border-slate-200 rounded-md p-4 bg-slate-50">
+          <p className="text-xs text-slate-500">ライティング</p>
+          <p className="font-mono text-3xl font-semibold text-slate-900 mt-1">
+            {scored.length === 0 ? "—" : writingScore}
+            {scored.length > 0 && <span className="text-sm text-slate-400"> / {writingMax}</span>}
+          </p>
+          <p className="text-xs text-slate-500 mt-1">要約・意見論述 各16点満点</p>
+        </div>
+      </div>
+      <p className="text-sm text-slate-700 mb-4">
+        正答率(筆記・リスニングの合計){" "}
+        <span className="font-mono font-semibold">{result.estimatedTotal}%</span>
+        <span className="text-slate-500">(合格の目安 {result.targetTotal}%・参考値)</span>
+      </p>
+      {writing.length > 0 && (
+        <table className="w-full text-sm">
+          <tbody>
+            {writing.map((w) => (
+              <WritingRow key={w.type} writing={w} />
+            ))}
+          </tbody>
+        </table>
+      )}
+    </div>
+  );
+}
+
+function RateCard({ label, score }: { label: string; score: MockSectionScore }) {
+  const reached = score.estimated >= score.target;
+  return (
+    <div className="border border-slate-200 rounded-md p-4">
+      <p className="text-xs text-slate-500">{label}</p>
+      <p className="font-mono text-3xl font-semibold text-slate-900 mt-1">{score.estimated}%</p>
+      <p className="text-xs text-slate-500 mt-1">
+        目安 {score.target}%({reached ? <span className="text-[#6a8a3e] font-semibold">到達</span> : `あと ${score.target - score.estimated} 点`})
+      </p>
+      <p className="text-xs text-slate-500 mt-2">
+        正解 <span className="font-mono">{score.correct} / {score.total}</span>
+      </p>
+    </div>
+  );
+}
+
+function WritingRow({ writing }: { writing: MockWritingScore }) {
+  return (
+    <tr className="border-b border-slate-100 align-top">
+      <td className="py-2 pr-3">
+        {TYPE_LABELS[writing.type] ?? writing.type}
+        <span className="block text-xs text-slate-500">{writing.title}</span>
+      </td>
+      <td className="py-2 font-mono text-right whitespace-nowrap">
+        {writing.scored ? `${writing.score} / ${writing.max}` : "採点なし"}
+        {writing.note && <span className="block text-xs text-slate-500 font-sans whitespace-normal">{writing.note}</span>}
+      </td>
+    </tr>
   );
 }
 

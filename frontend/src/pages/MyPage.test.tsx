@@ -66,7 +66,8 @@ describe("学習記録のタブ", () => {
     await user.click(tab("単語帳・模試"));
     const panel = within(screen.getByRole("tabpanel"));
     expect(panel.getByText("単語帳の中身")).toBeTruthy();
-    expect(panel.getByText("模試の中身")).toBeTruthy();
+    // TOEIC と英検の模試の履歴
+    expect(panel.getAllByText("模試の中身")).toHaveLength(2);
     expect(panel.queryByText("レベルの中身")).toBeNull();
   });
 });

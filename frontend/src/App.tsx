@@ -49,6 +49,7 @@ export default function App() {
         <Route path="/listening" element={<Listening />} />
         <Route path="/speaking" element={<Speaking />} />
         <Route path="/mock" element={<Mock />} />
+        <Route path="/mock/eiken" element={<Mock kind="eiken" />} />
         <Route path="/wordbook" element={<Wordbook />} />
         <Route path="/wordbook/quiz" element={<WordbookQuiz />} />
         <Route path="/wordbook/list" element={<WordbookList />} />

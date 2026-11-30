@@ -59,6 +59,76 @@ export const FIXTURES = {
     official: { score: 4, max: 5, feedback: "質問に直接答えています。" },
     attitude: { score: 2, feedback: "落ち着いて答えています。" },
   },
+  eikenMockExam: {
+    exam: "eiken",
+    sections: [
+      {
+        skill: "reading",
+        minutes: 90,
+        items: [
+          {
+            feature: "vocab",
+            id: "v9999",
+            type: "vocab",
+            title: null,
+            passage: "The company decided to ____ the old system.",
+            situation: null,
+            graphic: null,
+            questions: [{ question: "", choices: ["replace", "repeat", "repair", "reply"] }],
+          },
+          {
+            feature: "writing",
+            id: "w9998",
+            type: "eiken-summary",
+            title: "Plastic-free supermarkets",
+            passage: "Some supermarkets have stopped using plastic packaging.",
+            situation: "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+            graphic: null,
+            questions: [{ question: "", choices: [] }],
+          },
+          {
+            feature: "writing",
+            id: "w9997",
+            type: "eiken-opinion",
+            title: "Should cities ban cars from their centers?",
+            passage: null,
+            situation: "Write an essay on the given TOPIC.\nPOINTS: Cost, Health, Safety, Convenience",
+            graphic: null,
+            questions: [{ question: "", choices: [] }],
+          },
+        ],
+      },
+      {
+        skill: "listening",
+        minutes: 30,
+        items: [
+          {
+            feature: "listening",
+            id: "l9998",
+            type: "eiken-part1",
+            title: null,
+            passage: null,
+            situation: null,
+            graphic: null,
+            questions: [{ question: "What will the man do?", choices: ["Call", "Wait", "Leave", "Pay"] }],
+          },
+        ],
+      },
+    ],
+  },
+  eikenMockResult: {
+    id: 1,
+    exam: "eiken",
+    listening: { skill: "listening", correct: 1, total: 1, estimated: 100, target: 70, seconds: 60 },
+    reading: { skill: "reading", correct: 1, total: 1, estimated: 100, target: 70, seconds: 600 },
+    estimatedTotal: 100,
+    targetTotal: 70,
+    parts: [{ type: "vocab", correct: 1, total: 1 }, { type: "eiken-part1", correct: 1, total: 1 }],
+    writing: [
+      { type: "eiken-summary", title: "Plastic-free supermarkets", score: 12, max: 16, scored: true, note: null },
+      { type: "eiken-opinion", title: "Should cities ban cars from their centers?", score: 0, max: 16, scored: false, note: "AI が採点できませんでした" },
+    ],
+  },
   mockExam: {
     sections: [
       {

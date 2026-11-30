@@ -57,9 +57,9 @@ english-app/
 | POST     | `/api/devices/register` | 合言葉でこの端末を登録し、端末専用の鍵を発行する(最大3台) |
 | GET / DELETE | `/api/devices`(`/{id}`) | 登録済み端末の一覧・削除(管理画面) |
 | GET      | `/api/level`            | 学習ログから経験値・レベル・期限(2027年3月末に Lv.100)までのペースを計算する |
-| POST     | `/api/mock/start`       | TOEIC 模試の問題一式を組む(リスニング 94 問・45分、リーディング 100 問・75分) |
-| POST     | `/api/mock/submit`      | 模試の解答を区切りごとに採点し、推定点(参考値)を返して保存する |
-| GET      | `/api/mock/history`     | 過去の模試の結果(新しい順。MyPage の推定点の推移に使う)         |
+| POST     | `/api/mock/start`       | 模試の問題一式を組む(`?exam=toeic`(既定)か `?exam=eiken`。英検は筆記 90 分 → リスニング 30 分。TOEIC は リスニング 94 問・45分、リーディング 100 問・75分) |
+| POST     | `/api/mock/submit`      | 模試の解答(`exam`・区切りごと)を採点し、TOEIC は推定点(参考値)、英検は正答率とライティングの得点を返して保存する。英検のライティングは Gemini で採点(2題を同時に。失敗してもほかは採点) |
+| GET      | `/api/mock/history`     | 過去の模試の結果(`?exam=toeic`(既定)か `eiken`。新しい順。MyPage の推移に使う)         |
 | GET      | `/api/backup`          | 学習記録のバックアップ(JSON。端末の鍵ではなく `BACKUP_KEY` と一致するときだけ返す。週次の GitHub Actions が暗号化してメール送信する) |
 | GET      | `/api/vocab/question`(文法も同様) | 復習日になった問題を出題する(1→3→7→14日の間隔反復)。通常の出題は画面が同梱の問題集から行うので、この API は復習だけ |
 | GET      | `/api/wordbook/summary` | 単語帳の語数・色ごとの数・訳の調査が残っている数                 |

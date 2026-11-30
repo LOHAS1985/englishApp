@@ -183,3 +183,48 @@ test.describe("模試", () => {
     await expect(page.getByText("中断した模試があります")).toBeHidden();
   });
 });
+
+test.describe("英検の模試", () => {
+  test("筆記(語彙・ライティング)のあとにリスニングを解き、全部終えたら提出して結果を出す", async ({ page }) => {
+    await mockApi(page, {
+      "POST /api/mock/start": FIXTURES.eikenMockExam,
+      "POST /api/mock/submit": FIXTURES.eikenMockResult,
+    });
+    page.on("dialog", (dialog) => void dialog.accept());
+    await page.goto(`${BASE}/mock/eiken`);
+    await expect(page.getByRole("heading", { name: "英検 模試" })).toBeVisible();
+    await page.getByRole("button", { name: "模試を始める" }).click();
+
+    // 筆記が先。語彙とライティング2題が1画面に並ぶ
+    await expect(page.getByText("筆記(未解答")).toBeVisible();
+    await expect(page.getByText("大問1 語彙")).toBeVisible();
+    await expect(page.getByText("大問4 ライティング(要約)")).toBeVisible();
+    await expect(page.getByText("POINTS: Cost, Health, Safety, Convenience")).toBeVisible();
+    await page.getByRole("button", { name: /\(A\)/ }).click();
+    await page.getByRole("textbox", { name: /Plastic-free supermarkets/ }).fill("Supermarkets are removing plastic.");
+    await page.getByRole("textbox", { name: /Should cities ban cars/ }).fill("I agree with the idea.");
+    await expect(page.getByText("4 語(目安 60〜70 語)")).toBeVisible();
+
+    await page.getByRole("button", { name: "リスニングに進む" }).click();
+    await expect(page.getByText("リスニング 1 / 1 セット")).toBeVisible();
+    await expect(page.getByText("Part 1 会話の内容一致")).toBeVisible();
+    await page.getByRole("button", { name: /\(B\)/ }).click();
+
+    const submitted = page.waitForRequest((r) => r.url().endsWith("/api/mock/submit"));
+    await page.getByRole("button", { name: "リスニングを終えて提出する" }).click();
+    const body = (await submitted).postDataJSON() as {
+      exam: string;
+      sections: { skill: string; items: { feature: string; id: string; answers: string[] }[] }[];
+    };
+    expect(body.exam).toBe("eiken");
+    expect(body.sections.map((s) => s.skill)).toEqual(["reading", "listening"]);
+    const writing = body.sections[0].items.filter((i) => i.feature === "writing");
+    expect(writing.map((i) => i.answers[0])).toEqual(["Supermarkets are removing plastic.", "I agree with the idea."]);
+    expect(body.sections[0].items[0].answers).toEqual(["A"]);
+
+    // 結果: 正答率と目安、ライティングの得点。採点できなかった題はそう出す
+    await expect(page.getByText("目安 70%").first()).toBeVisible();
+    await expect(page.getByText("12 / 16").first()).toBeVisible();
+    await expect(page.getByText("AI が採点できませんでした")).toBeVisible();
+  });
+});

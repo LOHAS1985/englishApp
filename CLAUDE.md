@@ -92,6 +92,7 @@ Claude Code の利用枠を無駄に消費せず、作業の中断や変更の�
 | TOEIC | Part 6(長文穴埋め) | Reading 読解問題(`questions/reading`, `toeic-part6`) | 対応済み |
 | TOEIC | Part 7(読解) | Reading 読解問題(`toeic-part7`) | 対応済み |
 | TOEIC | 模試(L&R 全体) | Mock(`/mock`, `mock/`) | 対応済み |
+| 英検準1級 | 一次 模試(筆記+リスニング) | Mock(`/mock/eiken`, `mock/`) | 対応済み(筆記90分・リスニング30分) |
 | 英検準1級 | 一次 大問1 語彙 | Vocab(`questions/vocab`) | 対応済み |
 | 英検準1級 | 一次 大問2・3 長文 | Reading 読解問題(`eiken-cloze`, `eiken-long`) | 対応済み |
 | 英検準1級 | 一次 ライティング(意見論述 120–150語) | Writing(`questions/writing`, `opinion`) | 対応済み |

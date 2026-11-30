@@ -28,7 +28,10 @@ export const EIKEN_AREAS: EikenArea[] = [
  * 合格の目安(%)。英検の合否は CSE スコアで決まり、正答率の公式の基準は無い。一次は各技能でおよそ7割、
  * 二次は 38点中 22点前後(約6割)が合格の目安とよく言われるので、それに合わせた仮の値(docs/learning-design.md)
  */
-export const EIKEN_TARGET_PERCENT: Record<EikenArea["stage"], number> = { 一次: 70, 二次: 60 };
+export const EIKEN_STAGE_TARGET_PERCENT: Record<EikenArea["stage"], number> = { 一次: 70, 二次: 60 };
+
+/** 一次試験(模試の筆記・リスニング)の合格の目安(%) */
+export const EIKEN_TARGET_PERCENT = EIKEN_STAGE_TARGET_PERCENT["一次"];
 
 export interface EikenAreaProgress {
   area: EikenArea;
@@ -50,7 +53,7 @@ export function eikenProgress(summary: StatsSummary): EikenAreaProgress[] {
       area,
       percent: total === 0 ? null : Math.round((correct / total) * 100),
       answered,
-      target: EIKEN_TARGET_PERCENT[area.stage],
+      target: EIKEN_STAGE_TARGET_PERCENT[area.stage],
     };
   });
 }

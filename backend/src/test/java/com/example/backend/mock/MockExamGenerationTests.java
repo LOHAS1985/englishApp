@@ -6,6 +6,8 @@ import com.example.backend.mock.dto.MockExamView;
 import com.example.backend.mock.dto.MockExamView.Item;
 import com.example.backend.mock.dto.MockExamView.Section;
 import com.example.backend.reading.ReadingQuestionBank;
+import com.example.backend.vocab.VocabQuestionBank;
+import com.example.backend.writing.WritingPromptBank;
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.json.JsonMapper;
 
@@ -23,7 +25,8 @@ class MockExamGenerationTests {
 
   private final MockExamService service = new MockExamService(
       new ListeningQuestionBank(MAPPER), new ReadingQuestionBank(MAPPER), new GrammarQuestionBank(MAPPER),
-      null, null, null, null, null);
+      new VocabQuestionBank(MAPPER), new WritingPromptBank(MAPPER),
+      null, null, null, null, null, null, null, null, null);
 
   private MockExamView generated() {
     return service.generate(new Random(20261108));
@@ -86,5 +89,66 @@ class MockExamGenerationTests {
         .collect(Collectors.toSet());
     int total = view.sections().stream().mapToInt(s -> s.items().size()).sum();
     assertThat(ids).hasSize(total);
+  }
+
+  // --- 英検準1級の一次試験 ---
+
+  private MockExamView eiken() {
+    return service.generateEiken(new Random(20261130));
+  }
+
+  private static int count(List<Item> items, String type) {
+    return items.stream().filter(i -> i.type().equals(type)).mapToInt(i -> i.questions().size()).sum();
+  }
+
+  @Test
+  void eikenMockIsWritingBookletFirstThenListeningWithTheOfficialTimes() {
+    MockExamView view = eiken();
+    assertThat(view.exam()).isEqualTo("eiken");
+    assertThat(view.sections()).extracting(Section::skill).containsExactly("reading", "listening");
+    assertThat(view.sections()).extracting(Section::minutes).containsExactly(90, 30);
+  }
+
+  @Test
+  void eikenBookletHasVocabClozeLongPassagesAndTwoWritingTasks() {
+    List<Item> reading = eiken().sections().get(0).items();
+    assertThat(count(reading, "vocab")).isEqualTo(18);
+    assertThat(count(reading, "eiken-cloze")).isEqualTo(6);
+    assertThat(count(reading, "eiken-long")).isEqualTo(7);
+    List<Item> writing = reading.stream().filter(i -> i.feature().equals("writing")).toList();
+    assertThat(writing).extracting(Item::type).containsExactlyInAnyOrder("eiken-summary", "eiken-opinion");
+    // 要約は記事を渡し、意見論述は題とポイントを渡す。答えは選択肢の無い1問
+    assertThat(writing).allSatisfy(i -> {
+      assertThat(i.title()).isNotBlank();
+      assertThat(i.situation()).contains("Suggested length");
+      assertThat(i.questions()).hasSize(1);
+      assertThat(i.questions().get(0).choices()).isEmpty();
+    });
+    assertThat(writing.stream().filter(i -> i.type().equals("eiken-summary")).findFirst().orElseThrow().passage())
+        .isNotBlank();
+    assertThat(writing.stream().filter(i -> i.type().equals("eiken-opinion")).findFirst().orElseThrow().situation())
+        .contains("POINTS:");
+    // ライティングは筆記の最後(語彙・長文の後)に並ぶ
+    assertThat(reading.subList(reading.size() - 2, reading.size())).allMatch(i -> i.feature().equals("writing"));
+  }
+
+  @Test
+  void eikenListeningHasPart1To3WithTheRightQuestionCounts() {
+    List<Item> listening = eiken().sections().get(1).items();
+    assertThat(count(listening, "eiken-part1")).isEqualTo(12);
+    assertThat(count(listening, "eiken-part2")).isEqualTo(12);
+    assertThat(count(listening, "eiken-part3")).isEqualTo(5);
+    // 台本は出さない(音声で聞く)。英検の設問・選択肢は画面に出す
+    assertThat(listening).allSatisfy(i -> {
+      assertThat(i.passage()).isNull();
+      assertThat(i.questions()).allSatisfy(q -> assertThat(q.choices()).allMatch(c -> !c.isEmpty()));
+    });
+  }
+
+  @Test
+  void eikenMockNeverRepeatsAnItemAndNeverIncludesAnswers() {
+    MockExamView view = eiken();
+    List<Item> all = view.sections().stream().flatMap(s -> s.items().stream()).toList();
+    assertThat(all.stream().map(i -> i.feature() + ":" + i.id()).collect(Collectors.toSet())).hasSize(all.size());
   }
 }

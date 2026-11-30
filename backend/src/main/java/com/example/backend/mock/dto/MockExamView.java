@@ -6,15 +6,23 @@ import java.util.List;
  * 模試の問題一式(解答前の形)。正解・解説・台本は含めない。
  * 区切り(セクション)ごとに制限時間があり、順に解く。
  */
-public record MockExamView(List<Section> sections) {
+public record MockExamView(String exam, List<Section> sections) {
 
-  /** skill: listening / reading。minutes は本番の制限時間 */
+  /** exam は toeic(既定)か eiken */
+  public MockExamView(List<Section> sections) {
+    this("toeic", sections);
+  }
+
+
+  /** skill: listening / reading(英検のライティングは reading の区切りに入る)。minutes は本番の制限時間 */
   public record Section(String skill, int minutes, List<Item> items) {
   }
 
   /**
    * 1つの長文・音声(または Part 5 の1問)。feature は解答を送るときの区分(listening / reading / grammar)。
    * 音声だけの形式(Part 2)は questions の文字を空で返す。
+   * 英検の語彙は feature = vocab(Part 5 と同じ1問ずつの形)、ライティングは feature = writing
+   * (題は title、要約の記事は passage、指示文とポイントは situation。questions は選択肢の無い1問で、答えは文章)。
    */
   public record Item(String feature, String id, String type, String title, String passage, String situation,
       String graphic, List<Question> questions) {

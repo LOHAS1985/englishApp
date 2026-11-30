@@ -1,11 +1,31 @@
 import type { MockItem } from "../../api/client";
 
-/** リーディングの区切り見出し(Part 5〜7) */
+/** 区切りの中の見出し(TOEIC のリーディングの Part 5〜7、英検の大問・リスニングの Part) */
 export const PART_TITLES: Record<string, string> = {
   "toeic-part5": "Part 5 短文穴埋め",
   "toeic-part6": "Part 6 長文穴埋め",
   "toeic-part7": "Part 7 読解",
+  vocab: "大問1 語彙",
+  "eiken-cloze": "大問2 長文の語句空所補充",
+  "eiken-long": "大問3 長文の内容一致",
+  "eiken-summary": "大問4 ライティング(要約)",
+  "eiken-opinion": "大問4 ライティング(意見論述)",
+  "eiken-part1": "Part 1 会話の内容一致",
+  "eiken-part2": "Part 2 文章の内容一致",
+  "eiken-part3": "Part 3 Real-Life 形式の内容一致",
 };
+
+/** 試験ごとの画面の文言(模試の説明・目標) */
+export const MOCK_LABELS = {
+  toeic: { title: "TOEIC 模試", outline: "リスニング 45分・94問 / リーディング 75分・100問" },
+  eiken: { title: "英検 模試", outline: "筆記 90分(語彙・長文・ライティング 2題)/ リスニング 30分・29問" },
+} as const;
+
+/** 区切りの名前(英検の筆記はライティングを含む) */
+export function sectionLabel(skill: string, exam: "toeic" | "eiken"): string {
+  if (skill === "listening") return "リスニング";
+  return exam === "eiken" ? "筆記" : "リーディング";
+}
 
 /** 解答の記録先を区別するキー(リスニングと読解で ID が衝突しないように feature を付ける) */
 export function itemKey(item: Pick<MockItem, "feature" | "id">): string {

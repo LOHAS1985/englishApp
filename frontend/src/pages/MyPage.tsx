@@ -107,6 +107,7 @@ export default function MyPage() {
             <>
               <WordbookStatsSection />
               <MockHistorySection />
+              <MockHistorySection kind="eiken" />
             </>
           )}
 

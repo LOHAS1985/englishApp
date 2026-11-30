@@ -14,11 +14,15 @@ public record MockHistoryItem(
     int listeningScore,
     int readingScore,
     int estimatedTotal,
-    LocalDateTime createdAt) {
+    LocalDateTime createdAt,
+    String exam,
+    Integer writingScore,
+    Integer writingMax) {
 
   public static MockHistoryItem from(MockExam m) {
     return new MockHistoryItem(m.getId(), m.getListeningCorrect(), m.getListeningTotal(), m.getReadingCorrect(),
         m.getReadingTotal(), m.getListeningScore(), m.getReadingScore(),
-        m.getListeningScore() + m.getReadingScore(), m.getCreatedAt());
+        m.getListeningScore() + m.getReadingScore(), m.getCreatedAt(), m.getExam(), m.getWritingScore(),
+        m.getWritingMax());
   }
 }

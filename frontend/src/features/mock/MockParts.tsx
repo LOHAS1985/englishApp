@@ -61,3 +61,48 @@ export function QuestionBlock({
     </div>
   );
 }
+
+/** ライティング1題の答案欄。語数を数えて、目安の範囲に入っているかを出す */
+export function WritingBlock({
+  title,
+  instruction,
+  passage,
+  minWords,
+  maxWords,
+  value,
+  onChange,
+}: {
+  title: string | null;
+  /** 指示文(意見論述は「POINTS: ...」を含む) */
+  instruction: string | null;
+  /** 要約の記事。意見論述は無い */
+  passage: string | null;
+  minWords: number;
+  maxWords: number;
+  value: string;
+  onChange: (text: string) => void;
+}) {
+  const words = value.trim() === "" ? 0 : value.trim().split(/\s+/).length;
+  const inRange = words >= minWords && words <= maxWords;
+  return (
+    <div className="border border-slate-200 rounded-md p-4">
+      {title && <p className="text-sm font-semibold text-slate-900 mb-2">{title}</p>}
+      {instruction && <p className="text-sm text-slate-700 whitespace-pre-line mb-3">{instruction}</p>}
+      {passage && (
+        <div className="font-serif text-[0.9375rem] leading-7 text-slate-800 border border-slate-200 rounded-md p-4 bg-slate-50 whitespace-pre-wrap mb-3">
+          {passage}
+        </div>
+      )}
+      <textarea
+        aria-label={`答案(${title ?? "ライティング"})`}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        rows={passage ? 7 : 10}
+        className="w-full border border-slate-300 rounded px-3 py-2 text-sm font-serif leading-relaxed"
+      />
+      <p className={`text-xs mt-1 font-mono ${inRange ? "text-[#6a8a3e]" : "text-slate-500"}`}>
+        {words} 語(目安 {minWords}〜{maxWords} 語)
+      </p>
+    </div>
+  );
+}

@@ -15,7 +15,7 @@ public class MockExam {
   @Column(name = "user_id", nullable = false)
   private Long userId;
 
-  /** 試験(現状は TOEIC のみ) */
+  /** 試験(toeic / eiken) */
   @Column(nullable = false, length = 20)
   private String exam;
 
@@ -47,6 +47,13 @@ public class MockExam {
   @Column(name = "created_at", nullable = false)
   private LocalDateTime createdAt;
 
+  /** 英検の模試のライティング2題の合計点と満点(TOEIC では null。採点できなかったときも null) */
+  @Column(name = "writing_score")
+  private Integer writingScore;
+
+  @Column(name = "writing_max")
+  private Integer writingMax;
+
   public MockExam() {
   }
 
@@ -66,6 +73,11 @@ public class MockExam {
     this.createdAt = createdAt;
   }
 
+  public void setWriting(Integer score, Integer max) {
+    this.writingScore = score;
+    this.writingMax = max;
+  }
+
   public Long getId() { return id; }
   public Long getUserId() { return userId; }
   public String getExam() { return exam; }
@@ -78,4 +90,8 @@ public class MockExam {
   public int getListeningSeconds() { return listeningSeconds; }
   public int getReadingSeconds() { return readingSeconds; }
   public LocalDateTime getCreatedAt() { return createdAt; }
+
+  public Integer getWritingScore() { return writingScore; }
+
+  public Integer getWritingMax() { return writingMax; }
 }

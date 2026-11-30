@@ -5,14 +5,14 @@ const NOW = 1_700_000_000_000;
 
 const valid = (overrides: Record<string, unknown> = {}) =>
   JSON.stringify({
-    version: 1,
+    version: 2,
     savedAt: NOW - 60_000,
     phase: "reading",
     exam: { sections: [] },
     answers: { "grammar:g0001": ["A"] },
     listeningIndex: 3,
     sectionStart: NOW - 120_000,
-    listeningSeconds: 2400,
+    sectionSeconds: { listening: 2400 },
     ...overrides,
   });
 
@@ -21,14 +21,15 @@ describe("parseMockSession", () => {
     const session = parseMockSession(valid(), NOW);
     expect(session?.phase).toBe("reading");
     expect(session?.answers["grammar:g0001"]).toEqual(["A"]);
-    expect(session?.listeningSeconds).toBe(2400);
+    expect(session?.sectionSeconds).toEqual({ listening: 2400 });
   });
 
   it("保存が無い・壊れている・形が違うときは null", () => {
     expect(parseMockSession(null, NOW)).toBeNull();
     expect(parseMockSession("not json", NOW)).toBeNull();
     expect(parseMockSession("7", NOW)).toBeNull();
-    expect(parseMockSession(valid({ version: 2 }), NOW)).toBeNull();
+    expect(parseMockSession(valid({ version: 1 }), NOW)).toBeNull(); // 古い形式(リスニングの秒数だけを持つ)は読まない
+    expect(parseMockSession(valid({ sectionSeconds: null }), NOW)).toBeNull();
     expect(parseMockSession(valid({ phase: "result" }), NOW)).toBeNull();
     expect(parseMockSession(valid({ exam: null }), NOW)).toBeNull();
     expect(parseMockSession(valid({ exam: { sections: "x" } }), NOW)).toBeNull();

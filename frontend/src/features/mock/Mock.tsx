@@ -4,15 +4,16 @@ import {
   submitMockExam,
   type MockExamView,
   type MockItem,
+  type MockKind,
   type MockResult,
   type MockSection,
   type MockSubmitSection,
 } from "../../api/client";
 import ListeningPlayer from "../listening/ListeningPlayer";
 import { warmUpListeningAudio } from "../listening/audioPrepare";
-import { MockPage, QuestionBlock } from "./MockParts";
+import { MockPage, QuestionBlock, WritingBlock } from "./MockParts";
 import MockResultView from "./MockResultView";
-import { formatClock, itemKey, numberOffsets, PART_TITLES } from "./mockFormat";
+import { formatClock, itemKey, MOCK_LABELS, numberOffsets, PART_TITLES, sectionLabel } from "./mockFormat";
 import { clearMockSession, loadMockSession, saveMockSession, type MockSession } from "./mockSession";
 import { messageOf } from "../../shared/errorMessage";
 
@@ -22,11 +23,12 @@ type Phase = "intro" | "loading" | "listening" | "reading" | "submitting" | "fai
 const WARN_SECONDS = 5 * 60;
 
 /**
- * TOEIC 模試。本番と同じ区切り・制限時間で通して解き、終わってから採点する。
- * リスニングは1セットずつ・音声は1回だけ・戻れない。リーディングは1画面で、区切りの時間が切れたら自動で提出する。
+ * 模試(TOEIC・英検)。本番と同じ区切り・制限時間で通して解き、終わってから採点する。
+ * リスニングは1セットずつ・音声は1回だけ・戻れない。リーディング(英検は筆記)は1画面で、区切りの時間が切れたら次へ進む。
+ * 区切りの順番はサーバーが決める(TOEIC はリスニング → リーディング、英検は筆記 → リスニング)。最後の区切りが終わったら提出する。
  * 提出されたときだけ結果を記録する。途中で画面を閉じても、ブラウザに保存した途中経過から再開できる(時間は進み続ける)。
  */
-export default function Mock() {
+export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
   const [phase, setPhase] = useState<Phase>("intro");
   const [exam, setExam] = useState<MockExamView | null>(null);
   /** 問題(文章・音声)ごとの答え。キーは itemKey、値は設問ごとの記号(未解答は空) */
@@ -38,14 +40,18 @@ export default function Mock() {
   const [sectionStart, setSectionStart] = useState(0);
   const [now, setNow] = useState(0);
   /** 前回の中断した模試(あれば、開始前の画面から再開できる) */
-  const [saved, setSaved] = useState<MockSession | null>(loadMockSession);
+  const [saved, setSaved] = useState<MockSession | null>(() => {
+    const session = loadMockSession();
+    // 別の試験の中断は、その試験の画面から再開する
+    return session && (session.exam.exam ?? "toeic") === kind ? session : null;
+  });
 
   // 時間切れの判定と提出は、画面の再描画を待たずに最新の値を使う必要があるので ref にも持つ
   const examRef = useRef<MockExamView | null>(null);
   const answersRef = useRef<Record<string, string[]>>({});
   const sectionStartRef = useRef(0);
   /** 区切りごとの使った秒数(提出に送る) */
-  const seconds = useRef<Record<MockSection["skill"], number>>({ listening: 0, reading: 0 });
+  const seconds = useRef<Record<string, number>>({});
 
   const section = (skill: MockSection["skill"]) => exam?.sections.find((s) => s.skill === skill);
 
@@ -57,34 +63,15 @@ export default function Mock() {
     setPhase(skill);
   };
 
-  /** 区切りの時間を確定して次の区切りへ。reading の後は提出 */
-  const endListening = () => {
-    // 端末が眠っていた・時間切れの後に再開したときも、制限時間を超えて数えない(リーディングと同じ)
-    const listeningLimit = (examRef.current?.sections.find((s) => s.skill === "listening")?.minutes ?? 0) * 60;
-    seconds.current.listening = Math.min(
-      Math.round((Date.now() - sectionStartRef.current) / 1000),
-      listeningLimit || Infinity,
-    );
-    startSection("reading");
-  };
-
-  /** @param retry 失敗後の再送なら、リーディングの時間は最初の提出時のまま使う */
-  const submit = async (retry = false) => {
+  /** 最後の区切りが終わったとき(または、失敗した提出をもう一度送るとき)に呼ぶ。使った秒数は区切りの終わりに確定している */
+  const submit = async () => {
     const current = examRef.current;
     if (!current) return;
-    // 再開したときに時間が切れていても、リーディングの時間は制限時間を超えて数えない
-    const readingLimit = (current.sections.find((s) => s.skill === "reading")?.minutes ?? 0) * 60;
-    if (!retry) {
-      seconds.current.reading = Math.min(
-        Math.round((Date.now() - sectionStartRef.current) / 1000),
-        readingLimit || Infinity,
-      );
-    }
     setPhase("submitting");
     setError("");
     const sections: MockSubmitSection[] = current.sections.map((sec) => ({
       skill: sec.skill,
-      durationSeconds: seconds.current[sec.skill],
+      durationSeconds: seconds.current[sec.skill] ?? 0,
       items: sec.items.map((item) => ({
         feature: item.feature,
         id: item.id,
@@ -92,7 +79,7 @@ export default function Mock() {
       })),
     }));
     try {
-      setResult(await submitMockExam(sections));
+      setResult(await submitMockExam(sections, kind));
       clearMockSession();
       setSaved(null);
       setPhase("result");
@@ -103,7 +90,22 @@ export default function Mock() {
     }
   };
 
-  // 区切りの時間が切れたら次へ進む(リスニングは次の区切り、リーディングは提出)
+  /**
+   * 区切りの時間を確定して、次の区切りへ進む。最後の区切りなら提出する。
+   * 端末が眠っていた・時間切れの後に再開したときも、制限時間を超えて数えない
+   */
+  const finishSection = (skill: MockSection["skill"]) => {
+    const current = examRef.current;
+    if (!current) return;
+    const order = current.sections.map((s) => s.skill);
+    const limit = (current.sections.find((s) => s.skill === skill)?.minutes ?? 0) * 60;
+    seconds.current[skill] = Math.min(Math.round((Date.now() - sectionStartRef.current) / 1000), limit || Infinity);
+    const next = order[order.indexOf(skill) + 1];
+    if (next) startSection(next);
+    else void submit();
+  };
+
+  // 区切りの時間が切れたら次へ進む(最後の区切りなら提出)
   useEffect(() => {
     if (phase !== "listening" && phase !== "reading") return;
     const limitMs = (examRef.current?.sections.find((s) => s.skill === phase)?.minutes ?? 0) * 60 * 1000;
@@ -112,8 +114,7 @@ export default function Mock() {
       setNow(t);
       if (t - sectionStartRef.current >= limitMs) {
         window.clearInterval(timer);
-        if (phase === "listening") endListening();
-        else void submit();
+        finishSection(phase);
       }
     }, 1000);
     return () => window.clearInterval(timer);
@@ -127,7 +128,7 @@ export default function Mock() {
     clearMockSession();
     setSaved(null);
     try {
-      const view = await startMockExam();
+      const view = await startMockExam(kind);
       const initial: Record<string, string[]> = {};
       for (const sec of view.sections) {
         for (const item of sec.items) initial[itemKey(item)] = item.questions.map(() => "");
@@ -138,8 +139,8 @@ export default function Mock() {
       setAnswers(initial);
       setResult(null);
       setListeningIndex(0);
-      seconds.current = { listening: 0, reading: 0 };
-      startSection("listening");
+      seconds.current = {};
+      startSection(view.sections[0].skill);
     } catch (e) {
       setError(messageOf(e, "模試の問題を用意できませんでした"));
       setPhase("intro");
@@ -151,7 +152,7 @@ export default function Mock() {
     if (!saved) return;
     examRef.current = saved.exam;
     answersRef.current = saved.answers;
-    seconds.current = { listening: saved.listeningSeconds, reading: 0 };
+    seconds.current = { ...saved.sectionSeconds };
     sectionStartRef.current = saved.sectionStart;
     setSectionStart(saved.sectionStart);
     setNow(Date.now());
@@ -177,14 +178,16 @@ export default function Mock() {
       answers,
       listeningIndex,
       sectionStart,
-      listeningSeconds: seconds.current.listening,
+      sectionSeconds: seconds.current,
     });
   }, [phase, exam, answers, listeningIndex, sectionStart]);
 
-  // リスニングは、次のセットの音声を先に読み込んでおく(本番どおり、次のセットに進んだらすぐ聞けるように)
+  // リスニングは、次のセットの音声を先に読み込んでおく(本番どおり、次のセットに進んだらすぐ聞けるように)。
+  // 英検は筆記のあとにリスニングなので、筆記の間に最初のセットを読み込んでおく
   useEffect(() => {
-    if (phase !== "listening") return;
-    const next = exam?.sections.find((sec) => sec.skill === "listening")?.items[listeningIndex + 1];
+    if (phase !== "listening" && phase !== "reading") return;
+    const items = exam?.sections.find((sec) => sec.skill === "listening")?.items;
+    const next = phase === "listening" ? items?.[listeningIndex + 1] : items?.[0];
     if (next) warmUpListeningAudio(next.id);
   }, [phase, exam, listeningIndex]);
 
@@ -206,17 +209,25 @@ export default function Mock() {
     setAnswers(next);
   };
 
+  /** ライティングの答案(答えは1つ目の欄に文章で入れる) */
+  const writeEssay = (item: MockItem, text: string) => {
+    const key = itemKey(item);
+    const next = { ...answersRef.current, [key]: [text] };
+    answersRef.current = next;
+    setAnswers(next);
+  };
+
   const unansweredCount = Object.values(answers).reduce((n, list) => n + list.filter((a) => a === "").length, 0);
 
   if (phase === "intro" || phase === "loading") {
     return (
       <MockPage>
-        <h1 className="font-serif text-2xl text-slate-900 mb-6">TOEIC 模試</h1>
+        <h1 className="font-serif text-2xl text-slate-900 mb-6">{MOCK_LABELS[kind].title}</h1>
         {saved && (
           <div className="mb-6 border border-amber-200 bg-amber-50 rounded p-4">
             <p className="text-sm font-semibold text-slate-900 mb-1">中断した模試があります</p>
             <p className="text-sm text-slate-700 mb-3">
-              {saved.phase === "listening" ? "リスニング" : "リーディング"}・残り約{" "}
+              {sectionLabel(saved.phase, kind)}・残り約{" "}
               {Math.max(
                 0,
                 Math.round(
@@ -244,7 +255,7 @@ export default function Mock() {
             </div>
           </div>
         )}
-        <p className="text-sm text-slate-700 mb-6">リスニング 45分・94問 / リーディング 75分・100問</p>
+        <p className="text-sm text-slate-700 mb-6">{MOCK_LABELS[kind].outline}</p>
         {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
         <button
           onClick={start}
@@ -271,7 +282,7 @@ export default function Mock() {
         <p className="text-sm text-[#c0392b] mb-4">{error}</p>
         <p className="text-sm text-slate-600 mb-6">解答はこの画面に残っています。もう一度送ってください。</p>
         <button
-          onClick={() => void submit(true)}
+          onClick={() => void submit()}
           className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
         >
           もう一度送る
@@ -290,6 +301,8 @@ export default function Mock() {
 
   if (!exam) return null;
   const limit = section(phase === "reading" ? "reading" : "listening")?.minutes ?? 0;
+  /** 最後の区切り(提出の前の区切り)。TOEIC はリーディング、英検はリスニング */
+  const lastSection = exam.sections[exam.sections.length - 1]?.skill;
   const remaining = Math.max(0, limit * 60 - Math.floor((now - sectionStart) / 1000));
   const clock = (
     <span
@@ -324,6 +337,11 @@ export default function Mock() {
             {item.graphic}
           </pre>
         )}
+        {PART_TITLES[item.type] && (listeningIndex === 0 || items[listeningIndex - 1].type !== item.type) && (
+          <h2 className="font-serif text-lg text-slate-900 mb-3 border-b border-slate-200 pb-2">
+            {PART_TITLES[item.type]}
+          </h2>
+        )}
         <ListeningPlayer key={item.id} setId={item.id} allowReplay={false} />
         <div className="space-y-5 mt-6">
           {item.questions.map((q, qi) => (
@@ -340,37 +358,42 @@ export default function Mock() {
         <div className="flex items-center justify-between mt-8">
           <p className="text-xs text-slate-500">未解答 {unansweredCount} 問(全体)</p>
           <button
-            onClick={() => (isLast ? endListening() : setListeningIndex((i) => i + 1))}
+            onClick={() => (isLast ? finishSection("listening") : setListeningIndex((i) => i + 1))}
             className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
           >
-            {isLast ? "リスニングを終える" : "次のセット"}
+            {isLast ? (lastSection === "listening" ? "リスニングを終えて提出する" : "リスニングを終える") : "次のセット"}
           </button>
         </div>
       </MockPage>
     );
   }
 
-  // リーディング(1画面で Part 5 → 6 → 7 の順に解く)
+  // リーディング(TOEIC は Part 5 → 6 → 7、英検は大問1 → 2 → 3 → ライティングの順に、1画面で解く)
   const items = section("reading")?.items ?? [];
   const offsets = numberOffsets(items);
   const unansweredReading = items.reduce(
     (n, item) => n + (answers[itemKey(item)] ?? []).filter((a) => a === "").length,
     0,
   );
+  const readingIsLast = lastSection === "reading";
+  const readingLabel = sectionLabel("reading", kind);
   return (
     <MockPage>
       <div className="sticky top-0 z-10 -mx-5 sm:-mx-8 px-5 sm:px-8 py-3 bg-white/95 border-b border-slate-200 flex items-center justify-between mb-6">
-        <p className="text-sm font-semibold text-slate-700">リーディング(未解答 {unansweredReading} 問)</p>
+        <p className="text-sm font-semibold text-slate-700">
+          {readingLabel}(未解答 {unansweredReading} 問)
+        </p>
         <div className="flex items-center gap-4">
           {clock}
           <button
             onClick={() => {
-              if (unansweredReading > 0 && !window.confirm(`未解答が ${unansweredReading} 問あります。提出しますか?`)) return;
-              void submit();
+              const question = readingIsLast ? "提出しますか?" : `${readingLabel}を終えてリスニングに進みますか?(戻れません)`;
+              if (unansweredReading > 0 && !window.confirm(`未解答が ${unansweredReading} 問あります。${question}`)) return;
+              finishSection("reading");
             }}
             className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-4 py-2 hover:bg-[#7a9843] transition-colors"
           >
-            提出する
+            {readingIsLast ? "提出する" : "リスニングに進む"}
           </button>
         </div>
       </div>
@@ -380,34 +403,48 @@ export default function Mock() {
           return (
             <div key={itemKey(item)}>
               {heading && <h2 className="font-serif text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">{heading}</h2>}
-              {item.passage && (
-                <div
-                  className={`mb-4 text-slate-800 whitespace-pre-wrap ${
-                    item.feature === "grammar"
-                      ? "text-base"
-                      : "font-serif text-[0.9375rem] leading-7 border border-slate-200 rounded-md p-4 bg-slate-50"
-                  }`}
-                >
-                  {item.passage}
-                </div>
+              {item.feature === "writing" ? (
+                <WritingBlock
+                  title={item.title}
+                  instruction={item.situation}
+                  passage={item.passage}
+                  minWords={item.type === "eiken-summary" ? 60 : 120}
+                  maxWords={item.type === "eiken-summary" ? 70 : 150}
+                  value={answers[itemKey(item)]?.[0] ?? ""}
+                  onChange={(text) => writeEssay(item, text)}
+                />
+              ) : (
+                <>
+                  {item.passage && (
+                    <div
+                      className={`mb-4 text-slate-800 whitespace-pre-wrap ${
+                        item.feature === "grammar" || item.feature === "vocab"
+                          ? "text-base"
+                          : "font-serif text-[0.9375rem] leading-7 border border-slate-200 rounded-md p-4 bg-slate-50"
+                      }`}
+                    >
+                      {item.passage}
+                    </div>
+                  )}
+                  {item.graphic && (
+                    <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
+                      {item.graphic}
+                    </pre>
+                  )}
+                  <div className="space-y-4">
+                    {item.questions.map((q, qi) => (
+                      <QuestionBlock
+                        key={qi}
+                        no={offsets[idx] + qi + 1}
+                        question={q.question}
+                        choices={q.choices}
+                        value={answers[itemKey(item)]?.[qi] ?? ""}
+                        onChange={(letter) => choose(item, qi, letter)}
+                      />
+                    ))}
+                  </div>
+                </>
               )}
-              {item.graphic && (
-                <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
-                  {item.graphic}
-                </pre>
-              )}
-              <div className="space-y-4">
-                {item.questions.map((q, qi) => (
-                  <QuestionBlock
-                    key={qi}
-                    no={offsets[idx] + qi + 1}
-                    question={q.question}
-                    choices={q.choices}
-                    value={answers[itemKey(item)]?.[qi] ?? ""}
-                    onChange={(letter) => choose(item, qi, letter)}
-                  />
-                ))}
-              </div>
             </div>
           );
         })}

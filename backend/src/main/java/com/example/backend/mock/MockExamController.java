@@ -19,9 +19,10 @@ public class MockExamController {
     this.service = service;
   }
 
+  /** exam は toeic(既定)か eiken */
   @PostMapping("/start")
-  public MockExamView start() {
-    return service.start();
+  public MockExamView start(@RequestParam(defaultValue = "toeic") String exam) {
+    return service.start(exam);
   }
 
   @PostMapping("/submit")
@@ -30,7 +31,7 @@ public class MockExamController {
   }
 
   @GetMapping("/history")
-  public List<MockHistoryItem> history() {
-    return service.history();
+  public List<MockHistoryItem> history(@RequestParam(defaultValue = "toeic") String exam) {
+    return service.history(exam);
   }
 }
