@@ -19,7 +19,9 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /** レベル・弱点分析は、記録が増えるまでは全件を読み直さず、増えたら計算し直す */
-@SpringBootTest
+// 本番プロファイル(CI の2回目)では、起動後に WarmUp が別スレッドで解答履歴などを読みに行き、
+// 「読み直していない」ことを呼び出し回数で確かめるこのテストと重なって失敗することがあるので止める
+@SpringBootTest(properties = "app.warmup=false")
 class SummaryCacheTests {
 
   @Autowired
