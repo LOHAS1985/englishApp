@@ -15,6 +15,7 @@ vi.mock("./DifficultySection", () => ({ default: () => <p>難易度の中身</p>
 vi.mock("./WordbookStatsSection", () => ({ default: () => <p>単語帳の中身</p> }));
 vi.mock("../features/mock/MockHistorySection", () => ({ default: () => <p>模試の中身</p> }));
 vi.mock("./SpeakingHistorySection", () => ({ default: () => <p>スピーキングの中身</p> }));
+vi.mock("./EikenProgressSection", () => ({ default: () => <p>英検の中身</p> }));
 
 afterEach(cleanup);
 
