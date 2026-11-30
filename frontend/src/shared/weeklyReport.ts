@@ -6,7 +6,7 @@ import { TYPE_LABELS } from "./exams";
  * 何をどれだけ学習したか(時間・問題数)を、技能別・日別・形式別にまとめる。
  */
 
-const SKILL_ORDER: Skill[] = ["listening", "reading", "speaking", "writing", "vocab"];
+const SKILL_ORDER: Skill[] = ["listening", "reading", "speaking", "writing", "vocab", "story"];
 
 /** 正誤のない技能。問題数ではなく「題」(回数)で数える */
 const UNGRADED: Skill[] = ["writing", "speaking"];

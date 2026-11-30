@@ -3,7 +3,8 @@
 import { getJson } from "./http";
 
 // 学習ログの集計と復習(間隔反復)
-export type Skill = "listening" | "reading" | "writing" | "speaking" | "vocab";
+/** 技能。story(物語・読書)は読解に入れず単独で数え、今日のメニューの技能の順位には入れない */
+export type Skill = "listening" | "reading" | "writing" | "speaking" | "vocab" | "story";
 
 export interface StudyTotals {
   sessions: number;

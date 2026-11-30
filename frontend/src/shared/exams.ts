@@ -132,6 +132,7 @@ export const SKILL_LABELS = {
   writing: "ライティング",
   speaking: "スピーキング",
   vocab: "語彙",
+  story: "物語",
 } as const;
 
 /** 技能ごとの色(MyPage のグラフ用) */
@@ -141,4 +142,5 @@ export const SKILL_COLORS = {
   writing: "bg-[#e07b39]",
   speaking: "bg-[#b0569b]",
   vocab: "bg-[#c9a227]",
+  story: "bg-[#6f5bb5]",
 } as const;

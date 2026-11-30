@@ -9,7 +9,7 @@ import {
   saveWeeklyReport,
 } from "./weeklyReport";
 
-const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "vocab"];
+const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "vocab", "story"];
 const totals = (sessions = 0, seconds = 0, correct = 0, total = 0): StudyTotals => ({ sessions, seconds, correct, total });
 
 function summary(): StatsSummary {
@@ -25,12 +25,14 @@ function summary(): StatsSummary {
       { skill: "writing", week: totals(2, 1800, 24, 32), month: totals() },
       { skill: "speaking", week: totals(), month: totals() },
       { skill: "vocab", week: totals(4, 600, 30, 40), month: totals() },
+      { skill: "story", week: totals(2, 1200, 5, 6), month: totals() },
     ],
     types: [
       { type: "eiken-opinion", skill: "writing", week: totals(2, 1800, 24, 32), month: totals() },
       { type: "toeic-part3", skill: "listening", week: totals(1, 400, 2, 3), month: totals() },
       { type: "toeic-part2", skill: "listening", week: totals(2, 1100, 18, 27), month: totals() },
       { type: "wordbook-choice", skill: "vocab", week: totals(4, 600, 30, 40), month: totals() },
+      { type: "story", skill: "story", week: totals(2, 1200, 5, 6), month: totals() },
       // 今週は学習していない形式(直近30日にだけある)
       { type: "toeic-part4", skill: "listening", week: totals(), month: totals(1, 300, 2, 3) },
     ],
@@ -51,10 +53,20 @@ function summary(): StatsSummary {
 describe("buildWeeklyReport", () => {
   it("技能ごとに時間・問題数・正答率を出す(技能の並びは決まっている)", () => {
     const report = buildWeeklyReport(summary());
-    expect(report.skills.map((s) => s.skill)).toEqual(["listening", "reading", "speaking", "writing", "vocab"]);
+    expect(report.skills.map((s) => s.skill)).toEqual(["listening", "reading", "speaking", "writing", "vocab", "story"]);
     const listening = report.skills.find((s) => s.skill === "listening")!;
     expect(listening).toMatchObject({ seconds: 1500, count: 30, unit: "問" });
     expect(listening.accuracy).toBeCloseTo(20 / 30);
+  });
+
+  it("物語(読書)は読解に入れず、単独の技能として時間と設問数・正答率を出す", () => {
+    const report = buildWeeklyReport(summary());
+    const story = report.skills.find((s) => s.skill === "story")!;
+    expect(story).toMatchObject({ seconds: 1200, count: 6, unit: "問" });
+    expect(story.accuracy).toBeCloseTo(5 / 6);
+    // 読解の数字には混ざらない
+    expect(report.skills.find((s) => s.skill === "reading")).toMatchObject({ seconds: 900, count: 10 });
+    expect(report.types.find((x) => x.type === "story")?.skill).toBe("story");
   });
 
   it("ライティング・スピーキングは、問題数ではなく題数(回数)で数え、正答率は出さない", () => {
@@ -82,6 +94,7 @@ describe("buildWeeklyReport", () => {
       "toeic-part3",
       "eiken-opinion",
       "wordbook-choice",
+      "story",
     ]);
     expect(report.types[0]).toMatchObject({ label: "TOEIC Part 2", count: 27, unit: "問" });
   });
@@ -97,11 +110,12 @@ describe("buildWeeklyReport", () => {
     s.types = [{ type: "toeic-part2", month: totals(2, 100, 1, 2) }];
     const report = buildWeeklyReport(s);
     expect(report.types).toEqual([]);
-    expect(report.totalSeconds).toBe(1500 + 900 + 1800 + 600);
+    expect(report.totalSeconds).toBe(1500 + 900 + 1800 + 600 + 1200);
   });
 
   it("合計は、技能別の時間の合計", () => {
-    expect(buildWeeklyReport(summary()).totalSeconds).toBe(4800);
+    // 物語(読書)の1200秒も、単独の技能として合計に入る
+    expect(buildWeeklyReport(summary()).totalSeconds).toBe(6000);
   });
 });
 

@@ -23,8 +23,11 @@ import java.util.function.Predicate;
 @Service
 public class StatsService {
 
-  /** 4技能+語彙。文法(TOEIC Part 5)はリーディングに含める */
-  public static final List<String> SKILLS = List.of("listening", "reading", "writing", "speaking", "vocab");
+  /**
+   * 4技能+語彙+物語。文法(TOEIC Part 5)はリーディングに含める。
+   * 物語(読書。story)は読解に入れず単独で数える(今日のメニューの技能の順位には入れない)
+   */
+  public static final List<String> SKILLS = List.of("listening", "reading", "writing", "speaking", "vocab", "story");
 
   static final int DAILY_DAYS = 14;
 

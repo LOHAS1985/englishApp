@@ -103,8 +103,8 @@ class StoryServiceTests {
     ArgumentCaptor<PracticeRecord> record = ArgumentCaptor.forClass(PracticeRecord.class);
     verify(records, org.mockito.Mockito.times(2)).save(record.capture());
     assertThat(record.getAllValues().get(0).getItemId()).isEqualTo("st900-1");
-    // 学習ログは読解の技能・形式 story(今日のメニューや弱点分析の形式には入らない)
-    verify(studyLog).log(eq("reading"), eq("story"), eq("st900-1"), eq(1), eq(2), eq(400), eq("req-1"), any());
+    // 学習ログは単独の技能 story(読解には入れない。今日のメニューや弱点分析にも入らない)
+    verify(studyLog).log(eq("story"), eq("story"), eq("st900-1"), eq(1), eq(2), eq(400), eq("req-1"), any());
 
     StoryProgress progress = saved.get(0);
     assertThat(progress.completedPartList()).containsExactly(1);

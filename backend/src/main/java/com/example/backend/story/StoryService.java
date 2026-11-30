@@ -26,8 +26,11 @@ import java.util.List;
 @Service
 public class StoryService {
 
-  /** 学習ログの技能と形式。読解の技能に数えるが、今日のメニュー・弱点分析には入れない */
-  static final String SKILL = "reading";
+  /**
+   * 学習ログの技能(feature)と形式。読書は読解に入れず、単独の技能「story」として数える
+   * (利用者の指示。今日のメニュー・弱点分析・経験値の技能ボーナスには入れない)
+   */
+  static final String SKILL = "story";
   static final String TYPE = "story";
   static final String FEATURE = "story";
 

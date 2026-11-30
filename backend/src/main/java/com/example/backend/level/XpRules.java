@@ -58,6 +58,8 @@ public final class XpRules {
       Map.entry("wordbook-choice", 4),
       Map.entry("wordbook-fill", 8));
   static final int DEFAULT_BASE_XP = 10;
+  /** 技能1つにつきのボーナスに数えない技能(物語。時間の経験値には入る) */
+  static final Set<String> BONUS_EXCLUDED_SKILLS = Set.of("story");
   /** 不正解の設問も、取り組んだ分として基本の3割を与える(難しい問題への挑戦を避けさせない) */
   static final double WRONG_RATE = 0.3;
   static final double OVERCOME_RATE = 1.5;
@@ -151,7 +153,12 @@ public final class XpRules {
       LocalDate date = log.createdAt().toLocalDate();
       int[] day = raw.computeIfAbsent(date, d -> new int[2]);
       day[1] += Math.max(0, log.durationSeconds());
-      skills.computeIfAbsent(date, d -> new HashSet<>()).add(StatsService.skillOf(log.feature()));
+      Set<String> daySkills = skills.computeIfAbsent(date, d -> new HashSet<>());
+      String skill = StatsService.skillOf(log.feature());
+      // 技能のボーナスは「4技能+語彙を幅広く」のためなので、物語(読書)は数えない
+      if (!BONUS_EXCLUDED_SKILLS.contains(skill)) {
+        daySkills.add(skill);
+      }
 
       String key = log.itemId() == null ? null : log.type() + ":" + log.itemId();
       if (key != null && !answeredToday.computeIfAbsent(date, d -> new HashSet<>()).add(key)) {
