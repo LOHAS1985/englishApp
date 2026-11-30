@@ -45,6 +45,16 @@ export interface SpeakingScoreResult {
   total: number;
   /** 発音・抑揚・間の目安(0〜4)。合計には入らない参考値。録音を送らなかった採点や、古い履歴には無い */
   pronunciation?: CriterionScore | null;
+  /** 英検準1級 二次試験の配点での目安(ナレーション 15点・質疑応答 5点)。古い履歴や、AI が返さなかったときは無い */
+  official?: OfficialScore | null;
+  /** アティチュード(積極性・明瞭な声・自然な応答)の目安(0〜3点) */
+  attitude?: CriterionScore | null;
+}
+
+export interface OfficialScore {
+  score: number;
+  max: number;
+  feedback: string;
 }
 
 /**

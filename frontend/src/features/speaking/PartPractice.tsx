@@ -17,8 +17,8 @@ interface Props {
   /** 1 = ナレーション、2〜4 = Q&A の質問番号 */
   part: number;
   maxSeconds: number;
-  /** 採点して記録が残ったとき(学習ログを二重に付けないために使う) */
-  onScored?: () => void;
+  /** 採点して記録が残ったとき(学習ログを二重に付けないため・セットの合計を出すために使う) */
+  onScored?: (result: SpeakingScoreResult) => void;
   /** 復元した下書きの文字起こし(最初の1回だけ使う) */
   initialTranscript?: string;
   /** 文字起こしが変わったとき(下書きの保存用) */
@@ -67,8 +67,9 @@ export default function PartPractice({
         }
       }
       setAudioSent(audioWavBase64 !== undefined);
-      setResult(await scoreSpeakingAnswer(setId, part, transcript, seconds, audioWavBase64));
-      onScored?.();
+      const scored = await scoreSpeakingAnswer(setId, part, transcript, seconds, audioWavBase64);
+      setResult(scored);
+      onScored?.(scored);
     } catch (e) {
       setError(messageOf(e, "採点に失敗しました"));
     } finally {
@@ -145,6 +146,30 @@ export default function PartPractice({
               );
             })}
           </div>
+          {(result.official || result.attitude) && (
+            <div className="mt-4 border-t border-slate-200 pt-4 space-y-3">
+              {result.official && (
+                <div>
+                  <div className="flex items-center justify-between mb-1">
+                    <span className="text-sm font-semibold text-slate-900">英検の配点(目安)</span>
+                    <span className="font-mono text-sm text-slate-500">
+                      {result.official.score} / {result.official.max}
+                    </span>
+                  </div>
+                  <p className="text-sm text-slate-600 leading-relaxed">{result.official.feedback}</p>
+                </div>
+              )}
+              {result.attitude && (
+                <div>
+                  <div className="flex items-center justify-between mb-1">
+                    <span className="text-sm font-semibold text-slate-900">アティチュード(目安)</span>
+                    <span className="font-mono text-sm text-slate-500">{result.attitude.score} / 3</span>
+                  </div>
+                  <p className="text-sm text-slate-600 leading-relaxed">{result.attitude.feedback}</p>
+                </div>
+              )}
+            </div>
+          )}
           {result.pronunciation ? (
             <div className="mt-4 border-t border-slate-200 pt-4">
               <div className="flex items-center justify-between mb-1">

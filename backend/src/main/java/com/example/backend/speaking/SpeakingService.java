@@ -10,6 +10,7 @@ import com.example.backend.speaking.dto.SpeakingHistoryItem;
 import com.example.backend.speaking.dto.SpeakingScoreRequest;
 import com.example.backend.speaking.dto.SpeakingScoreResult;
 import com.example.backend.speaking.dto.SpeakingScoreResult.Criterion;
+import com.example.backend.speaking.dto.SpeakingScoreResult.Official;
 import com.example.backend.stats.StudyLogService;
 import org.springframework.stereotype.Service;
 import tools.jackson.databind.json.JsonMapper;
@@ -82,8 +83,14 @@ public class SpeakingService {
     int total = content.score() + structure.score() + vocabulary.score() + grammar.score();
     // 発音の目安は音声を渡したときだけ。音声が無い・返ってこないときは null(画面では出さない)
     Criterion pronunciation = hasAudio && graded.pronunciation() != null ? clamp(graded.pronunciation()) : null;
+    // 英検の配点での目安。返らなくても採点は止めない(4観点の採点が主で、こちらは参考)
+    int officialMax = request.part() == 1 ? NARRATION_MAX : QUESTION_MAX;
+    Official official = graded.official() == null ? null
+        : new Official(clampTo(graded.official().score(), officialMax), officialMax, graded.official().feedback());
+    Criterion attitude = graded.attitude() == null ? null
+        : new Criterion(clampTo(graded.attitude().score(), ATTITUDE_MAX), graded.attitude().feedback());
     SpeakingScoreResult result = new SpeakingScoreResult(content, structure, vocabulary, grammar,
-        graded.betterAnswer(), total, pronunciation);
+        graded.betterAnswer(), total, pronunciation, official, attitude);
 
     recordRepository.save(new SpeakingRecord(currentUserProvider.getCurrentUserId(), set.id(), request.part(),
         transcript, request.speakingSeconds(), content.score(), structure.score(), vocabulary.score(),
@@ -136,6 +143,18 @@ public class SpeakingService {
     }
   }
 
+  /**
+   * 英検準1級 二次試験の配点(ナレーション 15点、質疑応答 1問 5点、アティチュード 3点)。
+   * このアプリの質疑応答は3問なので、1セットの満点は 15 + 5×3 + 3 = 33点(本番は質疑応答が4問で38点)
+   */
+  static final int NARRATION_MAX = 15;
+  static final int QUESTION_MAX = 5;
+  static final int ATTITUDE_MAX = 3;
+
+  static int clampTo(int score, int max) {
+    return Math.max(0, Math.min(max, score));
+  }
+
   /** Gemini が範囲外の点数を返しても、各観点の枠(0〜4)に収める */
   private static Criterion clamp(Criterion criterion) {
     return new Criterion(EikenScores.clampCriterion(criterion.score()), criterion.feedback());
@@ -163,7 +182,7 @@ public class SpeakingService {
 
         %s
         """.formatted(set.instruction(), set.firstSentence(), numbered(set), set.narrationSample(),
-        answerBlock(transcript, seconds, hasAudio));
+        answerBlock(transcript, seconds, hasAudio, NARRATION_MAX));
   }
 
   private static String questionPrompt(InterviewQuestion question, String transcript, Integer seconds,
@@ -186,7 +205,7 @@ public class SpeakingService {
 
         %s
         """.formatted(question.no(), question.question(), question.sampleAnswer(),
-        answerBlock(transcript, seconds, hasAudio));
+        answerBlock(transcript, seconds, hasAudio, QUESTION_MAX));
   }
 
   private static String numbered(SpeakingSet set) {
@@ -201,7 +220,7 @@ public class SpeakingService {
    * 文字起こし(利用者の入力)と、採点の共通ルール・出力形式。
    * 音声が付くときだけ、発音・抑揚・間を音声で判定させる(内容などは文字起こしで判定する)。
    */
-  private static String answerBlock(String transcript, Integer seconds, boolean hasAudio) {
+  private static String answerBlock(String transcript, Integer seconds, boolean hasAudio, int officialMax) {
     int words = transcript.split("\\s+").length;
     String pace = seconds == null || seconds <= 0 ? "unknown"
         : "about %d words in %d seconds".formatted(words, seconds);
@@ -224,7 +243,30 @@ public class SpeakingService {
 
         Return the result as a JSON object with fields: content, structure, vocabulary, grammar,%s
         each an object with "score" (integer 0-4) and "feedback" (Japanese string), and "betterAnswer" (English string).
-        """.formatted(hasAudio ? PRONUNCIATION_RULE : "", pace, transcript, hasAudio ? " pronunciation," : "");
+
+        %s
+        """.formatted(hasAudio ? PRONUNCIATION_RULE : "", pace, transcript, hasAudio ? " pronunciation," : "",
+        officialRule(officialMax, hasAudio));
+  }
+
+  /**
+   * 英検準1級 二次試験の公式の配点での採点の指示(ナレーション 15点、質疑応答 5点)と、アティチュード(3点)。
+   * 4観点(16点)とは別に、本番の点の付き方に近い目安を出すため
+   */
+  static String officialRule(int max, boolean hasAudio) {
+    return """
+        ALSO score this answer as the official Eiken Grade Pre-1 interview examiner would:
+        - "official": {"score": integer 0-%d, "feedback": Japanese 1-2 sentences on the main reason for the score}.
+          %s
+        - "attitude": {"score": integer 0-3, "feedback": Japanese 1-2 sentences} for ATTITUDE as defined by Eiken:
+          willingness to communicate (answers fully and actively, does not give up), %s, and natural responses
+          (answers without long silence; uses fillers or rephrasing naturally instead of stopping).
+          3 = clearly positive, 2 = adequate, 1 = passive or hesitant, 0 = almost no attempt.
+        """.formatted(max,
+        max == NARRATION_MAX
+            ? "The narration is scored as a whole (0-15): covers all four panels accurately in order, begins with the given first sentence, uses past tense and linking expressions, describes speech bubbles and what the character thinks, with appropriate vocabulary, grammar, and fluency. About 9 = adequate for passing; 15 = near perfect."
+            : "The answer is scored as a whole (0-5): answers the question directly with a clear opinion and at least one relevant reason or example, in 2-3 connected sentences with appropriate vocabulary and grammar. About 3 = adequate for passing; 5 = excellent.",
+        hasAudio ? "a clear and audible voice (judge from the audio)" : "clear delivery (no audio: judge from the pace and the completeness of the transcript)");
   }
 
   /** 音声があるときだけ付ける、発音の採点の指示(発音は参考値で、合計には入れない) */

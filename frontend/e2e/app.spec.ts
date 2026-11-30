@@ -100,6 +100,30 @@ test.describe("スピーキング", () => {
   });
 });
 
+test.describe("スピーキングの英検の配点", () => {
+  test("パートごとに英検の配点の目安を出し、全パートを採点したらセットの合計を出す", async ({ page }) => {
+    await mockApi(page, {
+      "GET /api/speaking/question": FIXTURES.speakingSet,
+      "POST /api/speaking/score": FIXTURES.speakingScore,
+    });
+    await page.goto(`${BASE}/speaking`);
+    await expect(page.getByText("No.1 ナレーション(2分)")).toBeVisible();
+
+    const boxes = page.getByRole("textbox");
+    const buttons = page.getByRole("button", { name: "AI に採点してもらう" });
+    const parts = await boxes.count();
+    for (let i = 0; i < parts; i++) {
+      await boxes.nth(i).fill("I think it is a good idea.");
+      await buttons.nth(i).click();
+      await expect(page.getByText("英検の配点(目安)")).toHaveCount(i + 1);
+      if (i < parts - 1) await expect(page.getByLabel("英検の配点の合計")).toHaveCount(0);
+    }
+    await expect(page.getByText("アティチュード(目安)").first()).toBeVisible();
+    // 固定データはどのパートも 4/5・アティチュード 2 なので、合計は 4×パート数 + 2
+    await expect(page.getByLabel("英検の配点の合計")).toContainText(`${4 * parts + 2}`);
+  });
+});
+
 test.describe("模試", () => {
   test("途中でリロードしても、警告が出て、続きから再開できる", async ({ page }) => {
     await mockApi(page, { "POST /api/mock/start": FIXTURES.mockExam });

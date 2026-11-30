@@ -56,6 +56,8 @@ export const FIXTURES = {
     grammar: { score: 3, feedback: "文法は正確です。" },
     betterAnswer: "One sunny morning, a family went to the park.",
     total: 12,
+    official: { score: 4, max: 5, feedback: "質問に直接答えています。" },
+    attitude: { score: 2, feedback: "落ち着いて答えています。" },
   },
   mockExam: {
     sections: [

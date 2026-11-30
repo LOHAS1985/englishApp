@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { completeSpeakingSet, fetchSpeakingSet, type SpeakingSet } from "../../api/client";
+import { completeSpeakingSet, fetchSpeakingSet, type SpeakingScoreResult, type SpeakingSet } from "../../api/client";
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import { AnswerTimer, SPEAKING_SECONDS_LIMIT } from "../../shared/answerTimer";
 import PartPractice from "./PartPractice";
+import { officialTotal } from "./officialTotal";
 
 /** 質問文を読み上げる(本番では面接委員が読み上げるため) */
 function speak(text: string) {
@@ -104,9 +105,23 @@ export default function Speaking() {
   const changeTranscript = (part: number, text: string) => setTranscripts((prev) => ({ ...prev, [part]: text }));
 
   // AI 採点した時点で学習ログが残るので、模範解答を見たときの記録(二重になる)は付けない
-  const markLogged = () => {
+  /** パートごとの採点結果(セットの英検の配点の合計を出すため)。別のセットに移ったら使わない */
+  const [scored, setScored] = useState<{ setId: string; byPart: Record<number, SpeakingScoreResult> }>({
+    setId: "",
+    byPart: {},
+  });
+  const markLogged = (part: number) => (result: SpeakingScoreResult) => {
     loggedRef.current = true;
+    if (!set) return;
+    const setId = set.id;
+    setScored((prev) => ({
+      setId,
+      byPart: { ...(prev.setId === setId ? prev.byPart : {}), [part]: result },
+    }));
   };
+  const total = set && scored.setId === set.id
+    ? officialTotal(scored.byPart, [1, ...set.questions.map((q) => q.no)])
+    : null;
 
   const toggle = (key: string) => {
     if (set && !loggedRef.current) {
@@ -178,7 +193,7 @@ export default function Speaking() {
                   setId={set.id}
                   part={1}
                   maxSeconds={120}
-                  onScored={markLogged}
+                  onScored={markLogged(1)}
                   initialTranscript={transcripts[1]}
                   onTranscriptChange={(text) => changeTranscript(1, text)}
                 />
@@ -210,7 +225,7 @@ export default function Speaking() {
                     setId={set.id}
                     part={q.no}
                     maxSeconds={60}
-                    onScored={markLogged}
+                    onScored={markLogged(q.no)}
                     initialTranscript={transcripts[q.no]}
                     onTranscriptChange={(text) => changeTranscript(q.no, text)}
                   />
@@ -224,6 +239,18 @@ export default function Speaking() {
                   )}
                 </section>
               ))}
+
+              {total && (
+                <section className="border border-slate-200 rounded-md p-4" aria-label="英検の配点の合計">
+                  <div className="flex items-baseline justify-between">
+                    <span className="text-sm font-semibold text-slate-900">英検の配点の合計(目安)</span>
+                    <span className="font-mono text-2xl font-semibold text-slate-900">
+                      {total.score}
+                      <span className="text-sm text-slate-400"> / {total.max}</span>
+                    </span>
+                  </div>
+                </section>
+              )}
 
               <button
                 onClick={load}

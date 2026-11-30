@@ -97,7 +97,7 @@ Claude Code の利用枠を無駄に消費せず、作業の中断や変更の�
 | 英検準1級 | 一次 ライティング(意見論述 120–150語) | Writing(`questions/writing`, `opinion`) | 対応済み |
 | 英検準1級 | 一次 ライティング(要約 60–70語) | Writing(`summary`) | 対応済み |
 | 英検準1級 | 一次 リスニング Part 1〜3 | Listening(`eiken-part1`〜`eiken-part3`) | 対応済み |
-| 英検準1級 | 二次 面接(ナレーション・Q&A) | Speaking(`questions/speaking`) | 出題・AI採点あり(発音・抑揚・間は録音を聞いて参考の目安。合計には入れない) |
+| 英検準1級 | 二次 面接(ナレーション・Q&A) | Speaking(`questions/speaking`) | 出題・AI採点あり(英検の配点とアティチュードの目安も出す。発音・抑揚・間は録音を聞いて参考の目安。合計には入れない) |
 | 共通(試験横断) | 単語帳 | Wordbook(`wordbook/`, `features/wordbook/`) | 対応済み |
 | 共通(試験横断) | 今日の30分メニュー | Home(`pages/TodayMenuSection.tsx`, `shared/todayMenu.ts`) | 対応済み |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |
@@ -248,7 +248,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 - [ ] **学習記録のバックアップの設定(2026-11-29 に実装)**: 週次の `weekly-backup.yml`(月曜 6:00 JST)が `GET /api/backup` を取得し、暗号化して Gmail に送る。本人の作業は3つ: (1) Render に `BACKUP_KEY` を設定し、GitHub の Secrets にも同じ値の `BACKUP_KEY` を登録する、(2) GitHub の Secrets に `BACKUP_PASSPHRASE`(暗号化のパスフレーズ。紛失すると復号できないので控えておく)を登録する、(3) Actions の「Weekly backup」を手動実行し、添付ファイルが届いて復号できるか確認する。送るのは学習記録の表(端末の合言葉のトークン `devices` と IP を含む `access_logs` は含めない)。復元の手順はまだ無い(必要になったら作る)
 
 ### 未対応(コード修正が必要)
-- [ ] **Speaking の発音・抑揚・間の目安の精度が未確認**: 録音を Gemini に聞かせる方式で目安を出す(2026-11-29 に実装。参考値で、4観点の合計には入らない)。実際の試験官の判定と比べていないので、数回録音して目安が妥当か確かめる。公式の採点観点(アティチュードなど)は未対応
+- [ ] **Speaking の発音・抑揚・間の目安の精度が未確認**: 録音を Gemini に聞かせる方式で目安を出す(2026-11-29 に実装。参考値で、4観点の合計には入らない)。実際の試験官の判定と比べていないので、数回録音して目安が妥当か確かめる。英検の配点(ナレーション15・質疑応答5・アティチュード3)の目安も 2026-11-30 に足したが、これも実際の判定と比べていない
 - [ ] **テストが不足**: 読解・リスニング・スピーキングの Controller のテストがない。フロントエンドは、純粋関数・送信待ちの列・一部の画面(文法・語彙の問題、表示サイズ)と、e2e(表示サイズ・文法・ライティングの下書き・スピーキング採点・模試の再開)のテストがあるが、読解・リスニング・単語帳・MyPage の画面のテストはない。e2e は 2026-11-30 から CI で動く
 
 ## 12. トークン使用の方針

@@ -68,6 +68,48 @@ class SpeakingServiceTests {
   }
 
   @Test
+  void officialEikenScoresAreClampedToTheNarrationAndQuestionScales() {
+    SpeakingScoreResult.Official over = new SpeakingScoreResult.Official(20, 99, "o");
+    when(gemini.generate(anyString(), eq(SpeakingScoreResult.class))).thenReturn(withOfficial(result(3, 3, 3, 3), over, 5));
+
+    // ナレーションは 15点満点。AI が送った満点は使わず、サーバーが決める
+    SpeakingScoreResult narration = service.score(new SpeakingScoreRequest(setId(), 1, "One day, a man went out.", 90));
+    assertThat(narration.official().score()).isEqualTo(15);
+    assertThat(narration.official().max()).isEqualTo(15);
+    assertThat(narration.attitude().score()).isEqualTo(3);
+    // 質疑応答は 5点満点
+    SpeakingScoreResult question = service.score(new SpeakingScoreRequest(setId(), 2, "I think so.", 20));
+    assertThat(question.official().score()).isEqualTo(5);
+    assertThat(question.official().max()).isEqualTo(5);
+    // 4観点の合計(16点満点)と学習ログは変えない
+    assertThat(question.total()).isEqualTo(12);
+  }
+
+  @Test
+  void missingOfficialScoresDoNotStopTheScoring() {
+    when(gemini.generate(anyString(), eq(SpeakingScoreResult.class))).thenReturn(result(2, 2, 2, 2));
+
+    SpeakingScoreResult scored = service.score(new SpeakingScoreRequest(setId(), 2, "I think so.", 20));
+
+    assertThat(scored.total()).isEqualTo(8);
+    assertThat(scored.official()).isNull();
+    assertThat(scored.attitude()).isNull();
+  }
+
+  @Test
+  void promptAsksForTheOfficialScaleOfThePart() {
+    when(gemini.generate(anyString(), eq(SpeakingScoreResult.class))).thenReturn(result(1, 1, 1, 1));
+
+    service.score(new SpeakingScoreRequest(setId(), 1, "One day, a man went out.", 90));
+    service.score(new SpeakingScoreRequest(setId(), 2, "I think so.", 20));
+
+    ArgumentCaptor<String> prompt = ArgumentCaptor.forClass(String.class);
+    verify(gemini, org.mockito.Mockito.times(2)).generate(prompt.capture(), eq(SpeakingScoreResult.class));
+    assertThat(prompt.getAllValues().get(0)).contains("\"official\": {\"score\": integer 0-15").contains("attitude");
+    assertThat(prompt.getAllValues().get(1)).contains("\"official\": {\"score\": integer 0-5");
+  }
+
+  @Test
   void questionPromptContainsTheExaminerQuestionAndTheTranscriptAsData() {
     when(gemini.generate(anyString(), eq(SpeakingScoreResult.class))).thenReturn(result(1, 1, 1, 1));
 
@@ -183,6 +225,13 @@ class SpeakingServiceTests {
   private static SpeakingScoreResult result(int content, int structure, int vocabulary, int grammar) {
     return new SpeakingScoreResult(new Criterion(content, "c"), new Criterion(structure, "s"),
         new Criterion(vocabulary, "v"), new Criterion(grammar, "g"), "A better answer.", 0);
+  }
+
+  /** 英検の配点の目安とアティチュードが付いた結果 */
+  private static SpeakingScoreResult withOfficial(SpeakingScoreResult base, SpeakingScoreResult.Official official,
+      int attitude) {
+    return new SpeakingScoreResult(base.content(), base.structure(), base.vocabulary(), base.grammar(),
+        base.betterAnswer(), 0, null, official, new Criterion(attitude, "a"));
   }
 
   /** 音声を聞いたあとの結果(発音の目安が付いたもの) */
