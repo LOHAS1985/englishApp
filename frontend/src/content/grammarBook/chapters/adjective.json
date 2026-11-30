@@ -83,7 +83,9 @@
           },
           "examples": [
             { "en": "**Many** customers visited the new store.", "ja": "多くの客が新しい店を訪れた。", "note": "many + 数えられる名詞" },
-            { "en": "We have **little** time before the deadline.", "ja": "締め切りまで、ほとんど時間がない。", "note": "little + 数えられない名詞(否定)" }
+            { "en": "We have **little** time before the deadline.", "ja": "締め切りまで、ほとんど時間がない。", "note": "little + 数えられない名詞(否定)" },
+            { "en": "We don't have **much** time before the meeting.", "ja": "会議までにあまり時間がない。", "note": "much は数えられない名詞に使う(否定文で多い)" },
+            { "en": "**Few** applicants had any experience in marketing.", "ja": "マーケティングの経験がある応募者はほとんどいなかった。", "note": "few は数えられる名詞に使い、「ほとんどない」の否定的な意味" }
           ]
         },
         {
@@ -136,7 +138,8 @@
           "examples": [
             { "en": "We received **a lot of** questions after the price change.", "ja": "値段を変えた後、多くの問い合わせが寄せられた。", "note": "a lot of + 数えられる名詞" },
             { "en": "There is **plenty of** parking near the station.", "ja": "駅の近くには、十分な駐車場がある。", "note": "plenty of は「十分にある」" },
-            { "en": "**Plenty of** seats are still available.", "ja": "まだ座席は十分に空いている。", "note": "plenty of + 複数名詞なので、動詞は複数" }
+            { "en": "**Plenty of** seats are still available.", "ja": "まだ座席は十分に空いている。", "note": "plenty of + 複数名詞なので、動詞は複数" },
+            { "en": "**Lots of** customers asked about the new service.", "ja": "多くの客が新しいサービスについて尋ねた。", "note": "lots of は a lot of とほぼ同じ意味(くだけた言い方)" }
           ],
           "cautions": ["× We have many time. → ○ We have a lot of time.(数えられない名詞には many を使わない)"]
         },
@@ -220,7 +223,8 @@
           "explanation": "必要や重要を表す形容詞は、次のように使い分けます。\n\n・necessary: 必要な(It is necessary to ~)\n・essential: 不可欠な(essential to ~)\n・vital: 極めて重要な(vital to ~)\n\nessential と vital は、後ろに to + 名詞を続けて、「~にとって不可欠だ」「~にとって極めて重要だ」を表します。",
           "examples": [
             { "en": "Regular training is **essential** to safety.", "ja": "定期的な研修は、安全に不可欠だ。", "note": "essential to + 名詞" },
-            { "en": "Clear communication is **vital** to the success of the project.", "ja": "明確なコミュニケーションは、そのプロジェクトの成功にとって極めて重要だ。", "note": "vital to + 名詞" }
+            { "en": "Clear communication is **vital** to the success of the project.", "ja": "明確なコミュニケーションは、そのプロジェクトの成功にとって極めて重要だ。", "note": "vital to + 名詞" },
+            { "en": "A password is **necessary** to enter the system.", "ja": "システムに入るにはパスワードが必要だ。", "note": "necessary は「必要な」(なくても代わりはありうる)" }
           ]
         }
       ],
