@@ -11,3 +11,4 @@ export * from "./progress";
 export * from "./wordbook";
 export * from "./accessLog";
 export * from "./device";
+export * from "./stories";

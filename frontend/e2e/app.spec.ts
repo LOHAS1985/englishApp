@@ -228,3 +228,43 @@ test.describe("英検の模試", () => {
     await expect(page.getByText("AI が採点できませんでした")).toBeVisible();
   });
 });
+
+test.describe("物語", () => {
+  test("一覧から読み始め、訳を開き、しおりを付け、理解確認に答えて次の話へ進む", async ({ page }) => {
+    await mockApi(page, { "GET /api/stories/progress": [] });
+    await page.goto(`${BASE}/stories`);
+    await expect(page.getByRole("heading", { name: "物語", exact: true })).toBeVisible();
+    await expect(page.getByText("The Gift of the Magi")).toBeVisible();
+    await page.getByRole("link", { name: "読み始める" }).first().click();
+
+    // 本文。日本語訳は押すまで出ない
+    await expect(page.getByText("第1話 / 全3話")).toBeVisible();
+    await expect(page.getByText("1ドル87セント。")).toBeHidden();
+    await page.getByRole("button", { name: "訳" }).first().click();
+    await expect(page.getByText("1ドル87セント。")).toBeVisible();
+
+    // しおり(2段落目)。サーバーへ位置を送る
+    const bookmark = page.waitForRequest((r) => r.url().endsWith("/api/stories/st001/bookmark"));
+    await page.getByRole("button", { name: "2段落目にしおりを付ける" }).click();
+    expect((await bookmark).postDataJSON()).toEqual({ partNo: 1, paragraphNo: 1 });
+    await expect(page.getByRole("button", { name: "2段落目にしおりを付ける" })).toHaveAttribute("aria-pressed", "true");
+
+    // 理解確認(3問)。全部答えるまで「解答する」は押せない
+    const submit = page.getByRole("button", { name: "解答する" });
+    await expect(submit).toBeDisabled();
+    for (let q = 0; q < 3; q++) {
+      await page.getByRole("button", { name: /^\(A\)/ }).nth(q).click();
+    }
+    await expect(submit).toBeEnabled();
+    const complete = page.waitForRequest((r) => r.url().endsWith("/api/stories/st001/parts/1/complete"));
+    await submit.click();
+    const body = (await complete).postDataJSON() as { answers: string[]; clientRequestId: string };
+    expect(body.answers).toEqual(["A", "A", "A"]);
+    expect(body.clientRequestId).toBeTruthy();
+    await expect(page.getByText(/正解 \d \/ 3/)).toBeVisible();
+
+    await page.getByRole("link", { name: "次の話へ(第2話)" }).click();
+    await expect(page.getByText("第2話 / 全3話")).toBeVisible();
+  });
+});
+

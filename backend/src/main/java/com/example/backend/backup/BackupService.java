@@ -29,6 +29,7 @@ public class BackupService {
       "study_logs",
       "wordbook_words",
       "wordbook_bundled_deleted",
+      "story_progress",
       "app_state");
 
   private final JdbcTemplate jdbc;

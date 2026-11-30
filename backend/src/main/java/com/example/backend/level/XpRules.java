@@ -52,6 +52,8 @@ public final class XpRules {
       Map.entry("eiken-cloze", 22),
       Map.entry("eiken-part3", 22),
       Map.entry("eiken-long", 26),
+      // 物語の理解確認(1話に3問)。本文を読む時間は時間の経験値(1分1XP)に入るので、設問の分は低めにする
+      Map.entry("story", 15),
       // 単語帳は1語の解答が短いので、語彙問題より低めにする(穴埋めは英単語を書く分だけ高い)
       Map.entry("wordbook-choice", 4),
       Map.entry("wordbook-fill", 8));

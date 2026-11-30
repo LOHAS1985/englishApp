@@ -20,6 +20,8 @@ const WordbookQuiz = lazy(() => import("./features/wordbook/WordbookQuiz"));
 const WordbookList = lazy(() => import("./features/wordbook/WordbookList"));
 const GrammarBook = lazy(() => import("./features/grammarBook/GrammarBook"));
 const GrammarBookChapter = lazy(() => import("./features/grammarBook/GrammarBookChapter"));
+const Stories = lazy(() => import("./features/stories/Stories"));
+const StoryReader = lazy(() => import("./features/stories/StoryReader"));
 
 export default function App() {
   // 前回送れなかった解答記録を送る。オンラインに戻ったとき・画面に戻ってきたときにも再送する
@@ -55,6 +57,8 @@ export default function App() {
         <Route path="/wordbook/list" element={<WordbookList />} />
         <Route path="/grammar-book" element={<GrammarBook />} />
         <Route path="/grammar-book/:chapterId" element={<GrammarBookChapter />} />
+        <Route path="/stories" element={<Stories />} />
+        <Route path="/stories/:id/:part" element={<StoryReader />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/mypage" element={<MyPage />} />
         {/* catch-all: redirect unknown paths to home (handles invalid public base URLs) */}

@@ -68,6 +68,9 @@ english-app/
 | GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す |
 | POST     | `/api/wordbook/quiz/choice/answer`(`/fill/answer`) | 解答を採点し、練習記録と学習ログを保存する。結果に品詞ごとの主な意味 `senses` を付ける |
 | GET      | `/api/wordbook/history` | 単語帳の直近の解答                                             |
+| GET      | `/api/stories/progress` | 物語ごとの読み進み(しおりの位置と読み終えた話) |
+| PUT      | `/api/stories/{id}/bookmark` | しおりを付ける(`partNo`・`paragraphNo`) |
+| POST     | `/api/stories/{id}/parts/{no}/complete` | 話の理解確認の解答を採点・記録し、読了に入れ、しおりを次の話へ進める(`clientRequestId` で再送しても二重にならない) |
 
 ## インフラ / デプロイ
 

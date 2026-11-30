@@ -111,6 +111,20 @@ test.describe("ホームの試験と単語帳", () => {
     await expect(page).toHaveURL(/\/wordbook\/quiz\?type=fill$/);
   });
 
+  test("物語のカードから一覧へ移れる", async ({ page }) => {
+    await mockApi(page, {
+      "GET /api/stats/summary": statsSummary(),
+      "GET /api/review/summary": review,
+      "GET /api/stories/progress": [],
+    });
+    await page.goto(`${BASE}/`);
+
+    await page.getByRole("button", { name: /^物語/ }).click();
+
+    await expect(page).toHaveURL(/\/stories$/);
+    await expect(page.getByRole("heading", { name: "物語", exact: true })).toBeVisible();
+  });
+
   test("スマホ・ダークでも単語帳のカードが見える", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 900 });
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });

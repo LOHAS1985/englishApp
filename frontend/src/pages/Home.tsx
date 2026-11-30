@@ -93,6 +93,18 @@ export default function Home() {
                 </span>
                 <span className="mt-2 block text-sm text-slate-800">例文つきで、基礎から試験対策まで</span>
               </button>
+
+              <button
+                onClick={() => navigate("/stories")}
+                className="text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#e0c3fc] to-[#8ec5fc]"
+              >
+                <span className="flex items-center justify-between gap-2">
+                  <span className="text-2xl font-bold text-slate-900">物語</span>
+                  <span className="text-2xl" aria-hidden>
+                    📕
+                  </span>
+                </span>
+              </button>
             </div>
 
             <WeeklyStatsSection />

@@ -109,6 +109,7 @@ export const TYPE_LABELS: Record<string, string> = {
   "toeic-part7": "TOEIC Part 7",
   "toeic-mock": "TOEIC 模試",
   "eiken-mock": "英検 模試",
+  story: "物語",
   "wordbook-choice": "単語帳 4択",
   "wordbook-fill": "単語帳 穴埋め",
   vocab: "語彙(英検 大問1)",
