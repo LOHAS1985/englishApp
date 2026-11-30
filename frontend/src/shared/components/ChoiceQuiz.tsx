@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import Otter from "./Otter";
 import { otterMoodFor } from "../otterMood";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { registerReadingWord, type GrammarQuestion, type GrammarAnswerResult } from "../../api/client";
 import { bookPath, chapterOf } from "../../content/grammarBook/chapterOf";
 import { writtenChapterId } from "../../features/grammarBook/loadChapter";
@@ -15,6 +15,7 @@ import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
 import { messageOf } from "../errorMessage";
+import { clearQuizSnapshot, loadQuizSnapshot, saveQuizSnapshot } from "../quizResume";
 
 /** 画面に表示する選択肢。表示用の記号(label)と、採点に送る元の記号(original) */
 interface DisplayChoice {
@@ -49,6 +50,9 @@ interface ChoiceQuizProps {
 /** 短文の空所に4択で答える問題(文法・語彙)の共通画面。問題文と選択肢だけを表示する */
 export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = false, bookLink = false }: ChoiceQuizProps) {
   const navigate = useNavigate();
+  const location = useLocation();
+  /** 教科書から戻ったときに続きから出すための識別(画面の種類+?review・?level) */
+  const resumeKey = `${location.pathname}${location.search}`;
 
   const [question, setQuestion] = useState<GrammarQuestion | null>(null);
   const [choices, setChoices] = useState<DisplayChoice[]>([]);
@@ -93,6 +97,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   };
 
   const loadQuestion = async () => {
+    clearQuizSnapshot();
     setLoading(true);
     setQuestion(null);
     setResult(null);
@@ -117,6 +122,23 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
       setError("");
       setResult(null);
       setSelected(null);
+      // 教科書を見に行って戻ってきたときは、新しい問題を出さず、同じ問題(解答済みなら結果つき)から続ける
+      const saved = bookLink ? loadQuizSnapshot(resumeKey) : null;
+      if (saved) {
+        setCount(saved.count);
+        setTally(saved.tally);
+        setQuestion(saved.question);
+        setChoices(saved.choices);
+        setSelected(saved.selected);
+        setResult(saved.result);
+        if (saved.result) {
+          prefetchRef.current = fetchQuestion(saved.question.id).catch(() => null);
+        } else {
+          startTimer();
+        }
+        setLoading(false);
+        return;
+      }
       try {
         const data = await fetchQuestion();
         if (!cancelled) {
@@ -138,6 +160,8 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
     return () => {
       cancelled = true;
     };
+  // resumeKey・bookLink は画面を開いた時点の値で足りる(問題の取り直しは fetchQuestion の変更だけで行う)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fetchQuestion]);
 
   const handleSelect = async (choice: DisplayChoice) => {
@@ -192,6 +216,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   };
 
   const handleFinish = () => {
+    clearQuizSnapshot();
     navigate("/");
   };
 
@@ -222,6 +247,13 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
     };
   });
   useQuizKeys(!loading && !finished && !!question && !submitting, keyActions);
+
+  // 文法の問題は、解いている途中の状態を保存しておく。教科書(リンクやメニュー)へ移って戻っても、同じ問題から続けられる。
+  // 次の問題へ進む・終了する・ホームを開くと消える
+  useEffect(() => {
+    if (!bookLink || !question || loading || finished) return;
+    saveQuizSnapshot({ key: resumeKey, question, choices, count, tally, selected, result, savedAt: Date.now() });
+  }, [bookLink, resumeKey, question, choices, count, tally, selected, result, loading, finished]);
 
   const bookChapter = bookLink && question ? writtenChapterId(chapterOf(question.point)) : null;
 
@@ -322,7 +354,9 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
 
                   {bookChapter && (
                     <p className="mt-3 text-sm">
-                      <Link to={bookPath(bookChapter, question.point)} className="text-[#2463a8] hover:underline">
+                      <Link
+                        to={bookPath(bookChapter, question.point)}
+                        className="text-[#2463a8] hover:underline">
                         この項目の解説を読む →
                       </Link>
                     </p>

@@ -1,3 +1,5 @@
+import { clearQuizSnapshot } from "./quizResume";
+
 /**
  * ホームに戻るまでに出した問題(機能ごと)。利用者の要望で、ホームに戻るまでは一度出した問題を出し直さない
  * (以前は間違えた問題を約3割の確率で出し直し、直近5問を避けるだけだったので、数問後にまた出ていた)。
@@ -22,6 +24,8 @@ export function seenIn(scope: string): ReadonlySet<string> {
 /** ホームに戻ったら忘れる(次に問題画面を開いたときは、また全部から出す) */
 export function resetSeen() {
   seen.clear();
+  // 途中の問題の保存(教科書から戻って続ける用)も、ホームに戻ったら捨てる
+  clearQuizSnapshot();
 }
 
 /** ホームに戻るまでに、出せる問題をすべて出したときの文言 */

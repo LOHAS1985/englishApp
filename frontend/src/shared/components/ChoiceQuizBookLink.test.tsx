@@ -27,9 +27,13 @@ const question = (point?: string): GrammarQuestion => ({
 
 const result: GrammarAnswerResult = { correct: true, correctChoice: "A", explanation: "主格。", translation: "訳。" };
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  sessionStorage.clear();
+});
 
 async function answered(q: GrammarQuestion, bookLink: boolean) {
+  sessionStorage.clear(); // 前の問題の保存から続きを出さない
   render(
     <MemoryRouter>
       <ChoiceQuiz fetchQuestion={async () => q} submitAnswer={async () => result} bookLink={bookLink} />
@@ -71,5 +75,28 @@ describe("対応する章がない項目へは、リンクを出さない", () =
 
     await answered(question("テスト用の項目"), true);
     expect(screen.queryByRole("link", { name: /この項目の解説/ })).toBeNull();
+  });
+});
+
+describe("教科書に移って戻ったとき", () => {
+  it("解答後に教科書へ移って戻っても、同じ問題・結果のまま続けられる", async () => {
+    sessionStorage.clear();
+    const fetchQuestion = vi.fn(async () => question("関係代名詞(主格・人)"));
+    const ui = () => (
+      <MemoryRouter initialEntries={["/grammar"]}>
+        <ChoiceQuiz fetchQuestion={fetchQuestion} submitAnswer={async () => result} bookLink />
+      </MemoryRouter>
+    );
+    const first = render(ui());
+    await screen.findByText(/The man ____ called/);
+    await userEvent.setup().keyboard("1");
+    await screen.findByText("正解です");
+    first.unmount(); // 教科書の画面へ移る(問題画面が閉じる)
+
+    render(ui()); // 戻ってきて問題画面を開き直す
+    await screen.findByText("正解です");
+    expect(fetchQuestion).toHaveBeenCalledTimes(3); // 最初の出題・解答後の先読み・戻ったあとの先読み(表示は保存した同じ問題)
+    expect(screen.getByText(/The man ____ called/)).toBeTruthy();
+    sessionStorage.clear();
   });
 });
