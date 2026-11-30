@@ -49,6 +49,11 @@ jobs:
       - name: Test
         run: npm test
 
+      # 画面の通し確認(API は e2e/mockApi.ts の固定データに差し替えるので、バックエンドは要らない)。
+      # ブラウザは runner に入っている Chrome を使う。記録(trace)は時間がかかるので取らない
+      - name: E2E test
+        run: npm run test:e2e -- --trace off
+
       - name: Build
         run: npm run build
         env:

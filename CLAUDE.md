@@ -198,7 +198,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 
 変更を終える前に以下を満たすこと:
 
-1. frontend を変更した → `npm run lint` と `npm run build` と `npm test` が通る(CI と同じ)。画面の挙動を変えたら、ブラウザを手で動かして確かめる代わりに、`*.test.tsx`(部品)か `e2e/`(通し。`e2e/mockApi.ts` で API を差し替える)にテストを足し、`npm run test:e2e` も通す(e2e は CI では動かさないので、ローカルで実行する)
+1. frontend を変更した → `npm run lint` と `npm run build` と `npm test` が通る(CI と同じ)。画面の挙動を変えたら、ブラウザを手で動かして確かめる代わりに、`*.test.tsx`(部品)か `e2e/`(通し。`e2e/mockApi.ts` で API を差し替える)にテストを足し、`npm run test:e2e` も通す(e2e は CI(Frontend CI/CD)でも動くが、push 前にローカルで通しておく)
 2. backend を変更した → `./mvnw test` が通る。スキーマ変更があればマイグレーションを追加し、prod プロファイルのテストも通る(GitHub Actions の Backend CI でも実行される)
 3. 新機能・APIを追加した → [techStack.md](techStack.md) と、本ファイル「試験形式と対応機能」の表を更新
 4. 秘密情報がコミットに含まれていない
@@ -249,7 +249,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 
 ### 未対応(コード修正が必要)
 - [ ] **Speaking の発音・抑揚・間の目安の精度が未確認**: 録音を Gemini に聞かせる方式で目安を出す(2026-11-29 に実装。参考値で、4観点の合計には入らない)。実際の試験官の判定と比べていないので、数回録音して目安が妥当か確かめる。公式の採点観点(アティチュードなど)は未対応
-- [ ] **テストが不足**: 読解・リスニング・スピーキングの Controller のテストがない。フロントエンドは、純粋関数・送信待ちの列・一部の画面(文法・語彙の問題、表示サイズ)と、e2e(表示サイズ・文法・ライティングの下書き・スピーキング採点・模試の再開)のテストがあるが、読解・リスニング・単語帳・MyPage の画面のテストはない。e2e は CI に入れていない
+- [ ] **テストが不足**: 読解・リスニング・スピーキングの Controller のテストがない。フロントエンドは、純粋関数・送信待ちの列・一部の画面(文法・語彙の問題、表示サイズ)と、e2e(表示サイズ・文法・ライティングの下書き・スピーキング採点・模試の再開)のテストがあるが、読解・リスニング・単語帳・MyPage の画面のテストはない。e2e は 2026-11-30 から CI で動く
 
 ## 12. トークン使用の方針
 
