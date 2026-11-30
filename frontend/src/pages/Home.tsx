@@ -95,6 +95,19 @@ export default function Home() {
               </button>
 
               <button
+                onClick={() => navigate("/idioms")}
+                className="text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#f6d365] to-[#fda085]"
+              >
+                <span className="flex items-center justify-between gap-2">
+                  <span className="text-2xl font-bold text-slate-900">イディオム</span>
+                  <span className="text-2xl" aria-hidden>
+                    💬
+                  </span>
+                </span>
+                <span className="mt-2 block text-sm text-slate-800">句動詞・慣用句・ビジネス語句</span>
+              </button>
+
+              <button
                 onClick={() => navigate("/stories")}
                 className="text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#e0c3fc] to-[#8ec5fc]"
               >

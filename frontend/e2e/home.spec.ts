@@ -125,6 +125,22 @@ test.describe("ホームの試験と単語帳", () => {
     await expect(page.getByRole("heading", { name: "物語", exact: true })).toBeVisible();
   });
 
+  test("イディオムのカードから一覧へ移り、語句で絞り込める", async ({ page }) => {
+    await mockApi(page, {
+      "GET /api/stats/summary": statsSummary(),
+      "GET /api/review/summary": review,
+    });
+    await page.goto(`${BASE}/`);
+
+    await page.getByRole("button", { name: /^イディオム/ }).click();
+
+    await expect(page).toHaveURL(/\/idioms$/);
+    await expect(page.getByRole("heading", { name: "イディオム", exact: true })).toBeVisible();
+    await page.getByRole("searchbox", { name: "イディオムを探す" }).fill("follow up on");
+    await expect(page.getByText("follow up on").first()).toBeVisible();
+    await expect(page.getByRole("link", { name: "4択で練習する" })).toHaveAttribute("href", /\/vocab\?topic=idiom$/);
+  });
+
   test("スマホ・ダークでも単語帳のカードが見える", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 900 });
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });

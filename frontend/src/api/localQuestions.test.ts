@@ -84,4 +84,19 @@ describe("ホームに戻るまで、出した問題を出し直さない", () =
       ids.add(q.id);
     }
   });
+
+  it("通常の語彙の練習にはイディオムの問題を出さず、topic=idiom のときだけ出す", async () => {
+    for (let i = 0; i < 30; i++) {
+      expect((await pickChoiceQuestion("vocab")).point ?? "").not.toMatch(/^イディオム/);
+    }
+    resetSeen();
+    try {
+      for (let i = 0; i < 5; i++) {
+        expect((await pickChoiceQuestion("vocab", null, undefined, "idiom")).point).toMatch(/^イディオム/);
+      }
+    } catch (e) {
+      // イディオムの問題がまだ同梱されていない間は、出題できない旨のエラーになる
+      expect((e as Error).message).toContain("まだ登録されていません");
+    }
+  });
 });

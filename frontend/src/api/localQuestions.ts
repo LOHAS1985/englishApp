@@ -155,9 +155,19 @@ function chooseId<T extends { id: string; difficulty: number }>(
 
 type ChoiceFeature = "grammar" | "vocab";
 
-export async function pickChoiceQuestion(feature: ChoiceFeature, exclude?: string | null, level?: number) {
+/** イディオムの問題は、語彙問題の point が「イディオム(…)」(questions/vocab)。語彙の練習とは分けて出す */
+export const isIdiomQuestion = (q: { point?: string }) => q.point?.startsWith("イディオム") ?? false;
+
+/** topic: "idiom" ならイディオムの問題だけ、省略すると(語彙・文法の通常の練習では)イディオム以外から出す */
+export async function pickChoiceQuestion(
+  feature: ChoiceFeature,
+  exclude?: string | null,
+  level?: number,
+  topic?: "idiom",
+) {
   const bank = await loadChoiceBank<LocalChoiceQuestion>(feature);
-  const q = bank.byId.get(chooseId(feature, bank.all, exclude, level));
+  const candidates = bank.all.filter((q) => isIdiomQuestion(q) === (topic === "idiom"));
+  const q = bank.byId.get(chooseId(feature, candidates, exclude, level));
   if (!q) throw new Error("問題が見つかりません");
   return { id: q.id, sentence: q.sentence, choices: q.choices, difficulty: q.difficulty, point: q.point };
 }

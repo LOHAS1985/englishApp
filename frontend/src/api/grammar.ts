@@ -39,8 +39,9 @@ async function fetchChoiceQuestion(
   exclude: string | null | undefined,
   review: boolean,
   level: number | undefined,
+  topic?: "idiom",
 ) {
-  if (!review) return pickChoiceQuestion(feature, exclude, level);
+  if (!review) return pickChoiceQuestion(feature, exclude, level, topic);
   return getJson<GrammarQuestion>(
     `/api/${feature}/question?review=true&${excludeParam(exclude)}${levelParam(level)}`,
     "問題の取得に失敗しました",
@@ -76,8 +77,8 @@ export async function submitGrammarAnswer(
 }
 
 // 語彙問題(形は文法問題と同じ)
-export async function fetchVocabQuestion(exclude?: string | null, review = false, level?: number) {
-  return fetchChoiceQuestion("vocab", exclude, review, level);
+export async function fetchVocabQuestion(exclude?: string | null, review = false, level?: number, topic?: "idiom") {
+  return fetchChoiceQuestion("vocab", exclude, review, level, topic);
 }
 
 export async function submitVocabAnswer(

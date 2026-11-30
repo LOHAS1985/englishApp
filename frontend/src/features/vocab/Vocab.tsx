@@ -10,9 +10,12 @@ export default function Vocab() {
   const review = searchParams.get("review") === "1";
   // 難易度はホームで問題を解く前に選ぶ(?level=1〜3。無ければ正答率に合わせて自動)
   const level = levelFromParams(searchParams);
+  // ?topic=idiom のときは、イディオムの問題だけを出す(イディオムの一覧から入る)
+  const topic = searchParams.get("topic") === "idiom" ? "idiom" : undefined;
   const fetchQuestion = useCallback(
-    (exclude?: string | null) => fetchVocabQuestion(exclude, review, level),
-    [review, level],
+    (exclude?: string | null) => fetchVocabQuestion(exclude, review, level, topic),
+    [review, level, topic],
   );
-  return <ChoiceQuiz fetchQuestion={fetchQuestion} submitAnswer={submitVocabAnswer} wordbookAdd />;
+  // イディオムは複数語なので、単語帳に追加するボタンは出さない
+  return <ChoiceQuiz fetchQuestion={fetchQuestion} submitAnswer={submitVocabAnswer} wordbookAdd={!topic} />;
 }
