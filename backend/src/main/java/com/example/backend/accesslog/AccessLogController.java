@@ -31,11 +31,13 @@ public class AccessLogController {
   }
 
   private final AccessLogService accessLogService;
+  private final ErrorEventService errorEvents;
   private final String accessKey;
 
-  public AccessLogController(AccessLogService accessLogService,
+  public AccessLogController(AccessLogService accessLogService, ErrorEventService errorEvents,
       @Value("${access-log.key:}") String accessKey) {
     this.accessLogService = accessLogService;
+    this.errorEvents = errorEvents;
     this.accessKey = accessKey;
   }
 
@@ -61,7 +63,8 @@ public class AccessLogController {
     if (!authorized(key)) {
       return forbidden();
     }
-    return ResponseEntity.ok(accessLogService.report(clampDays(days)));
+    int d = clampDays(days);
+    return ResponseEntity.ok(accessLogService.report(d) + errorEvents.report(d));
   }
 
   private boolean authorized(String key) {

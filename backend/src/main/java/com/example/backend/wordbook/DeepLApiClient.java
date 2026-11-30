@@ -1,5 +1,6 @@
 package com.example.backend.wordbook;
 
+import com.example.backend.accesslog.ErrorEventService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -48,6 +49,20 @@ public class DeepLApiClient {
   }
 
   /** 失敗時は null(必須かどうかは呼び出し側で判断する) */
+  /** 失敗を週次レポートに出すための記録(テストでは無い) */
+  private ErrorEventService errorEvents;
+
+  @Autowired(required = false)
+  void setErrorEvents(ErrorEventService errorEvents) {
+    this.errorEvents = errorEvents;
+  }
+
+  private void recordError(String detail, String message) {
+    if (errorEvents != null) {
+      errorEvents.record("DeepL", detail, message);
+    }
+  }
+
   public String translateToJapanese(String text) {
     if (text == null || text.isBlank()) {
       return null;
@@ -79,8 +94,10 @@ public class DeepLApiClient {
     } catch (RestClientResponseException e) {
       logger.warn("DeepL translation failed with HTTP {}: {}", e.getStatusCode().value(),
           e.getResponseBodyAsString());
+      recordError("HTTP " + e.getStatusCode().value(), null);
     } catch (Exception e) {
       logger.warn("DeepL translation failed: {}", e.getMessage());
+      recordError("呼び出しの失敗", e.getMessage());
     }
     return null;
   }

@@ -17,9 +17,11 @@ import java.io.IOException;
 public class AccessLogFilter extends OncePerRequestFilter {
 
   private final AccessLogService accessLogService;
+  private final ErrorEventService errorEvents;
 
-  public AccessLogFilter(AccessLogService accessLogService) {
+  public AccessLogFilter(AccessLogService accessLogService, ErrorEventService errorEvents) {
     this.accessLogService = accessLogService;
+    this.errorEvents = errorEvents;
   }
 
   @Override
@@ -35,7 +37,23 @@ public class AccessLogFilter extends OncePerRequestFilter {
       throws ServletException, IOException {
     accessLogService.record(clientIp(request), request.getMethod(), request.getRequestURI(),
         request.getHeader("User-Agent"));
-    chain.doFilter(request, response);
+    try {
+      chain.doFilter(request, response);
+    } catch (IOException | ServletException | RuntimeException e) {
+      errorEvents.record("HTTP", request.getMethod() + " " + normalize(request.getRequestURI()) + " 例外",
+          e.getClass().getSimpleName() + ": " + e.getMessage());
+      throw e;
+    }
+    // サーバー側の失敗(5xx)だけを記録する。4xx は入力の誤りや未登録の端末なので、異常として数えない
+    if (response.getStatus() >= 500) {
+      errorEvents.record("HTTP", request.getMethod() + " " + normalize(request.getRequestURI()) + " "
+          + response.getStatus(), null);
+    }
+  }
+
+  /** 集計しやすいよう、パスの中の数字の ID を {id} にまとめる */
+  static String normalize(String path) {
+    return path.replaceAll("/\\d+(?=/|$)", "/{id}");
   }
 
   /** Render などのプロキシ経由では、接続元は X-Forwarded-For の先頭に入る */

@@ -4,6 +4,7 @@ import jakarta.annotation.PreDestroy;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.chat.client.ChatClient;
+import com.example.backend.accesslog.ErrorEventService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.io.ByteArrayResource;
 import org.springframework.stereotype.Component;
@@ -96,6 +97,14 @@ public class GeminiApiClient {
     this.callTimeout = callTimeout;
   }
 
+  /** 失敗を週次レポートに出すための記録(テストでは無い) */
+  private ErrorEventService errorEvents;
+
+  @Autowired(required = false)
+  void setErrorEvents(ErrorEventService errorEvents) {
+    this.errorEvents = errorEvents;
+  }
+
   @PreDestroy
   void shutdown() {
     executor.shutdownNow();
@@ -144,6 +153,9 @@ public class GeminiApiClient {
       }
     }
     // 無料枠のレート制限や JSON のパース失敗。利用者には再試行を促す
+    if (errorEvents != null) {
+      errorEvents.record("Gemini", "呼び出しの失敗", last == null ? null : last.getMessage());
+    }
     throw new ExternalApiException("AI の応答を取得できませんでした。少し待ってから再度お試しください。", last);
   }
 
