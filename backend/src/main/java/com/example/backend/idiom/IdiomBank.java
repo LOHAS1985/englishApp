@@ -18,6 +18,7 @@ import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 
 /**
  * イディオム(句動詞・慣用句・ビジネス語句)の一覧。resources/questions/idioms/*.json を読み込む(1ファイルに複数件)。
@@ -63,5 +64,20 @@ public class IdiomBank {
 
   public List<Idiom> all() {
     return new ArrayList<>(byId.values());
+  }
+
+  public Optional<Idiom> findById(String id) {
+    return Optional.ofNullable(byId.get(id));
+  }
+
+  /**
+   * 穴埋め(入力)の答え合わせ用に、語句を比べやすい形にする。大文字小文字・前後と途中の余分な空白・
+   * 文末の記号・アポストロフィの種類の違いは無視する(綴りの違いは不正解)
+   */
+  public static String normalize(String text) {
+    if (text == null) {
+      return "";
+    }
+    return text.toLowerCase().replace('’', '\'').trim().replaceAll("[.,!?;:]+$", "").trim().replaceAll("\\s+", " ");
   }
 }

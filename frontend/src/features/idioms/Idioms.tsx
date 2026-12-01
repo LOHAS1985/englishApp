@@ -5,6 +5,9 @@ import Header from "../../shared/components/Header";
 import { messageOf } from "../../shared/errorMessage";
 import { ALL, distinct, filterIdioms } from "./idiomRules";
 
+const practiceLink =
+  "text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors";
+
 /** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択の練習へも進める */
 export default function Idioms() {
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
@@ -37,11 +40,16 @@ export default function Idioms() {
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
           <div className="flex items-center justify-between gap-3 mb-4">
             <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
-            <Link
-              to="/vocab?topic=idiom"
-              className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
-            >
-              4択で練習する
+          </div>
+          <div className="flex flex-wrap gap-2 mb-5" role="group" aria-label="練習">
+            <Link to="/idioms/quiz?type=choice" className={practiceLink}>
+              4択(英→日)
+            </Link>
+            <Link to="/idioms/quiz?type=fill" className={practiceLink}>
+              穴埋め(入力)
+            </Link>
+            <Link to="/vocab?topic=idiom" className={practiceLink}>
+              文の空所に入れる(4択)
             </Link>
           </div>
           {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}

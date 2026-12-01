@@ -48,6 +48,8 @@ describe("イディオムの一覧", () => {
     await user.clear(screen.getByRole("searchbox"));
     await user.click(screen.getByRole("button", { name: "TOEIC" }));
     expect(screen.queryByText("put up with")).toBeNull();
-    expect(screen.getByRole("link", { name: "4択で練習する" }).getAttribute("href")).toBe("/vocab?topic=idiom");
+    expect(screen.getByRole("link", { name: "4択(英→日)" }).getAttribute("href")).toBe("/idioms/quiz?type=choice");
+    expect(screen.getByRole("link", { name: "穴埋め(入力)" }).getAttribute("href")).toBe("/idioms/quiz?type=fill");
+    expect(screen.getByRole("link", { name: "文の空所に入れる(4択)" }).getAttribute("href")).toBe("/vocab?topic=idiom");
   });
 });

@@ -71,6 +71,7 @@ english-app/
 | GET      | `/api/stories/progress` | 物語ごとの読み進み(しおりの位置と読み終えた話) |
 | PUT      | `/api/stories/{id}/bookmark` | しおりを付ける(`partNo`・`paragraphNo`) |
 | POST     | `/api/stories/{id}/parts/{no}/complete` | 話の理解確認の解答を採点・記録し、読了に入れ、しおりを次の話へ進める(`clientRequestId` で再送しても二重にならない) |
+| POST     | `/api/idiom/answer` | イディオムの練習(4択・穴埋め)の解答を採点・記録する(`idiomId`・`kind`(choice / fill)・`answer`。`clientRequestId` で再送しても二重にならない) |
 
 ## インフラ / デプロイ
 

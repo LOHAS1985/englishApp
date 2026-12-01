@@ -138,7 +138,7 @@ test.describe("ホームの試験と単語帳", () => {
     await expect(page.getByRole("heading", { name: "イディオム", exact: true })).toBeVisible();
     await page.getByRole("searchbox", { name: "イディオムを探す" }).fill("follow up on");
     await expect(page.getByText("follow up on").first()).toBeVisible();
-    await expect(page.getByRole("link", { name: "4択で練習する" })).toHaveAttribute("href", /\/vocab\?topic=idiom$/);
+    await expect(page.getByRole("link", { name: "4択(英→日)" })).toHaveAttribute("href", /\/idioms\/quiz\?type=choice$/);
   });
 
   test("スマホ・ダークでも単語帳のカードが見える", async ({ page }) => {
