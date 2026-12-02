@@ -31,10 +31,10 @@ const IDIOM_ACTIONS: CardAction[] = [
 /** ホームの大分類。見出しの下にカードを並べる */
 function HomeGroup({ title, note, children }: { title: string; note: string; children: ReactNode }) {
   return (
-    <section aria-label={title} className="mb-10">
+    <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
       <h2 className="text-lg font-bold text-slate-900">{title}</h2>
-      <p className="text-sm text-slate-600 mb-3">{note}</p>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">{children}</div>
+      <p className="mb-3 text-sm text-slate-600">{note}</p>
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{children}</div>
     </section>
   );
 }
@@ -58,25 +58,25 @@ function ActionCard({
   const navigate = useNavigate();
   return (
     <div
-      className={`rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] flex flex-col ${color}`}
+      className={`rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] flex flex-col ${color}`}
       aria-label={label}
       role="group"
     >
       <button onClick={() => navigate(path)} className="text-left flex-1">
         <span className="flex items-center justify-between gap-2">
-          <span className="text-2xl font-bold text-slate-900">{label}</span>
-          <span className="text-2xl" aria-hidden>
+          <span className="text-lg font-bold text-slate-900">{label}</span>
+          <span className="text-lg" aria-hidden>
             {icon}
           </span>
         </span>
-        {note && <span className="mt-2 block text-sm text-slate-800">{note}</span>}
+        {note && <span className="mt-1 block text-xs text-slate-800">{note}</span>}
       </button>
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-3 flex flex-wrap gap-1.5">
         {actions.map((a) => (
           <button
             key={a.path}
             onClick={() => navigate(a.path)}
-            className="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-slate-800 shadow-sm hover:bg-slate-100 transition-colors"
+            className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-800 shadow-sm hover:bg-slate-100 transition-colors"
           >
             {a.label}
           </button>
@@ -120,9 +120,9 @@ export default function Home() {
                 <button
                   key={m.exam}
                   onClick={() => setSearchParams({ exam: m.exam })}
-                  className={`text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] ${m.color}`}
+                  className={`text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] ${m.color}`}
                 >
-                  <h3 className="text-2xl font-bold text-slate-900">{m.title}</h3>
+                  <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
                 </button>
               ))}
             </HomeGroup>
@@ -148,24 +148,24 @@ export default function Home() {
             <HomeGroup title="文法・読み物" note="教科書と物語で土台を固める">
               <button
                 onClick={() => navigate("/grammar-book")}
-                className="text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#fbc2eb] to-[#a6c1ee]"
+                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#fbc2eb] to-[#a6c1ee]"
               >
                 <span className="flex items-center justify-between gap-2">
-                  <span className="text-2xl font-bold text-slate-900">文法の教科書</span>
-                  <span className="text-2xl" aria-hidden>
+                  <span className="text-lg font-bold text-slate-900">文法の教科書</span>
+                  <span className="text-lg" aria-hidden>
                     📖
                   </span>
                 </span>
-                <span className="mt-2 block text-sm text-slate-800">例文つきで、基礎から試験対策まで</span>
+                <span className="mt-1 block text-xs text-slate-800">例文つきで、基礎から試験対策まで</span>
               </button>
 
               <button
                 onClick={() => navigate("/stories")}
-                className="text-left rounded-lg shadow-lg p-6 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#e0c3fc] to-[#8ec5fc]"
+                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#e0c3fc] to-[#8ec5fc]"
               >
                 <span className="flex items-center justify-between gap-2">
-                  <span className="text-2xl font-bold text-slate-900">物語</span>
-                  <span className="text-2xl" aria-hidden>
+                  <span className="text-lg font-bold text-slate-900">物語</span>
+                  <span className="text-lg" aria-hidden>
                     📕
                   </span>
                 </span>
