@@ -9,7 +9,7 @@ export default function Header() {
   return (
     <header className="w-full bg-slate-700 shadow-sm border-b border-slate-600">
       <div className="max-w-[1200px] mx-auto w-full px-4 sm:px-6 py-4 flex items-center justify-between gap-3">
-        <div className="min-w-0">
+        <div className="min-w-0 flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <button
             onClick={() => navigate("/")}
             title="ホームへ戻る"

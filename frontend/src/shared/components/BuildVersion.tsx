@@ -30,11 +30,13 @@ export default function BuildVersion() {
   // ローカルの開発(commit が local / unknown)では比べない
   const mismatch = isServerMismatch(server, [FRONTEND_COMMIT, FRONTEND_BACKEND_COMMIT]);
 
-  const text = [`v${FRONTEND_VERSION}`, formatJst(FRONTEND_COMMIT_DATE)].filter(Boolean).join(" ・ ");
+  const date = formatJst(FRONTEND_COMMIT_DATE);
 
   return (
-    <p className="text-sm leading-tight text-slate-300">
-      {text}
+    // アプリ名と同じ行に並べる。幅の狭いスマホでは日時を省き、番号だけにして1行に収める
+    <p className="whitespace-nowrap text-xs sm:text-sm leading-tight text-slate-300">
+      v{FRONTEND_VERSION}
+      {date && <span className="hidden sm:inline"> ・ {date}</span>}
       {mismatch && <span className="ml-2 font-semibold text-white">サーバーが別の版です({server?.slice(0, 7)})</span>}
     </p>
   );

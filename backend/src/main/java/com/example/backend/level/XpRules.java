@@ -57,8 +57,7 @@ public final class XpRules {
       // 単語帳は1語の解答が短いので、語彙問題より低めにする(穴埋めは英単語を書く分だけ高い)
       Map.entry("wordbook-choice", 4),
       Map.entry("wordbook-fill", 8),
-      // イディオムの4択(英→日)・穴埋め(入力)。単語帳と同じ長さの解答なので同じ値にする
-      Map.entry("idiom-choice", 4),
+      // イディオムの穴埋めは、活用した語句を書くので単語帳の穴埋めと同じにする
       Map.entry("idiom-fill", 8));
   static final int DEFAULT_BASE_XP = 10;
   /** 技能1つにつきのボーナスに数えない技能(物語。時間の経験値には入る) */

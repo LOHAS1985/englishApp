@@ -17,12 +17,16 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * イディオム(句動詞・慣用句・ビジネス語句)の一覧。resources/questions/idioms/*.json を読み込む(1ファイルに複数件)。
  * 一覧は画面に同梱して表示し(frontend/src/generated/idioms.json)、4択の練習は語彙問題(questions/vocab、point が「イディオム(…)」)で行う。
+ * 穴埋めは例文の **…** の部分を空欄にして、画面で出題・採点する(記録だけ {@link IdiomController} が受ける)。
  */
 @Component
 public class IdiomBank {
@@ -30,11 +34,30 @@ public class IdiomBank {
   private static final Logger logger = LoggerFactory.getLogger(IdiomBank.class);
 
   /**
-   * @param category ビジネス / 句動詞 / 慣用句 / 口語・比喩
-   * @param level    どの試験・場面で役立つか(TOEIC / 英検準1級 / 物語・会話)
+   * @param category   ビジネス / 句動詞 / 慣用句 / 口語・比喩
+   * @param level      どの試験・場面で役立つか(TOEIC / 英検準1級 / 物語・会話)
+   * @param difficulty 水準(単語帳の水準と同じ。1=600点・2=730点・3=860点・4=930点/英検準1級)
    */
   public record Idiom(String id, String phrase, String meaningJa, String example, String exampleJa,
-      String category, String level) {
+      String category, String level, int difficulty) {
+
+    /** 例文の中で **…** に囲まれた部分(活用した語句。穴埋めの答え)。1つだけ入れる */
+    private static final Pattern MARKED = Pattern.compile("\\*\\*(.+?)\\*\\*");
+
+    /** 穴埋めの答え(例文に入っている活用形。例: came up with)。印が無ければ原形 */
+    public String blank() {
+      Matcher m = MARKED.matcher(example);
+      return m.find() ? m.group(1) : phrase;
+    }
+
+    /** 穴埋めの答えとして合っているか。大文字小文字・余分な空白・アポストロフィの種類は区別しない */
+    public boolean matches(String typed) {
+      return typed != null && normalize(typed).equals(normalize(blank()));
+    }
+
+    static String normalize(String s) {
+      return s.replace('’', '\'').trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
+    }
   }
 
   private final Map<String, Idiom> byId = new LinkedHashMap<>();
@@ -68,16 +91,5 @@ public class IdiomBank {
 
   public Optional<Idiom> findById(String id) {
     return Optional.ofNullable(byId.get(id));
-  }
-
-  /**
-   * 穴埋め(入力)の答え合わせ用に、語句を比べやすい形にする。大文字小文字・前後と途中の余分な空白・
-   * 文末の記号・アポストロフィの種類の違いは無視する(綴りの違いは不正解)
-   */
-  public static String normalize(String text) {
-    if (text == null) {
-      return "";
-    }
-    return text.toLowerCase().replace('’', '\'').trim().replaceAll("[.,!?;:]+$", "").trim().replaceAll("\\s+", " ");
   }
 }

@@ -3,18 +3,18 @@ import { Link } from "react-router-dom";
 import { loadIdioms, type Idiom } from "../../api/client";
 import Header from "../../shared/components/Header";
 import { messageOf } from "../../shared/errorMessage";
-import { ALL, distinct, filterIdioms } from "./idiomRules";
+import { LEVEL_LABELS } from "../wordbook/wordbookRules";
+import IdiomExample from "./IdiomExample";
+import { ALL, DIFFICULTIES, distinct, filterIdioms } from "./idiomRules";
 
-const practiceLink =
-  "text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors";
-
-/** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択の練習へも進める */
+/** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択・穴埋めの練習へも進める */
 export default function Idioms() {
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
   const [level, setLevel] = useState(ALL);
   const [category, setCategory] = useState(ALL);
+  const [difficulty, setDifficulty] = useState<number | typeof ALL>(ALL);
 
   useEffect(() => {
     let cancelled = false;
@@ -27,8 +27,8 @@ export default function Idioms() {
   }, []);
 
   const shown = useMemo(
-    () => (idioms ? filterIdioms(idioms, { query, level, category }) : []),
-    [idioms, query, level, category],
+    () => (idioms ? filterIdioms(idioms, { query, level, category, difficulty }) : []),
+    [idioms, query, level, category, difficulty],
   );
   const levels = useMemo(() => (idioms ? distinct(idioms, "level") : []), [idioms]);
   const categories = useMemo(() => (idioms ? distinct(idioms, "category") : []), [idioms]);
@@ -38,16 +38,22 @@ export default function Idioms() {
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          <div className="flex items-center justify-between gap-3 mb-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
-          </div>
-          <div className="flex flex-wrap gap-2 mb-5" role="group" aria-label="練習">
-            <Link to="/idioms/quiz?type=choice" className={practiceLink}>
-              4択(日本語訳を選ぶ)
-            </Link>
-            <Link to="/idioms/quiz?type=fill" className={practiceLink}>
-              穴埋め(入力)
-            </Link>
+            <div className="flex gap-2">
+              <Link
+                to="/vocab?topic=idiom"
+                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
+              >
+                4択で練習する
+              </Link>
+              <Link
+                to="/idioms/fill"
+                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
+              >
+                穴埋めで練習する
+              </Link>
+            </div>
           </div>
           {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
           {!idioms && !error && <p className="text-sm text-slate-400">読み込み中…</p>}
@@ -67,10 +73,16 @@ export default function Idioms() {
                   <Chip key={l} label={l} active={level === l} onClick={() => setLevel(l)} />
                 ))}
               </div>
-              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="種類で絞る">
+              <div className="flex flex-wrap gap-2 mb-2" role="group" aria-label="種類で絞る">
                 <Chip label="すべての種類" active={category === ALL} onClick={() => setCategory(ALL)} />
                 {categories.map((c) => (
                   <Chip key={c} label={c} active={category === c} onClick={() => setCategory(c)} />
+                ))}
+              </div>
+              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="水準で絞る">
+                <Chip label="すべての水準" active={difficulty === ALL} onClick={() => setDifficulty(ALL)} />
+                {DIFFICULTIES.map((d) => (
+                  <Chip key={d} label={LEVEL_LABELS[d]} active={difficulty === d} onClick={() => setDifficulty(d)} />
                 ))}
               </div>
               <p className="text-xs text-slate-500 mb-3">
@@ -118,7 +130,7 @@ function IdiomRow({ idiom }: { idiom: Idiom }) {
         <span className="font-semibold text-slate-900">{idiom.phrase}</span>
         <span className="text-sm text-slate-700">{idiom.meaningJa}</span>
       </p>
-      <p className="text-sm text-slate-600 mt-1">{idiom.example}</p>
+      <IdiomExample example={idiom.example} className="text-sm text-slate-600 mt-1" />
       {showJa ? (
         <p className="text-sm text-slate-500 mt-1">{idiom.exampleJa}</p>
       ) : (
@@ -127,7 +139,7 @@ function IdiomRow({ idiom }: { idiom: Idiom }) {
         </button>
       )}
       <p className="mt-1 text-xs text-slate-400">
-        {idiom.category}・{idiom.level}
+        {idiom.category}・{idiom.level}・{LEVEL_LABELS[idiom.difficulty]}
       </p>
     </li>
   );

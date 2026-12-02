@@ -283,7 +283,8 @@ export default function PracticeSetPage({
                     alt="問題の写真"
                     className="w-full max-h-96 object-contain rounded border border-slate-200 bg-white"
                   />
-                  <figcaption className="mt-1 text-xs text-slate-500">写真: {set.image.credit}</figcaption>
+                  {/* 出典には写真のファイル名(「Mechanic repairing car engine」など)が入り、答えが分かってしまうので解答後に出す */}
+                  {result && <figcaption className="mt-1 text-xs text-slate-500">写真: {set.image.credit}</figcaption>}
                 </figure>
               )}
 

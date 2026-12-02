@@ -35,7 +35,32 @@ class IdiomBankTests {
       assertThat(i.example()).as(i.id()).isNotBlank();
       assertThat(CATEGORIES).as(i.id() + " の category").contains(i.category());
       assertThat(LEVELS).as(i.id() + " の level").contains(i.level());
+      assertThat(i.difficulty()).as(i.id() + " の水準").isBetween(1, 4);
     }
+  }
+
+  @Test
+  void everyExampleMarksOneBlankForTheFillQuiz() {
+    // 穴埋めは例文の **…** を空欄にする。1つだけ印があり、原形か活用形の語句になっていること
+    Pattern marked = Pattern.compile("\\*\\*(.+?)\\*\\*");
+    for (Idiom i : bank.all()) {
+      var m = marked.matcher(i.example());
+      assertThat(m.find()).as(i.id() + " の例文に **…** の印がない").isTrue();
+      assertThat(m.find()).as(i.id() + " の例文に印が2つ以上ある").isFalse();
+      assertThat(i.blank()).as(i.id()).isNotBlank();
+      // 答えは語句の語数と同じか1語多い(be 動詞や所有格が入る)範囲に収まる
+      int words = i.phrase().split(" ").length;
+      assertThat(i.blank().split(" ").length).as(i.id() + " の空欄の語数").isBetween(words - 1, words + 2);
+    }
+  }
+
+  @Test
+  void theBlankIsMatchedLeniently() {
+    Idiom i = bank.findById("i003").orElseThrow();
+    assertThat(i.blank()).isEqualTo("came up with");
+    assertThat(i.matches("Came  up with")).isTrue();
+    assertThat(i.matches("come up with")).isFalse();
+    assertThat(i.matches(null)).isFalse();
   }
 
   @Test

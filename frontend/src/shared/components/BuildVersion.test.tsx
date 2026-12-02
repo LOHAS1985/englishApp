@@ -21,10 +21,10 @@ afterEach(() => {
 describe("画面の版", () => {
   it("版の番号と日本時間の日時を出し、サーバーと同じなら違いは出さない", async () => {
     fetchBackendCommit.mockResolvedValue("abc1234def5678");
-    render(<BuildVersion />);
+    const { container } = render(<BuildVersion />);
 
     await act(async () => {});
-    expect(screen.getByText("v1.2.0 ・ 2026/11/22 15:16")).toBeTruthy();
+    expect(container.textContent).toBe("v1.2.0 ・ 2026/11/22 15:16");
     expect(screen.queryByText(/別の版/)).toBeNull();
   });
 

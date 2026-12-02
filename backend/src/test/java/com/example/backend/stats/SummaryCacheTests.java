@@ -48,7 +48,9 @@ class SummaryCacheTests {
     LevelSummary again = levelService.summary();
     verify(studyLogRepository, times(0)).findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId());
 
-    studyLogService.log("grammar", "toeic-part5", "g0001", 1, 1, 60);
+    // 他のテスト(AnswerIdempotencyTests など)と同じ ID だと、実行順によって「同じ日の解き直し」になり経験値が増えないので、
+    // このテストだけが使う ID にする(問題集に無い ID は標準の難易度として扱われる)
+    studyLogService.log("grammar", "toeic-part5", "g-cache-test", 1, 1, 60);
     LevelSummary updated = levelService.summary();
     verify(studyLogRepository, times(1)).findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId());
 

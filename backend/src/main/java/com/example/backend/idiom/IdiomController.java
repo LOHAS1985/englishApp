@@ -1,9 +1,8 @@
 package com.example.backend.idiom;
 
-import com.example.backend.common.PracticeRecord;
-import com.example.backend.common.PracticeRecordRepository;
-import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.idiom.IdiomBank.Idiom;
+import com.example.backend.idiom.dto.IdiomFillAnswerRequest;
+import com.example.backend.idiom.dto.IdiomFillAnswerResult;
 import com.example.backend.stats.StudyLogService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;
@@ -12,68 +11,37 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.time.Instant;
-import java.time.LocalDateTime;
 import java.util.Map;
 
-/**
- * イディオムの練習(4択=意味を選ぶ、穴埋め=語句を入力)の解答記録。
- * 問題は画面が一覧(同梱)から作るので、ここでは解答を採点して記録する(解答記録・学習ログ。技能は語彙)。
- */
+/** イディオムの穴埋め。出題・採点は画面が同梱の一覧で行い、ここは解答の記録(学習ログ)だけを受ける */
 @RestController
-@RequestMapping("/api/idiom")
+@RequestMapping("/api/idioms")
 public class IdiomController {
 
-  static final String FEATURE = "idiom";
+  /** 学習ログの形式。技能は vocab として数え、経験値の規則(XpRules)と画面の形式名(exams.ts)で使う */
+  static final String ITEM_TYPE = "idiom-fill";
 
-  /**
-   * @param idiomId  出題したイディオムの ID
-   * @param kind     "choice"(answer は選んだ意味の持ち主のイディオム ID)か "fill"(answer は入力した語句)
-   * @param answer   答え。「答えを見る」のときは空
-   */
-  public record AnswerRequest(String idiomId, String kind, String answer, Integer durationSeconds,
-      String clientRequestId, Instant answeredAt) {
-  }
-
-  public record AnswerResult(boolean correct, String phrase) {
-  }
-
-  private final IdiomBank bank;
-  private final PracticeRecordRepository recordRepository;
-  private final CurrentUserProvider currentUserProvider;
+  private final IdiomBank idiomBank;
   private final StudyLogService studyLogService;
 
-  public IdiomController(IdiomBank bank, PracticeRecordRepository recordRepository,
-      CurrentUserProvider currentUserProvider, StudyLogService studyLogService) {
-    this.bank = bank;
-    this.recordRepository = recordRepository;
-    this.currentUserProvider = currentUserProvider;
+  public IdiomController(IdiomBank idiomBank, StudyLogService studyLogService) {
+    this.idiomBank = idiomBank;
     this.studyLogService = studyLogService;
   }
 
-  /** 解答記録と学習ログを1つのトランザクションにする(一部だけ保存されて再送で重複するのを防ぐ) */
-  @PostMapping("/answer")
+  @PostMapping("/fill/answer")
   @Transactional
-  public ResponseEntity<?> answer(@RequestBody AnswerRequest request) {
-    Idiom idiom = request.idiomId() == null ? null : bank.findById(request.idiomId()).orElse(null);
-    boolean choice = "choice".equals(request.kind());
-    if (idiom == null || (!choice && !"fill".equals(request.kind()))) {
-      return ResponseEntity.status(404).body(Map.of("error", "問題が見つかりません。再度出題してください。"));
+  public ResponseEntity<?> answerFill(@RequestBody IdiomFillAnswerRequest request) {
+    Idiom idiom = idiomBank.findById(request.idiomId() == null ? "" : request.idiomId()).orElse(null);
+    if (idiom == null) {
+      return ResponseEntity.status(404).body(Map.of("error", "イディオムが見つかりません。再度出題してください。"));
     }
-    String answer = request.answer() == null ? "" : request.answer();
-    boolean correct = choice
-        ? idiom.id().equals(answer.trim())
-        : !answer.isBlank() && IdiomBank.normalize(answer).equals(IdiomBank.normalize(idiom.phrase()));
+    boolean correct = idiom.matches(request.answer());
     // 同じ clientRequestId の再送は、記録を追加せず採点結果だけ返す
     if (!studyLogService.isRecorded(request.clientRequestId())) {
-      LocalDateTime answeredAt = StudyLogService.answeredAt(request.answeredAt());
-      String itemId = idiom.id() + ":" + request.kind();
-      // selected_choice は1文字の列なので、選んだ答え(イディオムの ID や入力した語句)は入れない(正誤だけ記録する)
-      recordRepository.save(new PracticeRecord(currentUserProvider.getCurrentUserId(), FEATURE, itemId, 1, null,
-          correct));
-      studyLogService.log("vocab", "idiom-" + request.kind(), itemId, correct ? 1 : 0, 1, request.durationSeconds(),
-          request.clientRequestId(), answeredAt);
+      studyLogService.log("vocab", ITEM_TYPE, idiom.id(), correct ? 1 : 0, 1, request.durationSeconds(),
+          request.clientRequestId(), StudyLogService.answeredAt(request.answeredAt()));
     }
-    return ResponseEntity.ok(new AnswerResult(correct, idiom.phrase()));
+    return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.blank()));
   }
 }

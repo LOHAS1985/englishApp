@@ -5,7 +5,7 @@ import type { AnswerRow } from "./picker";
  * 解答記録の送信待ちの列。採点は画面ですぐ行い、記録はこの列に入れて裏で送る
  * (サーバーが停止中でも画面を待たせないため)。ブラウザに保存するので、送れないまま画面を閉じても次回に再送する。
  */
-export type PracticeFeature = "grammar" | "vocab" | "reading" | "listening" | "idiom";
+export type PracticeFeature = "grammar" | "vocab" | "reading" | "listening";
 
 interface OutboxEntry {
   id: string;
