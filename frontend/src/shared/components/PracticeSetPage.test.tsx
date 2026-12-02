@@ -124,6 +124,33 @@ describe("セット問題: 英検リスニングの設問文", () => {
   }
 });
 
+describe("セット問題: 写真の出典", () => {
+  // 出典には写真のファイル名が入り、答えが分かってしまうので、解答するまで出さない
+  it("写真は解答前から出し、出典は解答後にだけ出す", async () => {
+    vi.mocked(fetchPracticeSet)
+      .mockResolvedValueOnce({
+        ...set("l0001"),
+        image: { src: "listening/part1/l0001.jpg", credit: "Mechanic repairing car engine by X. CC0." },
+      })
+      .mockReturnValue(new Promise(() => {}));
+
+    render(
+      <MemoryRouter initialEntries={["/listening?type=toeic-part3"]}>
+        <PracticeSetPage feature="listening" types={["toeic-part3"]} showTitle={false} renderMaterial={() => null} />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText("Q1. Question of l0001");
+    expect(screen.getByAltText("問題の写真")).toBeTruthy();
+    expect(screen.queryByText(/Mechanic repairing car engine/)).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    expect(await screen.findByText(/Mechanic repairing car engine/)).toBeTruthy();
+  });
+});
+
 describe("セット問題: 復習モード(?review=1)", () => {
   it("復習のとき、今日復習する設問を含むセットを頼む", async () => {
     vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set("r0001")).mockReturnValue(new Promise(() => {}));

@@ -85,7 +85,7 @@ Claude Code の利用枠を無駄に消費せず、作業の中断や変更の�
 
 | 試験 | パート | アプリ側の機能 | 状態 |
 | --- | --- | --- | --- |
-| TOEIC | Part 1(写真描写) | — | 未対応 |
+| TOEIC | Part 1(写真描写) | Listening(`toeic-part1`。写真は CC0、`frontend/public/listening/part1/`) | 対応済み(模試には未収録) |
 | TOEIC | Part 2(応答問題) | Listening(`toeic-part2`) | 対応済み |
 | TOEIC | Part 3・4(会話・説明文) | Listening(`questions/listening`) | 対応済み |
 | TOEIC | Part 5(短文穴埋め) | Grammar(`questions/grammar`) | 対応済み |
@@ -247,7 +247,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 - [ ] **アクセスログの設定**: Render に `ACCESS_LOG_KEY`(推測されにくい長い文字列)を設定。GitHub の Actions secrets に `ACCESS_LOG_KEY`(同じ値)・`GMAIL_ADDRESS`・`GMAIL_APP_PASSWORD`(Google アカウントの2段階認証を有効にして発行するアプリパスワード)を登録し、Actions の「Weekly access report」を手動実行して届くか確認する
 
 - [ ] **Render の Build Filters を `backend/**` にする(2026-11-26)**: Render の Web Service の Settings → Build & Deploy → Build Filters の Included Paths に `backend/**` を入れる。画面・docs だけの push で、サーバーの作り直しと再起動(約1分止まる)が起きなくなる。画面の「サーバーが別の版です」は、最後に `backend/` を変えたコミットと比べるように直してある
-- [ ] **TOEIC Part 2 の直したセットの音声を置く(2026-11-30)**: 誤答を直した 108 セットを新しい ID `l1157`〜`l1264` に移した(同じ ID のままだと、GitHub Releases にある直す前の音声が流れるため)。このPCで `scripts/audio/run-pregenerate.ps1` を実行して置く(置くまではサーバーで作るので、再生までに時間がかかる)。古い ID(l0152 など)の音声はリリースに残っていても使われない
+- [ ] **TOEIC Part 2 の直したセットと Part 1 の追加分の音声を置く(2026-11-30・12-02)**: 誤答を直した 108 セットを新しい ID `l1157`〜`l1264` に移した(同じ ID のままだと、GitHub Releases にある直す前の音声が流れるため)。2026-12-02 に Part 1 を 50 セット(`l1301`〜`l1350`)足した。このPCで `scripts/audio/run-pregenerate.ps1` を実行して置く(置くまではサーバーで作るので、再生までに時間がかかる)。古い ID(l0152 など)の音声はリリースに残っていても使われない
 - [ ] **学習記録のバックアップの設定(2026-11-29 に実装)**: 週次の `weekly-backup.yml`(月曜 6:00 JST)が `GET /api/backup` を取得し、暗号化して Gmail に送る。本人の作業は3つ: (1) Render に `BACKUP_KEY` を設定し、GitHub の Secrets にも同じ値の `BACKUP_KEY` を登録する、(2) GitHub の Secrets に `BACKUP_PASSPHRASE`(暗号化のパスフレーズ。紛失すると復号できないので控えておく)を登録する、(3) Actions の「Weekly backup」を手動実行し、添付ファイルが届いて復号できるか確認する。送るのは学習記録の表(端末の合言葉のトークン `devices` と IP を含む `access_logs` は含めない)。復元の手順はまだ無い(必要になったら作る)
 
 ### 未対応(コード修正が必要)
