@@ -22,3 +22,6 @@ CLAUDE.md の「11. 要対応事項」から移した、対応済みの項目。
 - [x] Gemini 呼び出しを `common/GeminiApiClient` に共通化(失敗時は 502 とメッセージを返す)。外部APIを `XxxApiClient` に分離し、Reading の処理を `ReadingService` に移動(20261028)
 - [x] 採点ロジックのテスト(`WritingServiceTests`)と端末認可のテスト(`DeviceTests`)を追加(20261103)
 - [x] 模試(TOEIC L&R)・推定点・PWA・フロントエンドのテスト(Vitest)を追加(20261108)。模試の推定点は仮の換算なので、公式の換算が分かったら `ToeicEstimate` を差し替える
+
+### 対応済み(20261202)
+- [x] TOEIC Part 2 の直したセット(`l1157`〜`l1264`、108 件)と Part 1 の追加分(`l1301`〜`l1350`、50 件)の音声を GitHub Releases(`audio-2`)に置いた。リリースの音声は `l1039` 以降を含む 262 セットを作成(22.9 分、失敗 0)。実行前に `edge-tts` が入っておらず(HTTP 500)、`python -m pip install "edge-tts>=7.3.1"` で入れた(7.4.2)
