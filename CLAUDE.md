@@ -101,7 +101,7 @@ Claude Code の利用枠を無駄に消費せず、作業の中断や変更の�
 | 英検準1級 | 二次 面接(ナレーション・Q&A) | Speaking(`questions/speaking`) | 出題・AI採点あり(英検の配点とアティチュードの目安も出す。発音・抑揚・間は録音を聞いて参考の目安。合計には入れない) |
 | 共通(試験横断) | 単語帳 | Wordbook(`wordbook/`, `features/wordbook/`) | 対応済み |
 | 共通(試験横断) | 今日の30分メニュー | Home(`pages/TodayMenuSection.tsx`, `shared/todayMenu.ts`) | 対応済み |
-| 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`)+ 4択は語彙問題(`/vocab?topic=idiom`、point「イディオム(…)」)+ 穴埋め(`/idioms/fill`)+ 一覧。ホームは単語帳と同じ3つの入口 | 対応済み |
+| 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`)+ 4択は語彙問題(`/vocab?topic=idiom`、point「イディオム(…)」)+ 穴埋め(`/idioms/fill`)+ 一覧(500語。単語帳と同じ水準つき)。ホームは単語帳と同じ3つの入口 | 対応済み |
 | 共通(試験横断) | 物語(読書) | Stories(`/stories`, `features/stories/`, `story/`, `questions/stories`) | 対応済み |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |
 

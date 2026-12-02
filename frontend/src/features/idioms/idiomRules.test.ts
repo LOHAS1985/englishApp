@@ -22,6 +22,7 @@ const idiom = (id: string, phrase: string, extra: Partial<Idiom> = {}): Idiom =>
   exampleJa: "今日それをする。",
   category: "句動詞",
   level: "TOEIC",
+  difficulty: 2,
   ...extra,
 });
 
@@ -97,5 +98,19 @@ describe("穴埋め", () => {
   it("一覧の検索では、印の ** を外した例文で探せる", () => {
     expect(filterIdioms([came], { query: "team came up", level: ALL, category: ALL })).toHaveLength(1);
     expect(filterIdioms([came], { query: "**", level: ALL, category: ALL })).toHaveLength(0);
+  });
+});
+
+describe("水準での絞り込み", () => {
+  it("水準を選ぶとその水準だけ、ALL(省略も)なら絞らない", () => {
+    const withLevels = [
+      idiom("a", "alpha", { difficulty: 1 }),
+      idiom("b", "beta", { difficulty: 3 }),
+      idiom("c", "gamma", { difficulty: 3 }),
+    ];
+    const base = { query: "", level: ALL, category: ALL };
+    expect(filterIdioms(withLevels, { ...base, difficulty: 3 }).map((i) => i.id)).toEqual(["b", "c"]);
+    expect(filterIdioms(withLevels, { ...base, difficulty: ALL })).toHaveLength(3);
+    expect(filterIdioms(withLevels, base)).toHaveLength(3);
   });
 });

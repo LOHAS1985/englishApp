@@ -3,8 +3,9 @@ import { Link } from "react-router-dom";
 import { loadIdioms, type Idiom } from "../../api/client";
 import Header from "../../shared/components/Header";
 import { messageOf } from "../../shared/errorMessage";
+import { LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomExample from "./IdiomExample";
-import { ALL, distinct, filterIdioms } from "./idiomRules";
+import { ALL, DIFFICULTIES, distinct, filterIdioms } from "./idiomRules";
 
 /** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択・穴埋めの練習へも進める */
 export default function Idioms() {
@@ -13,6 +14,7 @@ export default function Idioms() {
   const [query, setQuery] = useState("");
   const [level, setLevel] = useState(ALL);
   const [category, setCategory] = useState(ALL);
+  const [difficulty, setDifficulty] = useState<number | typeof ALL>(ALL);
 
   useEffect(() => {
     let cancelled = false;
@@ -25,8 +27,8 @@ export default function Idioms() {
   }, []);
 
   const shown = useMemo(
-    () => (idioms ? filterIdioms(idioms, { query, level, category }) : []),
-    [idioms, query, level, category],
+    () => (idioms ? filterIdioms(idioms, { query, level, category, difficulty }) : []),
+    [idioms, query, level, category, difficulty],
   );
   const levels = useMemo(() => (idioms ? distinct(idioms, "level") : []), [idioms]);
   const categories = useMemo(() => (idioms ? distinct(idioms, "category") : []), [idioms]);
@@ -71,10 +73,16 @@ export default function Idioms() {
                   <Chip key={l} label={l} active={level === l} onClick={() => setLevel(l)} />
                 ))}
               </div>
-              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="種類で絞る">
+              <div className="flex flex-wrap gap-2 mb-2" role="group" aria-label="種類で絞る">
                 <Chip label="すべての種類" active={category === ALL} onClick={() => setCategory(ALL)} />
                 {categories.map((c) => (
                   <Chip key={c} label={c} active={category === c} onClick={() => setCategory(c)} />
+                ))}
+              </div>
+              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="水準で絞る">
+                <Chip label="すべての水準" active={difficulty === ALL} onClick={() => setDifficulty(ALL)} />
+                {DIFFICULTIES.map((d) => (
+                  <Chip key={d} label={LEVEL_LABELS[d]} active={difficulty === d} onClick={() => setDifficulty(d)} />
                 ))}
               </div>
               <p className="text-xs text-slate-500 mb-3">
@@ -131,7 +139,7 @@ function IdiomRow({ idiom }: { idiom: Idiom }) {
         </button>
       )}
       <p className="mt-1 text-xs text-slate-400">
-        {idiom.category}・{idiom.level}
+        {idiom.category}・{idiom.level}・{LEVEL_LABELS[idiom.difficulty]}
       </p>
     </li>
   );

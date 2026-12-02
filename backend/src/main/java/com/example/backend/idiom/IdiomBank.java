@@ -34,11 +34,12 @@ public class IdiomBank {
   private static final Logger logger = LoggerFactory.getLogger(IdiomBank.class);
 
   /**
-   * @param category ビジネス / 句動詞 / 慣用句 / 口語・比喩
-   * @param level    どの試験・場面で役立つか(TOEIC / 英検準1級 / 物語・会話)
+   * @param category   ビジネス / 句動詞 / 慣用句 / 口語・比喩
+   * @param level      どの試験・場面で役立つか(TOEIC / 英検準1級 / 物語・会話)
+   * @param difficulty 水準(単語帳の水準と同じ。1=600点・2=730点・3=860点・4=930点/英検準1級)
    */
   public record Idiom(String id, String phrase, String meaningJa, String example, String exampleJa,
-      String category, String level) {
+      String category, String level, int difficulty) {
 
     /** 例文の中で **…** に囲まれた部分(活用した語句。穴埋めの答え)。1つだけ入れる */
     private static final Pattern MARKED = Pattern.compile("\\*\\*(.+?)\\*\\*");

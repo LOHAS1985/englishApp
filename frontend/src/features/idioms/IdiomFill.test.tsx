@@ -23,6 +23,7 @@ const one: Idiom = {
   exampleJa: "チームは新しい案を思いついた。",
   category: "句動詞",
   level: "TOEIC",
+  difficulty: 2,
 };
 
 beforeEach(() => {
@@ -46,6 +47,8 @@ describe("イディオムの穴埋め", () => {
     expect(await screen.findByText("チームは新しい案を思いついた。")).toBeTruthy();
     expect(screen.queryByText("came up with")).toBeNull();
     expect(screen.getByText("c___ u_ w___")).toBeTruthy();
+    // 水準(単語帳と同じ点数の目安)を、問題の番号の横に出す
+    expect(screen.getByText("730点")).toBeTruthy();
 
     const user = userEvent.setup();
     await user.type(screen.getByRole("textbox", { name: "空欄に入る語句" }), "came up with");

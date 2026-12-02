@@ -15,6 +15,8 @@ export interface Idiom {
   category: string;
   /** TOEIC / 英検準1級 / 物語・会話 */
   level: string;
+  /** 水準(単語帳と同じ。1=600点・2=730点・3=860点・4=930点/英検準1級) */
+  difficulty: number;
 }
 
 const loaders = import.meta.glob<Idiom[]>("../generated/idioms.json", { import: "default" });

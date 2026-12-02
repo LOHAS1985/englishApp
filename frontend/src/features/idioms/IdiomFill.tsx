@@ -8,6 +8,7 @@ import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import PronounceButton from "../wordbook/PronounceButton";
+import { LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomExample from "./IdiomExample";
 import { loadMissed, recordMissed } from "./idiomMissed";
 import { blankOf, fillHint, isFillCorrect, pickFillIdiom, plainExample, splitAtBlank } from "./idiomRules";
@@ -102,7 +103,13 @@ export default function IdiomFill() {
             <button onClick={() => navigate("/idioms")} className="text-sm text-[#2463a8] hover:underline">
               ← イディオムへ戻る
             </button>
-            {count > 0 && <span className="text-sm text-slate-500">{count}問目</span>}
+            {count > 0 && (
+              <span className="text-sm text-slate-500">
+                {count}問目
+                {/* 水準(単語帳と同じ。問題を見て、どの水準の語句かが分かるように) */}
+                {current && <span className="ml-2">{LEVEL_LABELS[current.difficulty]}</span>}
+              </span>
+            )}
           </div>
 
           {!idioms && !error && (

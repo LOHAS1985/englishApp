@@ -9,12 +9,20 @@ function matchesQuery(idiom: Idiom, query: string): boolean {
   return [idiom.phrase, idiom.meaningJa, plainExample(idiom.example), idiom.exampleJa].some((s) => s.toLowerCase().includes(q));
 }
 
-/** 一覧の絞り込み。level・category は ALL なら絞らない */
-export function filterIdioms(list: Idiom[], opts: { query: string; level: string; category: string }): Idiom[] {
+/** 水準の絞り込みの選択肢(単語帳と同じ 1〜4) */
+export const DIFFICULTIES = [1, 2, 3, 4];
+
+/** 一覧の絞り込み。level・category・difficulty は ALL(省略も同じ)なら絞らない */
+export function filterIdioms(
+  list: Idiom[],
+  opts: { query: string; level: string; category: string; difficulty?: number | typeof ALL },
+): Idiom[] {
+  const difficulty = opts.difficulty ?? ALL;
   return list.filter(
     (i) =>
       (opts.level === ALL || i.level === opts.level) &&
       (opts.category === ALL || i.category === opts.category) &&
+      (difficulty === ALL || i.difficulty === difficulty) &&
       matchesQuery(i, opts.query),
   );
 }

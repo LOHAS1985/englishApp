@@ -35,6 +35,7 @@ class IdiomBankTests {
       assertThat(i.example()).as(i.id()).isNotBlank();
       assertThat(CATEGORIES).as(i.id() + " の category").contains(i.category());
       assertThat(LEVELS).as(i.id() + " の level").contains(i.level());
+      assertThat(i.difficulty()).as(i.id() + " の水準").isBetween(1, 4);
     }
   }
 
