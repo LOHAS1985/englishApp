@@ -24,7 +24,7 @@ interface Outcome {
   selectedId: string | null;
 }
 
-/** イディオムの4択(英→日)・穴埋め(語句を入力)。?type=choice(既定)か ?type=fill。単語帳と同じ形式 */
+/** イディオムの4択(日本語訳を選ぶ)・穴埋め(語句を入力)。?type=choice(既定)か ?type=fill。単語帳と同じ形式 */
 export default function IdiomQuiz() {
   const [searchParams] = useSearchParams();
   const kind: IdiomQuizKind = searchParams.get("type") === "fill" ? "fill" : "choice";
@@ -111,7 +111,7 @@ function Quiz({ kind }: { kind: IdiomQuizKind }) {
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-9">
           <p className="text-xs text-slate-500 mb-4">
-            イディオム {kind === "choice" ? "4択(英→日)" : "穴埋め"} ・ {count}問目
+            イディオム {kind === "choice" ? "4択(日本語訳を選ぶ)" : "穴埋め"} ・ {count}問目
           </p>
           {!all && !error && <p className="text-sm text-slate-400">出題中…</p>}
           {error && <p className="text-sm text-slate-700 mb-4">{error}</p>}

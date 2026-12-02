@@ -37,7 +37,7 @@ export interface ChoiceOption {
 }
 
 /**
- * 英→日の4択。誤答の意味は、同じ種類(句動詞など)のイディオムから選ぶ(足りなければ全体から)。
+ * 日本語訳を選ぶ4択。誤答の意味は、同じ種類(句動詞など)のイディオムから選ぶ(足りなければ全体から)。
  * 同じ意味の文字列は重ねない(正解が2つに見えないように)
  */
 export function buildChoiceOptions(idiom: Idiom, all: Idiom[], rand: Rand): ChoiceOption[] {

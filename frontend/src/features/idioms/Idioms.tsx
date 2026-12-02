@@ -43,13 +43,10 @@ export default function Idioms() {
           </div>
           <div className="flex flex-wrap gap-2 mb-5" role="group" aria-label="練習">
             <Link to="/idioms/quiz?type=choice" className={practiceLink}>
-              4択(英→日)
+              4択(日本語訳を選ぶ)
             </Link>
             <Link to="/idioms/quiz?type=fill" className={practiceLink}>
               穴埋め(入力)
-            </Link>
-            <Link to="/vocab?topic=idiom" className={practiceLink}>
-              文の空所に入れる(4択)
             </Link>
           </div>
           {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
