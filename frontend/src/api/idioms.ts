@@ -1,12 +1,14 @@
 /** イディオムの一覧。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
+import { enqueueAnswer } from "./outbox";
 
-// 一覧は画面に同梱している(src/generated/idioms.json。IdiomExportTests が書き出す)。4択の練習は語彙問題で行う。
+// 一覧は画面に同梱している(src/generated/idioms.json。IdiomExportTests が書き出す)。4択の練習は語彙問題で行い、穴埋めは例文の **…** を空欄にする。
 
 export interface Idiom {
   id: string;
   phrase: string;
   meaningJa: string;
+  /** 例文。穴埋めの空欄にする部分(活用した語句)を **…** で囲んでいる */
   example: string;
   exampleJa: string;
   /** ビジネス / 句動詞 / 慣用句 / 口語・比喩 */
@@ -27,4 +29,13 @@ export async function loadIdioms(): Promise<Idiom[]> {
     if (isChunkLoadError(e)) reloadForStaleChunk();
     throw e;
   }
+}
+
+/**
+ * 穴埋めの解答を記録する。採点は画面で済ませているので、記録は送信待ちの列に入れて裏で送る
+ * (サーバーが停止中でも待たせない。サーバーも同じ規則で採点し直して学習ログに残す)。
+ * 出題の選び方に使う解答履歴は持たないので、rows は空
+ */
+export function recordIdiomFill(idiomId: string, answer: string, durationSeconds: number) {
+  enqueueAnswer("vocab", "/api/idioms/fill/answer", { idiomId, answer, durationSeconds }, []);
 }

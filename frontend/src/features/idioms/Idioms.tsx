@@ -3,9 +3,10 @@ import { Link } from "react-router-dom";
 import { loadIdioms, type Idiom } from "../../api/client";
 import Header from "../../shared/components/Header";
 import { messageOf } from "../../shared/errorMessage";
+import IdiomExample from "./IdiomExample";
 import { ALL, distinct, filterIdioms } from "./idiomRules";
 
-/** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択の練習へも進める */
+/** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択・穴埋めの練習へも進める */
 export default function Idioms() {
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
   const [error, setError] = useState("");
@@ -35,14 +36,22 @@ export default function Idioms() {
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          <div className="flex items-center justify-between gap-3 mb-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
-            <Link
-              to="/vocab?topic=idiom"
-              className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
-            >
-              4択で練習する
-            </Link>
+            <div className="flex gap-2">
+              <Link
+                to="/vocab?topic=idiom"
+                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
+              >
+                4択で練習する
+              </Link>
+              <Link
+                to="/idioms/fill"
+                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
+              >
+                穴埋めで練習する
+              </Link>
+            </div>
           </div>
           {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
           {!idioms && !error && <p className="text-sm text-slate-400">読み込み中…</p>}
@@ -113,7 +122,7 @@ function IdiomRow({ idiom }: { idiom: Idiom }) {
         <span className="font-semibold text-slate-900">{idiom.phrase}</span>
         <span className="text-sm text-slate-700">{idiom.meaningJa}</span>
       </p>
-      <p className="text-sm text-slate-600 mt-1">{idiom.example}</p>
+      <IdiomExample example={idiom.example} className="text-sm text-slate-600 mt-1" />
       {showJa ? (
         <p className="text-sm text-slate-500 mt-1">{idiom.exampleJa}</p>
       ) : (

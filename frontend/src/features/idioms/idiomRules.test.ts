@@ -1,6 +1,18 @@
 import { describe, expect, it } from "vitest";
 import type { Idiom } from "../../api/client";
-import { ALL, distinct, filterIdioms, splitEmphasis } from "./idiomRules";
+import {
+  ALL,
+  blankOf,
+  distinct,
+  fillHint,
+  filterIdioms,
+  isFillCorrect,
+  normalizeAnswer,
+  pickFillIdiom,
+  plainExample,
+  splitAtBlank,
+  splitEmphasis,
+} from "./idiomRules";
 
 const idiom = (id: string, phrase: string, extra: Partial<Idiom> = {}): Idiom => ({
   id,
@@ -46,5 +58,44 @@ describe("distinct / splitEmphasis", () => {
       { text: " it.", bold: false },
     ]);
     expect(splitEmphasis("plain")).toEqual([{ text: "plain", bold: false }]);
+  });
+});
+
+describe("穴埋め", () => {
+  const came = idiom("i010", "come up with", { example: "The team **came up with** a new idea." });
+
+  it("空欄の答えは例文の **…** の部分(活用形)。印が無ければ原形", () => {
+    expect(blankOf(came)).toBe("came up with");
+    expect(blankOf(idiom("i011", "put up with"))).toBe("put up with");
+    expect(plainExample(came.example)).toBe("The team came up with a new idea.");
+    expect(splitAtBlank(came.example)).toEqual({ before: "The team ", after: " a new idea." });
+  });
+
+  it("活用形で答えれば正解。原形・空の答えは不正解。大文字小文字・空白・’は区別しない", () => {
+    expect(isFillCorrect(came, "came up with")).toBe(true);
+    expect(isFillCorrect(came, "  Came   UP with ")).toBe(true);
+    expect(isFillCorrect(came, "come up with")).toBe(false);
+    expect(isFillCorrect(came, "")).toBe(false);
+    expect(normalizeAnswer("pull someone’s leg")).toBe("pull someone's leg");
+  });
+
+  it("ヒントは語ごとの頭文字と文字数(活用の形が分かる)", () => {
+    expect(fillHint(came)).toBe("c___ u_ w___");
+  });
+
+  it("出した分は出さず、間違えた分は半分の確率で先に出す。無ければ null", () => {
+    const a = idiom("a", "alpha");
+    const b = idiom("b", "beta");
+    const c = idiom("c", "gamma");
+    expect(pickFillIdiom([a, b], new Set(["a", "b"]), new Set())).toBeNull();
+    expect(pickFillIdiom([a, b], new Set(["a"]), new Set())?.id).toBe("b");
+    // 乱数が 0.4(<0.5)なら間違えた分から、0.6 なら全体から選ぶ
+    expect(pickFillIdiom([a, b, c], new Set(), new Set(["c"]), () => 0.4)?.id).toBe("c");
+    expect(pickFillIdiom([a, b, c], new Set(), new Set(["c"]), () => 0.6)?.id).toBe("b");
+  });
+
+  it("一覧の検索では、印の ** を外した例文で探せる", () => {
+    expect(filterIdioms([came], { query: "team came up", level: ALL, category: ALL })).toHaveLength(1);
+    expect(filterIdioms([came], { query: "**", level: ALL, category: ALL })).toHaveLength(0);
   });
 });

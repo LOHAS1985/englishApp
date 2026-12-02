@@ -14,7 +14,7 @@ vi.mock("../../api/client", async (importOriginal) => ({
 }));
 
 const list: Idiom[] = [
-  { id: "i001", phrase: "follow up on", meaningJa: "〜のフォローをする", example: "I will follow up on the order.", exampleJa: "注文の件を追って確認します。", category: "ビジネス", level: "TOEIC" },
+  { id: "i001", phrase: "follow up on", meaningJa: "〜のフォローをする", example: "I will **follow up on** the order.", exampleJa: "注文の件を追って確認します。", category: "ビジネス", level: "TOEIC" },
   { id: "i002", phrase: "put up with", meaningJa: "〜を我慢する", example: "I can't put up with the noise.", exampleJa: "その騒音には我慢できない。", category: "句動詞", level: "英検準1級" },
 ];
 
@@ -31,8 +31,8 @@ const open = () =>
 describe("イディオムの一覧", () => {
   it("語句・意味・例文を出し、日本語訳は押すまで隠す", async () => {
     open();
-    expect(await screen.findByText("follow up on")).toBeTruthy();
-    expect(screen.getByText("I will follow up on the order.")).toBeTruthy();
+    expect(await screen.findByText("follow up on", { selector: "span" })).toBeTruthy();
+    expect(screen.getByText("follow up on", { selector: "strong" })).toBeTruthy();
     expect(screen.queryByText("注文の件を追って確認します。")).toBeNull();
     await userEvent.setup().click(screen.getAllByRole("button", { name: "訳を見る" })[0]);
     expect(screen.getByText("注文の件を追って確認します。")).toBeTruthy();
@@ -40,7 +40,7 @@ describe("イディオムの一覧", () => {
 
   it("検索と試験での絞り込みができ、4択の練習へのリンクがある", async () => {
     open();
-    await screen.findByText("follow up on");
+    await screen.findByText("follow up on", { selector: "span" });
     const user = userEvent.setup();
     await user.type(screen.getByRole("searchbox", { name: "イディオムを探す" }), "我慢");
     expect(screen.queryByText("follow up on")).toBeNull();
@@ -49,5 +49,6 @@ describe("イディオムの一覧", () => {
     await user.click(screen.getByRole("button", { name: "TOEIC" }));
     expect(screen.queryByText("put up with")).toBeNull();
     expect(screen.getByRole("link", { name: "4択で練習する" }).getAttribute("href")).toBe("/vocab?topic=idiom");
+    expect(screen.getByRole("link", { name: "穴埋めで練習する" }).getAttribute("href")).toBe("/idioms/fill");
   });
 });

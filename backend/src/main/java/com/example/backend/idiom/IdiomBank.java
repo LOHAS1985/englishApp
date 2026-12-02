@@ -17,11 +17,16 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
+import java.util.Optional;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * イディオム(句動詞・慣用句・ビジネス語句)の一覧。resources/questions/idioms/*.json を読み込む(1ファイルに複数件)。
  * 一覧は画面に同梱して表示し(frontend/src/generated/idioms.json)、4択の練習は語彙問題(questions/vocab、point が「イディオム(…)」)で行う。
+ * 穴埋めは例文の **…** の部分を空欄にして、画面で出題・採点する(記録だけ {@link IdiomController} が受ける)。
  */
 @Component
 public class IdiomBank {
@@ -34,6 +39,24 @@ public class IdiomBank {
    */
   public record Idiom(String id, String phrase, String meaningJa, String example, String exampleJa,
       String category, String level) {
+
+    /** 例文の中で **…** に囲まれた部分(活用した語句。穴埋めの答え)。1つだけ入れる */
+    private static final Pattern MARKED = Pattern.compile("\\*\\*(.+?)\\*\\*");
+
+    /** 穴埋めの答え(例文に入っている活用形。例: came up with)。印が無ければ原形 */
+    public String blank() {
+      Matcher m = MARKED.matcher(example);
+      return m.find() ? m.group(1) : phrase;
+    }
+
+    /** 穴埋めの答えとして合っているか。大文字小文字・余分な空白・アポストロフィの種類は区別しない */
+    public boolean matches(String typed) {
+      return typed != null && normalize(typed).equals(normalize(blank()));
+    }
+
+    static String normalize(String s) {
+      return s.replace('’', '\'').trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
+    }
   }
 
   private final Map<String, Idiom> byId = new LinkedHashMap<>();
@@ -63,5 +86,9 @@ public class IdiomBank {
 
   public List<Idiom> all() {
     return new ArrayList<>(byId.values());
+  }
+
+  public Optional<Idiom> findById(String id) {
+    return Optional.ofNullable(byId.get(id));
   }
 }
