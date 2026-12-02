@@ -90,3 +90,20 @@ export function pickFillIdiom(
   const pool = retry.length > 0 && random() < 0.5 ? retry : fresh;
   return pool[Math.floor(random() * pool.length)];
 }
+
+/**
+ * 4択(日本語訳を選ぶ)の選択肢。正解の訳 + 同じ種類(なければ全体)の別のイディオムの訳を3つ、並びを混ぜて返す。
+ * 訳が同じ別のイディオムは誤答に入れない(正解が2つになるため)
+ */
+export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => number = Math.random): Idiom[] {
+  const usable = (i: Idiom) => i.id !== answer.id && i.meaningJa !== answer.meaningJa;
+  const shuffle = <T,>(a: T[]) => [...a].sort(() => random() - 0.5);
+  const same = shuffle(list.filter((i) => usable(i) && i.category === answer.category));
+  const rest = shuffle(list.filter((i) => usable(i) && i.category !== answer.category));
+  const wrong: Idiom[] = [];
+  for (const i of [...same, ...rest]) {
+    if (wrong.length === 3) break;
+    if (!wrong.some((w) => w.meaningJa === i.meaningJa)) wrong.push(i);
+  }
+  return shuffle([answer, ...wrong]);
+}

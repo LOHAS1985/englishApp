@@ -1,6 +1,7 @@
 package com.example.backend.idiom;
 
 import com.example.backend.idiom.IdiomBank.Idiom;
+import com.example.backend.idiom.dto.IdiomChoiceAnswerRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerResult;
 import com.example.backend.stats.StudyLogService;
@@ -43,5 +44,21 @@ public class IdiomController {
           request.clientRequestId(), StudyLogService.answeredAt(request.answeredAt()));
     }
     return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.blank()));
+  }
+
+  /** 日本語訳を選ぶ4択。選んだ訳が、出題したイディオム自身の訳なら正解(answer は選んだ訳のイディオム ID) */
+  @PostMapping("/choice/answer")
+  @Transactional
+  public ResponseEntity<?> answerChoice(@RequestBody IdiomChoiceAnswerRequest request) {
+    Idiom idiom = idiomBank.findById(request.idiomId() == null ? "" : request.idiomId()).orElse(null);
+    if (idiom == null) {
+      return ResponseEntity.status(404).body(Map.of("error", "イディオムが見つかりません。再度出題してください。"));
+    }
+    boolean correct = idiom.id().equals(request.answer());
+    if (!studyLogService.isRecorded(request.clientRequestId())) {
+      studyLogService.log("vocab", "idiom-choice", idiom.id(), correct ? 1 : 0, 1, request.durationSeconds(),
+          request.clientRequestId(), StudyLogService.answeredAt(request.answeredAt()));
+    }
+    return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.id()));
   }
 }

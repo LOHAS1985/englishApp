@@ -3,6 +3,7 @@ import type { Idiom } from "../../api/client";
 import {
   ALL,
   blankOf,
+  buildChoiceOptions,
   distinct,
   fillHint,
   filterIdioms,
@@ -112,5 +113,18 @@ describe("水準での絞り込み", () => {
     expect(filterIdioms(withLevels, { ...base, difficulty: 3 }).map((i) => i.id)).toEqual(["b", "c"]);
     expect(filterIdioms(withLevels, { ...base, difficulty: ALL })).toHaveLength(3);
     expect(filterIdioms(withLevels, base)).toHaveLength(3);
+  });
+});
+
+describe("buildChoiceOptions", () => {
+  const mk = (id: string, meaningJa: string, category = "句動詞"): Idiom => ({
+    id, phrase: id, meaningJa, example: `**${id}**`, exampleJa: "", category, level: "TOEIC", difficulty: 1,
+  });
+  it("正解を含む4つで、訳の重複がない", () => {
+    const list = [mk("a", "訳1"), mk("b", "訳2"), mk("c", "訳3"), mk("d", "訳3"), mk("e", "訳5", "慣用句"), mk("f", "訳1")];
+    const opts = buildChoiceOptions(list, list[0]);
+    expect(opts).toHaveLength(4);
+    expect(opts.some((o) => o.id === "a")).toBe(true);
+    expect(new Set(opts.map((o) => o.meaningJa)).size).toBe(4);
   });
 });

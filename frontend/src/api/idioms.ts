@@ -41,3 +41,8 @@ export async function loadIdioms(): Promise<Idiom[]> {
 export function recordIdiomFill(idiomId: string, answer: string, durationSeconds: number) {
   enqueueAnswer("vocab", "/api/idioms/fill/answer", { idiomId, answer, durationSeconds }, []);
 }
+
+/** 4択(日本語訳を選ぶ)の解答を記録する。answer は選んだ訳を持つイディオムの ID。送り方は穴埋めと同じ */
+export function recordIdiomChoice(idiomId: string, answer: string, durationSeconds: number) {
+  enqueueAnswer("vocab", "/api/idioms/choice/answer", { idiomId, answer, durationSeconds }, []);
+}

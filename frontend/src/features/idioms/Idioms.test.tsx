@@ -62,7 +62,7 @@ describe("イディオムの一覧", () => {
     await user.clear(screen.getByRole("searchbox"));
     await user.click(screen.getByRole("button", { name: "TOEIC" }));
     expect(screen.queryByText("put up with")).toBeNull();
-    expect(screen.getByRole("link", { name: "4択で練習する" }).getAttribute("href")).toBe("/vocab?topic=idiom");
+    expect(screen.getByRole("link", { name: "4択で練習する" }).getAttribute("href")).toBe("/idioms/choice");
     expect(screen.getByRole("link", { name: "穴埋めで練習する" }).getAttribute("href")).toBe("/idioms/fill");
   });
 });

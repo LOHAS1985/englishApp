@@ -22,7 +22,7 @@ interface Result {
   revealed: boolean;
 }
 
-/** イディオムの穴埋め。例文の語句を空欄にし、例文に入る形(活用形)で答える。語ごとの頭文字と文字数がヒント */
+/** イディオムの穴埋め。例文の語句を空欄にし、例文の形(活用形)で答える。語ごとの頭文字と文字数がヒント */
 export default function IdiomFill() {
   const navigate = useNavigate();
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
@@ -146,7 +146,6 @@ export default function IdiomFill() {
               <p className="text-sm text-slate-600 mb-3">{current.exampleJa}</p>
               <p className="text-sm text-slate-500 mb-6">
                 ヒント: <span className="font-mono">{fillHint(current)}</span>
-                <span className="ml-2 text-xs text-slate-400">(例文に入る形で答える)</span>
               </p>
 
               {!result && (

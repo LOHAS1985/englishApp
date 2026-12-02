@@ -42,7 +42,7 @@ export default function Idioms() {
             <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
             <div className="flex gap-2">
               <Link
-                to="/vocab?topic=idiom"
+                to="/idioms/choice"
                 className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
               >
                 4択で練習する
