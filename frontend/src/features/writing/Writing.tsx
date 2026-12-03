@@ -1,5 +1,5 @@
 import { useState, useMemo, useRef, useEffect } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   fetchWritingQuestion,
   scoreWritingAnswer,
@@ -10,6 +10,8 @@ import {
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { AnswerTimer, WRITING_SECONDS_LIMIT } from "../../shared/answerTimer";
 
@@ -22,8 +24,10 @@ const CRITERIA: { key: keyof Omit<ScoreResult, "total">; label: string }[] = [
 
 export default function Writing() {
   // ホームのメニューから ?type=summary などで開かれる
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const type: WritingType = searchParams.get("type") === "summary" ? "summary" : "opinion";
+  const session = useQuizSession("/");
   const [question, setQuestion] = useState<WritingQuestion | null>(null);
   // 下書きがあるときは、復元するお題を取得し終えるまで「出題中」にする
   const [loading, setLoading] = useState(() => loadDraft<string>(`writing-${type}`) !== null);
@@ -147,11 +151,9 @@ export default function Writing() {
     if (!question) return;
     setScoring(true);
     try {
-      const data = await scoreWritingAnswer(
-        question.id,
-        answer,
-        timerRef.current?.stop() ?? 0,
-      );
+      const seconds = timerRef.current?.stop() ?? 0;
+      const data = await scoreWritingAnswer(question.id, answer, seconds);
+      session.record(true, seconds);
       setResult(data);
       clearDraft(draftFeature);
     } catch (e: unknown) {
@@ -167,6 +169,21 @@ export default function Writing() {
       <Header />
       <div className="flex justify-center px-5 py-12">
         <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-9">
+          {session.finished && (
+            <SessionSummary
+              tally={session.tally}
+              xp={session.gain}
+              outputUnit="回"
+              onContinue={session.resume}
+              onHome={() => navigate("/")}
+            />
+          )}
+          <div className={session.finished ? "hidden" : undefined}>
+          <div className="mb-4 flex justify-end">
+              <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
+                終了する
+              </button>
+          </div>
           {/* 形式(意見論述・要約)はホームで選ぶ。お題は採点に AI を使うサーバーから出す */}
           {!question && restoreFailed && (
             <div className="mb-4 rounded border border-amber-200 bg-amber-50 p-3 text-sm text-slate-700">
@@ -326,6 +343,7 @@ export default function Writing() {
               </div>
             </>
           )}
+          </div>
         </div>
       </div>
     </div>

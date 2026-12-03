@@ -1,5 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { completeSpeakingSet, fetchSpeakingSet, type SpeakingScoreResult, type SpeakingSet } from "../../api/client";
+import { useNavigate } from "react-router-dom";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { useQuizSession } from "../../shared/useQuizSession";
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
@@ -18,6 +21,8 @@ function speak(text: string) {
 }
 
 export default function Speaking() {
+  const navigate = useNavigate();
+  const session = useQuizSession("/");
   const [set, setSet] = useState<SpeakingSet | null>(null);
   const [loading, setLoading] = useState(true);
   const [prepLeft, setPrepLeft] = useState<number | null>(null);
@@ -110,8 +115,15 @@ export default function Speaking() {
     setId: "",
     byPart: {},
   });
-  const markLogged = (part: number) => (result: SpeakingScoreResult) => {
+  /** セットに取り組んだ最初の1回だけ、終了時のまとめに数える */
+  const { record } = session;
+  const noteDone = useCallback(() => {
+    if (loggedRef.current) return;
     loggedRef.current = true;
+    record(true, timerRef.current?.stop() ?? 0);
+  }, [record]);
+  const markLogged = (part: number) => (result: SpeakingScoreResult) => {
+    noteDone();
     if (!set) return;
     const setId = set.id;
     setScored((prev) => ({
@@ -126,7 +138,9 @@ export default function Speaking() {
   const toggle = (key: string) => {
     if (set && !loggedRef.current) {
       loggedRef.current = true;
-      completeSpeakingSet(set.id, timerRef.current?.stop() ?? 0).catch(() => {});
+      const seconds = timerRef.current?.stop() ?? 0;
+      session.record(true, seconds);
+      completeSpeakingSet(set.id, seconds).catch(() => {});
     }
     setShown((prev) => ({ ...prev, [key]: !prev[key] }));
   };
@@ -136,6 +150,21 @@ export default function Speaking() {
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          {session.finished && (
+            <SessionSummary
+              tally={session.tally}
+              xp={session.gain}
+              outputUnit="セット"
+              onContinue={session.resume}
+              onHome={() => navigate("/")}
+            />
+          )}
+          <div className={session.finished ? "hidden" : undefined}>
+          <div className="mb-4 flex justify-end">
+            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
+              終了する
+            </button>
+          </div>
           {loading && <p className="text-sm text-slate-400">読み込み中…</p>}
           {!loading && !set && (
             <div>
@@ -260,6 +289,7 @@ export default function Speaking() {
               </button>
             </div>
           )}
+          </div>
         </div>
       </div>
     </div>

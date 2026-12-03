@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { useQuizSession } from "../../shared/useQuizSession";
 import {
   cachedStoryProgress,
   completeStoryPart,
@@ -38,6 +40,8 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
   const [progress, setProgress] = useState<StoryProgress[]>(cachedStoryProgress);
   const [shownJa, setShownJa] = useState<Record<number, boolean>>({});
   const [answers, setAnswers] = useState<string[]>([]);
+  const navigate = useNavigate();
+  const session = useQuizSession("/stories");
   const [graded, setGraded] = useState<GradedResult | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "failed">("idle");
   const [saveError, setSaveError] = useState("");
@@ -135,12 +139,28 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
   const submit = () => {
     const picks = current.questions.map((_, i) => answers[i] ?? "");
     const results = current.questions.map((q, i) => ({ selected: picks[i], answer: q.answer }));
-    setGraded({ score: results.filter((r) => r.selected === r.answer).length, total: results.length, picks: results });
+    const score = results.filter((r) => r.selected === r.answer).length;
+    setGraded({ score, total: results.length, picks: results });
+    session.record(score === results.length, Math.round((Date.now() - startedAt.current) / 1000));
     const next = withCompletion(progressRef.current, storyId, partNo, nextPart, new Date().toISOString());
     setProgress(next);
     saveStoryProgressCache(next);
     void send(picks);
   };
+
+  if (session.finished) {
+    return (
+      <StoryPage back={{ to: "/stories", label: "物語の一覧" }}>
+        <SessionSummary
+          tally={session.tally}
+          xp={session.gain}
+          outputUnit="話"
+          onContinue={session.resume}
+          onHome={() => navigate("/")}
+        />
+      </StoryPage>
+    );
+  }
 
   return (
     <StoryPage back={{ to: "/stories", label: "物語の一覧" }}>
@@ -157,6 +177,9 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
           className="text-sm border border-slate-300 rounded px-3 py-1.5 hover:border-[#8fae4e] transition-colors"
         >
           {allJa ? "すべての訳を隠す" : "すべての訳を表示"}
+        </button>
+        <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline px-2">
+          終了する
         </button>
       </div>
 

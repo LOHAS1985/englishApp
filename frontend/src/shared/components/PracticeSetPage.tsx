@@ -15,6 +15,7 @@ import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
+import { useSessionXp } from "../useSessionXp";
 import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
 import { ALL_SEEN_MESSAGE } from "../sessionSeen";
@@ -99,6 +100,7 @@ export default function PracticeSetPage({
   const [tally, setTally] = useState<Tally>(EMPTY_TALLY);
   const [setsDone, setSetsDone] = useState(0);
   const [finished, setFinished] = useState(false);
+  const { gain: xpGain, measure: measureXp } = useSessionXp();
   /** 時間制限モード(オンのとき、設問数に応じた制限時間を表示する。過ぎても解答はできる) */
   const [timed, setTimed] = useState(() => timedSecondsPerQuestion !== undefined && readTimedMode());
   /** セットを表示した時刻(制限時間の表示の開始)。shownAtRef と同じ値を state にも持つ */
@@ -234,6 +236,13 @@ export default function PracticeSetPage({
   const keysEnabled = !loading && !finished && set !== null;
   useQuizKeys(keysEnabled, keyActions);
 
+  const handleEnd = () => {
+    // 1問も解いていなければ、まとめは出さずにホームへ戻る
+    if (tally.answered === 0) return navigate("/");
+    setFinished(true);
+    void measureXp();
+  };
+
   const handleContinue = () => {
     setFinished(false);
     if (result) void loadNext();
@@ -259,6 +268,7 @@ export default function PracticeSetPage({
           {finished && (
             <SessionSummary
               tally={tally}
+              xp={xpGain}
               extra={`${setsDone}セット`}
               onContinue={handleContinue}
               onHome={() => navigate("/")}
@@ -392,14 +402,19 @@ export default function PracticeSetPage({
               </div>
 
               {!result && (
+                <div className="mt-6 flex flex-wrap items-center gap-4">
                 <button
                   onClick={handleSubmit}
                   disabled={!allAnswered || submitting}
-                  className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
                              hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
                 >
                   {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
                 </button>
+                <button onClick={handleEnd} className="text-sm text-slate-500 hover:text-slate-900 underline">
+                  終了する
+                </button>
+                </div>
               )}
 
               {result && (
@@ -417,7 +432,7 @@ export default function PracticeSetPage({
                       次の問題
                     </button>
                     <button
-                      onClick={() => setFinished(true)}
+                      onClick={handleEnd}
                       className="text-sm font-semibold text-slate-600 bg-white border border-slate-200 rounded px-5 py-3 hover:border-slate-400 transition-colors"
                     >
                       終了する

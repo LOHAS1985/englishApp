@@ -14,6 +14,7 @@ import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
+import { useSessionXp } from "../useSessionXp";
 import { messageOf } from "../errorMessage";
 import { clearQuizSnapshot, loadQuizSnapshot, saveQuizSnapshot } from "../quizResume";
 
@@ -69,6 +70,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   /** 今回の練習の集計と、終了後のまとめの表示 */
   const [tally, setTally] = useState<Tally>(EMPTY_TALLY);
   const [finished, setFinished] = useState(false);
+  const { gain: xpGain, measure: measureXp } = useSessionXp();
   const nextButtonRef = useRef<HTMLButtonElement>(null);
   /** 単語帳へ追加した結果の表示(問題ごと) */
   const [wordbookNote, setWordbookNote] = useState<{ questionId: string; text: string; done: boolean } | null>(null);
@@ -221,7 +223,11 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   };
 
   // 1問も解いていなければまとめは出さずにホームへ戻る
-  const handleEnd = () => (tally.answered === 0 ? handleFinish() : setFinished(true));
+  const handleEnd = () => {
+    if (tally.answered === 0) return handleFinish();
+    setFinished(true);
+    void measureXp();
+  };
 
   const handleContinue = () => {
     setFinished(false);
@@ -281,6 +287,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
           {finished && (
             <SessionSummary
               tally={tally}
+              xp={xpGain}
               onContinue={handleContinue}
               onHome={handleFinish}
             />
@@ -333,6 +340,15 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                   );
                 })}
               </div>
+
+              {!result && (
+                <button
+                  onClick={handleEnd}
+                  className="mt-5 text-sm text-slate-500 hover:text-slate-900 underline"
+                >
+                  終了する
+                </button>
+              )}
 
               {result && (
                 <div className="mt-6 border border-slate-200 rounded-md p-5" role="status" aria-live="polite">

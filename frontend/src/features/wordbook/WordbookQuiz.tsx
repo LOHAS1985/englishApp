@@ -19,6 +19,8 @@ import { LEVEL_LABELS } from "./wordbookRules";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { useQuizSession } from "../../shared/useQuizSession";
 
 /** ホームに戻るまでに出した語を覚える範囲(4択・穴埋めで共通。同じ語は、ホームに戻るまでどちらにも出さない) */
 const SEEN_SCOPE = "wordbook";
@@ -32,6 +34,7 @@ export default function WordbookQuiz() {
   const [searchParams] = useSearchParams();
   const kind: Kind = searchParams.get("type") === "fill" ? "fill" : "choice";
 
+  const session = useQuizSession("/wordbook");
   const [question, setQuestion] = useState<Question | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -136,6 +139,7 @@ export default function WordbookQuiz() {
           ? await submitWordbookFill(question.data.wordId, answer, seconds)
           : await submitWordbookChoice(question.data.wordId, answer, seconds);
       setRevealed(options.reveal === true);
+      session.record(data.correct, seconds);
       setResult(data);
       setColor(data.color);
     } catch (e) {
@@ -224,7 +228,10 @@ export default function WordbookQuiz() {
             <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline">
               ← 単語帳へ戻る
             </button>
-            {count > 0 && (
+            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
+              終了する
+            </button>
+            {count > 0 && !session.finished && (
               <span className="text-sm text-slate-500">
                 {count}問目
                 {/* 水準(登録した語には無い) */}
@@ -235,14 +242,23 @@ export default function WordbookQuiz() {
             )}
           </div>
 
-          {loading && (
+          {session.finished && (
+            <SessionSummary
+              tally={session.tally}
+              xp={session.gain}
+              onContinue={session.resume}
+              onHome={() => navigate("/")}
+            />
+          )}
+
+          {!session.finished && loading && (
             <div className="flex items-center gap-3">
               <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
               <p className="text-sm text-slate-400">出題中…</p>
             </div>
           )}
 
-          {!loading && error && (
+          {!session.finished && !loading && error && (
             <div>
               <div className="mb-4 flex items-center gap-3">
                 <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
@@ -257,7 +273,7 @@ export default function WordbookQuiz() {
             </div>
           )}
 
-          {!loading && !error && question?.kind === "choice" && (
+          {!session.finished && !loading && !error && question?.kind === "choice" && (
             <div>
               <div className="flex items-center gap-3 mb-6">
                 <p className="font-serif text-3xl text-slate-900">{question.data.word}</p>
@@ -286,7 +302,7 @@ export default function WordbookQuiz() {
             </div>
           )}
 
-          {!loading && !error && question?.kind === "fill" && (
+          {!session.finished && !loading && !error && question?.kind === "fill" && (
             <div>
               <p className="font-serif text-lg text-slate-900 leading-8 mb-3">{question.data.sentence}</p>
               <p className="text-sm text-slate-600 mb-3">{question.data.translation}</p>
@@ -319,7 +335,7 @@ export default function WordbookQuiz() {
             </div>
           )}
 
-          {!loading && !error && result && (
+          {!session.finished && !loading && !error && result && (
             <AnswerResultPanel
               result={result}
               kind={kind}

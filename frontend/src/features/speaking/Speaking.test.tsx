@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { MemoryRouter } from "react-router-dom";
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -29,7 +30,11 @@ describe("スピーキング: 問題の取得に失敗したとき", () => {
         questions: [],
       });
 
-    render(<Speaking />);
+    render(
+      <MemoryRouter>
+        <Speaking />
+      </MemoryRouter>,
+    );
 
     expect(await screen.findByText(/問題の取得に失敗しました/)).toBeTruthy();
     await userEvent.click(screen.getByRole("button", { name: "もう一度試す" }));

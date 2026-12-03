@@ -4,6 +4,8 @@ import { loadIdioms, recordIdiomChoice, type Idiom } from "../../api/client";
 import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
@@ -25,6 +27,7 @@ interface Result {
 /** イディオムの4択。英語の語句を見て、日本語訳を4つから選ぶ */
 export default function IdiomChoice() {
   const navigate = useNavigate();
+  const session = useQuizSession("/idioms");
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
   const [current, setCurrent] = useState<Idiom | null>(null);
   const [error, setError] = useState("");
@@ -83,7 +86,9 @@ export default function IdiomChoice() {
     if (!current || result) return;
     const correct = pickedId === current.id;
     recordMissed(current.id, correct);
-    recordIdiomChoice(current.id, pickedId, timerRef.current?.stop() ?? 0);
+    const seconds = timerRef.current?.stop() ?? 0;
+    recordIdiomChoice(current.id, pickedId, seconds);
+    session.record(correct, seconds);
     setResult({ correct, picked: pickedId });
   };
 
@@ -96,7 +101,10 @@ export default function IdiomChoice() {
             <button onClick={() => navigate("/idioms")} className="text-sm text-[#2463a8] hover:underline">
               ← イディオムへ戻る
             </button>
-            {count > 0 && (
+            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
+              終了する
+            </button>
+            {count > 0 && !session.finished && (
               <span className="text-sm text-slate-500">
                 {count}問目
                 {/* 水準(単語帳と同じ。問題を見て、どの水準の語句かが分かるように) */}
@@ -105,14 +113,23 @@ export default function IdiomChoice() {
             )}
           </div>
 
-          {!idioms && !error && (
+          {session.finished && (
+            <SessionSummary
+              tally={session.tally}
+              xp={session.gain}
+              onContinue={session.resume}
+              onHome={() => navigate("/")}
+            />
+          )}
+
+          {!session.finished && !idioms && !error && (
             <div className="flex items-center gap-3">
               <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
               <p className="text-sm text-slate-400">出題中…</p>
             </div>
           )}
 
-          {error && (
+          {!session.finished && error && (
             <div>
               <div className="mb-4 flex items-center gap-3">
                 <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
@@ -127,7 +144,7 @@ export default function IdiomChoice() {
             </div>
           )}
 
-          {current && !error && (
+          {!session.finished && current && !error && (
             <div>
               <p className="font-serif text-2xl text-slate-900 mb-1 flex flex-wrap items-center gap-2">
                 {current.phrase}
@@ -142,7 +159,7 @@ export default function IdiomChoice() {
                   const tone = !result
                     ? "border-slate-300 hover:bg-slate-50"
                     : isAnswer
-                      ? "border-[#6a8a3e] bg-[#eef5e4]"
+                      ? "border-[#6a8a3e] bg-[#f2f7ea]"
                       : picked
                         ? "border-[#c0392b] bg-[#fbeceb]"
                         : "border-slate-200 text-slate-400";
