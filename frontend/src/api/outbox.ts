@@ -153,8 +153,10 @@ let sentCount = 0;
  * 送信待ちの解答がある間は取り直さない(サーバーの履歴に入る前に上書きすると、解いた問題がまた出るため)。
  * 取得の途中で解答が送れたときも、取得結果にその分が入っていないことがあるので保存しない。
  */
-export function refreshHistory(feature: PracticeFeature) {
-  if (refreshing.has(feature) || loadOutbox().some((e) => e.feature === feature)) return;
+export function refreshHistory(feature: PracticeFeature): Promise<void> {
+  const running = refreshing.get(feature);
+  if (running) return running;
+  if (loadOutbox().some((e) => e.feature === feature)) return Promise.resolve();
   const sentBefore = sentCount;
   const task = send(`/api/practice/history?feature=${feature}`, "履歴の取得に失敗しました")
     .then((res) => res.json() as Promise<AnswerRow[]>)
@@ -166,6 +168,7 @@ export function refreshHistory(feature: PracticeFeature) {
     })
     .finally(() => refreshing.delete(feature));
   refreshing.set(feature, task);
+  return task;
 }
 
 export function enqueueAnswer(feature: PracticeFeature, path: string, body: unknown, rows: AnswerRow[]) {

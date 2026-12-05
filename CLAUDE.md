@@ -66,6 +66,8 @@
 | 英検準1級 | 二次 面接(ナレーション・Q&A) | Speaking(`questions/speaking`) | 出題・AI採点あり(発音・抑揚・アティチュードは参考の目安) |
 | 共通(試験横断) | 単語帳 | Wordbook(`wordbook/`, `features/wordbook/`) | 対応済み |
 | 共通(試験横断) | 今日の30分メニュー | Home(`pages/TodayMenuSection.tsx`, `shared/todayMenu.ts`) | 対応済み |
+| 共通(試験横断) | 試験までの計画 | Home(`pages/ExamPlanSection.tsx`, `shared/examPlan.ts`) | 対応済み |
+| 共通(試験横断) | 間違えた問題の一覧 | Mistakes(`/mistakes`, `features/mistakes/`) | 対応済み |
 | 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`) | 対応済み(補助) |
 | 共通(試験横断) | 物語(読書) | Stories(`/stories`, `features/stories/`, `story/`, `questions/stories`) | 対応済み(補助。今日のメニューには入れない) |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |

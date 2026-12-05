@@ -3,7 +3,7 @@ import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { fetchWritingQuestion, type WritingQuestion } from "../../api/client";
+import { fetchWritingQuestion, scoreWritingAnswer, type ScoreResult, type WritingQuestion } from "../../api/client";
 import { loadDraft, saveDraft } from "../../shared/draft";
 import Writing from "./Writing";
 
@@ -71,5 +71,46 @@ describe("ライティング: 下書きの復元", () => {
     await userEvent.click(screen.getByRole("button", { name: "問題を出題する" }));
     await waitFor(() => expect(screen.getByText("Another topic")).toBeTruthy());
     confirm.mockRestore();
+  });
+});
+
+const score = (content: number, structure: number, vocabulary: number, grammar: number, feedback: string): ScoreResult => ({
+  content: { score: content, feedback: `内容: ${feedback}` },
+  structure: { score: structure, feedback: `構成: ${feedback}` },
+  vocabulary: { score: vocabulary, feedback: `語彙: ${feedback}` },
+  grammar: { score: grammar, feedback: `文法: ${feedback}` },
+  total: content + structure + vocabulary + grammar,
+});
+
+describe("ライティング: 書き直して再採点", () => {
+  it("前回のフィードバックを見ながら同じ答案を直し、再採点すると前回との差を出す", async () => {
+    vi.mocked(fetchWritingQuestion).mockResolvedValue(QUESTION);
+    vi.mocked(scoreWritingAnswer)
+      .mockReset()
+      .mockResolvedValueOnce(score(2, 2, 3, 3, "理由が弱い"))
+      .mockResolvedValueOnce(score(3, 3, 3, 3, "よくなった"));
+    renderWriting();
+    await userEvent.click(await screen.findByRole("button", { name: "問題を出題する" }));
+    const answer = await screen.findByRole("textbox");
+    await userEvent.type(answer, "Cars should be banned.");
+    await userEvent.click(screen.getByRole("button", { name: "採点する" }));
+
+    // 採点後は答案を書き換えられず、書き直すときだけ編集できる
+    await screen.findByText("内容: 理由が弱い");
+    expect((answer as HTMLTextAreaElement).readOnly).toBe(true);
+    expect(screen.queryByRole("button", { name: "採点する" })).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: "書き直して再採点" }));
+    expect((answer as HTMLTextAreaElement).readOnly).toBe(false);
+    expect((answer as HTMLTextAreaElement).value).toBe("Cars should be banned.");
+    expect(screen.getByText("前回の採点(1回目): 10 / 16")).toBeTruthy();
+    expect(screen.getAllByText(/理由が弱い/)).toHaveLength(4);
+
+    await userEvent.type(answer, " They cause pollution.");
+    await userEvent.click(screen.getByRole("button", { name: "再採点する" }));
+
+    expect(await screen.findByText(/2回目の採点。前回 10 → 今回 12/)).toBeTruthy();
+    expect(screen.getByText("(+2)")).toBeTruthy();
+    expect(vi.mocked(scoreWritingAnswer).mock.calls[1]?.[1]).toBe("Cars should be banned. They cause pollution.");
   });
 });

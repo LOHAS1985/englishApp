@@ -6,6 +6,7 @@ import { EXAM_MENUS } from "../shared/exams";
 import { DifficultySelect } from "../shared/components/Difficulty";
 import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
+import ExamPlanSection from "./ExamPlanSection";
 import TodayMenuSection from "./TodayMenuSection";
 import WeeklyStatsSection from "./WeeklyStatsSection";
 
@@ -113,6 +114,7 @@ export default function Home() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {!menu ? (
           <>
+            <ExamPlanSection />
             <TodayMenuSection />
 
             <HomeGroup title="試験対策" note="TOEIC・英検準1級のパート別の練習と模試">
@@ -143,6 +145,21 @@ export default function Home() {
                 note="句動詞・慣用句・ビジネス語句"
                 actions={IDIOM_ACTIONS}
               />
+            </HomeGroup>
+
+            <HomeGroup title="見直し" note="間違えた問題を、答えと解説で見直す">
+              <button
+                onClick={() => navigate("/mistakes")}
+                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#ff9a9e] to-[#fecfef]"
+              >
+                <span className="flex items-center justify-between gap-2">
+                  <span className="text-lg font-bold text-slate-900">間違えた問題</span>
+                  <span className="text-lg" aria-hidden>
+                    📝
+                  </span>
+                </span>
+                <span className="mt-1 block text-xs text-slate-800">文法・語彙・読解・リスニング</span>
+              </button>
             </HomeGroup>
 
             <HomeGroup title="文法・読み物" note="教科書と物語で土台を固める">
