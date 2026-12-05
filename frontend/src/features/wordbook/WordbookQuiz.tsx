@@ -228,9 +228,6 @@ export default function WordbookQuiz() {
             <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline">
               ← 単語帳へ戻る
             </button>
-            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
-              終了する
-            </button>
             {count > 0 && !session.finished && (
               <span className="text-sm text-slate-500">
                 {count}問目
@@ -343,6 +340,7 @@ export default function WordbookQuiz() {
               color={color}
               onColorChange={changeColor}
               onNext={nextQuestion}
+              onEnd={session.end}
               nextButtonRef={nextButtonRef}
             />
           )}

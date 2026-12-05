@@ -11,6 +11,7 @@ import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import SessionSummary from "../../shared/components/SessionSummary";
+import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { AnswerTimer, WRITING_SECONDS_LIMIT } from "../../shared/answerTimer";
@@ -179,11 +180,6 @@ export default function Writing() {
             />
           )}
           <div className={session.finished ? "hidden" : undefined}>
-          <div className="mb-4 flex justify-end">
-              <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
-                終了する
-              </button>
-          </div>
           {/* 形式(意見論述・要約)はホームで選ぶ。お題は採点に AI を使うサーバーから出す */}
           {!question && restoreFailed && (
             <div className="mb-4 rounded border border-amber-200 bg-amber-50 p-3 text-sm text-slate-700">
@@ -330,14 +326,17 @@ export default function Writing() {
                         );
                       })}
                     </div>
-                    <button
-                      onClick={handleFetch}
-                      disabled={loading}
-                      className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                               hover:bg-[#23365c] disabled:bg-slate-400 transition-colors"
-                    >
-                      {loading ? "出題中…" : "次のお題"}
-                    </button>
+                    <div className="mt-6 flex flex-wrap gap-3">
+                      <button
+                        onClick={handleFetch}
+                        disabled={loading}
+                        className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                                 hover:bg-[#23365c] disabled:bg-slate-400 transition-colors"
+                      >
+                        {loading ? "出題中…" : "次のお題"}
+                      </button>
+                      <EndButton onClick={session.end} />
+                    </div>
                   </div>
                 )}
               </div>

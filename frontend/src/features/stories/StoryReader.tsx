@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import SessionSummary from "../../shared/components/SessionSummary";
+import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import {
   cachedStoryProgress,
@@ -178,9 +179,6 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
         >
           {allJa ? "すべての訳を隠す" : "すべての訳を表示"}
         </button>
-        <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline px-2">
-          終了する
-        </button>
       </div>
 
       <WordCapture>
@@ -304,6 +302,7 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
               >
                 物語の一覧へ
               </Link>
+              <EndButton onClick={session.end} />
             </div>
           </div>
         )}

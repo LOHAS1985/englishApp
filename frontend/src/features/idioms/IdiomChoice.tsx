@@ -5,6 +5,7 @@ import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import SessionSummary from "../../shared/components/SessionSummary";
+import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
@@ -101,9 +102,6 @@ export default function IdiomChoice() {
             <button onClick={() => navigate("/idioms")} className="text-sm text-[#2463a8] hover:underline">
               ← イディオムへ戻る
             </button>
-            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
-              終了する
-            </button>
             {count > 0 && !session.finished && (
               <span className="text-sm text-slate-500">
                 {count}問目
@@ -187,13 +185,16 @@ export default function IdiomChoice() {
                     <PronounceButton word={plainExample(current.example)} label="例文を再生" />
                   </div>
                   <p className="text-sm text-slate-600 mb-5">{current.exampleJa}</p>
-                  <button
-                    ref={nextButtonRef}
-                    onClick={() => idioms && show(idioms)}
-                    className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-                  >
-                    次の問題
-                  </button>
+                  <div className="flex flex-wrap gap-3">
+                    <button
+                      ref={nextButtonRef}
+                      onClick={() => idioms && show(idioms)}
+                      className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+                    >
+                      次の問題
+                    </button>
+                    <EndButton onClick={session.end} />
+                  </div>
                 </div>
               )}
             </div>

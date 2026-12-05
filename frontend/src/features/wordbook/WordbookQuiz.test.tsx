@@ -393,3 +393,17 @@ describe("単語帳: 解答後の表示(正誤と正解は単語の領域)", () 
     expect(screen.getByText("延期する", { selector: "span" }).className).toContain("bg-[#f1f7e8]");
   });
 });
+
+describe("単語帳: 終了する", () => {
+  it("解答する前は出さず、解答した後に「次の問題」の隣に出す", async () => {
+    vi.mocked(fetchWordbookChoice).mockResolvedValueOnce(question(1, "defer")).mockReturnValue(new Promise(() => {}));
+    renderQuiz();
+    await screen.findByText("defer");
+    expect(screen.queryByRole("button", { name: "終了する" })).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: "延期する" }));
+
+    const end = await screen.findByRole("button", { name: "終了する" });
+    expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+  });
+});
