@@ -171,8 +171,8 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await page.getByRole("searchbox", { name: "イディオムを探す" }).fill("follow up on");
     await expect(page.getByText("follow up on").first()).toBeVisible();
     await expect(page.getByRole("link", { name: "4択で練習する" })).toHaveAttribute("href", /\/idioms\/choice$/);
-    // 500語あり、単語帳と同じ水準(点数の目安)で絞り込める
-    await expect(page.getByText(/全500件/)).toBeVisible();
+    // 500語以上あり(語句は増えていくので件数は固定しない)、単語帳と同じ水準(点数の目安)で絞り込める
+    await expect(page.getByText(/全([5-9]\d\d|\d{4,})件/)).toBeVisible();
     await expect(page.getByRole("group", { name: "水準で絞る" })).toBeVisible();
   });
 

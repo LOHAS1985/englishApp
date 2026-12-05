@@ -67,17 +67,15 @@ CHANGED=$(git diff --cached --name-only)
 
 # --- push 前チェック ---
 if echo "$CHANGED" | grep -q '^frontend/'; then
-  echo "== frontend: lint / build =="
-  (cd frontend && { [ -d node_modules ] || npm ci; } && npm run lint && npm run build)
+  echo "== frontend: lint / build / test =="
+  (cd frontend && { [ -d node_modules ] || npm ci; } && npm run lint && npm run build && npm test)
 fi
 
 if echo "$CHANGED" | grep -q '^backend/'; then
   if command -v java >/dev/null 2>&1 || [ -n "${JAVA_HOME:-}" ]; then
     echo "== backend: test =="
     # テストはコンテキスト起動のみのため、APIキーはダミーでよい
-    (cd backend && GEMINI_API_KEY="${GEMINI_API_KEY:-dummy}" \
-      JWT_SECRET="${JWT_SECRET:-local-test-secret-local-test-secret-0123}" \
-      ./mvnw -q -B test)
+    (cd backend && GEMINI_API_KEY="${GEMINI_API_KEY:-dummy}" ./mvnw -q -B test)
   else
     echo "!! Java が見つからないため backend テストをスキップします(GitHub Actions の Backend CI で実行されます)" >&2
   fi

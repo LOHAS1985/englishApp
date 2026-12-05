@@ -1,0 +1,194 @@
+// @vitest-environment jsdom
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router-dom";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  fetchPracticeSet,
+  submitPracticeAnswers,
+  type QuestionSetView,
+  type SetAnswerResult,
+} from "../../api/client";
+import { warmUpListeningAudio } from "./audioPrepare";
+import Listening from "./Listening";
+
+vi.mock("../../shared/components/Header", () => ({ default: () => null }));
+vi.mock("../../api/client", () => ({
+  fetchPracticeSet: vi.fn(),
+  submitPracticeAnswers: vi.fn(),
+  registerReadingWord: vi.fn(),
+}));
+// 音声の再生そのものは ListeningPlayer のテストで見る。ここでは、どのセットのプレーヤーを出したかだけを見る
+vi.mock("./ListeningPlayer", () => ({
+  default: ({ setId }: { setId: string }) => <div data-testid="listening-player">{setId}</div>,
+}));
+vi.mock("./audioPrepare", () => ({ warmUpListeningAudio: vi.fn() }));
+
+const listeningSet = (overrides: Partial<QuestionSetView> = {}): QuestionSetView => ({
+  id: "l0001",
+  type: "toeic-part3",
+  title: "Booking a meeting room",
+  passage: null,
+  situation: null,
+  graphic: null,
+  image: null,
+  questions: [{ question: "What does the man want?", choices: ["one", "two", "three", "four"] }],
+  difficulty: 2,
+  theme: null,
+  ...overrides,
+});
+
+const graded = (overrides: Partial<SetAnswerResult> = {}): SetAnswerResult => ({
+  score: 1,
+  total: 1,
+  results: [{ correct: true, selected: "A", answer: "A", explanation: "" }],
+  script: null,
+  translation: null,
+  ...overrides,
+});
+
+function renderAt(path: string) {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <Listening />
+    </MemoryRouter>,
+  );
+}
+
+/** 最初の出題だけ set を返し、後(次のセットの先読み)は返さない */
+const firstSet = (set: QuestionSetView) =>
+  vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set).mockReturnValue(new Promise(() => {}));
+
+/** 最初の出題で頼んだ条件(機能・形式・復習か) */
+const firstRequest = () => {
+  const call = vi.mocked(fetchPracticeSet).mock.calls[0];
+  return { feature: call?.[0], type: call?.[1], review: call?.[4] };
+};
+
+beforeEach(() => {
+  vi.mocked(fetchPracticeSet).mockReset();
+  vi.mocked(submitPracticeAnswers).mockReset().mockResolvedValue(graded());
+  vi.mocked(warmUpListeningAudio).mockReset();
+});
+afterEach(cleanup);
+
+describe("リスニング: 形式の切り替え(?type=)と復習(?review=1)", () => {
+  for (const path of ["/listening", "/listening?type=toeic-part7"]) {
+    it(`${path} は、先頭の形式(TOEIC Part 1)を頼む`, async () => {
+      firstSet(listeningSet());
+      renderAt(path);
+      await screen.findByText("Q1. What does the man want?");
+      expect(firstRequest()).toEqual({ feature: "listening", type: "toeic-part1", review: false });
+    });
+  }
+
+  it("?type= の形式と ?review=1 の復習を付けて頼む", async () => {
+    firstSet(listeningSet({ type: "eiken-part3" }));
+    renderAt("/listening?type=eiken-part3&review=1");
+    await screen.findByText("Q1. What does the man want?");
+    expect(firstRequest()).toEqual({ feature: "listening", type: "eiken-part3", review: true });
+  });
+});
+
+describe("リスニング: 画面の表示", () => {
+  it("題名は出さず(内容が分かってしまうため)、表示中のセットの音声プレーヤーを出す。時間制限モードは無い", async () => {
+    firstSet(listeningSet());
+    renderAt("/listening?type=toeic-part3");
+    await screen.findByText("Q1. What does the man want?");
+    expect(screen.getByTestId("listening-player").textContent).toBe("l0001");
+    expect(screen.queryByText("Booking a meeting room")).toBeNull();
+    expect(screen.queryByRole("heading")).toBeNull();
+    expect(screen.queryByRole("button", { name: /時間制限モード/ })).toBeNull();
+  });
+
+  it("TOEIC Part 1 は写真と音声プレーヤーを出す", async () => {
+    firstSet(
+      listeningSet({
+        type: "toeic-part1",
+        image: { src: "listening/part1/l0001.jpg", credit: "Photo by X. CC0." },
+      }),
+    );
+    renderAt("/listening?type=toeic-part1");
+    const img = await screen.findByRole("img", { name: "問題の写真" });
+    expect(img.getAttribute("src")).toContain("listening/part1/l0001.jpg");
+    expect(screen.getByTestId("listening-player")).toBeTruthy();
+  });
+});
+
+describe("リスニング: 解答後の台本・和訳", () => {
+  it("TOEIC Part 3 などは、解答後に台本と和訳を設問の後ろに出す", async () => {
+    firstSet(listeningSet());
+    vi.mocked(submitPracticeAnswers).mockResolvedValue(
+      graded({ script: "Man: I'd like to book a room.", translation: "男性: 部屋を予約したいです。" }),
+    );
+    renderAt("/listening?type=toeic-part3");
+    await screen.findByText("Q1. What does the man want?");
+    expect(screen.queryByText("スクリプト")).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    expect(await screen.findByText("Man: I'd like to book a room.")).toBeTruthy();
+    expect(screen.getByText("スクリプト")).toBeTruthy();
+    expect(screen.getByText("男性: 部屋を予約したいです。")).toBeTruthy();
+  });
+
+  it("TOEIC Part 2 は、台本を問題ごとに分けてそれぞれの解答の下に出し、まとめた台本・和訳は出さない", async () => {
+    firstSet(
+      listeningSet({
+        type: "toeic-part2",
+        questions: [
+          { question: "", choices: ["", "", ""] },
+          { question: "", choices: ["", "", ""] },
+        ],
+      }),
+    );
+    vi.mocked(submitPracticeAnswers).mockResolvedValue(
+      graded({
+        score: 2,
+        total: 2,
+        results: [
+          { correct: true, selected: "A", answer: "A", explanation: "" },
+          { correct: true, selected: "A", answer: "A", explanation: "" },
+        ],
+        script: [
+          "Narrator: Number 1.",
+          "Woman: Where is the station?",
+          "Narrator: Number 2.",
+          "Man: When does it start?",
+        ].join("\n"),
+        translation: "和訳の全文",
+      }),
+    );
+    renderAt("/listening?type=toeic-part2");
+    await screen.findByText("No. 1");
+
+    for (const group of screen.getAllByRole("group")) {
+      await userEvent.click(within(group).getByRole("button", { name: "(A)" }));
+    }
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    expect(await screen.findByText("Woman: Where is the station?")).toBeTruthy();
+    expect(screen.getByText("Man: When does it start?")).toBeTruthy();
+    expect(screen.getAllByText("スクリプト")).toHaveLength(2);
+    expect(screen.queryByText(/Narrator: Number/)).toBeNull();
+    expect(screen.queryByText("和訳の全文")).toBeNull();
+  });
+});
+
+describe("リスニング: 次のセットの音声の準備", () => {
+  it("解答した時点で、先に選んだ次のセットの音声の準備を始める", async () => {
+    vi.mocked(fetchPracticeSet)
+      .mockResolvedValueOnce(listeningSet())
+      .mockResolvedValueOnce(listeningSet({ id: "l0002" }))
+      .mockReturnValue(new Promise(() => {}));
+    renderAt("/listening?type=toeic-part3");
+    await screen.findByText("Q1. What does the man want?");
+    expect(warmUpListeningAudio).not.toHaveBeenCalled();
+
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    await waitFor(() => expect(warmUpListeningAudio).toHaveBeenCalledWith("l0002"));
+  });
+});

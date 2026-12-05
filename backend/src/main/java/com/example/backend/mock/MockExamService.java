@@ -46,8 +46,8 @@ import java.util.concurrent.ThreadLocalRandom;
 
 /**
  * TOEIC L&R の模試。本番と同じ区切り・制限時間で通して解き、採点して推定点を出す。
- * 出題の区切りは次の通り(Part 1 は画像が無いので省く):
- * リスニング 45 分(Part 2・3・4 の計94問)、リーディング 75 分(Part 5・6・7 の計100問)。
+ * 出題の区切りは次の通り:
+ * リスニング 45 分(Part 1・2・3・4 の計100問)、リーディング 75 分(Part 5・6・7 の計100問)。
  * 解答は区切りごとに送られ、採点・記録・学習ログはここで行う。
  *
  * 英検準1級の一次試験の模試もここで組む(exam = eiken)。筆記 90 分(語彙 18問・長文の語句空所補充 6問・
@@ -82,7 +82,7 @@ public class MockExamService {
   }
 
   static final List<Part> LISTENING_PARTS = List.of(
-      new Part("toeic-part2", 25), new Part("toeic-part3", 39), new Part("toeic-part4", 30));
+      new Part("toeic-part1", 6), new Part("toeic-part2", 25), new Part("toeic-part3", 39), new Part("toeic-part4", 30));
   static final List<Part> READING_PARTS = List.of(new Part("toeic-part6", 16), new Part("toeic-part7", 54));
   static final List<Part> EIKEN_READING_PARTS = List.of(new Part("eiken-cloze", 6), new Part("eiken-long", 7));
   static final List<Part> EIKEN_LISTENING_PARTS = List.of(
@@ -397,13 +397,13 @@ public class MockExamService {
         .toList();
     boolean listening = "listening".equals(feature);
     return new Item(feature, set.id(), set.type(), listening ? null : set.title(),
-        listening ? null : set.passage(), set.situation(), set.graphic(), questions);
+        listening ? null : set.passage(), set.situation(), set.graphic(), set.image(), questions);
   }
 
   /** 英検の大問1(語彙)。Part 5 と同じ、1問ずつの4択 */
   private static Item vocabItem(ChoiceQuestion q) {
     List<String> texts = q.choices().stream().map(GrammarChoice::text).toList();
-    return new Item(VOCAB, q.id(), VOCAB, null, q.sentence(), null, null, List.of(new Question("", texts)));
+    return new Item(VOCAB, q.id(), VOCAB, null, q.sentence(), null, null, null, List.of(new Question("", texts)));
   }
 
   /**
@@ -413,12 +413,12 @@ public class MockExamService {
   private static Item writingItem(WritingPrompt p) {
     String situation = p.isSummary() ? p.instruction()
         : p.instruction() + "\nPOINTS: " + String.join(", ", p.points() == null ? List.of() : p.points());
-    return new Item("writing", p.id(), "eiken-" + p.type(), p.topic(), p.passage(), situation, null,
+    return new Item("writing", p.id(), "eiken-" + p.type(), p.topic(), p.passage(), situation, null, null,
         List.of(new Question("", List.of())));
   }
 
   private static Item grammarItem(ChoiceQuestion q) {
     List<String> texts = q.choices().stream().map(GrammarChoice::text).toList();
-    return new Item("grammar", q.id(), PART5, null, q.sentence(), null, null, List.of(new Question("", texts)));
+    return new Item("grammar", q.id(), PART5, null, q.sentence(), null, null, null, List.of(new Question("", texts)));
   }
 }

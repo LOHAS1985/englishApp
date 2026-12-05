@@ -44,15 +44,28 @@ class MockExamGenerationTests {
   }
 
   @Test
-  void listeningHasPart2To4WithTheRightQuestionCounts() {
+  void listeningHasPart1To4WithTheRightQuestionCounts() {
     List<Item> listening = generated().sections().get(0).items();
-    assertThat(questionsIn(listening)).isEqualTo(94);
+    assertThat(questionsIn(listening)).isEqualTo(100);
+    assertThat(listening.stream().filter(i -> i.type().equals("toeic-part1")).mapToInt(i -> i.questions().size()).sum())
+        .isEqualTo(6);
     assertThat(listening.stream().filter(i -> i.type().equals("toeic-part2")).mapToInt(i -> i.questions().size()).sum())
         .isEqualTo(25);
     assertThat(listening.stream().filter(i -> i.type().equals("toeic-part3")).mapToInt(i -> i.questions().size()).sum())
         .isEqualTo(39);
     assertThat(listening.stream().filter(i -> i.type().equals("toeic-part4")).mapToInt(i -> i.questions().size()).sum())
         .isEqualTo(30);
+  }
+
+  @Test
+  void part1ComesFirstWithItsPhotoAndNoChoiceText() {
+    List<Item> listening = generated().sections().get(0).items();
+    List<Item> part1 = listening.stream().filter(i -> i.type().equals("toeic-part1")).toList();
+    assertThat(listening.subList(0, part1.size())).isEqualTo(part1);
+    assertThat(part1).allSatisfy(i -> {
+      assertThat(i.image()).isNotNull();
+      assertThat(i.questions()).allSatisfy(q -> assertThat(q.choices()).allMatch(String::isEmpty));
+    });
   }
 
   @Test

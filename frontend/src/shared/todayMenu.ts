@@ -42,6 +42,7 @@ interface TaskDef {
 
 /** 課題の一覧。1セットを解く時間の見積もりから、1課題が5〜10分前後になる量にしてある。amount の問数は、形式ごとに決まっている1セットの設問数から数える */
 const CATALOG: TaskDef[] = [
+  { skill: "listening", type: "toeic-part1", label: "TOEIC Part 1 写真描写", amount: "6セット(6問)", minutes: 5, path: "/listening?type=toeic-part1" },
   { skill: "listening", type: "toeic-part2", label: "TOEIC Part 2 応答問題", amount: "4セット(20問)", minutes: 8, path: "/listening?type=toeic-part2" },
   { skill: "listening", type: "toeic-part3", label: "TOEIC Part 3 会話問題", amount: "3セット(9問)", minutes: 8, path: "/listening?type=toeic-part3" },
   { skill: "listening", type: "toeic-part4", label: "TOEIC Part 4 説明文問題", amount: "3セット(9問)", minutes: 8, path: "/listening?type=toeic-part4" },
@@ -56,6 +57,10 @@ const CATALOG: TaskDef[] = [
   { skill: "writing", type: "eiken-summary", label: "英検 要約(60〜70語)", amount: "1題", minutes: 10, path: "/writing?type=summary" },
   { skill: "writing", type: "eiken-opinion", label: "英検 意見論述(120〜150語)", amount: "1題", minutes: 15, path: "/writing?type=opinion" },
   { skill: "speaking", type: "eiken-interview", label: "英検 面接練習", amount: "1セット", minutes: 8, path: "/speaking" },
+  // 語彙の枠の単語帳(WORDBOOK_TASKS)とは別に、語彙が不足・弱いときに順位で入る試験形式の語彙
+  { skill: "vocab", type: "vocab", label: "英検 大問1 語彙", amount: "10問", minutes: 5, path: "/vocab" },
+  { skill: "vocab", type: "idiom-choice", label: "イディオム 4択", amount: "10問", minutes: 4, path: "/idioms/choice" },
+  { skill: "vocab", type: "idiom-fill", label: "イディオム 穴埋め", amount: "8問", minutes: 5, path: "/idioms/fill" },
 ];
 
 /**
@@ -305,9 +310,9 @@ function buildPlan(summary: StatsSummary, seed: number, excluded: Skill[]): Menu
     }
   }
 
+  // 語彙も順位に入れる(単語帳は入れ済みなので、語彙が不足・弱い日だけ英検の語彙・イディオムが加わる)
   const ranked = scoreSkills(summary)
-    // 語彙の枠は単語帳で入れ済み
-    .filter((s) => !excluded.includes(s.skill) && s.skill !== "vocab")
+    .filter((s) => !excluded.includes(s.skill))
     .sort((a, b) => b.score - a.score);
 
   // 合計を 30分を超え上限以内に収める課題を足す。技能の順位・形式の出しやすさの順を優先する(組み合わせは fillToWindow)
