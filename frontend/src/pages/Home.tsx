@@ -6,7 +6,9 @@ import { EXAM_MENUS } from "../shared/exams";
 import { DifficultySelect } from "../shared/components/Difficulty";
 import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
+import { IdiomSummaryLine, WordbookSummaryLine } from "./ColorSummary";
 import ExamCountdown from "./ExamCountdown";
+import { examSummary } from "../shared/questionCounts";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
 import WeeklyStatsSection from "./WeeklyStatsSection";
@@ -63,11 +65,14 @@ function ActionCard({
   label,
   icon,
   path,
+  summary,
   actions,
 }: {
   label: string;
   icon: string;
   path: string;
+  /** 題名の下に出す要約(問題数・色ごとの個数) */
+  summary?: ReactNode;
   actions: CardAction[];
 }) {
   const navigate = useNavigate();
@@ -84,6 +89,7 @@ function ActionCard({
             {icon}
           </span>
         </span>
+        {summary}
       </button>
       <div className="mt-2 flex flex-wrap gap-1.5">
         {actions.map((a) => (
@@ -136,10 +142,11 @@ export default function Home() {
                 <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
                   <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
                   <ExamCountdown exam={m.exam} />
+                  <span className="mt-0.5 block text-xs text-slate-700">{examSummary(m.exam)}</span>
                 </button>
               ))}
-              <ActionCard label="単語帳" icon="📚" path="/wordbook" actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" icon="💬" path="/idioms" actions={IDIOM_ACTIONS} />
+              <ActionCard label="単語帳" icon="📚" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" icon="💬" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
               <LinkCard label="文法の教科書" icon="📖" onClick={() => navigate("/grammar-book")} />
               <LinkCard label="物語" icon="📕" onClick={() => navigate("/stories")} />
               <LinkCard label="間違えた問題" icon="📝" onClick={() => navigate("/mistakes")} />

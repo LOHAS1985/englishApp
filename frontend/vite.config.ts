@@ -1,5 +1,5 @@
 import { execSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
@@ -37,6 +37,31 @@ function readBackendCommit(): string {
 /** 版の番号(1.2.0 など)。正は package.json の version。変えるときの決まりは CLAUDE.md「バージョン番号」 */
 const version = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf-8")).version as string;
 
+/**
+ * 同梱の問題集(src/generated)の問題数。ホームのカードの要約に使う(shared/questionCounts.ts)。
+ * 文法・語彙・イディオムは件数、読解・リスニングは形式ごとの設問の数。ホームで問題集を読み込まずに済むよう、ビルドの時点で数えて埋め込む
+ */
+function readQuestionCounts() {
+  const dir = new URL("./src/generated/", import.meta.url);
+  const read = (path: string) => JSON.parse(readFileSync(new URL(path, dir), "utf-8")) as unknown[];
+  const byType = (feature: "listening" | "reading") =>
+    Object.fromEntries(
+      readdirSync(new URL(`questions/${feature}/`, dir))
+        .filter((f) => f.endsWith(".json"))
+        .map((f) => [
+          f.replace(/\.json$/, ""),
+          (read(`questions/${feature}/${f}`) as { questions: unknown[] }[]).reduce((n, set) => n + set.questions.length, 0),
+        ]),
+    );
+  return {
+    grammar: read("questions/grammar.json").length,
+    vocab: read("questions/vocab.json").length,
+    idioms: read("idioms.json").length,
+    listening: byType("listening"),
+    reading: byType("reading"),
+  };
+}
+
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: "/englishApp/",
@@ -45,6 +70,7 @@ export default defineConfig({
     __APP_COMMIT__: JSON.stringify(build.commit),
     __APP_BACKEND_COMMIT__: JSON.stringify(readBackendCommit()),
     __APP_COMMIT_DATE__: JSON.stringify(build.date),
+    __QUESTION_COUNTS__: JSON.stringify(readQuestionCounts()),
   },
   build: {
     // 同梱の問題集(src/generated/questions/*.json)は機能ごとの別チャンクで、開いた機能の分だけ読み込む。
