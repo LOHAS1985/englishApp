@@ -8,6 +8,9 @@ export interface QuestionCounts {
   /** 形式(type)ごとの設問の数 */
   listening: Record<string, number>;
   reading: Record<string, number>;
+  /** 形式(type)ごとのセットの数。1つの本文・音声に複数の設問が付くまとまり */
+  listeningSets: Record<string, number>;
+  readingSets: Record<string, number>;
 }
 
 declare const __QUESTION_COUNTS__: QuestionCounts;
@@ -40,37 +43,44 @@ export function examSummary(exam: Exam, counts: QuestionCounts = QUESTION_COUNTS
 
 export interface PartCount {
   label: string;
+  /** 設問(解答する1問ずつ)の数 */
   count: number;
+  /** セットの数。文法・語彙は1問が1つの単位でセットが無いので null */
+  sets: number | null;
 }
 
-/** 試験ごとの、リスニングとリーディングのパート別の問題数(画面の順) */
+/** 試験ごとの、リスニングとリーディングのパート別の問題数・セット数(画面の順) */
 export function examBreakdown(exam: Exam, counts: QuestionCounts = QUESTION_COUNTS) {
-  const l = counts.listening;
-  const r = counts.reading;
+  const listen = (label: string, type: string): PartCount => ({
+    label,
+    count: counts.listening[type] ?? 0,
+    sets: counts.listeningSets[type] ?? 0,
+  });
+  const read = (label: string, type: string): PartCount => ({
+    label,
+    count: counts.reading[type] ?? 0,
+    sets: counts.readingSets[type] ?? 0,
+  });
   return exam === "toeic"
     ? {
         listening: [
-          { label: "Part 1 写真描写", count: l["toeic-part1"] ?? 0 },
-          { label: "Part 2 応答", count: l["toeic-part2"] ?? 0 },
-          { label: "Part 3 会話", count: l["toeic-part3"] ?? 0 },
-          { label: "Part 4 説明文", count: l["toeic-part4"] ?? 0 },
+          listen("Part 1 写真描写", "toeic-part1"),
+          listen("Part 2 応答", "toeic-part2"),
+          listen("Part 3 会話", "toeic-part3"),
+          listen("Part 4 説明文", "toeic-part4"),
         ],
         reading: [
-          { label: "Part 5 短文穴埋め", count: counts.grammar },
-          { label: "Part 6 長文穴埋め", count: r["toeic-part6"] ?? 0 },
-          { label: "Part 7 読解", count: r["toeic-part7"] ?? 0 },
+          { label: "Part 5 短文穴埋め", count: counts.grammar, sets: null },
+          read("Part 6 長文穴埋め", "toeic-part6"),
+          read("Part 7 読解", "toeic-part7"),
         ],
       }
     : {
-        listening: [
-          { label: "Part 1 会話", count: l["eiken-part1"] ?? 0 },
-          { label: "Part 2 説明文", count: l["eiken-part2"] ?? 0 },
-          { label: "Part 3 Real-Life", count: l["eiken-part3"] ?? 0 },
-        ],
+        listening: [listen("Part 1 会話", "eiken-part1"), listen("Part 2 説明文", "eiken-part2"), listen("Part 3 Real-Life", "eiken-part3")],
         reading: [
-          { label: "大問1 語彙", count: counts.vocab },
-          { label: "大問2 空所補充", count: r["eiken-cloze"] ?? 0 },
-          { label: "大問3 内容一致", count: r["eiken-long"] ?? 0 },
+          { label: "大問1 語彙", count: counts.vocab, sets: null },
+          read("大問2 空所補充", "eiken-cloze"),
+          read("大問3 内容一致", "eiken-long"),
         ],
       };
 }

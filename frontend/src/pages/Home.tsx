@@ -141,7 +141,7 @@ export default function Home() {
 
             <HomeGroup
               title="問題数"
-              note={`試験の総問題数 ${totalQuestions().toLocaleString("ja-JP")}問(リスニング・リーディング。ライティング・スピーキングは含まない)。単語帳・イディオムは語数と、色ごとの個数`}
+              note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問`}
             >
               {EXAM_MENUS.map((m) => (
                 <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />

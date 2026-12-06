@@ -7,6 +7,8 @@ const counts: QuestionCounts = {
   idioms: 200,
   listening: { "toeic-part1": 50, "toeic-part2": 130, "eiken-part1": 170 },
   reading: { "toeic-part6": 400, "toeic-part7": 300, "eiken-cloze": 60 },
+  listeningSets: { "toeic-part1": 50, "toeic-part2": 26, "eiken-part1": 170 },
+  readingSets: { "toeic-part6": 100, "toeic-part7": 80, "eiken-cloze": 20 },
 };
 
 describe("試験ごとの問題数", () => {
@@ -42,5 +44,22 @@ describe("パート別の問題数", () => {
 
   it("総問題数は2つの試験の合計", () => {
     expect(totalQuestions(counts)).toBe(180 + 1700 + 170 + 1560);
+  });
+});
+
+describe("パート別のセット数", () => {
+  it("読解・リスニングはセット数を持ち、文法・語彙はセットが無い(null)", () => {
+    const toeic = examBreakdown("toeic", counts);
+    expect(toeic.listening[1]).toEqual({ label: "Part 2 応答", count: 130, sets: 26 });
+    expect(toeic.reading[0]).toEqual({ label: "Part 5 短文穴埋め", count: 1000, sets: null });
+    expect(toeic.reading[2].sets).toBe(80);
+    expect(examBreakdown("eiken", counts).reading[0].sets).toBeNull();
+  });
+
+  it("1セットに複数の設問が付く形式は、問題数がセット数より多い", () => {
+    for (const exam of ["toeic", "eiken"] as const) {
+      const b = examBreakdown(exam);
+      for (const p of [...b.listening, ...b.reading]) if (p.sets !== null) expect(p.count).toBeGreaterThanOrEqual(p.sets);
+    }
   });
 });

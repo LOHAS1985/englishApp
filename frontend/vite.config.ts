@@ -44,21 +44,26 @@ const version = JSON.parse(readFileSync(new URL("./package.json", import.meta.ur
 function readQuestionCounts() {
   const dir = new URL("./src/generated/", import.meta.url);
   const read = (path: string) => JSON.parse(readFileSync(new URL(path, dir), "utf-8")) as unknown[];
-  const byType = (feature: "listening" | "reading") =>
+  // 形式ごとに、設問の数(questions)かセットの数(sets)を数える
+  const byType = (feature: "listening" | "reading", what: "questions" | "sets") =>
     Object.fromEntries(
       readdirSync(new URL(`questions/${feature}/`, dir))
         .filter((f) => f.endsWith(".json"))
         .map((f) => [
           f.replace(/\.json$/, ""),
-          (read(`questions/${feature}/${f}`) as { questions: unknown[] }[]).reduce((n, set) => n + set.questions.length, 0),
+          what === "sets"
+            ? read(`questions/${feature}/${f}`).length
+            : (read(`questions/${feature}/${f}`) as { questions: unknown[] }[]).reduce((n, set) => n + set.questions.length, 0),
         ]),
     );
   return {
     grammar: read("questions/grammar.json").length,
     vocab: read("questions/vocab.json").length,
     idioms: read("idioms.json").length,
-    listening: byType("listening"),
-    reading: byType("reading"),
+    listening: byType("listening", "questions"),
+    reading: byType("reading", "questions"),
+    listeningSets: byType("listening", "sets"),
+    readingSets: byType("reading", "sets"),
   };
 }
 
