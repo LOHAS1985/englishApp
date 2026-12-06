@@ -37,18 +37,32 @@ class QuestionExportTests {
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
   private static final Path OUT = Path.of("..", "frontend", "src", "generated", "questions");
 
-  /** 4択短文問題(文法・語彙)。正解・解説も含む(利用者は本人だけなので、画面から見えてもよい)。point は文法の教科書へのリンク(解答後)に使う */
-  record ChoiceExport(String id, String point, String sentence, List<GrammarChoice> choices, String answer,
-      String explanation, String translation, int difficulty) {
+  // 問題集は「出題に必要な分」と「答え・解説・和訳」を別のファイルに書き出す。答え側は全体の約半分を占めるので、
+  // 画面は出題に必要な分だけを先に読み込み、答え側は最初の問題を読んでいる間に裏で読み込む(answers/ 以下)。
+  // 利用者は本人だけなので、答えが配信ファイルに入っていてもよい。
+
+  /** 4択短文問題(文法・語彙)の出題分。point は文法の教科書へのリンク(解答後)に使う */
+  record ChoiceExport(String id, String point, String sentence, List<GrammarChoice> choices, int difficulty) {
   }
 
-  record SetQuestionExport(String question, List<String> choices, String answer, String explanation) {
+  /** 4択短文問題の答え側 */
+  record ChoiceAnswerExport(String id, String answer, String explanation, String translation) {
   }
 
-  /** セット問題(読解・リスニング)。script は Part 2 も組み立て済みのもの */
+  record SetQuestionExport(String question, List<String> choices) {
+  }
+
+  /** セット問題(読解・リスニング)の出題分。script は Part 2 も組み立て済みのもの */
   record SetExport(String id, String type, String title, String passage, String situation, String graphic,
-      String script, String translation, List<SetQuestionExport> questions, int difficulty, String theme,
+      String script, List<SetQuestionExport> questions, int difficulty, String theme,
       QuestionSetBank.SetImage image) {
+  }
+
+  record SetAnswerExport(String answer, String explanation) {
+  }
+
+  /** セット問題の答え側。translation は、同梱する形式(読解)だけ入る */
+  record SetAnswersExport(String id, String translation, List<SetAnswerExport> questions) {
   }
 
   @Test
@@ -61,17 +75,25 @@ class QuestionExportTests {
     // 書き出すファイル(OUT からの相対パス → 内容)。読解・リスニングは形式(type)ごとに別ファイルにして、
     // 画面が開いた形式の分だけ読み込めるようにする
     Map<String, String> files = new TreeMap<>();
-    files.put("grammar.json", render(grammar.all().stream().map(q -> choice(grammar, q)).toList()));
+    putChoice(files, "grammar", grammar, grammar.all());
     // 語彙の4択は、通常の語彙(vocab.json)とイディオム(vocab-idiom.json。point が「イディオム(…)」)に分ける。
     // 語彙の練習を開くたびに、イディオムの分まで読み込まないため
-    files.put("vocab.json", render(vocab.all().stream().filter(q -> !isIdiom(q)).map(q -> choice(vocab, q)).toList()));
-    files.put("vocab-idiom.json", render(vocab.all().stream().filter(QuestionExportTests::isIdiom).map(q -> choice(vocab, q)).toList()));
+    putChoice(files, "vocab", vocab, vocab.all().stream().filter(q -> !isIdiom(q)).toList());
+    putChoice(files, "vocab-idiom", vocab, vocab.all().stream().filter(QuestionExportTests::isIdiom).toList());
     Map<String, Map<String, String>> index = new LinkedHashMap<>();
     index.put("reading", splitByType("reading", reading, reading.all(), true, files));
     index.put("listening", splitByType("listening", listening, listening.all(), false, files));
     files.put("index.json", MAPPER.writeValueAsString(index) + "\n");
 
     check(files);
+  }
+
+  /** 出題分(name.json)と答え側(answers/name.json)を files に足す */
+  private static void putChoice(Map<String, String> files, String name, ChoiceQuestionBank bank,
+      List<ChoiceQuestion> questions) {
+    files.put(name + ".json", render(questions.stream().map(q -> choice(bank, q)).toList()));
+    files.put("answers/" + name + ".json", render(questions.stream()
+        .map(q -> new ChoiceAnswerExport(q.id(), q.answer(), q.explanation(), q.translation())).toList()));
   }
 
   private static boolean isIdiom(ChoiceQuestion q) {
@@ -82,18 +104,20 @@ class QuestionExportTests {
   private static Map<String, String> splitByType(String feature, QuestionSetBank bank, List<QuestionSet> sets,
       boolean bundleTranscript, Map<String, String> files) {
     Map<String, List<SetExport>> byType = new TreeMap<>();
+    Map<String, List<SetAnswersExport>> answersByType = new TreeMap<>();
     Map<String, String> typeOf = new TreeMap<>();
     for (QuestionSet s : sets) {
       byType.computeIfAbsent(s.type(), t -> new java.util.ArrayList<>()).add(set(bank, s, bundleTranscript));
+      answersByType.computeIfAbsent(s.type(), t -> new java.util.ArrayList<>()).add(setAnswers(s, bundleTranscript));
       typeOf.put(s.id(), s.type());
     }
     byType.forEach((type, items) -> files.put(feature + "/" + type + ".json", render(items)));
+    answersByType.forEach((type, items) -> files.put("answers/" + feature + "/" + type + ".json", render(items)));
     return typeOf;
   }
 
   private static ChoiceExport choice(ChoiceQuestionBank bank, ChoiceQuestion q) {
-    return new ChoiceExport(q.id(), q.point(), q.sentence(), q.choices(), q.answer(), q.explanation(),
-        q.translation(), bank.difficulty(q.id()));
+    return new ChoiceExport(q.id(), q.point(), q.sentence(), q.choices(), bank.difficulty(q.id()));
   }
 
   /**
@@ -102,11 +126,15 @@ class QuestionExportTests {
    */
   private static SetExport set(QuestionSetBank bank, QuestionSet s, boolean bundleTranscript) {
     List<SetQuestionExport> questions = s.questions().stream()
-        .map((SetQuestion q) -> new SetQuestionExport(q.question(), q.choices(), q.answer(), q.explanation()))
+        .map((SetQuestion q) -> new SetQuestionExport(q.question(), q.choices()))
         .toList();
     return new SetExport(s.id(), s.type(), s.title(), s.passage(), s.situation(), s.graphic(),
-        bundleTranscript ? s.script() : null, bundleTranscript ? s.translation() : null, questions,
-        bank.difficulty(s.id()), s.theme(), s.image());
+        bundleTranscript ? s.script() : null, questions, bank.difficulty(s.id()), s.theme(), s.image());
+  }
+
+  private static SetAnswersExport setAnswers(QuestionSet s, boolean bundleTranscript) {
+    return new SetAnswersExport(s.id(), bundleTranscript ? s.translation() : null, s.questions().stream()
+        .map((SetQuestion q) -> new SetAnswerExport(q.answer(), q.explanation())).toList());
   }
 
   /** 1問1行・ID 順にして、問題を足したときの差分を読みやすくする */

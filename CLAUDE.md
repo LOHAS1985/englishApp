@@ -218,4 +218,3 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 
 ### 未対応(コード修正が必要)
 - [ ] Speaking の発音・抑揚・間・英検の配点の目安が、実際の判定と合うか確かめる
-- [ ] 部品テストが無い主な画面: 模試(`Mock.tsx`。e2e で再開だけ確認)、英検の語彙(`Vocab.tsx`)、イディオムの4択(`IdiomChoice.tsx`)、MyPage の学習時間・スピーキング履歴の欄

@@ -50,10 +50,34 @@ export interface LocalQuestionSet {
   theme: string | null;
 }
 
+/** 4択の出題分(答え・解説・和訳は answers/ の別ファイル) */
+type PublicChoiceQuestion = Omit<LocalChoiceQuestion, "answer" | "explanation" | "translation">;
+
+interface ChoiceAnswer {
+  id: string;
+  answer: string;
+  explanation: string;
+  translation: string;
+}
+
+/** セット問題の出題分。translation と各設問の答え・解説は answers/ の別ファイル */
+type PublicQuestionSet = Omit<LocalQuestionSet, "translation" | "questions"> & {
+  questions: { question: string; choices: string[] }[];
+};
+
+interface SetAnswers {
+  id: string;
+  translation?: string | null;
+  questions: { answer: string; explanation: string }[];
+}
+
 // 文法・語彙は機能ごとに1ファイル、読解・リスニングは形式(type)ごとに1ファイル(別チャンク)にして、
-// 開いた形式の分だけ読み込む(読解の TOEIC Part 7 だけで約 580KB。全形式だと 1.3MB を超える)
+// 開いた形式の分だけ読み込む(読解の TOEIC Part 7 だけで約 580KB。全形式だと 1.3MB を超える)。
+// 答え・解説・和訳は全体の約半分を占めるので、別ファイル(answers/)にして、最初の問題を出した後に裏で読み込む
 const choiceLoaders = import.meta.glob<unknown[]>("../generated/questions/*.json", { import: "default" });
 const setLoaders = import.meta.glob<unknown[]>("../generated/questions/*/*.json", { import: "default" });
+const choiceAnswerLoaders = import.meta.glob<unknown[]>("../generated/questions/answers/*.json", { import: "default" });
+const setAnswerLoaders = import.meta.glob<unknown[]>("../generated/questions/answers/*/*.json", { import: "default" });
 const indexLoader = import.meta.glob<SetIndex>("../generated/questions/index.json", { import: "default" });
 
 /** セット ID → 形式(index.json)。形式を知らずに ID だけで引くとき(採点・台本)に使う */
@@ -91,8 +115,8 @@ type ChoiceBankKey = ChoiceFeature | "vocab-idiom";
 /** 読み込み済みの4択の問題集。ID から問題を引くとき、まだ読み込んでいないファイルを読まずに済ませるために使う */
 const loadedChoiceBanks = new Map<ChoiceBankKey, Bank<{ id: string }>>();
 
-function loadChoiceBank<T extends { id: string }>(key: ChoiceBankKey): Promise<Bank<T>> {
-  const bank = cached<T>(key, () => {
+function loadChoiceBank(key: ChoiceBankKey): Promise<Bank<PublicChoiceQuestion>> {
+  const bank = cached<PublicChoiceQuestion>(key, () => {
     const loader = choiceLoaders[`../generated/questions/${key}.json`];
     if (!loader) throw new Error(`問題集が見つかりません: ${key}`);
     return loader();
@@ -101,24 +125,54 @@ function loadChoiceBank<T extends { id: string }>(key: ChoiceBankKey): Promise<B
   return bank;
 }
 
-/** ID から4択の問題を引く。語彙は、読み込み済みのファイルを先に見て、無ければもう一方を読む */
-async function findInChoiceBanks(feature: ChoiceFeature, id: string): Promise<LocalChoiceQuestion | undefined> {
-  const keys: ChoiceBankKey[] = feature === "vocab" ? ["vocab", "vocab-idiom"] : [feature];
-  for (const key of keys) {
-    const q = loadedChoiceBanks.get(key)?.byId.get(id);
-    if (q) return q as LocalChoiceQuestion;
-  }
-  for (const key of keys) {
-    const q = (await loadChoiceBank<LocalChoiceQuestion>(key)).byId.get(id);
-    if (q) return q;
-  }
-  return undefined;
+function loadChoiceAnswers(key: ChoiceBankKey): Promise<Bank<ChoiceAnswer>> {
+  return cached<ChoiceAnswer>(`answers/${key}`, () => {
+    const loader = choiceAnswerLoaders[`../generated/questions/answers/${key}.json`];
+    if (!loader) throw new Error(`答えの問題集が見つかりません: ${key}`);
+    return loader();
+  });
 }
 
-function loadSetBank(feature: SetFeature, type: string): Promise<Bank<LocalQuestionSet>> {
-  return cached<LocalQuestionSet>(`${feature}/${type}`, () => {
+/** 答え側を裏で読み込んでおく(解答するときに待たせない)。失敗しても出題は続け、解答時にもう一度読む */
+function prefetch(load: () => Promise<unknown>) {
+  void load().catch(() => undefined);
+}
+
+/** ID から4択の問題を引く(答え・解説・和訳を含む)。語彙は、読み込み済みのファイルを先に見て、無ければもう一方を読む */
+async function findInChoiceBanks(feature: ChoiceFeature, id: string): Promise<LocalChoiceQuestion | undefined> {
+  const keys: ChoiceBankKey[] = feature === "vocab" ? ["vocab", "vocab-idiom"] : [feature];
+  let found: { key: ChoiceBankKey; q: PublicChoiceQuestion } | undefined;
+  for (const key of keys) {
+    const q = loadedChoiceBanks.get(key)?.byId.get(id) as PublicChoiceQuestion | undefined;
+    if (q) {
+      found = { key, q };
+      break;
+    }
+  }
+  for (const key of found ? [] : keys) {
+    const q = (await loadChoiceBank(key)).byId.get(id);
+    if (q) {
+      found = { key, q };
+      break;
+    }
+  }
+  if (!found) return undefined;
+  const a = (await loadChoiceAnswers(found.key)).byId.get(id);
+  return a ? { ...found.q, answer: a.answer, explanation: a.explanation, translation: a.translation } : undefined;
+}
+
+function loadSetBank(feature: SetFeature, type: string): Promise<Bank<PublicQuestionSet>> {
+  return cached<PublicQuestionSet>(`${feature}/${type}`, () => {
     const loader = setLoaders[`../generated/questions/${feature}/${type}.json`];
     if (!loader) throw new Error(`この形式の問題はまだ登録されていません: ${type}`);
+    return loader();
+  });
+}
+
+function loadSetAnswers(feature: SetFeature, type: string): Promise<Bank<SetAnswers>> {
+  return cached<SetAnswers>(`answers/${feature}/${type}`, () => {
+    const loader = setAnswerLoaders[`../generated/questions/answers/${feature}/${type}.json`];
+    if (!loader) throw new Error(`この形式の答えが見つかりません: ${type}`);
     return loader();
   });
 }
@@ -143,9 +197,23 @@ async function setTypeOf(feature: SetFeature, setId: string): Promise<string | u
   return typeOfSet.get(setId) ?? (await loadSetIndex())[feature][setId];
 }
 
-async function findSet(feature: SetFeature, setId: string): Promise<LocalQuestionSet | undefined> {
+/** 出題分だけのセット(台本・復習の出題に使う。答えは読み込まない) */
+async function findPublicSet(feature: SetFeature, setId: string): Promise<PublicQuestionSet | undefined> {
   const type = await setTypeOf(feature, setId);
   return type ? (await loadSetBank(feature, type)).byId.get(setId) : undefined;
+}
+
+/** 答え・解説・和訳まで含むセット。答えのファイルが無い・設問の数が合わないときは undefined */
+async function findSet(feature: SetFeature, setId: string): Promise<LocalQuestionSet | undefined> {
+  const set = await findPublicSet(feature, setId);
+  if (!set) return undefined;
+  const answers = (await loadSetAnswers(feature, set.type)).byId.get(setId);
+  if (!answers || answers.questions.length !== set.questions.length) return undefined;
+  return {
+    ...set,
+    translation: answers.translation ?? null,
+    questions: set.questions.map((q, i) => ({ ...q, ...answers.questions[i] })),
+  };
 }
 
 /** 問題集と解答履歴から次の問題を選ぶ。履歴は裏で取り直し、今回は保存済みの履歴で選ぶ(待たない) */
@@ -187,9 +255,11 @@ export async function pickChoiceQuestion(
   level?: number,
   topic?: "idiom",
 ) {
-  const bank = await loadChoiceBank<LocalChoiceQuestion>(feature === "vocab" && topic === "idiom" ? "vocab-idiom" : feature);
+  const key: ChoiceBankKey = feature === "vocab" && topic === "idiom" ? "vocab-idiom" : feature;
+  const bank = await loadChoiceBank(key);
   const q = bank.byId.get(chooseId(feature, bank.all, exclude, level));
   if (!q) throw new Error("問題が見つかりません");
+  prefetch(() => loadChoiceAnswers(key));
   return { id: q.id, sentence: q.sentence, choices: q.choices, difficulty: q.difficulty, point: q.point };
 }
 
@@ -229,13 +299,13 @@ export async function countSetTypes(feature: SetFeature) {
  * 復習のセット(今日復習する設問を含むセット)。どのセットかはサーバーが決め(間違えた設問の復習日で決まる)、
  * 中身は画面に同梱した問題集から出す
  */
-async function pickReviewSet(feature: SetFeature, exclude?: string | null): Promise<LocalQuestionSet> {
+async function pickReviewSet(feature: SetFeature, exclude?: string | null): Promise<PublicQuestionSet> {
   const query = exclude ? `?exclude=${encodeURIComponent(exclude)}` : "";
   const { setId } = await getJson<{ setId: string }>(
     `/api/${feature}/practice/review${query}`,
     "今日の復習の取得に失敗しました",
   );
-  const set = await findSet(feature, setId);
+  const set = await findPublicSet(feature, setId);
   if (!set) throw new Error("問題が見つかりません");
   return set;
 }
@@ -247,7 +317,7 @@ export async function pickQuestionSet(
   level?: number,
   review = false,
 ) {
-  let set: LocalQuestionSet | undefined;
+  let set: PublicQuestionSet | undefined;
   if (review) {
     set = await pickReviewSet(feature, exclude);
   } else {
@@ -256,6 +326,8 @@ export async function pickQuestionSet(
   }
   if (!set) throw new Error("問題が見つかりません");
   typeOfSet.set(set.id, set.type);
+  const answersType = set.type;
+  prefetch(() => loadSetAnswers(feature, answersType));
   const audioOnly = AUDIO_ONLY_TYPES.has(set.type);
   return {
     id: set.id,
@@ -314,5 +386,5 @@ export async function findQuestionSet(feature: SetFeature, setId: string) {
 /** ブラウザの読み上げ機能で再生するための台本 */
 export async function localScript(setId: string) {
   // 台本は同梱していない(null)ことが多い。形式が引けなくても、呼び出し側がサーバーから取るので null を返す
-  return (await findSet("listening", setId).catch(() => undefined))?.script ?? null;
+  return (await findPublicSet("listening", setId).catch(() => undefined))?.script ?? null;
 }

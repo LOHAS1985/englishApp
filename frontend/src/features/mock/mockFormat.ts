@@ -48,3 +48,10 @@ export function formatClock(seconds: number): string {
   const s = seconds % 60;
   return `${m}:${String(s).padStart(2, "0")}`;
 }
+
+const rateOf = (p: { correct: number; total: number }) => (p.total > 0 ? p.correct / p.total : 1);
+
+/** 正答率が低い形式を先頭にする(同じ率なら、問題数が多い形式を先に。弱点から見直せるように) */
+export function byWeakest<T extends { correct: number; total: number }>(parts: T[]): T[] {
+  return [...parts].sort((a, b) => rateOf(a) - rateOf(b) || b.total - a.total);
+}

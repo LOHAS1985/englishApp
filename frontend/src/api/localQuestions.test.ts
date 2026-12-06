@@ -54,6 +54,31 @@ describe("セット問題の形式別の問題集", () => {
   });
 });
 
+describe("出題分と答え側のファイルの分割", () => {
+  it("出題分には答え・解説・和訳を含めず、答え側と ID・設問数がそろっている", async () => {
+    const q = (await import("../generated/questions/grammar.json")).default as { id: string }[];
+    const a = (await import("../generated/questions/answers/grammar.json")).default as { id: string; answer: string }[];
+    expect(Object.keys(q[0]).sort()).toEqual(["choices", "difficulty", "id", "point", "sentence"]);
+    expect(a.map((x) => x.id)).toEqual(q.map((x) => x.id));
+
+    const sets = (await import("../generated/questions/reading/toeic-part6.json")).default as { id: string; questions: object[] }[];
+    const setAnswers = (await import("../generated/questions/answers/reading/toeic-part6.json")).default as {
+      id: string;
+      questions: object[];
+    }[];
+    expect(Object.keys(sets[0].questions[0]).sort()).toEqual(["choices", "question"]);
+    expect(setAnswers.map((x) => [x.id, x.questions.length])).toEqual(sets.map((x) => [x.id, x.questions.length]));
+  });
+
+  it("出題のあと、答え側が読み込まれて採点・解説が返る", async () => {
+    const q = await pickChoiceQuestion("grammar");
+    expect(q).not.toHaveProperty("answer");
+    const graded = await gradeChoiceQuestion("grammar", q.id, "A");
+    expect(graded?.correctChoice).toMatch(/^[A-D]$/);
+    expect(graded?.explanation.length).toBeGreaterThan(0);
+  });
+});
+
 describe("ホームに戻るまで、出した問題を出し直さない", () => {
   beforeEach(() => resetSeen());
 
