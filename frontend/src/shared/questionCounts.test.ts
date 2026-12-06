@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { QUESTION_COUNTS, examQuestionCounts, examSummary, type QuestionCounts } from "./questionCounts";
+import { QUESTION_COUNTS, examBreakdown, examQuestionCounts, examSummary, totalQuestions, type QuestionCounts } from "./questionCounts";
 
 const counts: QuestionCounts = {
   grammar: 1000,
@@ -27,5 +27,20 @@ describe("試験ごとの問題数", () => {
     expect(QUESTION_COUNTS.idioms).toBeGreaterThan(0);
     expect(examQuestionCounts("toeic").listening).toBeGreaterThan(0);
     expect(examQuestionCounts("eiken").reading).toBeGreaterThan(0);
+  });
+});
+
+describe("パート別の問題数", () => {
+  it("リスニング・リーディングのパート別の合計が、試験ごとの問題数と合う", () => {
+    for (const exam of ["toeic", "eiken"] as const) {
+      const b = examBreakdown(exam);
+      const c = examQuestionCounts(exam);
+      expect(b.listening.reduce((n, p) => n + p.count, 0)).toBe(c.listening);
+      expect(b.reading.reduce((n, p) => n + p.count, 0)).toBe(c.reading);
+    }
+  });
+
+  it("総問題数は2つの試験の合計", () => {
+    expect(totalQuestions(counts)).toBe(180 + 1700 + 170 + 1560);
   });
 });

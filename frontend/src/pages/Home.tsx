@@ -8,7 +8,8 @@ import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
 import { IdiomSummaryLine, WordbookSummaryLine } from "./ColorSummary";
 import ExamCountdown from "./ExamCountdown";
-import { examSummary } from "../shared/questionCounts";
+import QuestionCountBlock from "./QuestionCountBlock";
+import { examSummary, totalQuestions } from "../shared/questionCounts";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
 import WeeklyStatsSection from "./WeeklyStatsSection";
@@ -36,15 +37,10 @@ const IDIOM_ACTIONS: CardAction[] = [
 const CARD = "text-left rounded-lg border border-slate-200 bg-white shadow-sm px-4 py-2.5 transition-colors hover:border-slate-400";
 
 /** 題名だけのカード(押すとその機能へ) */
-function LinkCard({ label, icon, onClick }: { label: string; icon: string; onClick: () => void }) {
+function LinkCard({ label, onClick }: { label: string; onClick: () => void }) {
   return (
     <button onClick={onClick} className={CARD}>
-      <span className="flex items-center justify-between gap-2">
-        <span className="text-lg font-bold text-slate-900">{label}</span>
-        <span className="text-lg" aria-hidden>
-          {icon}
-        </span>
-      </span>
+      <span className="text-lg font-bold text-slate-900">{label}</span>
     </button>
   );
 }
@@ -63,13 +59,11 @@ function HomeGroup({ title, note, children }: { title: string; note: string; chi
 /** 題名を押すとその機能のトップへ、下のボタンで練習の種類へ飛べるカード */
 function ActionCard({
   label,
-  icon,
   path,
   summary,
   actions,
 }: {
   label: string;
-  icon: string;
   path: string;
   /** 題名の下に出す要約(問題数・色ごとの個数) */
   summary?: ReactNode;
@@ -83,12 +77,7 @@ function ActionCard({
       role="group"
     >
       <button onClick={() => navigate(path)} className="text-left flex-1">
-        <span className="flex items-center justify-between gap-2">
-          <span className="text-lg font-bold text-slate-900">{label}</span>
-          <span className="text-lg" aria-hidden>
-            {icon}
-          </span>
-        </span>
+        <span className="block text-lg font-bold text-slate-900">{label}</span>
         {summary}
       </button>
       <div className="mt-2 flex flex-wrap gap-1.5">
@@ -145,11 +134,17 @@ export default function Home() {
                   <span className="mt-0.5 block text-xs text-slate-700">{examSummary(m.exam)}</span>
                 </button>
               ))}
-              <ActionCard label="単語帳" icon="📚" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" icon="💬" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
-              <LinkCard label="文法の教科書" icon="📖" onClick={() => navigate("/grammar-book")} />
-              <LinkCard label="物語" icon="📕" onClick={() => navigate("/stories")} />
-              <LinkCard label="間違えた問題" icon="📝" onClick={() => navigate("/mistakes")} />
+              <ActionCard label="単語帳" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
+              <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
+              <LinkCard label="物語" onClick={() => navigate("/stories")} />
+              <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
+            </HomeGroup>
+
+            <HomeGroup title="問題数" note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問(リスニング・リーディング。ライティング・スピーキングは含まない)`}>
+              {EXAM_MENUS.map((m) => (
+                <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
+              ))}
             </HomeGroup>
 
             <WeeklyStatsSection />

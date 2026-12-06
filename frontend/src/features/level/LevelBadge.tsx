@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { fetchLevel, type LevelSummary } from "../../api/client";
+import { levelProgress, levelXp } from "./levelProgress";
 
-/** ヘッダーに出す現在のレベルと、次のレベルまでに必要な経験値(2行。押すとマイページのレベル欄へ) */
+/** ヘッダーに出す現在のレベルと、今のレベルでの経験値(分子/分母)とメータ。押すとマイページのレベル欄へ */
 export default function LevelBadge() {
   const [level, setLevel] = useState<LevelSummary | null>(null);
 
@@ -22,6 +23,7 @@ export default function LevelBadge() {
     );
   }
 
+  const xp = levelXp(level);
   return (
     <Link
       to="/mypage"
@@ -30,7 +32,18 @@ export default function LevelBadge() {
     >
       <span className="font-mono text-sm font-semibold">Lv.{level.level}</span>
       <span className="font-mono text-xs text-white/80 whitespace-nowrap">
-        {level.nextLevelXp === null ? "MAX" : `次まで ${(level.nextLevelXp - level.totalXp).toLocaleString()} XP`}
+        {xp === null ? "MAX" : `${xp.current.toLocaleString()} / ${xp.needed.toLocaleString()} XP`}
+      </span>
+      <span
+        role="progressbar"
+        aria-label="次のレベルまでの経験値"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(levelProgress(level) * 100)}
+        className="mt-0.5 block h-1 w-full overflow-hidden rounded"
+        style={{ backgroundColor: "rgba(255,255,255,0.25)" }}
+      >
+        <span className="block h-1 rounded bg-[#8fae4e]" style={{ width: `${levelProgress(level) * 100}%` }} />
       </span>
     </Link>
   );
