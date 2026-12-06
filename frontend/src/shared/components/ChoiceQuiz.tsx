@@ -14,6 +14,7 @@ import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
+import EndButton from "./EndButton";
 import { useSessionXp } from "../useSessionXp";
 import { messageOf } from "../errorMessage";
 import { clearQuizSnapshot, loadQuizSnapshot, saveQuizSnapshot } from "../quizResume";
@@ -341,14 +342,6 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                 })}
               </div>
 
-              {!result && (
-                <button
-                  onClick={handleEnd}
-                  className="mt-5 text-sm text-slate-500 hover:text-slate-900 underline"
-                >
-                  終了する
-                </button>
-              )}
 
               {result && (
                 <div className="mt-6 border border-slate-200 rounded-md p-5" role="status" aria-live="polite">
@@ -392,7 +385,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                     </div>
                   )}
 
-                  <div className="mt-5 flex gap-3">
+                  <div className="mt-5 flex flex-wrap gap-3">
                     <button
                       ref={nextButtonRef}
                       onClick={loadQuestion}
@@ -401,13 +394,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                     >
                       次の問題
                     </button>
-                    <button
-                      onClick={handleEnd}
-                      className="text-sm font-semibold text-slate-600 bg-white border border-slate-200 rounded px-5 py-3
-                                 hover:border-slate-400 transition-colors"
-                    >
-                      終了する
-                    </button>
+                    <EndButton onClick={handleEnd} />
                   </div>
                 </div>
               )}

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { completeSpeakingSet, fetchSpeakingSet, type SpeakingScoreResult, type SpeakingSet } from "../../api/client";
 import { useNavigate } from "react-router-dom";
 import SessionSummary from "../../shared/components/SessionSummary";
+import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
@@ -135,6 +136,9 @@ export default function Speaking() {
     ? officialTotal(scored.byPart, [1, ...set.questions.map((q) => q.no)])
     : null;
 
+  /** 模範解答を開いたか、AI の採点が出たか(「終了する」は解答が出た後だけ出す) */
+  const answered = Object.keys(shown).length > 0 || (set !== null && scored.setId === set.id);
+
   const toggle = (key: string) => {
     if (set && !loggedRef.current) {
       loggedRef.current = true;
@@ -160,11 +164,6 @@ export default function Speaking() {
             />
           )}
           <div className={session.finished ? "hidden" : undefined}>
-          <div className="mb-4 flex justify-end">
-            <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
-              終了する
-            </button>
-          </div>
           {loading && <p className="text-sm text-slate-400">読み込み中…</p>}
           {!loading && !set && (
             <div>
@@ -281,12 +280,15 @@ export default function Speaking() {
                 </section>
               )}
 
-              <button
-                onClick={load}
-                className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-              >
-                次の問題
-              </button>
+              <div className="flex flex-wrap gap-3">
+                <button
+                  onClick={load}
+                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+                >
+                  次の問題
+                </button>
+                {answered && <EndButton onClick={session.end} />}
+              </div>
             </div>
           )}
           </div>

@@ -90,6 +90,16 @@ describe("ChoiceQuiz のキーボード操作", () => {
 });
 
 describe("ChoiceQuiz の終了時のまとめ", () => {
+  it("終了するは解答する前は出さず、解答した後に「次の問題」の隣に出す", async () => {
+    const { user } = setup(true);
+    await screen.findByText(/She ____ to the office/);
+    expect(screen.queryByRole("button", { name: "終了する" })).toBeNull();
+
+    await user.keyboard("2");
+    const end = await screen.findByRole("button", { name: "終了する" });
+    expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+  });
+
   it("解いた問題があれば、終了するとまとめを出し、続けるで問題に戻る", async () => {
     const { user } = setup(true);
     await screen.findByText(/She ____ to the office/);

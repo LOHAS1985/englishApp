@@ -40,8 +40,20 @@ public class BundledWordBank {
   public record Sense(String pos, String meaningJa) {
   }
 
-  /** answer は例文中の対象語(変化形のことがある)。ja は例文の訳 */
-  public record Example(String en, String answer, String ja) {
+  /**
+   * answer は例文中の対象語(変化形のことがある)。ja は例文の訳。
+   * accept は穴埋めの別解(頭文字・文字数・訳が同じで、どの文にしても区別できない類義語。例: hampered に対する hindered)。
+   * 無ければ空。DB には持たず、解答のときに同梱語から引く
+   */
+  public record Example(String en, String answer, String ja, List<String> accept) {
+
+    public Example(String en, String answer, String ja) {
+      this(en, answer, ja, List.of());
+    }
+
+    public List<String> accept() {
+      return accept == null ? List.of() : accept;
+    }
   }
 
   private final List<BundledWord> all;
@@ -75,6 +87,12 @@ public class BundledWordBank {
       }
     }
     return found == null || found.senses() == null ? List.of() : found.senses();
+  }
+
+  /** 同梱語の穴埋めの別解。同梱語でない語(手動・読解から登録した語)は空 */
+  public List<String> acceptedAnswersOf(String bundledId) {
+    BundledWord found = bundledId == null ? null : byId.get(bundledId);
+    return found == null || found.example() == null ? List.of() : found.example().accept();
   }
 
   public List<BundledWord> all() {

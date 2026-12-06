@@ -15,6 +15,7 @@ import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
 import SessionSummary from "./SessionSummary";
+import EndButton from "./EndButton";
 import { useSessionXp } from "../useSessionXp";
 import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
@@ -402,19 +403,14 @@ export default function PracticeSetPage({
               </div>
 
               {!result && (
-                <div className="mt-6 flex flex-wrap items-center gap-4">
                 <button
                   onClick={handleSubmit}
                   disabled={!allAnswered || submitting}
-                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                  className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
                              hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
                 >
                   {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
                 </button>
-                <button onClick={handleEnd} className="text-sm text-slate-500 hover:text-slate-900 underline">
-                  終了する
-                </button>
-                </div>
               )}
 
               {result && (
@@ -423,7 +419,7 @@ export default function PracticeSetPage({
                     {result.score} / {result.total}
                   </p>
                   {renderAfterAnswer?.(set, result)}
-                  <div className="flex gap-3">
+                  <div className="flex flex-wrap gap-3">
                     <button
                       ref={nextButtonRef}
                       onClick={loadNext}
@@ -431,12 +427,7 @@ export default function PracticeSetPage({
                     >
                       次の問題
                     </button>
-                    <button
-                      onClick={handleEnd}
-                      className="text-sm font-semibold text-slate-600 bg-white border border-slate-200 rounded px-5 py-3 hover:border-slate-400 transition-colors"
-                    >
-                      終了する
-                    </button>
+                    <EndButton onClick={handleEnd} />
                   </div>
                 </div>
               )}

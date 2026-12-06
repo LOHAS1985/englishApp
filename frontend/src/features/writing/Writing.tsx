@@ -11,6 +11,7 @@ import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import SessionSummary from "../../shared/components/SessionSummary";
+import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { AnswerTimer, WRITING_SECONDS_LIMIT } from "../../shared/answerTimer";
@@ -21,6 +22,12 @@ const CRITERIA: { key: keyof Omit<ScoreResult, "total">; label: string }[] = [
   { key: "vocabulary", label: "語彙" },
   { key: "grammar", label: "文法" },
 ];
+
+/** 前回との点の差(+1 / -1 / ±0) */
+function ScoreChange({ diff }: { diff: number }) {
+  const color = diff > 0 ? "text-[#6a8a3e]" : diff < 0 ? "text-[#c0392b]" : "text-slate-400";
+  return <span className={`ml-1.5 font-semibold ${color}`}>({diff > 0 ? `+${diff}` : diff < 0 ? diff : "±0"})</span>;
+}
 
 export default function Writing() {
   // ホームのメニューから ?type=summary などで開かれる
@@ -34,6 +41,13 @@ export default function Writing() {
   const [answer, setAnswer] = useState("");
   const [scoring, setScoring] = useState(false);
   const [result, setResult] = useState<ScoreResult | null>(null);
+  /**
+   * 同じお題の、前の採点結果(古い順)。「書き直して再採点」で今の結果をここへ移し、書き直している間は
+   * 直前のフィードバックを見ながら直せるようにする。再採点したら、直前の点との差を出す
+   */
+  const [attempts, setAttempts] = useState<ScoreResult[]>([]);
+  const previous = attempts.at(-1) ?? null;
+  const answerRef = useRef<HTMLTextAreaElement>(null);
   /** この画面で何問目か(お題を出すたびに増える) */
   const [count, setCount] = useState(0);
   /** お題を表示した時刻(学習時間の記録用) */
@@ -133,6 +147,7 @@ export default function Writing() {
     }
     setLoading(true);
     setResult(null);
+    setAttempts([]);
     try {
       const data = await fetchWritingQuestion(type, question?.id);
       setQuestion(data);
@@ -145,6 +160,16 @@ export default function Writing() {
     } finally {
       setLoading(false);
     }
+  };
+
+  /** 今の結果を「前の採点」にして、同じお題の答案を書き直す(計測もやり直す) */
+  const handleRewrite = () => {
+    if (!result) return;
+    setAttempts((prev) => [...prev, result]);
+    setResult(null);
+    startTimer();
+    // 書き直す答案へすぐ入力できるようにする
+    window.setTimeout(() => answerRef.current?.focus(), 0);
   };
 
   const handleScore = async () => {
@@ -179,11 +204,6 @@ export default function Writing() {
             />
           )}
           <div className={session.finished ? "hidden" : undefined}>
-          <div className="mb-4 flex justify-end">
-              <button onClick={session.end} className="text-sm text-slate-500 hover:text-slate-900 underline">
-                終了する
-              </button>
-          </div>
           {/* 形式(意見論述・要約)はホームで選ぶ。お題は採点に AI を使うサーバーから出す */}
           {!question && restoreFailed && (
             <div className="mb-4 rounded border border-amber-200 bg-amber-50 p-3 text-sm text-slate-700">
@@ -249,6 +269,8 @@ export default function Writing() {
                 </label>
                 <textarea
                   id="answer"
+                  ref={answerRef}
+                  readOnly={result !== null}
                   value={answer}
                   onChange={(e) => setAnswer(e.target.value)}
                   placeholder="ここに解答を入力してください"
@@ -280,15 +302,35 @@ export default function Writing() {
                   />
                 </div>
 
-                <button
-                  onClick={handleScore}
-                  disabled={scoring || wordCount === 0}
-                  className="mt-5 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
-                           hover:bg-[#7a9843] disabled:bg-slate-400 disabled:cursor-default
-                           transition-colors"
-                >
-                  {scoring ? "採点中…" : "採点する"}
-                </button>
+                {!result && previous && (
+                  <details open className="mt-5 rounded-md border border-amber-200 bg-amber-50 p-4">
+                    <summary className="cursor-pointer text-sm font-semibold text-slate-900">
+                      前回の採点({attempts.length}回目): {previous.total} / 16
+                    </summary>
+                    <ul className="mt-3 space-y-2">
+                      {CRITERIA.map(({ key, label }) => (
+                        <li key={key} className="text-sm text-slate-700 leading-relaxed">
+                          <span className="font-semibold text-slate-900">
+                            {label} {previous[key].score} / 4:
+                          </span>{" "}
+                          {previous[key].feedback}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+
+                {!result && (
+                  <button
+                    onClick={handleScore}
+                    disabled={scoring || wordCount === 0}
+                    className="mt-5 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
+                             hover:bg-[#7a9843] disabled:bg-slate-400 disabled:cursor-default
+                             transition-colors"
+                  >
+                    {scoring ? "採点中…" : previous ? "再採点する" : "採点する"}
+                  </button>
+                )}
 
                 {result && (
                   <div className="mt-6 border border-slate-200 rounded-md p-6">
@@ -301,6 +343,12 @@ export default function Writing() {
                         <span className="text-base text-slate-400"> / 16</span>
                       </span>
                     </div>
+                    {previous && (
+                      <p className="-mt-3 mb-5 text-right text-sm text-slate-600">
+                        {attempts.length + 1}回目の採点。前回 {previous.total} → 今回 {result.total}
+                        <ScoreChange diff={result.total - previous.total} />
+                      </p>
+                    )}
 
                     <div className="space-y-4">
                       {CRITERIA.map(({ key, label }) => {
@@ -312,7 +360,9 @@ export default function Writing() {
                                 {label}
                               </span>
                               <span className="font-mono text-sm text-slate-500">
+                                {previous && <>{previous[key].score} → </>}
                                 {criterion.score} / 4
+                                {previous && <ScoreChange diff={criterion.score - previous[key].score} />}
                               </span>
                             </div>
                             <div className="h-1 bg-slate-200 rounded-full overflow-hidden mb-1.5">
@@ -330,14 +380,24 @@ export default function Writing() {
                         );
                       })}
                     </div>
-                    <button
-                      onClick={handleFetch}
-                      disabled={loading}
-                      className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                               hover:bg-[#23365c] disabled:bg-slate-400 transition-colors"
-                    >
-                      {loading ? "出題中…" : "次のお題"}
-                    </button>
+                    <div className="mt-6 flex flex-wrap gap-3">
+                      <button
+                        onClick={handleRewrite}
+                        className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
+                                 hover:bg-[#7a9843] transition-colors"
+                      >
+                        書き直して再採点
+                      </button>
+                      <button
+                        onClick={handleFetch}
+                        disabled={loading}
+                        className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                                 hover:bg-[#23365c] disabled:bg-slate-400 transition-colors"
+                      >
+                        {loading ? "出題中…" : "次のお題"}
+                      </button>
+                      <EndButton onClick={session.end} />
+                    </div>
                   </div>
                 )}
               </div>

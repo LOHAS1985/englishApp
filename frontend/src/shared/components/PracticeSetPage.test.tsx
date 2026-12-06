@@ -232,3 +232,23 @@ describe("セット問題: 時間制限モード", () => {
     expect(screen.queryByRole("timer")).toBeNull();
   });
 });
+
+describe("セット問題: 終了する", () => {
+  it("解答する前は出さず、解答した後に「次の問題」の隣に出す", async () => {
+    vi.mocked(fetchPracticeSet).mockResolvedValueOnce(set("r0001")).mockReturnValue(new Promise(() => {}));
+    render(
+      <MemoryRouter initialEntries={["/reading/practice?type=toeic-part3"]}>
+        <PracticeSetPage feature="reading" types={["toeic-part3"]} showTitle={false} renderMaterial={() => null} />
+      </MemoryRouter>,
+    );
+
+    await screen.findByText("Q1. Question of r0001");
+    expect(screen.queryByRole("button", { name: "終了する" })).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
+
+    const end = await screen.findByRole("button", { name: "終了する" });
+    expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+  });
+});

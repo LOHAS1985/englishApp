@@ -11,7 +11,7 @@ import {
 } from "./todayMenu";
 
 const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "vocab"];
-const LISTENING_TYPES = ["toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
+const LISTENING_TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 
 const totals = (seconds = 0, correct = 0, total = 0, sessions = 0): StudyTotals => ({ sessions, seconds, correct, total });
 
@@ -185,7 +185,7 @@ describe("buildTodayMenu(通常)", () => {
   });
 
   it("この1か月まだ解いていない形式を優先する", () => {
-    // 5つの形式は十分に解いていて、toeic-part4 だけ解いたことがない
+    // ほかの形式は十分に解いていて、toeic-part4 だけ解いたことがない
     const types = LISTENING_TYPES.filter((t) => t !== "toeic-part4").map((type) => ({
       type,
       sessions: 5,
@@ -203,6 +203,28 @@ describe("buildTodayMenu(通常)", () => {
       if (id) ids.add(id);
     }
     expect(ids.size).toBeGreaterThan(1);
+  });
+
+  it("TOEIC Part 1 も日替わりの候補に入る", () => {
+    const ids = new Set<string>();
+    for (let seed = 0; seed < LISTENING_TYPES.length; seed++) {
+      normalMenu({}, seed).tasks.forEach((t) => ids.add(t.id));
+    }
+    expect(ids).toContain("listening:toeic-part1");
+  });
+
+  it("語彙が不足している週は、単語帳に加えて英検の語彙かイディオムが入る", () => {
+    const menu = normalMenu({ week: { ...FULL_WEEK, vocab: 0 } });
+    const extra = menu.tasks.filter((t) => t.skill === "vocab" && !t.id.startsWith("vocab:wordbook"));
+    expect(extra.length).toBeGreaterThanOrEqual(1);
+    for (const t of extra) expect(["vocab:vocab", "vocab:idiom-choice", "vocab:idiom-fill"]).toContain(t.id);
+  });
+
+  it("語彙が目安どおりの週は、語彙は単語帳だけ", () => {
+    const menu = normalMenu({ week: FULL_WEEK });
+    expect(menu.tasks.filter((t) => t.skill === "vocab").map((t) => t.id)).toEqual([
+      expect.stringMatching(/^vocab:wordbook-/),
+    ]);
   });
 
   it("今日すでに十分学習した技能は、順位が下がる", () => {
@@ -295,7 +317,10 @@ describe("buildTodayMenu(スピーキングなし)", () => {
   it("通常のメニューにもある技能は、同じ形式を選ぶ", () => {
     const normal = normalMenu({}, 3).tasks;
     const quiet = quietMenu({}, 3).tasks;
-    const shared = quiet.filter((q) => normal.some((n) => n.skill === q.skill));
+    // スピーキングなしは時間に余裕があり、同じ技能の2つ目が入ることがあるので、技能ごとの最初の課題で比べる
+    const shared = quiet.filter(
+      (q, i) => quiet.findIndex((x) => x.skill === q.skill) === i && normal.some((n) => n.skill === q.skill),
+    );
     expect(shared.length).toBeGreaterThan(0);
     for (const q of shared) {
       expect(normal.find((n) => n.skill === q.skill)?.id).toBe(q.id);

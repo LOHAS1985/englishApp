@@ -1,5 +1,7 @@
 package com.example.backend.mock.dto;
 
+import com.example.backend.common.QuestionSetBank.SetImage;
+
 import java.util.List;
 
 /**
@@ -23,9 +25,10 @@ public record MockExamView(String exam, List<Section> sections) {
    * 音声だけの形式(Part 2)は questions の文字を空で返す。
    * 英検の語彙は feature = vocab(Part 5 と同じ1問ずつの形)、ライティングは feature = writing
    * (題は title、要約の記事は passage、指示文とポイントは situation。questions は選択肢の無い1問で、答えは文章)。
+   * image は TOEIC Part 1 の写真(それ以外は null)。
    */
   public record Item(String feature, String id, String type, String title, String passage, String situation,
-      String graphic, List<Question> questions) {
+      String graphic, SetImage image, List<Question> questions) {
   }
 
   /** 設問文と選択肢(A, B, C... の順)。Part 5 は設問文が空 */

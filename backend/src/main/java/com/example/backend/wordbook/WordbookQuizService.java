@@ -48,14 +48,16 @@ public class WordbookQuizService {
   private final PracticeRecordRepository recordRepository;
   private final StudyLogService studyLogService;
   private final CurrentUserProvider currentUserProvider;
+  private final BundledWordBank bundledWords;
   private final Random random = new Random();
 
   public WordbookQuizService(WordbookService wordService, PracticeRecordRepository recordRepository,
-      StudyLogService studyLogService, CurrentUserProvider currentUserProvider) {
+      StudyLogService studyLogService, CurrentUserProvider currentUserProvider, BundledWordBank bundledWords) {
     this.wordService = wordService;
     this.recordRepository = recordRepository;
     this.studyLogService = studyLogService;
     this.currentUserProvider = currentUserProvider;
+    this.bundledWords = bundledWords;
   }
 
   public ChoiceQuestionView choiceQuestion(Set<Long> exclude) {
@@ -94,9 +96,15 @@ public class WordbookQuizService {
     if (!word.canAskFill()) {
       throw new IllegalArgumentException("この単語は穴埋めの例文がないか、例文の訳がまだ揃っていません");
     }
-    boolean correct = WordForms.matchesAnswer(request.typed(), word.getWord(), word.getExampleAnswer());
+    boolean correct = WordForms.matchesAnswer(request.typed(), word.getWord(), word.getExampleAnswer())
+        || acceptedAnswers(word).stream().anyMatch(a -> WordForms.normalize(a).equals(WordForms.normalize(request.typed())));
     record("wordbook-fill", word, correct, request.durationSeconds());
     return result(word, correct, word.getExampleAnswer());
+  }
+
+  /** 同梱語の例文の別解。利用者が例文を直した語は、同梱の例文と違うので使わない */
+  private List<String> acceptedAnswers(WordbookWord word) {
+    return word.isUserEdited() ? List.of() : bundledWords.acceptedAnswersOf(word.getBundledId());
   }
 
   /** 習熟度の分布・直近7日の正答率・苦手な語(MyPage の単語帳の欄に出す) */

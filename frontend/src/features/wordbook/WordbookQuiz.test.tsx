@@ -414,3 +414,17 @@ describe("単語帳の4択: 選んだ瞬間の正誤", () => {
     await waitFor(() => expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy());
   });
 });
+
+describe("単語帳: 終了する", () => {
+  it("解答する前は出さず、解答した後に「次の問題」の隣に出す", async () => {
+    vi.mocked(fetchWordbookChoice).mockResolvedValueOnce(question(1, "defer")).mockReturnValue(new Promise(() => {}));
+    renderQuiz();
+    await screen.findByText("defer");
+    expect(screen.queryByRole("button", { name: "終了する" })).toBeNull();
+
+    await userEvent.click(screen.getByRole("button", { name: "延期する" }));
+
+    const end = await screen.findByRole("button", { name: "終了する" });
+    expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+  });
+});

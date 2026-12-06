@@ -1,6 +1,7 @@
 import type { Ref } from "react";
 import type { WordbookAnswerResult, WordbookColor } from "../../api/client";
 import ColorButtons from "./ColorButtons";
+import EndButton from "../../shared/components/EndButton";
 import PronounceButton from "./PronounceButton";
 import SenseList from "./SenseList";
 
@@ -13,6 +14,8 @@ interface Props {
   color: WordbookColor;
   onColorChange: (color: WordbookColor) => void;
   onNext: () => void;
+  /** 「終了する」(解答後だけ出す) */
+  onEnd: () => void;
   /** 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)ため */
   nextButtonRef: Ref<HTMLButtonElement>;
 }
@@ -21,7 +24,7 @@ interface Props {
 const CORRECT_MARK = "rounded border border-[#6a8a3e] bg-[#f1f7e8] px-2 font-semibold text-slate-900";
 
 /** 単語帳の解答後の表示。単語の領域に正誤と正解を出し、例文・色・次の問題を続ける */
-export default function AnswerResultPanel({ result, kind, revealed, color, onColorChange, onNext, nextButtonRef }: Props) {
+export default function AnswerResultPanel({ result, kind, revealed, color, onColorChange, onNext, onEnd, nextButtonRef }: Props) {
   return (
     <div className="mt-6 space-y-3 text-sm leading-relaxed">
       {/* 単語: 正誤、語・訳(正解を強調)、品詞ごとの意味 */}
@@ -69,13 +72,16 @@ export default function AnswerResultPanel({ result, kind, revealed, color, onCol
         <ColorButtons value={color} onChange={onColorChange} />
       </section>
 
-      <button
-        ref={nextButtonRef}
-        onClick={onNext}
-        className="w-full text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
-      >
-        次の問題
-      </button>
+      <div className="flex flex-wrap gap-3">
+        <button
+          ref={nextButtonRef}
+          onClick={onNext}
+          className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
+        >
+          次の問題
+        </button>
+        <EndButton onClick={onEnd} />
+      </div>
     </div>
   );
 }

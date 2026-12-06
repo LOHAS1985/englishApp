@@ -21,6 +21,8 @@ export interface MockItem {
   passage: string | null;
   situation: string | null;
   graphic: string | null;
+  /** TOEIC Part 1 の写真(それ以外は null。古いサーバーの応答には無い) */
+  image?: { src: string; credit: string } | null;
   questions: MockQuestion[];
 }
 

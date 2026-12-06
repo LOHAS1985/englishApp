@@ -342,6 +342,13 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
             {PART_TITLES[item.type]}
           </h2>
         )}
+        {item.image && (
+          <img
+            src={`${import.meta.env.BASE_URL}${item.image.src}`}
+            alt="Part 1 の写真"
+            className="w-full max-w-md mx-auto rounded border border-slate-200 mb-4"
+          />
+        )}
         <ListeningPlayer key={item.id} setId={item.id} allowReplay={false} />
         <div className="space-y-5 mt-6">
           {item.questions.map((q, qi) => (

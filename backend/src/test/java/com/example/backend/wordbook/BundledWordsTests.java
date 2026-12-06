@@ -87,6 +87,20 @@ class BundledWordsTests {
   }
 
   @Test
+  void acceptedAnswersAreOtherWordsWithTheSameHint() {
+    // 別解はヒント(頭文字と文字数)が同じで区別できない類義語に限る。見出し語の変化形は元から正解になるので不要
+    for (BundledWord item : all) {
+      String answer = item.example().answer();
+      for (String alt : item.example().accept()) {
+        assertThat(alt).as(item.id() + " の別解").matches(WORD);
+        assertThat(WordForms.sameWord(item.word(), alt)).as(item.id() + " の別解 " + alt + " は見出し語の変化形").isFalse();
+        assertThat(alt.length()).as(item.id() + " の別解 " + alt + " の文字数").isEqualTo(answer.length());
+        assertThat(alt.charAt(0)).as(item.id() + " の別解 " + alt + " の頭文字").isEqualTo(answer.toLowerCase().charAt(0));
+      }
+    }
+  }
+
+  @Test
   void sentencesAreNotTooShortOrTooLong() {
     for (BundledWord item : all) {
       int words = item.example().en().trim().split("\s+").length;

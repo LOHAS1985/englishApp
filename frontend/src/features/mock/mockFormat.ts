@@ -17,7 +17,7 @@ export const PART_TITLES: Record<string, string> = {
 
 /** 試験ごとの画面の文言(模試の説明・目標) */
 export const MOCK_LABELS = {
-  toeic: { title: "TOEIC 模試", outline: "リスニング 45分・94問 / リーディング 75分・100問" },
+  toeic: { title: "TOEIC 模試", outline: "リスニング 45分・100問 / リーディング 75分・100問" },
   eiken: { title: "英検 模試", outline: "筆記 90分(語彙・長文・ライティング 2題)/ リスニング 30分・29問" },
 } as const;
 

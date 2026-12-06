@@ -133,7 +133,7 @@ function chooseId<T extends { id: string; difficulty: number }>(
   exclude: string | null | undefined,
   level: number | undefined,
 ) {
-  refreshHistory(feature);
+  void refreshHistory(feature);
   const rows = historyRows(feature);
   const pool = level ? candidates.filter((q) => q.difficulty === level) : candidates;
   if (pool.length === 0) throw new Error("この難易度の問題はまだ登録されていません");
@@ -278,6 +278,16 @@ export async function gradeQuestionSet(
     script: set.script,
     translation: set.translation,
   };
+}
+
+/** 間違えた問題の一覧で、ID から問題を引く(答え・解説を含む)。問題集に無ければ undefined */
+export async function findChoiceQuestion(feature: ChoiceFeature, id: string) {
+  return (await loadChoiceBank<LocalChoiceQuestion>(feature)).byId.get(id);
+}
+
+/** 間違えた問題の一覧で、ID からセットを引く(答え・解説を含む)。問題集に無ければ undefined */
+export async function findQuestionSet(feature: SetFeature, setId: string) {
+  return findSet(feature, setId);
 }
 
 /** ブラウザの読み上げ機能で再生するための台本 */
