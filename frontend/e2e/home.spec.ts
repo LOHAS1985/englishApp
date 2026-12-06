@@ -44,6 +44,8 @@ function statsSummary() {
 
 test.describe("ホームの今週の学習", () => {
   test("ホームの下に、技能別・日別・形式別の今週の学習が出る", async ({ page }) => {
+    // 今日のメニューは設定で表示にしたときだけ出る(下で位置を比べる)
+    await page.addInitScript(() => localStorage.setItem("homeSettings", JSON.stringify({ showTodayMenu: true })));
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": {} });
     await page.goto(`${BASE}/`);
 
@@ -61,7 +63,7 @@ test.describe("ホームの今週の学習", () => {
     await section.getByText("形式別の内訳").click();
     await expect(section.getByRole("table").getByText("TOEIC Part 3")).toBeVisible();
 
-    // 「今日のメニュー」より下にある
+    // 「今日のメニュー」より下にある(設定で表示にしたときだけ出る)
     const menu = await page.getByRole("heading", { name: /今日の30分メニュー/ }).boundingBox();
     const week = await section.boundingBox();
     expect(week!.y).toBeGreaterThan(menu!.y);
@@ -94,7 +96,10 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
 
-    await expect(page.getByRole("heading", { name: /今日の30分メニュー/ })).toBeVisible();
+    // 今日のメニューは初期は非表示。試験までの日数だけを1行で出す
+    await expect(page.getByRole("heading", { name: /今日の30分メニュー/ })).toHaveCount(0);
+    await expect(page.getByRole("list", { name: "試験までの日数" })).toContainText("TOEIC");
+    await expect(page.getByRole("list", { name: "試験までの日数" })).toContainText("英検準1級");
     await expect(page.getByText("どの試験の対策をしますか?")).toHaveCount(0);
     await expect(page.getByText("共通", { exact: true })).toHaveCount(0);
     await expect(page.getByRole("button", { name: /^語彙 5問/ })).toHaveCount(0);

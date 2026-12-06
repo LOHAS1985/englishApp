@@ -9,6 +9,7 @@ import SpeakingHistorySection from "./SpeakingHistorySection";
 import WordbookStatsSection from "./WordbookStatsSection";
 import DifficultySection from "./DifficultySection";
 import MockHistorySection from "../features/mock/MockHistorySection";
+import HomeSettingsSection from "./HomeSettingsSection";
 import EikenProgressSection from "./EikenProgressSection";
 
 /** 学習記録のタブ。選んだタブの中身だけを出す(長い一覧を1画面に並べない) */
@@ -91,6 +92,7 @@ export default function MyPage() {
             <>
               <LevelSection />
               <EikenProgressSection />
+              <HomeSettingsSection />
               <StudyStatsSection part="overview" />
             </>
           )}

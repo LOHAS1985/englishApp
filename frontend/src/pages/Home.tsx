@@ -7,6 +7,8 @@ import { DifficultySelect } from "../shared/components/Difficulty";
 import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
 import TodayMenuSection from "./TodayMenuSection";
+import ExamCountdown from "./ExamCountdown";
+import { loadHomeSettings } from "../shared/homeSettings";
 import WeeklyStatsSection from "./WeeklyStatsSection";
 
 interface CardAction {
@@ -100,6 +102,8 @@ export default function Home() {
   };
 
   // 復習は「今日のメニュー」に入るので、ホームには別に出さない
+  const [homeSettings] = useState(loadHomeSettings);
+
   useEffect(() => {
     wakeUpServer();
     // ホームに戻ったら、問題画面で出した問題を忘れる(次に開いたときは、また全部から出す)
@@ -113,7 +117,8 @@ export default function Home() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {!menu ? (
           <>
-            <TodayMenuSection />
+            <ExamCountdown settings={homeSettings} />
+            {homeSettings.showTodayMenu && <TodayMenuSection />}
 
             <HomeGroup title="試験対策" note="TOEIC・英検準1級のパート別の練習と模試">
               {EXAM_MENUS.map((m) => (
