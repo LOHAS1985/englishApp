@@ -96,7 +96,7 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
 
-    // 今日のメニューは初期は非表示。試験までの計画は出る
+    // 今日のメニューは初期は非表示。試験までの日数は出る
     await expect(page.getByRole("heading", { name: /今日の30分メニュー/ })).toHaveCount(0);
     await expect(page.getByText("どの試験の対策をしますか?")).toHaveCount(0);
     await expect(page.getByText("共通", { exact: true })).toHaveCount(0);

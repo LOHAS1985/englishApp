@@ -1,6 +1,6 @@
 /**
  * ホームの表示の設定。端末ごとにブラウザへ保存する(端末が変われば、マイページで設定し直す)。
- * 試験日は「試験までの計画」(shared/examPlan.ts)が持つ。
+ * 試験日は shared/examDates.ts が持つ。
  */
 export interface HomeSettings {
   /** ホームに「今日の30分メニュー」を出すか。既定は出さない */

@@ -6,7 +6,7 @@ import { EXAM_MENUS } from "../shared/exams";
 import { DifficultySelect } from "../shared/components/Difficulty";
 import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
-import ExamPlanSection from "./ExamPlanSection";
+import ExamCountdown from "./ExamCountdown";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
 import WeeklyStatsSection from "./WeeklyStatsSection";
@@ -117,7 +117,7 @@ export default function Home() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {!menu ? (
           <>
-            <ExamPlanSection />
+            <ExamCountdown />
             {homeSettings.showTodayMenu && <TodayMenuSection />}
 
             <HomeGroup title="試験対策" note="TOEIC・英検準1級のパート別の練習と模試">

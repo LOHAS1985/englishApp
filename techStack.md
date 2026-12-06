@@ -26,7 +26,7 @@ english-app/
 
 **主な画面**
 
-- ホーム画面:各機能への遷移メニュー、試験までの計画(`pages/ExamPlanSection.tsx`。純粋関数 `shared/examPlan.ts`。模試の履歴 `GET /api/mock/history` を使う。新しい API は無い)と、今日の30分メニュー(`pages/TodayMenuSection.tsx`。`GET /api/stats/summary` の学習ログから画面側の純粋関数 `shared/todayMenu.ts` が組み立てる。新しい API は無い。スピーキングなしのメニューも同時に出す)
+- ホーム画面:各機能への遷移メニュー、試験までの日数(`pages/ExamCountdown.tsx`)と、今日の30分メニュー(`pages/TodayMenuSection.tsx`。`GET /api/stats/summary` の学習ログから画面側の純粋関数 `shared/todayMenu.ts` が組み立てる。新しい API は無い。スピーキングなしのメニューも同時に出す)
 - ライティング問題画面:出題 → 回答入力(語数カウント付き)→ AI採点(4観点・16点満点)
 - スピーキング問題画面:出題 → 録音(`features/speaking/Recorder.tsx`)と同時に、ブラウザの音声認識(Web Speech API。無料。Chrome / Edge / Safari)で文字起こし → 文字起こしを直して AI 採点(`PartPractice.tsx`。4観点・16点満点)。録音は採点のときだけ 16kHz・モノラルの WAV にして Gemini に送る(発音・抑揚・間の目安を聞かせるため。保存はしない)。採点に送るのは文字起こしと録音。音声認識に対応していないブラウザでは文字起こしを手入力する(録音はできる)
 - 単語帳の読み方の再生:ブラウザの読み上げ(Web Speech API の `speechSynthesis`。無料。米国英語の声を優先)で1語ずつ読む(`features/wordbook/pronounce.ts`)。サーバーの音声は使わない(新しい API は無い)
