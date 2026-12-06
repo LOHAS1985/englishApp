@@ -57,6 +57,8 @@ export interface WordbookChoiceQuestion {
   choices: string[];
   /** 水準(1=600点〜4=930点)。登録した語で無ければ null */
   level: number | null;
+  /** 正解の訳。選んだ瞬間に正誤を出すために使う(採点・記録はこれまでどおりサーバー)。古いサーバーでは無い */
+  answer?: string;
 }
 
 export interface WordbookFillQuestion {

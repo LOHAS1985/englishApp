@@ -2,12 +2,16 @@ package com.example.backend.idiom;
 
 import com.example.backend.idiom.IdiomBank.Idiom;
 import com.example.backend.idiom.dto.IdiomChoiceAnswerRequest;
+import com.example.backend.idiom.dto.IdiomColorRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerResult;
 import com.example.backend.stats.StudyLogService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -24,8 +28,10 @@ public class IdiomController {
 
   private final IdiomBank idiomBank;
   private final StudyLogService studyLogService;
+  private final IdiomProgressService progressService;
 
-  public IdiomController(IdiomBank idiomBank, StudyLogService studyLogService) {
+  public IdiomController(IdiomBank idiomBank, StudyLogService studyLogService, IdiomProgressService progressService) {
+    this.progressService = progressService;
     this.idiomBank = idiomBank;
     this.studyLogService = studyLogService;
   }
@@ -42,6 +48,7 @@ public class IdiomController {
     if (!studyLogService.isRecorded(request.clientRequestId())) {
       studyLogService.log("vocab", ITEM_TYPE, idiom.id(), correct ? 1 : 0, 1, request.durationSeconds(),
           request.clientRequestId(), StudyLogService.answeredAt(request.answeredAt()));
+      progressService.record(idiom.id(), correct);
     }
     return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.blank()));
   }
@@ -58,7 +65,26 @@ public class IdiomController {
     if (!studyLogService.isRecorded(request.clientRequestId())) {
       studyLogService.log("vocab", "idiom-choice", idiom.id(), correct ? 1 : 0, 1, request.durationSeconds(),
           request.clientRequestId(), StudyLogService.answeredAt(request.answeredAt()));
+      progressService.record(idiom.id(), correct);
     }
     return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.id()));
+  }
+
+  /** 色と復習の状態(行があるイディオムだけ) */
+  @GetMapping("/progress")
+  public ResponseEntity<?> progress() {
+    return ResponseEntity.ok(progressService.list());
+  }
+
+  @PutMapping("/{id}/color")
+  public ResponseEntity<?> setColor(@PathVariable String id, @RequestBody IdiomColorRequest request) {
+    if (idiomBank.findById(id).isEmpty()) {
+      return ResponseEntity.status(404).body(Map.of("error", "イディオムが見つかりません。"));
+    }
+    try {
+      return ResponseEntity.ok(progressService.setColor(id, request.color()));
+    } catch (IllegalArgumentException e) {
+      return ResponseEntity.badRequest().body(Map.of("error", e.getMessage()));
+    }
   }
 }

@@ -1,5 +1,6 @@
 /** イディオムの一覧。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
+import { getJson, jsonBody } from "./http";
 import { enqueueAnswer } from "./outbox";
 
 // 一覧は画面に同梱している(src/generated/idioms.json。IdiomExportTests が書き出す)。4択の練習は語彙問題で行い、穴埋めは例文の **…** を空欄にする。
@@ -45,4 +46,31 @@ export function recordIdiomFill(idiomId: string, answer: string, durationSeconds
 /** 4択(日本語訳を選ぶ)の解答を記録する。answer は選んだ訳を持つイディオムの ID。送り方は穴埋めと同じ */
 export function recordIdiomChoice(idiomId: string, answer: string, durationSeconds: number) {
   enqueueAnswer("vocab", "/api/idioms/choice/answer", { idiomId, answer, durationSeconds }, []);
+}
+
+export type IdiomColor = "NONE" | "RED" | "YELLOW" | "BLUE";
+
+/** イディオムの色と復習の状態(サーバーに行があるイディオムだけ。無いものは無色・未出題) */
+export interface IdiomProgress {
+  idiomId: string;
+  color: IdiomColor;
+  timesAsked: number;
+  timesCorrect: number;
+  /** 復習の段階。まだ一度も出していなければ null */
+  reviewStage: number | null;
+  /** 次の復習日(yyyy-MM-dd) */
+  nextDueDate: string | null;
+  lastAskedAt: string | null;
+}
+
+export function fetchIdiomProgress() {
+  return getJson<IdiomProgress[]>("/api/idioms/progress", "イディオムの色の取得に失敗しました");
+}
+
+export function setIdiomColor(idiomId: string, color: IdiomColor) {
+  return getJson<IdiomProgress>(
+    `/api/idioms/${idiomId}/color`,
+    "色の変更に失敗しました",
+    jsonBody("PUT", { color }),
+  );
 }

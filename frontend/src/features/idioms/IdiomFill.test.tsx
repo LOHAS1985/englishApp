@@ -13,6 +13,8 @@ vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   loadIdioms: vi.fn(),
   recordIdiomFill: vi.fn(),
+  fetchIdiomProgress: vi.fn(),
+  setIdiomColor: vi.fn(),
 }));
 
 const one: Idiom = {
@@ -28,6 +30,8 @@ const one: Idiom = {
 
 beforeEach(() => {
   localStorage.clear();
+  vi.mocked(api.fetchIdiomProgress).mockResolvedValue([]);
+  vi.mocked(api.setIdiomColor).mockResolvedValue({} as never);
   resetSeen();
   vi.mocked(api.loadIdioms).mockReset().mockResolvedValue([one]);
   vi.mocked(api.recordIdiomFill).mockReset();
@@ -59,14 +63,17 @@ describe("イディオムの穴埋め", () => {
     expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
   });
 
-  it("原形で答えると不正解になり、間違えた語句は次回に優先して出す印を残す", async () => {
+  it("原形で答えると不正解になり、赤が選ばれ、色を付け直せる", async () => {
     open();
     const user = userEvent.setup();
     await user.type(await screen.findByRole("textbox", { name: "空欄に入る語句" }), "come up with");
     await user.click(screen.getByRole("button", { name: "回答" }));
 
     expect(screen.getByText("不正解")).toBeTruthy();
-    expect(JSON.parse(localStorage.getItem("englishApp.idiomFill.missed") ?? "[]")).toEqual(["i003"]);
+    expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
+    await user.click(screen.getByRole("button", { name: "青(覚えた)" }));
+    expect(screen.getByRole("button", { name: "青(覚えた)" }).getAttribute("aria-pressed")).toBe("true");
+    expect(vi.mocked(api.setIdiomColor)).toHaveBeenCalledWith("i003", "BLUE");
   });
 
   it("答えを見ると空の答えで記録し、「不正解」ではなく「答え」と出す", async () => {

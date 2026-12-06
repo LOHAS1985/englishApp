@@ -12,8 +12,10 @@ import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import PronounceButton from "../wordbook/PronounceButton";
 import { LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomExample from "./IdiomExample";
-import { loadMissed, recordMissed } from "./idiomMissed";
-import { buildChoiceOptions, pickFillIdiom, plainExample } from "./idiomRules";
+import ColorButtons from "../wordbook/ColorButtons";
+import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
+import { useIdiomProgress } from "./useIdiomProgress";
+import { buildChoiceOptions, plainExample } from "./idiomRules";
 
 /** ホームに戻るまでに出したイディオム(同じイディオムは、ホームに戻るまで出し直さない) */
 const SEEN_SCOPE = "idiom-choice";
@@ -28,6 +30,7 @@ interface Result {
 export default function IdiomChoice() {
   const navigate = useNavigate();
   const session = useQuizSession("/idioms");
+  const idiomProgress = useIdiomProgress();
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
   const [current, setCurrent] = useState<Idiom | null>(null);
   const [error, setError] = useState("");
@@ -47,7 +50,7 @@ export default function IdiomChoice() {
   );
 
   const show = (list: Idiom[]) => {
-    const next = pickFillIdiom(list, seenIn(SEEN_SCOPE), loadMissed());
+    const next = pickIdiom(list, idiomProgress.progressRef.current, seenIn(SEEN_SCOPE), todayJst());
     if (!next) {
       setCurrent(null);
       setError(ALL_SEEN_MESSAGE);
@@ -64,8 +67,8 @@ export default function IdiomChoice() {
 
   useEffect(() => {
     let cancelled = false;
-    loadIdioms()
-      .then((list) => {
+    Promise.all([loadIdioms(), idiomProgress.load()])
+      .then(([list]) => {
         if (cancelled) return;
         setIdioms(list);
         show(list);
@@ -74,6 +77,8 @@ export default function IdiomChoice() {
     return () => {
       cancelled = true;
     };
+    // 最初の出題の1回だけ読む(show と idiomProgress は毎回作り直されるが、読むのは最新の値)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
@@ -85,7 +90,7 @@ export default function IdiomChoice() {
   const submit = (pickedId: string) => {
     if (!current || result) return;
     const correct = pickedId === current.id;
-    recordMissed(current.id, correct);
+    idiomProgress.answered(current.id, correct);
     const seconds = timerRef.current?.stop() ?? 0;
     recordIdiomChoice(current.id, pickedId, seconds);
     session.record(correct, seconds);
@@ -187,6 +192,13 @@ export default function IdiomChoice() {
                     <PronounceButton word={plainExample(current.example)} label="例文を再生" />
                   </div>
                   <p className="text-sm text-slate-600 mb-5">{current.exampleJa}</p>
+                  <div className="mb-5">
+                    <p className="text-xs text-slate-500 mb-2">色を付ける(間違えると赤になり、色によって出る頻度が変わります)</p>
+                    <ColorButtons
+                      value={colorOf(idiomProgress.progress, current.id)}
+                      onChange={(color) => idiomProgress.changeColor(current.id, color)}
+                    />
+                  </div>
                   <button
                     ref={nextButtonRef}
                     onClick={() => idioms && show(idioms)}

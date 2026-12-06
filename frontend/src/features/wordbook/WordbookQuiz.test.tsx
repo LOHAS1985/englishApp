@@ -393,3 +393,24 @@ describe("単語帳: 解答後の表示(正誤と正解は単語の領域)", () 
     expect(screen.getByText("延期する", { selector: "span" }).className).toContain("bg-[#f1f7e8]");
   });
 });
+
+describe("単語帳の4択: 選んだ瞬間の正誤", () => {
+  it("サーバーの採点を待たずに、正誤を出す", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce({ ...question(1, "defer"), answer: "延期する" })
+      .mockReturnValue(new Promise(() => {}));
+    const slow = deferred<WordbookAnswerResult>();
+    vi.mocked(submitWordbookChoice).mockReturnValue(slow.promise);
+
+    renderQuiz();
+    await screen.findByText("defer");
+    await userEvent.click(screen.getByRole("button", { name: "促進する" }));
+
+    // 採点の結果はまだ届いていないが、不正解と正解の訳が分かる
+    expect(screen.getByText("不正解")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "延期する" }).className).toContain("border-[#6a8a3e]");
+
+    slow.resolve({ ...RESULT, correct: false });
+    await waitFor(() => expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy());
+  });
+});

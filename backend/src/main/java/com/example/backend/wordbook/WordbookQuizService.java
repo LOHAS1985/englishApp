@@ -64,7 +64,8 @@ public class WordbookQuizService {
     List<String> choices = new ArrayList<>(WordbookPicker.distractors(target, ready, WRONG_CHOICES, random));
     choices.add(target.getMeaningJa());
     Collections.shuffle(choices, random);
-    return new ChoiceQuestionView(target.getId(), target.getWord(), choices, target.getLevel());
+    return new ChoiceQuestionView(target.getId(), target.getWord(), choices, target.getLevel(),
+        target.getMeaningJa());
   }
 
   @Transactional

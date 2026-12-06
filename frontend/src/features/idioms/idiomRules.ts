@@ -75,23 +75,6 @@ export function fillHint(idiom: Idiom): string {
 }
 
 /**
- * 穴埋めで次に出すイディオム。ホームに戻るまでに出したもの(seen)は出さない。
- * 前回間違えたもの(missed)が残っていれば半分の確率で先に出す。出せるものが無ければ null
- */
-export function pickFillIdiom(
-  list: Idiom[],
-  seen: ReadonlySet<string>,
-  missed: ReadonlySet<string>,
-  random: () => number = Math.random,
-): Idiom | null {
-  const fresh = list.filter((i) => !seen.has(i.id));
-  if (fresh.length === 0) return null;
-  const retry = fresh.filter((i) => missed.has(i.id));
-  const pool = retry.length > 0 && random() < 0.5 ? retry : fresh;
-  return pool[Math.floor(random() * pool.length)];
-}
-
-/**
  * 4択(日本語訳を選ぶ)の選択肢。正解の訳 + 同じ種類(なければ全体)の別のイディオムの訳を3つ、並びを混ぜて返す。
  * 訳が同じ別のイディオムは誤答に入れない(正解が2つになるため)
  */
@@ -107,3 +90,4 @@ export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => n
   }
   return shuffle([answer, ...wrong]);
 }
+

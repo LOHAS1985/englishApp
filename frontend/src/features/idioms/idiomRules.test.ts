@@ -9,7 +9,6 @@ import {
   filterIdioms,
   isFillCorrect,
   normalizeAnswer,
-  pickFillIdiom,
   plainExample,
   splitAtBlank,
   splitEmphasis,
@@ -85,16 +84,6 @@ describe("穴埋め", () => {
     expect(fillHint(came)).toBe("c___ u_ w___");
   });
 
-  it("出した分は出さず、間違えた分は半分の確率で先に出す。無ければ null", () => {
-    const a = idiom("a", "alpha");
-    const b = idiom("b", "beta");
-    const c = idiom("c", "gamma");
-    expect(pickFillIdiom([a, b], new Set(["a", "b"]), new Set())).toBeNull();
-    expect(pickFillIdiom([a, b], new Set(["a"]), new Set())?.id).toBe("b");
-    // 乱数が 0.4(<0.5)なら間違えた分から、0.6 なら全体から選ぶ
-    expect(pickFillIdiom([a, b, c], new Set(), new Set(["c"]), () => 0.4)?.id).toBe("c");
-    expect(pickFillIdiom([a, b, c], new Set(), new Set(["c"]), () => 0.6)?.id).toBe("b");
-  });
 
   it("一覧の検索では、印の ** を外した例文で探せる", () => {
     expect(filterIdioms([came], { query: "team came up", level: ALL, category: ALL })).toHaveLength(1);

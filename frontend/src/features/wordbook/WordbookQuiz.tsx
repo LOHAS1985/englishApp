@@ -289,7 +289,7 @@ export default function WordbookQuiz() {
                     onClick={() => answerChoice(choice)}
                     className={`w-full text-left border rounded px-4 py-3 text-sm transition-colors ${choiceStyle(
                       choice,
-                      result,
+                      result?.correctAnswer ?? (selected !== null ? question.data.answer : undefined),
                       selected,
                     )}`}
                   >
@@ -297,6 +297,15 @@ export default function WordbookQuiz() {
                   </button>
                 ))}
               </div>
+              {/* 採点の結果(例文・色など)が届く前でも、選んだ瞬間に正誤を出す */}
+              {!result && selected !== null && question.data.answer !== undefined && (
+                <p
+                  role="status"
+                  className={`mt-3 text-sm font-semibold ${selected === question.data.answer ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}
+                >
+                  {selected === question.data.answer ? "正解!" : "不正解"}
+                </p>
+              )}
               {revealButton && <div className="mt-3">{revealButton}</div>}
               <ActionError message={actionError} />
             </div>
@@ -363,9 +372,9 @@ function ActionError({ message }: { message: string }) {
 }
 
 /** 4択の選択肢の見た目。解答後は正解を緑、選んだ誤答を赤にする */
-function choiceStyle(choice: string, result: WordbookAnswerResult | null, selected: string | null) {
-  if (!result) return "border-slate-300 hover:bg-slate-100";
-  if (choice === result.correctAnswer) return "border-[#6a8a3e] bg-[#f1f7e8] text-slate-900";
+function choiceStyle(choice: string, correctAnswer: string | undefined, selected: string | null) {
+  if (correctAnswer === undefined) return "border-slate-300 hover:bg-slate-100";
+  if (choice === correctAnswer) return "border-[#6a8a3e] bg-[#f1f7e8] text-slate-900";
   if (choice === selected) return "border-[#c0392b] bg-[#fbeeee] text-slate-900";
   return "border-slate-200 text-slate-400";
 }
