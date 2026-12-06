@@ -126,7 +126,7 @@ export default function Home() {
           <>
             {homeSettings.showTodayMenu && <TodayMenuSection />}
 
-            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
+            <HomeGroup title="学習メニュー" note="試験対策・文法・物語・見直し">
               {EXAM_MENUS.map((m) => (
                 <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
                   <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
@@ -134,17 +134,20 @@ export default function Home() {
                   <span className="mt-0.5 block text-xs text-slate-700">{examSummary(m.exam)}</span>
                 </button>
               ))}
-              <ActionCard label="単語帳" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
               <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
               <LinkCard label="物語" onClick={() => navigate("/stories")} />
               <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
             </HomeGroup>
 
-            <HomeGroup title="問題数" note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問(リスニング・リーディング。ライティング・スピーキングは含まない)`}>
+            <HomeGroup
+              title="問題数"
+              note={`試験の総問題数 ${totalQuestions().toLocaleString("ja-JP")}問(リスニング・リーディング。ライティング・スピーキングは含まない)。単語帳・イディオムは語数と、色ごとの個数`}
+            >
               {EXAM_MENUS.map((m) => (
                 <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
               ))}
+              <ActionCard label="単語帳" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
             </HomeGroup>
 
             <WeeklyStatsSection />

@@ -105,8 +105,12 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     const menu = page.getByRole("region", { name: "学習メニュー" });
     await expect(menu.getByRole("button", { name: /^TOEIC/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^英検/ })).toBeVisible();
-    await expect(menu.getByRole("group", { name: "単語帳" })).toBeVisible();
-    await expect(menu.getByRole("group", { name: "イディオム" })).toBeVisible();
+    // 単語帳・イディオムは「学習メニュー」ではなく「問題数」の中に出す
+    const counts = page.getByRole("region", { name: "問題数" });
+    await expect(menu.getByRole("group", { name: "単語帳" })).toHaveCount(0);
+    await expect(menu.getByRole("group", { name: "イディオム" })).toHaveCount(0);
+    await expect(counts.getByRole("group", { name: "単語帳" })).toBeVisible();
+    await expect(counts.getByRole("group", { name: "イディオム" })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^文法の教科書/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^物語/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^間違えた問題/ })).toBeVisible();
@@ -118,13 +122,13 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
 
     // 単語帳・イディオムのカードは、同じ3つ(4択・穴埋め・一覧)の入口を持つ
     for (const name of ["単語帳", "イディオム"]) {
-      const card = menu.getByRole("group", { name });
+      const card = counts.getByRole("group", { name });
       await expect(card.getByRole("button", { name: "4択" })).toBeVisible();
       await expect(card.getByRole("button", { name: "穴埋め" })).toBeVisible();
       await expect(card.getByRole("button", { name: "一覧" })).toBeVisible();
     }
 
-    await menu.getByRole("group", { name: "単語帳" }).getByRole("button", { name: "穴埋め" }).click();
+    await counts.getByRole("group", { name: "単語帳" }).getByRole("button", { name: "穴埋め" }).click();
     await expect(page).toHaveURL(/\/wordbook\/quiz\?type=fill$/);
   });
 
