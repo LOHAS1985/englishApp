@@ -1,6 +1,6 @@
 /**
  * ホームの表示と試験日の設定。端末ごとにブラウザへ保存する(端末が変われば、マイページで設定し直す)。
- * 試験日は「あと何日」の表示に使う。英検の日付は実施要項で確定するまで予定なので、マイページで直せるようにしている。
+ * 試験日は「あと何日」の表示に使う。英検の日付は2027年第1回の一次試験(本会場。二次は7/4・7/11)。変わったときのため、マイページで直せるようにしている。
  */
 export interface HomeSettings {
   /** ホームに「今日の30分メニュー」を出すか。既定は出さない */
@@ -14,7 +14,7 @@ export interface HomeSettings {
 export const DEFAULT_HOME_SETTINGS: HomeSettings = {
   showTodayMenu: false,
   toeicDate: "2027-01-31",
-  eikenDate: "2027-06-06",
+  eikenDate: "2027-05-30",
 };
 
 const KEY = "homeSettings";

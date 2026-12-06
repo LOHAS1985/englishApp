@@ -45,7 +45,7 @@ export default function HomeSettingsSection() {
           </label>
         </div>
         <p className="text-xs text-slate-500">
-          英検の日付は予定です。日本英語検定協会の発表で確定したら、ここで直してください。
+          英検は2027年第1回の一次試験(本会場)の日付です。変更があったときは、ここで直してください。
         </p>
       </div>
     </section>
