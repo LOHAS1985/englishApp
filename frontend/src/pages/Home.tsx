@@ -6,10 +6,10 @@ import { EXAM_MENUS } from "../shared/exams";
 import { DifficultySelect } from "../shared/components/Difficulty";
 import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
-import { IdiomSummaryLine, WordbookSummaryLine } from "./ColorSummary";
+import { ColorCountBlock, IdiomSummaryLine, WordbookSummaryLine } from "./ColorSummary";
 import ExamCountdown from "./ExamCountdown";
 import QuestionCountBlock from "./QuestionCountBlock";
-import { examSummary, totalQuestions } from "../shared/questionCounts";
+import { totalQuestions } from "../shared/questionCounts";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
 import WeeklyStatsSection from "./WeeklyStatsSection";
@@ -60,13 +60,10 @@ function HomeGroup({ title, note, children }: { title: string; note: string; chi
 function ActionCard({
   label,
   path,
-  summary,
   actions,
 }: {
   label: string;
   path: string;
-  /** 題名の下に出す要約(問題数・色ごとの個数) */
-  summary?: ReactNode;
   actions: CardAction[];
 }) {
   const navigate = useNavigate();
@@ -78,7 +75,6 @@ function ActionCard({
     >
       <button onClick={() => navigate(path)} className="text-left flex-1">
         <span className="block text-lg font-bold text-slate-900">{label}</span>
-        {summary}
       </button>
       <div className="mt-2 flex flex-wrap gap-1.5">
         {actions.map((a) => (
@@ -126,14 +122,15 @@ export default function Home() {
           <>
             {homeSettings.showTodayMenu && <TodayMenuSection />}
 
-            <HomeGroup title="学習メニュー" note="試験対策・文法・物語・見直し">
+            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
               {EXAM_MENUS.map((m) => (
                 <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
                   <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
                   <ExamCountdown exam={m.exam} />
-                  <span className="mt-0.5 block text-xs text-slate-700">{examSummary(m.exam)}</span>
                 </button>
               ))}
+              <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
               <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
               <LinkCard label="物語" onClick={() => navigate("/stories")} />
               <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
@@ -146,8 +143,12 @@ export default function Home() {
               {EXAM_MENUS.map((m) => (
                 <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
               ))}
-              <ActionCard label="単語帳" path="/wordbook" summary={<WordbookSummaryLine />} actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" path="/idioms" summary={<IdiomSummaryLine />} actions={IDIOM_ACTIONS} />
+              <ColorCountBlock title="単語帳">
+                <WordbookSummaryLine />
+              </ColorCountBlock>
+              <ColorCountBlock title="イディオム">
+                <IdiomSummaryLine />
+              </ColorCountBlock>
             </HomeGroup>
 
             <WeeklyStatsSection />

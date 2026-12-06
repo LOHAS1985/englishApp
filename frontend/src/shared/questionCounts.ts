@@ -35,12 +35,6 @@ export function examQuestionCounts(exam: Exam, counts: QuestionCounts = QUESTION
       };
 }
 
-/** ホームの試験のカードに出す、問題数の要約 */
-export function examSummary(exam: Exam, counts: QuestionCounts = QUESTION_COUNTS): string {
-  const c = examQuestionCounts(exam, counts);
-  return `リスニング ${c.listening.toLocaleString("ja-JP")}問・リーディング ${c.reading.toLocaleString("ja-JP")}問`;
-}
-
 export interface PartCount {
   label: string;
   /** 設問(解答する1問ずつ)の数 */

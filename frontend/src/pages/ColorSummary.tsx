@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { fetchIdiomProgress, fetchWordbookSummary } from "../api/client";
 import { QUESTION_COUNTS } from "../shared/questionCounts";
 
@@ -26,6 +26,16 @@ export function ColorSummary({ unit, counts }: { unit: string; counts: ColorCoun
         ⚪{n(counts.none)} 🔵{n(counts.blue)} 🟡{n(counts.yellow)} 🔴{n(counts.red)}
       </span>
     </span>
+  );
+}
+
+/** 「問題数」の枠に出す、単語帳・イディオムの語数と色の個数のブロック(試験ごとの問題数の表と同じ見た目) */
+export function ColorCountBlock({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div className="rounded-lg border border-slate-200 bg-white px-4 py-2.5 shadow-sm" role="group" aria-label={`${title}の語数`}>
+      <p className="text-lg font-bold text-slate-900">{title}</p>
+      {children}
+    </div>
   );
 }
 

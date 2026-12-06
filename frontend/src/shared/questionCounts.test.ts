@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { QUESTION_COUNTS, examBreakdown, examQuestionCounts, examSummary, totalQuestions, type QuestionCounts } from "./questionCounts";
+import { QUESTION_COUNTS, examBreakdown, examQuestionCounts, totalQuestions, type QuestionCounts } from "./questionCounts";
 
 const counts: QuestionCounts = {
   grammar: 1000,
@@ -18,10 +18,6 @@ describe("試験ごとの問題数", () => {
 
   it("英検は大問1(語彙)・大問2・大問3 をリーディングに数える", () => {
     expect(examQuestionCounts("eiken", counts)).toEqual({ listening: 170, reading: 1560 });
-  });
-
-  it("要約は桁区切りで出す", () => {
-    expect(examSummary("toeic", counts)).toBe("リスニング 180問・リーディング 1,700問");
   });
 
   it("ビルドで数えた同梱の問題数が入っている", () => {
