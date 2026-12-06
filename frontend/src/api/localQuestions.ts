@@ -85,12 +85,34 @@ function cached<T extends { id: string }>(key: string, load: () => Promise<unkno
   return banks.get(key) as Promise<Bank<T>>;
 }
 
-function loadChoiceBank<T extends { id: string }>(feature: ChoiceFeature): Promise<Bank<T>> {
-  return cached<T>(feature, () => {
-    const loader = choiceLoaders[`../generated/questions/${feature}.json`];
-    if (!loader) throw new Error(`問題集が見つかりません: ${feature}`);
+/** 4択の問題集のファイル。語彙は、通常の語彙とイディオムの4択を別のファイルに分けている */
+type ChoiceBankKey = ChoiceFeature | "vocab-idiom";
+
+/** 読み込み済みの4択の問題集。ID から問題を引くとき、まだ読み込んでいないファイルを読まずに済ませるために使う */
+const loadedChoiceBanks = new Map<ChoiceBankKey, Bank<{ id: string }>>();
+
+function loadChoiceBank<T extends { id: string }>(key: ChoiceBankKey): Promise<Bank<T>> {
+  const bank = cached<T>(key, () => {
+    const loader = choiceLoaders[`../generated/questions/${key}.json`];
+    if (!loader) throw new Error(`問題集が見つかりません: ${key}`);
     return loader();
   });
+  void bank.then((b) => loadedChoiceBanks.set(key, b)).catch(() => undefined);
+  return bank;
+}
+
+/** ID から4択の問題を引く。語彙は、読み込み済みのファイルを先に見て、無ければもう一方を読む */
+async function findInChoiceBanks(feature: ChoiceFeature, id: string): Promise<LocalChoiceQuestion | undefined> {
+  const keys: ChoiceBankKey[] = feature === "vocab" ? ["vocab", "vocab-idiom"] : [feature];
+  for (const key of keys) {
+    const q = loadedChoiceBanks.get(key)?.byId.get(id);
+    if (q) return q as LocalChoiceQuestion;
+  }
+  for (const key of keys) {
+    const q = (await loadChoiceBank<LocalChoiceQuestion>(key)).byId.get(id);
+    if (q) return q;
+  }
+  return undefined;
 }
 
 function loadSetBank(feature: SetFeature, type: string): Promise<Bank<LocalQuestionSet>> {
@@ -155,7 +177,7 @@ function chooseId<T extends { id: string; difficulty: number }>(
 
 type ChoiceFeature = "grammar" | "vocab";
 
-/** イディオムの問題は、語彙問題の point が「イディオム(…)」(questions/vocab)。語彙の練習とは分けて出す */
+/** イディオムの問題は、語彙問題の point が「イディオム(…)」(questions/vocab)。ファイルも分けてあり、語彙の練習とは分けて出す */
 export const isIdiomQuestion = (q: { point?: string }) => q.point?.startsWith("イディオム") ?? false;
 
 /** topic: "idiom" ならイディオムの問題だけ、省略すると(語彙・文法の通常の練習では)イディオム以外から出す */
@@ -165,9 +187,8 @@ export async function pickChoiceQuestion(
   level?: number,
   topic?: "idiom",
 ) {
-  const bank = await loadChoiceBank<LocalChoiceQuestion>(feature);
-  const candidates = bank.all.filter((q) => isIdiomQuestion(q) === (topic === "idiom"));
-  const q = bank.byId.get(chooseId(feature, candidates, exclude, level));
+  const bank = await loadChoiceBank<LocalChoiceQuestion>(feature === "vocab" && topic === "idiom" ? "vocab-idiom" : feature);
+  const q = bank.byId.get(chooseId(feature, bank.all, exclude, level));
   if (!q) throw new Error("問題が見つかりません");
   return { id: q.id, sentence: q.sentence, choices: q.choices, difficulty: q.difficulty, point: q.point };
 }
@@ -182,7 +203,7 @@ export async function gradeChoiceQuestion(
   selectedChoice: string,
   durationSeconds?: number,
 ) {
-  const q = (await loadChoiceBank<LocalChoiceQuestion>(feature)).byId.get(questionId);
+  const q = await findInChoiceBanks(feature, questionId);
   if (!q) return null;
   const correct = q.answer === selectedChoice.trim().toUpperCase();
   enqueueAnswer(feature, `/api/${feature}/answer`, { questionId, selectedChoice, durationSeconds }, [
@@ -282,7 +303,7 @@ export async function gradeQuestionSet(
 
 /** 間違えた問題の一覧で、ID から問題を引く(答え・解説を含む)。問題集に無ければ undefined */
 export async function findChoiceQuestion(feature: ChoiceFeature, id: string) {
-  return (await loadChoiceBank<LocalChoiceQuestion>(feature)).byId.get(id);
+  return findInChoiceBanks(feature, id);
 }
 
 /** 間違えた問題の一覧で、ID からセットを引く(答え・解説を含む)。問題集に無ければ undefined */

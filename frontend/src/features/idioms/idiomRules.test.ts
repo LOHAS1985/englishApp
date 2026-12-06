@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Idiom } from "../../api/client";
+import REAL from "../../generated/idioms.json";
 import {
   ALL,
   blankOf,
@@ -10,6 +11,7 @@ import {
   isFillCorrect,
   normalizeAnswer,
   plainExample,
+  similarMeaning,
   splitAtBlank,
   splitEmphasis,
 } from "./idiomRules";
@@ -115,5 +117,46 @@ describe("buildChoiceOptions", () => {
     expect(opts).toHaveLength(4);
     expect(opts.some((o) => o.id === "a")).toBe(true);
     expect(new Set(opts.map((o) => o.meaningJa)).size).toBe(4);
+  });
+});
+
+describe("近い意味の訳は誤答に入れない", () => {
+  const mk = (id: string, meaningJa: string, category = "句動詞"): Idiom => ({
+    id, phrase: id, meaningJa, example: `**${id}**`, exampleJa: "", category, level: "TOEIC", difficulty: 1,
+  });
+
+  it("同じ漢字の語を含む訳は、近い意味とみなす", () => {
+    expect(similarMeaning("〜を中止する", "〜を中止にする")).toBe(true);
+    expect(similarMeaning("〜を延期する", "〜を中止する")).toBe(false);
+    expect(similarMeaning("〜に頼る", "〜に頼って暮らす")).toBe(false); // 漢字1文字だけの共通は見ない
+  });
+
+  it("近い意味の訳があっても、ほかに候補があれば誤答には使わない", () => {
+    const list = [
+      mk("answer", "〜を中止する"),
+      mk("near", "〜を中止にする"),
+      mk("a", "〜を延期する"),
+      mk("b", "〜を担当している"),
+      mk("c", "〜を我慢する"),
+    ];
+    for (let n = 0; n < 30; n++) {
+      const ids = buildChoiceOptions(list, list[0]).map((o) => o.id);
+      expect(ids).not.toContain("near");
+      expect(ids).toHaveLength(4);
+    }
+  });
+
+  it("候補が足りないときだけ、近い意味の訳も使って4つにそろえる", () => {
+    const list = [mk("answer", "〜を中止する"), mk("near", "〜を中止にする"), mk("a", "〜を延期する"), mk("b", "〜を我慢する")];
+    const ids = buildChoiceOptions(list, list[0]).map((o) => o.id);
+    expect(ids.sort()).toEqual(["a", "answer", "b", "near"]);
+  });
+
+  it("同梱の全イディオムで、正解の訳と近い意味の訳が選択肢に混ざらない", () => {
+    for (const i of REAL) {
+      const options = buildChoiceOptions(REAL, i);
+      expect(options).toHaveLength(4);
+      for (const o of options) if (o.id !== i.id) expect(similarMeaning(o.meaningJa, i.meaningJa)).toBe(false);
+    }
   });
 });

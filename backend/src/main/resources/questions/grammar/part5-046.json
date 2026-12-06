@@ -1,0 +1,812 @@
+[
+  {
+    "id": "g1106",
+    "point": "仮定法現在(suggest)",
+    "difficulty": 4,
+    "sentence": "The consultant suggested that the firm ------- its marketing budget next year.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "increased"
+      },
+      {
+        "label": "B",
+        "text": "to increase"
+      },
+      {
+        "label": "C",
+        "text": "increases"
+      },
+      {
+        "label": "D",
+        "text": "increase"
+      }
+    ],
+    "answer": "D",
+    "explanation": "suggest のあとの that 節では、主語が3人称単数でも動詞は原形(仮定法現在)になる。increase が入る。increases や increased は、形を主語に合わせた誤り。",
+    "translation": "そのコンサルタントは、来年、会社が宣伝費を増やすことを提案した。"
+  },
+  {
+    "id": "g1107",
+    "point": "動名詞(be worth)",
+    "difficulty": 4,
+    "sentence": "The museum's new exhibit is well worth ------- , even for people who are not interested in art.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "visiting"
+      },
+      {
+        "label": "B",
+        "text": "visited"
+      },
+      {
+        "label": "C",
+        "text": "visit"
+      },
+      {
+        "label": "D",
+        "text": "to visit"
+      }
+    ],
+    "answer": "A",
+    "explanation": "be worth のあとは、動名詞(-ing)が続き、「〜する価値がある」の意味になる。不定詞(to visit)は使えない。",
+    "translation": "その博物館の新しい展示は、美術に関心がない人にとっても、訪れる価値が十分にある。"
+  },
+  {
+    "id": "g1108",
+    "point": "受動態(助動詞)",
+    "difficulty": 4,
+    "sentence": "The documents must ------- before the audit begins on Monday.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "review"
+      },
+      {
+        "label": "B",
+        "text": "have reviewed"
+      },
+      {
+        "label": "C",
+        "text": "be reviewed"
+      },
+      {
+        "label": "D",
+        "text": "reviewing"
+      }
+    ],
+    "answer": "C",
+    "explanation": "助動詞 must のあとは動詞の原形で、「書類は確認される」という受け身なので be + 過去分詞の be reviewed が入る。review では、書類が確認する側になってしまう。",
+    "translation": "書類は、月曜日に監査が始まる前に、確認されなければならない。"
+  },
+  {
+    "id": "g1109",
+    "point": "比較(最上級と ever)",
+    "difficulty": 4,
+    "sentence": "This is the most reliable printer we ------- ever purchased for the office.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "have"
+      },
+      {
+        "label": "B",
+        "text": "are"
+      },
+      {
+        "label": "C",
+        "text": "would"
+      },
+      {
+        "label": "D",
+        "text": "had been"
+      }
+    ],
+    "answer": "A",
+    "explanation": "「the + 最上級 + 名詞 + (that) + 主語 + have ever + 過去分詞」の形で、これまでの経験を表す現在完了。have が入る。",
+    "translation": "これは、事務所用にこれまで購入した中で、最も信頼できるプリンターだ。"
+  },
+  {
+    "id": "g1110",
+    "point": "関係代名詞(前置詞 + which)",
+    "difficulty": 4,
+    "sentence": "The conference room in ------- the meeting was held has been renovated.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "what"
+      },
+      {
+        "label": "B",
+        "text": "where"
+      },
+      {
+        "label": "C",
+        "text": "which"
+      },
+      {
+        "label": "D",
+        "text": "that"
+      }
+    ],
+    "answer": "C",
+    "explanation": "前置詞 in のすぐあとに続く関係代名詞は、which か whom。that や where は前置詞のあとには置けず、what は先行詞を含むので使えない。",
+    "translation": "会議が開かれた会議室は、改装された。"
+  },
+  {
+    "id": "g1111",
+    "point": "分詞(感情)",
+    "difficulty": 4,
+    "sentence": "The ------- news about the factory closing worried many employees.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "alarmed"
+      },
+      {
+        "label": "B",
+        "text": "alarms"
+      },
+      {
+        "label": "C",
+        "text": "alarm"
+      },
+      {
+        "label": "D",
+        "text": "alarming"
+      }
+    ],
+    "answer": "D",
+    "explanation": "ニュースは人を不安にさせる側なので、現在分詞(-ing)の alarming が入る。alarmed は「不安になった」で、人の状態を表す。",
+    "translation": "工場が閉鎖されるという不安なニュースは、多くの従業員を心配させた。"
+  },
+  {
+    "id": "g1112",
+    "point": "時制(時の副詞節)",
+    "difficulty": 4,
+    "sentence": "We will begin the tour as soon as everyone ------- at the lobby.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "will arrive"
+      },
+      {
+        "label": "B",
+        "text": "arrives"
+      },
+      {
+        "label": "C",
+        "text": "arrived"
+      },
+      {
+        "label": "D",
+        "text": "is arriving"
+      }
+    ],
+    "answer": "B",
+    "explanation": "as soon as などの時を表す副詞節では、未来のことでも現在形を使う。主語 everyone は3人称単数なので arrives が入る。",
+    "translation": "全員がロビーに着いたらすぐに、見学を始めます。"
+  },
+  {
+    "id": "g1113",
+    "point": "前置詞(by と until)",
+    "difficulty": 4,
+    "sentence": "The report must be submitted ------- Friday at noon at the latest.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "during"
+      },
+      {
+        "label": "B",
+        "text": "by"
+      },
+      {
+        "label": "C",
+        "text": "until"
+      },
+      {
+        "label": "D",
+        "text": "since"
+      }
+    ],
+    "answer": "B",
+    "explanation": "「at the latest」とあるように、期限(それまでのどこかの時点)を表す by が入る。until は継続した状態の終わりを表す。",
+    "translation": "報告書は、遅くとも金曜日の正午までに提出しなければならない。"
+  },
+  {
+    "id": "g1114",
+    "point": "接続詞(whether to)",
+    "difficulty": 4,
+    "sentence": "The committee has not yet decided ------- to approve the plan.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "whether"
+      },
+      {
+        "label": "B",
+        "text": "that"
+      },
+      {
+        "label": "C",
+        "text": "what"
+      },
+      {
+        "label": "D",
+        "text": "if"
+      }
+    ],
+    "answer": "A",
+    "explanation": "「whether + to 不定詞」の形が使える。if は to 不定詞を続けられない。",
+    "translation": "委員会は、その計画を承認するかどうか、まだ決めていない。"
+  },
+  {
+    "id": "g1115",
+    "point": "動詞の語法(make it easier for)",
+    "difficulty": 4,
+    "sentence": "The new policy will make it easier ------- employees to work remotely.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "with"
+      },
+      {
+        "label": "B",
+        "text": "to"
+      },
+      {
+        "label": "C",
+        "text": "of"
+      },
+      {
+        "label": "D",
+        "text": "for"
+      }
+    ],
+    "answer": "D",
+    "explanation": "不定詞の意味上の主語は for + 人 の形で表す。形式目的語 it のあとの easier for employees to work の形が入る。",
+    "translation": "新しい方針は、従業員が在宅で働くことを、より容易にする。"
+  },
+  {
+    "id": "g1116",
+    "point": "使役(have + 目的語 + 原形)",
+    "difficulty": 4,
+    "sentence": "The manager had the assistant ------- the files to the archive.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "to take"
+      },
+      {
+        "label": "B",
+        "text": "taking"
+      },
+      {
+        "label": "C",
+        "text": "take"
+      },
+      {
+        "label": "D",
+        "text": "taken"
+      }
+    ],
+    "answer": "C",
+    "explanation": "使役動詞 have のあとは、「目的語 + 原形不定詞」の形。take が入る。assistant が take する側なので、過去分詞(taken)にはならない。",
+    "translation": "部長は、助手に、ファイルを書庫へ持って行かせた。"
+  },
+  {
+    "id": "g1117",
+    "point": "代名詞(再帰代名詞)",
+    "difficulty": 4,
+    "sentence": "The director ------- decided to attend the ceremony, even though she was not required to.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "hers"
+      },
+      {
+        "label": "B",
+        "text": "herself"
+      },
+      {
+        "label": "C",
+        "text": "she"
+      },
+      {
+        "label": "D",
+        "text": "her"
+      }
+    ],
+    "answer": "B",
+    "explanation": "「the director herself」は、主語を強調する再帰代名詞の用法。文の主語はすでに The director なので、she や her は入らない。",
+    "translation": "部長自身が、出席を求められていなかったのに、式典に出席することを決めた。"
+  },
+  {
+    "id": "g1118",
+    "point": "倒置(Only when)",
+    "difficulty": 4,
+    "sentence": "Only when the machine was inspected ------- the defect.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "the engineer did find"
+      },
+      {
+        "label": "B",
+        "text": "the engineer found"
+      },
+      {
+        "label": "C",
+        "text": "did the engineer find"
+      },
+      {
+        "label": "D",
+        "text": "found the engineer"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Only when ~ が文頭に出ると、主節は倒置になる。did + 主語 + 動詞の原形の did the engineer find が入る。",
+    "translation": "機械を点検して初めて、技術者はその欠陥を見つけた。"
+  },
+  {
+    "id": "g1119",
+    "point": "接続詞(however + 形容詞)",
+    "difficulty": 4,
+    "sentence": "------- hard the team worked, they could not finish the project on time.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "However"
+      },
+      {
+        "label": "B",
+        "text": "Whenever"
+      },
+      {
+        "label": "C",
+        "text": "Whoever"
+      },
+      {
+        "label": "D",
+        "text": "Whatever"
+      }
+    ],
+    "answer": "A",
+    "explanation": "「However + 形容詞・副詞 + 主語 + 動詞」で「どんなに〜でも」。hard を修飾する however が入る。Whatever は名詞を修飾する語。",
+    "translation": "チームがどんなに懸命に働いても、計画を期限どおりに終えられなかった。"
+  },
+  {
+    "id": "g1120",
+    "point": "群前置詞(on behalf of)",
+    "difficulty": 4,
+    "sentence": "The assistant signed the letter ------- the director, who was traveling.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "on top of"
+      },
+      {
+        "label": "B",
+        "text": "in front of"
+      },
+      {
+        "label": "C",
+        "text": "in need of"
+      },
+      {
+        "label": "D",
+        "text": "on behalf of"
+      }
+    ],
+    "answer": "D",
+    "explanation": "on behalf of は「〜に代わって」。出張中の部長に代わって手紙に署名した、という意味になる。",
+    "translation": "助手は、出張中の部長に代わって、手紙に署名した。"
+  },
+  {
+    "id": "g1121",
+    "point": "主語と動詞の一致(関係代名詞節)",
+    "difficulty": 5,
+    "sentence": "One of the employees who ------- trained in the new system will lead the workshop.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "was"
+      },
+      {
+        "label": "B",
+        "text": "were"
+      },
+      {
+        "label": "C",
+        "text": "has been"
+      },
+      {
+        "label": "D",
+        "text": "is"
+      }
+    ],
+    "answer": "B",
+    "explanation": "関係代名詞 who の先行詞は the employees(複数)で、who 節の動詞は複数に一致する。過去の受け身の were が入る。主節の主語 One は、who 節の動詞には関係しない。",
+    "translation": "新しいシステムの研修を受けた従業員の1人が、ワークショップを進行する。"
+  },
+  {
+    "id": "g1122",
+    "point": "主語と動詞の一致(the number of)",
+    "difficulty": 5,
+    "sentence": "The number of customers who complained about the delay ------- risen sharply this month.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "have"
+      },
+      {
+        "label": "B",
+        "text": "are"
+      },
+      {
+        "label": "C",
+        "text": "has"
+      },
+      {
+        "label": "D",
+        "text": "were"
+      }
+    ],
+    "answer": "C",
+    "explanation": "主語は The number(単数)で、customers は修飾部分。a number of(多くの)とは違い、the number of は単数扱いなので has が入る。",
+    "translation": "遅れについて苦情を言った顧客の数は、今月、急に増えた。"
+  },
+  {
+    "id": "g1123",
+    "point": "倒置(So ... that)",
+    "difficulty": 5,
+    "sentence": "So rapidly ------- that the company could not hire enough staff.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "did the business grow"
+      },
+      {
+        "label": "B",
+        "text": "grew the business"
+      },
+      {
+        "label": "C",
+        "text": "the business grew"
+      },
+      {
+        "label": "D",
+        "text": "the business did grow"
+      }
+    ],
+    "answer": "A",
+    "explanation": "「So + 副詞」が文頭に出ると、主語と助動詞が倒置になる。did the business grow が入る。",
+    "translation": "その事業はあまりに急に成長したので、会社は十分な人員を雇えなかった。"
+  },
+  {
+    "id": "g1124",
+    "point": "仮定法(wish)",
+    "difficulty": 5,
+    "sentence": "The manager wishes the project ------- completed before the deadline last week.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "were"
+      },
+      {
+        "label": "B",
+        "text": "would be"
+      },
+      {
+        "label": "C",
+        "text": "has been"
+      },
+      {
+        "label": "D",
+        "text": "had been"
+      }
+    ],
+    "answer": "D",
+    "explanation": "過去の事実に反する願望は、wish + 過去完了(had + 過去分詞)。last week があるので、過去のことで had been が入る。",
+    "translation": "部長は、先週の期限の前に、計画が完了していればよかったのにと思っている。"
+  },
+  {
+    "id": "g1125",
+    "point": "時制(未来完了進行形)",
+    "difficulty": 5,
+    "sentence": "By the time the new branch opens next spring, the company ------- hiring for more than a year.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "is"
+      },
+      {
+        "label": "B",
+        "text": "had been"
+      },
+      {
+        "label": "C",
+        "text": "will have been"
+      },
+      {
+        "label": "D",
+        "text": "has been"
+      }
+    ],
+    "answer": "C",
+    "explanation": "「By the time + 現在形」と、期間の for more than a year から、未来のある時点までの継続を表す未来完了。will have been hiring が入る。",
+    "translation": "来春に新しい支店が開く頃までには、会社は1年以上にわたって採用を続けていることになる。"
+  },
+  {
+    "id": "g1126",
+    "point": "分詞構文(過去分詞)",
+    "difficulty": 5,
+    "sentence": "------- by the strong winds, the ferry service was suspended for the rest of the day.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Disrupted"
+      },
+      {
+        "label": "B",
+        "text": "To disrupt"
+      },
+      {
+        "label": "C",
+        "text": "Disrupting"
+      },
+      {
+        "label": "D",
+        "text": "Having disrupted"
+      }
+    ],
+    "answer": "A",
+    "explanation": "主節の主語 the ferry service は「妨げられる」側なので、受け身の意味の過去分詞 Disrupted が入る。Disrupting や Having disrupted は、主語が妨げる側になる。",
+    "translation": "強風で運航が乱れ、フェリーはその日の残りの時間、運休になった。"
+  },
+  {
+    "id": "g1127",
+    "point": "関係代名詞(of which)",
+    "difficulty": 5,
+    "sentence": "The report, the main ------- of which was to reduce costs, was approved by the board.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "purposeful"
+      },
+      {
+        "label": "B",
+        "text": "purposes"
+      },
+      {
+        "label": "C",
+        "text": "purposely"
+      },
+      {
+        "label": "D",
+        "text": "purpose"
+      }
+    ],
+    "answer": "D",
+    "explanation": "「the main purpose of which」で、先行詞 the report の目的を表す。動詞は was なので、単数の purpose が入る。purposely は副詞。",
+    "translation": "その報告書は、主な目的が費用を減らすことだったが、取締役会で承認された。"
+  },
+  {
+    "id": "g1128",
+    "point": "比較(倍数表現)",
+    "difficulty": 5,
+    "sentence": "The new model is ------- as the previous one.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "expensive twice"
+      },
+      {
+        "label": "B",
+        "text": "twice as expensive"
+      },
+      {
+        "label": "C",
+        "text": "as twice expensive"
+      },
+      {
+        "label": "D",
+        "text": "twice expensive"
+      }
+    ],
+    "answer": "B",
+    "explanation": "倍数表現は「倍数 + as + 形容詞 + as ~」の語順で、twice as expensive as ~ になる。",
+    "translation": "新しいモデルは、前のモデルの2倍、高価だ。"
+  },
+  {
+    "id": "g1129",
+    "point": "動詞の語法(prevent A from -ing)",
+    "difficulty": 5,
+    "sentence": "The new software prevents users ------- sharing confidential files by mistake.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "to"
+      },
+      {
+        "label": "B",
+        "text": "of"
+      },
+      {
+        "label": "C",
+        "text": "from"
+      },
+      {
+        "label": "D",
+        "text": "against"
+      }
+    ],
+    "answer": "C",
+    "explanation": "prevent A from -ing は「Aが〜するのを妨げる」。from が入る。",
+    "translation": "新しいソフトウェアは、利用者が機密のファイルを誤って共有するのを防ぐ。"
+  },
+  {
+    "id": "g1130",
+    "point": "不定詞(so as to)",
+    "difficulty": 5,
+    "sentence": "The staff arrived early ------- the room before the guests came.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "in order preparing"
+      },
+      {
+        "label": "B",
+        "text": "so as preparing"
+      },
+      {
+        "label": "C",
+        "text": "for prepare"
+      },
+      {
+        "label": "D",
+        "text": "so as to prepare"
+      }
+    ],
+    "answer": "D",
+    "explanation": "目的を表す不定詞は、so as to + 動詞の原形か in order to + 動詞の原形。so as to prepare が入る。",
+    "translation": "職員は、客が来る前に部屋を整えるため、早く到着した。"
+  },
+  {
+    "id": "g1131",
+    "point": "相関接続詞(not only ... but also)",
+    "difficulty": 5,
+    "sentence": "The training program is designed not only to improve skills ------- to increase confidence.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "but also"
+      },
+      {
+        "label": "B",
+        "text": "nor"
+      },
+      {
+        "label": "C",
+        "text": "and also"
+      },
+      {
+        "label": "D",
+        "text": "or"
+      }
+    ],
+    "answer": "A",
+    "explanation": "「not only A but also B」の相関接続詞で、A と B は同じ形(ここでは to 不定詞)にする。but also が入る。",
+    "translation": "その研修プログラムは、技能を高めるだけでなく、自信を高めることも目的としている。"
+  },
+  {
+    "id": "g1132",
+    "point": "代名詞(those of)",
+    "difficulty": 5,
+    "sentence": "The salaries of the sales team are higher than ------- of the support staff.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "these"
+      },
+      {
+        "label": "B",
+        "text": "those"
+      },
+      {
+        "label": "C",
+        "text": "them"
+      },
+      {
+        "label": "D",
+        "text": "that"
+      }
+    ],
+    "answer": "B",
+    "explanation": "前の名詞 The salaries(複数)を繰り返さずに受ける代名詞は those。of the support staff が後ろに続く形で、that は単数名詞用。",
+    "translation": "営業チームの給料は、サポート職員の給料よりも高い。"
+  },
+  {
+    "id": "g1133",
+    "point": "時制(時制の一致)",
+    "difficulty": 5,
+    "sentence": "The assistant said that the meeting ------- postponed until the following week.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "is being"
+      },
+      {
+        "label": "B",
+        "text": "had been"
+      },
+      {
+        "label": "C",
+        "text": "has been"
+      },
+      {
+        "label": "D",
+        "text": "will be"
+      }
+    ],
+    "answer": "B",
+    "explanation": "主節が過去(said)で、会議の延期はそれより前のことなので、過去完了の had been が入る。",
+    "translation": "助手は、会議が翌週まで延期されたと言った。"
+  },
+  {
+    "id": "g1134",
+    "point": "強調構文(It is ... who)",
+    "difficulty": 5,
+    "sentence": "It was the director ------- approved the proposal, not the committee.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "what"
+      },
+      {
+        "label": "B",
+        "text": "which"
+      },
+      {
+        "label": "C",
+        "text": "who"
+      },
+      {
+        "label": "D",
+        "text": "whom"
+      }
+    ],
+    "answer": "C",
+    "explanation": "強調構文「It was A who ~」で、人の主語を強調する場合は who を使う。approved の主語になるので、whom は入らない。",
+    "translation": "提案を承認したのは、委員会ではなく、部長だった。"
+  },
+  {
+    "id": "g1135",
+    "point": "分詞構文(接続詞つき)",
+    "difficulty": 5,
+    "sentence": "Although ------- by many critics, the film was a commercial success.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "criticism"
+      },
+      {
+        "label": "B",
+        "text": "criticizing"
+      },
+      {
+        "label": "C",
+        "text": "criticize"
+      },
+      {
+        "label": "D",
+        "text": "criticized"
+      }
+    ],
+    "answer": "D",
+    "explanation": "接続詞 Although のあとの「主語 + be」が省略された形で、映画は「批判される」側なので、過去分詞の criticized が入る。",
+    "translation": "その映画は、多くの批評家に批判されたが、商業的に成功した。"
+  }
+]

@@ -25,3 +25,5 @@ __pycache__/
 *.log
 .env.*
 !.env.example
+# エディタ(Java の拡張)が、パスの記号を置き換えた名前で作る空のビルド用フォルダ(git add -A に紛れ込むので除外する)
+backend/.._*/

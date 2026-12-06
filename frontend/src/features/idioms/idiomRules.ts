@@ -74,17 +74,39 @@ export function fillHint(idiom: Idiom): string {
     .join(" ");
 }
 
+/** 訳に使われている漢字2文字の並び(「中止」「延期」など)。近い意味の訳を見分けるために使う */
+function kanjiBigrams(text: string): Set<string> {
+  const out = new Set<string>();
+  for (const run of text.match(/[一-鿿]+/g) ?? []) {
+    for (let i = 0; i + 1 < run.length; i++) out.add(run.slice(i, i + 2));
+  }
+  return out;
+}
+
+/** 2つの訳が、同じ漢字の語(2文字以上)を含むか。含めば、同じ意味の別のイディオムかもしれない */
+export function similarMeaning(a: string, b: string): boolean {
+  const x = kanjiBigrams(a);
+  for (const g of kanjiBigrams(b)) if (x.has(g)) return true;
+  return false;
+}
+
 /**
- * 4択(日本語訳を選ぶ)の選択肢。正解の訳 + 同じ種類(なければ全体)の別のイディオムの訳を3つ、並びを混ぜて返す。
- * 訳が同じ別のイディオムは誤答に入れない(正解が2つになるため)
+ * 4択(日本語訳を選ぶ)の選択肢。正解の訳 + 別のイディオムの訳を3つ、並びを混ぜて返す。
+ * 誤答は、訳が同じ・意味が近いもの(同じ漢字の語を含む。例: 「〜を中止する」と「〜を中止にする」)を避け(正解が2つになるため)、
+ * そのうえで同じ種類のものを先に選ぶ。避けていると3つ集まらないときだけ、意味の近いものも使う
  */
 export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => number = Math.random): Idiom[] {
   const usable = (i: Idiom) => i.id !== answer.id && i.meaningJa !== answer.meaningJa;
   const shuffle = <T,>(a: T[]) => [...a].sort(() => random() - 0.5);
-  const same = shuffle(list.filter((i) => usable(i) && i.category === answer.category));
-  const rest = shuffle(list.filter((i) => usable(i) && i.category !== answer.category));
+  const apart = (i: Idiom) => !similarMeaning(i.meaningJa, answer.meaningJa);
+  const candidates = list.filter(usable);
+  const ordered = [
+    ...shuffle(candidates.filter((i) => apart(i) && i.category === answer.category)),
+    ...shuffle(candidates.filter((i) => apart(i) && i.category !== answer.category)),
+    ...shuffle(candidates.filter((i) => !apart(i))),
+  ];
   const wrong: Idiom[] = [];
-  for (const i of [...same, ...rest]) {
+  for (const i of ordered) {
     if (wrong.length === 3) break;
     if (!wrong.some((w) => w.meaningJa === i.meaningJa)) wrong.push(i);
   }

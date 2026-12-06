@@ -9,7 +9,7 @@ vi.mock("./outbox", () => ({
 }));
 
 import { enqueueAnswer } from "./outbox";
-import { countSetTypes, gradeQuestionSet, pickChoiceQuestion, pickQuestionSet } from "./localQuestions";
+import { countSetTypes, findChoiceQuestion, gradeChoiceQuestion, gradeQuestionSet, pickChoiceQuestion, pickQuestionSet } from "./localQuestions";
 import { resetSeen } from "../shared/sessionSeen";
 
 const READING_TYPES = ["toeic-part6", "toeic-part7", "eiken-cloze", "eiken-long"];
@@ -98,5 +98,29 @@ describe("ホームに戻るまで、出した問題を出し直さない", () =
       // イディオムの問題がまだ同梱されていない間は、出題できない旨のエラーになる
       expect((e as Error).message).toContain("まだ登録されていません");
     }
+  });
+});
+
+describe("語彙の問題集は、通常の語彙とイディオムの4択を別のファイルから読む", () => {
+  beforeEach(() => {
+    resetSeen();
+    vi.mocked(enqueueAnswer).mockClear();
+  });
+
+  it("イディオムの4択を出したあと、その問題を採点でき、間違えた問題の一覧からも引ける", async () => {
+    const q = await pickChoiceQuestion("vocab", null, undefined, "idiom");
+    expect(q.point).toMatch(/^イディオム/);
+    const found = await findChoiceQuestion("vocab", q.id);
+    expect(found?.answer).toMatch(/^[A-D]$/);
+    const graded = await gradeChoiceQuestion("vocab", q.id, found!.answer);
+    expect(graded?.correct).toBe(true);
+    expect(enqueueAnswer).toHaveBeenCalledTimes(1);
+  });
+
+  it("通常の語彙の問題も、同じ関数で引ける。存在しない ID は null", async () => {
+    const q = await pickChoiceQuestion("vocab");
+    expect((await findChoiceQuestion("vocab", q.id))?.id).toBe(q.id);
+    expect(await findChoiceQuestion("vocab", "v-none")).toBeUndefined();
+    expect(await gradeChoiceQuestion("vocab", "v-none", "A")).toBeNull();
   });
 });

@@ -1,0 +1,562 @@
+[
+  {
+    "difficulty": 4,
+    "id": "r0411",
+    "type": "toeic-part7",
+    "title": "Double passage: Coupon terms and customer e-mail about a receipt",
+    "passage": "【Document 1: Coupon】\nGreenleaf Home & Garden — 20% Off Coupon\nValid April 1–30 on one regular-priced item per visit. Not valid on sale items, gift cards, or outdoor furniture. Cannot be combined with other offers. Present this coupon at the register before payment. Coupons are not accepted for online orders.\n\n【Document 2: E-mail】\nTo: Greenleaf Customer Care\nFrom: Sam Ortega\nDate: April 22\nSubject: Coupon not honored\n\nI visited your store on April 20 with the coupon above and chose a ceramic flowerpot at its regular price and a patio chair. The cashier applied the discount to the flowerpot but refused it for the chair, which I thought was a mistake. I would also like to know whether I can use the coupon again on my next visit, since I have not yet used it online.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:クーポン】\nグリーンリーフ・ホーム&ガーデン — 20%割引クーポン\n4月1日〜30日に有効で、1回の来店につき、通常価格の商品1点が対象です。セール品、ギフトカード、屋外用の家具には使えません。ほかの割引との併用はできません。お支払いの前に、レジでこのクーポンを提示してください。オンライン注文ではクーポンをお使いいただけません。\n\n【文書2:メール】\n宛先:グリーンリーフ お客様係\n差出人:サム・オルテガ\n日付:4月22日\n件名:クーポンが使えませんでした\n\n4月20日に上記のクーポンを持って来店し、通常価格の陶器の植木鉢と、庭用の椅子を選びました。レジ係は植木鉢には割引を適用しましたが、椅子には適用を断り、私はそれを誤りだと思いました。また、まだオンラインでは使っていないので、次の来店でもう一度クーポンを使えるかどうか知りたいです。",
+    "questions": [
+      {
+        "question": "Why was the discount probably not applied to the patio chair?",
+        "choices": [
+          "The chair was on sale.",
+          "Only gift cards could be discounted.",
+          "Outdoor furniture is excluded from the coupon.",
+          "The coupon had expired."
+        ],
+        "answer": "C",
+        "explanation": "文書1に「Not valid on … outdoor furniture」とあり、庭用の椅子はこれにあたる。文書2では、植木鉢は通常価格で、割引が適用されたと書かれている。"
+      },
+      {
+        "question": "What can be inferred about the flowerpot?",
+        "choices": [
+          "It was part of another offer.",
+          "It was a regular-priced item.",
+          "It was bought online.",
+          "It was a gift card."
+        ],
+        "answer": "B",
+        "explanation": "文書2に「chose a ceramic flowerpot at its regular price」とあり、文書1は通常価格の商品1点が対象。"
+      },
+      {
+        "question": "What is Mr. Ortega's question about the coupon?",
+        "choices": [
+          "Whether it can be used again on a later visit",
+          "Whether it can be used for online orders",
+          "Whether it will be extended to May",
+          "Whether it applies to gift cards"
+        ],
+        "answer": "A",
+        "explanation": "文書2の最後に「whether I can use the coupon again on my next visit」とある。オンラインでは使えないと文書1が述べているが、これは彼が尋ねた内容ではない。"
+      },
+      {
+        "question": "Which statement is true about the coupon?",
+        "choices": [
+          "It is valid for one item per visit.",
+          "It is valid until May 15.",
+          "It was used by Mr. Ortega online.",
+          "It can be combined with other offers."
+        ],
+        "answer": "A",
+        "explanation": "文書1に「one regular-priced item per visit」とある。併用はできず、有効期間は4月30日まで、オンラインでは使えない。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0412",
+    "type": "toeic-part7",
+    "title": "Double passage: Apartment listing and inquiry e-mail",
+    "passage": "【Document 1: Listing】\nParkview Apartments — Unit 3B\nBright one-bedroom apartment on the third floor. Monthly rent: $1,350, including water. Available June 1. Heating and electricity are paid by the tenant. Pets: cats allowed with a one-time $200 deposit; dogs are not permitted. A one-year lease is required. Showings by appointment only.\n\n【Document 2: E-mail】\nTo: Parkview Apartments\nFrom: Leah Brooks\nDate: May 4\nSubject: Unit 3B\n\nI am interested in Unit 3B. I have a small dog that weighs about five kilograms, and I wonder if there is any flexibility in the pet policy. I can move in on June 1, but I am hoping to sign a six-month lease because I may be transferred next year. I would like to see the apartment on Saturday morning.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:物件情報】\nパークビュー・アパートメンツ — 3B号室\n3階の明るい1ベッドルームの部屋。月額の家賃は、水道代込みで1,350ドル。6月1日から入居できます。暖房と電気は借り主の負担です。ペット:猫は、1回限りの200ドルの敷金で可。犬は不可です。契約期間は1年が必要です。内見は予約制です。\n\n【文書2:メール】\n宛先:パークビュー・アパートメンツ\n差出人:リア・ブルックス\n日付:5月4日\n件名:3B号室について\n\n3B号室に関心があります。体重約5キロの小型犬を飼っているので、ペットの規則に融通がきくかどうかを知りたいです。6月1日に入居できますが、来年転勤するかもしれないので、6か月の契約を希望しています。土曜日の午前に部屋を見たいです。",
+    "questions": [
+      {
+        "question": "Which of Ms. Brooks's requests conflicts with the listing?",
+        "choices": [
+          "Moving in on June 1",
+          "Seeing the apartment by appointment",
+          "Keeping a small dog",
+          "Asking about the pet policy"
+        ],
+        "answer": "C",
+        "explanation": "文書1は「dogs are not permitted」。ブルックスさんは犬を飼いたいと述べている。入居日は6月1日で、内見も予約制の範囲内。"
+      },
+      {
+        "question": "What lease length does Ms. Brooks prefer?",
+        "choices": [
+          "Month to month",
+          "One year",
+          "Two years",
+          "Six months"
+        ],
+        "answer": "D",
+        "explanation": "文書2に「hoping to sign a six-month lease」とあるが、文書1は「A one-year lease is required」と述べており、希望は掲載条件と合わない。"
+      },
+      {
+        "question": "What is included in the monthly rent?",
+        "choices": [
+          "Heating",
+          "Water",
+          "Electricity",
+          "Parking"
+        ],
+        "answer": "B",
+        "explanation": "文書1に「Monthly rent: $1,350, including water」とあり、暖房と電気は借り主の負担。"
+      },
+      {
+        "question": "Why does Ms. Brooks want a shorter lease?",
+        "choices": [
+          "She might be transferred next year.",
+          "She plans to buy a house.",
+          "She dislikes the neighborhood.",
+          "The rent is too high."
+        ],
+        "answer": "A",
+        "explanation": "文書2に「I may be transferred next year」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0413",
+    "type": "toeic-part7",
+    "title": "Double passage: Flight schedule change and passenger e-mail",
+    "passage": "【Document 1: Notice】\nSkyline Air — Schedule Change Notice\nFlight SK218 (Denver to Seattle) will depart at 4:15 P.M. instead of 2:40 P.M. on Friday, March 7. The new arrival time is 6:05 P.M. Passengers who cannot travel at the new time may rebook free of charge or request a full refund until March 5. Meal vouchers will be given to anyone waiting more than two hours at the airport.\n\n【Document 2: E-mail】\nTo: Skyline Air Customer Service\nFrom: Hiroshi Tanaka\nDate: March 3\nSubject: SK218\n\nI was booked on SK218 on March 7 and then on a connecting flight to Vancouver that leaves Seattle at 6:30 P.M. With the new schedule, I am afraid that I will not make my connection. Could you move me to an earlier flight, or tell me what other options I have?",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:お知らせ】\nスカイライン航空 — 運航予定変更のお知らせ\n3月7日金曜日のSK218便(デンバー発シアトル行き)は、午後2時40分ではなく、午後4時15分に出発します。新しい到着時刻は午後6時5分です。新しい時刻で旅行できないお客様は、3月5日まで、無料で予約を変更するか、全額の払い戻しを請求できます。空港で2時間を超えて待つお客様には、食事券をお渡しします。\n\n【文書2:メール】\n宛先:スカイライン航空 お客様サービス\n差出人:田中 浩\n日付:3月3日\n件名:SK218便について\n\n3月7日のSK218便と、そのあとシアトルを午後6時30分に出るバンクーバー行きの乗り継ぎ便を予約しています。新しい予定では、乗り継ぎに間に合わないのではと心配です。もっと早い便に移していただくか、ほかにどのような選択肢があるか教えていただけませんか。",
+    "questions": [
+      {
+        "question": "What is the main change announced in the notice?",
+        "choices": [
+          "The refund policy",
+          "The meal service",
+          "The flight's departure time",
+          "The flight's destination"
+        ],
+        "answer": "C",
+        "explanation": "文書1に「will depart at 4:15 P.M. instead of 2:40 P.M.」とある。"
+      },
+      {
+        "question": "Why is Mr. Tanaka worried?",
+        "choices": [
+          "He missed the airline's notice.",
+          "He may miss his connecting flight.",
+          "His ticket is for the wrong date.",
+          "He wants a refund."
+        ],
+        "answer": "B",
+        "explanation": "文書2に「I am afraid that I will not make my connection」とある。新しい到着は6:05で、乗り継ぎ便は6:30発。"
+      },
+      {
+        "question": "By what date can Mr. Tanaka request a refund?",
+        "choices": [
+          "March 8",
+          "March 3",
+          "March 7",
+          "March 5"
+        ],
+        "answer": "D",
+        "explanation": "文書1に「request a full refund until March 5」とある。"
+      },
+      {
+        "question": "What can be inferred about the connecting flight to Vancouver?",
+        "choices": [
+          "It is not operated by any airline.",
+          "It was also rescheduled by Skyline Air.",
+          "It departs shortly after SK218's new arrival time.",
+          "It departs before SK218 lands."
+        ],
+        "answer": "C",
+        "explanation": "新しい到着は6:05 P.M.(文書1)、乗り継ぎ便は6:30 P.M.発(文書2)なので、SK218が着いた少しあとに出発する。乗り継ぎ便が変更されたとは、どちらの文書にも書かれていない。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0414",
+    "type": "toeic-part7",
+    "title": "Double passage: Software update announcement and help desk request",
+    "passage": "【Document 1: Announcement】\nIT Department — Scheduled Update\nOn Saturday, September 14, the company e-mail system will be updated. The update will take place between 10:00 P.M. and 2:00 A.M. During this time, e-mail will not be available and calendar invitations cannot be sent. Employees using mobile devices should update the mail application before the date; otherwise, they may not be able to log in afterward. Please contact the help desk with any questions.\n\n【Document 2: Help desk request】\nSubmitted by: Clara Jensen, Sales\nDate: September 16\nIssue: Since the update I can read e-mail on my laptop, but my phone says \"Login failed.\" I did not update the mail application beforehand because I was traveling. Please advise.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:お知らせ】\n情報システム部 — 予定されている更新\n9月14日土曜日に、社内のメールシステムを更新します。更新は午後10時から午前2時の間に行います。この間、メールは使えず、予定表の招待状も送れません。携帯端末を使っている従業員は、日付の前に、メールのアプリを更新してください。そうしないと、更新後にログインできない可能性があります。ご質問は、ヘルプデスクにお問い合わせください。\n\n【文書2:ヘルプデスクへの依頼】\n提出者:営業部 クララ・ジェンセン\n日付:9月16日\n問題:更新後、ノートパソコンでは電子メールを読めますが、携帯電話では「ログインに失敗しました」と表示されます。出張中だったので、事前にメールのアプリを更新しませんでした。ご指示をお願いします。",
+    "questions": [
+      {
+        "question": "What will employees be unable to do during the update?",
+        "choices": [
+          "Print documents",
+          "Use e-mail",
+          "Use laptops",
+          "Visit the help desk"
+        ],
+        "answer": "B",
+        "explanation": "文書1に「e-mail will not be available and calendar invitations cannot be sent」とある。"
+      },
+      {
+        "question": "What was Ms. Jensen supposed to do before September 14?",
+        "choices": [
+          "Update the mail application on her phone",
+          "Visit the IT Department",
+          "Delete old e-mail",
+          "Contact the help desk by phone"
+        ],
+        "answer": "A",
+        "explanation": "文書1に、携帯端末の従業員は「update the mail application before the date」とある。"
+      },
+      {
+        "question": "Why did Ms. Jensen's phone fail to log in?",
+        "choices": [
+          "Her laptop was broken.",
+          "The e-mail system was still being updated.",
+          "She forgot her password.",
+          "She did not update the application in advance."
+        ],
+        "answer": "D",
+        "explanation": "文書2に、出張中で事前に更新しなかったとあり、文書1でその場合はログインできない可能性があると警告されている。"
+      },
+      {
+        "question": "What can be inferred about the update?",
+        "choices": [
+          "It was held in the afternoon.",
+          "It was canceled.",
+          "It was completed before September 16.",
+          "It affected only laptops."
+        ],
+        "answer": "C",
+        "explanation": "文書2の9月16日の時点で、「Since the update」と、更新後の状況を書いている。更新は9月14日の夜から15日の未明の間に行われた。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0415",
+    "type": "toeic-part7",
+    "title": "Double passage: Gym membership policy and member e-mail",
+    "passage": "【Document 1: Policy】\nFit Point Gym — Membership Freeze Policy\nMembers may freeze their membership for a minimum of one month and a maximum of three months per year. Freeze requests must be submitted at least seven days before the next billing date. During a freeze, the monthly fee is waived, but a $5 administration charge applies. Members cannot use the facilities while frozen. Freezes cannot be backdated.\n\n【Document 2: E-mail】\nTo: Fit Point Gym\nFrom: Ravi Menon\nDate: August 12\nSubject: Freeze request\n\nI am having surgery next month and will not be able to exercise for about two months. My next billing date is August 15. Please freeze my membership starting September 1 for two months. I also hope to come on August 30 for a last workout.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:規定】\nフィット・ポイント・ジム — 会員資格の一時停止の規定\n会員は、1年に最短1か月、最長3か月、会員資格を一時停止できます。一時停止の申請は、次の請求日の少なくとも7日前までに提出しなければなりません。停止中は月会費が免除されますが、5ドルの事務手数料がかかります。停止中は施設を利用できません。一時停止を、さかのぼって適用することはできません。\n\n【文書2:メール】\n宛先:フィット・ポイント・ジム\n差出人:ラビ・メノン\n日付:8月12日\n件名:一時停止の依頼\n\n来月手術を受けるため、約2か月間、運動ができません。次の請求日は8月15日です。9月1日から2か月間、会員資格を停止してください。8月30日に、最後の運動に来られればと思っています。",
+    "questions": [
+      {
+        "question": "Why might Mr. Menon's request be a problem?",
+        "choices": [
+          "He plans to use the gym during the freeze.",
+          "He did not pay the $5 charge.",
+          "He asked for a freeze longer than three months.",
+          "He submitted the request fewer than seven days before the billing date."
+        ],
+        "answer": "D",
+        "explanation": "文書1は、請求日の少なくとも7日前までに申請が必要。文書2は8月12日で、請求日の8月15日まで3日しかない。"
+      },
+      {
+        "question": "What does the policy say about fees during a freeze?",
+        "choices": [
+          "Members pay half of the usual fee.",
+          "The monthly fee is waived but a small charge applies.",
+          "There is no charge of any kind.",
+          "Members pay double the fee."
+        ],
+        "answer": "B",
+        "explanation": "文書1に「the monthly fee is waived, but a $5 administration charge applies」とある。"
+      },
+      {
+        "question": "How long is Mr. Menon's requested freeze?",
+        "choices": [
+          "Two months",
+          "Four months",
+          "Three months",
+          "One month"
+        ],
+        "answer": "A",
+        "explanation": "文書2に「freeze my membership starting September 1 for two months」とある。1〜3か月の範囲内。"
+      },
+      {
+        "question": "What can be inferred about Mr. Menon's planned workout on August 30?",
+        "choices": [
+          "It would take place during the freeze.",
+          "It must be paid separately.",
+          "It would take place before the freeze starts.",
+          "It is not allowed under any condition."
+        ],
+        "answer": "C",
+        "explanation": "停止は9月1日から。8月30日はその前なので、停止の開始前に運動できる。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0416",
+    "type": "toeic-part7",
+    "title": "Double passage: Seminar flyer and confirmation e-mail",
+    "passage": "【Document 1: Flyer】\nSmall Business Marketing Seminar\nSaturday, October 19, 9:30 A.M.–12:30 P.M., Harbor Community Center, Room 4\nSpeakers: Natalia Ruiz (Social media) and Peter Oh (Local advertising)\nRegistration: $30 in advance, $40 at the door. Coffee and snacks included. Seating is limited to 60 participants.\n\n【Document 2: E-mail】\nTo: Anita Shah\nFrom: Harbor Community Center\nDate: October 10\nSubject: Registration confirmation\n\nThank you for registering for the Small Business Marketing Seminar. Please note that because of a scheduling conflict, the seminar will now be held in Room 6, which is on the second floor. The start time and the speakers remain the same. Your payment of $30 has been received. Please bring this e-mail with you.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:チラシ】\n中小企業のためのマーケティング講座\n10月19日土曜日、午前9時30分〜午後0時30分、ハーバー・コミュニティセンター 4号室\n講師:ナタリア・ルイス(ソーシャルメディア)、ピーター・オー(地域の広告)\n参加費:事前なら30ドル、当日は40ドル。コーヒーと軽食付き。席は60人までです。\n\n【文書2:メール】\n宛先:アニータ・シャー\n差出人:ハーバー・コミュニティセンター\n日付:10月10日\n件名:登録の確認\n\n中小企業のためのマーケティング講座にご登録いただき、ありがとうございます。日程の都合で、講座は2階の6号室で行うことになりましたので、ご注意ください。開始時刻と講師は変わりません。30ドルのお支払いを確認しました。このメールをお持ちください。",
+    "questions": [
+      {
+        "question": "What has changed about the seminar?",
+        "choices": [
+          "The location of the room",
+          "The start time",
+          "One of the speakers",
+          "The registration fee"
+        ],
+        "answer": "A",
+        "explanation": "文書2に「the seminar will now be held in Room 6」とあり、開始時刻と講師は変わらない。"
+      },
+      {
+        "question": "What can be inferred about Ms. Shah?",
+        "choices": [
+          "She will pay at the door.",
+          "She works at the community center.",
+          "She is one of the speakers.",
+          "She registered before the day of the seminar."
+        ],
+        "answer": "D",
+        "explanation": "文書2で30ドルを受け取ったとあり、文書1では30ドルは事前の登録料(当日は40ドル)。"
+      },
+      {
+        "question": "What is NOT included in the registration fee, according to the flyer?",
+        "choices": [
+          "A seat",
+          "Lunch",
+          "Snacks",
+          "Coffee"
+        ],
+        "answer": "B",
+        "explanation": "文書1は「Coffee and snacks included」だけで、昼食には触れていない。"
+      },
+      {
+        "question": "What is Ms. Shah asked to do?",
+        "choices": [
+          "Pay an additional $10",
+          "Bring the e-mail to the seminar",
+          "Arrive an hour early",
+          "Contact the speakers"
+        ],
+        "answer": "B",
+        "explanation": "文書2の最後に「Please bring this e-mail with you」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0417",
+    "type": "toeic-part7",
+    "title": "Double passage: Restaurant review and owner's reply",
+    "passage": "【Document 1: Review】\nThe Copper Spoon — A Mixed Experience\nReviewed by Elaine Foster\nThe Copper Spoon has been praised for its seasonal menu, and my roasted vegetable dish was indeed excellent. However, the service was slow; we waited 40 minutes for our main courses, and the dining room was far from full. Prices are reasonable, and the dessert menu is worth exploring. I would return, but only if the kitchen can improve its timing.\n\n【Document 2: Letter】\nDear Ms. Foster,\nThank you for your honest review. I regret that your dinner on Saturday was delayed. Our head chef was away that night, and a new cook was handling the kitchen. Since then, we have added a second person to the evening shift. I would be pleased to offer you and a guest dessert on the house the next time you visit.\nSincerely,\nMarco Bellini, Owner",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:レビュー】\nカッパー・スプーン — 評価が分かれる体験\n評者:エレイン・フォスター\nカッパー・スプーンは、季節のメニューが評判で、私のロースト野菜の料理は確かにすばらしかった。しかし、サービスは遅く、メインの料理を40分待たされ、しかも客席は満席にはほど遠かった。価格は手ごろで、デザートのメニューは試す価値がある。また行きたいが、それは、厨房が時間の配分を改善できればの話だ。\n\n【文書2:手紙】\nフォスター様\n率直なレビューをありがとうございます。土曜日のお食事が遅くなりましたことを、遺憾に思います。その夜は、料理長が不在で、新しい調理人が厨房を担当していました。それ以降、夜の勤務に、もう1人を加えました。次にお越しの際は、お連れ様とご一緒に、デザートを無料で提供させていただきます。\nオーナー マルコ・ベリーニ",
+    "questions": [
+      {
+        "question": "What did the reviewer like about the restaurant?",
+        "choices": [
+          "The speed of service",
+          "The quiet music",
+          "The low prices only",
+          "The roasted vegetable dish"
+        ],
+        "answer": "D",
+        "explanation": "文書1に「my roasted vegetable dish was indeed excellent」とある。サービスの速さは不満の点。"
+      },
+      {
+        "question": "Why was the dinner delayed, according to the owner?",
+        "choices": [
+          "A new cook was handling the kitchen.",
+          "There was a power failure.",
+          "The dessert menu was changed.",
+          "The restaurant was too full."
+        ],
+        "answer": "A",
+        "explanation": "文書2に「a new cook was handling the kitchen」とある。文書1は「the dining room was far from full」と書いており、混雑が理由ではない。"
+      },
+      {
+        "question": "What has the restaurant done since the review?",
+        "choices": [
+          "Replaced the head chef",
+          "Closed on Saturdays",
+          "Added a second person to the evening shift",
+          "Lowered its prices"
+        ],
+        "answer": "C",
+        "explanation": "文書2に「we have added a second person to the evening shift」とある。"
+      },
+      {
+        "question": "What does Mr. Bellini offer Ms. Foster?",
+        "choices": [
+          "A refund of her dinner",
+          "A discount on main courses",
+          "Free desserts on her next visit",
+          "A cooking class"
+        ],
+        "answer": "C",
+        "explanation": "文書2に「dessert on the house the next time you visit」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0418",
+    "type": "toeic-part7",
+    "title": "Double passage: Newsletter item and correction e-mail",
+    "passage": "【Document 1: Newsletter】\nBrightfield Employee News — June Issue\nCongratulations to the Marketing Department, which won this year's Team Excellence Award! The award will be presented at the company picnic on Saturday, July 12, at Lakeside Park. All employees and their families are welcome. Please register for the picnic by June 27 using the form on the intranet.\n\n【Document 2: E-mail】\nTo: All Staff\nFrom: Joanne Park, Communications\nDate: June 20\nSubject: Correction to the June newsletter\n\nThe June newsletter contained an error. The company picnic will be held on Saturday, July 19, not July 12, because the park is reserved on the earlier date. The location and the registration deadline are unchanged. We apologize for any confusion.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:社内ニュース】\nブライトフィールド社員ニュース — 6月号\n今年のチーム優秀賞を受賞した、マーケティング部におめでとうございます! 賞は、7月12日土曜日に、レイクサイド公園で開かれる社内ピクニックで贈られます。全従業員とご家族が参加できます。6月27日までに、イントラネットの申込書で、ピクニックに登録してください。\n\n【文書2:メール】\n宛先:全従業員\n差出人:広報部 ジョアン・パーク\n日付:6月20日\n件名:6月号のニュースの訂正\n6月号のニュースに誤りがありました。社内ピクニックは、7月12日ではなく、7月19日土曜日に開催します。早い日付は公園が予約されているためです。場所と登録の締め切りは変わりません。混乱をおかけしたことをおわびします。",
+    "questions": [
+      {
+        "question": "What is the purpose of the e-mail?",
+        "choices": [
+          "To correct the date of an event",
+          "To change the location of the picnic",
+          "To cancel the picnic",
+          "To announce a new award"
+        ],
+        "answer": "A",
+        "explanation": "文書2に「The company picnic will be held on Saturday, July 19, not July 12」とある。場所は変わっていない。"
+      },
+      {
+        "question": "When will the Team Excellence Award most likely be presented?",
+        "choices": [
+          "July 12",
+          "July 19",
+          "June 20",
+          "June 27"
+        ],
+        "answer": "B",
+        "explanation": "賞は社内ピクニックで贈られる(文書1)。そのピクニックは7月19日に変更された(文書2)。"
+      },
+      {
+        "question": "By what date should employees register for the picnic?",
+        "choices": [
+          "July 19",
+          "June 20",
+          "July 12",
+          "June 27"
+        ],
+        "answer": "D",
+        "explanation": "文書1に「register … by June 27」、文書2に「the registration deadline are unchanged」とある。"
+      },
+      {
+        "question": "Why was the date changed?",
+        "choices": [
+          "The park is reserved on the original date.",
+          "The weather forecast was poor.",
+          "Many employees could not attend.",
+          "The department won the award earlier."
+        ],
+        "answer": "A",
+        "explanation": "文書2に「because the park is reserved on the earlier date」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0419",
+    "type": "toeic-part7",
+    "title": "Double passage: Warranty terms and repair request",
+    "passage": "【Document 1: Warranty】\nAquaPure Water Filters — Limited Warranty\nThis product is warranted against defects in materials and workmanship for two years from the date of purchase. The warranty does not cover filter cartridges, damage caused by misuse, or products opened by anyone other than an authorized technician. To make a claim, send the product with the original receipt to the address below. Shipping to the service center is paid by the customer; return shipping is paid by AquaPure.\n\n【Document 2: E-mail】\nTo: AquaPure Service\nFrom: Nina Alvarez\nDate: November 9\nSubject: Leaking filter housing\n\nThe housing of my filter, bought on January 15 last year, has started to leak. I have not opened or modified it. I still have the receipt. Please tell me how to send it to you, and whether I will have to pay for anything.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:限定保証】\nアクアピュア浄水フィルター — 限定保証\nこの製品は、購入日から2年間、材料と製造上の欠陥について保証されます。フィルターのカートリッジ、誤った使用による破損、認定された技術者以外の人が開けた製品は、保証の対象外です。申請するには、製品を、元のレシートとともに、下記の住所へ送ってください。サービスセンターへの送料はお客様の負担、返送の送料はアクアピュアの負担です。\n\n【文書2:メール】\n宛先:アクアピュア・サービス\n差出人:ニーナ・アルバレス\n日付:11月9日\n件名:フィルターの本体が水漏れしています\n\n昨年の1月15日に買った、フィルターの本体から、水漏れが始まりました。開けたり、手を加えたりはしていません。レシートはまだあります。送る方法と、何か支払う必要があるかどうかを教えてください。",
+    "questions": [
+      {
+        "question": "Is Ms. Alvarez's product probably covered by the warranty?",
+        "choices": [
+          "No, because it is a filter cartridge.",
+          "No, because the warranty expired last year.",
+          "No, because she opened it.",
+          "Yes, because it is within two years of purchase and not misused."
+        ],
+        "answer": "D",
+        "explanation": "購入は昨年の1月15日で、11月9日は2年の保証期間内(文書1)。彼女は開けておらず、フィルターのカートリッジでもなく、本体の水漏れ。"
+      },
+      {
+        "question": "What must Ms. Alvarez send with the product?",
+        "choices": [
+          "A technician's report",
+          "The cartridge only",
+          "The original receipt",
+          "A photo of the leak"
+        ],
+        "answer": "C",
+        "explanation": "文書1に「send the product with the original receipt」とある。"
+      },
+      {
+        "question": "Who pays for shipping the product to the service center?",
+        "choices": [
+          "AquaPure",
+          "The customer",
+          "An authorized technician",
+          "The store"
+        ],
+        "answer": "B",
+        "explanation": "文書1に「Shipping to the service center is paid by the customer」とある。"
+      },
+      {
+        "question": "What is NOT covered by the warranty?",
+        "choices": [
+          "Defects in materials",
+          "Filter cartridges",
+          "Leaks caused by a manufacturing fault",
+          "Defects in workmanship"
+        ],
+        "answer": "B",
+        "explanation": "文書1は、カートリッジ、誤った使用による破損、技術者以外が開けた製品は保証の対象外としている。"
+      }
+    ]
+  },
+  {
+    "difficulty": 4,
+    "id": "r0420",
+    "type": "toeic-part7",
+    "title": "Double passage: Course catalog and manager's e-mail",
+    "passage": "【Document 1: Catalog】\nProfessional Development Courses — Spring Term\nBA101 Business Writing (Tuesdays, 6:00–8:00 P.M.) No prerequisite.\nFN210 Financial Reporting (Thursdays, 6:00–8:00 P.M.) Prerequisite: BA101 or equivalent experience.\nMK305 Digital Marketing (Wednesdays, 7:00–9:00 P.M.) Prerequisite: none; basic spreadsheet skills recommended.\nAll courses run for ten weeks and cost $450. Employees of partner companies receive a 15% discount.\n\n【Document 2: E-mail】\nTo: Training Office\nFrom: Diego Santos, Operations Manager\nDate: January 8\nSubject: Course for my team member\n\nMarta Lopez, who works under me, would like to take Financial Reporting this spring. She has five years of experience preparing reports at her previous company but has never taken a formal writing course. Our firm is a partner company. Can she be admitted?",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:講座一覧】\n社会人向け能力開発講座 — 春学期\nBA101 ビジネス文書(火曜日、午後6時〜8時)受講条件なし。\nFN210 財務報告(木曜日、午後6時〜8時)受講条件:BA101、または同等の経験。\nMK305 デジタル・マーケティング(水曜日、午後7時〜9時)受講条件なし。基本的な表計算の技能が望ましい。\nすべての講座は10週間で、費用は450ドルです。提携企業の従業員は15%割引になります。\n\n【文書2:メール】\n宛先:研修事務局\n差出人:業務部長 ディエゴ・サントス\n日付:1月8日\n件名:部下の受講について\n\n私の部下のマルタ・ロペスが、この春に財務報告を受講したいと考えています。彼女は、前の会社で5年間、報告書の作成を経験していますが、正式なビジネス文書の講座を受けたことはありません。当社は提携企業です。受講は認められますか。",
+    "questions": [
+      {
+        "question": "Why might Ms. Lopez be admitted to the Financial Reporting course?",
+        "choices": [
+          "She has relevant work experience.",
+          "She works for a partner company only.",
+          "She has already completed BA101.",
+          "Financial Reporting has no prerequisite."
+        ],
+        "answer": "A",
+        "explanation": "文書1で、FN210は「BA101 or equivalent experience」が条件。文書2で、彼女には5年間の報告書作成の経験がある。BA101は受講していない。"
+      },
+      {
+        "question": "On which day would Ms. Lopez attend the course she wants?",
+        "choices": [
+          "Friday",
+          "Wednesday",
+          "Thursday",
+          "Tuesday"
+        ],
+        "answer": "C",
+        "explanation": "彼女が希望するのは財務報告(FN210)で、文書1では木曜日。"
+      },
+      {
+        "question": "What can be inferred about Ms. Lopez's company?",
+        "choices": [
+          "It must pay $450 in advance.",
+          "It is located far from the school.",
+          "It offers BA101 to its employees.",
+          "It would receive a discount for her course."
+        ],
+        "answer": "D",
+        "explanation": "文書2で提携企業と述べられ、文書1で提携企業の従業員は15%割引になる。"
+      },
+      {
+        "question": "What is recommended for Digital Marketing, but not required?",
+        "choices": [
+          "Basic spreadsheet skills",
+          "A partner company",
+          "Five years of experience",
+          "A prerequisite course"
+        ],
+        "answer": "A",
+        "explanation": "文書1に「Prerequisite: none; basic spreadsheet skills recommended」とある。"
+      }
+    ]
+  }
+]

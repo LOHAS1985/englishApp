@@ -1,0 +1,404 @@
+[
+  {
+    "difficulty": 5,
+    "id": "r0421",
+    "type": "toeic-part7",
+    "title": "Triple passage: Hotel policy, change request, and hotel reply",
+    "passage": "【Document 1: Booking policy】\nLakeshore Inn — Reservation Policy\nReservations may be canceled or changed without charge up to 7 days before arrival. Within 7 days, one night's charge applies. Reservations made at the \"Advance Saver\" rate are non-refundable and cannot be changed. Breakfast is included except at the Advance Saver rate. Guests with a confirmed reservation may check in from 3:00 P.M.\n\n【Document 2: E-mail】\nTo: Lakeshore Inn\nFrom: Olivia Chen\nDate: May 10\nSubject: Reservation #5521\n\nI booked two nights from May 24 at the Advance Saver rate. Because my conference has been shortened, I would like to arrive on May 25 instead. Could you change the date? I would also like to confirm that breakfast is included, since I need to leave early on May 26.\n\n【Document 3: Reply】\nTo: Olivia Chen\nFrom: Lakeshore Inn\nDate: May 11\n\nThank you for your message. Because your booking was made at the Advance Saver rate, we cannot normally change the dates. However, as a courtesy, we will move your reservation to May 25 for one night only, with no additional fee. Please note that breakfast is not included in your rate, but you may add it at the front desk for a fee.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:予約の規定】\nレイクショア・イン — 予約の規定\n予約は、到着の7日前まで、無料で取り消しや変更ができます。7日前以内の場合は、1泊分の料金がかかります。「アドバンス・セーバー」料金で行った予約は払い戻しができず、変更もできません。朝食は、アドバンス・セーバー料金を除いて含まれます。予約が確定している宿泊客は、午後3時からチェックインできます。\n\n【文書2:メール】\n宛先:レイクショア・イン\n差出人:オリビア・チェン\n日付:5月10日\n件名:予約番号5521\n\nアドバンス・セーバー料金で、5月24日から2泊を予約しました。会議が短縮されたため、代わりに5月25日に到着したいと思います。日付を変更していただけますか。また、5月26日は早く出発する必要があるため、朝食が含まれているか確認したいです。\n\n【文書3:返信】\n宛先:オリビア・チェン\n差出人:レイクショア・イン\n日付:5月11日\n\nメッセージありがとうございます。お客様の予約はアドバンス・セーバー料金で行われているため、通常は日付を変更できません。しかし、特別な配慮として、追加料金なしで、1泊のみ、5月25日にご予約を移します。なお、お客様の料金には朝食が含まれていませんが、フロントで、有料で追加できます。",
+    "questions": [
+      {
+        "question": "Why would the hotel normally refuse Ms. Chen's request?",
+        "choices": [
+          "She asked within seven days of arrival.",
+          "Advance Saver reservations cannot be changed.",
+          "Breakfast was not available.",
+          "She did not provide a reservation number."
+        ],
+        "answer": "B",
+        "explanation": "文書1に「Advance Saver rate are non-refundable and cannot be changed」、文書3にも「we cannot normally change the dates」とある。"
+      },
+      {
+        "question": "What did the hotel agree to do?",
+        "choices": [
+          "Keep the original two nights and add breakfast free",
+          "Change the rate to a regular one",
+          "Move the reservation to one night starting May 25 without a fee",
+          "Refund the full amount"
+        ],
+        "answer": "C",
+        "explanation": "文書3に「move your reservation to May 25 for one night only, with no additional fee」とある。"
+      },
+      {
+        "question": "Is breakfast included in Ms. Chen's reservation?",
+        "choices": [
+          "Yes, for both nights",
+          "No, and it cannot be added",
+          "Yes, for one night",
+          "No, but it can be added for a fee"
+        ],
+        "answer": "D",
+        "explanation": "文書1でアドバンス・セーバー料金は朝食が含まれず、文書3で「you may add it at the front desk for a fee」とある。"
+      },
+      {
+        "question": "How many nights will Ms. Chen stay after the change?",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "None"
+        ],
+        "answer": "A",
+        "explanation": "文書3の「for one night only」。元は2泊(文書2)だが、変更後は1泊。"
+      },
+      {
+        "question": "What can be inferred about the hotel's policy?",
+        "choices": [
+          "It charges a fee for every change.",
+          "It requires check-in before noon.",
+          "It never changes dates under any circumstances.",
+          "It may sometimes make exceptions as a courtesy."
+        ],
+        "answer": "D",
+        "explanation": "文書1は変更不可としているが、文書3で「as a courtesy」特例を認めている。"
+      }
+    ]
+  },
+  {
+    "difficulty": 5,
+    "id": "r0422",
+    "type": "toeic-part7",
+    "title": "Triple passage: Store announcement, customer comment, and manager correction",
+    "passage": "【Document 1: Announcement】\nGreenway Market — Grand Opening\nGreenway Market will open its new store at 220 Elm Street on Saturday, March 15. Doors open at 8:00 A.M. The first 100 customers will receive a reusable shopping bag. Our bakery and flower counter will be open from the first day. Free parking is available behind the store.\n\n【Document 2: Customer comment】\nPosted by Hannah Wells, March 12\nI am excited about the new store, but I work Saturdays until 2:00 P.M. Will the bag giveaway continue on Sunday? Also, I read that the flower counter is part of the opening. My family loves fresh flowers, so I hope that is correct.\n\n【Document 3: Manager's reply】\nPosted by Tomás Rivera, Store Manager, March 13\nThank you for your interest. The bag giveaway will take place on Saturday only. Regarding the flower counter, we apologize for an error in the announcement: it will open on April 1 rather than on opening day. The bakery will open on March 15 as announced. The parking behind the store is free for the first month, and a small fee will apply afterward.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:お知らせ】\nグリーンウェイ・マーケット — グランドオープン\nグリーンウェイ・マーケットは、3月15日土曜日に、エルム通り220番地で新店舗を開店します。開店は午前8時です。先着100名のお客様に、繰り返し使える買い物袋を差し上げます。パン屋と花売り場も、初日から営業します。駐車場は、店の裏で無料です。\n\n【文書2:お客様の書き込み】\n投稿者:ハンナ・ウェルズ、3月12日\n新店舗を楽しみにしていますが、私は土曜日は午後2時まで働いています。買い物袋の配布は日曜日も続きますか。また、花売り場が開店の一部と読みました。家族は新鮮な花が大好きなので、その情報が正しいと期待しています。\n\n【文書3:店長の返信】\n投稿者:店長 トマス・リベラ、3月13日\nご関心をありがとうございます。買い物袋の配布は、土曜日のみです。花売り場については、お知らせに誤りがありましたことをおわびします。花売り場は開店日ではなく、4月1日に開きます。パン屋は、お知らせのとおり3月15日に開きます。店の裏の駐車場は、最初の1か月は無料で、その後は少額の料金がかかります。",
+    "questions": [
+      {
+        "question": "What did the manager correct from the announcement?",
+        "choices": [
+          "The opening date of the store",
+          "The opening date of the flower counter",
+          "The address of the store",
+          "The opening time of the bakery"
+        ],
+        "answer": "B",
+        "explanation": "文書3に「it will open on April 1 rather than on opening day」とある。パン屋は告知のとおり。"
+      },
+      {
+        "question": "Can Ms. Wells get a free bag if she arrives after work on Saturday?",
+        "choices": [
+          "Probably, because the giveaway is held at 2:00 P.M.",
+          "Yes, because the giveaway continues on Sunday.",
+          "Probably not, because the giveaway is limited to the first 100 customers on Saturday.",
+          "Yes, because bags are given to all customers."
+        ],
+        "answer": "C",
+        "explanation": "文書1は先着100名、文書3は配布は土曜日のみ。彼女は土曜日は午後2時まで働くので、先着100名には入れない可能性が高い。"
+      },
+      {
+        "question": "What is true about parking at the new store?",
+        "choices": [
+          "It is free for the first month.",
+          "It is free permanently.",
+          "It is not available.",
+          "It is available only for bakery customers."
+        ],
+        "answer": "A",
+        "explanation": "文書3に「free for the first month, and a small fee will apply afterward」とある。文書1の「Free parking」は、あとの訂正で期間が限定された。"
+      },
+      {
+        "question": "When will the bakery open?",
+        "choices": [
+          "March 12",
+          "April 1",
+          "March 15",
+          "March 13"
+        ],
+        "answer": "C",
+        "explanation": "文書3に「The bakery will open on March 15 as announced」とある。"
+      },
+      {
+        "question": "What does Ms. Wells want to know about the opening?",
+        "choices": [
+          "Whether the bakery sells bread",
+          "Whether the bag giveaway will be held on Sunday",
+          "The store's address",
+          "The price of flowers"
+        ],
+        "answer": "B",
+        "explanation": "文書2に「Will the bag giveaway continue on Sunday?」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 5,
+    "id": "r0423",
+    "type": "toeic-part7",
+    "title": "Triple passage: Job offer, applicant's questions, and HR reply",
+    "passage": "【Document 1: Offer letter】\nDear Mr. Ito,\nWe are pleased to offer you the position of Account Manager at Harmon Consulting, starting Monday, September 2. Your annual salary will be $68,000, paid monthly. You will be entitled to 15 days of paid vacation per year, which may be used after your first six months. Relocation assistance of up to $3,000 is available for employees moving more than 50 miles. Please reply by August 9.\nSincerely, Karen Wu, HR\n\n【Document 2: E-mail】\nTo: Karen Wu\nFrom: Daichi Ito\nDate: August 5\nSubject: Questions about the offer\n\nThank you for the offer. I currently live about 120 miles from the office and would need to move. Could the relocation assistance be paid before I start? Also, I have a family trip planned for early October. Could I take vacation then?\n\n【Document 3: Reply】\nTo: Daichi Ito\nFrom: Karen Wu\nDate: August 6\n\nRelocation assistance is reimbursed after you submit receipts, so it cannot be paid in advance. As for the trip, vacation days become available after six months, but in your case we can allow up to five unpaid days in October. Please let me know by August 9 whether you accept.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:採用の通知】\n伊藤様\nハーモン・コンサルティングのアカウント・マネージャーの職を、9月2日月曜日からの勤務で、お受けいただきたく、ご連絡いたします。年俸は68,000ドルで、月ごとに支払われます。年に15日の有給休暇の権利があり、最初の6か月のあとから使えます。50マイルを超えて引っ越す従業員には、最大3,000ドルの転居支援があります。8月9日までにご返信ください。\n人事部 カレン・ウー\n\n【文書2:メール】\n宛先:カレン・ウー\n差出人:伊藤 大地\n日付:8月5日\n件名:採用についての質問\nご採用の通知をありがとうございます。私は現在、会社から約120マイルのところに住んでおり、引っ越す必要があります。転居支援は、勤務が始まる前に支払っていただけますか。また、10月の初めに家族旅行を予定しています。そのときに休暇を取れますか。\n\n【文書3:返信】\n宛先:伊藤 大地\n差出人:カレン・ウー\n日付:8月6日\n転居支援は、領収書を提出されたあとに払い戻されるため、前払いはできません。旅行については、休暇の日数は6か月後に使えるようになりますが、伊藤様の場合は、10月に最大5日の無給の休みを認めることができます。8月9日までに、お受けになるかどうかをお知らせください。",
+    "questions": [
+      {
+        "question": "Is Mr. Ito eligible for relocation assistance?",
+        "choices": [
+          "Yes, but only after six months.",
+          "No, because it is only for managers.",
+          "No, because he lives within 50 miles.",
+          "Yes, because he must move more than 50 miles."
+        ],
+        "answer": "D",
+        "explanation": "文書1は50マイルを超えて引っ越す従業員が対象。文書2で彼は約120マイル離れた所に住み、引っ越す必要がある。"
+      },
+      {
+        "question": "When will the relocation assistance be paid?",
+        "choices": [
+          "On September 2",
+          "After six months",
+          "After he submits receipts",
+          "Before he starts"
+        ],
+        "answer": "C",
+        "explanation": "文書3に「reimbursed after you submit receipts, so it cannot be paid in advance」とある。"
+      },
+      {
+        "question": "What can Mr. Ito do in October?",
+        "choices": [
+          "Take up to five unpaid days off",
+          "Work from home",
+          "Start the job early",
+          "Take 15 paid vacation days"
+        ],
+        "answer": "A",
+        "explanation": "文書3に「we can allow up to five unpaid days in October」とある。有給休暇は6か月後(文書1)。"
+      },
+      {
+        "question": "What is true about paid vacation at Harmon Consulting?",
+        "choices": [
+          "It is limited to five days.",
+          "It is paid in cash at the end of the year.",
+          "It can be used from the first day of work.",
+          "Employees receive 15 days per year, usable after six months."
+        ],
+        "answer": "D",
+        "explanation": "文書1に「15 days of paid vacation per year, which may be used after your first six months」とある。"
+      },
+      {
+        "question": "By when must Mr. Ito respond to the offer?",
+        "choices": [
+          "August 5",
+          "August 9",
+          "August 6",
+          "September 2"
+        ],
+        "answer": "B",
+        "explanation": "文書1と文書3に、いずれも8月9日までとある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 5,
+    "id": "r0424",
+    "type": "toeic-part7",
+    "title": "Triple passage: Catering menu, event e-mail, and revised quote",
+    "passage": "【Document 1: Menu】\nHarbor Catering — Lunch Packages (per person)\nPackage A: sandwich, salad, and fruit — $14\nPackage B: pasta, salad, and dessert — $18\nPackage C: grilled fish or chicken, vegetables, and dessert — $24\nOrders of 30 or more receive free delivery. Vegetarian substitutions are free for Packages A and B; for Package C, a $3 surcharge applies.\n\n【Document 2: E-mail】\nTo: Harbor Catering\nFrom: Victor Lang\nDate: June 2\nSubject: Lunch for June 20\n\nI would like to order Package B for 40 guests at our training day. Five guests are vegetarian. Also, please deliver to our office on Pine Street at 12:00 noon.\n\n【Document 3: Revised quote】\nTo: Victor Lang\nFrom: Harbor Catering\nDate: June 3\n\nThank you for your order. Because the pasta dishes will be prepared with the vegetarian option at no extra cost, there is no additional charge for the five vegetarian guests. Delivery is free as your order exceeds 30. Please note that we cannot deliver exactly at 12:00 because of traffic restrictions on Pine Street from 11:30 to 12:30. We can deliver at 11:15 or at 12:45.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:メニュー】\nハーバー・ケータリング — ランチセット(1人分)\nセットA:サンドイッチ、サラダ、果物 — 14ドル\nセットB:パスタ、サラダ、デザート — 18ドル\nセットC:焼き魚または鶏肉、野菜、デザート — 24ドル\n30人分以上のご注文は、配送が無料です。ベジタリアン向けの変更は、セットAとBは無料で、セットCは3ドルの追加料金がかかります。\n\n【文書2:メール】\n宛先:ハーバー・ケータリング\n差出人:ビクター・ラング\n日付:6月2日\n件名:6月20日の昼食\n研修日に、40人分のセットBを注文したいです。5人はベジタリアンです。また、パイン通りの私たちの事務所に、正午12時に届けてください。\n\n【文書3:改訂した見積もり】\n宛先:ビクター・ラング\n差出人:ハーバー・ケータリング\n日付:6月3日\nご注文ありがとうございます。パスタの料理は、追加料金なしで、ベジタリアン用に調理できるため、5人のベジタリアンのお客様に、追加の料金はかかりません。ご注文は30人分を超えているので、配送は無料です。なお、パイン通りでは、11時30分から12時30分まで交通規制があるため、ちょうど12時にはお届けできません。11時15分または12時45分にお届けできます。",
+    "questions": [
+      {
+        "question": "Why is there no extra charge for the vegetarian guests?",
+        "choices": [
+          "Package B vegetarian substitutions are free.",
+          "Mr. Lang is a regular customer.",
+          "Only Package C has a surcharge for all guests.",
+          "The vegetarian meals are cheaper."
+        ],
+        "answer": "A",
+        "explanation": "文書1に「Vegetarian substitutions are free for Packages A and B」とあり、文書3でも追加料金なしとされている。"
+      },
+      {
+        "question": "Why is delivery free for Mr. Lang's order?",
+        "choices": [
+          "The office is close to the kitchen.",
+          "It is a Package C order.",
+          "The order is for 30 or more people.",
+          "The order was placed early."
+        ],
+        "answer": "C",
+        "explanation": "文書1に「Orders of 30 or more receive free delivery」とあり、40人分の注文。"
+      },
+      {
+        "question": "What problem does Harbor Catering point out?",
+        "choices": [
+          "The price has increased.",
+          "It cannot make a vegetarian option.",
+          "The order is too small.",
+          "It cannot deliver at the requested time."
+        ],
+        "answer": "D",
+        "explanation": "文書3に「we cannot deliver exactly at 12:00」とあり、通行の規制の時間帯が理由。"
+      },
+      {
+        "question": "Which delivery time did the caterer offer?",
+        "choices": [
+          "1:30 only",
+          "11:15 or 12:45",
+          "12:00 only",
+          "11:30 or 12:30"
+        ],
+        "answer": "B",
+        "explanation": "文書3の最後に「We can deliver at 11:15 or at 12:45」とある。"
+      },
+      {
+        "question": "What would be different if Mr. Lang had chosen Package C?",
+        "choices": [
+          "The dessert would be removed.",
+          "A surcharge would apply for vegetarian meals.",
+          "The order would need five days' notice.",
+          "Delivery would not be free."
+        ],
+        "answer": "B",
+        "explanation": "文書1に、セットCは「a $3 surcharge applies」とある。配送の無料は30人分以上で共通。"
+      }
+    ]
+  },
+  {
+    "difficulty": 5,
+    "id": "r0425",
+    "type": "toeic-part7",
+    "title": "Triple passage: Utility notice, resident e-mail, and company reply",
+    "passage": "【Document 1: Notice】\nRiverside Water Company — Planned Service Interruption\nWater service will be interrupted on Tuesday, November 12, from 9:00 A.M. to 3:00 P.M., in the area north of Cedar Avenue, so that pipes can be replaced. Residents are advised to store water in advance. Hospitals and care facilities will be supplied by tank trucks. If the work finishes early, service will be restored earlier.\n\n【Document 2: E-mail】\nTo: Riverside Water Company\nFrom: Esther Moreno\nDate: November 8\nSubject: Service interruption\n\nI live at 15 Cedar Avenue and I run a small day-care center from my home. I will need water for the children's lunch. Does the interruption affect my address? If so, can you provide an alternative?\n\n【Document 3: Reply】\nTo: Esther Moreno\nFrom: Riverside Water Company\nDate: November 9\n\nThank you for writing. Addresses on Cedar Avenue itself are outside the work area and will not be affected. Only addresses north of Cedar Avenue lose water. However, because the new pipe connects near your block, there may be a short drop in pressure for about an hour at some point between 9:00 and 11:00. We recommend that you prepare drinking water in advance.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:お知らせ】\nリバーサイド水道会社 — 予定されている断水\n11月12日火曜日の午前9時から午後3時まで、配管を交換するため、シーダー通りの北側の地域で断水します。住民の皆さまは、事前に水をためておくようお願いします。病院と介護施設には、タンク車で水を供給します。作業が早く終われば、早く復旧します。\n\n【文書2:メール】\n宛先:リバーサイド水道会社\n差出人:エスター・モレノ\n日付:11月8日\n件名:断水について\n私はシーダー通り15番地に住み、自宅で小さな託児所を営んでいます。子どもたちの昼食に水が必要です。この断水は、私の住所に影響しますか。影響するなら、代わりの方法を提供してもらえますか。\n\n【文書3:返信】\n宛先:エスター・モレノ\n差出人:リバーサイド水道会社\n日付:11月9日\nご連絡ありがとうございます。シーダー通り沿いの住所は、作業区域の外にあたり、影響はありません。水が止まるのは、シーダー通りの北側の住所だけです。ただし、新しい配管が、お客様の街区の近くでつながるため、午前9時から11時の間のどこかで、約1時間、水圧が少し下がるかもしれません。飲み水を、あらかじめ用意しておくことをお勧めします。",
+    "questions": [
+      {
+        "question": "Will Ms. Moreno lose water completely on November 12?",
+        "choices": [
+          "Yes, but tank trucks will supply her home.",
+          "No, and no change is expected at all.",
+          "Yes, from 9:00 A.M. to 3:00 P.M.",
+          "No, but there may be a short drop in water pressure."
+        ],
+        "answer": "D",
+        "explanation": "文書3に、シーダー通り沿いの住所は影響しないが「there may be a short drop in pressure for about an hour」とある。"
+      },
+      {
+        "question": "Who will be supplied by tank trucks?",
+        "choices": [
+          "Hospitals and care facilities",
+          "Restaurants",
+          "Day-care centers",
+          "All residents north of Cedar Avenue"
+        ],
+        "answer": "A",
+        "explanation": "文書1に「Hospitals and care facilities will be supplied by tank trucks」とある。託児所は含まれない。"
+      },
+      {
+        "question": "What does the company recommend to Ms. Moreno?",
+        "choices": [
+          "Contact the hospital",
+          "Close her day-care center",
+          "Prepare drinking water in advance",
+          "Use tank trucks"
+        ],
+        "answer": "C",
+        "explanation": "文書3に「We recommend that you prepare drinking water in advance」とある。"
+      },
+      {
+        "question": "What can be inferred about the water interruption?",
+        "choices": [
+          "It was canceled.",
+          "It will last two days.",
+          "It affects all of the city.",
+          "It affects only the area north of Cedar Avenue."
+        ],
+        "answer": "D",
+        "explanation": "文書1は「in the area north of Cedar Avenue」、文書3も北側の住所だけ水が止まるとある。"
+      },
+      {
+        "question": "Why might the water service return before 3:00 P.M.?",
+        "choices": [
+          "If Ms. Moreno calls",
+          "If the pipe work finishes early",
+          "If residents store water",
+          "If the hospital requests it"
+        ],
+        "answer": "B",
+        "explanation": "文書1に「If the work finishes early, service will be restored earlier」とある。"
+      }
+    ]
+  },
+  {
+    "difficulty": 5,
+    "id": "r0426",
+    "type": "toeic-part7",
+    "title": "Triple passage: Class schedule, student e-mail, and registrar's note",
+    "passage": "【Document 1: Schedule】\nWestbrook Evening College — Spanish Courses (Fall)\nSP101 Beginning Spanish: Mondays and Wednesdays, 6:30–8:00 P.M.\nSP201 Intermediate Spanish: Tuesdays and Thursdays, 6:30–8:00 P.M. (Prerequisite: SP101 completed with a grade of C or higher)\nRegistration closes Friday, August 30. Late registration is possible until the second class meeting for an additional $25 fee, but the prerequisite is always required.\n\n【Document 2: E-mail】\nTo: Registrar's Office\nFrom: Lena Hoffmann\nDate: September 4\nSubject: SP201\n\nI completed SP101 last spring with a grade of B. I missed the registration deadline because I was traveling. I would like to join SP201 if there is still space. Do I need to pay a fee?\n\n【Document 3: Registrar's note】\nTo: Lena Hoffmann\nFrom: Registrar's Office\nDate: September 5\n\nThank you for your message. SP201 started on Tuesday, September 3, and its second class meets on Thursday, September 5. Since you meet the prerequisite, you may still join under the late registration rule, but you must register before the second class begins today at 6:30 P.M. The $25 late fee applies.",
+    "script": null,
+    "situation": null,
+    "translation": "【文書1:時間割】\nウェストブルック夜間大学 — スペイン語講座(秋学期)\nSP101 初級スペイン語:月曜日と水曜日、午後6時30分〜8時\nSP201 中級スペイン語:火曜日と木曜日、午後6時30分〜8時(受講条件:SP101をC以上の成績で修了していること)\n登録は、8月30日金曜日に締め切ります。2回目の授業までは、追加の25ドルを払って、遅れて登録できますが、受講条件は常に必要です。\n\n【文書2:メール】\n宛先:教務課\n差出人:レナ・ホフマン\n日付:9月4日\n件名:SP201について\n昨年の春にSP101を、Bの成績で修了しました。旅行中で、登録の締め切りを過ぎてしまいました。まだ空きがあれば、SP201に参加したいです。料金はかかりますか。\n\n【文書3:教務課のメモ】\n宛先:レナ・ホフマン\n差出人:教務課\n日付:9月5日\nメッセージありがとうございます。SP201は9月3日火曜日に始まり、2回目の授業は、9月5日木曜日にあります。受講条件を満たしているので、遅れての登録の規則により、まだ参加できますが、本日午後6時30分に2回目の授業が始まる前に登録しなければなりません。25ドルの遅れの料金がかかります。",
+    "questions": [
+      {
+        "question": "Why can Ms. Hoffmann still join SP201?",
+        "choices": [
+          "The prerequisite is not required for late registration.",
+          "The registration deadline was extended.",
+          "She meets the prerequisite and registration is still allowed before the second class.",
+          "She is a returning teacher."
+        ],
+        "answer": "C",
+        "explanation": "文書1は、2回目の授業まで遅れて登録でき、受講条件は常に必要。彼女はSP101をBで修了(文書2)し、受講条件を満たす。"
+      },
+      {
+        "question": "What must Ms. Hoffmann do, and by when?",
+        "choices": [
+          "Register before 6:30 P.M. on September 5",
+          "Register by August 30",
+          "Pay a fee after the course ends",
+          "Attend the first class on September 3"
+        ],
+        "answer": "A",
+        "explanation": "文書3に、「register before the second class begins today at 6:30 P.M.」とある。"
+      },
+      {
+        "question": "How much is the late fee?",
+        "choices": [
+          "There is no fee",
+          "$30",
+          "$15",
+          "$25"
+        ],
+        "answer": "D",
+        "explanation": "文書1と文書3に、25ドルとある。"
+      },
+      {
+        "question": "On which days does SP201 meet?",
+        "choices": [
+          "Saturdays",
+          "Tuesdays and Thursdays",
+          "Mondays and Wednesdays",
+          "Fridays only"
+        ],
+        "answer": "B",
+        "explanation": "文書1に、SP201は「Tuesdays and Thursdays」とある。"
+      },
+      {
+        "question": "What can be inferred about SP201's second class?",
+        "choices": [
+          "It takes place on September 5.",
+          "It was canceled.",
+          "It takes place in the morning.",
+          "It takes place on September 10."
+        ],
+        "answer": "A",
+        "explanation": "文書3に「its second class meets on Thursday, September 5」とあり、文書1で授業は木曜日の夜。"
+      }
+    ]
+  }
+]

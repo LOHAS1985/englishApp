@@ -62,13 +62,20 @@ class QuestionExportTests {
     // 画面が開いた形式の分だけ読み込めるようにする
     Map<String, String> files = new TreeMap<>();
     files.put("grammar.json", render(grammar.all().stream().map(q -> choice(grammar, q)).toList()));
-    files.put("vocab.json", render(vocab.all().stream().map(q -> choice(vocab, q)).toList()));
+    // 語彙の4択は、通常の語彙(vocab.json)とイディオム(vocab-idiom.json。point が「イディオム(…)」)に分ける。
+    // 語彙の練習を開くたびに、イディオムの分まで読み込まないため
+    files.put("vocab.json", render(vocab.all().stream().filter(q -> !isIdiom(q)).map(q -> choice(vocab, q)).toList()));
+    files.put("vocab-idiom.json", render(vocab.all().stream().filter(QuestionExportTests::isIdiom).map(q -> choice(vocab, q)).toList()));
     Map<String, Map<String, String>> index = new LinkedHashMap<>();
     index.put("reading", splitByType("reading", reading, reading.all(), true, files));
     index.put("listening", splitByType("listening", listening, listening.all(), false, files));
     files.put("index.json", MAPPER.writeValueAsString(index) + "\n");
 
     check(files);
+  }
+
+  private static boolean isIdiom(ChoiceQuestion q) {
+    return q.point() != null && q.point().startsWith("イディオム");
   }
 
   /** 形式ごとのファイルを files に足し、セット ID → 形式の対応(index.json 用)を返す */

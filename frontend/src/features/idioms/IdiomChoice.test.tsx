@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -63,4 +63,107 @@ describe("イディオムの4択(日本語訳を選ぶ)", () => {
     await user.click(screen.getByRole("button", { name: "黄(あいまい)" }));
     expect(vi.mocked(api.setIdiomColor)).toHaveBeenCalled();
   });
+});
+
+describe("イディオムの4択(画面の動き)", () => {
+  beforeEach(() => {
+    vi.mocked(api.loadIdioms).mockResolvedValue(mine);
+  });
+  const make = (id: string, phrase: string, meaningJa: string, difficulty = 2): Idiom => ({
+    id,
+    phrase,
+    meaningJa,
+    example: `We **${phrase}** today.`,
+    exampleJa: `今日は${meaningJa}。`,
+    category: "句動詞",
+    level: "TOEIC",
+    difficulty,
+  });
+
+  // 訳に同じ漢字の語を含まない4つ(選択肢が必ず4つそろう)
+  const mine: Idiom[] = [
+    make("i001", "come up with", "〜を思いつく"),
+    make("i002", "call off", "〜を中止する"),
+    make("i003", "put up with", "〜を我慢する"),
+    make("i004", "in charge of", "〜を担当して"),
+  ];
+
+  /** 今出ている語句(題として出る1つ)を探す */
+  async function currentIdiom(): Promise<Idiom> {
+    const group = await screen.findByRole("group", { name: "日本語訳の選択肢" });
+    const phrase = await screen.findByText((_, el) => el?.tagName === "P" && mine.some((i) => el.textContent?.startsWith(i.phrase)));
+    const idiom = mine.find((i) => phrase.textContent?.startsWith(i.phrase));
+    expect(group).toBeTruthy();
+    return idiom!;
+  }
+
+  describe("イディオムの4択(日本語訳を選ぶ)", () => {
+    it("語句と水準を出し、日本語訳の選択肢を4つ出す(正解を含む)", async () => {
+      open();
+      const idiom = await currentIdiom();
+      expect(screen.getByText("1問目")).toBeTruthy();
+      expect(screen.getByText("730点")).toBeTruthy();
+      const options = within(screen.getByRole("group", { name: "日本語訳の選択肢" })).getAllByRole("button");
+      expect(options).toHaveLength(4);
+      expect(options.map((b) => b.textContent)).toContain(idiom.meaningJa);
+    });
+
+    it("正しい訳を選ぶと正解になり、記録を送り、例文と色の選択を出す", async () => {
+      open();
+      const idiom = await currentIdiom();
+      const user = userEvent.setup();
+      await user.click(screen.getByRole("button", { name: idiom.meaningJa }));
+
+      expect(screen.getByText("正解!")).toBeTruthy();
+      expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(idiom.id, idiom.id, expect.any(Number));
+      expect(screen.getByText(idiom.exampleJa)).toBeTruthy();
+      expect(screen.getByRole("button", { name: "青(覚えた)" })).toBeTruthy();
+      expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
+    });
+
+    it("違う訳を選ぶと不正解になり、選んだ訳のイディオムの ID も送り、赤が選ばれる", async () => {
+      open();
+      const idiom = await currentIdiom();
+      const wrong = mine.find((i) => i.id !== idiom.id && screen.queryByRole("button", { name: i.meaningJa }))!;
+      const user = userEvent.setup();
+      await user.click(screen.getByRole("button", { name: wrong.meaningJa }));
+
+      expect(screen.getByText("不正解")).toBeTruthy();
+      expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(idiom.id, wrong.id, expect.any(Number));
+      expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
+      // 解答後は、選択肢を押し直せない
+      expect(within(screen.getByRole("group", { name: "日本語訳の選択肢" })).getAllByRole("button").every((b) => (b as HTMLButtonElement).disabled)).toBe(true);
+    });
+
+    it("「次の問題」で、まだ出していない別のイディオムへ進む", async () => {
+      open();
+      const first = await currentIdiom();
+      const user = userEvent.setup();
+      await user.click(screen.getByRole("button", { name: first.meaningJa }));
+      await user.click(screen.getByRole("button", { name: "次の問題" }));
+
+      expect(await screen.findByText("2問目")).toBeTruthy();
+      const second = await currentIdiom();
+      expect(second.id).not.toBe(first.id);
+    });
+
+    it("出せるイディオムをすべて出したら、ホームに戻るよう案内する", async () => {
+      vi.mocked(api.loadIdioms).mockResolvedValue(mine.slice(0, 4));
+      open();
+      const user = userEvent.setup();
+      for (let n = 0; n < 4; n++) {
+        const idiom = await currentIdiom();
+        await user.click(screen.getByRole("button", { name: idiom.meaningJa }));
+        await user.click(screen.getByRole("button", { name: "次の問題" }));
+      }
+      expect(await screen.findByText(/ホームに戻るまでにすべて出しました/)).toBeTruthy();
+    });
+
+    it("読み込みに失敗したら、その文言を出す", async () => {
+      vi.mocked(api.loadIdioms).mockRejectedValue(new Error("イディオムを読み込めませんでした"));
+      open();
+      expect(await screen.findByText("イディオムを読み込めませんでした")).toBeTruthy();
+    });
+  });
+
 });
