@@ -12,6 +12,7 @@ import StatusNotice from "./shared/components/StatusNotice";
 // 使う頻度の低い画面は、開いたときに読み込む(最初に読み込む量を減らす)
 const Writing = lazy(() => import("./features/writing/Writing"));
 const Speaking = lazy(() => import("./features/speaking/Speaking"));
+const InterviewMock = lazy(() => import("./features/speaking/InterviewMock"));
 const Admin = lazy(() => import("./pages/Admin"));
 const MyPage = lazy(() => import("./pages/MyPage"));
 const Mock = lazy(() => import("./features/mock/Mock"));
@@ -54,6 +55,7 @@ export default function App() {
         <Route path="/vocab" element={<Vocab />} />
         <Route path="/listening" element={<Listening />} />
         <Route path="/speaking" element={<Speaking />} />
+        <Route path="/speaking/mock" element={<InterviewMock />} />
         <Route path="/mock" element={<Mock />} />
         <Route path="/mock/eiken" element={<Mock kind="eiken" />} />
         <Route path="/wordbook" element={<Wordbook />} />

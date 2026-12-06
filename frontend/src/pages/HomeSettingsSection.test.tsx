@@ -30,20 +30,22 @@ describe("ホームの表示の設定", () => {
 });
 
 describe("試験までの日数", () => {
-  it("TOEIC・英検の一次・二次を横並びで、日数だけ出す", () => {
-    render(<ExamCountdown today="2026-12-06" />);
-    const list = screen.getByRole("list", { name: "試験までの日数" });
-    expect(list.querySelectorAll("li")).toHaveLength(3);
-    expect(list.textContent).toContain("TOEICあと56日");
-    expect(list.textContent).toContain("英検 一次あと175日");
-    expect(list.textContent).toContain("英検 二次あと210日");
+  it("TOEICは1つ、英検は一次・二次の日数を出す", () => {
+    const { container } = render(
+      <>
+        <ExamCountdown exam="toeic" today="2026-12-06" />
+        <ExamCountdown exam="eiken" today="2026-12-06" />
+      </>,
+    );
+    expect(container.textContent).toContain("あと56日");
+    expect(container.textContent).toContain("一次 あと175日");
+    expect(container.textContent).toContain("二次 あと210日");
   });
 
   it("過ぎた試験は「終了」、当日は「今日」", () => {
-    render(<ExamCountdown today="2027-01-31" />);
-    const text = screen.getByRole("list", { name: "試験までの日数" }).textContent;
-    expect(text).toContain("TOEIC今日");
-    render(<ExamCountdown today="2027-08-01" />);
-    expect(screen.getAllByRole("list", { name: "試験までの日数" })[1].textContent).toContain("終了");
+    const { container } = render(<ExamCountdown exam="toeic" today="2027-01-31" />);
+    expect(container.textContent).toBe("今日");
+    const eiken = render(<ExamCountdown exam="eiken" today="2027-08-01" />);
+    expect(eiken.container.textContent).toBe("一次 終了二次 終了");
   });
 });

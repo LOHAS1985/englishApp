@@ -87,7 +87,10 @@ export const EXAM_MENUS: ExamMenu[] = [
       {
         skill: "スピーキング(二次)",
         icon: "🗣️",
-        items: [{ label: "面接練習", path: "/speaking" }],
+        items: [
+          { label: "面接練習", path: "/speaking" },
+          { label: "面接の通し模試", path: "/speaking/mock" },
+        ],
       },
       {
         skill: "模試(一次)",

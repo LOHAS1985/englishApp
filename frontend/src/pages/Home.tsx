@@ -30,13 +30,30 @@ const IDIOM_ACTIONS: CardAction[] = [
   { label: "一覧", path: "/idioms" },
 ];
 
+/** ホームのカードの見た目。色は付けず、全部そろえる */
+const CARD = "text-left rounded-lg border border-slate-200 bg-white shadow-sm px-4 py-2.5 transition-colors hover:border-slate-400";
+
+/** 題名だけのカード(押すとその機能へ) */
+function LinkCard({ label, icon, onClick }: { label: string; icon: string; onClick: () => void }) {
+  return (
+    <button onClick={onClick} className={CARD}>
+      <span className="flex items-center justify-between gap-2">
+        <span className="text-lg font-bold text-slate-900">{label}</span>
+        <span className="text-lg" aria-hidden>
+          {icon}
+        </span>
+      </span>
+    </button>
+  );
+}
+
 /** ホームの大分類。見出しの下にカードを並べる */
 function HomeGroup({ title, note, children }: { title: string; note: string; children: ReactNode }) {
   return (
     <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
       <h2 className="text-lg font-bold text-slate-900">{title}</h2>
       <p className="mb-3 text-sm text-slate-600">{note}</p>
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{children}</div>
+      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div>
     </section>
   );
 }
@@ -45,22 +62,18 @@ function HomeGroup({ title, note, children }: { title: string; note: string; chi
 function ActionCard({
   label,
   icon,
-  color,
   path,
-  note,
   actions,
 }: {
   label: string;
   icon: string;
-  color: string;
   path: string;
-  note?: string;
   actions: CardAction[];
 }) {
   const navigate = useNavigate();
   return (
     <div
-      className={`rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] flex flex-col ${color}`}
+      className={`${CARD} flex flex-col`}
       aria-label={label}
       role="group"
     >
@@ -71,14 +84,13 @@ function ActionCard({
             {icon}
           </span>
         </span>
-        {note && <span className="mt-1 block text-xs text-slate-800">{note}</span>}
       </button>
-      <div className="mt-3 flex flex-wrap gap-1.5">
+      <div className="mt-2 flex flex-wrap gap-1.5">
         {actions.map((a) => (
           <button
             key={a.path}
             onClick={() => navigate(a.path)}
-            className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-800 shadow-sm hover:bg-slate-100 transition-colors"
+            className="rounded-full border border-slate-200 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-800 hover:border-slate-400 transition-colors"
           >
             {a.label}
           </button>
@@ -117,79 +129,20 @@ export default function Home() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {!menu ? (
           <>
-            <ExamCountdown />
             {homeSettings.showTodayMenu && <TodayMenuSection />}
 
-            <HomeGroup title="試験対策" note="TOEIC・英検準1級のパート別の練習と模試">
+            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
               {EXAM_MENUS.map((m) => (
-                <button
-                  key={m.exam}
-                  onClick={() => setSearchParams({ exam: m.exam })}
-                  className={`text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] ${m.color}`}
-                >
+                <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
                   <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
+                  <ExamCountdown exam={m.exam} />
                 </button>
               ))}
-            </HomeGroup>
-
-            <HomeGroup title="単語帳・イディオム" note="語彙を4択・穴埋め・一覧で身につける">
-              <ActionCard
-                label="単語帳"
-                icon="📚"
-                color="bg-gradient-to-br from-[#84fab0] to-[#8fd3f4]"
-                path="/wordbook"
-                actions={WORDBOOK_ACTIONS}
-              />
-              <ActionCard
-                label="イディオム"
-                icon="💬"
-                color="bg-gradient-to-br from-[#f6d365] to-[#fda085]"
-                path="/idioms"
-                note="句動詞・慣用句・ビジネス語句"
-                actions={IDIOM_ACTIONS}
-              />
-            </HomeGroup>
-
-            <HomeGroup title="文法・読み物" note="教科書と物語で土台を固める">
-              <button
-                onClick={() => navigate("/grammar-book")}
-                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#fbc2eb] to-[#a6c1ee]"
-              >
-                <span className="flex items-center justify-between gap-2">
-                  <span className="text-lg font-bold text-slate-900">文法の教科書</span>
-                  <span className="text-lg" aria-hidden>
-                    📖
-                  </span>
-                </span>
-                <span className="mt-1 block text-xs text-slate-800">例文つきで、基礎から試験対策まで</span>
-              </button>
-
-              <button
-                onClick={() => navigate("/stories")}
-                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#e0c3fc] to-[#8ec5fc]"
-              >
-                <span className="flex items-center justify-between gap-2">
-                  <span className="text-lg font-bold text-slate-900">物語</span>
-                  <span className="text-lg" aria-hidden>
-                    📕
-                  </span>
-                </span>
-              </button>
-            </HomeGroup>
-
-            <HomeGroup title="見直し" note="間違えた問題を、答えと解説で見直す">
-              <button
-                onClick={() => navigate("/mistakes")}
-                className="text-left rounded-lg shadow-md p-4 transform transition hover:scale-[1.02] bg-gradient-to-br from-[#ff9a9e] to-[#fecfef]"
-              >
-                <span className="flex items-center justify-between gap-2">
-                  <span className="text-lg font-bold text-slate-900">間違えた問題</span>
-                  <span className="text-lg" aria-hidden>
-                    📝
-                  </span>
-                </span>
-                <span className="mt-1 block text-xs text-slate-800">文法・語彙・読解・リスニング</span>
-              </button>
+              <ActionCard label="単語帳" icon="📚" path="/wordbook" actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" icon="💬" path="/idioms" actions={IDIOM_ACTIONS} />
+              <LinkCard label="文法の教科書" icon="📖" onClick={() => navigate("/grammar-book")} />
+              <LinkCard label="物語" icon="📕" onClick={() => navigate("/stories")} />
+              <LinkCard label="間違えた問題" icon="📝" onClick={() => navigate("/mistakes")} />
             </HomeGroup>
 
             <WeeklyStatsSection />
