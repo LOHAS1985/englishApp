@@ -21,7 +21,10 @@ export function ColorSummary({ unit, counts }: { unit: string; counts: ColorCoun
       aria-label={`${n(counts.total)}${unit}(無色 ${n(counts.none)}・青 ${n(counts.blue)}・黄 ${n(counts.yellow)}・赤 ${n(counts.red)})`}
     >
       {n(counts.total)}
-      {unit}　⚪{n(counts.none)} 🔵{n(counts.blue)} 🟡{n(counts.yellow)} 🔴{n(counts.red)}
+      {unit}
+      <span className="ml-2">
+        ⚪{n(counts.none)} 🔵{n(counts.blue)} 🟡{n(counts.yellow)} 🔴{n(counts.red)}
+      </span>
     </span>
   );
 }
