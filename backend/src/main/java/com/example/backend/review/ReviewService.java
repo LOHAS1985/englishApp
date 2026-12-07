@@ -11,6 +11,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.function.Predicate;
 
 /**
  * 間違えた問題の間隔反復(語彙・文法)。間違えたら翌日に出し直し、復習日以降に正解するたびに
@@ -107,12 +108,14 @@ public class ReviewService {
   }
 
   /**
-   * 復習モードの出題。表示中の問題(exclude)以外で、復習日が最も古いものを返す。
+   * 復習モードの出題。表示中の問題(exclude)以外で、問題集にあって(exists)復習日が最も古いものを返す。
    * @throws IllegalArgumentException 今日の復習がもう無いとき(画面にメッセージを出す)
    */
-  public String pickDue(String feature, String exclude) {
+  public String pickDue(String feature, String exclude, Predicate<String> exists) {
+    // 問題集から外した問題の復習が残っていても、それを飛ばして出せるものを返す(出せない ID で 500 にしない)
     return dueIds(feature).stream()
         .filter(id -> !id.equals(exclude))
+        .filter(exists)
         .findFirst()
         .orElseThrow(() -> new IllegalArgumentException("今日の復習はすべて終わりました"));
   }

@@ -43,7 +43,7 @@ public class GrammarService {
    * @param exclude 画面に表示中の問題の ID(先読みで同じ問題を選ばないため)
    */
   public GrammarQuestion reviewQuestion(String exclude) {
-    String id = reviewService.pickDue("grammar", exclude);
+    String id = reviewService.pickDue("grammar", exclude, i -> questionBank.findById(i).isPresent());
     ChoiceQuestion q = questionBank.findById(id).orElseThrow();
     return new GrammarQuestion(q.id(), q.sentence(), q.choices(), questionBank.difficulty(q.id()), q.point());
   }

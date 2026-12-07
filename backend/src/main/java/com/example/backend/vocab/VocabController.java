@@ -42,7 +42,7 @@ public class VocabController {
    */
   @GetMapping("/question")
   public GrammarQuestion getQuestion(@RequestParam(required = false) String exclude) {
-    String id = reviewService.pickDue("vocab", exclude);
+    String id = reviewService.pickDue("vocab", exclude, i -> questionBank.findById(i).isPresent());
     ChoiceQuestion q = questionBank.findById(id).orElseThrow();
     return new GrammarQuestion(q.id(), q.sentence(), q.choices(), questionBank.difficulty(q.id()), q.point());
   }
