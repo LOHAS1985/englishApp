@@ -4,7 +4,7 @@ CLAUDE.md の表の、状態の詳しい説明。機能を追加・変更した�
 
 | 試験 | パート | アプリ側の機能 | 状態 |
 | --- | --- | --- | --- |
-| TOEIC | Part 1(写真描写) | Listening(`toeic-part1`) | **対応済**(54 セット。写真は Wikimedia Commons の CC0 を `frontend/public/listening/part1/` に置く。出典は解答後に表示。模試には未収録) |
+| TOEIC | Part 1(写真描写) | Listening(`toeic-part1`) | **対応済**(100 セット。写真は Wikimedia Commons の CC0 の実写だけを `frontend/public/listening/part1/` に置く。出典は解答後に表示。2026-12-07 に46セットを追加し、難易度は 1=10・2=21・3=29・4=23・5=17。追加分の音声は未生成で、生成するまでサーバー合成で再生する) |
 | TOEIC | Part 2(応答問題) | Listening(`toeic-part2`) | **対応済**(5問1セット・131セット。問いかけ・選択肢とも音声のみ。台本は設問から自動で組み立てる) |
 | TOEIC | Part 3・4(会話・説明文) | Listening(`questions/listening`) | **対応済**(問題集+音声生成、3人の会話・発言の意図・図表問題あり。米国英語の音声のみ) |
 | TOEIC | Part 5(短文穴埋め) | Grammar(`questions/grammar`) | **対応済**(語彙問題 224 問を含む。TOEIC 向けの語彙は単独のメニューを置かず、Part 5 で解く) |

@@ -36,14 +36,14 @@
     "script": null,
     "situation": null,
     "graphic": null,
-    "translation": "A: 人々が自転車で道路を横切っている。B: 数台の車が信号で止まっている。C: 群衆が舞台の前に集まっている。D: 大勢の人が横断歩道の近くを歩いている。",
+    "translation": "A: 人々が自転車で道路を横切っている。B: 数台の車が信号で止まっている。C: 群衆が大きな舞台の前に集まっている。D: 大勢の人が横断歩道の近くを歩いている。",
     "questions": [
       {
         "question": "Which statement best describes the picture?",
         "choices": [
           "Some people are riding bicycles across the road.",
           "Several cars are stopped at a traffic light.",
-          "A crowd is gathering in front of a stage.",
+          "A crowd is gathering in front of a large stage.",
           "Many people are walking near a crosswalk."
         ],
         "answer": "D",
@@ -118,12 +118,12 @@
   {
     "id": "l1355",
     "type": "toeic-part1",
-    "title": "Man wiping the hood of a car",
+    "title": "Man wiping a car",
     "passage": null,
     "script": null,
     "situation": null,
     "graphic": null,
-    "translation": "A: 男性が車にガソリンを入れている。B: 女性が車のトランクを開けている。C: 数台の車が通りでけん引されている。D: 男性が車のボンネットを拭いている。",
+    "translation": "A: 男性が車にガソリンを入れている。B: 女性が車のトランクを開けている。C: 数台の車が通りでけん引されている。D: 男性が車を拭いている。",
     "questions": [
       {
         "question": "Which statement best describes the picture?",
@@ -131,7 +131,7 @@
           "A man is filling a car with gas.",
           "A woman is opening the trunk of a car.",
           "Some cars are being towed down the street.",
-          "A man is wiping the hood of a car."
+          "A man is wiping a car."
         ],
         "answer": "D",
         "explanation": "写真では、赤いシャツの男性が黒い車のボンネットを布で拭いている。Dが正解。Aは給油していない。Bは女性もトランクも写っていない。Cのけん引されている車はない。"
@@ -297,13 +297,13 @@
     "script": null,
     "situation": null,
     "graphic": null,
-    "translation": "A: 花が歩道のバケツに生けられている。B: 女性がはさみで花を切っている。C: 男性が花を店に運び入れている。D: 植物がホースで水やりされている。",
+    "translation": "A: 花が歩道のバケツに生けられている。B: 女性が大きなはさみで花を切っている。C: 男性が花を店に運び入れている。D: 植物がホースで水やりされている。",
     "questions": [
       {
         "question": "Which statement best describes the picture?",
         "choices": [
           "Flowers have been arranged in buckets on a sidewalk.",
-          "A woman is cutting flowers with scissors.",
+          "A woman is cutting some flowers with a large pair of scissors.",
           "A man is carrying flowers into a store.",
           "Plants are being watered with a hose."
         ],
@@ -564,7 +564,7 @@
         "question": "Which statement best describes the picture?",
         "choices": [
           "A tailor is measuring a customer's arm.",
-          "Some sewing supplies are laid out beside a piece of fabric.",
+          "Some sewing supplies are laid out beside fabric.",
           "A sewing machine is being repaired on a table.",
           "Some clothes are being folded and packed in a box."
         ],
@@ -621,7 +621,7 @@
       {
         "question": "Which statement best describes the picture?",
         "choices": [
-          "A clock is hanging on the wall of a corridor.",
+          "A clock is hanging on a corridor wall.",
           "Patients are lying on beds along a hallway.",
           "A cleaner is mopping the floor of a hall.",
           "A nurse is pushing a cart past some doors."
@@ -732,15 +732,15 @@
     "script": null,
     "situation": null,
     "graphic": null,
-    "translation": "A: ウェイターがグラスにワインを注いでいる。B: 客が長いテーブルに着いている。C: 皿が厨房で洗われている。D: グラスがレストランのテーブルに並べられている。",
+    "translation": "A: ウェイターがテーブルでグラスにワインを注いでいる。B: 客が長いテーブルに着いている。C: 皿が厨房で洗われている。D: グラスがレストランのテーブルに並べられている。",
     "questions": [
       {
         "question": "Which statement best describes the picture?",
         "choices": [
-          "A waiter is pouring wine into some glasses.",
+          "A waiter is pouring wine into some glasses at a table.",
           "Customers are seated at a long table.",
           "Some dishes are being washed in a kitchen.",
-          "Some glasses have been set on a table in a restaurant."
+          "Some glasses have been set on a restaurant table."
         ],
         "answer": "D",
         "explanation": "写真では、レストランのテーブルにグラスや皿、ナプキンが並べられていて、人はいない。Dが正解。Aのウェイターはいない。Bは席に着いている客がいない。Cの厨房や皿洗いは写っていない。"
@@ -896,6 +896,441 @@
     "image": {
       "src": "listening/part1/l1381.jpg",
       "credit": "Just leaving (Unsplash) by Matt Howard thematthoward. CC0. https://commons.wikimedia.org/wiki/File:Just_leaving_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "l1382",
+    "type": "toeic-part1",
+    "title": "Worker walking across steel bars",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 作業員が鉄筋の上を歩いている。B: 男性がはしごを持って丘を登っている。C: 作業員が穴にコンクリートを流し込んでいる。D: クレーンが建物を所定の位置に持ち上げている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A worker is walking across some steel bars.",
+          "A man is carrying a ladder up a hill.",
+          "Some workers are pouring concrete into a hole.",
+          "A crane is lifting a building into place."
+        ],
+        "answer": "A",
+        "explanation": "写真では、ヘルメットをかぶった作業員が、並べた鉄筋の上を歩いている。Aが正解。Bのはしごや丘は写っていない。Cのコンクリートを流す作業は写っていない。Dのクレーンは写っていない。"
+      }
+    ],
+    "difficulty": 1,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1382.jpg",
+      "credit": "Worker at the old Othon palace hotel (Unsplash) by Guilherme Cunha guiccunha. CC0. https://commons.wikimedia.org/wiki/File:Worker_at_the_old_Othon_palace_hotel_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "l1383",
+    "type": "toeic-part1",
+    "title": "Cranes standing above a harbor",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 作業員がボートを水から引き上げている。B: 橋が船のために開けられている。C: 数基のクレーンが港の上にそびえている。D: 自転車が船に積み込まれている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Workers are lifting a boat out of the water.",
+          "A bridge is being opened for some ships.",
+          "Some cranes are standing above a harbor.",
+          "Bicycles are being loaded onto a ship."
+        ],
+        "answer": "C",
+        "explanation": "写真では、港の向こうに数基のクレーンが立っている。Cが正解。Aはボートを引き上げている人がいない。Bの橋は写っていない。Dの自転車は手前に止めてあるだけで、積み込まれてはいない。"
+      }
+    ],
+    "difficulty": 4,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1383.jpg",
+      "credit": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image by Fons Heijnsbroek. CC0. https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif"
+    }
+  },
+  {
+    "id": "l1384",
+    "type": "toeic-part1",
+    "title": "Children playing in a fountain",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 人々が町の近くの湖で泳いでいる。B: 子どもたちが噴水で遊んでいる。C: 女性がホースで車を洗っている。D: 人々が公園の芝生に水をまいている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Some people are swimming in a lake near a town.",
+          "Children are playing in a fountain.",
+          "A woman is washing a car with a hose.",
+          "Some people are watering a lawn in a park."
+        ],
+        "answer": "B",
+        "explanation": "写真では、子どもたちが噴き上がる水の中で遊んでいる。Bが正解。Aの湖は写っていない。Cの車やホースは写っていない。Dの芝生に水をまく人はいない(奥に芝生は見える)。"
+      }
+    ],
+    "difficulty": 1,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1384.jpg",
+      "credit": "Moscow, Paveletskaya Square fountains Aug 2026 05 by Retired electrician. CC0. https://commons.wikimedia.org/wiki/File:Moscow,_Paveletskaya_Square_fountains_Aug_2026_05.jpg"
+    }
+  },
+  {
+    "id": "l1385",
+    "type": "toeic-part1",
+    "title": "Lamp posts beside a set of steps",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 人々が高い建物をよじ登っている。B: 噴水が作業員によって掃除されている。C: 川のそばで階段が作られている。D: 街灯が階段の脇に立っている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Some people are climbing a tall building.",
+          "A fountain is being cleaned by workers.",
+          "Steps are being built beside a river.",
+          "Some lamp posts stand beside a set of steps."
+        ],
+        "answer": "D",
+        "explanation": "写真では、広場へ上がる階段のそばに、街灯が立っている。Dが正解。Aは建物を登る人がいない。Bは噴水を掃除する作業員が写っていない。Cは川も階段を作る作業も写っていない。"
+      }
+    ],
+    "difficulty": 4,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1385.jpg",
+      "credit": "Peachtree Fountains Plaza, Atlanta, GA (40508271573) by Warren LeMay from Cincinnati, OH, United States. CC0. https://commons.wikimedia.org/wiki/File:Peachtree_Fountains_Plaza,_Atlanta,_GA_(40508271573).jpg"
+    }
+  },
+  {
+    "id": "l1386",
+    "type": "toeic-part1",
+    "title": "Pens lying beside a document",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: ペンが書類のそばに置かれている。B: 男性が契約書に署名している。C: 女性がキーボードで入力している。D: 紙がプリンターに送り込まれている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Some pens are lying beside a document.",
+          "A man is signing a contract.",
+          "A woman is typing on a keyboard.",
+          "Some papers are being fed into a printer."
+        ],
+        "answer": "A",
+        "explanation": "写真では、2人が机の書類をのぞき込んでいて、書類の手前に数本のペンが置かれている。Aが正解(目立つ人や書類ではなく、脇に置かれた物が答え)。Bは署名していない。Cはキーボードを打っている人がいない。Dのプリンターは写っていない。"
+      }
+    ],
+    "difficulty": 5,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1386.jpg",
+      "credit": "Helloquence-61189 by helloquence. CC0. https://commons.wikimedia.org/wiki/File:Helloquence-61189.jpg"
+    }
+  },
+  {
+    "id": "l1387",
+    "type": "toeic-part1",
+    "title": "Rows of chairs in a waiting area",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 乗客がホームで電車に乗り込んでいる。B: 女性が窓を拭いている。C: いすが待合所に何列も並べられている。D: 人々が切符売り場に並んでいる。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Passengers are boarding a train at a platform.",
+          "A woman is cleaning a window.",
+          "Rows of chairs are lined up in a waiting area.",
+          "People are lined up at a ticket counter."
+        ],
+        "answer": "C",
+        "explanation": "写真では、待合所にいすが何列も並んでいて、人はいない。Cが正解。Aの電車や乗客は写っていない。Bは窓を拭いている人がいない。Dは切符売り場の列ができていない。"
+      }
+    ],
+    "difficulty": 3,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1387.jpg",
+      "credit": "JR East Ugo-Honjō Station Waiting Room by 須田拓樹. CC0. https://commons.wikimedia.org/wiki/File:JR_East_Ugo-Honj%C5%8D_Station_Waiting_Room.jpg"
+    }
+  },
+  {
+    "id": "l1388",
+    "type": "toeic-part1",
+    "title": "Price tags on a pharmacy shelf",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 薬剤師が客に薬を手渡している。B: 値札が棚の縁に付けられている。C: 買い物かごがレジの近くに積まれている。D: 箱が棚から取り出されている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A pharmacist is handing medicine to a customer.",
+          "Price tags are attached to the edge of a shelf.",
+          "Shopping baskets are stacked near a register.",
+          "Some boxes are being removed from a shelf."
+        ],
+        "answer": "B",
+        "explanation": "写真では、棚の縁に値札が並んで付いていて、その下に容器が並んでいる。Bが正解。Aの薬剤師や客は写っていない。Cの買い物かごやレジは写っていない。Dは箱を取り出している人がいない。"
+      }
+    ],
+    "difficulty": 4,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1388.jpg",
+      "credit": "Empty hand sanitizer shelf in Cambodia by Mx. Granger. CC0. https://commons.wikimedia.org/wiki/File:Empty_hand_sanitizer_shelf_in_Cambodia.jpg"
+    }
+  },
+  {
+    "id": "l1389",
+    "type": "toeic-part1",
+    "title": "Dumbbells arranged on racks",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 人々がジムで重りを持ち上げている。B: トレーナーが大きな鏡を拭いている。C: 器具が部屋から運び出されている。D: ダンベルが何段ものラックに並べられている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Some people are lifting weights in a gym.",
+          "A trainer is cleaning a large mirror.",
+          "Some machines are being moved out of a room.",
+          "Dumbbells have been arranged on some racks."
+        ],
+        "answer": "D",
+        "explanation": "写真では、ダンベルが何段ものラックに整然と並んでいて、人はいない。Dが正解。Aは重りを持ち上げている人がいない(人のいない写真で人の動作を言うひっかけ)。Bの鏡を拭く人はいない。Cは器具を運んでいる人がいない。"
+      }
+    ],
+    "difficulty": 3,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1389.jpg",
+      "credit": "Les altères by Merstel007. CC0. https://commons.wikimedia.org/wiki/File:Les_alt%C3%A8res.jpg"
+    }
+  },
+  {
+    "id": "l1390",
+    "type": "toeic-part1",
+    "title": "Lockers with a bench in front",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: ベンチがロッカーの前に置かれている。B: 男性が鍵でロッカーを開けている。C: 箱が壁に沿って積み上げられている。D: ドアに番号が塗られている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A bench has been placed in front of some lockers.",
+          "A man is opening a locker with a key.",
+          "Some boxes are being stacked against a wall.",
+          "Numbers are being painted on a door."
+        ],
+        "answer": "A",
+        "explanation": "写真では、番号の付いたロッカーの前に、石のベンチが置かれている。Aが正解。Bはロッカーを開けている人がいない。Cの箱は写っていない。Dはドアも番号を塗っている人も写っていない(番号は最初から付いている)。"
+      }
+    ],
+    "difficulty": 4,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1390.jpg",
+      "credit": "The box room at the gym Repeat Fitness by Jan Laugesen fotofyn. CC0. https://commons.wikimedia.org/wiki/File:The_box_room_at_the_gym_Repeat_Fitness.jpg"
+    }
+  },
+  {
+    "id": "l1391",
+    "type": "toeic-part1",
+    "title": "People standing in a hallway",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 人々が食堂に並んでいる。B: 女性が床をモップがけしている。C: 数人が廊下に立っている。D: 作業員が廊下の壁を塗っている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "Some people are lining up at a cafeteria.",
+          "A woman is mopping a floor.",
+          "Some people are standing in a hallway.",
+          "Workers are painting a wall in a hallway."
+        ],
+        "answer": "C",
+        "explanation": "写真では、数人が廊下の奥のほうに立っている。Cが正解。Aの食堂は写っていない。Bはモップがけをしている人がいない。Dは壁を塗っている人がいない(壁の模様は最初から描かれている)。"
+      }
+    ],
+    "difficulty": 2,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1391.jpg",
+      "credit": "South Plains College School Life Students 2025 (1) by Gerardolagunes. CC0. https://commons.wikimedia.org/wiki/File:South_Plains_College_School_Life_Students_2025_(1).jpg"
+    }
+  },
+  {
+    "id": "l1392",
+    "type": "toeic-part1",
+    "title": "Produce arranged in crates",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 店主が果物を秤で量っている。B: 農産物が木箱に並べられている。C: 客がかごを持って店から出ている。D: じゃがいもが流しで洗われている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A vendor is weighing fruit on a scale.",
+          "Some produce has been arranged in crates.",
+          "Customers are carrying baskets out of a store.",
+          "Some potatoes are being washed in a sink."
+        ],
+        "answer": "B",
+        "explanation": "写真では、豆・りんご・じゃがいもなどの農産物が、箱に分けて並べられていて、人はいない。Bが正解。Aは秤も店主も写っていない。Cのかごを持つ客は写っていない。Dはじゃがいもを洗っている人がいない。"
+      }
+    ],
+    "difficulty": 3,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1392.jpg",
+      "credit": "Vegetable Market (Unsplash) by Lukas Budimaier lukasbudimaier. CC0. https://commons.wikimedia.org/wiki/File:Vegetable_Market_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "l1393",
+    "type": "toeic-part1",
+    "title": "A sign among baskets of tomatoes",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: トマトのかごの間に看板が立てられている。B: 女性が野菜を大きな秤で量っている。C: 客がレジで支払いをしている。D: 箱が市場に届けられている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A sign has been placed among some tomato baskets.",
+          "A woman is weighing some vegetables on a large scale.",
+          "Some customers are paying at a cash register.",
+          "Some boxes are being delivered to a market."
+        ],
+        "answer": "A",
+        "explanation": "写真では、トマトなどが入ったかごが並び、その間に手書きの看板が立っている。Aが正解(目立つ野菜ではなく、脇の看板が答え)。Bの秤や女性は写っていない。Cはレジも客も写っていない。Dは箱を届ける人がいない。"
+      }
+    ],
+    "difficulty": 5,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1393.jpg",
+      "credit": "Fresh From the Market (Unsplash) by Anne Preble annepreble. CC0. https://commons.wikimedia.org/wiki/File:Fresh_From_the_Market_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "l1394",
+    "type": "toeic-part1",
+    "title": "Someone serving food from metal trays",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 料理人が流しで皿を洗っている。B: 客がレジで支払いをしている。C: ウェイターが皿をテーブルに運んでいる。D: だれかがトレーから料理を取り分けている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A cook is washing some dishes in a sink.",
+          "A customer is paying at a cash register.",
+          "A waiter is carrying plates to a table.",
+          "Someone is serving food from trays."
+        ],
+        "answer": "D",
+        "explanation": "写真では、トングを持った手と、容器を持った手が、金属のトレーに入った麺を取り分けている。Dが正解。Aの流しや皿洗いは写っていない。Bのレジや客は写っていない。Cのウェイターは写っていない。"
+      }
+    ],
+    "difficulty": 2,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1394.jpg",
+      "credit": "Asian Street Food Vendor (Unsplash) by James Sutton jamessutton_photography. CC0. https://commons.wikimedia.org/wiki/File:Asian_Street_Food_Vendor_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "l1395",
+    "type": "toeic-part1",
+    "title": "Woman standing behind a food stand",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 男性がバーベキューで料理をしている。B: 客が店の外に並んでいる。C: 女性が料理をのせた台の後ろに立っている。D: 市場でトラックの荷降ろしが行われている。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A man is cooking over a barbecue.",
+          "Customers are lining up outside a store.",
+          "A woman is standing behind a table of food.",
+          "A truck is being unloaded at a market."
+        ],
+        "answer": "C",
+        "explanation": "写真では、屋台のテントの下で、女性が料理をのせた台の後ろに立っている。Cが正解。Aの男性は写っていない。Bは並んでいる客がいない。Dのトラックは写っていない。"
+      }
+    ],
+    "difficulty": 4,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1395.jpg",
+      "credit": "Street Food at Kamagayan Food Park, Cebu City 6 by Bim24. CC0. https://commons.wikimedia.org/wiki/File:Street_Food_at_Kamagayan_Food_Park,_Cebu_City_6.jpg"
+    }
+  },
+  {
+    "id": "l1396",
+    "type": "toeic-part1",
+    "title": "Man in a helmet near scaffolding",
+    "passage": null,
+    "script": null,
+    "situation": null,
+    "graphic": null,
+    "translation": "A: 男性が建物の屋根へはしごを登っている。B: ヘルメットをかぶった男性が足場の近くに立っている。C: 男性が金属のフェンスを塗っている。D: 2人の作業員が長いパイプを運んでいる。",
+    "questions": [
+      {
+        "question": "Which statement best describes the picture?",
+        "choices": [
+          "A man is climbing a ladder onto the roof of a building.",
+          "A man in a helmet is standing near some scaffolding.",
+          "A man is painting a metal fence.",
+          "Two workers are carrying a long pipe."
+        ],
+        "answer": "B",
+        "explanation": "写真では、ヘルメットとベストを身に着けた男性が、足場の鋼管の間に立っている。Bが正解。Aのはしごや屋根は写っていない。Cは塗装をしていない。Dの作業員は1人で、パイプを運んでいない。"
+      }
+    ],
+    "difficulty": 2,
+    "theme": null,
+    "image": {
+      "src": "listening/part1/l1396.jpg",
+      "credit": "At a Building site (Unsplash) by Clem Onojeghuo clemono2. CC0. https://commons.wikimedia.org/wiki/File:At_a_Building_site_(Unsplash).jpg"
     }
   }
 ]
