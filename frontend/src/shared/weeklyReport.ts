@@ -31,6 +31,19 @@ export interface WeeklyType extends WeeklyAmount {
   skill: Skill;
 }
 
+/** 弱点の判定に使う、形式ごとの正答(正誤のある形式だけ)。直近7日・直近30日・30日のうち7日より前(prior) */
+export interface FormatStat {
+  type: string;
+  label: string;
+  skill: Skill;
+  weekCount: number;
+  weekAccuracy: number | null;
+  monthCount: number;
+  monthAccuracy: number | null;
+  priorCount: number;
+  priorAccuracy: number | null;
+}
+
 export interface WeeklyDay {
   date: string;
   /** 例: 11/18 */
@@ -50,6 +63,8 @@ export interface WeeklyReport {
   days: WeeklyDay[];
   /** 形式別の内訳。バックエンドが古くて今週の値を返さないときは空 */
   types: WeeklyType[];
+  /** 形式別の正答(直近7日・30日・それ以前)。弱点の判定に使う */
+  formats: FormatStat[];
 }
 
 function amountOf(skill: Skill, week: StudyTotals): WeeklyAmount {
@@ -95,25 +110,49 @@ export function buildWeeklyReport(summary: StatsSummary): WeeklyReport {
     }))
     .sort((a, b) => SKILL_ORDER.indexOf(a.skill) - SKILL_ORDER.indexOf(b.skill) || b.seconds - a.seconds);
 
+  const rate = (t: StudyTotals) => (t.total > 0 ? t.correct / t.total : null);
+  const formats: FormatStat[] = summary.types.flatMap((t) => {
+    if (!t.skill || UNGRADED.includes(t.skill) || t.month.total <= 0) return [];
+    const week = t.week ?? { sessions: 0, seconds: 0, correct: 0, total: 0 };
+    // 直近30日には直近7日が含まれるので、引いた残りが「それ以前」
+    const prior = { sessions: 0, seconds: 0, correct: Math.max(0, t.month.correct - week.correct), total: Math.max(0, t.month.total - week.total) };
+    return [{
+      type: t.type,
+      label: TYPE_LABELS[t.type] ?? t.type,
+      skill: t.skill,
+      weekCount: week.total,
+      weekAccuracy: rate(week),
+      monthCount: t.month.total,
+      monthAccuracy: rate(t.month),
+      priorCount: prior.total,
+      priorAccuracy: rate(prior),
+    }];
+  });
+
   return {
     date: summary.daily.at(-1)?.date ?? "",
     totalSeconds: skills.reduce((sum, s) => sum + s.seconds, 0),
     skills,
     days,
     types,
+    formats,
   };
 }
 
-/** 1〜2問の結果で弱点と決めつけないよう、この問数以上解いた形式だけを弱点に挙げる */
-export const WEAK_MIN_QUESTIONS = 5;
+export type WeakPeriod = "week" | "month";
+
+/** 1〜2問の結果で弱点と決めつけないよう、期間ごとに、この問数以上解いた形式だけを弱点に挙げる(30日は7日より母数が増えるので多め) */
+export const WEAK_MIN_QUESTIONS: Record<WeakPeriod, number> = { week: 5, month: 10 };
 /** この正答率(0〜1)を下回った形式を弱点とする */
 export const WEAK_BELOW = 0.8;
 
-/** 今週の弱点。5問以上解いて正答率が 80% を下回った形式を、正答率が低い順に最大 limit 件(同率は問題数が多い順) */
-export function weakTypes(report: WeeklyReport, limit = 3): WeeklyType[] {
-  return report.types
-    .filter((t) => t.accuracy !== null && t.count >= WEAK_MIN_QUESTIONS && t.accuracy < WEAK_BELOW)
-    .sort((a, b) => (a.accuracy ?? 1) - (b.accuracy ?? 1) || b.count - a.count)
+/** 弱点。期間内に基準の問数以上解いて正答率が 80% を下回った形式を、正答率が低い順に最大 limit 件(同率は問題数が多い順) */
+export function weakTypes(report: WeeklyReport, period: WeakPeriod = "week", limit = 3): FormatStat[] {
+  const count = (f: FormatStat) => (period === "week" ? f.weekCount : f.monthCount);
+  const accuracy = (f: FormatStat) => (period === "week" ? f.weekAccuracy : f.monthAccuracy);
+  return report.formats
+    .filter((f) => count(f) >= WEAK_MIN_QUESTIONS[period] && (accuracy(f) ?? 1) < WEAK_BELOW)
+    .sort((a, b) => (accuracy(a) ?? 1) - (accuracy(b) ?? 1) || count(b) - count(a))
     .slice(0, limit);
 }
 
@@ -149,7 +188,8 @@ export function loadSavedWeeklyReport(today: string): WeeklyReport | null {
     const raw = localStorage.getItem(REPORT_KEY);
     if (!raw) return null;
     const report = JSON.parse(raw) as WeeklyReport;
-    const valid = Array.isArray(report.skills) && Array.isArray(report.days) && Array.isArray(report.types);
+    // formats が無い(この項目を足す前に保存した)ものは使わず、取り直す
+    const valid = Array.isArray(report.skills) && Array.isArray(report.days) && Array.isArray(report.types) && Array.isArray(report.formats);
     return valid && report.date === today ? report : null;
   } catch {
     return null;

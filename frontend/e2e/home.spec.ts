@@ -27,10 +27,10 @@ function statsSummary() {
       { skill: "vocab", week: totals(6, 720, 50, 60), month: totals() },
     ],
     types: [
-      { type: "toeic-part2", skill: "listening", week: totals(2, 1200, 18, 25), month: totals() },
-      { type: "toeic-part3", skill: "listening", week: totals(3, 1500, 18, 20), month: totals() },
-      { type: "toeic-part5", skill: "reading", week: totals(2, 700, 7, 10), month: totals() },
-      { type: "toeic-part7", skill: "reading", week: totals(2, 800, 7, 10), month: totals() },
+      { type: "toeic-part2", skill: "listening", week: totals(2, 1200, 18, 25), month: totals(2, 1200, 18, 25) },
+      { type: "toeic-part3", skill: "listening", week: totals(3, 1500, 18, 20), month: totals(3, 1500, 18, 20) },
+      { type: "toeic-part5", skill: "reading", week: totals(2, 700, 7, 10), month: totals(2, 700, 7, 10) },
+      { type: "toeic-part7", skill: "reading", week: totals(2, 800, 7, 10), month: totals(2, 800, 7, 10) },
       { type: "eiken-opinion", skill: "writing", week: totals(1, 1500, 12, 16), month: totals() },
       { type: "wordbook-choice", skill: "vocab", week: totals(6, 720, 50, 60), month: totals() },
     ],
@@ -55,9 +55,13 @@ test.describe("ホームの今週の学習", () => {
     const section = page.getByRole("region", { name: "今週の学習" });
     await expect(section).toBeVisible();
     // 弱点: 5問以上解いて正答率が80%未満の形式(Part 5 は 7/10)を、練習へのリンク付きで出す
-    const weak = section.getByLabel("今週の弱点");
+    const weak = section.getByLabel("弱点", { exact: true });
     await expect(weak).toContainText("TOEIC Part 5");
     await expect(weak).not.toContainText("TOEIC Part 3");
+    // 期間を直近30日に切り替えられる
+    await weak.getByRole("button", { name: "直近30日" }).click();
+    await expect(weak.getByRole("button", { name: "直近30日" })).toHaveAttribute("aria-pressed", "true");
+    await weak.getByRole("button", { name: "今週" }).click();
     await weak.locator("li", { hasText: "TOEIC Part 5" }).getByRole("link", { name: "練習する" }).click();
     await expect(page).toHaveURL(/[/]grammar$/);
     await page.goBack();

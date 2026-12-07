@@ -30,10 +30,10 @@ function summary(): StatsSummary {
     ],
     types: [
       { type: "eiken-opinion", skill: "writing", week: totals(2, 1800, 24, 32), month: totals() },
-      { type: "toeic-part3", skill: "listening", week: totals(1, 400, 2, 3), month: totals() },
-      { type: "toeic-part2", skill: "listening", week: totals(2, 1100, 18, 27), month: totals() },
-      { type: "wordbook-choice", skill: "vocab", week: totals(4, 600, 30, 40), month: totals() },
-      { type: "story", skill: "story", week: totals(2, 1200, 5, 6), month: totals() },
+      { type: "toeic-part3", skill: "listening", week: totals(1, 400, 2, 3), month: totals(3, 1200, 5, 12) },
+      { type: "toeic-part2", skill: "listening", week: totals(2, 1100, 18, 27), month: totals(6, 3000, 36, 60) },
+      { type: "wordbook-choice", skill: "vocab", week: totals(4, 600, 30, 40), month: totals(8, 1500, 60, 80) },
+      { type: "story", skill: "story", week: totals(2, 1200, 5, 6), month: totals(3, 1500, 9, 10) },
       // 今週は学習していない形式(直近30日にだけある)
       { type: "toeic-part4", skill: "listening", week: totals(), month: totals(1, 300, 2, 3) },
     ],
@@ -120,15 +120,41 @@ describe("buildWeeklyReport", () => {
   });
 });
 
-describe("weakTypes(今週の弱点)", () => {
-  it("5問以上解いて正答率が80%未満の形式を、正答率が低い順に出す(少数の問題や正誤のない形式は除く)", () => {
-    const weak = weakTypes(buildWeeklyReport(summary()));
-    // Part 3 は3問だけ(2/3)、英検の意見論述は正誤なし、物語は 5/6=83% で対象外
+describe("weakTypes(弱点)", () => {
+  it("今週: 5問以上解いて正答率が80%未満の形式を、正答率が低い順に出す(少数の問題や正誤のない形式は除く)", () => {
+    const weak = weakTypes(buildWeeklyReport(summary()), "week");
+    // Part 3 は今週3問だけ(2/3)、英検の意見論述は正誤なし、物語は 5/6=83% で対象外
     expect(weak.map((t) => t.type)).toEqual(["toeic-part2", "wordbook-choice"]);
   });
 
+  it("直近30日: 10問以上解いた形式から、同じ基準で出す(母数が増えるので、今週は少なかった Part 3 も入る)", () => {
+    const weak = weakTypes(buildWeeklyReport(summary()), "month");
+    // Part 3 は 5/12=42%、Part 2 は 36/60=60%、単語帳 4択は 60/80=75%。物語は 9/10=90% で対象外
+    expect(weak.map((t) => t.type)).toEqual(["toeic-part3", "toeic-part2", "wordbook-choice"]);
+  });
+
+  it("基準ちょうど: 問題数が基準に届けば入り、正答率は80%ちょうどなら入らない", () => {
+    const s = summary();
+    s.types = [
+      { type: "toeic-part2", skill: "listening", week: totals(1, 100, 3, 5), month: totals(1, 100, 3, 5) }, // 5問・60%: 入る
+      { type: "toeic-part3", skill: "listening", week: totals(1, 100, 3, 4), month: totals(1, 100, 3, 4) }, // 4問: 入らない
+      { type: "toeic-part4", skill: "listening", week: totals(1, 100, 4, 5), month: totals(1, 100, 4, 5) }, // 80%ちょうど: 入らない
+    ];
+    expect(weakTypes(buildWeeklyReport(s), "week").map((t) => t.type)).toEqual(["toeic-part2"]);
+    // 30日は10問から。5問では入らない
+    expect(weakTypes(buildWeeklyReport(s), "month")).toEqual([]);
+  });
+
   it("limit で件数を絞れる", () => {
-    expect(weakTypes(buildWeeklyReport(summary()), 1).map((t) => t.type)).toEqual(["toeic-part2"]);
+    expect(weakTypes(buildWeeklyReport(summary()), "week", 1).map((t) => t.type)).toEqual(["toeic-part2"]);
+  });
+
+  it("形式別の正答は、直近30日から直近7日を引いた「それ以前」も持つ", () => {
+    const part2 = buildWeeklyReport(summary()).formats.find((f) => f.type === "toeic-part2")!;
+    expect(part2).toMatchObject({ weekCount: 27, monthCount: 60, priorCount: 33 });
+    expect(part2.priorAccuracy).toBeCloseTo(18 / 33);
+    // 英検の意見論述(正誤のない技能)は持たない
+    expect(buildWeeklyReport(summary()).formats.some((f) => f.type === "eiken-opinion")).toBe(false);
   });
 });
 
@@ -160,6 +186,13 @@ describe("保存した今週の学習", () => {
     saveWeeklyReport(report);
     expect(loadSavedWeeklyReport("2026-11-17")?.totalSeconds).toBe(report.totalSeconds);
     expect(loadSavedWeeklyReport("2026-11-18")).toBeNull();
+  });
+
+  it("形式別の正答(formats)が無い古い保存は使わない", () => {
+    const old: Record<string, unknown> = { ...buildWeeklyReport(summary()) };
+    delete old.formats;
+    localStorage.setItem("englishApp.weeklyReport", JSON.stringify(old));
+    expect(loadSavedWeeklyReport("2026-11-17")).toBeNull();
   });
 
   it("壊れた内容は無視する", () => {

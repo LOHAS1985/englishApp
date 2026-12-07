@@ -11,6 +11,7 @@ import {
   WEAK_BELOW,
   WEAK_MIN_QUESTIONS,
   weakTypes,
+  type WeakPeriod,
   type WeeklyAmount,
   type WeeklyReport,
 } from "../shared/weeklyReport";
@@ -185,20 +186,45 @@ export default function WeeklyStatsSection() {
   );
 }
 
-/** 今週の弱点(正答率が低い形式)。そのまま練習へ移れるようにする */
+const PERIODS: { id: WeakPeriod; label: string }[] = [
+  { id: "week", label: "今週" },
+  { id: "month", label: "直近30日" },
+];
+
+/** 弱点(正答率が低い形式)。今週は母数が少ないので、直近30日にも切り替えられる。そのまま練習へ移れるようにする */
 function WeakFormats({ report }: { report: WeeklyReport }) {
-  const weak = weakTypes(report);
+  const [period, setPeriod] = useState<WeakPeriod>("week");
+  const weak = weakTypes(report, period);
+  const periodLabel = PERIODS.find((p) => p.id === period)?.label ?? "";
   return (
-    <div className="mb-6" aria-label="今週の弱点">
-      <h3 className="text-sm font-semibold text-slate-700 mb-2">今週の弱点(正答率が低い形式)</h3>
+    <div className="mb-6" aria-label="弱点">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-sm font-semibold text-slate-700">弱点(正答率が低い形式)</h3>
+        <div role="group" aria-label="期間" className="flex gap-1">
+          {PERIODS.map((p) => (
+            <button
+              key={p.id}
+              aria-pressed={p.id === period}
+              onClick={() => setPeriod(p.id)}
+              className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                p.id === period ? "border-[#16233d] bg-[#16233d] text-white" : "border-slate-200 bg-slate-100 text-slate-700 hover:border-slate-400"
+              }`}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+      </div>
       {weak.length === 0 ? (
         <p className="text-sm text-slate-600">
-          {WEAK_MIN_QUESTIONS}問以上解いて正答率が{Math.round(WEAK_BELOW * 100)}%を下回った形式は、今週はありません。
+          {WEAK_MIN_QUESTIONS[period]}問以上解いて正答率が{Math.round(WEAK_BELOW * 100)}%を下回った形式は、{periodLabel}はありません。
         </p>
       ) : (
         <ul className="space-y-2">
           {weak.map((t) => {
             const path = practicePathOf(t.type);
+            const count = period === "week" ? t.weekCount : t.monthCount;
+            const accuracy = period === "week" ? t.weekAccuracy : t.monthAccuracy;
             return (
               <li key={t.type} className="flex items-center justify-between gap-3 rounded-md border border-slate-200 px-3 py-2 text-sm">
                 <span className="min-w-0 truncate text-slate-900">
@@ -206,8 +232,8 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
                   {t.label}
                 </span>
                 <span className="shrink-0 font-mono text-[#c0392b]">
-                  {percent(t.accuracy ?? 0)}
-                  <span className="text-slate-400">({t.count}問)</span>
+                  {percent(accuracy ?? 0)}
+                  <span className="text-slate-400">({count}問)</span>
                 </span>
                 {path && (
                   <Link to={path} className="shrink-0 text-[#2463a8] hover:underline">

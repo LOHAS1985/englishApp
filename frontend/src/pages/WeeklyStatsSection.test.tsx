@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fetchStatsSummary, type Skill, type StatsSummary, type StudyTotals } from "../api/client";
@@ -31,7 +31,7 @@ function summary(active = true): StatsSummary {
     })),
     types: active
       ? [
-          { type: "toeic-part2", skill: "listening", week: totals(3, 1500, 20, 30), month: totals() },
+          { type: "toeic-part2", skill: "listening", week: totals(3, 1500, 20, 30), month: totals(3, 1500, 20, 30) },
           { type: "eiken-opinion", skill: "writing", week: totals(2, 1800, 24, 32), month: totals() },
         ]
       : [],
@@ -86,13 +86,13 @@ describe("今週の学習", () => {
     expect(within(opinion).getByText("-")).toBeTruthy();
   });
 
-  it("今週の弱点として、5問以上解いて正答率が80%未満の形式を、練習へのリンク付きで出す", async () => {
+  it("弱点として、5問以上解いて正答率が80%未満の形式を、練習へのリンク付きで出す", async () => {
     vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
 
     show();
 
-    await waitFor(() => expect(screen.getByLabelText("今週の弱点")).toBeTruthy());
-    const weak = screen.getByLabelText("今週の弱点");
+    await waitFor(() => expect(screen.getByLabelText("弱点")).toBeTruthy());
+    const weak = screen.getByLabelText("弱点");
     // Part 2(20/30=67%)は弱点。英検の意見論述は正誤がないので挙げない
     expect(within(weak).getByText("TOEIC Part 2")).toBeTruthy();
     expect(within(weak).getByText("67%")).toBeTruthy();
@@ -102,12 +102,35 @@ describe("今週の学習", () => {
 
   it("弱点が無いときは、その旨を出す", async () => {
     const s = summary();
-    s.types = [{ type: "toeic-part2", skill: "listening", week: totals(3, 1500, 28, 30), month: totals() }];
+    s.types = [{ type: "toeic-part2", skill: "listening", week: totals(3, 1500, 28, 30), month: totals(3, 1500, 28, 30) }];
     vi.mocked(fetchStatsSummary).mockResolvedValue(s);
 
     show();
 
     await waitFor(() => expect(screen.getByText(/下回った形式は、今週はありません/)).toBeTruthy());
+  });
+
+  it("期間を「直近30日」に切り替えると、今週は少なかった形式も弱点に出る", async () => {
+    const s = summary();
+    // Part 3 は今週3問(2/3)だが、直近30日では 5/12。Part 2 は今週は 20/30(67%)
+    s.types = [
+      { type: "toeic-part2", skill: "listening", week: totals(3, 1500, 20, 30), month: totals(3, 1500, 20, 30) },
+      { type: "toeic-part3", skill: "listening", week: totals(1, 400, 2, 3), month: totals(3, 1200, 5, 12) },
+    ];
+    vi.mocked(fetchStatsSummary).mockResolvedValue(s);
+
+    show();
+
+    const weak = await waitFor(() => screen.getByLabelText("弱点"));
+    expect(within(weak).queryByText("TOEIC Part 3")).toBeNull();
+    expect(within(weak).getByRole("button", { name: "今週" }).getAttribute("aria-pressed")).toBe("true");
+
+    fireEvent.click(within(weak).getByRole("button", { name: "直近30日" }));
+
+    expect(within(weak).getByRole("button", { name: "直近30日" }).getAttribute("aria-pressed")).toBe("true");
+    expect(within(weak).getByText("TOEIC Part 3")).toBeTruthy();
+    expect(within(weak).getByText("42%")).toBeTruthy();
+    expect(within(weak).getByText("(12問)")).toBeTruthy();
   });
 
   it("学習の記録が無い週は、そのことを伝える", async () => {
