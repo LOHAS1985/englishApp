@@ -1,3 +1,6 @@
+# 既定は、テキストなら index に LF で保存し、作業ツリーでは各自の設定(Windows は CRLF)に従う。画像などのバイナリは自動で判定する
+* text=auto
+
 # シェルスクリプトとGitフックはLFで保持する(CRLFだと実行できない)
 *.sh text eol=lf
 .githooks/* text eol=lf
