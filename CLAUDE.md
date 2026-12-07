@@ -212,9 +212,8 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 - [ ] 単語帳の同梱語 1,400 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
 - [ ] cron-job.org の起動維持の ping(`/health`)が有効か確かめる(Render の停止が続いている)
 - [ ] 3台の端末を登録し、管理画面で心当たりのない端末がないか確かめる(`APP_ACCESS_KEY` は設定済み)
-- [ ] アクセスログの週次レポートの Secrets(`ACCESS_LOG_KEY`・`GMAIL_ADDRESS`・`GMAIL_APP_PASSWORD`)を登録して手動実行する
+- [ ] アクセスログの週次レポートと学習記録のバックアップのメール(Secrets は設定済みで、2026-12-07 の定期実行は成功)が Gmail に届いているか、バックアップの添付がパスフレーズで復号できるかを確かめる
 - [ ] Render の Build Filters の Included Paths に `backend/**` を入れる
-- [ ] 学習記録のバックアップの Secrets(`BACKUP_KEY`・`BACKUP_PASSPHRASE`)を登録して手動実行する
 
 ### 未対応(コード修正が必要)
 - [ ] Speaking の発音・抑揚・間・英検の配点の目安が、実際の判定と合うか確かめる
