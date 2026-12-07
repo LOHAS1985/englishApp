@@ -194,7 +194,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
   - **MINOR**: 利用者に見える新しい機能・新しい学習メニュー・画面の大きな作り直し。問題や単語を増やすだけでは上げない。
   - **PATCH**: 不具合の修正、文言・表示の調整、問題・単語の追加や直し、性能の改善。
 - 上げ方:
-  1. 変更を入れるコミットと同じコミットで `frontend/package.json` の `version` を上げる。Claude Code が push 前に区分を判断する。
+  1. 変更を入れるコミットと同じコミットで `frontend/package.json` の `version` を上げる(`node scripts/bump-version.mjs [patch|minor|major]` が package-lock.json も合わせて直す)。Claude Code が push 前に区分を判断する。
   2. 1回の push に区分の違う変更があれば、一番大きい区分で上げる(MINOR と PATCH なら MINOR を上げて PATCH は 0 に戻す)。
   3. MAJOR・MINOR を上げたら、docs/versions.md に1行足す。PATCH は git のコミットの要約で追えるので、履歴には書かない。
 - 版の履歴は [docs/versions.md](docs/versions.md) に書く(MINOR・MAJOR のみ)。
