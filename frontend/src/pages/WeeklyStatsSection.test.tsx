@@ -98,6 +98,8 @@ describe("今週の学習", () => {
     expect(within(weak).getByText("67%")).toBeTruthy();
     expect(within(weak).queryByText("英検 意見論述")).toBeNull();
     expect(within(weak).getByRole("link", { name: "練習する" }).getAttribute("href")).toBe("/listening?type=toeic-part2");
+    // 弱点とする基準(期間ごとの問数と正答率)を、そのまま出す
+    expect(within(weak).getByText("基準: 5問以上解いて正答率が80%未満(最大3件)")).toBeTruthy();
   });
 
   it("弱点が無いときは、その旨を出す", async () => {
@@ -131,6 +133,7 @@ describe("今週の学習", () => {
     expect(within(weak).getByText("TOEIC Part 3")).toBeTruthy();
     expect(within(weak).getByText("42%")).toBeTruthy();
     expect(within(weak).getByText("(12問)")).toBeTruthy();
+    expect(within(weak).getByText("基準: 10問以上解いて正答率が80%未満(最大3件)")).toBeTruthy();
   });
 
   it("学習の記録が無い週は、そのことを伝える", async () => {

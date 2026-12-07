@@ -196,6 +196,8 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
   const [period, setPeriod] = useState<WeakPeriod>("week");
   const weak = weakTypes(report, period);
   const periodLabel = PERIODS.find((p) => p.id === period)?.label ?? "";
+  // 何をもって弱点とするかは、使いながら妥当かを確かめられるよう、基準をそのまま出す
+  const criterion = `${WEAK_MIN_QUESTIONS[period]}問以上解いて正答率が${Math.round(WEAK_BELOW * 100)}%`;
   return (
     <div className="mb-6" aria-label="弱点">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
@@ -216,9 +218,7 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
         </div>
       </div>
       {weak.length === 0 ? (
-        <p className="text-sm text-slate-600">
-          {WEAK_MIN_QUESTIONS[period]}問以上解いて正答率が{Math.round(WEAK_BELOW * 100)}%を下回った形式は、{periodLabel}はありません。
-        </p>
+        <p className="text-sm text-slate-600">{criterion}を下回った形式は、{periodLabel}はありません。</p>
       ) : (
         <ul className="space-y-2">
           {weak.map((t) => {
@@ -245,6 +245,7 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
           })}
         </ul>
       )}
+      {weak.length > 0 && <p className="mt-2 text-xs text-slate-500">基準: {criterion}未満(最大3件)</p>}
     </div>
   );
 }
