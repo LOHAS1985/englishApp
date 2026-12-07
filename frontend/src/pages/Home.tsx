@@ -12,6 +12,8 @@ import QuestionCountBlock from "./QuestionCountBlock";
 import { totalQuestions } from "../shared/questionCounts";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
+import { parseHomeTab, type HomeTab } from "../shared/homeTabs";
+import HomeTabs from "./HomeTabs";
 import WeeklyStatsSection from "./WeeklyStatsSection";
 
 interface CardAction {
@@ -96,6 +98,9 @@ export default function Home() {
   // 選んだ試験は URL(?exam=)に持たせ、問題画面から戻ったときもメニューを開いたままにする
   const [searchParams, setSearchParams] = useSearchParams();
   const menu = EXAM_MENUS.find((m) => m.exam === searchParams.get("exam"));
+  // 学習メニュー・問題数・今週の学習は、タブで切り替える(履歴を増やさない)
+  const tab = parseHomeTab(searchParams.get("tab"));
+  const changeTab = (next: HomeTab) => setSearchParams(next === "menu" ? {} : { tab: next }, { replace: true });
 
   // 難易度は問題を解く前にここで一度だけ選ぶ(問題画面には ?level= で渡す)
   const [level, setLevel] = useState<number | undefined>(loadSavedLevel);
@@ -122,36 +127,38 @@ export default function Home() {
           <>
             {homeSettings.showTodayMenu && <TodayMenuSection />}
 
-            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
-              {EXAM_MENUS.map((m) => (
-                <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
-                  <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
-                  <ExamCountdown exam={m.exam} />
-                </button>
-              ))}
-              <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
-              <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
-              <LinkCard label="物語" onClick={() => navigate("/stories")} />
-              <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
-            </HomeGroup>
-
-            <HomeGroup
-              title="問題数"
-              note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問`}
-            >
-              {EXAM_MENUS.map((m) => (
-                <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
-              ))}
-              <ColorCountBlock title="単語帳">
-                <WordbookSummaryLine />
-              </ColorCountBlock>
-              <ColorCountBlock title="イディオム">
-                <IdiomSummaryLine />
-              </ColorCountBlock>
-            </HomeGroup>
-
-            <WeeklyStatsSection />
+            <HomeTabs tab={tab} onChange={changeTab} />
+            <div role="tabpanel" id="home-tabpanel" aria-labelledby={`home-tab-${tab}`}>
+              {tab === "menu" && (
+                <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
+                  {EXAM_MENUS.map((m) => (
+                    <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
+                      <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
+                      <ExamCountdown exam={m.exam} />
+                    </button>
+                  ))}
+                  <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
+                  <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
+                  <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
+                  <LinkCard label="物語" onClick={() => navigate("/stories")} />
+                  <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
+                </HomeGroup>
+              )}
+              {tab === "count" && (
+                <HomeGroup title="問題数" note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問`}>
+                  {EXAM_MENUS.map((m) => (
+                    <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
+                  ))}
+                  <ColorCountBlock title="単語帳">
+                    <WordbookSummaryLine />
+                  </ColorCountBlock>
+                  <ColorCountBlock title="イディオム">
+                    <IdiomSummaryLine />
+                  </ColorCountBlock>
+                </HomeGroup>
+              )}
+              {tab === "week" && <WeeklyStatsSection />}
+            </div>
           </>
         ) : (
           <>

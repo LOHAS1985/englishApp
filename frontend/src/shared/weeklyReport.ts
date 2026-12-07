@@ -104,6 +104,19 @@ export function buildWeeklyReport(summary: StatsSummary): WeeklyReport {
   };
 }
 
+/** 1〜2問の結果で弱点と決めつけないよう、この問数以上解いた形式だけを弱点に挙げる */
+export const WEAK_MIN_QUESTIONS = 5;
+/** この正答率(0〜1)を下回った形式を弱点とする */
+export const WEAK_BELOW = 0.8;
+
+/** 今週の弱点。5問以上解いて正答率が 80% を下回った形式を、正答率が低い順に最大 limit 件(同率は問題数が多い順) */
+export function weakTypes(report: WeeklyReport, limit = 3): WeeklyType[] {
+  return report.types
+    .filter((t) => t.accuracy !== null && t.count >= WEAK_MIN_QUESTIONS && t.accuracy < WEAK_BELOW)
+    .sort((a, b) => (a.accuracy ?? 1) - (b.accuracy ?? 1) || b.count - a.count)
+    .slice(0, limit);
+}
+
 /** 学習時間の表示。1分未満は「1分未満」、1時間以上は「1時間5分」 */
 export function formatDuration(seconds: number): string {
   if (seconds <= 0) return "0分";

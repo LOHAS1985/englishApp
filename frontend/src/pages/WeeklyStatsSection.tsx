@@ -1,12 +1,16 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import Otter from "../shared/components/Otter";
 import { fetchStatsSummary, type Skill } from "../api/client";
-import { SKILL_COLORS, SKILL_LABELS } from "../shared/exams";
+import { practicePathOf, SKILL_COLORS, SKILL_LABELS } from "../shared/exams";
 import {
   buildWeeklyReport,
   jstDate,
   loadSavedWeeklyReport,
   saveWeeklyReport,
+  WEAK_BELOW,
+  WEAK_MIN_QUESTIONS,
+  weakTypes,
   type WeeklyAmount,
   type WeeklyReport,
 } from "../shared/weeklyReport";
@@ -25,7 +29,7 @@ const formatMinutes = (seconds: number) => (seconds > 0 ? `${Math.max(1, Math.ro
 const formatCount = (a: WeeklyAmount) => (a.count > 0 ? `${a.count}${a.unit}` : "-");
 
 /**
- * ホーム下部の「今週の学習」。直近7日(今日を含む)に、何をどれだけ学習したかを
+ * ホームの「今週の学習」タブ。直近7日(今日を含む)に、何をどれだけ学習したかを
  * 技能別(時間・問題数・正答率)、日別(時間)、形式別(表)で出す。
  */
 export default function WeeklyStatsSection() {
@@ -45,7 +49,7 @@ export default function WeeklyStatsSection() {
 
   if (!report) {
     return (
-      <div className="mt-8 flex items-center gap-3">
+      <div className="flex items-center gap-3">
         <Otter
           size={40}
           mood={status === "failed" ? "sleepy" : "normal"}
@@ -61,7 +65,7 @@ export default function WeeklyStatsSection() {
   const maxDaySeconds = Math.max(1, ...report.days.map((d) => d.totalSeconds));
 
   return (
-    <section className="mt-8 rounded-lg bg-white border border-slate-200 shadow-sm p-5" aria-label="今週の学習">
+    <section className="rounded-lg bg-white border border-slate-200 shadow-sm p-5" aria-label="今週の学習">
       <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
         <h2 className="text-lg font-bold text-slate-900">今週の学習</h2>
         <span className="text-sm text-slate-600">
@@ -80,6 +84,7 @@ export default function WeeklyStatsSection() {
         </div>
       ) : (
         <>
+          <WeakFormats report={report} />
           <table aria-label="技能別" className="w-full text-sm mb-6">
             <thead>
               <tr className="text-left text-xs text-slate-500 border-b border-slate-200">
@@ -177,5 +182,43 @@ export default function WeeklyStatsSection() {
         </>
       )}
     </section>
+  );
+}
+
+/** 今週の弱点(正答率が低い形式)。そのまま練習へ移れるようにする */
+function WeakFormats({ report }: { report: WeeklyReport }) {
+  const weak = weakTypes(report);
+  return (
+    <div className="mb-6" aria-label="今週の弱点">
+      <h3 className="text-sm font-semibold text-slate-700 mb-2">今週の弱点(正答率が低い形式)</h3>
+      {weak.length === 0 ? (
+        <p className="text-sm text-slate-600">
+          {WEAK_MIN_QUESTIONS}問以上解いて正答率が{Math.round(WEAK_BELOW * 100)}%を下回った形式は、今週はありません。
+        </p>
+      ) : (
+        <ul className="space-y-2">
+          {weak.map((t) => {
+            const path = practicePathOf(t.type);
+            return (
+              <li key={t.type} className="flex items-center justify-between gap-3 rounded-md border border-slate-200 px-3 py-2 text-sm">
+                <span className="min-w-0 truncate text-slate-900">
+                  <span className={`mr-2 inline-block h-2.5 w-2.5 rounded-full ${SKILL_COLORS[t.skill]}`} aria-hidden />
+                  {t.label}
+                </span>
+                <span className="shrink-0 font-mono text-[#c0392b]">
+                  {percent(t.accuracy ?? 0)}
+                  <span className="text-slate-400">({t.count}問)</span>
+                </span>
+                {path && (
+                  <Link to={path} className="shrink-0 text-[#2463a8] hover:underline">
+                    練習する
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
   );
 }

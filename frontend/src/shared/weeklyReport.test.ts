@@ -7,6 +7,7 @@ import {
   jstDate,
   loadSavedWeeklyReport,
   saveWeeklyReport,
+  weakTypes,
 } from "./weeklyReport";
 
 const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "vocab", "story"];
@@ -116,6 +117,18 @@ describe("buildWeeklyReport", () => {
   it("合計は、技能別の時間の合計", () => {
     // 物語(読書)の1200秒も、単独の技能として合計に入る
     expect(buildWeeklyReport(summary()).totalSeconds).toBe(6000);
+  });
+});
+
+describe("weakTypes(今週の弱点)", () => {
+  it("5問以上解いて正答率が80%未満の形式を、正答率が低い順に出す(少数の問題や正誤のない形式は除く)", () => {
+    const weak = weakTypes(buildWeeklyReport(summary()));
+    // Part 3 は3問だけ(2/3)、英検の意見論述は正誤なし、物語は 5/6=83% で対象外
+    expect(weak.map((t) => t.type)).toEqual(["toeic-part2", "wordbook-choice"]);
+  });
+
+  it("limit で件数を絞れる", () => {
+    expect(weakTypes(buildWeeklyReport(summary()), 1).map((t) => t.type)).toEqual(["toeic-part2"]);
   });
 });
 

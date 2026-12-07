@@ -34,6 +34,8 @@ const statsSummary = {
 /** [画面の名前, パス]。データを取る画面は、取れなかったとき(エラー表示)の見た目も確かめる */
 const SCREENS: [string, string][] = [
   ["ホーム", "/"],
+  ["ホーム(問題数)", "/?tab=count"],
+  ["ホーム(今週の学習)", "/?tab=week"],
   ["ホーム(英検の選択)", "/?exam=eiken"],
   ["マイページ", "/mypage"],
   ["単語帳", "/wordbook"],

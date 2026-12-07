@@ -43,14 +43,26 @@ function statsSummary() {
 }
 
 test.describe("ホームの今週の学習", () => {
-  test("ホームの下に、技能別・日別・形式別の今週の学習が出る", async ({ page }) => {
+  test("「今週の学習」タブに、弱点・技能別・日別・形式別の今週の学習が出る", async ({ page }) => {
     // 今日のメニューは設定で表示にしたときだけ出る(下で位置を比べる)
     await page.addInitScript(() => localStorage.setItem("homeSettings", JSON.stringify({ showTodayMenu: true })));
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": {} });
     await page.goto(`${BASE}/`);
 
+    // 既定は「学習メニュー」。今週の学習はタブを開いたときだけ出る
+    await expect(page.getByRole("region", { name: "今週の学習" })).toHaveCount(0);
+    await page.getByRole("tab", { name: "今週の学習" }).click();
     const section = page.getByRole("region", { name: "今週の学習" });
     await expect(section).toBeVisible();
+    // 弱点: 5問以上解いて正答率が80%未満の形式(Part 5 は 7/10)を、練習へのリンク付きで出す
+    const weak = section.getByLabel("今週の弱点");
+    await expect(weak).toContainText("TOEIC Part 5");
+    await expect(weak).not.toContainText("TOEIC Part 3");
+    await weak.locator("li", { hasText: "TOEIC Part 5" }).getByRole("link", { name: "練習する" }).click();
+    await expect(page).toHaveURL(/[/]grammar$/);
+    await page.goBack();
+    // 戻ると、同じタブ(今週の学習)が開いている
+    await expect(page.getByRole("region", { name: "今週の学習" })).toBeVisible();
     // 技能別の表: 時間は分・問題数・正答率を、行ごとに見る
     const skills = section.getByRole("table", { name: "技能別" });
     const listening = skills.getByRole("row", { name: /リスニング/ });
@@ -74,7 +86,7 @@ test.describe("ホームの今週の学習", () => {
   test("スマホの幅でも横にはみ出さず、ダークでも見える", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": {} });
-    await page.goto(`${BASE}/`);
+    await page.goto(`${BASE}/?tab=week`);
 
     const section = page.getByRole("region", { name: "今週の学習" });
     await expect(section).toBeVisible();
@@ -108,12 +120,18 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     // 学習メニューの試験のカードには、リスニング・リーディングの問題数を出さない(問題数の枠に出す)
     await expect(menu.getByText(/リスニング \d/)).toHaveCount(0);
     // 単語帳・イディオムは、入口のカードは学習メニューに、語数の情報は「問題数」の枠に出す
-    const counts = page.getByRole("region", { name: "問題数" });
     await expect(menu.getByRole("group", { name: "単語帳" })).toBeVisible();
     await expect(menu.getByRole("group", { name: "イディオム" })).toBeVisible();
+    const counts = page.getByRole("region", { name: "問題数" });
+    await expect(counts).toHaveCount(0);
+    await page.getByRole("tab", { name: "問題数" }).click();
+    await expect(counts).toBeVisible();
     await expect(counts.getByRole("group", { name: "単語帳の語数" })).toBeVisible();
     await expect(counts.getByRole("group", { name: "イディオムの語数" })).toBeVisible();
     await expect(counts.getByRole("group", { name: "単語帳", exact: true })).toHaveCount(0);
+    // 学習メニューのタブに戻すと、問題数の枠は隠れる
+    await page.getByRole("tab", { name: "学習メニュー" }).click();
+    await expect(counts).toHaveCount(0);
     await expect(menu.getByRole("button", { name: /^文法の教科書/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^物語/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^間違えた問題/ })).toBeVisible();
@@ -133,6 +151,29 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
 
     await menu.getByRole("group", { name: "単語帳", exact: true }).getByRole("button", { name: "穴埋め" }).click();
     await expect(page).toHaveURL(/\/wordbook\/quiz\?type=fill$/);
+  });
+
+  test("学習メニュー・問題数・今週の学習をタブで切り替え、選んだタブは URL に残る", async ({ page }) => {
+    await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
+    await page.goto(`${BASE}/`);
+
+    const tabs = page.getByRole("tablist", { name: "ホームの表示" });
+    await expect(tabs.getByRole("tab")).toHaveText(["学習メニュー", "問題数", "今週の学習"]);
+    await expect(tabs.getByRole("tab", { name: "学習メニュー" })).toHaveAttribute("aria-selected", "true");
+    await expect(page.getByRole("region", { name: "学習メニュー" })).toBeVisible();
+
+    await tabs.getByRole("tab", { name: "問題数" }).click();
+    await expect(page).toHaveURL(/[?]tab=count$/);
+    await expect(tabs.getByRole("tab", { name: "問題数" })).toHaveAttribute("aria-selected", "true");
+    await expect(page.getByRole("region", { name: "学習メニュー" })).toHaveCount(0);
+
+    // URL を開き直しても、同じタブが開く
+    await page.goto(`${BASE}/?tab=count`);
+    await expect(page.getByRole("region", { name: "問題数" })).toBeVisible();
+
+    // 学習メニューに戻すと、URL の ?tab= は付かない
+    await tabs.getByRole("tab", { name: "学習メニュー" }).click();
+    await expect(page).not.toHaveURL(/tab=/);
   });
 
   test("イディオムの穴埋めに進み、答えを見ると記録が送られる", async ({ page }) => {

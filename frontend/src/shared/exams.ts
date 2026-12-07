@@ -101,6 +101,23 @@ export const EXAM_MENUS: ExamMenu[] = [
   },
 ];
 
+/** 学習ログの形式(type)から、その形式を練習する画面へのパス。メニューに無い形式(単語帳など)は undefined */
+export function practicePathOf(type: string): string | undefined {
+  if (type === "toeic-part5") return "/grammar";
+  if (type === "vocab") return "/vocab";
+  for (const menu of EXAM_MENUS) {
+    for (const section of menu.sections) {
+      // ライティングのパスは ?type=opinion、学習ログの形式は eiken-opinion なので、両方で照合する
+      const item = section.items.find((i) => {
+        const param = new URLSearchParams(i.path.split("?")[1] ?? "").get("type");
+        return param !== null && (param === type || `eiken-${param}` === type);
+      });
+      if (item) return item.path;
+    }
+  }
+  return undefined;
+}
+
 /** 学習ログの形式(type)の表示名 */
 export const TYPE_LABELS: Record<string, string> = {
   "toeic-part1": "TOEIC Part 1",

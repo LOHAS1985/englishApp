@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fetchStatsSummary, type Skill, type StatsSummary, type StudyTotals } from "../api/client";
 import { buildWeeklyReport, jstDate, saveWeeklyReport } from "../shared/weeklyReport";
@@ -39,6 +40,13 @@ function summary(active = true): StatsSummary {
   };
 }
 
+const show = () =>
+  render(
+    <MemoryRouter>
+      <WeeklyStatsSection />
+    </MemoryRouter>,
+  );
+
 beforeEach(() => {
   localStorage.clear();
   vi.mocked(fetchStatsSummary).mockReset();
@@ -49,7 +57,7 @@ describe("今週の学習", () => {
   it("技能別の時間・問題数と、形式別の表を出す", async () => {
     vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
 
-    render(<WeeklyStatsSection />);
+    show();
 
     await waitFor(() => expect(screen.getByText("今週の学習")).toBeTruthy());
     // 技能別の表: リスニングは 25分・30問・正答率 67%、ライティングは 30分・2題(正答率は出さない)
@@ -78,10 +86,34 @@ describe("今週の学習", () => {
     expect(within(opinion).getByText("-")).toBeTruthy();
   });
 
+  it("今週の弱点として、5問以上解いて正答率が80%未満の形式を、練習へのリンク付きで出す", async () => {
+    vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
+
+    show();
+
+    await waitFor(() => expect(screen.getByLabelText("今週の弱点")).toBeTruthy());
+    const weak = screen.getByLabelText("今週の弱点");
+    // Part 2(20/30=67%)は弱点。英検の意見論述は正誤がないので挙げない
+    expect(within(weak).getByText("TOEIC Part 2")).toBeTruthy();
+    expect(within(weak).getByText("67%")).toBeTruthy();
+    expect(within(weak).queryByText("英検 意見論述")).toBeNull();
+    expect(within(weak).getByRole("link", { name: "練習する" }).getAttribute("href")).toBe("/listening?type=toeic-part2");
+  });
+
+  it("弱点が無いときは、その旨を出す", async () => {
+    const s = summary();
+    s.types = [{ type: "toeic-part2", skill: "listening", week: totals(3, 1500, 28, 30), month: totals() }];
+    vi.mocked(fetchStatsSummary).mockResolvedValue(s);
+
+    show();
+
+    await waitFor(() => expect(screen.getByText(/下回った形式は、今週はありません/)).toBeTruthy());
+  });
+
   it("学習の記録が無い週は、そのことを伝える", async () => {
     vi.mocked(fetchStatsSummary).mockResolvedValue(summary(false));
 
-    render(<WeeklyStatsSection />);
+    show();
 
     await waitFor(() => expect(screen.getByText(/まだ学習の記録がありません/)).toBeTruthy());
     expect(screen.queryByRole("table")).toBeNull();
@@ -91,7 +123,7 @@ describe("今週の学習", () => {
     saveWeeklyReport(buildWeeklyReport(summary()));
     vi.mocked(fetchStatsSummary).mockRejectedValue(new Error("サーバーに接続できません"));
 
-    render(<WeeklyStatsSection />);
+    show();
 
     // 描画の直後から見える(リスニングの正答率 67%)
     const skillRow = () => within(screen.getByRole("table", { name: "技能別" })).getByText("リスニング").closest("tr")!;
@@ -103,7 +135,7 @@ describe("今週の学習", () => {
   it("保存が無いまま取得に失敗したら、短く知らせる", async () => {
     vi.mocked(fetchStatsSummary).mockRejectedValue(new Error("サーバーに接続できません"));
 
-    render(<WeeklyStatsSection />);
+    show();
 
     expect(screen.getByText("今週の学習を読み込んでいます…")).toBeTruthy();
     await waitFor(() => expect(screen.getByText("今週の学習を取得できませんでした。")).toBeTruthy());
