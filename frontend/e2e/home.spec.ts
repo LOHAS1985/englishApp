@@ -171,8 +171,8 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await expect(tabs.getByRole("tab", { name: "問題数" })).toHaveAttribute("aria-selected", "true");
     await expect(page.getByRole("region", { name: "学習メニュー" })).toHaveCount(0);
 
-    // URL を開き直しても、同じタブが開く
-    await page.goto(`${BASE}/?tab=count`);
+    // 再読み込みしても、同じタブが開く(末尾の「/」が無い URL は、開発サーバーが /englishApp/ に直す)
+    await page.reload();
     await expect(page.getByRole("region", { name: "問題数" })).toBeVisible();
 
     // 学習メニューに戻すと、URL の ?tab= は付かない

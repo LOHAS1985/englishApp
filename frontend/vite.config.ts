@@ -1,5 +1,6 @@
 import { execSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
+import type { Connect, Plugin } from "vite";
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
@@ -67,8 +68,31 @@ function readQuestionCounts() {
   };
 }
 
+/**
+ * React Router は basename 付きの URL の末尾の「/」を落とす(タブを押すと /englishApp?tab=week になる)。
+ * GitHub Pages は /englishApp を /englishApp/ に直すが、開発サーバー・プレビューは直さず、再読み込みで開けなくなる。
+ * 同じ動きになるよう、末尾の「/」が無いときは付けて(クエリは保つ)リダイレクトする
+ */
+function redirectBaseWithoutSlash(): Plugin {
+  const middleware: Connect.NextHandleFunction = (req, res, next) => {
+    const url = req.url ?? "";
+    if (url === "/englishApp" || url.startsWith("/englishApp?")) {
+      res.statusCode = 302;
+      res.setHeader("Location", "/englishApp/" + url.slice("/englishApp".length));
+      res.end();
+      return;
+    }
+    next();
+  };
+  return {
+    name: "redirect-base-without-slash",
+    configureServer: (server) => void server.middlewares.use(middleware),
+    configurePreviewServer: (server) => void server.middlewares.use(middleware),
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react(), tailwindcss(), redirectBaseWithoutSlash()],
   base: "/englishApp/",
   define: {
     __APP_VERSION__: JSON.stringify(version),
