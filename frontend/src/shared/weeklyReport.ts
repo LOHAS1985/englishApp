@@ -156,6 +156,25 @@ export function weakTypes(report: WeeklyReport, period: WeakPeriod = "week", lim
     .slice(0, limit);
 }
 
+/** 変化を出すのに、直近7日・それ以前のそれぞれで必要な問数 */
+export const TREND_MIN_QUESTIONS = 5;
+
+export interface Trend {
+  /** それ以前(30日のうち7日より前)の正答率(0〜1) */
+  prior: number;
+  /** 直近7日の正答率(0〜1) */
+  week: number;
+  /** 直近7日 − それ以前(パーセントポイント。四捨五入) */
+  delta: number;
+}
+
+/** 弱点の形式を練習して良くなったかを見るための、直近7日とそれ以前の正答率の差。どちらかの問数が足りなければ null */
+export function trendOf(f: FormatStat): Trend | null {
+  if (f.weekAccuracy === null || f.priorAccuracy === null) return null;
+  if (f.weekCount < TREND_MIN_QUESTIONS || f.priorCount < TREND_MIN_QUESTIONS) return null;
+  return { prior: f.priorAccuracy, week: f.weekAccuracy, delta: Math.round((f.weekAccuracy - f.priorAccuracy) * 100) };
+}
+
 /** 学習時間の表示。1分未満は「1分未満」、1時間以上は「1時間5分」 */
 export function formatDuration(seconds: number): string {
   if (seconds <= 0) return "0分";

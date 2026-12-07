@@ -102,6 +102,28 @@ describe("今週の学習", () => {
     expect(within(weak).getByText("基準: 5問以上解いて正答率が80%未満(最大3件)")).toBeTruthy();
   });
 
+  it("弱点の形式に、練習のあとの変化(それ以前→直近7日)を出す。問数が足りなければ出さない", async () => {
+    const s = summary();
+    // Part 2: 直近7日 20/30(67%)、それ以前 (25-20)/(55-30)=5/25(20%)ではなく、それ以前 14/25=56% になるよう月を決める
+    s.types = [
+      { type: "toeic-part2", skill: "listening", week: totals(3, 1500, 20, 30), month: totals(6, 3000, 34, 55) },
+      { type: "toeic-part3", skill: "listening", week: totals(1, 400, 2, 3), month: totals(2, 800, 8, 20) },
+    ];
+    vi.mocked(fetchStatsSummary).mockResolvedValue(s);
+
+    show();
+
+    const weak = await waitFor(() => screen.getByLabelText("弱点"));
+    const part2 = within(weak).getByText("TOEIC Part 2").closest("li")!;
+    // それ以前 14/25=56% → 直近7日 67%(+11pt)
+    expect(part2.textContent).toContain("それ以前 56% → 直近7日 67%");
+    expect(within(part2).getByText("+11pt")).toBeTruthy();
+    fireEvent.click(within(weak).getByRole("button", { name: "直近30日" }));
+    // Part 3 は直近7日が3問なので、変化は出さない
+    const part3 = within(weak).getByText("TOEIC Part 3").closest("li")!;
+    expect(part3.textContent).not.toContain("それ以前");
+  });
+
   it("弱点が無いときは、その旨を出す", async () => {
     const s = summary();
     s.types = [{ type: "toeic-part2", skill: "listening", week: totals(3, 1500, 28, 30), month: totals(3, 1500, 28, 30) }];

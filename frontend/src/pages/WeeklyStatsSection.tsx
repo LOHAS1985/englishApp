@@ -8,6 +8,7 @@ import {
   jstDate,
   loadSavedWeeklyReport,
   saveWeeklyReport,
+  trendOf,
   WEAK_BELOW,
   WEAK_MIN_QUESTIONS,
   weakTypes,
@@ -225,8 +226,9 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
             const path = practicePathOf(t.type);
             const count = period === "week" ? t.weekCount : t.monthCount;
             const accuracy = period === "week" ? t.weekAccuracy : t.monthAccuracy;
+            const trend = trendOf(t);
             return (
-              <li key={t.type} className="flex items-center justify-between gap-3 rounded-md border border-slate-200 px-3 py-2 text-sm">
+              <li key={t.type} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-md border border-slate-200 px-3 py-2 text-sm">
                 <span className="min-w-0 truncate text-slate-900">
                   <span className={`mr-2 inline-block h-2.5 w-2.5 rounded-full ${SKILL_COLORS[t.skill]}`} aria-hidden />
                   {t.label}
@@ -239,6 +241,15 @@ function WeakFormats({ report }: { report: WeeklyReport }) {
                   <Link to={path} className="shrink-0 text-[#2463a8] hover:underline">
                     練習する
                   </Link>
+                )}
+                {trend && (
+                  <span className="basis-full text-xs text-slate-500">
+                    それ以前 {percent(trend.prior)} → 直近7日 {percent(trend.week)}(
+                    <span className={trend.delta > 0 ? "font-semibold text-[#6a8a3e]" : trend.delta < 0 ? "font-semibold text-[#c0392b]" : ""}>
+                      {trend.delta > 0 ? `+${trend.delta}` : trend.delta}pt
+                    </span>
+                    )
+                  </span>
                 )}
               </li>
             );

@@ -7,6 +7,7 @@ import {
   jstDate,
   loadSavedWeeklyReport,
   saveWeeklyReport,
+  trendOf,
   weakTypes,
 } from "./weeklyReport";
 
@@ -155,6 +156,28 @@ describe("weakTypes(弱点)", () => {
     expect(part2.priorAccuracy).toBeCloseTo(18 / 33);
     // 英検の意見論述(正誤のない技能)は持たない
     expect(buildWeeklyReport(summary()).formats.some((f) => f.type === "eiken-opinion")).toBe(false);
+  });
+});
+
+describe("trendOf(練習のあとの変化)", () => {
+  const fmt = (type: string) => buildWeeklyReport(summary()).formats.find((f) => f.type === type)!;
+
+  it("直近7日の正答率から、それ以前の正答率を引いた差を出す", () => {
+    // Part 2: 直近7日 18/27=67%、それ以前 (36-18)/(60-27)=18/33=55%
+    expect(trendOf(fmt("toeic-part2"))).toMatchObject({ delta: 12 });
+    // 単語帳 4択: 直近7日 30/40=75%、それ以前 30/40=75%
+    expect(trendOf(fmt("wordbook-choice"))?.delta).toBe(0);
+  });
+
+  it("下がったときは負の値になる", () => {
+    const f = { ...fmt("toeic-part2"), weekAccuracy: 0.4, priorAccuracy: 0.7 };
+    expect(trendOf(f)?.delta).toBe(-30);
+  });
+
+  it("どちらかが5問に満たない(Part 3 は今週3問)・片方が無いときは出さない", () => {
+    expect(trendOf(fmt("toeic-part3"))).toBeNull();
+    expect(trendOf({ ...fmt("toeic-part2"), priorAccuracy: null })).toBeNull();
+    expect(trendOf({ ...fmt("toeic-part2"), weekAccuracy: null })).toBeNull();
   });
 });
 
