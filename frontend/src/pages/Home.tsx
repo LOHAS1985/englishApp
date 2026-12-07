@@ -26,7 +26,7 @@ const WORDBOOK_ACTIONS: CardAction[] = [
   { label: "一覧", path: "/wordbook/list" },
 ];
 
-/** イディオムは単語帳と同じ3つ。4択は語彙問題のイディオム(point「イディオム(…)」)から出す */
+/** イディオムは単語帳と同じ3つ(4択・穴埋めは一覧から画面で作る) */
 const IDIOM_ACTIONS: CardAction[] = [
   { label: "4択", path: "/idioms/choice" },
   { label: "穴埋め", path: "/idioms/fill" },

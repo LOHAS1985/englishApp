@@ -109,26 +109,18 @@ function cached<T extends { id: string }>(key: string, load: () => Promise<unkno
   return banks.get(key) as Promise<Bank<T>>;
 }
 
-/** 4択の問題集のファイル。語彙は、通常の語彙とイディオムの4択を別のファイルに分けている */
-type ChoiceBankKey = ChoiceFeature | "vocab-idiom";
-
-/** 読み込み済みの4択の問題集。ID から問題を引くとき、まだ読み込んでいないファイルを読まずに済ませるために使う */
-const loadedChoiceBanks = new Map<ChoiceBankKey, Bank<{ id: string }>>();
-
-function loadChoiceBank(key: ChoiceBankKey): Promise<Bank<PublicChoiceQuestion>> {
-  const bank = cached<PublicChoiceQuestion>(key, () => {
-    const loader = choiceLoaders[`../generated/questions/${key}.json`];
-    if (!loader) throw new Error(`問題集が見つかりません: ${key}`);
+function loadChoiceBank(feature: ChoiceFeature): Promise<Bank<PublicChoiceQuestion>> {
+  return cached<PublicChoiceQuestion>(feature, () => {
+    const loader = choiceLoaders[`../generated/questions/${feature}.json`];
+    if (!loader) throw new Error(`問題集が見つかりません: ${feature}`);
     return loader();
   });
-  void bank.then((b) => loadedChoiceBanks.set(key, b)).catch(() => undefined);
-  return bank;
 }
 
-function loadChoiceAnswers(key: ChoiceBankKey): Promise<Bank<ChoiceAnswer>> {
-  return cached<ChoiceAnswer>(`answers/${key}`, () => {
-    const loader = choiceAnswerLoaders[`../generated/questions/answers/${key}.json`];
-    if (!loader) throw new Error(`答えの問題集が見つかりません: ${key}`);
+function loadChoiceAnswers(feature: ChoiceFeature): Promise<Bank<ChoiceAnswer>> {
+  return cached<ChoiceAnswer>(`answers/${feature}`, () => {
+    const loader = choiceAnswerLoaders[`../generated/questions/answers/${feature}.json`];
+    if (!loader) throw new Error(`答えの問題集が見つかりません: ${feature}`);
     return loader();
   });
 }
@@ -138,27 +130,12 @@ function prefetch(load: () => Promise<unknown>) {
   void load().catch(() => undefined);
 }
 
-/** ID から4択の問題を引く(答え・解説・和訳を含む)。語彙は、読み込み済みのファイルを先に見て、無ければもう一方を読む */
-async function findInChoiceBanks(feature: ChoiceFeature, id: string): Promise<LocalChoiceQuestion | undefined> {
-  const keys: ChoiceBankKey[] = feature === "vocab" ? ["vocab", "vocab-idiom"] : [feature];
-  let found: { key: ChoiceBankKey; q: PublicChoiceQuestion } | undefined;
-  for (const key of keys) {
-    const q = loadedChoiceBanks.get(key)?.byId.get(id) as PublicChoiceQuestion | undefined;
-    if (q) {
-      found = { key, q };
-      break;
-    }
-  }
-  for (const key of found ? [] : keys) {
-    const q = (await loadChoiceBank(key)).byId.get(id);
-    if (q) {
-      found = { key, q };
-      break;
-    }
-  }
-  if (!found) return undefined;
-  const a = (await loadChoiceAnswers(found.key)).byId.get(id);
-  return a ? { ...found.q, answer: a.answer, explanation: a.explanation, translation: a.translation } : undefined;
+/** ID から4択の問題を引く(答え・解説・和訳を含む) */
+async function findChoice(feature: ChoiceFeature, id: string): Promise<LocalChoiceQuestion | undefined> {
+  const q = (await loadChoiceBank(feature)).byId.get(id);
+  if (!q) return undefined;
+  const a = (await loadChoiceAnswers(feature)).byId.get(id);
+  return a ? { ...q, answer: a.answer, explanation: a.explanation, translation: a.translation } : undefined;
 }
 
 function loadSetBank(feature: SetFeature, type: string): Promise<Bank<PublicQuestionSet>> {
@@ -245,21 +222,15 @@ function chooseId<T extends { id: string; difficulty: number }>(
 
 type ChoiceFeature = "grammar" | "vocab";
 
-/** イディオムの問題は、語彙問題の point が「イディオム(…)」(questions/vocab)。ファイルも分けてあり、語彙の練習とは分けて出す */
-export const isIdiomQuestion = (q: { point?: string }) => q.point?.startsWith("イディオム") ?? false;
-
-/** topic: "idiom" ならイディオムの問題だけ、省略すると(語彙・文法の通常の練習では)イディオム以外から出す */
 export async function pickChoiceQuestion(
   feature: ChoiceFeature,
   exclude?: string | null,
   level?: number,
-  topic?: "idiom",
 ) {
-  const key: ChoiceBankKey = feature === "vocab" && topic === "idiom" ? "vocab-idiom" : feature;
-  const bank = await loadChoiceBank(key);
+  const bank = await loadChoiceBank(feature);
   const q = bank.byId.get(chooseId(feature, bank.all, exclude, level));
   if (!q) throw new Error("問題が見つかりません");
-  prefetch(() => loadChoiceAnswers(key));
+  prefetch(() => loadChoiceAnswers(feature));
   return { id: q.id, sentence: q.sentence, choices: q.choices, difficulty: q.difficulty, point: q.point };
 }
 
@@ -273,7 +244,7 @@ export async function gradeChoiceQuestion(
   selectedChoice: string,
   durationSeconds?: number,
 ) {
-  const q = await findInChoiceBanks(feature, questionId);
+  const q = await findChoice(feature, questionId);
   if (!q) return null;
   const correct = q.answer === selectedChoice.trim().toUpperCase();
   enqueueAnswer(feature, `/api/${feature}/answer`, { questionId, selectedChoice, durationSeconds }, [
@@ -375,7 +346,7 @@ export async function gradeQuestionSet(
 
 /** 間違えた問題の一覧で、ID から問題を引く(答え・解説を含む)。問題集に無ければ undefined */
 export async function findChoiceQuestion(feature: ChoiceFeature, id: string) {
-  return findInChoiceBanks(feature, id);
+  return findChoice(feature, id);
 }
 
 /** 間違えた問題の一覧で、ID からセットを引く(答え・解説を含む)。問題集に無ければ undefined */

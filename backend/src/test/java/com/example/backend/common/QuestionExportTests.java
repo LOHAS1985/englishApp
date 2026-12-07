@@ -76,10 +76,7 @@ class QuestionExportTests {
     // 画面が開いた形式の分だけ読み込めるようにする
     Map<String, String> files = new TreeMap<>();
     putChoice(files, "grammar", grammar, grammar.all());
-    // 語彙の4択は、通常の語彙(vocab.json)とイディオム(vocab-idiom.json。point が「イディオム(…)」)に分ける。
-    // 語彙の練習を開くたびに、イディオムの分まで読み込まないため
-    putChoice(files, "vocab", vocab, vocab.all().stream().filter(q -> !isIdiom(q)).toList());
-    putChoice(files, "vocab-idiom", vocab, vocab.all().stream().filter(QuestionExportTests::isIdiom).toList());
+    putChoice(files, "vocab", vocab, vocab.all());
     Map<String, Map<String, String>> index = new LinkedHashMap<>();
     index.put("reading", splitByType("reading", reading, reading.all(), true, files));
     index.put("listening", splitByType("listening", listening, listening.all(), false, files));
@@ -94,10 +91,6 @@ class QuestionExportTests {
     files.put(name + ".json", render(questions.stream().map(q -> choice(bank, q)).toList()));
     files.put("answers/" + name + ".json", render(questions.stream()
         .map(q -> new ChoiceAnswerExport(q.id(), q.answer(), q.explanation(), q.translation())).toList()));
-  }
-
-  private static boolean isIdiom(ChoiceQuestion q) {
-    return q.point() != null && q.point().startsWith("イディオム");
   }
 
   /** 形式ごとのファイルを files に足し、セット ID → 形式の対応(index.json 用)を返す */

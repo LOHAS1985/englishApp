@@ -34,26 +34,19 @@ const open = (url: string) =>
   );
 
 describe("英検の語彙(Vocab)", () => {
-  it("通常は、復習なし・難易度の指定なし・イディオムなしで出題し、単語帳に追加できる", () => {
+  it("通常は、復習なし・難易度の指定なしで出題し、単語帳に追加できる", () => {
     open("/vocab");
     expect(screen.getByText("4択の画面")).toBeTruthy();
     const props = choiceQuiz.mock.calls[0][0];
     props.fetchQuestion("v0001");
-    expect(fetchVocabQuestion).toHaveBeenCalledWith("v0001", false, undefined, undefined);
+    expect(fetchVocabQuestion).toHaveBeenCalledWith("v0001", false, undefined);
     expect(props.wordbookAdd).toBe(true);
   });
 
-  it("?review=1 は復習、?level= は難易度、?topic=idiom はイディオムの出題になる(単語帳には追加できない)", () => {
-    open("/vocab?review=1&level=4&topic=idiom");
+  it("?review=1 は復習、?level= は難易度の指定になる", () => {
+    open("/vocab?review=1&level=4");
     const props = choiceQuiz.mock.calls[0][0];
     props.fetchQuestion(null);
-    expect(fetchVocabQuestion).toHaveBeenCalledWith(null, true, 4, "idiom");
-    expect(props.wordbookAdd).toBe(false);
-  });
-
-  it("topic に別の値が付いても、イディオムとしては扱わない", () => {
-    open("/vocab?topic=other");
-    choiceQuiz.mock.calls[0][0].fetchQuestion();
-    expect(fetchVocabQuestion).toHaveBeenCalledWith(undefined, false, undefined, undefined);
+    expect(fetchVocabQuestion).toHaveBeenCalledWith(null, true, 4);
   });
 });

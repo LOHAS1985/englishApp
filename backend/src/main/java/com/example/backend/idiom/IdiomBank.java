@@ -25,7 +25,7 @@ import java.util.regex.Pattern;
 
 /**
  * イディオム(句動詞・慣用句・ビジネス語句)の一覧。resources/questions/idioms/*.json を読み込む(1ファイルに複数件)。
- * 一覧は画面に同梱して表示し(frontend/src/generated/idioms.json)、4択の練習は語彙問題(questions/vocab、point が「イディオム(…)」)で行う。
+ * 一覧は画面に同梱して表示し(frontend/src/generated/idioms.json)、4択・穴埋めの練習も、この一覧から画面で作る(frontend/src/features/idioms/idiomRules.ts)。
  * 穴埋めは例文の **…** の部分を空欄にして、画面で出題・採点する(記録だけ {@link IdiomController} が受ける)。
  */
 @Component

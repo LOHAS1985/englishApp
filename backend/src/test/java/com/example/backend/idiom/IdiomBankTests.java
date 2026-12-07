@@ -1,8 +1,6 @@
 package com.example.backend.idiom;
 
-import com.example.backend.common.ChoiceQuestionBank.ChoiceQuestion;
 import com.example.backend.idiom.IdiomBank.Idiom;
-import com.example.backend.vocab.VocabQuestionBank;
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.json.JsonMapper;
 
@@ -13,7 +11,7 @@ import java.util.regex.Pattern;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-/** イディオムの一覧(resources/questions/idioms)の形式と、4択問題(vocab の point「イディオム(…)」)との対応 */
+/** イディオムの一覧(resources/questions/idioms)の形式 */
 class IdiomBankTests {
 
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
@@ -61,14 +59,5 @@ class IdiomBankTests {
     assertThat(i.matches("Came  up with")).isTrue();
     assertThat(i.matches("come up with")).isFalse();
     assertThat(i.matches(null)).isFalse();
-  }
-
-  @Test
-  void quizQuestionsExistForIdioms() {
-    // 練習用の4択(vocab の point が「イディオム(…)」)が、一覧と同じ数だけある
-    VocabQuestionBank vocab = new VocabQuestionBank(MAPPER);
-    List<ChoiceQuestion> quiz = vocab.all().stream()
-        .filter(q -> q.point() != null && q.point().startsWith("イディオム")).toList();
-    assertThat(quiz).as("イディオムの4択問題の数").hasSizeGreaterThanOrEqualTo(bank.all().size());
   }
 }
