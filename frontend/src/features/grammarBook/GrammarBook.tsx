@@ -1,9 +1,9 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { CHAPTERS } from "../../content/grammarBook/chapters";
 import type { Chapter } from "../../content/grammarBook/types";
 import Header from "../../shared/components/Header";
-import { BOOK_PARTS, chaptersOf, nextChapter, summarize, type BookSummary, type NextChapter } from "./bookOverview";
+import { BOOK_PARTS, type BookPart, chaptersOf, nextChapter, summarize, type BookSummary, type NextChapter } from "./bookOverview";
 import { loadProgress, type Progress } from "./bookProgress";
 import { hasChapter, loadChapter } from "./loadChapter";
 import { SEARCH_LIMIT, highlightParts, queryTerms, searchBook, type BookHit } from "./search";
@@ -109,14 +109,17 @@ function Summary({ summary }: { summary: BookSummary }) {
     <dl className="mt-3 grid grid-cols-3 gap-2 sm:gap-3">
       {cards.map(([label, value, note]) => (
         <div key={label} className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 sm:px-4">
-          <dt className="text-xs text-slate-500">{label}</dt>
+          <dt className="text-xs text-slate-600">{label}</dt>
           <dd className="font-mono text-xl font-bold text-slate-900 sm:text-2xl">{value}</dd>
-          {note && <dd className="text-xs text-slate-400">{note}</dd>}
+          {note && <dd className="text-xs text-slate-600">{note}</dd>}
         </div>
       ))}
     </dl>
   );
 }
+
+/** 部の色(ライトの色を style に、ダークの色は変数で渡す。ダークでは index.css の .part-color が変数の色にする) */
+const partStyle = (part: BookPart): CSSProperties => ({ color: part.color, ["--part-dark" as string]: part.colorDark });
 
 /** 「部」ごとの章の表。章の行から本文へ。読了・確認問題・しおりは行の右に出す */
 function PartList({ part, progress }: { part: (typeof BOOK_PARTS)[number]; progress: Progress }) {
@@ -125,11 +128,11 @@ function PartList({ part, progress }: { part: (typeof BOOK_PARTS)[number]; progr
   return (
     <section aria-label={part.name} className="mt-6">
       <h2 className="mb-2 flex flex-wrap items-baseline gap-x-3">
-        <span className="text-base font-bold" style={{ color: part.color }}>
+        <span className="part-color text-base font-bold" style={partStyle(part)}>
           {part.name}
         </span>
-        <span className="text-xs text-slate-500">{part.hint}</span>
-        <span className="ml-auto font-mono text-xs text-slate-500">
+        <span className="text-xs text-slate-600">{part.hint}</span>
+        <span className="ml-auto font-mono text-xs text-slate-600">
           {done}/{chapters.length}
         </span>
       </h2>
@@ -138,18 +141,18 @@ function PartList({ part, progress }: { part: (typeof BOOK_PARTS)[number]; progr
           const p = progress[c.id];
           const ready = hasChapter(c.id);
           const hasBadge = !!p && (p.quizBest !== undefined || !!p.read || (!!p.bookmark && !p.read));
-          const row = `flex flex-wrap items-center gap-x-3 gap-y-0.5 px-3 py-2.5 sm:px-4 ${i > 0 ? "border-t border-slate-100" : ""}`;
+          const row = `flex flex-wrap items-center gap-x-3 gap-y-0.5 px-3 py-2.5 sm:px-4 ${i > 0 ? "border-t border-slate-200" : ""} ${p?.read ? "bg-[#f2f7ea]" : ""}`;
           const body = (
             <>
-              <span className="w-7 shrink-0 font-mono text-sm font-bold" style={{ color: part.color }}>
+              <span className="part-color w-7 shrink-0 font-mono text-sm font-bold" style={partStyle(part)}>
                 {String(c.no).padStart(2, "0")}
               </span>
               <span className="w-full min-w-0 flex-1 sm:w-auto">
                 <span className="block text-base font-semibold text-slate-900 sm:inline sm:mr-3">{c.title}</span>
-                <span className="block text-xs text-slate-500 sm:inline">{ready ? c.description : "準備中"}</span>
+                <span className="block text-xs text-slate-600 sm:inline">{ready ? c.description : "準備中"}</span>
               </span>
               {hasBadge && (
-              <span className="flex w-full shrink-0 items-center gap-3 pl-10 text-xs text-slate-500 sm:w-auto sm:pl-0">
+              <span className="flex w-full shrink-0 items-center gap-3 pl-10 text-xs text-slate-600 sm:w-auto sm:pl-0">
                 {p?.quizBest !== undefined && p.quizTotal !== undefined && (
                   <span>
                     確認問題 {p.quizBest}/{p.quizTotal}

@@ -7,15 +7,17 @@ export interface BookPart {
   hint: string;
   /** 部の目印の色(番号・見出しの色だけに使う。意味は文字でも伝える) */
   color: string;
+  /** ダークモードでの色(暗い背景でも読める明るさにした同じ色相。index.css の .part-color が使う) */
+  colorDark: string;
   nos: number[];
 }
 
 export const BOOK_PARTS: BookPart[] = [
-  { name: "土台", hint: "語の種類と文のつくり", color: "#2463a8", nos: [1, 2, 3, 4, 5] },
-  { name: "飾りと比べ", hint: "疑問詞・形容詞・副詞・比較", color: "#2a9d8f", nos: [6, 7, 8, 9] },
-  { name: "動詞まわり", hint: "時制から態まで", color: "#c0392b", nos: [10, 11, 12, 13, 14, 15, 16, 17] },
-  { name: "つなぐ", hint: "接続詞・関係詞・前置詞", color: "#b86e00", nos: [18, 19, 20] },
-  { name: "仕上げ", hint: "一致・話法・倒置・書き換え", color: "#7a5aa6", nos: [21, 22, 23, 24] },
+  { name: "土台", hint: "語の種類と文のつくり", color: "#2463a8", colorDark: "#7ab3ff", nos: [1, 2, 3, 4, 5] },
+  { name: "飾りと比べ", hint: "疑問詞・形容詞・副詞・比較", color: "#2a9d8f", colorDark: "#4fd1c0", nos: [6, 7, 8, 9] },
+  { name: "動詞まわり", hint: "時制から態まで", color: "#c0392b", colorDark: "#ff8a7a", nos: [10, 11, 12, 13, 14, 15, 16, 17] },
+  { name: "つなぐ", hint: "接続詞・関係詞・前置詞", color: "#b86e00", colorDark: "#ffb74d", nos: [18, 19, 20] },
+  { name: "仕上げ", hint: "一致・話法・倒置・書き換え", color: "#7a5aa6", colorDark: "#c4a8f5", nos: [21, 22, 23, 24] },
 ];
 
 export const chaptersOf = (part: BookPart): ChapterInfo[] => CHAPTERS.filter((c) => part.nos.includes(c.no));

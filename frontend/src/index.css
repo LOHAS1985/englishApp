@@ -168,6 +168,11 @@ html[data-theme="dark"] .text-\[\#2463a8\] {
   color: #7ab3ff;
 }
 
+/* 文法の教科書の「部」の色。ライトの色(style)の代わりに、暗い背景でも読める明るい色(--part-dark)にする */
+html[data-theme="dark"] .part-color {
+  color: var(--part-dark) !important;
+}
+
 /* 枠線 */
 html[data-theme="dark"] .border-slate-100,
 html[data-theme="dark"] .divide-slate-100 > :not(:last-child) {
