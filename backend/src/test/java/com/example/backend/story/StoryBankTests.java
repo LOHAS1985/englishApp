@@ -48,6 +48,17 @@ class StoryBankTests {
   }
 
   @Test
+  void everyStoryHasAKnownGenreAndEveryGenreIsUsed() {
+    // 一覧はジャンルごとに分けて出すので、ジャンルが無い・未知の物語があると、どの分類にも入らない
+    for (Story s : bank.all()) {
+      assertThat(s.genre()).as(s.id() + " のジャンル").isIn(StoryBank.GENRES);
+    }
+    assertThat(bank.all().stream().map(Story::genre).distinct().toList())
+        .as("物語が1つも無いジャンルがある(画面の絞り込みが空になる)")
+        .containsExactlyInAnyOrderElementsOf(StoryBank.GENRES);
+  }
+
+  @Test
   void everyPartHasThreeFourChoiceQuestionsWithOneAnswer() {
     for (Story s : bank.all()) {
       for (Part p : s.parts()) {

@@ -78,3 +78,28 @@ export function withCompletion(
     now,
   );
 }
+
+/** 読書の状況。一覧の絞り込みに使う */
+export type ReadingStatus = "unread" | "reading" | "done";
+
+export function statusOf(story: StorySummary, progress: StoryProgress | undefined): ReadingStatus {
+  if (isFinished(story, progress)) return "done";
+  return hasStarted(progress) ? "reading" : "unread";
+}
+
+/** 題名・日本語題・著者・番号(7 / 007 / No.7)のどれかに、入力が含まれるか。空の入力はすべて当てはまる */
+export function matchesQuery(story: StorySummary, query: string): boolean {
+  const q = query.trim().toLowerCase();
+  if (!q) return true;
+  const number = String(Number(/(\d+)/.exec(story.id)?.[1] ?? 0));
+  const digits = q.replace(/^no\.?\s*/, "");
+  if (/^\d+$/.test(digits) && String(Number(digits)) === number) return true;
+  return [story.title, story.titleJa, story.author].some((t) => t.toLowerCase().includes(q));
+}
+
+/** 読書中の物語のうち、いちばん最近に読んだもの(一覧の上の「続きから」に出す)。無ければ undefined */
+export function latestReading(stories: StorySummary[], list: StoryProgress[]): StorySummary | undefined {
+  return stories
+    .filter((s) => statusOf(s, progressOf(list, s.id)) === "reading")
+    .sort((a, b) => (progressOf(list, b.id)?.updatedAt ?? "").localeCompare(progressOf(list, a.id)?.updatedAt ?? ""))[0];
+}

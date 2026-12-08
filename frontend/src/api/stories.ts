@@ -18,6 +18,8 @@ export interface StorySummary {
   titleJa: string;
   author: string;
   year: number | null;
+  /** ジャンルの id(src/features/stories/storyGenres.ts)。一覧の分類に使う */
+  genre: string;
   parts: StoryPartSummary[];
 }
 

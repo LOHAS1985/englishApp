@@ -24,6 +24,7 @@ const story: Story = {
   titleJa: "テストの物語",
   author: "Someone",
   year: 1900,
+  genre: "drama",
   parts: [1, 2].map((no) => ({
     no,
     paragraphs: [

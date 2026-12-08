@@ -31,7 +31,8 @@ class StoryExportTests {
   record PartSummary(int no, int words, int paragraphs) {
   }
 
-  record Summary(String id, String title, String titleJa, String author, Integer year, List<PartSummary> parts) {
+  record Summary(String id, String title, String titleJa, String author, Integer year, String genre,
+      List<PartSummary> parts) {
   }
 
   @Test
@@ -39,7 +40,7 @@ class StoryExportTests {
     StoryBank bank = new StoryBank(MAPPER);
     Map<String, String> files = new TreeMap<>();
     List<Summary> index = bank.all().stream()
-        .map(s -> new Summary(s.id(), s.title(), s.titleJa(), s.author(), s.year(),
+        .map(s -> new Summary(s.id(), s.title(), s.titleJa(), s.author(), s.year(), s.genre(),
             s.parts().stream().map(p -> new PartSummary(p.no(), p.words(), p.paragraphs().size())).toList()))
         .toList();
     files.put("index.json", MAPPER.writeValueAsString(index) + "\n");

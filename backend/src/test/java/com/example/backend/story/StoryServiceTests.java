@@ -43,7 +43,7 @@ class StoryServiceTests {
             new Question("Q2?", List.of("a", "b", "c", "d"), "D", "解説2")));
   }
 
-  private final StoryBank bank = new StoryBank(List.of(new Story("st900", "Title", "題", "Author", 1900,
+  private final StoryBank bank = new StoryBank(List.of(new Story("st900", "Title", "題", "Author", 1900, "drama",
       List.of(part(1), part(2)))));
   private final StoryProgressRepository progressRepository = mock(StoryProgressRepository.class);
   private final PracticeRecordRepository records = mock(PracticeRecordRepository.class);
