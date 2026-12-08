@@ -3,14 +3,16 @@ import { Link } from "react-router-dom";
 import { CHAPTERS } from "../../content/grammarBook/chapters";
 import type { Chapter } from "../../content/grammarBook/types";
 import Header from "../../shared/components/Header";
-import { loadProgress } from "./bookProgress";
+import { BOOK_PARTS, chaptersOf, nextChapter, summarize, type BookSummary, type NextChapter } from "./bookOverview";
+import { loadProgress, type Progress } from "./bookProgress";
 import { hasChapter, loadChapter } from "./loadChapter";
 import { SEARCH_LIMIT, highlightParts, queryTerms, searchBook, type BookHit } from "./search";
 
 /** 文法の教科書の目次。章ごとに、読了と確認問題の最高得点を出す。上の欄から本文を検索できる */
 export default function GrammarBook() {
   const progress = loadProgress();
-  const readCount = CHAPTERS.filter((c) => progress[c.id]?.read).length;
+  const summary = summarize(progress, hasChapter);
+  const next = nextChapter(progress, hasChapter);
   const [query, setQuery] = useState("");
   // 書けている章の本文。検索を始めたときに一度だけ読む(目次だけを開くときは読まない)
   const [books, setBooks] = useState<Chapter[] | null>(null);
@@ -33,13 +35,13 @@ export default function GrammarBook() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
       <Header />
-      <main className="mx-auto w-full max-w-[48rem] px-4 py-8 sm:px-6">
+      <main className="mx-auto w-full max-w-[56rem] px-4 py-8 sm:px-6">
         <Link to="/" className="text-sm text-[#2463a8] hover:underline">
           ← ホーム
         </Link>
         <h1 className="mt-4 font-serif text-2xl text-slate-900">文法の教科書</h1>
         <p className="mt-2 text-xs text-slate-500">
-          読了 {readCount} / {CHAPTERS.length}章
+          読了 {summary.read} / {summary.total}章
         </p>
 
         <div className="mt-5">
@@ -56,51 +58,127 @@ export default function GrammarBook() {
         {searching ? (
           <SearchResults books={books} hits={hits} query={query} />
         ) : (
-          <ol className="mt-5 space-y-2">
-            {CHAPTERS.map((c) => {
-              const p = progress[c.id];
-              const ready = hasChapter(c.id);
-              const body = (
-                <>
-                  <span className="w-7 shrink-0 font-mono text-sm text-slate-400">{c.no}</span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-base font-semibold text-slate-900">{c.title}</span>
-                    <span className="block text-xs text-slate-500">{ready ? c.description : "準備中"}</span>
-                  </span>
-                  {p?.quizBest !== undefined && p.quizTotal !== undefined && (
-                    <span className="shrink-0 text-xs text-slate-500">
-                      確認問題 {p.quizBest}/{p.quizTotal}
-                    </span>
-                  )}
-                  {p?.bookmark && (
-                    <span className="shrink-0 text-xs text-slate-500">
-                      しおり {p.bookmark.page + 1}/{p.bookmark.total}
-                    </span>
-                  )}
-                  {p?.read && <span className="shrink-0 text-xs font-semibold text-[#6a8a3e]">✓ 読了</span>}
-                </>
-              );
-              return (
-                <li key={c.id}>
-                  {ready ? (
-                    <Link
-                      to={`/grammar-book/${c.id}`}
-                      className="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3 transition-colors hover:bg-slate-50"
-                    >
-                      {body}
-                    </Link>
-                  ) : (
-                    <div className="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3 opacity-60">
-                      {body}
-                    </div>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
+          <>
+            <Hero next={next} />
+            <Summary summary={summary} />
+            {BOOK_PARTS.map((part) => (
+              <PartList key={part.name} part={part} progress={progress} />
+            ))}
+          </>
         )}
       </main>
     </div>
+  );
+}
+
+/** 次に読む章(しおりがあれば続きから)。全部読み終えていれば、そう出す */
+function Hero({ next }: { next: NextChapter | null }) {
+  if (!next) {
+    return (
+      <p className="mt-5 rounded-2xl bg-[#f2f7ea] px-5 py-4 text-sm font-semibold text-slate-800">
+        すべての章を読み終えました。確認問題を解き直して、定着を確かめましょう。
+      </p>
+    );
+  }
+  const { chapter, resume } = next;
+  return (
+    <Link
+      to={`/grammar-book/${chapter.id}`}
+      aria-label={`${resume ? "続きから読む" : "次に読む"}: 第${chapter.no}章 ${chapter.title}`}
+      className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl bg-gradient-to-br from-[#16233d] to-[#2a3f66] px-5 py-5 text-white shadow-sm transition-opacity hover:opacity-95 sm:px-6"
+    >
+      <span className="font-mono text-5xl font-extrabold leading-none text-[#ffd27a]">{String(chapter.no).padStart(2, "0")}</span>
+      <span className="min-w-[14rem] flex-1">
+        <span className="block text-xs text-white/70">{resume ? "続きから読む" : "次に読む章"}</span>
+        <span className="block text-xl font-bold">{chapter.title}</span>
+        <span className="block text-sm text-white/80">{chapter.description}</span>
+      </span>
+      <span className="rounded-full bg-[#8fae4e] px-5 py-2 text-sm font-bold text-[#10210a]">{resume ? "続きを読む →" : "読み始める →"}</span>
+    </Link>
+  );
+}
+
+/** 読了・確認問題・未読の3つの集計 */
+function Summary({ summary }: { summary: BookSummary }) {
+  const cards: [string, string, string?][] = [
+    ["読了", `${summary.read}章`],
+    ["確認問題の正答率", summary.quizPercent === null ? "—" : `${summary.quizPercent}%`],
+    ["未読", `${summary.unread}章`, summary.preparing > 0 ? `準備中 ${summary.preparing}章` : undefined],
+  ];
+  return (
+    <dl className="mt-3 grid grid-cols-3 gap-2 sm:gap-3">
+      {cards.map(([label, value, note]) => (
+        <div key={label} className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 sm:px-4">
+          <dt className="text-xs text-slate-500">{label}</dt>
+          <dd className="font-mono text-xl font-bold text-slate-900 sm:text-2xl">{value}</dd>
+          {note && <dd className="text-xs text-slate-400">{note}</dd>}
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+/** 「部」ごとの章の表。章の行から本文へ。読了・確認問題・しおりは行の右に出す */
+function PartList({ part, progress }: { part: (typeof BOOK_PARTS)[number]; progress: Progress }) {
+  const chapters = chaptersOf(part);
+  const done = chapters.filter((c) => progress[c.id]?.read).length;
+  return (
+    <section aria-label={part.name} className="mt-6">
+      <h2 className="mb-2 flex flex-wrap items-baseline gap-x-3">
+        <span className="text-base font-bold" style={{ color: part.color }}>
+          {part.name}
+        </span>
+        <span className="text-xs text-slate-500">{part.hint}</span>
+        <span className="ml-auto font-mono text-xs text-slate-500">
+          {done}/{chapters.length}
+        </span>
+      </h2>
+      <ol className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+        {chapters.map((c, i) => {
+          const p = progress[c.id];
+          const ready = hasChapter(c.id);
+          const hasBadge = !!p && (p.quizBest !== undefined || !!p.read || (!!p.bookmark && !p.read));
+          const row = `flex flex-wrap items-center gap-x-3 gap-y-0.5 px-3 py-2.5 sm:px-4 ${i > 0 ? "border-t border-slate-100" : ""}`;
+          const body = (
+            <>
+              <span className="w-7 shrink-0 font-mono text-sm font-bold" style={{ color: part.color }}>
+                {String(c.no).padStart(2, "0")}
+              </span>
+              <span className="w-full min-w-0 flex-1 sm:w-auto">
+                <span className="block text-base font-semibold text-slate-900 sm:inline sm:mr-3">{c.title}</span>
+                <span className="block text-xs text-slate-500 sm:inline">{ready ? c.description : "準備中"}</span>
+              </span>
+              {hasBadge && (
+              <span className="flex w-full shrink-0 items-center gap-3 pl-10 text-xs text-slate-500 sm:w-auto sm:pl-0">
+                {p?.quizBest !== undefined && p.quizTotal !== undefined && (
+                  <span>
+                    確認問題 {p.quizBest}/{p.quizTotal}
+                  </span>
+                )}
+                {p?.bookmark && !p.read && (
+                  <span>
+                    しおり {p.bookmark.page + 1}/{p.bookmark.total}
+                  </span>
+                )}
+                {p?.read && <span className="font-semibold text-[#6a8a3e]">✓ 読了</span>}
+              </span>
+              )}
+            </>
+          );
+          return (
+            <li key={c.id}>
+              {ready ? (
+                <Link to={`/grammar-book/${c.id}`} className={`${row} transition-colors hover:bg-slate-50`}>
+                  {body}
+                </Link>
+              ) : (
+                <div className={`${row} opacity-60`}>{body}</div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
   );
 }
 
