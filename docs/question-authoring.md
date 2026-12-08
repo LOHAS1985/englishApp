@@ -146,6 +146,8 @@ node scripts/questions/plan.js today 10  # 今日の作業(定期実行は10セ�
 
 1つのファイルが1つの物語(JSON のオブジェクト)。`id` は `st001` から連番。
 
+**`genre`(必須)**: 一覧の分類。`year` の次に書く。`drama`(人間ドラマ)・`fable`(寓話・民話)・`mystery`(ミステリー)・`horror`(ホラー・怪奇)・`adventure`(冒険・サバイバル)・`fantasy`(SF・幻想)・`twist`(どんでん返し)のどれか。無い・未知の値だと `StoryBankTests` が失敗する。新しいジャンルが要るときは、backend の `StoryBank.GENRES` と frontend の `storyGenres.ts` の両方に足す。番号(`No.NNN`)は ID の数字から画面が決める。
+
 ```json
 {"id": "st001", "title": "The Gift of the Magi", "titleJa": "賢者の贈り物", "author": "O. Henry", "year": 1905,
  "parts": [{"no": 1, "paragraphs": [{"en": "英文の段落", "ja": "その日本語訳"}],
