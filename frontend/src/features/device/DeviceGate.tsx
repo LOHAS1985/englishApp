@@ -6,7 +6,7 @@ import { messageOf } from "../../shared/errorMessage";
 /**
  * サーバーが「この端末は登録されていない」と返したら、登録画面を重ねて表示する。
  * 合言葉(サーバーの APP_ACCESS_KEY)で登録すると端末専用の鍵が発行され、この端末のブラウザに保存される。
- * 登録できるのは最大3台(サーバーの MAX_DEVICES)。
+ * 登録できるのは最大5台(サーバーの MAX_DEVICES)。
  */
 export default function DeviceGate() {
   const [open, setOpen] = useState(false);

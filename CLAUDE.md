@@ -211,7 +211,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 - [ ] Render の不要な環境変数 `JWT_SECRET` / `ADMIN_REGISTRATION_SECRET` / `GUARDIAN_API_KEY` を削除する(コードからの参照は 2026-12-05 に全て削除済み)
 - [ ] 単語帳の同梱語 1,400 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
 - [ ] cron-job.org の起動維持の ping(`/health`)が有効か確かめる(Render の停止が続いている)
-- [ ] 3台の端末を登録し、管理画面で心当たりのない端末がないか確かめる(`APP_ACCESS_KEY` は設定済み)
+- [ ] 使う端末(最大5台)を登録し、管理画面で心当たりのない端末がないか確かめる(`APP_ACCESS_KEY` は設定済み)
 - [ ] アクセスログの週次レポートと学習記録のバックアップのメール(Secrets は設定済みで、2026-12-07 の定期実行は成功)が Gmail に届いているか、バックアップの添付がパスフレーズで復号できるかを確かめる
 - [ ] Render の Build Filters の Included Paths に `backend/**` を入れる
 
