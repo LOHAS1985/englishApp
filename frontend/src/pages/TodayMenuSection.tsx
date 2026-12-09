@@ -120,7 +120,7 @@ export default function TodayMenuSection() {
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
         <div className="flex items-center gap-3">
           <Otter size={64} mood={allDone ? "happy" : "normal"} className="shrink-0" />
-          <h2 className="text-lg font-bold text-slate-900">今日の{MENU_MINUTES}分メニュー</h2>
+          <h2 className="font-serif text-xl text-slate-900">今日の{MENU_MINUTES}分メニュー</h2>
         </div>
         <span className="text-sm text-slate-600">
           今日の学習 <span className="font-mono font-semibold">{todayMinutes}</span> 分 / {MENU_MINUTES}分

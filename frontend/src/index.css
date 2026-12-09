@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/*
+ * フォントの使い分け(docs/learning-design.md「画面の決まり」):
+ * 見出し h1・h2 と英文は serif、小見出し h3・本文・ボタンは sans、数字・記号の表示は mono。
+ * 日本語が端末ごとに別の字体にならないよう、和文のフォントも並べる。
+ */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  --font-serif: ui-serif, Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
 :root {
   color-scheme: light;
 }

@@ -128,7 +128,7 @@ function PartList({ part, progress }: { part: (typeof BOOK_PARTS)[number]; progr
   return (
     <section aria-label={part.name} className="mt-6">
       <h2 className="mb-2 flex flex-wrap items-baseline gap-x-3">
-        <span className="part-color text-base font-bold" style={partStyle(part)}>
+        <span className="part-color font-serif text-lg" style={partStyle(part)}>
           {part.name}
         </span>
         <span className="text-xs text-slate-600">{part.hint}</span>
