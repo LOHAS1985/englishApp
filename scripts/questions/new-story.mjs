@@ -135,6 +135,14 @@ for (const q of allQuestions) {
   if (lens[a] === Math.min(...lens)) uniquelyShortest++;
 }
 const pct = (n) => Math.round((n * 100) / Math.max(1, allQuestions.length));
+if (pct(uniquelyLongest) > 60 || pct(uniquelyShortest) > 60) {
+  allQuestions.forEach((q) => {
+    const lens = q.choices.map((c) => c.length);
+    const mark = "ABCD".indexOf(q.answer);
+    const tag = lens[mark] === Math.max(...lens) && lens.filter((l) => l === lens[mark]).length === 1 ? "最長" : lens[mark] === Math.min(...lens) ? "最短" : "";
+    if (tag) console.warn(`  ${q.at} 正解が${tag}: 長さ(正解=${q.correct.length}) ${lens.join("/")} 「${q.correct.slice(0, 40)}…」`);
+  });
+}
 if (pct(uniquelyLongest) > 60) fail(`正解が単独で一番長い設問が ${pct(uniquelyLongest)}%(6割まで)。誤答を詳しく、または正解を短くしてください`);
 if (pct(uniquelyShortest) > 60) fail(`正解が一番短い設問が ${pct(uniquelyShortest)}%(6割まで)`);
 
