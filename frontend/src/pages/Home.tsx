@@ -32,7 +32,7 @@ const WORDBOOK_ACTIONS: CardAction[] = [
 const IDIOM_ACTIONS: CardAction[] = [
   { label: "4択", path: "/idioms/choice" },
   { label: "穴埋め", path: "/idioms/fill" },
-  { label: "一覧", path: "/idioms" },
+  { label: "一覧", path: "/idioms/list" },
 ];
 
 /** ホームのカードの見た目。色は付けず、全部そろえる */

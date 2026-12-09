@@ -55,7 +55,7 @@ describe("イディオムの4択(日本語訳を選ぶ)", () => {
     const wrong = list.find((i) => i.phrase !== phrase)!.meaningJa;
 
     await user.click(screen.getByRole("button", { name: wrong }));
-    expect(screen.getByText("不正解")).toBeTruthy();
+    expect(screen.getByText("✗ 不正解")).toBeTruthy();
     expect(screen.getByRole("button", { name: meaning }).className).toContain("border-[#6a8a3e]");
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
     expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
@@ -114,7 +114,7 @@ describe("イディオムの4択(画面の動き)", () => {
       const user = userEvent.setup();
       await user.click(screen.getByRole("button", { name: idiom.meaningJa }));
 
-      expect(screen.getByText("正解!")).toBeTruthy();
+      expect(screen.getByText("✓ 正解")).toBeTruthy();
       expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(idiom.id, idiom.id, expect.any(Number));
       expect(screen.getByText(idiom.exampleJa)).toBeTruthy();
       expect(screen.getByRole("button", { name: "青(覚えた)" })).toBeTruthy();
@@ -128,7 +128,7 @@ describe("イディオムの4択(画面の動き)", () => {
       const user = userEvent.setup();
       await user.click(screen.getByRole("button", { name: wrong.meaningJa }));
 
-      expect(screen.getByText("不正解")).toBeTruthy();
+      expect(screen.getByText("✗ 不正解")).toBeTruthy();
       expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(idiom.id, wrong.id, expect.any(Number));
       expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
       // 解答後は、選択肢を押し直せない

@@ -1,4 +1,4 @@
-import type { Idiom } from "../../api/client";
+import type { Idiom, IdiomColor, IdiomProgress } from "../../api/client";
 
 export const ALL = "all";
 
@@ -113,3 +113,61 @@ export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => n
   return shuffle([answer, ...wrong]);
 }
 
+
+/** 一覧の絞り込み。色のほか、今日の復習(復習日が来たもの)と未学習(まだ一度も出していないもの)。単語帳と同じ */
+export type IdiomFilter = IdiomColor | "ALL" | "DUE" | "UNSEEN";
+
+export function matchesIdiomFilter(p: IdiomProgress | undefined, filter: IdiomFilter, today: string): boolean {
+  switch (filter) {
+    case "ALL":
+      return true;
+    case "DUE":
+      return !!p?.nextDueDate && p.nextDueDate <= today;
+    case "UNSEEN":
+      return !p || p.reviewStage === null;
+    default:
+      return (p?.color ?? "NONE") === filter;
+  }
+}
+
+/** 並べ替え(単語帳と同じ名前)。登録順は同梱の並びのまま */
+export type IdiomSort = "ADDED" | "ALPHABET" | "COLOR" | "ACCURACY" | "DUE";
+
+const COLOR_RANK: Record<IdiomColor, number> = { RED: 0, YELLOW: 1, NONE: 2, BLUE: 3 };
+
+/** 並べ替えた新しい配列を返す。同じ順位は登録順(元の並び)のまま */
+export function sortIdioms(list: Idiom[], progress: ReadonlyMap<string, IdiomProgress>, sort: IdiomSort): Idiom[] {
+  const accuracy = (p: IdiomProgress | undefined) => (!p || p.timesAsked === 0 ? null : p.timesCorrect / p.timesAsked);
+  const compare = (a: Idiom, b: Idiom): number => {
+    const pa = progress.get(a.id);
+    const pb = progress.get(b.id);
+    switch (sort) {
+      case "ALPHABET":
+        return a.phrase.localeCompare(b.phrase);
+      case "COLOR":
+        return COLOR_RANK[pa?.color ?? "NONE"] - COLOR_RANK[pb?.color ?? "NONE"];
+      case "ACCURACY": {
+        // 出したものを正答率の低い順に、まだ出していないものは最後に
+        const x = accuracy(pa);
+        const y = accuracy(pb);
+        if (x === null || y === null) return x === y ? 0 : x === null ? 1 : -1;
+        return x - y || (pb?.timesAsked ?? 0) - (pa?.timesAsked ?? 0);
+      }
+      case "DUE": {
+        // 復習日が近い順。復習日のないもの(まだ出していないもの)は最後に
+        const x = pa?.nextDueDate ?? null;
+        const y = pb?.nextDueDate ?? null;
+        if (x === y) return 0;
+        if (x === null) return 1;
+        if (y === null) return -1;
+        return x < y ? -1 : 1;
+      }
+      default:
+        return 0;
+    }
+  };
+  return list
+    .map((idiom, index) => ({ idiom, index }))
+    .sort((a, b) => compare(a.idiom, b.idiom) || a.index - b.index)
+    .map((x) => x.idiom);
+}

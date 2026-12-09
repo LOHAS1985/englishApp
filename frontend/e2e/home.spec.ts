@@ -211,7 +211,7 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await expect(page.getByRole("heading", { name: "物語", exact: true })).toBeVisible();
   });
 
-  test("イディオムのカードから一覧へ移り、語句で絞り込める", async ({ page }) => {
+  test("イディオムのカードからメニューへ移り、一覧で語句を絞り込める", async ({ page }) => {
     await mockApi(page, {
       "GET /api/stats/summary": statsSummary(),
       "GET /api/review/summary": review,
@@ -220,14 +220,18 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
 
     await page.getByRole("button", { name: /^イディオム/ }).click();
 
+    // 単語帳と同じく、まずメニュー(4択・穴埋め・一覧)が開く
     await expect(page).toHaveURL(/\/idioms$/);
     await expect(page.getByRole("heading", { name: "イディオム", exact: true })).toBeVisible();
-    await page.getByRole("searchbox", { name: "イディオムを探す" }).fill("follow up on");
+    await page.getByRole("button", { name: /^一覧/ }).click();
+
+    await expect(page).toHaveURL(/\/idioms\/list$/);
+    await expect(page.getByRole("heading", { name: "イディオム一覧" })).toBeVisible();
+    await page.getByRole("searchbox", { name: "検索" }).fill("follow up on");
     await expect(page.getByText("follow up on").first()).toBeVisible();
-    await expect(page.getByRole("link", { name: "4択で練習する" })).toHaveAttribute("href", /\/idioms\/choice$/);
-    // 500語以上あり(語句は増えていくので件数は固定しない)、単語帳と同じ水準(点数の目安)で絞り込める
-    await expect(page.getByText(/全([5-9]\d\d|\d{4,})件/)).toBeVisible();
-    await expect(page.getByRole("group", { name: "水準で絞る" })).toBeVisible();
+    // 500個以上あり(語句は増えていくので件数は固定しない)、単語帳と同じ水準(点数の目安)で絞り込める
+    await expect(page.getByRole("button", { name: /^すべて ([5-9]\d\d|\d{4,})$/ })).toBeVisible();
+    await expect(page.getByRole("combobox", { name: "レベル" })).toBeVisible();
   });
 
   test("スマホ・ダークでも単語帳・イディオムのカードが見える", async ({ page }) => {

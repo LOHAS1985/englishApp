@@ -5,18 +5,15 @@ import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import SessionSummary from "../../shared/components/SessionSummary";
-import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
-import PronounceButton from "../wordbook/PronounceButton";
 import { LEVEL_LABELS } from "../wordbook/wordbookRules";
-import IdiomExample from "./IdiomExample";
-import ColorButtons from "../wordbook/ColorButtons";
+import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
-import { blankOf, fillHint, isFillCorrect, plainExample, splitAtBlank } from "./idiomRules";
+import { blankOf, fillHint, isFillCorrect, splitAtBlank } from "./idiomRules";
 
 /** ホームに戻るまでに出したイディオム(同じイディオムは、ホームに戻るまで出し直さない) */
 const SEEN_SCOPE = "idiom-fill";
@@ -146,10 +143,10 @@ export default function IdiomFill() {
                 <p className="text-sm text-slate-700">{error}</p>
               </div>
               <Link
-                to="/idioms"
+                to="/idioms/list"
                 className="inline-block text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
               >
-                一覧で確認する
+                一覧でイディオムを確認する
               </Link>
             </div>
           )}
@@ -197,41 +194,17 @@ export default function IdiomFill() {
               )}
 
               {result && (
-                <div role="status">
-                  <p
-                    className={`font-semibold mb-3 ${
-                      result.correct ? "text-[#6a8a3e]" : result.revealed ? "text-slate-700" : "text-[#c0392b]"
-                    }`}
-                  >
-                    {result.correct ? "正解!" : result.revealed ? "答え" : "不正解"}
-                  </p>
-                  <p className="text-sm text-slate-700 mb-1 flex flex-wrap items-center gap-x-2">
-                    <span className="font-semibold text-slate-900">{current.phrase}</span>
-                    <span>{current.meaningJa}</span>
-                    <PronounceButton word={current.phrase} />
-                  </p>
-                  <div className="flex items-start gap-2 mb-5">
-                    <IdiomExample example={current.example} className="text-sm text-slate-600" />
-                    <PronounceButton word={plainExample(current.example)} label="例文を再生" />
-                  </div>
-                  <div className="mb-5">
-                    <p className="text-xs text-slate-500 mb-2">色を付ける(間違えると赤になり、色によって出る頻度が変わります)</p>
-                    <ColorButtons
-                      value={colorOf(idiomProgress.progress, current.id)}
-                      onChange={(color) => idiomProgress.changeColor(current.id, color)}
-                    />
-                  </div>
-                  <div className="flex flex-wrap gap-3">
-                    <button
-                      ref={nextButtonRef}
-                      onClick={() => idioms && show(idioms)}
-                      className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-                    >
-                      次の問題
-                    </button>
-                    <EndButton onClick={session.end} />
-                  </div>
-                </div>
+                <IdiomResultPanel
+                  idiom={current}
+                  kind="fill"
+                  correct={result.correct}
+                  revealed={result.revealed}
+                  color={colorOf(idiomProgress.progress, current.id)}
+                  onColorChange={(color) => idiomProgress.changeColor(current.id, color)}
+                  onNext={() => idioms && show(idioms)}
+                  onEnd={session.end}
+                  nextButtonRef={nextButtonRef}
+                />
               )}
             </div>
           )}
