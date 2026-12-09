@@ -55,7 +55,7 @@ export default function GrammarBookChapter() {
   if (chapter === null) {
     return (
       <Shell>
-        <h1 className="mt-4 font-serif text-2xl text-slate-900">
+        <h1 className="mt-4 font-bold text-2xl text-slate-900">
           第{info.no}章 {info.title}
         </h1>
         <p className="mt-3 text-sm text-slate-600">この章は準備中です。</p>
@@ -154,7 +154,7 @@ function ChapterReader({
         </Link>
 
         <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2">
-          <h1 className="font-serif text-2xl text-slate-900">
+          <h1 className="font-bold text-2xl text-slate-900">
             第{chapter.no}章 {chapter.title}
           </h1>
           <p className="font-mono text-sm text-slate-500" aria-label="ページ">
@@ -204,7 +204,7 @@ function ChapterReader({
           {page.kind === "end" && (
             <div className="space-y-8">
               <section aria-labelledby="book-summary-title">
-                <h2 id="book-summary-title" className="font-serif text-xl text-slate-900">
+                <h2 id="book-summary-title" className="font-bold text-xl text-slate-900">
                   この章のまとめ
                 </h2>
                 <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-700">
@@ -217,7 +217,7 @@ function ChapterReader({
               </section>
 
               <section aria-labelledby="book-quiz-title">
-                <h2 id="book-quiz-title" className="font-serif text-xl text-slate-900">
+                <h2 id="book-quiz-title" className="font-bold text-xl text-slate-900">
                   確認問題
                 </h2>
                 <p className="mb-4 mt-1 text-sm text-slate-600">

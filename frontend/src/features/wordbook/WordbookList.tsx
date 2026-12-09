@@ -165,7 +165,7 @@ export default function WordbookList() {
         <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline mb-4">
           ← 単語帳へ戻る
         </button>
-        <h1 className="font-serif text-2xl mb-6">単語一覧</h1>
+        <h1 className="font-bold text-2xl mb-6">単語一覧</h1>
 
         <div className="rounded-lg bg-white border border-slate-200 p-4 mb-6">
           <p className="text-sm font-semibold text-slate-700 mb-2">単語を追加</p>

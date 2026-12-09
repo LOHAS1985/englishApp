@@ -194,7 +194,7 @@ export default function Mistakes() {
           <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
             ← ホームへ戻る
           </button>
-          <h1 className="mt-3 font-serif text-2xl text-slate-900">間違えた問題</h1>
+          <h1 className="mt-3 font-bold text-2xl text-slate-900">間違えた問題</h1>
           <p className="mt-1 mb-4 text-sm text-slate-600">最後に解いたときに間違えた問題です。あとで正解すると一覧から消えます。</p>
 
           <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="技能">

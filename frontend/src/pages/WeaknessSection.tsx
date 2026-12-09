@@ -28,7 +28,7 @@ export default function WeaknessSection() {
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">弱点分析(分野・設問タイプ別)</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">弱点分析(分野・設問タイプ別)</h2>
       {worst.length === 0 ? (
         <p className="text-sm text-slate-500">{MIN_ANSWERS}問以上で表示されます</p>
       ) : (

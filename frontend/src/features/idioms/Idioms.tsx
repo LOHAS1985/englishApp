@@ -64,7 +64,7 @@ export default function Idioms() {
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-            <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
+            <h1 className="font-bold text-2xl text-slate-900">イディオム</h1>
             <div className="flex gap-2">
               <Link
                 to="/idioms/choice"

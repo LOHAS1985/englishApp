@@ -18,7 +18,7 @@ export default function WordbookStatsSection() {
   return (
     <section className="mb-8">
       <div className="flex items-baseline justify-between mb-1">
-        <h2 className="font-serif text-xl text-slate-900">単語帳</h2>
+        <h2 className="font-bold text-xl text-slate-900">単語帳</h2>
         <Link to="/wordbook" className="text-sm text-[#2463a8] hover:underline">
           単語帳を開く →
         </Link>

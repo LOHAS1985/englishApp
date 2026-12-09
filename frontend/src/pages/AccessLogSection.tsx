@@ -80,7 +80,7 @@ export default function AccessLogSection() {
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-3">アクセス履歴</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-3">アクセス履歴</h2>
 
       {!key && (
         <div className="bg-white border border-slate-200 rounded-md p-5">

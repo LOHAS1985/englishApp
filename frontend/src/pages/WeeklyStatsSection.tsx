@@ -69,7 +69,7 @@ export default function WeeklyStatsSection() {
   return (
     <section className="rounded-lg bg-white border border-slate-200 shadow-sm p-5" aria-label="今週の学習">
       <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-        <h2 className="font-serif text-xl text-slate-900">今週の学習</h2>
+        <h2 className="font-bold text-xl text-slate-900">今週の学習</h2>
         <span className="text-sm text-slate-600">
           直近7日の合計 <span className="font-semibold">{formatMinutes(report.totalSeconds)}</span>
           {status === "loading" && <span className="ml-2 text-xs text-slate-400">更新中…</span>}

@@ -148,7 +148,7 @@ export default function InterviewMock() {
           <button onClick={() => navigate("/speaking")} className="text-sm text-[#2463a8] hover:underline">
             ← スピーキングへ戻る
           </button>
-          <h1 className="mt-3 font-serif text-2xl text-slate-900">英検準1級 二次面接の通し模試</h1>
+          <h1 className="mt-3 font-bold text-2xl text-slate-900">英検準1級 二次面接の通し模試</h1>
 
           {stage === "intro" && (
             <div className="mt-4">
@@ -212,7 +212,7 @@ export default function InterviewMock() {
 
           {set && currentPart !== undefined && (
             <div className="mt-4">
-              <h2 className="font-serif text-lg text-slate-900 mb-2">
+              <h2 className="font-bold text-lg text-slate-900 mb-2">
                 {partLabel(currentPart)}
                 <span className="ml-2 font-normal text-slate-500">
                   ({index + 1} / {parts.length}・制限 {currentPart === 1 ? NARRATION_SECONDS : QUESTION_SECONDS}秒)

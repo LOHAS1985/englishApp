@@ -46,7 +46,7 @@ export default function DeviceGate() {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4">
       <form onSubmit={submit} className="w-full max-w-sm rounded-lg bg-white p-6 shadow-lg">
-        <h2 className="font-serif text-lg text-slate-900">この端末を登録してください</h2>
+        <h2 className="font-bold text-lg text-slate-900">この端末を登録してください</h2>
         <label className="mt-4 block text-sm text-slate-700">
           合言葉
           <input

@@ -51,7 +51,7 @@ function LinkCard({ label, onClick }: { label: string; onClick: () => void }) {
 function HomeGroup({ title, note, children }: { title: string; note: string; children: ReactNode }) {
   return (
     <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-      <h2 className="font-serif text-xl text-slate-900">{title}</h2>
+      <h2 className="font-bold text-xl text-slate-900">{title}</h2>
       <p className="mb-3 text-sm text-slate-600">{note}</p>
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div>
     </section>
@@ -169,7 +169,7 @@ export default function Home() {
               ← 試験の選択に戻る
             </button>
             <div className={`rounded-lg shadow-lg p-6 mb-6 ${menu.color}`}>
-              <h2 className="font-serif text-2xl text-slate-900">{menu.title}</h2>
+              <h2 className="font-bold text-2xl text-slate-900">{menu.title}</h2>
             </div>
 
             <div className="mb-6 rounded-lg bg-white border border-slate-200 p-4">

@@ -77,7 +77,7 @@ export default function Stories() {
   return (
     <StoryPage wide>
       <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h1 className="font-serif text-2xl text-slate-900">物語</h1>
+        <h1 className="font-bold text-2xl text-slate-900">物語</h1>
         {stories && (
           <p className="text-sm text-slate-600">
             全 <span className="font-mono font-semibold">{sorted.length}</span> 作品 ・ 読了{" "}
@@ -130,7 +130,7 @@ export default function Stories() {
       {grouped
         ? STORY_GENRES.filter((g) => byGenre(g.id).length > 0).map((g) => (
             <section key={g.id} aria-label={g.label} className="mb-8">
-              <h2 className="mb-3 flex flex-wrap items-baseline gap-x-3 border-b border-slate-200 pb-2 font-serif text-xl text-slate-900">
+              <h2 className="mb-3 flex flex-wrap items-baseline gap-x-3 border-b border-slate-200 pb-2 font-bold text-xl text-slate-900">
                 <span>
                   <Dot color={g.color} /> {g.label}
                 </span>
@@ -240,7 +240,7 @@ function StoryCard({ story, progress }: { story: StorySummary; progress: StoryPr
           </span>
         )}
       </div>
-      <h3 className="mt-2 font-semibold text-base leading-snug text-slate-900">{story.title}</h3>
+      <h3 className="mt-2 font-serif text-base leading-snug text-slate-900">{story.title}</h3>
       <p className="text-sm text-slate-700">{story.titleJa}</p>
       <p className="mt-1 text-xs text-slate-500">
         {story.author}
