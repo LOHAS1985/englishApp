@@ -154,6 +154,9 @@ describe("リスニング: 解答後の台本・和訳", () => {
         script: [
           "Narrator: Number 1.",
           "Woman: Where is the station?",
+          "Man: (A) It's next to the library.",
+          "Man: (B) At nine o'clock.",
+          "Man: (C) Yes, I do.",
           "Narrator: Number 2.",
           "Man: When does it start?",
         ].join("\n"),
@@ -168,8 +171,11 @@ describe("リスニング: 解答後の台本・和訳", () => {
     }
     await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
-    expect(await screen.findByText("Woman: Where is the station?")).toBeTruthy();
-    expect(screen.getByText("Man: When does it start?")).toBeTruthy();
+    expect(await screen.findByText(/Woman: Where is the station\?/)).toBeTruthy();
+    expect(screen.getByText(/Man: When does it start\?/)).toBeTruthy();
+    // 音声だけだった問いかけと応答の英文が、解答後は設問・選択肢の位置にも出る
+    expect(screen.getByText("Q1. Where is the station?")).toBeTruthy();
+    expect(screen.getByRole("button", { name: /\(A\)\s*It's next to the library\./ })).toBeTruthy();
     expect(screen.getAllByText("スクリプト")).toHaveLength(2);
     expect(screen.queryByText(/Narrator: Number/)).toBeNull();
     expect(screen.queryByText("和訳の全文")).toBeNull();

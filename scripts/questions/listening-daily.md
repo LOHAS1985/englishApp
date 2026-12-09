@@ -47,6 +47,7 @@ node scripts/questions/plan.js today 10   # 毎回実行し直す(前の回の p
 表示された「形式 レベルN ×k」のとおりに新しいセットを作る(ID・ファイルの振り方、difficulty、正解を A に書くことは 2 と同じ)。
 
 - レベル1・2 も作る。基準は docs/question-authoring.md の 4.2「レベル1・2 の作り方」に従う。特に、**レベル1 は正解を本文と同じ語で書く(言い換えない)**、**TOEIC Part 2 のレベル1・2 は問いかけに直接答える応答を正解にする**。
+- **TOEIC Part 2 は、正解の3割前後に問いかけと同じ語を使う**(誤答だけに同じ語を入れない)。詳しくは docs/question-authoring.md の「TOEIC Part 2」の項と `Part2WordOverlapTests`。
 - TOEIC Part 4・英検 Part 2・Part 3 の話し手(`Narrator`)は男性の声なので、男性として書く(3 の「リスニングの `script`」)。
 
 ## 4. 仕上げと確認
