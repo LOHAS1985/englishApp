@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { fetchIdiomProgress, loadIdioms, type Idiom } from "../../api/client";
+import { fetchIdiomHistory, fetchIdiomProgress, loadIdioms, type Idiom, type IdiomHistoryItem } from "../../api/client";
 import Header from "../../shared/components/Header";
-import { recentIdioms, summarize, todayJst, type ProgressMap } from "./idiomProgress";
+import { summarize, todayJst, type ProgressMap } from "./idiomProgress";
 
 const MENU = [
   { label: "4択", path: "/idioms/choice" },
@@ -15,6 +15,7 @@ export default function Idioms() {
   const navigate = useNavigate();
   const [idioms, setIdioms] = useState<Idiom[]>([]);
   const [progress, setProgress] = useState<ProgressMap | null>(null);
+  const [history, setHistory] = useState<IdiomHistoryItem[]>([]);
 
   useEffect(() => {
     let cancelled = false;
@@ -24,6 +25,9 @@ export default function Idioms() {
     fetchIdiomProgress()
       .then((rows) => !cancelled && setProgress(new Map(rows.map((r) => [r.idiomId, r]))))
       .catch(() => undefined);
+    fetchIdiomHistory()
+      .then((items) => !cancelled && setHistory(items.slice(0, 10)))
+      .catch(() => !cancelled && setHistory([]));
     return () => {
       cancelled = true;
     };
@@ -34,7 +38,6 @@ export default function Idioms() {
     () => (progress && idioms.length > 0 ? summarize(idioms, progress, todayJst()) : null),
     [idioms, progress],
   );
-  const history = useMemo(() => (progress ? recentIdioms(idioms, progress, 10) : []), [idioms, progress]);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
@@ -78,13 +81,11 @@ export default function Idioms() {
           <h2 className="font-bold text-lg mb-3">最近の解答</h2>
           {history.length === 0 && <p className="text-sm text-slate-500">まだ記録がありません。</p>}
           <ul className="space-y-2">
-            {history.map(({ idiom, progress: p }) => (
-              <li key={idiom.id} className="flex items-center gap-3 text-sm">
-                <span className="font-semibold">{idiom.phrase}</span>
-                <span className="text-slate-500">
-                  正解 {p.timesCorrect}/{p.timesAsked}回
-                </span>
-                <span className="ml-auto text-slate-400">{new Date(p.lastAskedAt ?? "").toLocaleString("ja-JP")}</span>
+            {history.map((item, i) => (
+              <li key={`${item.idiomId}-${i}`} className="flex items-center gap-3 text-sm">
+                <span className={item.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}>{item.correct ? "○" : "×"}</span>
+                <span className="font-semibold">{item.phrase}</span>
+                <span className="ml-auto text-slate-400">{new Date(item.createdAt).toLocaleString("ja-JP")}</span>
               </li>
             ))}
           </ul>

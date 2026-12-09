@@ -3,7 +3,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import * as api from "../../api/client";
-import type { Idiom, IdiomProgress } from "../../api/client";
+import type { Idiom, IdiomHistoryItem, IdiomProgress } from "../../api/client";
 import Idioms from "./Idioms";
 
 const navigate = vi.fn();
@@ -16,6 +16,7 @@ vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   loadIdioms: vi.fn(),
   fetchIdiomProgress: vi.fn(),
+  fetchIdiomHistory: vi.fn(),
 }));
 
 const idiom = (id: string, phrase: string): Idiom => ({
@@ -44,6 +45,7 @@ const progress = (over: Partial<IdiomProgress>): IdiomProgress => ({
 beforeEach(() => {
   navigate.mockReset();
   vi.mocked(api.loadIdioms).mockReset().mockResolvedValue(list);
+  vi.mocked(api.fetchIdiomHistory).mockReset().mockResolvedValue(history);
   vi.mocked(api.fetchIdiomProgress)
     .mockReset()
     .mockResolvedValue([
@@ -51,6 +53,11 @@ beforeEach(() => {
       progress({ idiomId: "i002", color: "BLUE", lastAskedAt: "2026-12-03T00:00:00Z" }),
     ]);
 });
+const history: IdiomHistoryItem[] = [
+  { idiomId: "i002", phrase: "put up with", correct: false, createdAt: "2026-12-03T00:00:00" },
+  { idiomId: "i001", phrase: "follow up on", correct: true, createdAt: "2026-12-02T00:00:00" },
+];
+
 afterEach(cleanup);
 
 const open = () =>
@@ -73,7 +80,7 @@ describe("イディオムのメニュー(単語帳のメニューと同じ作り
     expect(document.body.textContent).toContain("今日の復習 1 個・まだ出していないイディオム 1 個");
   });
 
-  it("4択・穴埋め・一覧へ進め、最近出したイディオムを新しい順に出す", async () => {
+  it("4択・穴埋め・一覧へ進め、最近の解答を新しい順に○×つきで出す", async () => {
     open();
     await screen.findByText("登録");
     const buttons = screen.getAllByRole("button");
@@ -85,12 +92,14 @@ describe("イディオムのメニュー(単語帳のメニューと同じ作り
       buttons.find((b) => b.textContent?.startsWith(label))?.click();
       expect(navigate).toHaveBeenLastCalledWith(path);
     }
-    const names = screen.getAllByText(/^(put up with|follow up on)$/).map((e) => e.textContent);
-    expect(names).toEqual(["put up with", "follow up on"]);
+    const rows = screen.getAllByRole("listitem").map((li) => li.textContent ?? "");
+    expect(rows[0]).toContain("×put up with");
+    expect(rows[1]).toContain("○follow up on");
   });
 
   it("記録が取れなければ集計は出さず、練習と一覧へは進める", async () => {
     vi.mocked(api.fetchIdiomProgress).mockRejectedValue(new Error("x"));
+    vi.mocked(api.fetchIdiomHistory).mockRejectedValue(new Error("x"));
     open();
     expect(await screen.findByText("まだ記録がありません。")).toBeTruthy();
     expect(screen.queryByText("登録")).toBeNull();

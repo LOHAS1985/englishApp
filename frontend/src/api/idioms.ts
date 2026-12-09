@@ -1,5 +1,6 @@
 /** イディオムの一覧。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
+import { fetchHistory } from "./common";
 import { getJson, jsonBody } from "./http";
 import { enqueueAnswer } from "./outbox";
 
@@ -62,6 +63,16 @@ export interface IdiomProgress {
   nextDueDate: string | null;
   lastAskedAt: string | null;
 }
+
+/** イディオムの最近の解答(新しい順。学習ログから引く) */
+export interface IdiomHistoryItem {
+  idiomId: string;
+  phrase: string;
+  correct: boolean;
+  createdAt: string;
+}
+
+export const fetchIdiomHistory = () => fetchHistory<IdiomHistoryItem>("idioms", "履歴の取得に失敗しました");
 
 export function fetchIdiomProgress() {
   return getJson<IdiomProgress[]>("/api/idioms/progress", "イディオムの色の取得に失敗しました");

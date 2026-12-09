@@ -142,14 +142,3 @@ export function summarize(list: Idiom[], progress: ProgressMap, today: string): 
   }
   return s;
 }
-
-/** 最近出したイディオム(最後に出した順)。メニューの「最近の解答」に出す */
-export function recentIdioms(list: Idiom[], progress: ProgressMap, limit: number): { idiom: Idiom; progress: IdiomProgress }[] {
-  return list
-    .flatMap((idiom) => {
-      const p = progress.get(idiom.id);
-      return p?.lastAskedAt ? [{ idiom, progress: p }] : [];
-    })
-    .sort((a, b) => (b.progress.lastAskedAt ?? "").localeCompare(a.progress.lastAskedAt ?? ""))
-    .slice(0, limit);
-}

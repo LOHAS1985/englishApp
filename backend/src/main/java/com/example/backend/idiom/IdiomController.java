@@ -5,6 +5,7 @@ import com.example.backend.idiom.dto.IdiomChoiceAnswerRequest;
 import com.example.backend.idiom.dto.IdiomColorRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerResult;
+import com.example.backend.idiom.dto.IdiomHistoryItem;
 import com.example.backend.stats.StudyLogService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;
@@ -16,6 +17,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.List;
 import java.util.Map;
 
 /** イディオムの穴埋め。出題・採点は画面が同梱の一覧で行い、ここは解答の記録(学習ログ)だけを受ける */
@@ -29,9 +31,12 @@ public class IdiomController {
   private final IdiomBank idiomBank;
   private final StudyLogService studyLogService;
   private final IdiomProgressService progressService;
+  private final IdiomHistoryService historyService;
 
-  public IdiomController(IdiomBank idiomBank, StudyLogService studyLogService, IdiomProgressService progressService) {
+  public IdiomController(IdiomBank idiomBank, StudyLogService studyLogService, IdiomProgressService progressService,
+      IdiomHistoryService historyService) {
     this.progressService = progressService;
+    this.historyService = historyService;
     this.idiomBank = idiomBank;
     this.studyLogService = studyLogService;
   }
@@ -68,6 +73,12 @@ public class IdiomController {
       progressService.record(idiom.id(), correct);
     }
     return ResponseEntity.ok(new IdiomFillAnswerResult(correct, idiom.id()));
+  }
+
+  /** 直近の解答(新しい順。メニューの「最近の解答」)。学習ログから引くので、新しいテーブルは持たない */
+  @GetMapping("/history")
+  public List<IdiomHistoryItem> history() {
+    return historyService.recent();
   }
 
   /** 色と復習の状態(行があるイディオムだけ) */

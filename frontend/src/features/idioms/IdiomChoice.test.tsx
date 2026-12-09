@@ -135,6 +135,19 @@ describe("イディオムの4択(画面の動き)", () => {
       expect(within(screen.getByRole("group", { name: "日本語訳の選択肢" })).getAllByRole("button").every((b) => (b as HTMLButtonElement).disabled)).toBe(true);
     });
 
+    it("答えを見ると空の答えで記録し、「不正解」とは出さず正解の訳を強調する", async () => {
+      open();
+      const idiom = await currentIdiom();
+      await userEvent.setup().click(screen.getByRole("button", { name: "答えを見る" }));
+
+      expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(idiom.id, "", expect.any(Number));
+      expect(screen.queryByText("✗ 不正解")).toBeNull();
+      expect(screen.queryByText("✓ 正解")).toBeNull();
+      expect(screen.getAllByRole("button", { name: idiom.meaningJa })[0].className).toContain("border-[#6a8a3e]");
+      expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
+      expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
+    });
+
     it("「次の問題」で、まだ出していない別のイディオムへ進む", async () => {
       open();
       const first = await currentIdiom();

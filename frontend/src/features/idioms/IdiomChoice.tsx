@@ -23,6 +23,8 @@ interface Result {
   correct: boolean;
   /** 選んだ訳を持つイディオムの ID */
   picked: string;
+  /** 「答えを見る」を押した(選んでいない。「不正解」とは出さず、正解だけを出す) */
+  revealed: boolean;
 }
 
 /** イディオムの4択。英語の語句を見て、日本語訳を4つから選ぶ */
@@ -85,15 +87,15 @@ export default function IdiomChoice() {
     if (result) nextButtonRef.current?.focus();
   }, [result]);
 
-  /** 採点は画面で行い、記録は裏で送る */
-  const submit = (pickedId: string) => {
+  /** 採点は画面で行い、記録は裏で送る。答えを見るときは空の答えを送る(不正解として記録する) */
+  const submit = (pickedId: string, revealed = false) => {
     if (!current || result) return;
     const correct = pickedId === current.id;
     idiomProgress.answered(current.id, correct);
     const seconds = timerRef.current?.stop() ?? 0;
     recordIdiomChoice(current.id, pickedId, seconds);
     session.record(correct, seconds);
-    setResult({ correct, picked: pickedId });
+    setResult({ correct, picked: pickedId, revealed });
   };
 
   return (
@@ -178,12 +180,22 @@ export default function IdiomChoice() {
                 })}
               </div>
 
+              {!result && (
+                <button
+                  type="button"
+                  onClick={() => submit("", true)}
+                  className="text-sm text-slate-600 border border-slate-300 rounded px-4 py-3 hover:bg-slate-100 transition-colors"
+                >
+                  答えを見る
+                </button>
+              )}
+
               {result && (
                 <IdiomResultPanel
                   idiom={current}
                   kind="choice"
                   correct={result.correct}
-                  revealed={false}
+                  revealed={result.revealed}
                   color={colorOf(idiomProgress.progress, current.id)}
                   onColorChange={(color) => idiomProgress.changeColor(current.id, color)}
                   onNext={() => idioms && show(idioms)}
