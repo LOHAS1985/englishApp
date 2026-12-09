@@ -33,11 +33,11 @@ export default function GrammarBook() {
   const hits = useMemo(() => (books && searching ? searchBook(books, query) : []), [books, query, searching]);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
-      <main className="mx-auto w-full max-w-[56rem] px-4 py-8 sm:px-6">
+      <main className="mx-auto w-full max-w-[840px] px-4 py-8 sm:px-6">
         <Link to="/" className="text-sm text-[#2463a8] hover:underline">
-          ← ホーム
+          ← ホームへ戻る
         </Link>
         <h1 className="mt-4 font-bold text-2xl text-slate-900">文法の教科書</h1>
         <p className="mt-2 text-xs text-slate-500">

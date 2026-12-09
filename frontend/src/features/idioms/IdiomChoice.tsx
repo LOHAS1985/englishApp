@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { loadIdioms, recordIdiomChoice, type Idiom } from "../../api/client";
+import QuestionNumber from "../../shared/components/QuestionNumber";
 import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
@@ -101,20 +102,17 @@ export default function IdiomChoice() {
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
-      <div className="flex justify-center px-5 py-12">
-        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-9">
-          <div className="flex items-center justify-between mb-6">
+      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
+        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          <div className="mb-4">
             <button onClick={() => navigate("/idioms")} className="text-sm text-[#2463a8] hover:underline">
               ← イディオムへ戻る
             </button>
-            {count > 0 && !session.finished && (
-              <span className="text-sm text-slate-500">
-                {count}問目
-                {/* 水準(単語帳と同じ。問題を見て、どの水準の語句かが分かるように) */}
-                {current && <span className="ml-2">{LEVEL_LABELS[current.difficulty]}</span>}
-              </span>
-            )}
           </div>
+          {count > 0 && !session.finished && (
+            // 水準(単語帳と同じ。問題を見て、どの水準の語句かが分かるように)
+            <QuestionNumber n={count} note={current ? LEVEL_LABELS[current.difficulty] : null} />
+          )}
 
           {session.finished && (
             <SessionSummary

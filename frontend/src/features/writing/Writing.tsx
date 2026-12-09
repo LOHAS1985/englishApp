@@ -9,6 +9,7 @@ import {
 } from "../../api/client";
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
+import NextButton from "../../shared/components/NextButton";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import SessionSummary from "../../shared/components/SessionSummary";
 import EndButton from "../../shared/components/EndButton";
@@ -192,8 +193,8 @@ export default function Writing() {
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
-      <div className="flex justify-center px-5 py-12">
-        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-9">
+      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
+        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
           {session.finished && (
             <SessionSummary
               tally={session.tally}
@@ -388,14 +389,9 @@ export default function Writing() {
                       >
                         書き直して再採点
                       </button>
-                      <button
-                        onClick={handleFetch}
-                        disabled={loading}
-                        className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                                 hover:bg-[#23365c] disabled:bg-slate-400 transition-colors"
-                      >
+                      <NextButton onClick={handleFetch} disabled={loading}>
                         {loading ? "出題中…" : "次のお題"}
-                      </button>
+                      </NextButton>
                       <EndButton onClick={session.end} />
                     </div>
                   </div>

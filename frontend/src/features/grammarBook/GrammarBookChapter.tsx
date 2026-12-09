@@ -78,11 +78,11 @@ export default function GrammarBookChapter() {
 
 function Shell({ children }: { children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
       <main className="mx-auto w-full max-w-[48rem] px-4 py-8 sm:px-6">
         <Link to="/grammar-book" className="text-sm text-[#2463a8] hover:underline">
-          ← 文法の教科書(目次)
+          ← 文法の教科書へ戻る
         </Link>
         {children}
       </main>
@@ -146,11 +146,11 @@ function ChapterReader({
   const isBookmarked = bookmark?.page === current;
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
       <main className="mx-auto w-full max-w-[48rem] px-4 py-8 sm:px-6">
         <Link to="/grammar-book" className="text-sm text-[#2463a8] hover:underline">
-          ← 文法の教科書(目次)
+          ← 文法の教科書へ戻る
         </Link>
 
         <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2">

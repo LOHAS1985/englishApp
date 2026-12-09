@@ -329,7 +329,7 @@ describe("単語帳: 答えを見る", () => {
     expect(vi.mocked(submitWordbookFill).mock.calls[0]?.slice(0, 2)).toEqual([3, ""]);
     expect(await screen.findByText("mandatory", { selector: "span.font-semibold" })).toBeTruthy();
     // 自分で答えたわけではないので「不正解」とは出さない
-    expect(screen.queryByText("不正解")).toBeNull();
+    expect(screen.queryByText("✗ 不正解")).toBeNull();
     expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
     expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
   });
@@ -346,7 +346,7 @@ describe("単語帳: 答えを見る", () => {
 
     expect(vi.mocked(submitWordbookChoice).mock.calls[0]?.slice(0, 2)).toEqual([1, ""]);
     expect(await screen.findByRole("button", { name: "次の問題" })).toBeTruthy();
-    expect(screen.queryByText("不正解")).toBeNull();
+    expect(screen.queryByText("✗ 不正解")).toBeNull();
   });
 });
 
@@ -407,7 +407,7 @@ describe("単語帳の4択: 選んだ瞬間の正誤", () => {
     await userEvent.click(screen.getByRole("button", { name: "促進する" }));
 
     // 採点の結果はまだ届いていないが、不正解と正解の訳が分かる
-    expect(screen.getByText("不正解")).toBeTruthy();
+    expect(screen.getByText("✗ 不正解")).toBeTruthy();
     expect(screen.getByRole("button", { name: "延期する" }).className).toContain("border-[#6a8a3e]");
 
     slow.resolve({ ...RESULT, correct: false });

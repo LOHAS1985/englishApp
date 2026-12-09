@@ -119,7 +119,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -166,7 +166,7 @@ export default function Home() {
               onClick={() => setSearchParams({})}
               className="text-sm text-[#2463a8] hover:underline mb-4"
             >
-              ← 試験の選択に戻る
+              ← 試験の選択へ戻る
             </button>
             <div className={`rounded-lg shadow-lg p-6 mb-6 ${menu.color}`}>
               <h2 className="font-bold text-2xl text-slate-900">{menu.title}</h2>

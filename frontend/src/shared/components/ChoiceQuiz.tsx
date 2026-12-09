@@ -13,6 +13,7 @@ import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
+import NextButton from "./NextButton";
 import SessionSummary from "./SessionSummary";
 import EndButton from "./EndButton";
 import { useSessionXp } from "../useSessionXp";
@@ -267,8 +268,13 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
-      <div className="flex justify-center px-5 py-12">
-        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-9">
+      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
+        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          <div className="mb-4">
+            <button onClick={handleFinish} className="text-sm text-[#2463a8] hover:underline">
+              ← ホームへ戻る
+            </button>
+          </div>
           {loading && <p className="text-sm text-slate-400">出題中…</p>}
           {!loading && error && (
             <div>
@@ -386,14 +392,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                   )}
 
                   <div className="mt-5 flex flex-wrap gap-3">
-                    <button
-                      ref={nextButtonRef}
-                      onClick={loadQuestion}
-                      className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                                 hover:bg-[#23365c] transition-colors"
-                    >
-                      次の問題
-                    </button>
+                    <NextButton buttonRef={nextButtonRef} onClick={loadQuestion} />
                     <EndButton onClick={handleEnd} />
                   </div>
                 </div>

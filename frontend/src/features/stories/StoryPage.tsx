@@ -22,7 +22,7 @@ export default function StoryPage({
           {back && (
             <p className="mb-4 text-sm">
               <Link to={back.to} className="text-[#2463a8] hover:underline">
-                ← {back.label}
+                ← {back.label}へ戻る
               </Link>
             </p>
           )}
