@@ -24,6 +24,7 @@ const GrammarBookChapter = lazy(() => import("./features/grammarBook/GrammarBook
 const Idioms = lazy(() => import("./features/idioms/Idioms"));
 const IdiomList = lazy(() => import("./features/idioms/IdiomList"));
 const IdiomChoice = lazy(() => import("./features/idioms/IdiomChoice"));
+const MinimalPairs = lazy(() => import("./features/minimalPairs/MinimalPairs"));
 const IdiomFill = lazy(() => import("./features/idioms/IdiomFill"));
 const Stories = lazy(() => import("./features/stories/Stories"));
 const StoryReader = lazy(() => import("./features/stories/StoryReader"));
@@ -67,6 +68,7 @@ export default function App() {
         <Route path="/idioms" element={<Idioms />} />
         <Route path="/idioms/list" element={<IdiomList />} />
         <Route path="/idioms/choice" element={<IdiomChoice />} />
+        <Route path="/minimal-pairs" element={<MinimalPairs />} />
         <Route path="/idioms/fill" element={<IdiomFill />} />
         <Route path="/stories" element={<Stories />} />
         <Route path="/stories/:id/:part" element={<StoryReader />} />

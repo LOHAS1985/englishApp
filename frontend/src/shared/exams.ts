@@ -134,6 +134,7 @@ export const TYPE_LABELS: Record<string, string> = {
   "wordbook-fill": "単語帳 穴埋め",
   "idiom-choice": "イディオム 4択",
   "idiom-fill": "イディオム 穴埋め",
+  "minimal-pair": "音の聞き分け",
   vocab: "語彙(英検 大問1)",
   "eiken-cloze": "英検 大問2",
   "eiken-long": "英検 大問3",

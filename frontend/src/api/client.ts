@@ -13,3 +13,4 @@ export * from "./accessLog";
 export * from "./device";
 export * from "./stories";
 export * from "./idioms";
+export * from "./minimalPairs";
