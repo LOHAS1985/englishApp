@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { registerReadingWord, type GrammarAnswerResult, type GrammarQuestion } from "../../api/client";
 import ChoiceQuiz from "./ChoiceQuiz";
@@ -86,6 +86,24 @@ describe("ChoiceQuiz のキーボード操作", () => {
     await user.keyboard("3");
 
     expect(submitAnswer).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("ChoiceQuiz のホームへ戻る", () => {
+  it("上に「← ホームへ戻る」があり、押すとホームへ移る", async () => {
+    render(
+      <MemoryRouter initialEntries={["/quiz"]}>
+        <Routes>
+          <Route path="/" element={<p>ホーム画面</p>} />
+          <Route
+            path="/quiz"
+            element={<ChoiceQuiz fetchQuestion={vi.fn(async () => QUESTION)} submitAnswer={vi.fn(async () => result(true))} />}
+          />
+        </Routes>
+      </MemoryRouter>,
+    );
+    await userEvent.setup().click(await screen.findByRole("button", { name: "← ホームへ戻る" }));
+    expect(screen.getByText("ホーム画面")).toBeTruthy();
   });
 });
 

@@ -6,6 +6,7 @@ import EndButton from "../../shared/components/EndButton";
 import { useQuizSession } from "../../shared/useQuizSession";
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
+import NextButton from "../../shared/components/NextButton";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import { AnswerTimer, SPEAKING_SECONDS_LIMIT } from "../../shared/answerTimer";
 import PartPractice from "./PartPractice";
@@ -281,12 +282,7 @@ export default function Speaking() {
               )}
 
               <div className="flex flex-wrap gap-3">
-                <button
-                  onClick={load}
-                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-                >
-                  次の問題
-                </button>
+                <NextButton onClick={load} />
                 {answered && <EndButton onClick={session.end} />}
               </div>
             </div>

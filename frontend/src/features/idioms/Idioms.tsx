@@ -1,185 +1,105 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
-import { fetchIdiomProgress, loadIdioms, setIdiomColor, type Idiom, type IdiomColor } from "../../api/client";
+import { useNavigate } from "react-router-dom";
+import { fetchIdiomHistory, fetchIdiomProgress, loadIdioms, type Idiom, type IdiomHistoryItem } from "../../api/client";
 import Header from "../../shared/components/Header";
-import { messageOf } from "../../shared/errorMessage";
-import { LEVEL_LABELS } from "../wordbook/wordbookRules";
-import ColorButtons from "../wordbook/ColorButtons";
-import { COLOR_LABELS, COLOR_ORDER } from "../wordbook/wordbookRules";
-import IdiomExample from "./IdiomExample";
-import { applyColor, colorOf, type ProgressMap } from "./idiomProgress";
-import { ALL, DIFFICULTIES, distinct, filterIdioms } from "./idiomRules";
+import { summarize, todayJst, type ProgressMap } from "./idiomProgress";
 
-/** イディオムの一覧。語句・意味で探せ、日本語訳は押すまで隠す。4択・穴埋めの練習へも進める */
+const MENU = [
+  { label: "4択", path: "/idioms/choice" },
+  { label: "穴埋め", path: "/idioms/fill" },
+  { label: "一覧", path: "/idioms/list" },
+];
+
+/** イディオムのメニュー(単語帳のメニューと同じ作り)。集計・今日の復習・練習・一覧・最近の解答 */
 export default function Idioms() {
-  const [idioms, setIdioms] = useState<Idiom[] | null>(null);
-  const [error, setError] = useState("");
-  const [query, setQuery] = useState("");
-  const [level, setLevel] = useState(ALL);
-  const [category, setCategory] = useState(ALL);
-  const [difficulty, setDifficulty] = useState<number | typeof ALL>(ALL);
-  /** 色の絞り込み(ALL=絞らない) */
-  const [color, setColor] = useState<IdiomColor | typeof ALL>(ALL);
-  const [progress, setProgress] = useState<ProgressMap>(new Map());
-
-  // 色は取れなくても一覧は見られる(全部無色として出す)
-  useEffect(() => {
-    let cancelled = false;
-    fetchIdiomProgress()
-      .then((rows) => !cancelled && setProgress(new Map(rows.map((r) => [r.idiomId, r]))))
-      .catch(() => undefined);
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  const changeColor = (id: string, next: IdiomColor) => {
-    setProgress((p) => applyColor(p, id, next));
-    setIdiomColor(id, next).catch(() => undefined);
-  };
+  const navigate = useNavigate();
+  const [idioms, setIdioms] = useState<Idiom[]>([]);
+  const [progress, setProgress] = useState<ProgressMap | null>(null);
+  const [history, setHistory] = useState<IdiomHistoryItem[]>([]);
 
   useEffect(() => {
     let cancelled = false;
     loadIdioms()
       .then((list) => !cancelled && setIdioms(list))
-      .catch((e) => !cancelled && setError(messageOf(e, "イディオムの一覧を読み込めませんでした")));
+      .catch(() => undefined);
+    fetchIdiomProgress()
+      .then((rows) => !cancelled && setProgress(new Map(rows.map((r) => [r.idiomId, r]))))
+      .catch(() => undefined);
+    fetchIdiomHistory()
+      .then((items) => !cancelled && setHistory(items.slice(0, 10)))
+      .catch(() => !cancelled && setHistory([]));
     return () => {
       cancelled = true;
     };
   }, []);
 
-  const shown = useMemo(
-    () =>
-      (idioms ? filterIdioms(idioms, { query, level, category, difficulty }) : []).filter(
-        (i) => color === ALL || colorOf(progress, i.id) === color,
-      ),
-    [idioms, query, level, category, difficulty, color, progress],
+  // 色・記録が取れなければ集計は出さない(一覧・練習へは進める)
+  const summary = useMemo(
+    () => (progress && idioms.length > 0 ? summarize(idioms, progress, todayJst()) : null),
+    [idioms, progress],
   );
-  const levels = useMemo(() => (idioms ? distinct(idioms, "level") : []), [idioms]);
-  const categories = useMemo(() => (idioms ? distinct(idioms, "category") : []), [idioms]);
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5]">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
-      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
-        <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-            <h1 className="font-serif text-2xl text-slate-900">イディオム</h1>
-            <div className="flex gap-2">
-              <Link
-                to="/idioms/choice"
-                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
-              >
-                4択で練習する
-              </Link>
-              <Link
-                to="/idioms/fill"
-                className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
-              >
-                穴埋めで練習する
-              </Link>
-            </div>
+      <div className="max-w-[840px] mx-auto px-5 py-10">
+        <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline mb-4">
+          ← ホームへ戻る
+        </button>
+        <h1 className="font-bold text-2xl mb-6">イディオム</h1>
+
+        {summary && (
+          <div className="grid grid-cols-5 gap-3 mb-4 text-center">
+            <Stat label="登録" value={summary.total} />
+            <Stat label="無色" value={summary.none} />
+            <Stat label="青" value={summary.blue} />
+            <Stat label="黄" value={summary.yellow} />
+            <Stat label="赤" value={summary.red} />
           </div>
-          {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
-          {!idioms && !error && <p className="text-sm text-slate-400">読み込み中…</p>}
-          {idioms && (
-            <>
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="語句・意味・例文で探す"
-                aria-label="イディオムを探す"
-                className="w-full border border-slate-300 rounded px-3 py-2 text-sm mb-3"
-              />
-              <div className="flex flex-wrap gap-2 mb-2" role="group" aria-label="試験・場面で絞る">
-                <Chip label="すべて" active={level === ALL} onClick={() => setLevel(ALL)} />
-                {levels.map((l) => (
-                  <Chip key={l} label={l} active={level === l} onClick={() => setLevel(l)} />
-                ))}
-              </div>
-              <div className="flex flex-wrap gap-2 mb-2" role="group" aria-label="種類で絞る">
-                <Chip label="すべての種類" active={category === ALL} onClick={() => setCategory(ALL)} />
-                {categories.map((c) => (
-                  <Chip key={c} label={c} active={category === c} onClick={() => setCategory(c)} />
-                ))}
-              </div>
-              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="水準で絞る">
-                <Chip label="すべての水準" active={difficulty === ALL} onClick={() => setDifficulty(ALL)} />
-                {DIFFICULTIES.map((d) => (
-                  <Chip key={d} label={LEVEL_LABELS[d]} active={difficulty === d} onClick={() => setDifficulty(d)} />
-                ))}
-              </div>
-              <div className="flex flex-wrap gap-2 mb-4" role="group" aria-label="色で絞る">
-                <Chip label="すべての色" active={color === ALL} onClick={() => setColor(ALL)} />
-                {COLOR_ORDER.map((c) => (
-                  <Chip key={c} label={COLOR_LABELS[c]} active={color === c} onClick={() => setColor(c)} />
-                ))}
-              </div>
-              <p className="text-xs text-slate-500 mb-3">
-                {shown.length}件(全{idioms.length}件)
-              </p>
-              {shown.length === 0 && <p className="text-sm text-slate-500">条件に合うイディオムがありません。</p>}
-              <ul className="divide-y divide-slate-100">
-                {shown.map((idiom) => (
-                  <IdiomRow
-                    key={idiom.id}
-                    idiom={idiom}
-                    color={colorOf(progress, idiom.id)}
-                    onColorChange={(c) => changeColor(idiom.id, c)}
-                  />
-                ))}
-              </ul>
-            </>
-          )}
-          <p className="mt-10 text-xs text-slate-400">
-            <Link to="/" className="underline">
-              ホームに戻る
-            </Link>
+        )}
+        {summary && (
+          <p className="text-sm text-slate-700 mb-6">
+            今日の復習 <span className="font-semibold">{summary.due}</span> 個・まだ出していないイディオム{" "}
+            <span className="font-semibold">{summary.unseen}</span> 個
           </p>
+        )}
+
+        <div className="grid grid-cols-1 gap-3 mb-8">
+          {MENU.map((item) => (
+            <button
+              key={item.path}
+              onClick={() => navigate(item.path)}
+              className="text-left rounded-lg bg-white border border-slate-200 shadow-sm p-5 hover:bg-slate-100 transition-colors flex items-center justify-between gap-3"
+            >
+              <span className="text-lg font-semibold text-slate-900">{item.label}</span>
+              <span className="text-slate-500">→</span>
+            </button>
+          ))}
         </div>
+
+        <section>
+          <h2 className="font-bold text-lg mb-3">最近の解答</h2>
+          {history.length === 0 && <p className="text-sm text-slate-500">まだ記録がありません。</p>}
+          <ul className="space-y-2">
+            {history.map((item, i) => (
+              <li key={`${item.idiomId}-${i}`} className="flex items-center gap-3 text-sm">
+                <span className={item.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}>{item.correct ? "○" : "×"}</span>
+                <span className="font-semibold">{item.phrase}</span>
+                <span className="ml-auto text-slate-400">{new Date(item.createdAt).toLocaleString("ja-JP")}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   );
 }
 
-function Chip({ label, active, onClick }: { label: string; active: boolean; onClick: () => void }) {
+function Stat({ label, value }: { label: string; value: number }) {
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-pressed={active}
-      className={`text-xs rounded-full border px-3 py-1 transition-colors ${
-        active ? "bg-[#16233d] text-white border-[#16233d]" : "bg-white text-slate-700 border-slate-300 hover:bg-slate-50"
-      }`}
-    >
-      {label}
-    </button>
-  );
-}
-
-function IdiomRow({ idiom, color, onColorChange }: { idiom: Idiom; color: IdiomColor; onColorChange: (c: IdiomColor) => void }) {
-  const [showJa, setShowJa] = useState(false);
-  return (
-    <li className="py-3">
-      <p className="flex flex-wrap items-baseline gap-x-3">
-        <span className="font-semibold text-slate-900">{idiom.phrase}</span>
-        <span className="text-sm text-slate-700">{idiom.meaningJa}</span>
-      </p>
-      <IdiomExample example={idiom.example} className="text-sm text-slate-600 mt-1" />
-      {showJa ? (
-        <p className="text-sm text-slate-500 mt-1">{idiom.exampleJa}</p>
-      ) : (
-        <button type="button" onClick={() => setShowJa(true)} className="mt-1 text-xs text-[#2463a8] hover:underline">
-          訳を見る
-        </button>
-      )}
-      <div className="mt-2">
-        <ColorButtons value={color} onChange={onColorChange} />
-      </div>
-      <p className="mt-1 text-xs text-slate-400">
-        {idiom.category}・{idiom.level}・{LEVEL_LABELS[idiom.difficulty]}
-      </p>
-    </li>
+    <div className="rounded-lg bg-white border border-slate-200 py-3">
+      <p className="text-xs text-slate-500">{label}</p>
+      <p className="text-xl font-semibold">{value}</p>
+    </div>
   );
 }

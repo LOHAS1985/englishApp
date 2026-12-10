@@ -30,13 +30,13 @@ export default function Wordbook() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
       <div className="max-w-[840px] mx-auto px-5 py-10">
         <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline mb-4">
           ← ホームへ戻る
         </button>
-        <h1 className="font-serif text-2xl mb-6">単語帳</h1>
+        <h1 className="font-bold text-2xl mb-6">単語帳</h1>
 
         {summary && (
           <div className="grid grid-cols-5 gap-3 mb-4 text-center">
@@ -71,7 +71,7 @@ export default function Wordbook() {
         </div>
 
         <section>
-          <h2 className="font-serif text-lg mb-3">最近の解答</h2>
+          <h2 className="font-bold text-lg mb-3">最近の解答</h2>
           {history.length === 0 && <p className="text-sm text-slate-500">まだ記録がありません。</p>}
           <ul className="space-y-2">
             {history.map((item, i) => (

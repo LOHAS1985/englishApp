@@ -13,7 +13,7 @@ export default function LevelSection() {
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-3">レベル</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-3">レベル</h2>
       <div className="bg-white border border-slate-200 rounded-md p-5 space-y-5">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>

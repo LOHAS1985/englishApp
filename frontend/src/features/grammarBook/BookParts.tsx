@@ -102,7 +102,7 @@ export function SectionPage({
 }) {
   return (
     <section aria-labelledby="book-page-title" className="space-y-4">
-      <h2 id="book-page-title" className="font-serif text-xl text-slate-900">
+      <h2 id="book-page-title" className="font-bold text-xl text-slate-900">
         {section.title}
         {continued && <span className="ml-2 text-sm font-normal text-slate-500">(続き)</span>}
       </h2>

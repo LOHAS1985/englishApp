@@ -14,6 +14,7 @@ import { useQuizKeys, type QuizKeyActions } from "../quizKeys";
 import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
 import Header from "./Header";
 import QuestionNumber from "./QuestionNumber";
+import NextButton from "./NextButton";
 import SessionSummary from "./SessionSummary";
 import EndButton from "./EndButton";
 import { useSessionXp } from "../useSessionXp";
@@ -256,6 +257,11 @@ export default function PracticeSetPage({
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          <div className="mb-4">
+            <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
+              ← ホームへ戻る
+            </button>
+          </div>
           {loading && (
             <div className="flex items-center gap-3">
               <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
@@ -424,13 +430,7 @@ export default function PracticeSetPage({
                   </p>
                   {renderAfterAnswer?.(set, result)}
                   <div className="flex flex-wrap gap-3">
-                    <button
-                      ref={nextButtonRef}
-                      onClick={loadNext}
-                      className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
-                    >
-                      次の問題
-                    </button>
+                    <NextButton buttonRef={nextButtonRef} onClick={loadNext} />
                     <EndButton onClick={handleEnd} />
                   </div>
                 </div>

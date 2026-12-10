@@ -56,7 +56,7 @@ english-app/
 | GET      | `/api/stats/summary`    | 学習ログ(`study_logs`)を技能別・形式別・日別に集計する(MyPage) |
 | GET      | `/api/stats/history`    | 全技能の最近の学習50件                                         |
 | GET      | `/api/practice/history?feature=` | 文法・語彙・読解・リスニングの解答履歴(画面側で出題するため。画面がブラウザに保存する) |
-| POST     | `/api/devices/register` | 合言葉でこの端末を登録し、端末専用の鍵を発行する(最大3台) |
+| POST     | `/api/devices/register` | 合言葉でこの端末を登録し、端末専用の鍵を発行する(最大5台) |
 | GET / DELETE | `/api/devices`(`/{id}`) | 登録済み端末の一覧・削除(管理画面) |
 | GET      | `/api/level`            | 学習ログから経験値・レベル・期限(2027年3月末に Lv.100)までのペースを計算する |
 | POST     | `/api/mock/start`       | 模試の問題一式を組む(`?exam=toeic`(既定)か `?exam=eiken`。英検は筆記 90 分 → リスニング 30 分。TOEIC は リスニング 94 問・45分、リーディング 100 問・75分) |
@@ -70,6 +70,7 @@ english-app/
 | GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す |
 | POST     | `/api/wordbook/quiz/choice/answer`(`/fill/answer`) | 解答を採点し、練習記録と学習ログを保存する。結果に品詞ごとの主な意味 `senses` を付ける |
 | POST     | `/api/idioms/choice/answer`(`/fill/answer`) | イディオムの4択(日本語訳を選ぶ)・穴埋めの解答を学習ログに保存し、色と復習の状態(`idiom_progress`)に反映する。間違えると赤になる |
+| GET | `/api/idioms/history` | イディオムの最近の解答(直近10件、新しい順。学習ログの `idiom-choice`・`idiom-fill` から引く。メニューの「最近の解答」) |
 | GET / PUT | `/api/idioms/progress` / `/api/idioms/{id}/color` | イディオムの色(無色・赤・黄・青)と復習日の一覧 / 色の変更。出題の選び方は単語帳と同じ(画面の `idiomProgress.ts`) |
 | GET      | `/api/wordbook/history` | 単語帳の直近の解答                                             |
 | GET      | `/api/stories/progress` | 物語ごとの読み進み(しおりの位置と読み終えた話) |
@@ -112,7 +113,7 @@ english-app/
 | `VITE_API_BASE_URL` | フロントエンドが呼び出すバックエンドのURL | frontend/.env  |
 | `GEMINI_API_KEY`    | Gemini API認証キー                        | Render環境変数 |
 | `APP_ACCESS_KEY`    | 端末登録の合言葉。設定すると `/api/**` は登録済みの端末(ヘッダー `X-Device-Token`)だけが使える。各端末で初回に一度入力して登録する | Render環境変数 |
-| `MAX_DEVICES`       | 登録できる端末の台数(既定3)。端末をすべて失くしたときに一時的に増やして登録し直す | Render環境変数(通常は未設定) |
+| `MAX_DEVICES`       | 登録できる端末の台数(既定5)。端末をすべて失くしたときに一時的に増やして登録し直す | Render環境変数(通常は未設定) |
 | `ACCESS_LOG_KEY`    | アクセス履歴の閲覧キー                    | Render環境変数・GitHub Actions secrets |
 
 ## 学習を通じて扱った主なトラブルシューティング

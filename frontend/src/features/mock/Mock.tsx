@@ -222,7 +222,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
   if (phase === "intro" || phase === "loading") {
     return (
       <MockPage>
-        <h1 className="font-serif text-2xl text-slate-900 mb-6">{MOCK_LABELS[kind].title}</h1>
+        <h1 className="font-bold text-2xl text-slate-900 mb-6">{MOCK_LABELS[kind].title}</h1>
         {saved && (
           <div className="mb-6 border border-amber-200 bg-amber-50 rounded p-4">
             <p className="text-sm font-semibold text-slate-900 mb-1">中断した模試があります</p>
@@ -338,7 +338,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
           </pre>
         )}
         {PART_TITLES[item.type] && (listeningIndex === 0 || items[listeningIndex - 1].type !== item.type) && (
-          <h2 className="font-serif text-lg text-slate-900 mb-3 border-b border-slate-200 pb-2">
+          <h2 className="font-bold text-lg text-slate-900 mb-3 border-b border-slate-200 pb-2">
             {PART_TITLES[item.type]}
           </h2>
         )}
@@ -409,7 +409,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
           const heading = idx === 0 || items[idx - 1].type !== item.type ? PART_TITLES[item.type] : null;
           return (
             <div key={itemKey(item)}>
-              {heading && <h2 className="font-serif text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">{heading}</h2>}
+              {heading && <h2 className="font-bold text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">{heading}</h2>}
               {item.feature === "writing" ? (
                 <WritingBlock
                   title={item.title}

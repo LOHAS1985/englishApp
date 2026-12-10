@@ -95,7 +95,7 @@ describe("ホーム", () => {
     expect(screen.queryByRole("tablist")).toBeNull();
     expect(screen.getByText("Part 5 短文穴埋め")).toBeTruthy();
 
-    fireEvent.click(screen.getByRole("button", { name: /試験の選択に戻る/ }));
+    fireEvent.click(screen.getByRole("button", { name: /試験の選択へ戻る/ }));
     expect(screen.getByTestId("where").textContent).toBe("/");
     expect(screen.getByRole("tablist")).toBeTruthy();
   });

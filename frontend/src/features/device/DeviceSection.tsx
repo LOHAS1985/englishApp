@@ -37,7 +37,7 @@ export default function DeviceSection() {
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">登録済みの端末</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">登録済みの端末</h2>
       {error && <p className="text-sm text-[#c0392b] mb-2">{error}</p>}
       <div className="bg-white border border-slate-200 rounded-md divide-y divide-slate-100">
         {(devices ?? []).map((d) => (

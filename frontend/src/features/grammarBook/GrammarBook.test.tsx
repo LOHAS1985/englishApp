@@ -50,13 +50,59 @@ describe("文法の教科書の目次", () => {
 
     expect(screen.getAllByRole("listitem")).toHaveLength(24);
     const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href")).filter((h) => h?.startsWith("/grammar-book/"));
-    expect(hrefs).toEqual(["/grammar-book/tense", "/grammar-book/relative"]);
+    // 先頭は「次に読む章」の帯(いちばん若い、読める章 = 時制)。そのあと目次の行
+    expect(hrefs).toEqual(["/grammar-book/tense", "/grammar-book/tense", "/grammar-book/relative"]);
     // 目次の最初は「品詞と語形」、「文」は第2章
     expect(screen.getAllByRole("listitem")[0]?.textContent).toContain("品詞と語形");
     expect(screen.getAllByRole("listitem")[1]?.textContent).toContain("文");
     // 内容がまだ無い章
     expect(screen.queryByRole("link", { name: /品詞と語形/ })).toBeNull();
     expect(screen.getAllByText("準備中")).toHaveLength(22);
+  });
+
+  it("5つの部に分け、部ごとの読了数を出す", () => {
+    localStorage.setItem("grammarBook.progress", JSON.stringify({ tense: { read: true } }));
+    renderBook();
+    expect(screen.getAllByRole("region").map((r) => r.getAttribute("aria-label"))).toEqual(["土台", "飾りと比べ", "動詞まわり", "つなぐ", "仕上げ"]);
+    const verbs = screen.getByRole("region", { name: "動詞まわり" });
+    expect(verbs.textContent).toContain("1/8");
+    expect(verbs.querySelectorAll("li")).toHaveLength(8);
+  });
+
+  it("読み始めていなければ、読める最初の章を「次に読む章」に出す。しおりがあれば続きから", () => {
+    renderBook();
+    const hero = screen.getByRole("link", { name: "次に読む: 第11章 時制" });
+    expect(hero.getAttribute("href")).toBe("/grammar-book/tense");
+    expect(hero.textContent).toContain("読み始める");
+    cleanup();
+
+    localStorage.setItem("grammarBook.progress", JSON.stringify({ relative: { bookmark: { page: 3, total: 10 } } }));
+    renderBook();
+    const resume = screen.getByRole("link", { name: "続きから読む: 第19章 関係詞" });
+    expect(resume.getAttribute("href")).toBe("/grammar-book/relative");
+    expect(resume.textContent).toContain("続きを読む");
+    // 行には、しおりの位置を出す
+    expect(screen.getAllByRole("link", { name: /関係詞/ }).some((a) => a.textContent?.includes("しおり 4/10"))).toBe(true);
+  });
+
+  it("読める章をすべて読み終えたら、帯の代わりに読了の案内を出す", () => {
+    localStorage.setItem("grammarBook.progress", JSON.stringify({ tense: { read: true }, relative: { read: true } }));
+    renderBook();
+    expect(screen.getByText(/すべての章を読み終えました/)).toBeTruthy();
+    expect(screen.queryByRole("link", { name: /^次に読む/ })).toBeNull();
+  });
+
+  it("集計: 読了・確認問題の正答率・未読(と準備中)", () => {
+    localStorage.setItem(
+      "grammarBook.progress",
+      JSON.stringify({ relative: { read: true, quizBest: 8, quizTotal: 10 }, tense: { quizBest: 6, quizTotal: 10 } }),
+    );
+    renderBook();
+    const summary = screen.getByText("確認問題の正答率").closest("dl")!;
+    expect(summary.textContent).toContain("70%");
+    expect(summary.textContent).toContain("準備中 22章");
+    expect(summary.textContent).toContain("読了1章");
+    expect(summary.textContent).toContain("未読1章");
   });
 
   it("読了と確認問題の最高得点を出す", () => {

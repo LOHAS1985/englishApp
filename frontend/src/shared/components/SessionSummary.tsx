@@ -22,7 +22,7 @@ export default function SessionSummary({ tally, extra, xp, outputUnit, onContinu
       <div className="mb-2 flex justify-center">
         <Otter size={120} mood="happy" />
       </div>
-      <h2 className="font-serif text-xl text-slate-900 mb-4">今回の練習</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-4">今回の練習</h2>
       <dl className={`grid gap-3 mb-4 ${outputUnit ? "grid-cols-2" : "grid-cols-3"}`}>
         <div className="border border-slate-200 rounded p-3">
           <dt className="text-xs text-slate-500">{outputUnit ? "取り組んだ数" : "解いた数"}</dt>

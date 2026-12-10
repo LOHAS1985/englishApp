@@ -9,6 +9,7 @@ import {
   type WordbookAnswerResult,
   type WordbookColor,
 } from "../../api/client";
+import QuestionNumber from "../../shared/components/QuestionNumber";
 import Header from "../../shared/components/Header";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import AnswerResultPanel from "./AnswerResultPanel";
@@ -222,22 +223,17 @@ export default function WordbookQuiz() {
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
-      <div className="flex justify-center px-5 py-12">
-        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-9">
-          <div className="flex items-center justify-between mb-6">
+      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
+        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          <div className="mb-4">
             <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline">
               ← 単語帳へ戻る
             </button>
-            {count > 0 && !session.finished && (
-              <span className="text-sm text-slate-500">
-                {count}問目
-                {/* 水準(登録した語には無い) */}
-                {question?.data.level != null && LEVEL_LABELS[question.data.level] && (
-                  <span className="ml-2">{LEVEL_LABELS[question.data.level]}</span>
-                )}
-              </span>
-            )}
           </div>
+          {count > 0 && !session.finished && (
+            // 水準(登録した語には無い)
+            <QuestionNumber n={count} note={question?.data.level != null ? LEVEL_LABELS[question.data.level] : null} />
+          )}
 
           {session.finished && (
             <SessionSummary
@@ -300,7 +296,7 @@ export default function WordbookQuiz() {
                   role="status"
                   className={`mt-3 text-sm font-semibold ${selected === question.data.answer ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}
                 >
-                  {selected === question.data.answer ? "正解!" : "不正解"}
+                  {selected === question.data.answer ? "✓ 正解" : "✗ 不正解"}
                 </p>
               )}
               {revealButton && <div className="mt-3">{revealButton}</div>}

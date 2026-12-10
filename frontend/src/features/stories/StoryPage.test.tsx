@@ -28,7 +28,7 @@ describe("物語の画面の枠(StoryPage)", () => {
 
   it("戻りの指定があれば、その行き先とラベルのリンクを出す。無ければ出さない", () => {
     open({ to: "/stories", label: "物語の一覧" });
-    expect(screen.getByRole("link", { name: "← 物語の一覧" }).getAttribute("href")).toBe("/stories");
+    expect(screen.getByRole("link", { name: "← 物語の一覧へ戻る" }).getAttribute("href")).toBe("/stories");
     cleanup();
 
     open();

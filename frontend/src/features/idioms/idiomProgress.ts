@@ -116,3 +116,29 @@ export function pickIdiom(
   if (unseen.length > 0) return weighted(unseen, (i) => WEIGHTS[color(i)].fresh, random);
   return weighted(pool, (i) => WEIGHTS[color(i)].other, random);
 }
+
+/** メニューの集計。語数と色ごとの個数、今日の復習(復習日が来たもの)、まだ出していないもの */
+export interface IdiomSummary {
+  total: number;
+  none: number;
+  blue: number;
+  yellow: number;
+  red: number;
+  due: number;
+  unseen: number;
+}
+
+export function summarize(list: Idiom[], progress: ProgressMap, today: string): IdiomSummary {
+  const s: IdiomSummary = { total: list.length, none: 0, blue: 0, yellow: 0, red: 0, due: 0, unseen: 0 };
+  for (const idiom of list) {
+    const p = progress.get(idiom.id);
+    const color = p?.color ?? "NONE";
+    if (color === "BLUE") s.blue += 1;
+    else if (color === "YELLOW") s.yellow += 1;
+    else if (color === "RED") s.red += 1;
+    else s.none += 1;
+    if (isDue(p, today)) s.due += 1;
+    if (isUnseen(p)) s.unseen += 1;
+  }
+  return s;
+}

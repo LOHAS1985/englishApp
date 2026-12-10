@@ -32,7 +32,7 @@ const WORDBOOK_ACTIONS: CardAction[] = [
 const IDIOM_ACTIONS: CardAction[] = [
   { label: "4択", path: "/idioms/choice" },
   { label: "穴埋め", path: "/idioms/fill" },
-  { label: "一覧", path: "/idioms" },
+  { label: "一覧", path: "/idioms/list" },
 ];
 
 /** ホームのカードの見た目。色は付けず、全部そろえる */
@@ -51,7 +51,7 @@ function LinkCard({ label, onClick }: { label: string; onClick: () => void }) {
 function HomeGroup({ title, note, children }: { title: string; note: string; children: ReactNode }) {
   return (
     <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-      <h2 className="text-lg font-bold text-slate-900">{title}</h2>
+      <h2 className="font-bold text-xl text-slate-900">{title}</h2>
       <p className="mb-3 text-sm text-slate-600">{note}</p>
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div>
     </section>
@@ -119,7 +119,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -166,10 +166,10 @@ export default function Home() {
               onClick={() => setSearchParams({})}
               className="text-sm text-[#2463a8] hover:underline mb-4"
             >
-              ← 試験の選択に戻る
+              ← 試験の選択へ戻る
             </button>
             <div className={`rounded-lg shadow-lg p-6 mb-6 ${menu.color}`}>
-              <h2 className="text-2xl font-bold text-slate-900">{menu.title}</h2>
+              <h2 className="font-bold text-2xl text-slate-900">{menu.title}</h2>
             </div>
 
             <div className="mb-6 rounded-lg bg-white border border-slate-200 p-4">

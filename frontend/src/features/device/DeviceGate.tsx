@@ -6,7 +6,7 @@ import { messageOf } from "../../shared/errorMessage";
 /**
  * サーバーが「この端末は登録されていない」と返したら、登録画面を重ねて表示する。
  * 合言葉(サーバーの APP_ACCESS_KEY)で登録すると端末専用の鍵が発行され、この端末のブラウザに保存される。
- * 登録できるのは最大3台(サーバーの MAX_DEVICES)。
+ * 登録できるのは最大5台(サーバーの MAX_DEVICES)。
  */
 export default function DeviceGate() {
   const [open, setOpen] = useState(false);
@@ -46,7 +46,7 @@ export default function DeviceGate() {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4">
       <form onSubmit={submit} className="w-full max-w-sm rounded-lg bg-white p-6 shadow-lg">
-        <h2 className="text-lg font-semibold text-slate-800">この端末を登録してください</h2>
+        <h2 className="font-bold text-lg text-slate-900">この端末を登録してください</h2>
         <label className="mt-4 block text-sm text-slate-700">
           合言葉
           <input

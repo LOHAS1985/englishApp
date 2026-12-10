@@ -16,7 +16,7 @@ export default function MockResultView({ result, onRetry }: { result: MockResult
   const mistakes = result.parts.reduce((n, p) => n + (p.total - p.correct), 0);
   return (
     <div>
-      <h1 className="font-serif text-2xl text-slate-900 mb-6">模試の結果</h1>
+      <h1 className="font-bold text-2xl text-slate-900 mb-6">模試の結果</h1>
       <div className="mb-6 flex justify-center">
         <Otter size={96} mood="happy" />
       </div>
@@ -35,7 +35,7 @@ export default function MockResultView({ result, onRetry }: { result: MockResult
           </div>
         </div>
       )}
-      <h2 className="font-serif text-lg text-slate-900 mb-1">形式ごとの正解数</h2>
+      <h2 className="font-bold text-lg text-slate-900 mb-1">形式ごとの正解数</h2>
       <p className="text-xs text-slate-500 mb-2">正答率が低い形式から並べています</p>
       <table className="w-full text-sm mb-4">
         <tbody>

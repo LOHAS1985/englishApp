@@ -1,24 +1,63 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import * as api from "../../api/client";
-import type { Idiom } from "../../api/client";
+import type { Idiom, IdiomHistoryItem, IdiomProgress } from "../../api/client";
 import Idioms from "./Idioms";
 
+const navigate = vi.fn();
+vi.mock("react-router-dom", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("react-router-dom")>()),
+  useNavigate: () => navigate,
+}));
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
 vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   loadIdioms: vi.fn(),
+  fetchIdiomProgress: vi.fn(),
+  fetchIdiomHistory: vi.fn(),
 }));
 
-const list: Idiom[] = [
-  { id: "i001", phrase: "follow up on", meaningJa: "〜のフォローをする", example: "I will **follow up on** the order.", exampleJa: "注文の件を追って確認します。", category: "ビジネス", level: "TOEIC", difficulty: 2 },
-  { id: "i002", phrase: "put up with", meaningJa: "〜を我慢する", example: "I can't put up with the noise.", exampleJa: "その騒音には我慢できない。", category: "句動詞", level: "英検準1級", difficulty: 3 },
+const idiom = (id: string, phrase: string): Idiom => ({
+  id,
+  phrase,
+  meaningJa: "訳",
+  example: `I **${phrase}**.`,
+  exampleJa: "訳文",
+  category: "句動詞",
+  level: "TOEIC",
+  difficulty: 2,
+});
+const list = [idiom("i001", "follow up on"), idiom("i002", "put up with"), idiom("i003", "come up with")];
+
+const progress = (over: Partial<IdiomProgress>): IdiomProgress => ({
+  idiomId: "i001",
+  color: "NONE",
+  timesAsked: 1,
+  timesCorrect: 1,
+  reviewStage: 1,
+  nextDueDate: "2999-01-01",
+  lastAskedAt: "2026-12-01T00:00:00Z",
+  ...over,
+});
+
+beforeEach(() => {
+  navigate.mockReset();
+  vi.mocked(api.loadIdioms).mockReset().mockResolvedValue(list);
+  vi.mocked(api.fetchIdiomHistory).mockReset().mockResolvedValue(history);
+  vi.mocked(api.fetchIdiomProgress)
+    .mockReset()
+    .mockResolvedValue([
+      progress({ idiomId: "i001", color: "RED", nextDueDate: "2000-01-01", lastAskedAt: "2026-12-02T00:00:00Z" }),
+      progress({ idiomId: "i002", color: "BLUE", lastAskedAt: "2026-12-03T00:00:00Z" }),
+    ]);
+});
+const history: IdiomHistoryItem[] = [
+  { idiomId: "i002", phrase: "put up with", correct: false, createdAt: "2026-12-03T00:00:00" },
+  { idiomId: "i001", phrase: "follow up on", correct: true, createdAt: "2026-12-02T00:00:00" },
 ];
 
-beforeEach(() => vi.mocked(api.loadIdioms).mockReset().mockResolvedValue(list));
 afterEach(cleanup);
 
 const open = () =>
@@ -28,41 +67,42 @@ const open = () =>
     </MemoryRouter>,
   );
 
-describe("イディオムの一覧", () => {
-  it("語句・意味・例文を出し、日本語訳は押すまで隠す", async () => {
+describe("イディオムのメニュー(単語帳のメニューと同じ作り)", () => {
+  it("登録数と色ごとの個数、今日の復習・まだ出していない個数を出す", async () => {
     open();
-    expect(await screen.findByText("follow up on", { selector: "span" })).toBeTruthy();
-    expect(screen.getByText("follow up on", { selector: "strong" })).toBeTruthy();
-    expect(screen.queryByText("注文の件を追って確認します。")).toBeNull();
-    await userEvent.setup().click(screen.getAllByRole("button", { name: "訳を見る" })[0]);
-    expect(screen.getByText("注文の件を追って確認します。")).toBeTruthy();
+    expect(await screen.findByText("登録")).toBeTruthy();
+    const stat = (label: string) => screen.getByText(label).nextElementSibling?.textContent;
+    expect(stat("登録")).toBe("3");
+    expect(stat("無色")).toBe("1");
+    expect(stat("青")).toBe("1");
+    expect(stat("黄")).toBe("0");
+    expect(stat("赤")).toBe("1");
+    expect(document.body.textContent).toContain("今日の復習 1 個・まだ出していないイディオム 1 個");
   });
 
-  it("水準(単語帳と同じ点数の目安)を表示し、水準で絞り込める", async () => {
+  it("4択・穴埋め・一覧へ進め、最近の解答を新しい順に○×つきで出す", async () => {
     open();
-    await screen.findByText("follow up on", { selector: "span" });
-    // 各行の最後に、種類・場面とあわせて水準を出す
-    expect(screen.getByText("ビジネス・TOEIC・730点")).toBeTruthy();
-    expect(screen.getByText("句動詞・英検準1級・860点")).toBeTruthy();
-    const user = userEvent.setup();
-    await user.click(screen.getByRole("button", { name: "860点" }));
-    expect(screen.queryByText("follow up on", { selector: "span" })).toBeNull();
-    expect(screen.getByText("put up with")).toBeTruthy();
-    await user.click(screen.getByRole("button", { name: "すべての水準" }));
-    expect(screen.getByText("follow up on", { selector: "span" })).toBeTruthy();
+    await screen.findByText("登録");
+    const buttons = screen.getAllByRole("button");
+    for (const [label, path] of [
+      ["4択", "/idioms/choice"],
+      ["穴埋め", "/idioms/fill"],
+      ["一覧", "/idioms/list"],
+    ]) {
+      buttons.find((b) => b.textContent?.startsWith(label))?.click();
+      expect(navigate).toHaveBeenLastCalledWith(path);
+    }
+    const rows = screen.getAllByRole("listitem").map((li) => li.textContent ?? "");
+    expect(rows[0]).toContain("×put up with");
+    expect(rows[1]).toContain("○follow up on");
   });
 
-  it("検索と試験での絞り込みができ、4択の練習へのリンクがある", async () => {
+  it("記録が取れなければ集計は出さず、練習と一覧へは進める", async () => {
+    vi.mocked(api.fetchIdiomProgress).mockRejectedValue(new Error("x"));
+    vi.mocked(api.fetchIdiomHistory).mockRejectedValue(new Error("x"));
     open();
-    await screen.findByText("follow up on", { selector: "span" });
-    const user = userEvent.setup();
-    await user.type(screen.getByRole("searchbox", { name: "イディオムを探す" }), "我慢");
-    expect(screen.queryByText("follow up on")).toBeNull();
-    expect(screen.getByText("put up with")).toBeTruthy();
-    await user.clear(screen.getByRole("searchbox"));
-    await user.click(screen.getByRole("button", { name: "TOEIC" }));
-    expect(screen.queryByText("put up with")).toBeNull();
-    expect(screen.getByRole("link", { name: "4択で練習する" }).getAttribute("href")).toBe("/idioms/choice");
-    expect(screen.getByRole("link", { name: "穴埋めで練習する" }).getAttribute("href")).toBe("/idioms/fill");
+    expect(await screen.findByText("まだ記録がありません。")).toBeTruthy();
+    expect(screen.queryByText("登録")).toBeNull();
+    expect(screen.getAllByRole("button").some((b) => b.textContent?.startsWith("一覧"))).toBe(true);
   });
 });

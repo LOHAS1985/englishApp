@@ -61,6 +61,12 @@ const CHECKED_WITHOUT_OVERRIDE = new Set([
   "hover:bg-[#1d5289]",
   "hover:bg-[#7a9843]",
   "hover:bg-[#d97706]",
+  // 文法の教科書の「次に読む章」の帯(ダークでも濃い紺のまま。白・淡い黄の文字を乗せ、緑のボタンには濃い文字を乗せている)
+  "from-[#16233d]",
+  "to-[#2a3f66]",
+  "text-[#ffd27a]",
+  "text-white/70",
+  "text-[#10210a]",
   // 暗い色のヘッダー・ダイアログ(元から暗い背景に、明るい文字を乗せている)
   "bg-slate-700",
   "hover:bg-slate-600",

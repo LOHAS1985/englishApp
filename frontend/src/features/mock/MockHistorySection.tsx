@@ -22,7 +22,7 @@ export default function MockHistorySection({ kind = "toeic" }: { kind?: MockKind
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">模試の推定点(参考値)</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">模試の推定点(参考値)</h2>
       <p className="text-xs text-slate-500 mb-3">目標 {TOEIC_TARGET.total} 点</p>
       {recent.length === 0 ? (
         <p className="text-sm text-slate-500">まだ模試を受けていません。</p>
@@ -82,7 +82,7 @@ export default function MockHistorySection({ kind = "toeic" }: { kind?: MockKind
 function EikenHistory({ recent }: { recent: MockHistoryItem[] }) {
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">英検 模試の結果</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">英検 模試の結果</h2>
       <p className="text-xs text-slate-500 mb-3">正答率の合格の目安は {EIKEN_TARGET_PERCENT}%(参考値)</p>
       {recent.length === 0 ? (
         <p className="text-sm text-slate-500">まだ模試を受けていません。</p>

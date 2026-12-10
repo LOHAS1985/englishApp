@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/*
+ * フォントの使い分け(docs/learning-design.md「画面の決まり」):
+ * serif は学習する英文だけに使い、日本語の文字(見出しを含む)は sans、数字・記号の表示は mono。
+ * 日本語が端末ごとに別の字体にならないよう、sans には和文のフォントも並べる。
+ */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  --font-serif: ui-serif, Georgia, "Times New Roman", serif;
+}
+
 :root {
   color-scheme: light;
 }
@@ -166,6 +176,11 @@ html[data-theme="dark"] .text-\[\#c0392b\] {
 }
 html[data-theme="dark"] .text-\[\#2463a8\] {
   color: #7ab3ff;
+}
+
+/* 文法の教科書の「部」の色。ライトの色(style)の代わりに、暗い背景でも読める明るい色(--part-dark)にする */
+html[data-theme="dark"] .part-color {
+  color: var(--part-dark) !important;
 }
 
 /* 枠線 */

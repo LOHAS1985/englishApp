@@ -33,7 +33,7 @@ export default function HomeSettingsSection() {
 
   return (
     <section className="mb-8" aria-label="ホームの表示">
-      <h2 className="font-serif text-xl text-slate-900 mb-3">ホームの表示</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-3">ホームの表示</h2>
       <div className="bg-white border border-slate-200 rounded-md p-5 space-y-4">
         <label className="flex items-center gap-3 text-sm text-slate-800">
           <input

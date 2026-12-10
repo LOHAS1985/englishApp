@@ -43,8 +43,18 @@ public class StoryBank {
     }
   }
 
-  /** @param year 原作の発表年 */
-  public record Story(String id, String title, String titleJa, String author, Integer year, List<Part> parts) {
+  /**
+   * 物語のジャンル(一覧の分類)。画面の表示名は frontend/src/features/stories/storyGenres.ts にある。
+   * 追加するときは、両方に足す(StoryBankTests が、全物語のジャンルがここにあることを確かめる)
+   */
+  public static final List<String> GENRES = List.of("drama", "fable", "mystery", "horror", "adventure", "fantasy", "twist");
+
+  /**
+   * @param year  原作の発表年
+   * @param genre {@link #GENRES} のどれか
+   */
+  public record Story(String id, String title, String titleJa, String author, Integer year, String genre,
+      List<Part> parts) {
 
     public Optional<Part> part(int no) {
       return parts.stream().filter(p -> p.no() == no).findFirst();

@@ -221,7 +221,7 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
       </WordCapture>
 
       <section aria-label="理解確認" className="mt-10">
-        <h2 className="font-serif text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">理解確認</h2>
+        <h2 className="font-bold text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">理解確認</h2>
         <div className="space-y-5">
           {current.questions.map((q, qi) => (
             <div key={qi} className="border border-slate-200 rounded-md p-4">

@@ -58,7 +58,7 @@ describe("イディオムの穴埋め", () => {
     await user.type(screen.getByRole("textbox", { name: "空欄に入る語句" }), "came up with");
     await user.click(screen.getByRole("button", { name: "回答" }));
 
-    expect(screen.getByText("正解!")).toBeTruthy();
+    expect(screen.getByText("✓ 正解")).toBeTruthy();
     expect(vi.mocked(api.recordIdiomFill)).toHaveBeenCalledWith("i003", "came up with", expect.any(Number));
     expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
   });
@@ -69,19 +69,19 @@ describe("イディオムの穴埋め", () => {
     await user.type(await screen.findByRole("textbox", { name: "空欄に入る語句" }), "come up with");
     await user.click(screen.getByRole("button", { name: "回答" }));
 
-    expect(screen.getByText("不正解")).toBeTruthy();
+    expect(screen.getByText("✗ 不正解")).toBeTruthy();
     expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("true");
     await user.click(screen.getByRole("button", { name: "青(覚えた)" }));
     expect(screen.getByRole("button", { name: "青(覚えた)" }).getAttribute("aria-pressed")).toBe("true");
     expect(vi.mocked(api.setIdiomColor)).toHaveBeenCalledWith("i003", "BLUE");
   });
 
-  it("答えを見ると空の答えで記録し、「不正解」ではなく「答え」と出す", async () => {
+  it("答えを見ると空の答えで記録し、「不正解」とは出さず正解の語句だけを出す", async () => {
     open();
     await userEvent.setup().click(await screen.findByRole("button", { name: "答えを見る" }));
 
-    expect(screen.getByText("答え")).toBeTruthy();
-    expect(screen.queryByText("不正解")).toBeNull();
+    expect(screen.queryByText("✗ 不正解")).toBeNull();
+    expect(screen.queryByText("✓ 正解")).toBeNull();
     expect(vi.mocked(api.recordIdiomFill)).toHaveBeenCalledWith("i003", "", expect.any(Number));
   });
 

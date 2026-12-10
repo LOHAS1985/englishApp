@@ -44,7 +44,7 @@ export default function StudyStatsSection({ part }: { part: StudyStatsPart }) {
   if (part === "history") {
     return (
       <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">最近の学習</h2>
+        <h2 className="font-bold text-xl text-slate-900 mb-3">最近の学習</h2>
         {history === null ? (
           <p className="text-sm text-slate-400">読み込み中…</p>
         ) : history.length === 0 ? (
@@ -90,7 +90,7 @@ export default function StudyStatsSection({ part }: { part: StudyStatsPart }) {
   if (part === "weak") {
     return (
       <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">正答率が低い形式(30日)</h2>
+        <h2 className="font-bold text-xl text-slate-900 mb-3">正答率が低い形式(30日)</h2>
         {weakTypes.length === 0 ? (
           <p className="text-sm text-slate-500">{MIN_QUESTIONS_FOR_WEAKNESS}問以上で表示されます</p>
         ) : (
@@ -143,7 +143,7 @@ export default function StudyStatsSection({ part }: { part: StudyStatsPart }) {
       </section>
 
       <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">技能別(直近7日 / 30日)</h2>
+        <h2 className="font-bold text-xl text-slate-900 mb-3">技能別(直近7日 / 30日)</h2>
         <div className="bg-white border border-slate-200 rounded-md overflow-x-auto">
           <table className="w-full text-sm">
             <thead className="text-xs text-slate-500 bg-slate-50">
@@ -177,7 +177,7 @@ export default function StudyStatsSection({ part }: { part: StudyStatsPart }) {
       </section>
 
       <section className="mb-8">
-        <h2 className="font-serif text-xl text-slate-900 mb-3">日別の学習時間(14日)</h2>
+        <h2 className="font-bold text-xl text-slate-900 mb-3">日別の学習時間(14日)</h2>
         <div className="bg-white border border-slate-200 rounded-md p-4">
           <div className="flex items-end gap-1 h-32">
             {summary.daily.map((d) => (

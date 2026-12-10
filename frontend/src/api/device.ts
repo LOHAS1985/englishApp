@@ -2,7 +2,7 @@
 
 import { getJson, postJson, send } from "./http";
 
-// 端末登録(この API を使えるのは登録済みの端末だけ。最大3台)
+// 端末登録(この API を使えるのは登録済みの端末だけ。最大5台)
 export interface DeviceView {
   id: number;
   name: string;

@@ -24,7 +24,7 @@ import java.util.concurrent.atomic.AtomicLong;
 import java.util.stream.Collectors;
 
 /**
- * 端末登録。利用者は本人だけなので、API を使える端末を最大 {@code MAX_DEVICES}(既定3)台に絞る。
+ * 端末登録。利用者は本人だけなので、API を使える端末を最大 {@code MAX_DEVICES}(既定5)台に絞る。
  * <ul>
  * <li>初回だけ合言葉(環境変数 APP_ACCESS_KEY)を入れて登録すると、その端末専用の鍵を発行する。画面はブラウザに保存し、
  * 以後のリクエストに X-Device-Token として付ける</li>
@@ -87,7 +87,7 @@ public class DeviceService {
   private Clock clock = Clock.systemUTC();
 
   public DeviceService(DeviceRepository repository, @Value("${app.access-key:}") String registrationKey,
-      @Value("${app.max-devices:3}") int maxDevices) {
+      @Value("${app.max-devices:5}") int maxDevices) {
     this.repository = repository;
     this.registrationKey = registrationKey.getBytes(StandardCharsets.UTF_8);
     this.maxDevices = maxDevices;

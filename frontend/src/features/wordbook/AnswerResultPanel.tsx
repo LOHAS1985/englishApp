@@ -2,6 +2,7 @@ import type { Ref } from "react";
 import type { WordbookAnswerResult, WordbookColor } from "../../api/client";
 import ColorButtons from "./ColorButtons";
 import EndButton from "../../shared/components/EndButton";
+import NextButton from "../../shared/components/NextButton";
 import PronounceButton from "./PronounceButton";
 import SenseList from "./SenseList";
 
@@ -73,13 +74,7 @@ export default function AnswerResultPanel({ result, kind, revealed, color, onCol
       </section>
 
       <div className="flex flex-wrap gap-3">
-        <button
-          ref={nextButtonRef}
-          onClick={onNext}
-          className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
-        >
-          次の問題
-        </button>
+        <NextButton buttonRef={nextButtonRef} onClick={onNext} />
         <EndButton onClick={onEnd} />
       </div>
     </div>

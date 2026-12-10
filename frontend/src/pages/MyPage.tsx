@@ -45,12 +45,12 @@ export default function MyPage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col items-center px-5 py-12 text-slate-900">
+    <div className="min-h-screen bg-[#f0f2f5] flex flex-col items-center px-5 py-12 text-slate-900">
       <Header />
       <main className="w-full max-w-[840px] mt-8">
         <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="font-serif text-2xl text-slate-900">学習記録</h1>
+            <h1 className="font-bold text-2xl text-slate-900">学習記録</h1>
           </div>
           <div className="flex items-center gap-3">
             <button
@@ -119,7 +119,7 @@ export default function MyPage() {
               <SpeakingHistorySection />
 
               <section className="mb-8">
-                <h2 className="font-serif text-xl text-slate-900 mb-3">
+                <h2 className="font-bold text-xl text-slate-900 mb-3">
                   ライティング履歴
                 </h2>
                 {items.length === 0 && (

@@ -29,7 +29,7 @@ export default function SpeakingHistorySection() {
 
   return (
     <section className="mb-8">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">スピーキング採点履歴</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">スピーキング採点履歴</h2>
       {items.length === 0 ? (
         <p className="text-sm text-slate-500">まだ採点していません。</p>
       ) : (

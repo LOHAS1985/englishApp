@@ -12,7 +12,7 @@ export default function EikenProgressSection() {
 
   return (
     <section className="mb-8" aria-label="英検の進み具合">
-      <h2 className="font-serif text-xl text-slate-900 mb-1">英検 準1級までの進み具合</h2>
+      <h2 className="font-bold text-xl text-slate-900 mb-1">英検 準1級までの進み具合</h2>
       <p className="text-xs text-slate-500 mb-3">直近30日・合格の目安は参考値</p>
       <div className="bg-white border border-slate-200 rounded-md overflow-hidden">
         <table className="w-full text-sm">
