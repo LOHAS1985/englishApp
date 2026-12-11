@@ -144,8 +144,7 @@ export default function MinimalPairs() {
               ← ホームへ戻る
             </button>
           </div>
-          <h1 className="font-sans text-xl font-bold text-slate-900 mb-1">音の聞き分け</h1>
-          <p className="text-xs text-slate-500 mb-5">音声だけを聞いて、似た音の2語のどちらかを選びます(TOEIC Part 1・2 の聞き違い対策)</p>
+          <h1 className="font-sans text-xl font-bold text-slate-900 mb-4">音の聞き分け</h1>
           {count > 0 && !session.finished && <QuestionNumber n={count} note={question?.pair.category} />}
 
           {session.finished && (
@@ -184,7 +183,6 @@ export default function MinimalPairs() {
                 >
                   ▶ もう一度聞く
                 </button>
-                <p className="text-sm text-slate-500">聞こえた語を選んでください</p>
               </div>
 
               <div className="grid grid-cols-2 gap-3 mb-5" role="group" aria-label="聞こえた語の選択肢">

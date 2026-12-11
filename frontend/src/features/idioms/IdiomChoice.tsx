@@ -169,11 +169,10 @@ export default function IdiomChoice() {
 
           {!session.finished && current && !error && (
             <div>
-              <p className="font-serif text-2xl text-slate-900 mb-1 flex flex-wrap items-center gap-2">
+              <p className="font-serif text-2xl text-slate-900 mb-5 flex flex-wrap items-center gap-2">
                 {current.phrase}
                 <PronounceButton word={current.phrase} />
               </p>
-              <p className="text-sm text-slate-500 mb-5">この語句の日本語訳を選んでください</p>
 
               <div className="grid gap-2 mb-5" role="group" aria-label="日本語訳の選択肢">
                 {options.map((o) => {
