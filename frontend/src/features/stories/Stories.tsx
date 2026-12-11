@@ -8,7 +8,7 @@ import {
   type StorySummary,
 } from "../../api/client";
 import { messageOf } from "../../shared/errorMessage";
-import StoryPage from "./StoryPage";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { STORY_GENRES, genreOf, storyNumber, storyNumberLabel } from "./storyGenres";
 import {
   completedCount,
@@ -75,17 +75,20 @@ export default function Stories() {
   const statusCount = (id: StatusFilter) => (id === "all" ? sorted.length : sorted.filter((s) => statusOfStory(s) === id).length);
 
   return (
-    <StoryPage wide>
-      <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h1 className="font-bold text-2xl text-slate-900">物語</h1>
-        {stories && (
-          <p className="text-sm text-slate-600">
+    <FeatureShell
+      title="物語"
+      wide
+      card
+      summary={
+        stories && (
+          <>
             全 <span className="font-mono font-semibold">{sorted.length}</span> 作品 ・ 読了{" "}
             <span className="font-mono font-semibold">{finishedCount}</span> ・ 読書中{" "}
             <span className="font-mono font-semibold">{readingCount}</span>
-          </p>
-        )}
-      </div>
+          </>
+        )
+      }
+    >
       {error && <p className="text-sm text-[#c0392b] mb-4">{error}</p>}
       {!stories && !error && <p className="text-sm text-slate-400">読み込み中…</p>}
 
@@ -147,7 +150,7 @@ export default function Stories() {
               <CardGrid stories={visible} progress={progress} />
             </section>
           )}
-    </StoryPage>
+    </FeatureShell>
   );
 }
 

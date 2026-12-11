@@ -1,10 +1,8 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import { wakeUpServer } from "../api/client";
 import Header from "../shared/components/Header";
 import { EXAM_MENUS } from "../shared/exams";
-import { DifficultySelect } from "../shared/components/Difficulty";
-import { loadSavedLevel, saveLevel, withLevel } from "../shared/level";
 import { resetSeen } from "../shared/sessionSeen";
 import { ColorCountBlock, IdiomSummaryLine, WordbookSummaryLine } from "./ColorSummary";
 import ExamCountdown from "./ExamCountdown";
@@ -95,19 +93,12 @@ function ActionCard({
 
 export default function Home() {
   const navigate = useNavigate();
-  // 選んだ試験は URL(?exam=)に持たせ、問題画面から戻ったときもメニューを開いたままにする
   const [searchParams, setSearchParams] = useSearchParams();
-  const menu = EXAM_MENUS.find((m) => m.exam === searchParams.get("exam"));
+  // 以前の「/?exam=toeic」は、試験のメニューの画面(/toeic)へ移す(古いブックマーク用)
+  const legacyExam = EXAM_MENUS.find((m) => m.exam === searchParams.get("exam"));
   // 学習メニュー・問題数・今週の学習は、タブで切り替える(履歴を増やさない)
   const tab = parseHomeTab(searchParams.get("tab"));
   const changeTab = (next: HomeTab) => setSearchParams(next === "menu" ? {} : { tab: next }, { replace: true });
-
-  // 難易度は問題を解く前にここで一度だけ選ぶ(問題画面には ?level= で渡す)
-  const [level, setLevel] = useState<number | undefined>(loadSavedLevel);
-  const changeLevel = (l: number | undefined) => {
-    setLevel(l);
-    saveLevel(l);
-  };
 
   // 復習は「今日のメニュー」に入るので、ホームには別に出さない
   const [homeSettings] = useState(loadHomeSettings);
@@ -118,87 +109,48 @@ export default function Home() {
     resetSeen();
   }, []);
 
+  if (legacyExam) return <Navigate to={`/${legacyExam.exam}`} replace />;
+
   return (
     <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
       <Header />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
-        {!menu ? (
-          <>
-            {homeSettings.showTodayMenu && <TodayMenuSection />}
+        {homeSettings.showTodayMenu && <TodayMenuSection />}
 
-            <HomeTabs tab={tab} onChange={changeTab} />
-            <div role="tabpanel" id="home-tabpanel" aria-labelledby={`home-tab-${tab}`}>
-              {tab === "menu" && (
-                <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
-                  {EXAM_MENUS.map((m) => (
-                    <button key={m.exam} onClick={() => setSearchParams({ exam: m.exam })} className={CARD}>
-                      <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
-                      <ExamCountdown exam={m.exam} />
-                    </button>
-                  ))}
-                  <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
-                  <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
-                  <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
-                  <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
-                  <LinkCard label="物語" onClick={() => navigate("/stories")} />
-                  <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
-                </HomeGroup>
-              )}
-              {tab === "count" && (
-                <HomeGroup title="問題数" note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問`}>
-                  {EXAM_MENUS.map((m) => (
-                    <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
-                  ))}
-                  <ColorCountBlock title="単語帳">
-                    <WordbookSummaryLine />
-                  </ColorCountBlock>
-                  <ColorCountBlock title="イディオム">
-                    <IdiomSummaryLine />
-                  </ColorCountBlock>
-                </HomeGroup>
-              )}
-              {tab === "week" && <WeeklyStatsSection />}
-            </div>
-          </>
-        ) : (
-          <>
-            <button
-              onClick={() => setSearchParams({})}
-              className="text-sm text-[#2463a8] hover:underline mb-4"
-            >
-              ← 試験の選択へ戻る
-            </button>
-            <div className={`rounded-lg shadow-lg p-6 mb-6 ${menu.color}`}>
-              <h2 className="font-bold text-2xl text-slate-900">{menu.title}</h2>
-            </div>
-
-            <div className="mb-6 rounded-lg bg-white border border-slate-200 p-4">
-              <DifficultySelect value={level} onChange={changeLevel} />
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {menu.sections.map((section) => (
-                <div key={section.skill} className="rounded-lg bg-white border border-slate-200 shadow-sm p-5">
-                  <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-lg font-bold text-slate-900">{section.skill}</h3>
-                    <span className="text-2xl">{section.icon}</span>
-                  </div>
-                  {section.items.map((it) => (
-                    <button
-                      key={it.path}
-                      onClick={() => navigate(withLevel(it.path, level))}
-                      className="w-full text-left py-2.5 px-2 rounded-md hover:bg-slate-100 transition-colors flex items-center justify-between gap-3"
-                    >
-                      <span className="text-slate-900">{it.label}</span>
-                      <span className="text-slate-500">→</span>
-                    </button>
-                  ))}
-                </div>
+        <HomeTabs tab={tab} onChange={changeTab} />
+        <div role="tabpanel" id="home-tabpanel" aria-labelledby={`home-tab-${tab}`}>
+          {tab === "menu" && (
+            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
+              {EXAM_MENUS.map((m) => (
+                <button key={m.exam} onClick={() => navigate(`/${m.exam}`)} className={CARD}>
+                  <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
+                  <ExamCountdown exam={m.exam} />
+                </button>
               ))}
-            </div>
-          </>
-        )}
+              <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
+              <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
+              <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
+              <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
+              <LinkCard label="物語" onClick={() => navigate("/stories")} />
+              <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
+            </HomeGroup>
+          )}
+          {tab === "count" && (
+            <HomeGroup title="問題数" note={`総問題数 ${totalQuestions().toLocaleString("ja-JP")}問`}>
+              {EXAM_MENUS.map((m) => (
+                <QuestionCountBlock key={m.exam} exam={m.exam} title={m.title} />
+              ))}
+              <ColorCountBlock title="単語帳">
+                <WordbookSummaryLine />
+              </ColorCountBlock>
+              <ColorCountBlock title="イディオム">
+                <IdiomSummaryLine />
+              </ColorCountBlock>
+            </HomeGroup>
+          )}
+          {tab === "week" && <WeeklyStatsSection />}
+        </div>
       </div>
     </div>
   );

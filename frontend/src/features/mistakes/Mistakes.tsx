@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { fetchListeningReveal, type ListeningReveal } from "../../api/client";
 import { findChoiceQuestion, findQuestionSet, type LocalChoiceQuestion, type LocalQuestionSet } from "../../api/localQuestions";
 import { historyRows, refreshHistory, type PracticeFeature } from "../../api/outbox";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { TYPE_LABELS } from "../../shared/exams";
 import { messageOf } from "../../shared/errorMessage";
 import ListeningPlayer from "../listening/ListeningPlayer";
@@ -187,15 +187,8 @@ export default function Mistakes() {
   const items = lists[tab];
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5]">
-      <Header />
-      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
-        <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
-          <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
-            ← ホームへ戻る
-          </button>
-          <h1 className="mt-3 font-bold text-2xl text-slate-900">間違えた問題</h1>
-          <p className="mt-1 mb-4 text-sm text-slate-600">最後に解いたときに間違えた問題です。あとで正解すると一覧から消えます。</p>
+    <FeatureShell title="間違えた問題" card>
+          <p className="mb-4 text-sm text-slate-600">最後に解いたときに間違えた問題です。あとで正解すると一覧から消えます。</p>
 
           <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4" role="tablist" aria-label="技能">
             {TABS.map((t) => (
@@ -241,8 +234,6 @@ export default function Mistakes() {
               )}
             </>
           )}
-        </div>
-      </div>
-    </div>
+    </FeatureShell>
   );
 }

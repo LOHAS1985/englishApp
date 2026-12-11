@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
-import { MemoryRouter, useLocation } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 // ホームの切り替え(タブ・試験の選択)だけを確かめる。中身の部品は、それぞれのテストで確かめる
@@ -30,7 +30,11 @@ function Where() {
 const open = (url: string) =>
   render(
     <MemoryRouter initialEntries={[url]}>
-      <Home />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/toeic" element={<p>TOEICのメニュー画面</p>} />
+        <Route path="/eiken" element={<p>英検のメニュー画面</p>} />
+      </Routes>
       <Where />
     </MemoryRouter>,
   );
@@ -88,15 +92,16 @@ describe("ホーム", () => {
     expect(screen.getByText("今週の学習の中身")).toBeTruthy();
   });
 
-  it("試験のカードを押すと、その試験のメニューに移り(タブは出ない)、戻るボタンで学習メニューに戻る", () => {
+  it("試験のカードを押すと、その試験のメニューの画面(/toeic)へ移る", () => {
     open("/");
     fireEvent.click(screen.getByRole("button", { name: /^TOEIC/ }));
-    expect(screen.getByTestId("where").textContent).toBe("/?exam=toeic");
-    expect(screen.queryByRole("tablist")).toBeNull();
-    expect(screen.getByText("Part 5 短文穴埋め")).toBeTruthy();
+    expect(screen.getByTestId("where").textContent).toBe("/toeic");
+    expect(screen.getByText("TOEICのメニュー画面")).toBeTruthy();
+  });
 
-    fireEvent.click(screen.getByRole("button", { name: /試験の選択へ戻る/ }));
-    expect(screen.getByTestId("where").textContent).toBe("/");
-    expect(screen.getByRole("tablist")).toBeTruthy();
+  it("以前の /?exam=eiken は、英検のメニューの画面(/eiken)へ移す", () => {
+    open("/?exam=eiken");
+    expect(screen.getByTestId("where").textContent).toBe("/eiken");
+    expect(screen.getByText("英検のメニュー画面")).toBeTruthy();
   });
 });

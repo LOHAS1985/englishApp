@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { CHAPTERS } from "../../content/grammarBook/chapters";
 import type { Chapter } from "../../content/grammarBook/types";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { BOOK_PARTS, type BookPart, chaptersOf, nextChapter, summarize, type BookSummary, type NextChapter } from "./bookOverview";
 import { loadProgress, type Progress } from "./bookProgress";
 import { hasChapter, loadChapter } from "./loadChapter";
@@ -33,16 +33,7 @@ export default function GrammarBook() {
   const hits = useMemo(() => (books && searching ? searchBook(books, query) : []), [books, query, searching]);
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
-      <Header />
-      <main className="mx-auto w-full max-w-[840px] px-4 py-8 sm:px-6">
-        <Link to="/" className="text-sm text-[#2463a8] hover:underline">
-          ← ホームへ戻る
-        </Link>
-        <h1 className="mt-4 font-bold text-2xl text-slate-900">文法の教科書</h1>
-        <p className="mt-2 text-xs text-slate-500">
-          読了 {summary.read} / {summary.total}章
-        </p>
+    <FeatureShell title="文法の教科書" summary={`読了 ${summary.read} / ${summary.total}章`}>
 
         <div className="mt-5">
           <input
@@ -66,8 +57,7 @@ export default function GrammarBook() {
             ))}
           </>
         )}
-      </main>
-    </div>
+    </FeatureShell>
   );
 }
 

@@ -27,11 +27,6 @@ export default function StoryPage({
             </p>
           )}
           {children}
-          <p className="mt-10 text-xs text-slate-400">
-            <Link to="/" className="underline">
-              ホームに戻る
-            </Link>
-          </p>
         </div>
       </div>
     </div>

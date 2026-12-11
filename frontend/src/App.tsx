@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { flushOutbox } from "./api/client";
 import Home from "./pages/Home";
+import ExamMenuPage from "./pages/ExamMenuPage";
 import Grammar from "./features/grammar/Grammar";
 import Listening from "./features/listening/Listening";
 import Vocab from "./features/vocab/Vocab";
@@ -51,6 +52,8 @@ export default function App() {
       <Suspense fallback={<p className="p-6 text-sm text-slate-400">読み込み中…</p>}>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/toeic" element={<ExamMenuPage exam="toeic" />} />
+        <Route path="/eiken" element={<ExamMenuPage exam="eiken" />} />
         <Route path="/writing" element={<Writing />} />
         <Route path="/grammar" element={<Grammar />} />
         <Route path="/reading/practice" element={<ReadingPractice />} />

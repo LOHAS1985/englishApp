@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import {
   addWordbookWord,
   deleteWordbookWord,
@@ -10,7 +9,7 @@ import {
   type WordbookColor,
   type WordbookWord,
 } from "../../api/client";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import WordbookWordRow from "./WordbookWordRow";
 import type { ExampleDraft } from "./WordbookWordRow";
@@ -43,7 +42,6 @@ const filterLabel = (f: WordFilter) => (f === "ALL" || f === "DUE" || f === "UNS
  * 訳と例文の修正、手動追加、削除ができる。語が多いので50語ずつ出す。
  */
 export default function WordbookList() {
-  const navigate = useNavigate();
   const [words, setWords] = useState<WordbookWord[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -159,13 +157,7 @@ export default function WordbookList() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
-      <Header />
-      <div className="max-w-[840px] mx-auto px-5 py-10">
-        <button onClick={() => navigate("/wordbook")} className="text-sm text-[#2463a8] hover:underline mb-4">
-          ← 単語帳へ戻る
-        </button>
-        <h1 className="font-bold text-2xl mb-6">単語一覧</h1>
+    <FeatureShell title="単語一覧" back={{ to: "/wordbook", label: "単語帳" }}>
 
         <div className="rounded-lg bg-white border border-slate-200 p-4 mb-6">
           <p className="text-sm font-semibold text-slate-700 mb-2">単語を追加</p>
@@ -273,7 +265,6 @@ export default function WordbookList() {
             もっと見る(あと {matched.length - shown.length} 語)
           </button>
         )}
-      </div>
-    </div>
+    </FeatureShell>
   );
 }

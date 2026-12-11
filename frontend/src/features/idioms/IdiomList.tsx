@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import { fetchIdiomProgress, loadIdioms, setIdiomColor, type Idiom, type IdiomColor } from "../../api/client";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
 import PronounceButton from "../wordbook/PronounceButton";
@@ -30,7 +29,6 @@ const filterLabel = (f: IdiomFilter) => (f === "ALL" || f === "DUE" || f === "UN
  * 試験・場面、種類、水準の絞り込み、並べ替え、色の付け替えができる。50個ずつ出す。
  */
 export default function IdiomList() {
-  const navigate = useNavigate();
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
   const [error, setError] = useState("");
   const [filter, setFilter] = useState<IdiomFilter>("ALL");
@@ -98,13 +96,7 @@ export default function IdiomList() {
   const selectClass = "border border-slate-300 rounded px-3 py-2 text-sm bg-white";
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
-      <Header />
-      <div className="max-w-[840px] mx-auto px-5 py-10">
-        <button onClick={() => navigate("/idioms")} className="text-sm text-[#2463a8] hover:underline mb-4">
-          ← イディオムへ戻る
-        </button>
-        <h1 className="font-bold text-2xl mb-6">イディオム一覧</h1>
+    <FeatureShell title="イディオム一覧" back={{ to: "/idioms", label: "イディオム" }}>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {FILTERS.map((f) => (
@@ -225,8 +217,7 @@ export default function IdiomList() {
             もっと見る(あと {matched.length - shown.length} 個)
           </button>
         )}
-      </div>
-    </div>
+    </FeatureShell>
   );
 }
 

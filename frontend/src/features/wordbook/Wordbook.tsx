@@ -6,7 +6,7 @@ import {
   type WordbookHistoryItem,
   type WordbookSummary,
 } from "../../api/client";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 
 const MENU = [
   { label: "4択", path: "/wordbook/quiz?type=choice" },
@@ -30,13 +30,7 @@ export default function Wordbook() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
-      <Header />
-      <div className="max-w-[840px] mx-auto px-5 py-10">
-        <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline mb-4">
-          ← ホームへ戻る
-        </button>
-        <h1 className="font-bold text-2xl mb-6">単語帳</h1>
+    <FeatureShell title="単語帳">
 
         {summary && (
           <div className="grid grid-cols-5 gap-3 mb-4 text-center">
@@ -85,8 +79,7 @@ export default function Wordbook() {
             ))}
           </ul>
         </section>
-      </div>
-    </div>
+    </FeatureShell>
   );
 }
 

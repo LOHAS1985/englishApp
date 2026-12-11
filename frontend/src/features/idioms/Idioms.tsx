@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchIdiomHistory, fetchIdiomProgress, loadIdioms, type Idiom, type IdiomHistoryItem } from "../../api/client";
-import Header from "../../shared/components/Header";
+import FeatureShell from "../../shared/components/FeatureShell";
 import { summarize, todayJst, type ProgressMap } from "./idiomProgress";
 
 const MENU = [
@@ -40,13 +40,7 @@ export default function Idioms() {
   );
 
   return (
-    <div className="min-h-screen bg-[#f0f2f5] text-slate-900">
-      <Header />
-      <div className="max-w-[840px] mx-auto px-5 py-10">
-        <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline mb-4">
-          ← ホームへ戻る
-        </button>
-        <h1 className="font-bold text-2xl mb-6">イディオム</h1>
+    <FeatureShell title="イディオム">
 
         {summary && (
           <div className="grid grid-cols-5 gap-3 mb-4 text-center">
@@ -90,8 +84,7 @@ export default function Idioms() {
             ))}
           </ul>
         </section>
-      </div>
-    </div>
+    </FeatureShell>
   );
 }
 

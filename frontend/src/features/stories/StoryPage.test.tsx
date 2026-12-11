@@ -19,11 +19,11 @@ const open = (back?: { to: string; label: string }) =>
   );
 
 describe("物語の画面の枠(StoryPage)", () => {
-  it("ヘッダー・本文・ホームへ戻るリンクを出す", () => {
+  it("ヘッダーと本文を出し、下に重ねた「ホームに戻る」は出さない(戻りは上のリンクだけ)", () => {
     open();
     expect(screen.getByText("ヘッダー")).toBeTruthy();
     expect(screen.getByText("物語の本文")).toBeTruthy();
-    expect(screen.getByRole("link", { name: "ホームに戻る" }).getAttribute("href")).toBe("/");
+    expect(screen.queryByRole("link", { name: "ホームに戻る" })).toBeNull();
   });
 
   it("戻りの指定があれば、その行き先とラベルのリンクを出す。無ければ出さない", () => {
