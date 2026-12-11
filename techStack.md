@@ -69,6 +69,7 @@ english-app/
 | PUT / DELETE | `/api/wordbook/words/{id}`(`/color`) | 訳の修正・色の変更(手動)・削除                       |
 | GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す |
 | POST     | `/api/wordbook/quiz/choice/answer`(`/fill/answer`) | 解答を採点し、練習記録と学習ログを保存する。結果に品詞ごとの主な意味 `senses` を付ける |
+| POST | `/api/minimal-pairs/answer` | 聞き分け(音が似た2語を音声だけで選ぶ)の解答を学習ログ(技能 listening・形式 `minimal-pair`)に保存し、採点結果を返す(`spoken` と `answer` が同じなら正解)。出題・採点は画面が同梱のペア(`generated/minimalPairs.json`)で行う |
 | POST     | `/api/idioms/choice/answer`(`/fill/answer`) | イディオムの4択(日本語訳を選ぶ)・穴埋めの解答を学習ログに保存し、色と復習の状態(`idiom_progress`)に反映する。間違えると赤になる |
 | GET | `/api/idioms/history` | イディオムの最近の解答(直近10件、新しい順。学習ログの `idiom-choice`・`idiom-fill` から引く。メニューの「最近の解答」) |
 | GET / PUT | `/api/idioms/progress` / `/api/idioms/{id}/color` | イディオムの色(無色・赤・黄・青)と復習日の一覧 / 色の変更。出題の選び方は単語帳と同じ(画面の `idiomProgress.ts`) |

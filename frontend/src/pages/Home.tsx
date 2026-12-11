@@ -140,6 +140,7 @@ export default function Home() {
                   <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
                   <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
                   <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
+                  <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
                   <LinkCard label="物語" onClick={() => navigate("/stories")} />
                   <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
                 </HomeGroup>

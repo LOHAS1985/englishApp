@@ -11,6 +11,8 @@ import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import PronounceButton from "../wordbook/PronounceButton";
+import { pronounce } from "../wordbook/pronounce";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import { LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
@@ -88,6 +90,11 @@ export default function IdiomChoice() {
     if (result) nextButtonRef.current?.focus();
   }, [result]);
 
+  // 問題が出たときに語句を自動で読み上げる(単語帳の4択と同じ)
+  useEffect(() => {
+    if (current) void pronounce(current.phrase);
+  }, [current]);
+
   /** 採点は画面で行い、記録は裏で送る。答えを見るときは空の答えを送る(不正解として記録する) */
   const submit = (pickedId: string, revealed = false) => {
     if (!current || result) return;
@@ -98,6 +105,21 @@ export default function IdiomChoice() {
     session.record(correct, seconds);
     setResult({ correct, picked: pickedId, revealed });
   };
+
+  // キーボード: 1〜4 / A〜D で選択、解答後は Enter で次の問題(単語帳の4択と同じ)
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (index) => {
+        const option = options[index];
+        if (option) submit(option.id);
+      },
+      onEnter: () => {
+        if (result && idioms) show(idioms);
+      },
+    };
+  });
+  useQuizKeys(!!current && !error && !session.finished, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">

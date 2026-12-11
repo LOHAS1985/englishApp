@@ -54,6 +54,8 @@ interface PracticeSetPageProps {
   renderMaterial: (set: QuestionSetView, result: SetAnswerResult | null) => ReactNode;
   /** 解答後に、設問ごとに表示する教材(TOEIC Part 2 の各問題の台本など) */
   renderQuestionNote?: (set: QuestionSetView, result: SetAnswerResult, qi: number) => ReactNode;
+  /** 解答後に、文字が空で届いた設問・選択肢(TOEIC Part 2 は音声だけ)の英文を、台本から補って画面に出す */
+  revealText?: (set: QuestionSetView, result: SetAnswerResult, qi: number) => { question?: string; choices?: string[] } | null;
   /** 解答後に、設問の後ろに表示する教材(台本・和訳など) */
   renderAfterAnswer?: (set: QuestionSetView, result: SetAnswerResult) => ReactNode;
   /** 次のセットを先に選んだとき(解答した時点)に呼ぶ。リスニングは、ここで次の音声の準備を始める */
@@ -71,6 +73,7 @@ export default function PracticeSetPage({
   timedSecondsPerQuestion,
   renderMaterial,
   renderQuestionNote,
+  revealText,
   renderAfterAnswer,
   onNextPicked,
 }: PracticeSetPageProps) {
@@ -348,6 +351,7 @@ export default function PracticeSetPage({
                 {set.questions.map((q, qi) => {
                   const r = result?.results[qi];
                   const qOrder = order[qi] ?? q.choices.map((_, i) => i);
+                  const revealed = result ? revealText?.(set, result, qi) : null;
                   // 正解・選択は元の記号なので、画面上の記号に読み替えて表示する
                   const toDisplay = (original: string) =>
                     LETTERS[qOrder.indexOf(LETTERS.indexOf(original))];
@@ -355,7 +359,7 @@ export default function PracticeSetPage({
                     <div key={qi} className="border border-slate-200 rounded-md p-4">
                       <p className="text-sm font-semibold text-slate-900 mb-3">
                         {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
-                        {q.question ? `Q${qi + 1}. ${q.question}` : `No. ${qi + 1}`}
+                        {q.question || revealed?.question ? `Q${qi + 1}. ${q.question || revealed?.question}` : `No. ${qi + 1}`}
                       </p>
                       <div className="space-y-2" role="group" aria-label={`設問${qi + 1}の選択肢`}>
                         {qOrder.map((originalIndex, ci) => {
@@ -382,7 +386,7 @@ export default function PracticeSetPage({
                               className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${style}`}
                             >
                               <span className="font-mono font-semibold mr-2">({letter})</span>
-                              {choice}
+                              {choice || revealed?.choices?.[originalIndex]}
                               {/* 正誤を色だけで伝えないよう、文字でも示す */}
                               {r && original === r.answer && (
                                 <span className="ml-2 text-xs font-semibold text-[#6a8a3e]">✓ 正解</span>

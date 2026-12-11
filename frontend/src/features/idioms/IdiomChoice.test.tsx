@@ -4,11 +4,13 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import * as api from "../../api/client";
+import { pronounce } from "../wordbook/pronounce";
 import type { Idiom } from "../../api/client";
 import { resetSeen } from "../../shared/sessionSeen";
 import IdiomChoice from "./IdiomChoice";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
+vi.mock("../wordbook/pronounce", () => ({ pronounce: vi.fn(), canPronounce: () => false }));
 vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   loadIdioms: vi.fn(),
@@ -62,6 +64,32 @@ describe("イディオムの4択(日本語訳を選ぶ)", () => {
 
     await user.click(screen.getByRole("button", { name: "黄(あいまい)" }));
     expect(vi.mocked(api.setIdiomColor)).toHaveBeenCalled();
+  });
+});
+
+describe("イディオムの4択(読み上げとキー操作)", () => {
+  it("問題が出たとき語句を自動で読み上げ、次の問題でも読み上げる", async () => {
+    vi.mocked(pronounce).mockClear();
+    open();
+    const user = userEvent.setup();
+    const first = (await screen.findAllByText(/^(come up with|put off|carry out|give up)$/))[0].textContent ?? "";
+    expect(vi.mocked(pronounce)).toHaveBeenCalledWith(first);
+    await user.keyboard("1");
+    await user.keyboard("{Enter}");
+    expect(vi.mocked(pronounce)).toHaveBeenCalledTimes(2);
+  });
+
+  it("1〜4 / A〜D で選択でき、解答後は Enter で次の問題に進む。解答後はキーを無視する", async () => {
+    open();
+    const user = userEvent.setup();
+    await screen.findAllByText(/^(come up with|put off|carry out|give up)$/);
+    await user.keyboard("b");
+    expect(screen.getByRole("status")).toBeTruthy();
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
+    await user.keyboard("1"); // 解答済みなので無視
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
+    await user.keyboard("{Enter}");
+    expect(screen.queryByRole("status")).toBeNull();
   });
 });
 

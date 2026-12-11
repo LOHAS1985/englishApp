@@ -2,7 +2,7 @@ import PracticeSetPage from "../../shared/components/PracticeSetPage";
 import WordCapture from "../wordbook/WordCapture";
 import ListeningPlayer from "./ListeningPlayer";
 import { warmUpListeningAudio } from "./audioPrepare";
-import { splitPart2Script } from "./part2Script";
+import { parsePart2Block, splitPart2Script } from "./part2Script";
 
 const TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 const PART2 = "toeic-part2";
@@ -18,6 +18,12 @@ export default function Listening() {
       renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} />}
       // 解答した時点で次のセットの音声を読み込んでおき、「次の問題」の後すぐ再生できるようにする
       onNextPicked={(next) => warmUpListeningAudio(next.id)}
+      // TOEIC Part 2 は選択肢が音声だけなので、解答後は問いかけと応答の英文を、選択肢の位置に出す
+      revealText={(set, result, qi) => {
+        if (set.type !== PART2 || !result.script) return null;
+        const block = splitPart2Script(result.script)[qi];
+        return block ? parsePart2Block(block) : null;
+      }}
       // TOEIC Part 2 は問題ごとに台本を、その問題の解答の下に書く
       renderQuestionNote={(set, result, qi) => {
         if (set.type !== PART2 || !result.script) return null;

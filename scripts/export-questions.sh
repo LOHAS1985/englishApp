@@ -5,6 +5,6 @@
 set -euo pipefail
 ROOT=$(git rev-parse --show-toplevel)
 cd "$ROOT/backend"
-GEMINI_API_KEY="${GEMINI_API_KEY:-dummy}" ./mvnw -q -B test -Dtest=QuestionExportTests,StoryExportTests,IdiomExportTests -Dexport.write=true \
+GEMINI_API_KEY="${GEMINI_API_KEY:-dummy}" ./mvnw -q -B test -Dtest=QuestionExportTests,StoryExportTests,IdiomExportTests,MinimalPairExportTests -Dexport.write=true \
   -Dsurefire.failIfNoSpecifiedTests=false
-echo "exported: frontend/src/generated/questions/ frontend/src/generated/stories/ frontend/src/generated/idioms.json"
+echo "exported: frontend/src/generated/questions/ frontend/src/generated/stories/ frontend/src/generated/idioms.json frontend/src/generated/minimalPairs.json"
