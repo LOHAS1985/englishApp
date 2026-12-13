@@ -62,7 +62,9 @@ public final class XpRules {
       // イディオムの4択は、単語帳の4択と同じにする
       Map.entry("idiom-choice", 4),
       // 聞き分け(音声だけで2語から選ぶ)は1問が数秒で終わるので、イディオムの4択より少なくする
-      Map.entry("minimal-pair", 3));
+      Map.entry("minimal-pair", 3),
+      // ディクテーションは1文を聞き直しながら書くので、1文に40秒ほどかかる
+      Map.entry("dictation", 8));
   static final int DEFAULT_BASE_XP = 10;
   /** 技能1つにつきのボーナスに数えない技能(物語。時間の経験値には入る) */
   static final Set<String> BONUS_EXCLUDED_SKILLS = Set.of("story");

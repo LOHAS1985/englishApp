@@ -1,0 +1,326 @@
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import {
+  fetchDictationHistory,
+  loadDictationSets,
+  recordDictation,
+  type DictationSet,
+} from "../../api/client";
+import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
+import EndButton from "../../shared/components/EndButton";
+import Header from "../../shared/components/Header";
+import NextButton from "../../shared/components/NextButton";
+import Otter from "../../shared/components/Otter";
+import SessionSummary from "../../shared/components/SessionSummary";
+import { TYPE_LABELS } from "../../shared/exams";
+import { messageOf } from "../../shared/errorMessage";
+import { otterMoodFor } from "../../shared/otterMood";
+import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
+import { useQuizSession } from "../../shared/useQuizSession";
+import { pregeneratedAudioUrl } from "../listening/audioUrl";
+import {
+  DICTATION_GROUPS,
+  grade,
+  isAllCorrect,
+  missedWords,
+  pickSet,
+  type DictationGroupKey,
+  type Graded,
+} from "./dictationGrade";
+import { useSegmentAudio } from "./useSegmentAudio";
+
+const SEEN_SCOPE = "dictation";
+/** 遅く聞くときの速さ */
+const SLOW_RATE = 0.75;
+
+/**
+ * ディクテーション。リスニング問題の音声を1文ずつ聞き、聞いた英文をそのまま書く。
+ * 1語ずつ比べて、聞き取れなかった語・違う語を見せる(TOEIC Part 3・4、英検リスニングの細部の聞き取り)。
+ */
+export default function Dictation() {
+  const navigate = useNavigate();
+  const session = useQuizSession("/");
+  const [sets, setSets] = useState<DictationSet[] | null>(null);
+  const [group, setGroup] = useState<DictationGroupKey>("toeic");
+  const [set, setSet] = useState<DictationSet | null>(null);
+  const [index, setIndex] = useState(0);
+  const [typed, setTyped] = useState("");
+  const [plays, setPlays] = useState(0);
+  const [slow, setSlow] = useState(false);
+  const [graded, setGraded] = useState<Graded | null>(null);
+  /** このセットで解いた文の結果(セットの終わりのまとめ用) */
+  const [setResults, setSetResults] = useState<Graded[]>([]);
+  const [missed, setMissed] = useState<{ word: string; count: number }[]>([]);
+  const [error, setError] = useState("");
+  const timerRef = useRef<AnswerTimer | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const nextButtonRef = useRef<HTMLButtonElement>(null);
+  const { play } = useSegmentAudio();
+
+  const sentence = set?.sentences[index] ?? null;
+  const setDone = !!set && !!graded && index === set.sentences.length - 1;
+
+  useEffect(
+    () => () => {
+      timerRef.current?.stop();
+    },
+    [],
+  );
+
+  useEffect(() => {
+    let cancelled = false;
+    loadDictationSets()
+      .then((list) => !cancelled && setSets(list))
+      .catch((e) => !cancelled && setError(messageOf(e, "ディクテーションの問題を読み込めませんでした")));
+    // 聞き取れなかった語は参考の表示なので、取れなくても出題は続ける
+    fetchDictationHistory()
+      .then((h) => !cancelled && setMissed(missedWords(h)))
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  /** 文を出して1回再生する(ボタンを押した処理の中で呼ぶ) */
+  const startSentence = (s: DictationSet, i: number) => {
+    timerRef.current?.stop();
+    timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
+    setTyped("");
+    setGraded(null);
+    const target = s.sentences[i];
+    play(pregeneratedAudioUrl(s.setId), target.start, target.end, slow ? SLOW_RATE : 1, target.text);
+    setPlays(1);
+  };
+
+  const startSet = (g: DictationGroupKey = group) => {
+    if (!sets) return;
+    const next = pickSet(sets, g, seenIn(SEEN_SCOPE));
+    if (!next) {
+      setSet(null);
+      setError(ALL_SEEN_MESSAGE);
+      return;
+    }
+    markSeen(SEEN_SCOPE, next.setId);
+    setError("");
+    setSet(next);
+    setIndex(0);
+    setSetResults([]);
+    startSentence(next, 0);
+  };
+
+  const playSentence = () => {
+    if (!set || !sentence) return;
+    play(pregeneratedAudioUrl(set.setId), sentence.start, sentence.end, slow ? SLOW_RATE : 1, sentence.text);
+    setPlays((n) => n + 1);
+    if (!graded) inputRef.current?.focus();
+  };
+
+  // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
+  useEffect(() => {
+    if (graded) nextButtonRef.current?.focus();
+    else if (set) inputRef.current?.focus();
+  }, [graded, set, index]);
+
+  const submit = (e?: FormEvent) => {
+    e?.preventDefault();
+    if (!set || !sentence || graded || !typed.trim()) return;
+    const g = grade(sentence.text, typed);
+    const seconds = timerRef.current?.stop() ?? 0;
+    recordDictation(set.setId, index, typed.trim(), plays, seconds);
+    session.record(isAllCorrect(g), seconds);
+    setGraded(g);
+    setSetResults((r) => [...r, g]);
+  };
+
+  const next = () => {
+    if (!set) return;
+    if (setDone) {
+      startSet();
+      return;
+    }
+    setIndex(index + 1);
+    startSentence(set, index + 1);
+  };
+
+  return (
+    <div className="min-h-screen bg-[#f0f2f5]">
+      <Header />
+      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
+        <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+          <div className="mb-4">
+            <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
+              ← ホームへ戻る
+            </button>
+          </div>
+          <h1 className="font-sans text-xl font-bold text-slate-900 mb-4">ディクテーション</h1>
+
+          {session.finished && (
+            <SessionSummary tally={session.tally} xp={session.gain} onContinue={session.resume} onHome={() => navigate("/")} />
+          )}
+
+          {!session.finished && !sets && !error && (
+            <div className="flex items-center gap-3">
+              <Otter size={40} className="shrink-0 motion-safe:animate-bounce" />
+              <p className="text-sm text-slate-400">読み込み中…</p>
+            </div>
+          )}
+
+          {!session.finished && error && (
+            <div>
+              <div className="mb-4 flex items-center gap-3">
+                <Otter size={72} mood={otterMoodFor(error)} className="shrink-0" />
+                <p className="text-sm text-slate-700">{error}</p>
+              </div>
+              <Link
+                to="/"
+                className="inline-block text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+              >
+                ホームへ戻る
+              </Link>
+            </div>
+          )}
+
+          {!session.finished && sets && !set && !error && (
+            <div className="space-y-5 text-sm">
+              <p className="text-slate-700 leading-relaxed">
+                リスニング問題の音声を1文ずつ聞き、聞こえた英文をそのまま書きます。大文字・小文字と句読点、数字の書き方(twelve と 12)は区別しません。
+              </p>
+              <div className="flex flex-wrap gap-3" role="group" aria-label="出題する形式">
+                {DICTATION_GROUPS.map((g) => (
+                  <button
+                    key={g.key}
+                    type="button"
+                    onClick={() => {
+                      setGroup(g.key);
+                      startSet(g.key);
+                    }}
+                    className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+                  >
+                    {g.label}で始める
+                  </button>
+                ))}
+              </div>
+              <MissedWords missed={missed} />
+            </div>
+          )}
+
+          {!session.finished && set && sentence && !error && (
+            <div>
+              <p className="mb-3 text-xs text-slate-500">
+                {TYPE_LABELS[set.type] ?? set.type}
+                {set.title ? `・${set.title}` : ""} ／ {index + 1} / {set.sentences.length} 文目
+              </p>
+              <div className="flex flex-wrap items-center gap-3 mb-4">
+                <button
+                  type="button"
+                  onClick={playSentence}
+                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+                >
+                  ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
+                </button>
+                <label className="flex items-center gap-2 text-sm text-slate-700">
+                  <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
+                  ゆっくり(0.75倍)
+                </label>
+                <span className="text-xs text-slate-500">再生 {plays} 回</span>
+              </div>
+
+              <form onSubmit={submit} className="mb-4">
+                <label htmlFor="dictation-input" className="block text-xs text-slate-500 mb-1">
+                  聞こえた英文
+                </label>
+                <input
+                  id="dictation-input"
+                  ref={inputRef}
+                  value={typed}
+                  onChange={(e) => setTyped(e.target.value)}
+                  disabled={!!graded}
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  className="w-full rounded border border-slate-300 px-3 py-3 font-serif text-base text-slate-900 disabled:opacity-70"
+                />
+                {!graded && (
+                  <button
+                    type="submit"
+                    disabled={!typed.trim()}
+                    className="mt-3 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:opacity-50 transition-colors"
+                  >
+                    答え合わせ
+                  </button>
+                )}
+              </form>
+
+              {graded && (
+                <div role="status" className="space-y-3 text-sm leading-relaxed">
+                  <p className={`font-semibold ${isAllCorrect(graded) ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
+                    {isAllCorrect(graded)
+                      ? "✓ 全部書き取れました"
+                      : `${graded.totalWords} 語のうち ${graded.correctWords} 語を書き取れました`}
+                  </p>
+                  <section className="rounded border border-slate-200 bg-white p-4 space-y-2">
+                    <p className="text-xs font-semibold text-slate-500">英文(赤は書き取れなかった語)</p>
+                    <p className="font-serif text-base">
+                      {graded.expected.map((e, i) => (
+                        <span key={i} className={e.ok ? "text-slate-900" : "rounded bg-[#fbeceb] px-0.5 font-semibold text-[#c0392b]"}>
+                          {e.token.display}{" "}
+                        </span>
+                      ))}
+                    </p>
+                    <p className="border-t border-slate-100 pt-2 text-xs font-semibold text-slate-500">あなたの答え(取り消し線は合わなかった語)</p>
+                    <p className="font-serif text-base">
+                      {graded.typed.map((t, i) => (
+                        <span key={i} className={t.ok ? "text-slate-700" : "text-slate-400 line-through"}>
+                          {t.token.display}{" "}
+                        </span>
+                      ))}
+                    </p>
+                  </section>
+                  {setDone && <SetSummary results={setResults} />}
+                  <div className="flex flex-wrap gap-3">
+                    <NextButton onClick={next} buttonRef={nextButtonRef}>
+                      {setDone ? "次のセット" : "次の文"}
+                    </NextButton>
+                    <EndButton onClick={session.end} />
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** セットの終わりのまとめ。全部書き取れた文の数と、語の割合 */
+function SetSummary({ results }: { results: Graded[] }) {
+  const perfect = results.filter(isAllCorrect).length;
+  const words = results.reduce((n, r) => n + r.totalWords, 0);
+  const correct = results.reduce((n, r) => n + r.correctWords, 0);
+  const rate = words === 0 ? 0 : Math.round((correct / words) * 100);
+  return (
+    <p className="rounded border border-[#6a8a3e] bg-[#f2f7ea] px-4 py-3 text-slate-800">
+      このセットは {results.length} 文中 {perfect} 文を全部書き取れました(語の正答率 {rate}%)。
+    </p>
+  );
+}
+
+/** 最近(直近100文)聞き取れなかった語 */
+function MissedWords({ missed }: { missed: { word: string; count: number }[] }) {
+  if (missed.length === 0) return null;
+  return (
+    <section className="rounded border border-slate-200 p-4">
+      <h2 className="mb-2 text-xs font-semibold text-slate-500">最近聞き取れなかった語(直近100文)</h2>
+      <ul className="flex flex-wrap gap-2">
+        {missed.map((m) => (
+          <li key={m.word} className="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-serif text-slate-800">
+            {m.word}
+            <span className="ml-1 font-sans text-xs text-slate-500">×{m.count}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
