@@ -21,14 +21,30 @@ class BundledWordsTests {
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
   private static final Pattern WORD = Pattern.compile("[a-z][a-z'-]*");
 
-  private final List<BundledWord> all = new BundledWordBank(MAPPER).all();
+  private final BundledWordBank bank = new BundledWordBank(MAPPER);
+  private final List<BundledWord> all = bank.all();
+  /** 単語帳に入れる語と、いったん外した語(questions/wordbook-later)を合わせて ID 順に並べたもの */
+  private final List<BundledWord> withLater = java.util.stream.Stream.concat(all.stream(), bank.later().stream())
+      .sorted(java.util.Comparator.comparing(BundledWord::id)).toList();
 
   @Test
   void bundledListHasAtLeastSevenHundredWordsWithSequentialIds() {
-    // 毎日100語ずつ足すので、語数は固定しない。id は w0001 からの連番(足すときの番号の付け間違いに気づくため)
+    // 毎日100語ずつ足すので、語数は固定しない。id は w0001 からの連番(足すときの番号の付け間違いに気づくため)。
+    // いったん外した語(wordbook-later)も同じ連番の中に数える。新しい語は両方の最大の番号の次から付ける
     assertThat(all).hasSizeGreaterThanOrEqualTo(700);
-    for (int i = 0; i < all.size(); i++) {
-      assertThat(all.get(i).id()).as(i + 1 + " 番目の id").isEqualTo("w%04d".formatted(i + 1));
+    for (int i = 0; i < withLater.size(); i++) {
+      assertThat(withLater.get(i).id()).as(i + 1 + " 番目の id").isEqualTo("w%04d".formatted(i + 1));
+    }
+  }
+
+  @Test
+  void laterWordsAreNotInTheWordbook() {
+    // 外した語と同じ語(変化形を含む)が単語帳にあると、起動時にその語まで外れたり、戻したときに重なったりする
+    for (BundledWord later : bank.later()) {
+      for (BundledWord item : all) {
+        assertThat(WordForms.sameWord(later.word(), item.word()))
+            .as(later.word() + "(外した語)と " + item.word() + " は同じ語").isFalse();
+      }
     }
   }
 
@@ -45,8 +61,8 @@ class BundledWordsTests {
 
   @Test
   void idsAreSequentialFromW0001() {
-    for (int i = 0; i < all.size(); i++) {
-      assertThat(all.get(i).id()).isEqualTo(String.format("w%04d", i + 1));
+    for (int i = 0; i < withLater.size(); i++) {
+      assertThat(withLater.get(i).id()).isEqualTo(String.format("w%04d", i + 1));
     }
   }
 

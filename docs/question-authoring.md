@@ -184,6 +184,8 @@ node scripts/questions/plan.js today 10  # 今日の作業(定期実行は10セ�
 
 1ファイル100語。`id` は `w0001` からの連番。形式・検査は `BundledWordsTests`(重複語・例文に答えが1回だけ・品詞・水準・`senses` など)。
 
+**いったん外した語**(`questions/wordbook-later/later-NNN.json`): 今の目標(TOEIC 930・英検準1級)には早い難しい語(専門語・英検1級レベルの難語・準1級でも出る難しめの C1/C2 語。2026-12-16 に227語)。形式は同じで、単語帳には入れず、起動時に単語帳から外す(削除の記録は残さない)。戻すときは語を `wordbook/` のファイルへ移す(ID はそのまま。次の起動で単語帳に戻る)。`id` の連番は `wordbook/` と `wordbook-later/` を合わせて数えるので、新しい語は両方の最大の番号の次から付け、外した語と同じ語(変化形を含む)は足さない(`BundledWordsTests` が検査する)。外した語の一覧と選び方は Claude Doc「単語帳 難しい語の一覧(2026年12月16日)」。
+
 ```json
 {"id": "w0202", "word": "hamper", "pos": "v", "level": 3, "meaningJa": "を妨げる",
  "example": {"en": "Heavy snow hampered rescue efforts ...", "answer": "hampered", "ja": "大雪が...救助活動を妨げた。", "accept": ["hindered"]},

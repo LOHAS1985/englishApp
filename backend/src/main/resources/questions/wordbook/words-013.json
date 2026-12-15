@@ -842,24 +842,6 @@
     ]
   },
   {
-    "id": "w1246",
-    "word": "indemnify",
-    "pos": "v",
-    "level": 3,
-    "meaningJa": "に損害を補償する",
-    "example": {
-      "en": "The contractor agreed to indemnify the client against any losses caused by its work.",
-      "answer": "indemnify",
-      "ja": "請負業者は、その作業で生じたあらゆる損失を顧客に補償することに同意した。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "に損害を補償する"
-      }
-    ]
-  },
-  {
     "id": "w1247",
     "word": "arbitrate",
     "pos": "v",
@@ -874,24 +856,6 @@
       {
         "pos": "動詞",
         "meaningJa": "を仲裁する"
-      }
-    ]
-  },
-  {
-    "id": "w1248",
-    "word": "lien",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "先取特権、担保権",
-    "example": {
-      "en": "The bank placed a lien on the property until the loan was fully repaid.",
-      "answer": "lien",
-      "ja": "銀行は、ローンが完済されるまでその不動産に担保権を設定した。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "先取特権、担保権"
       }
     ]
   },
@@ -932,24 +896,6 @@
     ]
   },
   {
-    "id": "w1251",
-    "word": "affidavit",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "宣誓供述書",
-    "example": {
-      "en": "The witness signed an affidavit stating that she had seen the accident.",
-      "answer": "affidavit",
-      "ja": "その証人は、事故を目撃したと述べる宣誓供述書に署名した。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "宣誓供述書"
-      }
-    ]
-  },
-  {
     "id": "w1252",
     "word": "bequeath",
     "pos": "v",
@@ -982,28 +928,6 @@
       {
         "pos": "動詞",
         "meaningJa": "を査定する、を評価する"
-      }
-    ]
-  },
-  {
-    "id": "w1254",
-    "word": "requisition",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "(正式な)請求書、要求",
-    "example": {
-      "en": "Please submit a purchase requisition before ordering any new office supplies.",
-      "answer": "requisition",
-      "ja": "新しい事務用品を注文する前に、購入請求書を提出してください。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "(正式な)要求、請求書"
-      },
-      {
-        "pos": "動詞",
-        "meaningJa": "を徴発する"
       }
     ]
   },
@@ -1484,101 +1408,6 @@
     ]
   },
   {
-    "id": "w1281",
-    "word": "garnish",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "(給与など)を差し押さえる",
-    "example": {
-      "en": "The court ordered his employer to garnish his wages to pay off his debts.",
-      "answer": "garnish",
-      "ja": "裁判所は、借金返済のため彼の給与を差し押さえるよう雇用主に命じた。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "を差し押さえる、(料理)に添え物をする"
-      },
-      {
-        "pos": "名詞",
-        "meaningJa": "(料理の)付け合わせ"
-      }
-    ]
-  },
-  {
-    "id": "w1282",
-    "word": "abrogate",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "(法律・協定)を廃止する",
-    "example": {
-      "en": "The new government abrogated the trade agreement signed by its predecessor.",
-      "answer": "abrogated",
-      "ja": "新政府は、前政権が結んだ貿易協定を破棄した。",
-      "accept": ["abolished"]
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "(法律・協定)を廃止する、を破棄する"
-      }
-    ]
-  },
-  {
-    "id": "w1283",
-    "word": "promulgate",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "を公布する",
-    "example": {
-      "en": "The new regulations were promulgated in the official gazette last week.",
-      "answer": "promulgated",
-      "ja": "新しい規則は先週、官報で公布された。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "を公布する、を広める"
-      }
-    ]
-  },
-  {
-    "id": "w1284",
-    "word": "adjudicate",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "(を)裁定する",
-    "example": {
-      "en": "A special tribunal was set up to adjudicate claims for compensation.",
-      "answer": "adjudicate",
-      "ja": "補償請求を裁定するために特別審判所が設けられた。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "(を)裁定する、判決を下す"
-      }
-    ]
-  },
-  {
-    "id": "w1285",
-    "word": "probate",
-    "pos": "n",
-    "level": 4,
-    "meaningJa": "遺言の検認",
-    "example": {
-      "en": "The house cannot be sold until the will has gone through probate.",
-      "answer": "probate",
-      "ja": "遺言の検認が済むまで、その家は売却できない。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "遺言の検認"
-      }
-    ]
-  },
-  {
     "id": "w1286",
     "word": "tout",
     "pos": "v",
@@ -1647,42 +1476,6 @@
       {
         "pos": "動詞",
         "meaningJa": "に反論する、の誤りを証明する"
-      }
-    ]
-  },
-  {
-    "id": "w1290",
-    "word": "acquit",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "を無罪とする",
-    "example": {
-      "en": "After a two-week trial, the jury voted to acquit the defendant of all charges.",
-      "answer": "acquit",
-      "ja": "2週間の裁判の後、陪審は被告をすべての罪状で無罪とすることを決めた。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "を無罪とする、を放免する"
-      }
-    ]
-  },
-  {
-    "id": "w1291",
-    "word": "expropriate",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "(土地など)を収用する",
-    "example": {
-      "en": "The state expropriated private farmland to build a new international airport.",
-      "answer": "expropriated",
-      "ja": "国は新しい国際空港を建設するため、民間の農地を収用した。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "(土地・財産)を収用する"
       }
     ]
   },
@@ -1777,24 +1570,6 @@
       {
         "pos": "名詞",
         "meaningJa": "受託者、(大学などの)評議員"
-      }
-    ]
-  },
-  {
-    "id": "w1297",
-    "word": "foreclose",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "(担保物件)を差し押さえる",
-    "example": {
-      "en": "The bank threatened to foreclose on the house after six missed mortgage payments.",
-      "answer": "foreclose",
-      "ja": "住宅ローンの支払いが6回滞ったため、銀行はその家を差し押さえると警告した。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "(担保物件)を差し押さえる、を閉め出す"
       }
     ]
   },

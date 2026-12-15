@@ -17,6 +17,7 @@ import java.util.Optional;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.Mockito.doAnswer;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
@@ -45,6 +46,7 @@ class BundledWordSeederTests {
       }
       return w;
     });
+    doAnswer(i -> stored.remove((WordbookWord) i.getArgument(0))).when(words).delete(any(WordbookWord.class));
     when(deleted.findByUserId(USER)).thenAnswer(i -> List.copyOf(tombstones));
     when(deleted.save(any(DeletedBundledWord.class))).thenAnswer(i -> {
       tombstones.add(i.getArgument(0));
@@ -68,6 +70,11 @@ class BundledWordSeederTests {
 
   private BundledWordSeeder seeder(BundledWord... items) {
     return new BundledWordSeeder(new BundledWordBank(List.of(items)), words, deleted, states, user);
+  }
+
+  /** 単語帳に入れる語と、いったん外した語(wordbook-later) */
+  private BundledWordSeeder seeder(List<BundledWord> items, List<BundledWord> later) {
+    return new BundledWordSeeder(new BundledWordBank(items, later), words, deleted, states, user);
   }
 
   private WordbookWord stored(String word) {
@@ -237,5 +244,49 @@ class BundledWordSeederTests {
         .isNotEqualTo(before);
     assertThat(new BundledWordBank(List.of(item("w0001", "abandon", "捨てる", "v", 1))).contentHash())
         .isNotEqualTo(before);
+  }
+
+  @Test
+  void wordsMovedToLaterAreRemovedWithoutTombstoneAndComeBackWhenMovedBack() {
+    BundledWord abandon = item("w0001", "abandon", "捨てる");
+    BundledWord abrogate = item("w0002", "abrogate", "廃止する");
+    seeder(List.of(abandon, abrogate), List.of()).seedIfNeeded();
+    stored("abrogate").setColor(WordbookColor.RED, NOW);
+    assertThat(stored).hasSize(2);
+
+    // 難しい語を wordbook-later に移すと、単語帳から外れる(削除の記録は残さない)
+    seeder(List.of(abandon), List.of(abrogate)).seedIfNeeded();
+    assertThat(stored).extracting(WordbookWord::getWord).containsExactly("abandon");
+    assertThat(tombstones).isEmpty();
+
+    // 戻せば、同じ ID のまま単語帳に戻る
+    seeder(List.of(abandon, abrogate), List.of()).seedIfNeeded();
+    assertThat(stored).extracting(WordbookWord::getWord).containsExactlyInAnyOrder("abandon", "abrogate");
+    assertThat(stored("abrogate").getBundledId()).isEqualTo("w0002");
+  }
+
+  @Test
+  void laterWordsAreRemovedFromOldVersionButUserWordsStay() {
+    BundledWord abrogate = item("w0002", "abrogate", "廃止する");
+    BundledWord zeal = item("w0003", "zeal", "熱意");
+    legacy(abrogate);
+    stored.add(new WordbookWord(USER, "zeal", Source.MANUAL, NOW));
+    state = new AppState(BundledWordSeeder.STATE_KEY, BundledWordSeeder.LEGACY_VERSION);
+
+    seeder(List.of(item("w0001", "abandon", "捨てる")), List.of(abrogate, zeal)).seedIfNeeded();
+
+    // 旧版が入れた語は外し、利用者が自分で登録した語は残す
+    assertThat(stored).extracting(WordbookWord::getWord).containsExactly("zeal");
+  }
+
+  @Test
+  void contentHashChangesWhenAWordIsMovedToLater() {
+    BundledWord abandon = item("w0001", "abandon", "捨てる");
+    BundledWord abrogate = item("w0002", "abrogate", "廃止する");
+    String all = new BundledWordBank(List.of(abandon, abrogate), List.of()).contentHash();
+    String moved = new BundledWordBank(List.of(abandon), List.of(abrogate)).contentHash();
+    String dropped = new BundledWordBank(List.of(abandon), List.of()).contentHash();
+
+    assertThat(moved).isNotEqualTo(all).isNotEqualTo(dropped);
   }
 }
