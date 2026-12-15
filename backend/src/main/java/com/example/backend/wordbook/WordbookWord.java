@@ -73,7 +73,7 @@ public class WordbookWord {
   @Column(name = "bundled_id", length = 20)
   private String bundledId;
 
-  /** 品詞(v 動詞・adj 形容詞・n 名詞・adv 副詞・prep 前置詞)。4択の誤答を同じ品詞から選ぶのに使う。手動・読解から登録した語は null */
+  /** 品詞(v 動詞・adj 形容詞・n 名詞・adv 副詞・prep 前置詞・conj 接続詞)。4択の誤答を同じ品詞から選ぶのに使う。手動・読解から登録した語は null */
   @Column(length = 10)
   private String pos;
 

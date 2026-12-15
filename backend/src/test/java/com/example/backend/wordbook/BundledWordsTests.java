@@ -112,7 +112,7 @@ class BundledWordsTests {
   void everyWordHasAPartOfSpeechAndALevel() {
     java.util.Map<Integer, Integer> perLevel = new java.util.TreeMap<>();
     for (BundledWord item : all) {
-      assertThat(item.pos()).as(item.id() + " 品詞").isIn("v", "adj", "n", "adv", "prep");
+      assertThat(item.pos()).as(item.id() + " 品詞").isIn("v", "adj", "n", "adv", "prep", "conj");
       // 1=600点・2=730点・3=860点・4=930点/英検準1級
       assertThat(item.level()).as(item.id() + " 水準").isNotNull().isBetween(1, 4);
       perLevel.merge(item.level(), 1, Integer::sum);
@@ -141,8 +141,8 @@ class BundledWordsTests {
   /** 品詞ごとの主な意味。出題の意味だけを見て、ほかの品詞・意味が無いと思い込まないように見せる */
   @Test
   void everyWordHasSensesByPartOfSpeech() {
-    Set<String> allowed = Set.of("動詞", "名詞", "形容詞", "副詞", "前置詞");
-    java.util.Map<String, String> posNames = java.util.Map.of("v", "動詞", "n", "名詞", "adj", "形容詞", "adv", "副詞", "prep", "前置詞");
+    Set<String> allowed = Set.of("動詞", "名詞", "形容詞", "副詞", "前置詞", "接続詞");
+    java.util.Map<String, String> posNames = java.util.Map.of("v", "動詞", "n", "名詞", "adj", "形容詞", "adv", "副詞", "prep", "前置詞", "conj", "接続詞");
     for (BundledWord w : all) {
       assertThat(w.senses()).as(w.word()).isNotEmpty();
       Set<String> seen = new HashSet<>();
