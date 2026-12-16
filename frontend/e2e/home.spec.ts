@@ -108,7 +108,7 @@ test.describe("ホームの今週の学習", () => {
 test.describe("ホームの大分類と単語帳・イディオム", () => {
   const review = { vocab: { feature: "vocab", due: 5, pending: 0 }, grammar: { feature: "grammar", due: 3, pending: 0 } };
 
-  test("試験対策・単語帳・イディオム・文法・読み物・間違えた問題を、1つの大分類にまとめて出す", async ({ page }) => {
+  test("学習メニューを試験対策・語彙・文法・耳の練習の区分に分けて出す", async ({ page }) => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
 
@@ -139,10 +139,10 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await expect(menu.getByRole("button", { name: /^文法の教科書/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^物語/ })).toBeVisible();
     await expect(menu.getByRole("button", { name: /^間違えた問題/ })).toBeVisible();
-    // 大分類は1つにまとめる
-    for (const name of ["試験対策", "単語帳・イディオム", "文法・読み物", "見直し"]) {
-      await expect(page.getByRole("region", { name })).toHaveCount(0);
-    }
+    // 学習メニューの中を、自然にまとまる3つの区分に分ける(間違えた問題・物語は区分に入れない)
+    await expect(menu.getByRole("heading", { level: 3 })).toHaveText(["試験対策", "語彙・文法", "耳の練習"]);
+    await expect(menu.getByRole("region", { name: "耳の練習" }).getByRole("button")).toHaveText(["音の聞き分け", "ディクテーション"]);
+    await expect(menu.getByRole("region", { name: "試験対策" }).getByRole("button", { name: /^物語/ })).toHaveCount(0);
     await page.locator("main, body").first().screenshot({ path: "test-results/home-desktop.png" });
 
     // 単語帳・イディオムのカードは、同じ3つ(4択・穴埋め・一覧)の入口を持つ

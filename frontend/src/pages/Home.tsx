@@ -46,11 +46,36 @@ function LinkCard({ label, onClick }: { label: string; onClick: () => void }) {
 }
 
 /** ホームの大分類。見出しの下にカードを並べる */
-function HomeGroup({ title, note, children }: { title: string; note: string; children: ReactNode }) {
+function HomeGroup({
+  title,
+  note,
+  children,
+  grid = true,
+}: {
+  title: string;
+  note: string;
+  children: ReactNode;
+  /** false のときは、子(HomeSection)が自分でカードを並べる */
+  grid?: boolean;
+}) {
   return (
     <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
       <h2 className="font-bold text-xl text-slate-900">{title}</h2>
       <p className="mb-3 text-sm text-slate-600">{note}</p>
+      {grid ? <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div> : children}
+    </section>
+  );
+}
+
+/** 学習メニューの中の区分。見出しを付けない区分(title なし)は、どれにも属さないカードを並べる */
+function HomeSection({ title, children }: { title?: string; children: ReactNode }) {
+  return (
+    <section aria-label={title} className="mb-4 last:mb-0">
+      {title && (
+        <h3 className="mb-1.5 flex items-center gap-2 text-xs font-bold tracking-wider text-slate-600 after:h-px after:flex-1 after:bg-slate-200">
+          {title}
+        </h3>
+      )}
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div>
     </section>
   );
@@ -121,20 +146,28 @@ export default function Home() {
         <HomeTabs tab={tab} onChange={changeTab} />
         <div role="tabpanel" id="home-tabpanel" aria-labelledby={`home-tab-${tab}`}>
           {tab === "menu" && (
-            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・見直し">
-              {EXAM_MENUS.map((m) => (
-                <button key={m.exam} onClick={() => navigate(`/${m.exam}`)} className={CARD}>
-                  <h3 className="text-lg font-bold text-slate-900">{m.title}</h3>
-                  <ExamCountdown exam={m.exam} />
-                </button>
-              ))}
-              <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
-              <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
-              <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
-              <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
-              <LinkCard label="ディクテーション" onClick={() => navigate("/dictation")} />
-              <LinkCard label="物語" onClick={() => navigate("/stories")} />
-              <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
+            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・耳の練習・見直し" grid={false}>
+              <HomeSection title="試験対策">
+                {EXAM_MENUS.map((m) => (
+                  <button key={m.exam} onClick={() => navigate(`/${m.exam}`)} className={CARD}>
+                    <span className="block text-lg font-bold text-slate-900">{m.title}</span>
+                    <ExamCountdown exam={m.exam} />
+                  </button>
+                ))}
+              </HomeSection>
+              <HomeSection title="語彙・文法">
+                <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
+                <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
+                <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
+              </HomeSection>
+              <HomeSection title="耳の練習">
+                <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
+                <LinkCard label="ディクテーション" onClick={() => navigate("/dictation")} />
+              </HomeSection>
+              <HomeSection>
+                <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
+                <LinkCard label="物語" onClick={() => navigate("/stories")} />
+              </HomeSection>
             </HomeGroup>
           )}
           {tab === "count" && (
