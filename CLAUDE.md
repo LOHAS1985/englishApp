@@ -72,6 +72,7 @@
 | 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`) | 対応済み(補助) |
 | 共通(試験横断) | 物語(読書) | Stories(`/stories`, `features/stories/`, `story/`, `questions/stories`) | 対応済み(補助。今日のメニューには入れない) |
 | TOEIC・英検 | Part 1・2 の聞き違い対策(音が似た2語を音声だけで聞き分ける) | MinimalPairs(`/minimal-pairs`, `features/minimalPairs/`, `minimalpair/`, `questions/minimalpairs`) | 対応済み(補助。82ペア。発音記号つき。今日のメニューには入れない) |
+| TOEIC・英検 | ディクテーション(1文ずつの書き取り。Part 3・4、英検リスニングの細部の聞き取り) | Dictation(`/dictation`, `features/dictation/`, `dictation/`, `questions/dictation`) | 対応済み(リスニングの事前生成音声を文ごとの区間で再生。今日のメニューには入れない) |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |
 
 新機能を追加したら、この表の「状態」を更新すること。 状態の詳しい説明は [docs/feature-status.md](docs/feature-status.md)。

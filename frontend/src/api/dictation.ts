@@ -1,0 +1,64 @@
+/** ディクテーション(1文ずつの書き取り)。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
+import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
+import { getJson } from "./http";
+import { enqueueAnswer } from "./outbox";
+
+// 文と音声の区間は画面に同梱している(src/generated/dictation.json。DictationExportTests が書き出す)。
+// 音声はリスニングの事前生成音声(GitHub Releases の <セットID>.mp3)をそのまま使い、区間だけを再生する。
+
+export interface DictationSentence {
+  text: string;
+  /** 音声の中での開始・終了(秒) */
+  start: number;
+  end: number;
+}
+
+export interface DictationSet {
+  setId: string;
+  /** リスニングの形式(toeic-part3 など) */
+  type: string;
+  difficulty: number | null;
+  title: string | null;
+  sentences: DictationSentence[];
+}
+
+export interface DictationHistoryItem {
+  setId: string;
+  sentenceIndex: number;
+  expected: string;
+  typed: string;
+  correctWords: number;
+  totalWords: number;
+  plays: number;
+  answeredAt: string;
+}
+
+const loaders = import.meta.glob<DictationSet[]>("../generated/dictation.json", { import: "default" });
+
+/** 同梱のセットを読む(大きいので、この画面を開いたときに初めて読む)。デプロイ後の古い画面で取れなかったときは、1回だけ読み込み直す */
+export async function loadDictationSets(): Promise<DictationSet[]> {
+  const loader = loaders["../generated/dictation.json"];
+  if (!loader) throw new Error("ディクテーションの問題が見つかりません");
+  try {
+    return await loader();
+  } catch (e) {
+    if (isChunkLoadError(e)) reloadForStaleChunk();
+    throw e;
+  }
+}
+
+/** 1文の解答を記録する。採点は画面で済ませているので、送信待ちの列に入れて裏で送る(サーバーも同じ規則で採点し直す) */
+export function recordDictation(
+  setId: string,
+  sentenceIndex: number,
+  typed: string,
+  plays: number,
+  durationSeconds: number,
+) {
+  enqueueAnswer("listening", "/api/dictation/answer", { setId, sentenceIndex, typed, plays, durationSeconds }, []);
+}
+
+/** 最近の解答(新しい順・最大100件)。聞き取れなかった語の一覧に使う */
+export function fetchDictationHistory(): Promise<DictationHistoryItem[]> {
+  return getJson<DictationHistoryItem[]>("/api/dictation/history", "ディクテーションの記録を取得できませんでした");
+}
