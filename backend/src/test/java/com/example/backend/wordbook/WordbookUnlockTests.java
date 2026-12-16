@@ -24,7 +24,7 @@ class WordbookUnlockTests {
     wordService.list(null, null);
     assertThat(repository.findAll()).allMatch(WordbookWord::isUnlocked);
     assertThat(wordService.list(null, null)).anyMatch(v -> v.word().equals("abandon"))
-        .anyMatch(v -> v.word().equals("notice"));
+        .anyMatch(v -> v.word().equals("deadline"));
   }
 
   @Test
