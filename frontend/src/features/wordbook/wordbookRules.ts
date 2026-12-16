@@ -10,10 +10,21 @@ export const COLOR_LABELS: Record<WordbookColor, string> = {
   RED: "赤(苦手)",
 };
 
-/** 選んだ文字列から前後の記号を外して英単語にする。英単語1語でなければ null */
+/** 1つの見出し語に入れてよい語の数の上限(サーバーの WordForms.MAX_TOKENS と同じ) */
+export const MAX_HEADWORD_TOKENS = 5;
+
+const HEADWORD = new RegExp(`^[A-Za-z][A-Za-z'-]*(?: [A-Za-z][A-Za-z'-]*){0,${MAX_HEADWORD_TOKENS - 1}}$`);
+
+/**
+ * 選んだ文字列から前後の記号を外して見出し語にする。英単語1語か、due to・as long as のような
+ * 5語までの語句(語の間の空白は1つにそろえる)。それ以外(文・数字・記号の入った語)は null
+ */
 export function toHeadword(selected: string): string | null {
-  const word = selected.trim().replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "");
-  return /^[A-Za-z][A-Za-z'-]*$/.test(word) ? word : null;
+  const word = selected
+    .trim()
+    .replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "")
+    .replace(/\s+/g, " ");
+  return HEADWORD.test(word) ? word : null;
 }
 
 const SENTENCE_END = /[.!?](?=\s|$)|\n/;

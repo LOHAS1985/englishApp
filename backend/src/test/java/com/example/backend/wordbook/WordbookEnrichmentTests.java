@@ -106,11 +106,18 @@ class WordbookEnrichmentTests {
     assertThat(inflected.exampleAnswer()).isEqualTo("deferred");
     // 知らない品詞は捨て、同じ品詞は1つにする。例文の品詞の意味が無い senses は使わない
     Enrichment senses = WordbookEnrichmentService.validate("defer", new Response("verb", null, null,
-        List.of(new Sense("動詞", "延期する"), new Sense("動詞", "従う"), new Sense("前置詞", "x"))));
+        List.of(new Sense("動詞", "延期する"), new Sense("動詞", "従う"), new Sense("助動詞", "x"))));
     assertThat(senses.pos()).isNull();
     assertThat(WordbookEnrichmentService.parseSenses(senses.sensesJson())).containsExactly(new Sense("動詞", "延期する"));
     assertThat(WordbookEnrichmentService.validate("defer", new Response("n", null, null,
         List.of(new Sense("動詞", "延期する")))).sensesJson()).isNull();
+    // 2語以上の語(due to)も、前置詞・接続詞の品詞と語句全体の答えで補える
+    Enrichment phrase = WordbookEnrichmentService.validate("due to", new Response("prep", "〜のために",
+        new ExampleItem("The outdoor event was postponed due to the heavy rain in the afternoon.", "Due  to", "訳"),
+        List.of(new Sense("前置詞", "〜のために、〜が原因で"))));
+    assertThat(phrase.pos()).isEqualTo("prep");
+    assertThat(phrase.exampleAnswer()).isEqualTo("due to");
+    assertThat(WordbookEnrichmentService.parseSenses(phrase.sensesJson())).containsExactly(new Sense("前置詞", "〜のために、〜が原因で"));
     // 応答が無くても落ちない
     assertThat(WordbookEnrichmentService.validate("defer", null).exampleEn()).isNull();
   }

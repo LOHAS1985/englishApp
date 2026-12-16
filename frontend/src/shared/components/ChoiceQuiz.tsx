@@ -44,7 +44,7 @@ interface ChoiceQuizProps {
     selectedChoice: string,
     durationSeconds: number,
   ) => Promise<GrammarAnswerResult>;
-  /** 解答後に、正解の語を単語帳へ追加するボタンを出す(語彙の問題。正解が英単語1語のときだけ) */
+  /** 解答後に、正解の語を単語帳へ追加するボタンを出す(語彙の問題。正解が英単語か5語までの語句のときだけ) */
   wordbookAdd?: boolean;
   /** 解答後に、文法の教科書の該当する節へのリンクを出す(文法の問題。語彙の point は品詞なので出さない) */
   bookLink?: boolean;
@@ -190,7 +190,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
     ? choices.find((c) => c.original === result.correctChoice)?.label
     : undefined;
 
-  // 正解の語(英単語1語のときだけ単語帳に追加できる。空所を正解で埋めた文を例文にする)
+  // 正解の語(英単語か5語までの語句のときだけ単語帳に追加できる。空所を正解で埋めた文を例文にする)
   const correctText = result ? choices.find((c) => c.original === result.correctChoice)?.text.trim() : undefined;
   const addableWord = wordbookAdd && correctText && toHeadword(correctText) === correctText ? correctText : null;
   const noteForThisQuestion = wordbookNote && question && wordbookNote.questionId === question.id ? wordbookNote : null;

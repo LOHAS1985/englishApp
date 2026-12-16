@@ -83,7 +83,7 @@ export default function WordbookList() {
   const add = async () => {
     const word = toHeadword(newWord);
     if (!word) {
-      setNotice("英単語1語を入力してください");
+      setNotice("英単語か、5語までの語句を入力してください");
       return;
     }
     try {
@@ -166,7 +166,7 @@ export default function WordbookList() {
               aria-label="追加する単語"
               value={newWord}
               onChange={(e) => setNewWord(e.target.value)}
-              placeholder="英単語(1語)"
+              placeholder="英単語・語句(due to など)"
               className="flex-1 border border-slate-300 rounded px-3 py-2 text-sm"
             />
             <button

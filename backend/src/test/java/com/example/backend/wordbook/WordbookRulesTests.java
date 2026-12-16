@@ -40,4 +40,33 @@ class WordbookRulesTests {
     assertThat(WordbookSentences.hint("")).isEmpty();
     assertThat(WordbookSentences.hint(null)).isEmpty();
   }
+
+  @Test
+  void multiWordAnswersAreBlankedAndHintedWordByWord() {
+    // 2語以上の語(due to など)は語句全体を1つの空欄にし、ヒントは語ごとの頭文字と語の数
+    assertThat(WordbookSentences.blank("The flight was delayed due to heavy snow.", "due to"))
+        .isEqualTo("The flight was delayed _____ heavy snow.");
+    // 文中の語の間が改行・2つの空白でも見つける
+    assertThat(WordbookSentences.contains("It was delayed due\nto snow.", "due to")).isTrue();
+    assertThat(WordbookSentences.contains("It was delayed due  to snow.", "due to")).isTrue();
+    // 語の一部だけの一致(undue to・due top)は答えにしない
+    assertThat(WordbookSentences.contains("It was undue to say so.", "due to")).isFalse();
+    assertThat(WordbookSentences.contains("It was due top priority.", "due to")).isFalse();
+    assertThat(WordbookSentences.hint("due to")).isEqualTo("d__ t_ (2語)");
+    assertThat(WordbookSentences.hint("in spite of")).isEqualTo("i_ s____ o_ (3語)");
+  }
+
+  @Test
+  void headwordsMayHaveUpToFiveWords() {
+    assertThat(WordbookService.normalizeWord("  Due   To ")).isEqualTo("due to");
+    assertThat(WordbookService.normalizeWord("in the event that")).isEqualTo("in the event that");
+    assertThat(WordbookService.normalizeWord("well-known")).isEqualTo("well-known");
+    // 6語以上・数字・記号の入った語は登録しない(文や数字を登録しないため)
+    org.assertj.core.api.Assertions.assertThatThrownBy(() -> WordbookService.normalizeWord("this is not a word list"))
+        .isInstanceOf(IllegalArgumentException.class);
+    org.assertj.core.api.Assertions.assertThatThrownBy(() -> WordbookService.normalizeWord("due to 3"))
+        .isInstanceOf(IllegalArgumentException.class);
+    org.assertj.core.api.Assertions.assertThatThrownBy(() -> WordbookService.normalizeWord("due, to"))
+        .isInstanceOf(IllegalArgumentException.class);
+  }
 }

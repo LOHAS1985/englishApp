@@ -19,7 +19,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 class BundledWordsTests {
 
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
-  private static final Pattern WORD = Pattern.compile("[a-z][a-z'-]*");
 
   private final BundledWordBank bank = new BundledWordBank(MAPPER);
   private final List<BundledWord> all = bank.all();
@@ -50,10 +49,11 @@ class BundledWordsTests {
   }
 
   @Test
-  void wordsAreUniqueSingleEnglishWords() {
+  void wordsAreUniqueEnglishHeadwords() {
+    // 英小文字の語。due to・as long as のような2語以上の語(空白1つで区切って5語まで)も入れてよい
     Set<String> seen = new HashSet<>();
     for (BundledWord item : all) {
-      assertThat(item.word()).as(item.id()).matches(WORD);
+      assertThat(WordForms.isHeadword(item.word())).as(item.id() + " " + item.word() + " の形").isTrue();
       assertThat(seen.add(item.word().toLowerCase())).as("重複: " + item.word()).isTrue();
     }
   }
@@ -91,10 +91,11 @@ class BundledWordsTests {
     for (BundledWord item : all) {
       String answer = item.example().answer();
       for (String alt : item.example().accept()) {
-        assertThat(alt).as(item.id() + " の別解").matches(WORD);
+        assertThat(WordForms.isHeadword(alt)).as(item.id() + " の別解 " + alt + " の形").isTrue();
         assertThat(WordForms.sameWord(item.word(), alt)).as(item.id() + " の別解 " + alt + " は見出し語の変化形").isFalse();
-        assertThat(alt.length()).as(item.id() + " の別解 " + alt + " の文字数").isEqualTo(answer.length());
-        assertThat(alt.charAt(0)).as(item.id() + " の別解 " + alt + " の頭文字").isEqualTo(answer.toLowerCase().charAt(0));
+        // 2語以上の答えは語ごとの頭文字と語の数がヒントなので、別解もヒントが同じであること
+        assertThat(WordbookSentences.hint(alt)).as(item.id() + " の別解 " + alt + " のヒント")
+            .isEqualTo(WordbookSentences.hint(answer.toLowerCase()));
       }
     }
   }

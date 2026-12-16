@@ -17,12 +17,27 @@ final class WordbookSentences {
     return find(sentence, answer).find();
   }
 
-  /** 答えの頭文字と文字数(例: abandoned → a________ (9文字)) */
+  /**
+   * 答えの頭文字と文字数(例: abandoned → a________ (9文字))。2語以上の答えは語ごとに頭文字を出し、
+   * 語の数を添える(例: due to → d__ t_ (2語))。1つの頭文字と全体の文字数だけでは、空白の位置が分からないため
+   */
   static String hint(String answer) {
-    if (answer == null || answer.isEmpty()) {
+    if (answer == null || answer.isBlank()) {
       return "";
     }
-    return answer.charAt(0) + "_".repeat(answer.length() - 1) + " (" + answer.length() + "文字)";
+    String[] tokens = answer.trim().split("\\s+");
+    if (tokens.length == 1) {
+      String a = tokens[0];
+      return a.charAt(0) + "_".repeat(a.length() - 1) + " (" + a.length() + "文字)";
+    }
+    StringBuilder sb = new StringBuilder();
+    for (String token : tokens) {
+      if (!sb.isEmpty()) {
+        sb.append(' ');
+      }
+      sb.append(token.charAt(0)).append("_".repeat(token.length() - 1));
+    }
+    return sb.append(" (").append(tokens.length).append("語)").toString();
   }
 
   /** ひらがな・カタカナ・漢字・全角記号(「」。、など)。英文の例文に入っていてはいけない文字 */
@@ -109,7 +124,10 @@ final class WordbookSentences {
   }
 
   private static Matcher find(String sentence, String answer) {
-    Pattern pattern = Pattern.compile("(?i)(?<![A-Za-z])" + Pattern.quote(answer) + "(?![A-Za-z])");
+    // 2語以上の答え(due to など)は、文中の語の間が空白1つでなくても(改行・2つの空白)同じ語として探す
+    String quoted = Arrays.stream(answer.trim().split("\\s+")).map(Pattern::quote)
+        .collect(java.util.stream.Collectors.joining("\\s+"));
+    Pattern pattern = Pattern.compile("(?i)(?<![A-Za-z])" + quoted + "(?![A-Za-z])");
     return pattern.matcher(sentence);
   }
 }
