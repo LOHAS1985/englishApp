@@ -98,7 +98,10 @@
     "example": {
       "en": "The monument in the town square was built to honor the city's founders.",
       "answer": "monument",
-      "ja": "町の広場にある記念碑は、市の創設者たちをたたえるために建てられた。"
+      "ja": "町の広場にある記念碑は、市の創設者たちをたたえるために建てられた。",
+      "accept": [
+        "memorial"
+      ]
     },
     "senses": [
       {
@@ -1422,6 +1425,436 @@
       {
         "pos": "名詞",
         "meaningJa": "テレビ会議、ビデオ会議"
+      }
+    ]
+  },
+  {
+    "id": "w3928",
+    "word": "aborigine",
+    "pos": "n",
+    "level": 3,
+    "meaningJa": "（オーストラリアの）先住民、アボリジニ",
+    "example": {
+      "en": "Our tour guide, an Aborigine from the local community, explained the meaning of the ancient rock paintings.",
+      "answer": "Aborigine",
+      "ja": "私たちのツアーガイドは地元コミュニティ出身のアボリジニで、古代の岩絵の意味を説明してくれた。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "（オーストラリアの）先住民、アボリジニ"
+      }
+    ]
+  },
+  {
+    "id": "w3929",
+    "word": "abundance",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "豊富、多量",
+    "example": {
+      "en": "The region is popular with hikers because of its abundance of fresh water, wildlife and beautiful mountain trails.",
+      "answer": "abundance",
+      "ja": "その地域は、豊富な真水や野生生物、美しい山道があるためハイカーに人気がある。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "豊富、多量（in abundance で「豊富に」）"
+      }
+    ]
+  },
+  {
+    "id": "w3930",
+    "word": "academy",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "学院、専門学校、アカデミー",
+    "example": {
+      "en": "After graduating from high school, she studied cooking at a famous culinary academy in Paris for two years.",
+      "answer": "academy",
+      "ja": "高校卒業後、彼女はパリの有名な料理学校で2年間料理を学んだ。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "学院、専門学校、学士院"
+      }
+    ]
+  },
+  {
+    "id": "w3931",
+    "word": "ache",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "痛み、うずき",
+    "example": {
+      "en": "After moving boxes all day, I felt a dull ache in my lower back.",
+      "answer": "ache",
+      "ja": "一日中箱を運んだ後、腰に鈍い痛みを感じた。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "痛み、うずき"
+      },
+      {
+        "pos": "動詞",
+        "meaningJa": "痛む、うずく"
+      }
+    ]
+  },
+  {
+    "id": "w3932",
+    "word": "achievement",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "達成、業績",
+    "example": {
+      "en": "Winning the national sales award was the greatest achievement of her career so far.",
+      "answer": "achievement",
+      "ja": "全国販売賞を受賞したことは、これまでの彼女のキャリアで最大の業績だった。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "達成、業績"
+      }
+    ]
+  },
+  {
+    "id": "w3933",
+    "word": "acknowledgment",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "承認、（受領の）確認、謝辞",
+    "example": {
+      "en": "We sent each applicant an email in acknowledgment of their application and promised to reply within two weeks.",
+      "answer": "acknowledgment",
+      "ja": "私たちは各応募者に応募受領の確認メールを送り、2週間以内に返事をすると約束した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "承認、受け取りの通知、謝辞"
+      }
+    ]
+  },
+  {
+    "id": "w3934",
+    "word": "acquaintance",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "知人、知り合い、面識",
+    "example": {
+      "en": "Ms. Tanaka is not a close friend, just an acquaintance I met at a conference last year.",
+      "answer": "acquaintance",
+      "ja": "田中さんは親しい友人ではなく、昨年の会議で出会った知り合いにすぎない。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "知人、知り合い、面識"
+      }
+    ]
+  },
+  {
+    "id": "w3935",
+    "word": "ad",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "広告",
+    "example": {
+      "en": "We placed an ad in the local newspaper to find a part-time receptionist for our clinic.",
+      "answer": "ad",
+      "ja": "私たちは診療所のパートの受付係を見つけるため、地元の新聞に広告を出した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "広告"
+      }
+    ]
+  },
+  {
+    "id": "w3936",
+    "word": "addressee",
+    "pos": "n",
+    "level": 3,
+    "meaningJa": "受取人、名あて人",
+    "example": {
+      "en": "If the addressee is not at home, the courier will leave the package at the nearest post office.",
+      "answer": "addressee",
+      "ja": "受取人が不在の場合、配達員は荷物を最寄りの郵便局に預ける。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "受取人、名あて人"
+      }
+    ]
+  },
+  {
+    "id": "w3937",
+    "word": "administration",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "管理、運営、行政、政権",
+    "example": {
+      "en": "She works in the hospital administration and handles staff schedules, budgets and patient records.",
+      "answer": "administration",
+      "ja": "彼女は病院の管理部門で働き、職員の勤務表、予算、患者の記録を扱っている。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "管理、運営、行政、政権"
+      }
+    ]
+  },
+  {
+    "id": "w3938",
+    "word": "admiration",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "称賛、感嘆",
+    "example": {
+      "en": "The employees expressed their admiration for the manager who stayed calm during the difficult negotiations.",
+      "answer": "admiration",
+      "ja": "従業員たちは、困難な交渉の間も冷静さを保った部長への称賛を口にした。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "称賛、感嘆"
+      }
+    ]
+  },
+  {
+    "id": "w3939",
+    "word": "adverb",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "副詞",
+    "example": {
+      "en": "The English teacher explained that an adverb such as quickly usually describes how an action is done.",
+      "answer": "adverb",
+      "ja": "英語の先生は、quickly のような副詞はふつう動作がどのように行われるかを表すと説明した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "副詞"
+      }
+    ]
+  },
+  {
+    "id": "w3940",
+    "word": "advert",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "広告",
+    "example": {
+      "en": "I saw an advert on television for a new phone with a much better camera.",
+      "answer": "advert",
+      "ja": "テレビで、はるかに性能の良いカメラを搭載した新しい電話の広告を見た。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "広告"
+      }
+    ]
+  },
+  {
+    "id": "w3941",
+    "word": "aerobics",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "エアロビクス",
+    "example": {
+      "en": "I joined an aerobics class at the gym because I wanted a fun way to get fit.",
+      "answer": "aerobics",
+      "ja": "楽しく体を鍛える方法が欲しかったので、ジムのエアロビクスのクラスに入った。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "エアロビクス"
+      }
+    ]
+  },
+  {
+    "id": "w3942",
+    "word": "affection",
+    "pos": "n",
+    "level": 2,
+    "meaningJa": "愛情、好意",
+    "example": {
+      "en": "The children clearly felt great affection for their grandmother and hugged her as soon as she arrived.",
+      "answer": "affection",
+      "ja": "子どもたちは明らかに祖母に深い愛情を抱いており、祖母が着くとすぐに抱きついた。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "愛情、好意"
+      }
+    ]
+  },
+  {
+    "id": "w3943",
+    "word": "agriculture",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "農業",
+    "example": {
+      "en": "Agriculture is still the main industry in this area, and most families grow rice or vegetables.",
+      "answer": "Agriculture",
+      "ja": "この地域では今も農業が主な産業で、ほとんどの家庭が米や野菜を育てている。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "農業"
+      }
+    ]
+  },
+  {
+    "id": "w3944",
+    "word": "aid",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "援助、救援、補助器具",
+    "example": {
+      "en": "The government sent emergency aid, including food and medicine, to the towns hit by the flood.",
+      "answer": "aid",
+      "ja": "政府は洪水に見舞われた町に、食料や医薬品を含む緊急援助物資を送った。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "援助、救援、補助器具"
+      },
+      {
+        "pos": "動詞",
+        "meaningJa": "を援助する、を助ける"
+      }
+    ]
+  },
+  {
+    "id": "w3945",
+    "word": "airline",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "航空会社",
+    "example": {
+      "en": "The airline apologized for the delay and offered every passenger a free meal voucher at the airport.",
+      "answer": "airline",
+      "ja": "その航空会社は遅延を謝罪し、乗客全員に空港での無料の食事券を提供した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "航空会社"
+      }
+    ]
+  },
+  {
+    "id": "w3946",
+    "word": "alcohol",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "アルコール、酒",
+    "example": {
+      "en": "Alcohol is not allowed in the office, even during the year-end party held in the meeting room.",
+      "answer": "Alcohol",
+      "ja": "会議室で開かれる忘年会の間でさえ、社内での飲酒は認められていない。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "アルコール、酒"
+      }
+    ]
+  },
+  {
+    "id": "w3947",
+    "word": "alphabet",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "アルファベット、字母",
+    "example": {
+      "en": "Children usually learn the letters of the alphabet by singing a simple song from A to Z.",
+      "answer": "alphabet",
+      "ja": "子どもたちはたいてい、AからZまでの簡単な歌を歌ってアルファベットの文字を覚える。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "アルファベット、字母"
+      }
+    ]
+  },
+  {
+    "id": "w3948",
+    "word": "amount",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "量、額、総計",
+    "example": {
+      "en": "Please check the total amount on the invoice before you transfer the payment to the supplier.",
+      "answer": "amount",
+      "ja": "仕入れ先に代金を振り込む前に、請求書の合計金額を確認してください。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "量、額、総計"
+      },
+      {
+        "pos": "動詞",
+        "meaningJa": "（amount to で）総計〜になる"
+      }
+    ]
+  },
+  {
+    "id": "w3949",
+    "word": "analysis",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "分析",
+    "example": {
+      "en": "The marketing team presented a detailed analysis of last quarter's sales data at the meeting.",
+      "answer": "analysis",
+      "ja": "マーケティングチームは会議で、前四半期の売上データの詳しい分析を発表した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "分析"
+      }
+    ]
+  },
+  {
+    "id": "w3950",
+    "word": "anger",
+    "pos": "n",
+    "level": 1,
+    "meaningJa": "怒り",
+    "example": {
+      "en": "Customers expressed their anger on social media after the company suddenly raised its prices.",
+      "answer": "anger",
+      "ja": "その会社が突然値上げした後、顧客はソーシャルメディアで怒りを表した。"
+    },
+    "senses": [
+      {
+        "pos": "名詞",
+        "meaningJa": "怒り"
+      },
+      {
+        "pos": "動詞",
+        "meaningJa": "を怒らせる"
       }
     ]
   }
