@@ -51,17 +51,20 @@ function HomeGroup({
   note,
   children,
   grid = true,
+  hideTitle = false,
 }: {
   title: string;
-  note: string;
+  note?: string;
   children: ReactNode;
+  /** true のときは見出しを画面に出さない(タブが同じ名前なので。読み上げには残す) */
+  hideTitle?: boolean;
   /** false のときは、子(HomeSection)が自分でカードを並べる */
   grid?: boolean;
 }) {
   return (
     <section aria-label={title} className="mb-6 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-      <h2 className="font-bold text-xl text-slate-900">{title}</h2>
-      <p className="mb-3 text-sm text-slate-600">{note}</p>
+      <h2 className={hideTitle ? "sr-only" : "font-bold text-xl text-slate-900"}>{title}</h2>
+      {note && <p className="mb-3 text-sm text-slate-600">{note}</p>}
       {grid ? <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div> : children}
     </section>
   );
@@ -146,7 +149,7 @@ export default function Home() {
         <HomeTabs tab={tab} onChange={changeTab} />
         <div role="tabpanel" id="home-tabpanel" aria-labelledby={`home-tab-${tab}`}>
           {tab === "menu" && (
-            <HomeGroup title="学習メニュー" note="試験対策・語彙・文法・耳の練習・見直し" grid={false}>
+            <HomeGroup title="学習メニュー" hideTitle grid={false}>
               <HomeSection title="試験対策">
                 {EXAM_MENUS.map((m) => (
                   <button key={m.exam} onClick={() => navigate(`/${m.exam}`)} className={CARD}>
