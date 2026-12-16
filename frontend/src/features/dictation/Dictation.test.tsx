@@ -1,0 +1,87 @@
+// @vitest-environment jsdom
+import { cleanup, render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router-dom";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import * as api from "../../api/client";
+import type { DictationSet } from "../../api/client";
+import { resetSeen } from "../../shared/sessionSeen";
+import Dictation from "./Dictation";
+
+const play = vi.fn();
+vi.mock("../../shared/components/Header", () => ({ default: () => null }));
+vi.mock("./useSegmentAudio", () => ({ useSegmentAudio: () => ({ play, stop: vi.fn() }) }));
+vi.mock("../../api/client", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../api/client")>()),
+  loadDictationSets: vi.fn(),
+  recordDictation: vi.fn(),
+  fetchDictationHistory: vi.fn(),
+}));
+
+const set: DictationSet = {
+  setId: "l0001",
+  type: "toeic-part3",
+  difficulty: 3,
+  title: "会議室の予約",
+  sentences: [
+    { text: "Hi, Daniel.", start: 0, end: 1.25 },
+    { text: "They have their quarterly review then.", start: 10.22, end: 12.3 },
+  ],
+};
+
+beforeEach(() => {
+  resetSeen();
+  play.mockReset();
+  vi.mocked(api.loadDictationSets).mockResolvedValue([set]);
+  vi.mocked(api.recordDictation).mockReset();
+  vi.mocked(api.fetchDictationHistory).mockResolvedValue([
+    {
+      setId: "l0002", sentenceIndex: 0, expected: "I can't go.", typed: "I go", correctWords: 2, totalWords: 3,
+      plays: 1, answeredAt: "2026-12-13T10:00:00",
+    },
+  ]);
+});
+afterEach(cleanup);
+
+const renderPage = () =>
+  render(
+    <MemoryRouter>
+      <Dictation />
+    </MemoryRouter>,
+  );
+
+describe("Dictation", () => {
+  it("1文ずつ区間を再生し、書き取った文を採点して記録する", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    // 始める前に、最近聞き取れなかった語を出す
+    expect(await screen.findByText("can't")).toBeTruthy();
+
+    await user.click(screen.getByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    expect(play).toHaveBeenLastCalledWith(expect.stringContaining("l0001.mp3"), 0, 1.25, 1, "Hi, Daniel.");
+    expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
+
+    await user.type(screen.getByLabelText("聞こえた英文"), "hi daniel{Enter}");
+    expect(screen.getByText("✓ 全部書き取れました")).toBeTruthy();
+    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi daniel", 1, expect.any(Number));
+
+    await user.click(screen.getByRole("button", { name: "次の文" }));
+    expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 1, set.sentences[1].text);
+
+    // ゆっくり再生と、聞き直しの回数
+    await user.click(screen.getByLabelText("ゆっくり(0.75倍)"));
+    await user.click(screen.getByRole("button", { name: "▶ もう一度聞く" }));
+    expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 0.75, set.sentences[1].text);
+    expect(screen.getByText("再生 2 回")).toBeTruthy();
+
+    await user.type(screen.getByLabelText("聞こえた英文"), "they have the quarter review then");
+    await user.click(screen.getByRole("button", { name: "答え合わせ" }));
+    expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();
+    expect(screen.getByText("このセットは 2 文中 1 文を全部書き取れました(語の正答率 75%)。")).toBeTruthy();
+    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they have the quarter review then", 2, expect.any(Number));
+
+    // セットを出し切ったら、ホームに戻るまで出さない
+    await user.click(screen.getByRole("button", { name: "次のセット" }));
+    expect(screen.getByText(/すべて出しました/)).toBeTruthy();
+  });
+});
