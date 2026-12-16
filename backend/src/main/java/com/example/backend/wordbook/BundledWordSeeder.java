@@ -25,8 +25,8 @@ import java.util.Set;
  * <li>新しい語は追加する。利用者が削除した語は戻さない({@link DeletedBundledWord})</li>
  * <li>すでにある語は、訳・例文を同梱の内容に更新する。利用者が訳・例文を直した語は上書きしない。出題回数・復習日・色は残す</li>
  * <li>同じ語(変化形を含む)を利用者が自分で登録していれば、その語は触らない</li>
- * <li>いったん外した語({@link BundledWordBank#later()})が単語帳にあれば外す。削除の記録は残さないので、
- * 同梱に戻せば同じ ID のまま単語帳に戻る</li>
+ * <li>同梱から消した語(同梱の ID がもう無い語)は単語帳からも消す。その ID の削除の記録も消す
+ * (あとで同じ番号を別の語に使っても、その語が入るように)</li>
  * </ul>
  */
 @Component
@@ -60,7 +60,7 @@ public class BundledWordSeeder {
       return;
     }
     Long userId = currentUserProvider.getCurrentUserId();
-    List<WordbookWord> existing = removeLaterWords(repository.findByUserIdOrderByIdAsc(userId));
+    List<WordbookWord> existing = removeDroppedWords(repository.findByUserIdOrderByIdAsc(userId));
     Map<String, WordbookWord> byBundledId = new HashMap<>();
     Map<String, WordbookWord> byHeadword = new HashMap<>();
     for (WordbookWord w : existing) {
@@ -70,7 +70,13 @@ public class BundledWordSeeder {
       }
     }
     Set<String> deletedIds = new HashSet<>();
-    deleted.findByUserId(userId).forEach(d -> deletedIds.add(d.getBundledId()));
+    for (DeletedBundledWord d : deleted.findByUserId(userId)) {
+      if (bank.ids().isEmpty() || bank.ids().contains(d.getBundledId())) {
+        deletedIds.add(d.getBundledId());
+      } else {
+        deleted.delete(d);
+      }
+    }
     boolean fromLegacy = LEGACY_VERSION.equals(previous);
     LocalDateTime now = LocalDateTime.now(StudyLogService.JST);
 
@@ -117,22 +123,18 @@ public class BundledWordSeeder {
   }
 
   /**
-   * いったん外した同梱語を単語帳から外し、残った語を返す。
-   * 同梱の ID で結び付いた語と、旧版が入れた(ID の無い)同梱語のうち見出し語が同じ語が対象。利用者が自分で登録した語は触らない
+   * 同梱から消した語を単語帳から消し、残った語を返す。同梱の ID で結び付いた語のうち、その ID がもう同梱に無い語が対象。
+   * 利用者が自分で登録した語(同梱の ID を持たない)は触らない
    */
-  private List<WordbookWord> removeLaterWords(List<WordbookWord> existing) {
-    if (bank.later().isEmpty()) {
+  private List<WordbookWord> removeDroppedWords(List<WordbookWord> existing) {
+    Set<String> ids = bank.ids();
+    if (ids.isEmpty()) {
+      // 同梱語が読めなかったときに、単語帳の同梱語を全部消さないため
       return existing;
     }
-    Set<String> laterIds = bank.laterIds();
-    Set<String> laterHeadwords = new HashSet<>();
-    bank.later().forEach(item -> laterHeadwords.add(item.word().toLowerCase(Locale.ROOT)));
     List<WordbookWord> kept = new ArrayList<>(existing.size());
     for (WordbookWord w : existing) {
-      boolean later = w.getBundledId() != null
-          ? laterIds.contains(w.getBundledId())
-          : w.getSource() == Source.BUNDLED && laterHeadwords.contains(w.getWord().toLowerCase(Locale.ROOT));
-      if (later) {
+      if (w.getBundledId() != null && !ids.contains(w.getBundledId())) {
         repository.delete(w);
       } else {
         kept.add(w);

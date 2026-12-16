@@ -18,9 +18,7 @@ import java.util.stream.Collectors;
 
 /**
  * 同梱の単語(resources/questions/wordbook/*.json)。起動時に利用者の単語帳へ入れる・更新する。
- * resources/questions/wordbook-later/*.json は、今の目標(TOEIC 930・英検準1級)には早い難しい語として
- * いったん外した同梱語。単語帳には入れず、すでに入っていれば起動時に外す({@link BundledWordSeeder})。
- * ファイルを wordbook に戻せば、同じ ID のまま単語帳に戻る
+ * JSON から消した語は、起動時に利用者の単語帳からも消す({@link BundledWordSeeder})
  */
 @Component
 public class BundledWordBank {
@@ -62,31 +60,19 @@ public class BundledWordBank {
     }
   }
 
-  /** いったん外した語を置くフォルダ(questions/ の下) */
-  static final String LATER_FEATURE = "wordbook-later";
-
   private final List<BundledWord> all;
-  /** いったん外した語(単語帳には入れない) */
-  private final List<BundledWord> later;
   /** ID→同梱語と、見出し語(小文字)→同梱語。利用者の単語帳の語から、品詞ごとの意味を引くのに使う */
   private final Map<String, BundledWord> byId;
   private final Map<String, BundledWord> byWord;
 
   @Autowired
   public BundledWordBank(JsonMapper jsonMapper) {
-    this(QuestionBankLoader.load(jsonMapper, "wordbook", BundledWord[].class, BundledWord::id).values(),
-        QuestionBankLoader.load(jsonMapper, LATER_FEATURE, BundledWord[].class, BundledWord::id).values());
+    this(QuestionBankLoader.load(jsonMapper, "wordbook", BundledWord[].class, BundledWord::id).values());
   }
 
   /** テスト用。JSON を読まず、渡した語をそのまま使う */
   BundledWordBank(Collection<BundledWord> all) {
-    this(all, List.of());
-  }
-
-  /** テスト用。JSON を読まず、渡した語(単語帳に入れる語と、いったん外した語)をそのまま使う */
-  BundledWordBank(Collection<BundledWord> all, Collection<BundledWord> later) {
     this.all = List.copyOf(all);
-    this.later = List.copyOf(later);
     this.byId = this.all.stream().collect(Collectors.toUnmodifiableMap(BundledWord::id, w -> w, (a, b) -> a));
     this.byWord = this.all.stream()
         .collect(Collectors.toUnmodifiableMap(w -> w.word().toLowerCase(Locale.ROOT), w -> w, (a, b) -> a));
@@ -117,14 +103,9 @@ public class BundledWordBank {
     return all;
   }
 
-  /** いったん外した語(questions/wordbook-later)。単語帳には入れない */
-  public List<BundledWord> later() {
-    return later;
-  }
-
-  /** いったん外した語の ID */
-  Set<String> laterIds() {
-    return later.stream().map(BundledWord::id).collect(Collectors.toUnmodifiableSet());
+  /** 同梱語の ID。これに無い ID の語は、同梱から消した語 */
+  Set<String> ids() {
+    return byId.keySet();
   }
 
   /**
@@ -139,11 +120,6 @@ public class BundledWordBank {
             String.valueOf(item.level()), item.meaningJa(), item.example().en(), item.example().answer(),
             item.example().ja());
         digest.update(line.getBytes(StandardCharsets.UTF_8));
-        digest.update((byte) '\n');
-      }
-      // 外した語が変わったときも反映する(単語帳から外す)
-      for (BundledWord item : later) {
-        digest.update(("later\u0001" + item.id() + "\u0001" + item.word()).getBytes(StandardCharsets.UTF_8));
         digest.update((byte) '\n');
       }
       return HexFormat.of().formatHex(digest.digest()).substring(0, 16);
