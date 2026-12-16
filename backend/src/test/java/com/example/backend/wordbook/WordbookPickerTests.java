@@ -227,6 +227,40 @@ class WordbookPickerTests {
   }
 
   @Test
+  void distractorsMatchTheParenthesisStyleOfTheCorrectMeaning() {
+    // 正解だけ、または誤答だけに「(on で)」のようなかっこ書きが入ると、書き方だけで正解を当てられる
+    WordbookWord correct = withPos(1, "model", "v", "を(on で)〜に倣って作る");
+    List<WordbookWord> pool = List.of(
+        correct,
+        withPos(2, "enact", "v", "(法律)を制定する"),
+        withPos(3, "base", "v", "を(on に)基づかせる"),
+        withPos(4, "found", "v", "を(on に)基礎づける"),
+        withPos(5, "pattern", "v", "を(after で)模倣する"),
+        withPos(6, "abandon", "v", "を捨てる"),
+        withPos(7, "boost", "v", "を押し上げる"),
+        withPos(8, "curb", "v", "を抑制する"));
+    for (long seed = 0; seed < 30; seed++) {
+      assertThat(WordbookPicker.distractors(correct, pool, 3, new Random(seed)))
+          .containsExactlyInAnyOrder("を(on に)基づかせる", "を(on に)基礎づける", "を(after で)模倣する");
+    }
+    // かっこ書きの無い正解には、かっこ書きの無い誤答だけを付ける
+    WordbookWord plain = withPos(9, "abolish", "v", "を廃止する");
+    List<WordbookWord> pool2 = new java.util.ArrayList<>(pool);
+    pool2.add(plain);
+    for (long seed = 0; seed < 30; seed++) {
+      assertThat(WordbookPicker.distractors(plain, pool2, 3, new Random(seed)))
+          .containsExactlyInAnyOrder("を捨てる", "を押し上げる", "を抑制する");
+    }
+  }
+
+  @Test
+  void parenthesisStyleIsTold() {
+    assertThat(WordbookPicker.style("を捨てる")).isZero();
+    assertThat(WordbookPicker.style("(法律)を制定する")).isEqualTo(1);
+    assertThat(WordbookPicker.style("を(on で)〜に倣って作る")).isEqualTo(2);
+  }
+
+  @Test
   void distractorsFillFromOtherPartsOfSpeechWhenTheSameOnesRunOut() {
     WordbookWord correct = withPos(1, "abolish", "v", "を廃止する");
     List<WordbookWord> pool = List.of(

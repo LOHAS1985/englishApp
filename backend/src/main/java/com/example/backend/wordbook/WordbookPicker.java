@@ -116,31 +116,52 @@ final class WordbookPicker {
     return picked;
   }
 
-  /** 同じ品詞の語の訳を先に、足りなければほかの語の訳から、重複なしで count 個まで選ぶ */
+  /**
+   * 同じ品詞で、かっこ書きの有無・種類も同じ語の訳を先に、次に同じ品詞の別の書き方の訳、
+   * その次にほかの品詞の訳の順に、重複なしで count 個まで選ぶ。
+   * かっこ書き(例:「を(on で)〜に倣って作る」)は正解にも誤答にも同じ割合で入れ、
+   * 見た目だけで正解を当てられないようにする(登録した語の訳は Gemini が書き、同梱語と書き方が違うため)。
+   */
   private static List<String> pickMeanings(WordbookWord correct, List<WordbookWord> candidates, int count,
       Random random) {
     String group = group(correct);
-    List<String> same = new ArrayList<>();
-    List<String> other = new ArrayList<>();
+    int style = style(correct.getMeaningJa());
+    // 0: 同じ品詞・同じ書き方、1: 同じ品詞・別の書き方、2: ほかの品詞・同じ書き方、3: ほかの品詞・別の書き方
+    List<List<String>> tiers = List.of(new ArrayList<>(), new ArrayList<>(), new ArrayList<>(), new ArrayList<>());
     for (WordbookWord w : candidates) {
       boolean sameGroup = group != null && group.equals(group(w));
-      List<String> target = sameGroup ? same : other;
+      boolean sameStyle = style == style(w.getMeaningJa());
+      List<String> target = tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1));
       if (!target.contains(w.getMeaningJa())) {
         target.add(w.getMeaningJa());
       }
     }
-    Collections.shuffle(same, random);
-    Collections.shuffle(other, random);
-    List<String> picked = new ArrayList<>(same.subList(0, Math.min(count, same.size())));
-    for (String meaning : other) {
-      if (picked.size() >= count) {
-        break;
-      }
-      if (!picked.contains(meaning)) {
-        picked.add(meaning);
+    List<String> picked = new ArrayList<>();
+    for (List<String> tier : tiers) {
+      Collections.shuffle(tier, random);
+      for (String meaning : tier) {
+        if (picked.size() >= count) {
+          break;
+        }
+        if (!picked.contains(meaning)) {
+          picked.add(meaning);
+        }
       }
     }
     return List.copyOf(picked);
+  }
+
+  /** 訳の書き方の種類。0: かっこ書きなし、1: 日本語だけのかっこ書き(例:「(法律)を制定する」)、2: 英字を含むかっこ書き(例:「(on で)」) */
+  static int style(String meaning) {
+    if (meaning == null) {
+      return 0;
+    }
+    java.util.regex.Matcher m = java.util.regex.Pattern.compile("[(（]([^)）]*)[)）]").matcher(meaning);
+    int style = 0;
+    while (m.find()) {
+      style = Math.max(style, m.group(1).matches(".*[A-Za-z].*") ? 2 : 1);
+    }
+    return style;
   }
 
   /** 誤答を選ぶときの品詞のまとまり。品詞が分からない語は null。動詞は、訳が「を」で始まる語(他動詞)と分ける */

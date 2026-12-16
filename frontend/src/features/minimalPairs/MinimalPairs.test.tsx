@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -74,7 +74,7 @@ describe("音の聞き分け", () => {
     const user = userEvent.setup();
     // 選択肢の語は2つ出るが、読み上げる語の音声が自動で流れる
     expect(await screen.findByRole("button", { name: /light/ })).toBeTruthy();
-    expect(played[0]).toContain("minimal-pairs/mp001-a.mp3");
+    await waitFor(() => expect(played[0]).toContain("minimal-pairs/mp001-a.mp3"));
     expect(screen.queryByText("/laɪt/")).toBeNull();
 
     await user.click(screen.getByRole("button", { name: /right/ }));
