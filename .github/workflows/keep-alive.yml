@@ -1,26 +1,66 @@
 name: Keep backend awake
 
 # Render 無料プランは15分アクセスが無いと停止し、次のアクセスで起動に約1分かかる。
-# 停止を防ぐ主な手段は外部の cron-job.org(日本時間 6:00〜23:00 に10分ごとに /health を叩く)。
-# GitHub の定期実行は混雑時に数時間遅れる・間引かれる(実測で5〜8時間おきだった)ので、これは予備として残す。
-# 24時間にしないのは、Render 無料枠(月750時間)を他のサービスと分け合えるようにするため。
+# GitHub の定期実行は混雑時に数時間遅れる・間引かれる(実測で5〜8時間おき)ので、定期実行の間隔には頼らない。
+# 1回の実行の中で10分ごとに /health を叩き続け(約5時間半)、終わる15分前に次の実行を自分で呼んで待たせておく。
+# 次の実行は concurrency で前の実行が終わるのを待ってから始まるので、つなぎ目でも10分以上は空かない。
+# 毎正時の定期実行は、朝の開始と、つなぎが切れたときの拾い直し用(動いている間は待ちに回り、重複しない)。
+# 日本時間 6:00〜23:00 だけ動かす。24時間にしないのは、Render 無料枠(月750時間)を他のサービスと分け合えるようにするため。
+# 外部の cron-job.org(同じ時間帯に10分ごと)も併用している。
 on:
   schedule:
-    - cron: "*/14 21-23,0-13 * * *" # UTC。JST 6:00〜22:59
+    - cron: "0 21-23,0-13 * * *" # UTC。JST 6:00〜22:00 の毎正時
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  actions: write # 次の実行を workflow_dispatch で呼ぶため
+
+concurrency:
+  group: keep-alive
+  cancel-in-progress: false
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 350
     steps:
-      - name: Ping /health
+      - name: Ping /health every 10 minutes
         env:
           API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref_name }}
         run: |
           if [ -z "$API_BASE_URL" ]; then
             echo "secret VITE_API_BASE_URL is not set"; exit 1
           fi
-          curl -fsS --max-time 90 --retry 2 "${API_BASE_URL%/}/health" -o /dev/null -w "status=%{http_code} time=%{time_total}s\n"
+          url="${API_BASE_URL%/}/health"
+          in_hours() { h=$((10#$(TZ=Asia/Tokyo date +%H))); [ "$h" -ge 6 ] && [ "$h" -lt 23 ]; }
+          start=$(date +%s)
+          run_sec=$((330 * 60))     # この実行で叩き続ける長さ
+          handoff_sec=$((315 * 60)) # 次の実行を呼ぶ時点
+          handed=0; ok=0; ng=0
+          while :; do
+            if ! in_hours; then echo "日本時間 6:00〜23:00 の外なので終了"; break; fi
+            tick=$(date +%s)
+            # 起動中は 503 が返るので、全エラーで再試行して起動を待つ
+            if curl -fsS --max-time 120 --retry 3 --retry-delay 10 --retry-all-errors "$url" -o /dev/null \
+                 -w "$(TZ=Asia/Tokyo date +%H:%M) status=%{http_code} time=%{time_total}s\n"; then
+              ok=$((ok + 1))
+            else
+              ng=$((ng + 1)); echo "::warning::/health に失敗"
+            fi
+            elapsed=$(( $(date +%s) - start ))
+            if [ "$handed" -eq 0 ] && [ "$elapsed" -ge "$handoff_sec" ]; then
+              if gh api -X POST "repos/$REPO/actions/workflows/keep-alive.yml/dispatches" -f ref="$REF"; then
+                handed=1; echo "次の実行を呼んだ"
+              else
+                echo "::warning::次の実行を呼べなかった(毎正時の定期実行で拾い直す)"
+              fi
+            fi
+            [ "$elapsed" -ge "$run_sec" ] && break
+            wait=$(( 600 - ($(date +%s) - tick) ))
+            [ "$wait" -gt 0 ] && sleep "$wait"
+          done
+          echo "成功 ${ok} 回、失敗 ${ng} 回"
+          [ "$ok" -gt 0 ] || [ "$ng" -eq 0 ]
