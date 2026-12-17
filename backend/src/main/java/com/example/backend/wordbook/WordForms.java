@@ -5,13 +5,30 @@ import java.util.LinkedHashSet;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.regex.Pattern;
 
 /**
  * 英単語の変化形(過去形・3単現・複数形など)を同じ語として扱うための規則。
  * 登録時の重複判定と、穴埋めの答え合わせに使う。辞書は持たず、規則的な変化と不規則変化の表だけで判定する。
- * 句や記号を含む語は変化させず、そのままの綴りだけを正解にする。
+ * 2語以上の語(due to・take over など)は、先頭の語だけを変化させる(took over)。記号を含む語は変化させず、
+ * そのままの綴りだけを正解にする。
  */
 final class WordForms {
+
+  /** 1語に入れてよい語の数の上限(in the event that・with the exception of などの4語を収める) */
+  static final int MAX_TOKENS = 5;
+
+  /**
+   * 単語帳の見出し語の形。英単語(英小文字・アポストロフィ・ハイフン)を半角の空白1つで区切って MAX_TOKENS 語まで。
+   * due to・as long as・in spite of のような2語以上の語も1語として登録・出題する(TOEIC Part 5 で問われるため)
+   */
+  static final Pattern HEADWORD =
+      Pattern.compile("[a-z][a-z'-]*(?: [a-z][a-z'-]*){0," + (MAX_TOKENS - 1) + "}");
+
+  /** 見出し語(または別解)として使える形か */
+  static boolean isHeadword(String word) {
+    return word != null && HEADWORD.matcher(word).matches();
+  }
 
   /** 1行目が原形、残りが変化形。よく使う不規則変化だけを並べる(表にない語は規則変化として扱う) */
   private static final String IRREGULAR_TABLE = String.join(";",
@@ -131,6 +148,18 @@ final class WordForms {
 
   /** 原形から作れる変化形すべて(原形を含む)。原形でない語を渡したら、先に原形へ戻してから作る */
   static Set<String> inflectionsOf(String word) {
+    String normalized = normalize(word);
+    int space = normalized.indexOf(' ');
+    if (space > 0) {
+      // 2語以上の語は先頭の語だけを変化させる(take over → took over・taking over)。due to のように先頭が
+      // 変化しない語でも、作られる形(dues to など)は実際の文に出ないので害はない
+      String rest = normalized.substring(space);
+      Set<String> forms = new LinkedHashSet<>();
+      for (String head : inflectionsOf(normalized.substring(0, space))) {
+        forms.add(head + rest);
+      }
+      return forms;
+    }
     String lemma = lemmaOf(word);
     Set<String> forms = new LinkedHashSet<>();
     forms.add(lemma);

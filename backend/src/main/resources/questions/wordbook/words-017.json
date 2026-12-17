@@ -18,24 +18,6 @@
     ]
   },
   {
-    "id": "w1602",
-    "word": "escalator",
-    "pos": "n",
-    "level": 1,
-    "meaningJa": "エスカレーター",
-    "example": {
-      "en": "Please hold the handrail while you ride the escalator up to the second floor.",
-      "answer": "escalator",
-      "ja": "2階へエスカレーターで上がる間は手すりにおつかまりください。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "エスカレーター"
-      }
-    ]
-  },
-  {
     "id": "w1603",
     "word": "intern",
     "pos": "n",
@@ -170,68 +152,6 @@
     ]
   },
   {
-    "id": "w1610",
-    "word": "flood",
-    "pos": "n",
-    "level": 1,
-    "meaningJa": "洪水",
-    "example": {
-      "en": "Heavy rain caused a serious flood that forced hundreds of families to leave their homes.",
-      "answer": "flood",
-      "ja": "大雨で深刻な洪水が起こり、何百もの家族が家を離れなければなりませんでした。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "洪水、殺到"
-      },
-      {
-        "pos": "動詞",
-        "meaningJa": "を水浸しにする、に殺到する"
-      }
-    ]
-  },
-  {
-    "id": "w1611",
-    "word": "earthquake",
-    "pos": "n",
-    "level": 1,
-    "meaningJa": "地震",
-    "example": {
-      "en": "The old bridge was badly damaged when a strong earthquake shook the region.",
-      "answer": "earthquake",
-      "ja": "強い地震がその地域を揺らしたとき、古い橋はひどく損傷しました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "地震"
-      }
-    ]
-  },
-  {
-    "id": "w1612",
-    "word": "nurse",
-    "pos": "n",
-    "level": 1,
-    "meaningJa": "看護師",
-    "example": {
-      "en": "The nurse checked the patient's temperature and blood pressure every four hours.",
-      "answer": "nurse",
-      "ja": "看護師は4時間ごとに患者の体温と血圧を測りました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "看護師"
-      },
-      {
-        "pos": "動詞",
-        "meaningJa": "を看病する"
-      }
-    ]
-  },
-  {
     "id": "w1613",
     "word": "ambulance",
     "pos": "n",
@@ -246,24 +166,6 @@
       {
         "pos": "名詞",
         "meaningJa": "救急車"
-      }
-    ]
-  },
-  {
-    "id": "w1614",
-    "word": "fever",
-    "pos": "n",
-    "level": 1,
-    "meaningJa": "熱、発熱",
-    "example": {
-      "en": "My son stayed home from school because he had a high fever and a cough.",
-      "answer": "fever",
-      "ja": "息子は高熱とせきがあったので、学校を休んで家にいました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "熱、発熱、熱狂"
       }
     ]
   },
@@ -304,46 +206,6 @@
       {
         "pos": "名詞",
         "meaningJa": "段ボール、厚紙"
-      }
-    ]
-  },
-  {
-    "id": "w1617",
-    "word": "wheelchair",
-    "pos": "n",
-    "level": 2,
-    "meaningJa": "車いす",
-    "example": {
-      "en": "The new station has elevators so that people in a wheelchair can reach every platform.",
-      "answer": "wheelchair",
-      "ja": "新しい駅にはエレベーターがあり、車いすの人もすべてのホームに行けます。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "車いす"
-      }
-    ]
-  },
-  {
-    "id": "w1618",
-    "word": "harvest",
-    "pos": "n",
-    "level": 2,
-    "meaningJa": "収穫",
-    "example": {
-      "en": "Farmers worked from dawn until dusk to finish the rice harvest before the typhoon arrived.",
-      "answer": "harvest",
-      "ja": "農家は台風が来る前に米の収穫を終えようと、夜明けから日暮れまで働きました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "収穫、収穫物"
-      },
-      {
-        "pos": "動詞",
-        "meaningJa": "を収穫する"
       }
     ]
   },
@@ -846,24 +708,6 @@
     ]
   },
   {
-    "id": "w1646",
-    "word": "remittance",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "送金",
-    "example": {
-      "en": "Many families in the village depend on the monthly remittance from relatives working abroad.",
-      "answer": "remittance",
-      "ja": "村の多くの家族は、海外で働く親族からの毎月の送金に頼っています。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "送金、送金額"
-      }
-    ]
-  },
-  {
     "id": "w1647",
     "word": "deferral",
     "pos": "n",
@@ -962,7 +806,10 @@
     "example": {
       "en": "The hospital received accreditation from a national body after meeting strict quality standards.",
       "answer": "accreditation",
-      "ja": "その病院は厳しい品質基準を満たし、国の機関から認定を受けました。"
+      "ja": "その病院は厳しい品質基準を満たし、国の機関から認定を受けました。",
+      "accept": [
+        "authorization"
+      ]
     },
     "senses": [
       {
@@ -1264,24 +1111,6 @@
     ]
   },
   {
-    "id": "w1669",
-    "word": "incision",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "切開",
-    "example": {
-      "en": "The surgeon made a small incision in the patient's abdomen to remove the stone.",
-      "answer": "incision",
-      "ja": "外科医は結石を取り除くため、患者の腹部を小さく切開しました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "切開、切り込み"
-      }
-    ]
-  },
-  {
     "id": "w1670",
     "word": "coral",
     "pos": "n",
@@ -1312,7 +1141,10 @@
     "example": {
       "en": "The average lifespan of a smartphone battery is about three years.",
       "answer": "lifespan",
-      "ja": "スマートフォンの電池の平均的な寿命は約3年です。"
+      "ja": "スマートフォンの電池の平均的な寿命は約3年です。",
+      "accept": [
+        "lifetime"
+      ]
     },
     "senses": [
       {
@@ -1390,24 +1222,6 @@
       {
         "pos": "名詞",
         "meaningJa": "タービン"
-      }
-    ]
-  },
-  {
-    "id": "w1676",
-    "word": "effluent",
-    "pos": "n",
-    "level": 3,
-    "meaningJa": "工場排水",
-    "example": {
-      "en": "The factory was fined for releasing untreated effluent into the local river.",
-      "answer": "effluent",
-      "ja": "その工場は、処理していない排水を地元の川に流したとして罰金を科されました。"
-    },
-    "senses": [
-      {
-        "pos": "名詞",
-        "meaningJa": "(工場などの)排水、廃液"
       }
     ]
   },
@@ -1516,24 +1330,6 @@
       {
         "pos": "名詞",
         "meaningJa": "免疫、(義務などの)免除"
-      }
-    ]
-  },
-  {
-    "id": "w1683",
-    "word": "condone",
-    "pos": "v",
-    "level": 4,
-    "meaningJa": "を容認する",
-    "example": {
-      "en": "The company said it would never condone violence or harassment in the workplace.",
-      "answer": "condone",
-      "ja": "その会社は、職場での暴力やハラスメントを決して容認しないと述べました。"
-    },
-    "senses": [
-      {
-        "pos": "動詞",
-        "meaningJa": "を容認する、大目に見る"
       }
     ]
   },

@@ -26,6 +26,7 @@ public class BackupService {
       "mock_exams",
       "review_items",
       "speaking_records",
+      "dictation_records",
       "study_logs",
       "wordbook_words",
       "wordbook_bundled_deleted",

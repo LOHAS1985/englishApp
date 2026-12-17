@@ -56,12 +56,6 @@ class WordFormsTests {
   }
 
   @Test
-  void phrasesAreNotInflected() {
-    assertThat(WordForms.inflectionsOf("take off")).containsExactly("take off");
-    assertThat(WordForms.sameWord("take off", "took off")).isFalse();
-  }
-
-  @Test
   void ingNounsAreSeparateWordsFromTheVerbTheyComeFrom() {
     // mean を登録済みでも meaning、meet を登録済みでも meeting は別の語として登録できる
     assertThat(WordForms.sameWord("mean", "meaning")).isFalse();
@@ -83,5 +77,33 @@ class WordFormsTests {
   @Test
   void normalizeCollapsesAnyWhitespace() {
     assertThat(WordForms.normalize("a \t\n b")).isEqualTo("a b");
+  }
+
+  @Test
+  void multiWordHeadwordsInflectOnlyTheFirstWord() {
+    // 2語以上の語は先頭の語だけを変化させる(take over → took over)
+    assertThat(WordForms.inflectionsOf("take off")).contains("take off", "took off", "taking off");
+    assertThat(WordForms.sameWord("take over", "took over")).isTrue();
+    assertThat(WordForms.sameWord("look forward to", "looking forward to")).isTrue();
+    assertThat(WordForms.matchesAnswer("Due  To", "due to", "due to")).isTrue();
+    assertThat(WordForms.matchesAnswer("took over", "take over", "takes over")).isTrue();
+    // 語が1つでも違えば別の語。1語の語と、その語で始まる語句も別の語
+    assertThat(WordForms.sameWord("due to", "owing to")).isFalse();
+    assertThat(WordForms.sameWord("take", "take over")).isFalse();
+    assertThat(WordForms.sameWord("in spite of", "in spite")).isFalse();
+    assertThat(WordForms.matchesAnswer("due", "due to", "due to")).isFalse();
+  }
+
+  @Test
+  void headwordsAreUpToFiveWordsOfLetters() {
+    assertThat(WordForms.isHeadword("due to")).isTrue();
+    assertThat(WordForms.isHeadword("with the exception of")).isTrue();
+    assertThat(WordForms.isHeadword("abandon")).isTrue();
+    assertThat(WordForms.isHeadword("one two three four five six")).isFalse();
+    assertThat(WordForms.isHeadword("due  to")).isFalse();
+    assertThat(WordForms.isHeadword(" due to")).isFalse();
+    assertThat(WordForms.isHeadword("Due to")).isFalse();
+    assertThat(WordForms.isHeadword("CD-ROM")).isFalse();
+    assertThat(WordForms.isHeadword(null)).isFalse();
   }
 }

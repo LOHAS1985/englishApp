@@ -143,7 +143,7 @@ describe("ChoiceQuiz: 単語帳に追加(語彙の問題)", () => {
       { label: "A", text: "abandon" },
       { label: "B", text: "reinforce" },
       { label: "C", text: "give up on" },
-      { label: "D", text: "celebrate" },
+      { label: "D", text: "celebrate (2)" },
     ],
     difficulty: 2,
   };
@@ -185,8 +185,25 @@ describe("ChoiceQuiz: 単語帳に追加(語彙の問題)", () => {
     expect((screen.getByRole("button", { name: "単語帳に追加「abandon」" }) as HTMLButtonElement).disabled).toBe(true);
   });
 
-  it("正解が句(英単語1語でない)のときは、追加ボタンを出さない", async () => {
+  it("正解が2語以上の語(give up on など)でも、単語帳へ追加できる", async () => {
+    vi.mocked(registerReadingWord).mockResolvedValue({
+      added: true,
+      word: { word: "give up on" } as never,
+    });
     const user = setupVocab("C");
+    await screen.findByText(/The firm had to/);
+    await user.keyboard("1");
+
+    await user.click(await screen.findByRole("button", { name: "単語帳に追加「give up on」" }));
+
+    expect(registerReadingWord).toHaveBeenCalledWith(
+      "give up on",
+      "The firm had to give up on the project after the funding was cut.",
+    );
+  });
+
+  it("正解が見出し語の形でない(数字・記号を含む)ときは、追加ボタンを出さない", async () => {
+    const user = setupVocab("D");
     await screen.findByText(/The firm had to/);
     await user.keyboard("1");
     await screen.findByText("正解です");

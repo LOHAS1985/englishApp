@@ -15,7 +15,6 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Locale;
-import java.util.regex.Pattern;
 
 import static com.example.backend.stats.StudyLogService.JST;
 
@@ -23,8 +22,6 @@ import static com.example.backend.stats.StudyLogService.JST;
 @Service
 public class WordbookService {
 
-  /** 英単語1語(文字・アポストロフィ・ハイフン)。句や文は登録しない */
-  private static final Pattern SINGLE_WORD = Pattern.compile("[a-z][a-z'-]*");
   private static final int MAX_WORD_LENGTH = 60;
 
   private final WordbookWordRepository repository;
@@ -224,14 +221,17 @@ public class WordbookService {
     }
   }
 
-  /** 見出し語の正規化。英単語1語だけを受け付ける */
+  /**
+   * 見出し語の正規化。英単語1語か、due to・as long as のような2語以上の語(WordForms.MAX_TOKENS 語まで)を受け付ける。
+   * 語の間の空白は1つにそろえる。文は登録しない
+   */
   static String normalizeWord(String raw) {
-    String word = raw == null ? "" : raw.trim().toLowerCase(Locale.ROOT);
+    String word = raw == null ? "" : raw.trim().toLowerCase(Locale.ROOT).replaceAll("\\s+", " ");
     if (word.isEmpty()) {
       throw new IllegalArgumentException("英単語を入力してください");
     }
-    if (word.length() > MAX_WORD_LENGTH || !SINGLE_WORD.matcher(word).matches()) {
-      throw new IllegalArgumentException("英単語を1語(英字)で入力してください");
+    if (word.length() > MAX_WORD_LENGTH || !WordForms.isHeadword(word)) {
+      throw new IllegalArgumentException("英単語か、" + WordForms.MAX_TOKENS + "語までの語句(英字)で入力してください");
     }
     return word;
   }

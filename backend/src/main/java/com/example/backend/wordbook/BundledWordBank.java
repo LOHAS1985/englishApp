@@ -13,9 +13,13 @@ import java.util.HexFormat;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 import java.util.stream.Collectors;
 
-/** 同梱の単語(resources/questions/wordbook/*.json)。起動時に利用者の単語帳へ入れる・更新する */
+/**
+ * 同梱の単語(resources/questions/wordbook/*.json)。起動時に利用者の単語帳へ入れる・更新する。
+ * JSON から消した語は、起動時に利用者の単語帳からも消す({@link BundledWordSeeder})
+ */
 @Component
 public class BundledWordBank {
 
@@ -97,6 +101,11 @@ public class BundledWordBank {
 
   public List<BundledWord> all() {
     return all;
+  }
+
+  /** 同梱語の ID。これに無い ID の語は、同梱から消した語 */
+  Set<String> ids() {
+    return byId.keySet();
   }
 
   /**

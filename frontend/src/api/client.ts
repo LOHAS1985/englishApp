@@ -14,3 +14,4 @@ export * from "./device";
 export * from "./stories";
 export * from "./idioms";
 export * from "./minimalPairs";
+export * from "./dictation";

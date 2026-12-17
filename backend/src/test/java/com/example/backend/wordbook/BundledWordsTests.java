@@ -19,16 +19,21 @@ import static org.assertj.core.api.Assertions.assertThat;
 class BundledWordsTests {
 
   private static final JsonMapper MAPPER = JsonMapper.builder().build();
-  private static final Pattern WORD = Pattern.compile("[a-z][a-z'-]*");
 
-  private final List<BundledWord> all = new BundledWordBank(MAPPER).all();
-
+  private final BundledWordBank bank = new BundledWordBank(MAPPER);
+  private final List<BundledWord> all = bank.all();
   @Test
-  void bundledListHasAtLeastSevenHundredWordsWithSequentialIds() {
-    // 毎日100語ずつ足すので、語数は固定しない。id は w0001 からの連番(足すときの番号の付け間違いに気づくため)
+  void bundledListHasAtLeastSevenHundredWordsWithAscendingIds() {
+    // 毎日100語ずつ足すので、語数は固定しない。id は w0001 からの番号で、ファイルの順に増えていく(足すときの番号の付け間違いに気づくため)。
+    // 消した語の番号は抜けたままにする(利用者の単語帳の語は番号で結び付いているので、詰めると別の語に変わる)。
+    // 新しい語は最大の番号の次から付ける
     assertThat(all).hasSizeGreaterThanOrEqualTo(700);
-    for (int i = 0; i < all.size(); i++) {
-      assertThat(all.get(i).id()).as(i + 1 + " 番目の id").isEqualTo("w%04d".formatted(i + 1));
+    int previous = 0;
+    for (BundledWord item : all) {
+      assertThat(item.id()).as(item.word() + " の id").matches("w\\d{4,}");
+      int number = Integer.parseInt(item.id().substring(1));
+      assertThat(number).as(item.id() + " は前の語(w%04d)より大きい", previous).isGreaterThan(previous);
+      previous = number;
     }
   }
 
@@ -44,17 +49,11 @@ class BundledWordsTests {
   }
 
   @Test
-  void idsAreSequentialFromW0001() {
-    for (int i = 0; i < all.size(); i++) {
-      assertThat(all.get(i).id()).isEqualTo(String.format("w%04d", i + 1));
-    }
-  }
-
-  @Test
-  void wordsAreUniqueSingleEnglishWords() {
+  void wordsAreUniqueEnglishHeadwords() {
+    // 英小文字の語。due to・as long as のような2語以上の語(空白1つで区切って5語まで)も入れてよい
     Set<String> seen = new HashSet<>();
     for (BundledWord item : all) {
-      assertThat(item.word()).as(item.id()).matches(WORD);
+      assertThat(WordForms.isHeadword(item.word())).as(item.id() + " " + item.word() + " の形").isTrue();
       assertThat(seen.add(item.word().toLowerCase())).as("重複: " + item.word()).isTrue();
     }
   }
@@ -92,10 +91,11 @@ class BundledWordsTests {
     for (BundledWord item : all) {
       String answer = item.example().answer();
       for (String alt : item.example().accept()) {
-        assertThat(alt).as(item.id() + " の別解").matches(WORD);
+        assertThat(WordForms.isHeadword(alt)).as(item.id() + " の別解 " + alt + " の形").isTrue();
         assertThat(WordForms.sameWord(item.word(), alt)).as(item.id() + " の別解 " + alt + " は見出し語の変化形").isFalse();
-        assertThat(alt.length()).as(item.id() + " の別解 " + alt + " の文字数").isEqualTo(answer.length());
-        assertThat(alt.charAt(0)).as(item.id() + " の別解 " + alt + " の頭文字").isEqualTo(answer.toLowerCase().charAt(0));
+        // 2語以上の答えは語ごとの頭文字と語の数がヒントなので、別解もヒントが同じであること
+        assertThat(WordbookSentences.hint(alt)).as(item.id() + " の別解 " + alt + " のヒント")
+            .isEqualTo(WordbookSentences.hint(answer.toLowerCase()));
       }
     }
   }

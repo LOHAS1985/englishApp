@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -49,6 +49,24 @@ describe("ホーム", () => {
     expect(screen.queryByRole("region", { name: "問題数" })).toBeNull();
     expect(screen.queryByText("今週の学習の中身")).toBeNull();
     expect(screen.getByRole("tab", { name: "学習メニュー" }).getAttribute("aria-selected")).toBe("true");
+  });
+
+  it("学習メニューは、試験対策・語彙・文法・耳の練習に分け、間違えた問題と物語は区分に入れない", () => {
+    open("/");
+    const names = (region: string) =>
+      within(screen.getByRole("region", { name: region }))
+        .getAllByRole("button")
+        .map((b) => b.textContent);
+    expect(names("試験対策").join()).toMatch(/TOEIC.*英検/);
+    expect(within(screen.getByRole("group", { name: "単語帳" })).getByRole("button", { name: "4択" })).toBeTruthy();
+    expect(within(screen.getByRole("region", { name: "語彙・文法" })).getByRole("button", { name: "文法の教科書" })).toBeTruthy();
+    expect(names("耳の練習")).toEqual(["音の聞き分け", "ディクテーション"]);
+    // 区分に入れないカードは、見出しなしで末尾に並ぶ
+    const all = screen.getAllByRole("button").map((b) => b.textContent);
+    expect(all.slice(-2)).toEqual(["間違えた問題", "物語"]);
+    for (const region of ["試験対策", "語彙・文法", "耳の練習"]) {
+      expect(within(screen.getByRole("region", { name: region })).queryByRole("button", { name: /物語|間違えた問題/ })).toBeNull();
+    }
   });
 
   it("?tab=count は問題数、?tab=week は今週の学習を開く。不正な値は学習メニュー", () => {

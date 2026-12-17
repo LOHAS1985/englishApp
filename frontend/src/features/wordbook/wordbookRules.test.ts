@@ -18,8 +18,15 @@ describe("toHeadword", () => {
     expect(toHeadword("don't")).toBe("don't");
   });
 
-  it("英単語1語でなければ null", () => {
-    expect(toHeadword("take off")).toBeNull();
+  it("due to・as long as のような5語までの語句も見出し語にする(語の間の空白は1つにそろえる)", () => {
+    expect(toHeadword("take off")).toBe("take off");
+    expect(toHeadword(" due  to, ")).toBe("due to");
+    expect(toHeadword("in the\nevent that")).toBe("in the event that");
+  });
+
+  it("英単語か5語までの語句でなければ null", () => {
+    expect(toHeadword("The team had to abandon it")).toBeNull();
+    expect(toHeadword("due, to")).toBeNull();
     expect(toHeadword("1,000")).toBeNull();
     expect(toHeadword("   ")).toBeNull();
     expect(toHeadword("日本語")).toBeNull();

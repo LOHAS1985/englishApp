@@ -44,8 +44,6 @@
 
 機能の優先度を判断するときは「この機能は TOEIC 930 / 英検準1級のどのパート・どの観点のスコアに効くか」を説明できることを条件とする。説明できない機能は後回しにする。
 
-**TOEIC(2027-01-31)までは、TOEIC に効かない新しい種類の機能・教材を足さない。** 残りの学習時間は約28時間(2026-12-05 時点・1日30分)しかないため、作業は次の順に優先する:①既存の機能を今日の30分メニュー・模試に組み込む、②弱点の形式の問題を増やす・質を上げる、③不具合・運用の修正。物語(読書)とイディオムは補助の教材として扱い、物語を増やす作業は①〜③より後にする。新しい種類の機能が必要だと考えたら、どのパートの点に効くかを示して利用者に確かめてから作る。英検は 2028年1月まで日数があるので、英検向けの機能(二次面接の通し模試は利用者の指示で 2026-12-05 に追加)は、TOEIC の作業を妨げない範囲で進めてよい。
-
 ### 試験形式と対応機能(マッピング)
 
 | 試験 | パート | アプリ側の機能 | 状態 |
@@ -72,6 +70,7 @@
 | 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`) | 対応済み(補助) |
 | 共通(試験横断) | 物語(読書) | Stories(`/stories`, `features/stories/`, `story/`, `questions/stories`) | 対応済み(補助。今日のメニューには入れない) |
 | TOEIC・英検 | Part 1・2 の聞き違い対策(音が似た2語を音声だけで聞き分ける) | MinimalPairs(`/minimal-pairs`, `features/minimalPairs/`, `minimalpair/`, `questions/minimalpairs`) | 対応済み(補助。82ペア。発音記号つき。今日のメニューには入れない) |
+| TOEIC・英検 | ディクテーション(1文ずつの書き取り。Part 3・4、英検リスニングの細部の聞き取り) | Dictation(`/dictation`, `features/dictation/`, `dictation/`, `questions/dictation`) | 対応済み(リスニングの事前生成音声を文ごとの区間で再生。今日のメニューには入れない) |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |
 
 新機能を追加したら、この表の「状態」を更新すること。 状態の詳しい説明は [docs/feature-status.md](docs/feature-status.md)。
@@ -210,7 +209,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 
 ### 本人の作業が必要(コード外の設定)
 - [ ] Render の不要な環境変数 `JWT_SECRET` / `ADMIN_REGISTRATION_SECRET` / `GUARDIAN_API_KEY` を削除する(コードからの参照は 2026-12-05 に全て削除済み)
-- [ ] 単語帳の同梱語 3,250 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
+- [ ] 単語帳の同梱語 6,002 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
 - [ ] cron-job.org の起動維持の ping(`/health`)が有効か確かめる(Render の停止が続いている)
 - [ ] 使う端末(最大5台)を登録し、管理画面で心当たりのない端末がないか確かめる(`APP_ACCESS_KEY` は設定済み)
 - [ ] アクセスログの週次レポートと学習記録のバックアップのメール(Secrets は設定済みで、2026-12-07 の定期実行は成功)が Gmail に届いているか、バックアップの添付がパスフレーズで復号できるかを確かめる

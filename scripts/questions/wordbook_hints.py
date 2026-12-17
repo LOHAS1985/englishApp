@@ -1,6 +1,6 @@
 """単語帳の同梱語で、穴埋めの答えが2つになりうる組を洗い出す。
 
-穴埋めは「頭文字と文字数」のヒントと例文の訳を出す。品詞が同じほかの語の変化形に、頭文字と文字数が同じで
+穴埋めは「頭文字と文字数」(2語以上の語は語ごとの頭文字と文字数)のヒントと例文の訳を出す。品詞が同じほかの語の変化形に、頭文字と文字数が同じで
 訳(meaningJa・senses)が重なるものがあると、その語を入れても文が通ってしまうことがある。
 機械的に候補を出すだけなので、人(または Claude)が例文と訳を見て判断する。
 - 時制・数・前置詞・訳で区別できる → wordbook_hints_reviewed.txt に書く(次からは出さない)
@@ -20,9 +20,18 @@ WORDS = os.path.join(ROOT, "backend", "src", "main", "resources", "questions", "
 REVIEWED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "wordbook_hints_reviewed.txt")
 
 
+def shape(text: str) -> tuple:
+    """穴埋めのヒントの形。語ごとの頭文字と文字数(1語なら a________ (9文字)、2語以上なら d__ t_ (2語))"""
+    return tuple((t[0], len(t)) for t in text.lower().split())
+
+
 def forms(word: str, pos: str) -> set[str]:
-    """品詞ごとの規則変化の形(動詞は3単現・過去・-ing、名詞は複数形、形容詞は原形だけ)"""
+    """品詞ごとの規則変化の形(動詞は3単現・過去・-ing、名詞は複数形、形容詞は原形だけ)。
+    2語以上の語(due to など)は、アプリ(WordForms)と同じく先頭の語だけを変化させる"""
     w = word.lower()
+    if " " in w:
+        head, rest = w.split(" ", 1)
+        return {f + " " + rest for f in forms(head, pos)}
     if pos == "adj":
         return {w}
     if w.endswith(("s", "x", "z", "ch", "sh")):
@@ -75,7 +84,7 @@ def main() -> int:
                 continue
             # 別解(example.accept)に入れた形は正解になるので、候補にしない
             rivals = [f for f in forms(other["word"], other["pos"])
-                      if f[0] == answer[0] and len(f) == len(answer) and f not in accepted]
+                      if shape(f) == shape(answer) and f not in accepted]
             common = mine & meaning_tokens(other)
             if rivals and common:
                 found += 1

@@ -14,7 +14,7 @@ interface Notice {
 }
 
 /**
- * 読解の本文を囲み、選んだ英単語を単語帳に登録できるようにする。
+ * 読解の本文を囲み、選んだ英単語(5語までの語句も)を単語帳に登録できるようにする。
  * 選んだ語を含む文(段落の中の文)を例文として一緒に保存する。
  * 下のバーは利用者が閉じるまで残す(バーを押すと選択が外れるブラウザがあるため)。
  */
@@ -60,7 +60,7 @@ export default function WordCapture({ children }: { children: ReactNode }) {
     if (!pending) return;
     const word = toHeadword(wordInput);
     if (!word) {
-      setNotice({ ok: false, text: "英単語1語を入力してください" });
+      setNotice({ ok: false, text: "英単語か、5語までの語句を入力してください" });
       return;
     }
     setSaving(true);
