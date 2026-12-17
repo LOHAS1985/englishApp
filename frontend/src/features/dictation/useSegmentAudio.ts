@@ -10,6 +10,9 @@ import { pronounce } from "../wordbook/pronounce";
 export function useSegmentAudio() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const frameRef = useRef(0);
+  // 読み込みに失敗した(音声がまだ作られていない・通信できない)音声。要素は失敗したまま「error」を2度は出さないので、
+  // 2回目以降のボタンが何も起こさないことがあった。失敗した音声は読み込み直さず、すぐ読み上げに切り替える。
+  const failedRef = useRef<Set<string>>(new Set());
 
   const stop = useCallback(() => {
     cancelAnimationFrame(frameRef.current);
@@ -19,7 +22,7 @@ export function useSegmentAudio() {
   const play = useCallback(
     (src: string | null, start: number, end: number, rate: number, fallbackText: string) => {
       stop();
-      if (!src) {
+      if (!src || failedRef.current.has(src)) {
         void pronounce(fallbackText);
         return;
       }
@@ -46,15 +49,27 @@ export function useSegmentAudio() {
           .then(() => {
             frameRef.current = requestAnimationFrame(watch);
           })
-          .catch(() => {
+          .catch((e: unknown) => {
+            // 次のボタンで stop() が先の再生を止めたときの AbortError は、失敗ではない(読み上げが重なって鳴る)
+            if (e instanceof DOMException && e.name === "AbortError") return;
             void pronounce(fallbackText);
           });
       };
       // 長さが分かる前に位置を変えると、iPhone の Safari では頭から再生されるので、読み込みを待つ
-      if (audio.readyState >= 1) begin();
+      if (audio.error) {
+        failedRef.current.add(src);
+        void pronounce(fallbackText);
+      } else if (audio.readyState >= 1) begin();
       else {
         audio.addEventListener("loadedmetadata", begin, { once: true });
-        audio.addEventListener("error", () => void pronounce(fallbackText), { once: true });
+        audio.addEventListener(
+          "error",
+          () => {
+            failedRef.current.add(src);
+            void pronounce(fallbackText);
+          },
+          { once: true },
+        );
       }
     },
     [stop],
