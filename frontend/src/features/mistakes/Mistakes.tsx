@@ -7,6 +7,18 @@ import FeatureShell from "../../shared/components/FeatureShell";
 import { TYPE_LABELS } from "../../shared/exams";
 import { messageOf } from "../../shared/errorMessage";
 import ListeningPlayer from "../listening/ListeningPlayer";
+import {
+  REASONS,
+  REASONS_BY_FEATURE,
+  filterByReason,
+  loadReasons,
+  reasonKey,
+  saveReasons,
+  summarizeReasons,
+  withReason,
+  type MistakeReason,
+  type ReasonMap,
+} from "./mistakeReasons";
 import { choiceIndex, latestMistakes, type Mistake } from "./mistakeRules";
 
 const TABS: { feature: PracticeFeature; label: string; reviewPath: string }[] = [
@@ -45,8 +57,37 @@ function Explanation({ text }: { text: string }) {
   return <p className="mt-2 text-sm text-slate-600 leading-relaxed whitespace-pre-wrap">{text}</p>;
 }
 
+interface ReasonProps {
+  reasons: ReasonMap;
+  onPick: (feature: PracticeFeature, itemId: string, questionNo: number, reason: MistakeReason) => void;
+}
+
+/** 間違えた理由を選ぶ(もう一度押すと取り消す)。どこが足りないかを数えて、対策に回すために使う */
+function ReasonPicker({ feature, itemId, questionNo, reasons, onPick }: ReasonProps & { feature: PracticeFeature; itemId: string; questionNo: number }) {
+  const current = reasons[reasonKey(feature, itemId, questionNo)];
+  return (
+    <div className="mt-3" role="group" aria-label="間違えた理由">
+      <p className="text-xs text-slate-500">間違えた理由</p>
+      <div className="mt-1 flex flex-wrap gap-1.5">
+        {REASONS_BY_FEATURE[feature].map((r) => (
+          <button
+            key={r}
+            aria-pressed={current === r}
+            onClick={() => onPick(feature, itemId, questionNo, r)}
+            className={`rounded-full border px-2.5 py-1 text-xs transition-colors ${
+              current === r ? "border-[#2463a8] bg-[#2463a8]/5 font-semibold text-slate-900" : "border-slate-200 text-slate-600 hover:bg-slate-50"
+            }`}
+          >
+            {REASONS[r].label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** 文法・語彙の1問 */
-function ChoiceMistake({ feature, id }: { feature: "grammar" | "vocab"; id: string }) {
+function ChoiceMistake({ feature, id, reasons, onPick }: ReasonProps & { feature: "grammar" | "vocab"; id: string }) {
   const [q, setQ] = useState<LocalChoiceQuestion | null | undefined>(undefined);
   useEffect(() => {
     let cancelled = false;
@@ -66,6 +107,7 @@ function ChoiceMistake({ feature, id }: { feature: "grammar" | "vocab"; id: stri
       <ChoiceList choices={q.choices.map((c) => c.text)} answer={q.answer} />
       <Explanation text={q.explanation} />
       {q.translation && <p className="mt-1 text-sm text-slate-500">訳: {q.translation}</p>}
+      <ReasonPicker feature={feature} itemId={id} questionNo={1} reasons={reasons} onPick={onPick} />
     </>
   );
 }
@@ -106,7 +148,7 @@ function RevealButton({ setId }: { setId: string }) {
 }
 
 /** 読解・リスニングの1セット(間違えた設問だけ、答えと解説を出す) */
-function SetMistake({ feature, mistake }: { feature: "reading" | "listening"; mistake: Mistake }) {
+function SetMistake({ feature, mistake, reasons, onPick }: ReasonProps & { feature: "reading" | "listening"; mistake: Mistake }) {
   const [set, setSet] = useState<LocalQuestionSet | null | undefined>(undefined);
   useEffect(() => {
     let cancelled = false;
@@ -153,6 +195,7 @@ function SetMistake({ feature, mistake }: { feature: "reading" | "listening"; mi
             </p>
             <ChoiceList choices={q.choices} answer={q.answer} />
             <Explanation text={q.explanation} />
+            <ReasonPicker feature={feature} itemId={mistake.itemId} questionNo={no} reasons={reasons} onPick={onPick} />
           </div>
         );
       })}
@@ -170,6 +213,16 @@ export default function Mistakes() {
   const [tab, setTab] = useState<PracticeFeature>("grammar");
   const [lists, setLists] = useState(() => Object.fromEntries(TABS.map((t) => [t.feature, mistakesOf(t.feature)])) as Record<PracticeFeature, Mistake[]>);
   const [limit, setLimit] = useState(PAGE);
+  const [reasons, setReasons] = useState<ReasonMap>(loadReasons);
+  const [reasonFilter, setReasonFilter] = useState<MistakeReason | null>(null);
+
+  const pickReason = (feature: PracticeFeature, itemId: string, questionNo: number, reason: MistakeReason) => {
+    setReasons((prev) => {
+      const next = withReason(prev, reasonKey(feature, itemId, questionNo), reason);
+      saveReasons(next);
+      return next;
+    });
+  };
 
   useEffect(() => {
     let cancelled = false;
@@ -184,7 +237,12 @@ export default function Mistakes() {
   }, []);
 
   const current = TABS.find((t) => t.feature === tab)!;
-  const items = lists[tab];
+  const all = lists[tab];
+  const summary = summarizeReasons(tab, all, reasons);
+  // 理由を付け直して、絞り込み中の理由の設問が無くなったら、絞り込みを外して全部出す
+  const activeFilter = reasonFilter && summary.counts.some((c) => c.reason === reasonFilter) ? reasonFilter : null;
+  const items = filterByReason(tab, all, reasons, activeFilter);
+  const topRemedy = summary.counts.length > 0 ? REASONS[summary.counts[0].reason].remedy : null;
 
   return (
     <FeatureShell title="間違えた問題" card>
@@ -199,6 +257,7 @@ export default function Mistakes() {
                 onClick={() => {
                   setTab(t.feature);
                   setLimit(PAGE);
+                  setReasonFilter(null);
                 }}
                 className={`rounded-md border px-3 py-2 text-sm transition-colors ${
                   tab === t.feature ? "border-[#2463a8] bg-[#2463a8]/5 font-semibold text-slate-900" : "border-slate-200 text-slate-700 hover:bg-slate-50"
@@ -209,20 +268,52 @@ export default function Mistakes() {
             ))}
           </div>
 
-          {items.length === 0 ? (
+          {all.length === 0 ? (
             <p className="text-sm text-slate-600">{current.label}の間違えた問題はありません。</p>
           ) : (
             <>
               <button onClick={() => navigate(current.reviewPath)} className="mb-4 text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors">
                 {current.label}の復習を解く
               </button>
+              {summary.counts.length > 0 && (
+                <div className="mb-4 rounded-md border border-slate-200 p-3" role="group" aria-label="理由の内訳">
+                  <p className="text-xs text-slate-500">間違えた理由の内訳(押すと、その理由の問題だけに絞ります)</p>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {summary.counts.map(({ reason, count }) => (
+                      <button
+                        key={reason}
+                        aria-pressed={activeFilter === reason}
+                        onClick={() => {
+                          setReasonFilter((f) => (f === reason ? null : reason));
+                          setLimit(PAGE);
+                        }}
+                        className={`rounded-full border px-2.5 py-1 text-xs transition-colors ${
+                          activeFilter === reason ? "border-[#2463a8] bg-[#2463a8]/5 font-semibold text-slate-900" : "border-slate-200 text-slate-700 hover:bg-slate-50"
+                        }`}
+                      >
+                        {REASONS[reason].label} <span className="font-mono">{count}</span>
+                      </button>
+                    ))}
+                  </div>
+                  {summary.untagged > 0 && <p className="mt-2 text-xs text-slate-500">理由を書いていない設問が {summary.untagged} 件あります。</p>}
+                  {topRemedy && (
+                    <p className="mt-2 text-sm text-slate-700">
+                      いちばん多い理由には、
+                      <button onClick={() => navigate(topRemedy.path)} className="text-[#2463a8] hover:underline">
+                        {topRemedy.label}
+                      </button>
+                      が役に立ちます。
+                    </p>
+                  )}
+                </div>
+              )}
               <ol className="space-y-4">
                 {items.slice(0, limit).map((m) => (
                   <li key={m.itemId} className="rounded-md border border-slate-200 p-4">
                     {tab === "grammar" || tab === "vocab" ? (
-                      <ChoiceMistake feature={tab} id={m.itemId} />
+                      <ChoiceMistake feature={tab} id={m.itemId} reasons={reasons} onPick={pickReason} />
                     ) : (
-                      <SetMistake feature={tab} mistake={m} />
+                      <SetMistake feature={tab} mistake={m} reasons={reasons} onPick={pickReason} />
                     )}
                   </li>
                 ))}

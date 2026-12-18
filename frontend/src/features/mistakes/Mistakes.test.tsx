@@ -57,6 +57,7 @@ function renderPage() {
 }
 
 beforeEach(() => {
+  localStorage.clear();
   vi.mocked(historyRows).mockImplementation((feature) => ROWS[feature]);
   vi.mocked(refreshHistory).mockResolvedValue();
   vi.mocked(findChoiceQuestion).mockResolvedValue({
@@ -104,6 +105,55 @@ describe("間違えた問題の一覧", () => {
     await userEvent.click(screen.getByRole("button", { name: "台本と和訳を見る" }));
     expect(await screen.findByText("M: I'll visit them.")).toBeTruthy();
     expect(fetchListeningReveal).toHaveBeenCalledWith("l0001");
+  });
+
+  it("間違えた理由を選んで保存し、もう一度押すと取り消す", async () => {
+    renderPage();
+    await screen.findByText("------- the delay, the launch went ahead.");
+    const word = screen.getByRole("button", { name: "語句を知らなかった" });
+    expect(word.getAttribute("aria-pressed")).toBe("false");
+
+    await userEvent.click(word);
+    expect(word.getAttribute("aria-pressed")).toBe("true");
+    expect(JSON.parse(localStorage.getItem("englishApp.mistakeReasons") ?? "{}")).toEqual({ "grammar:g0001#1": "word" });
+
+    await userEvent.click(word);
+    expect(word.getAttribute("aria-pressed")).toBe("false");
+    expect(JSON.parse(localStorage.getItem("englishApp.mistakeReasons") ?? "{}")).toEqual({});
+  });
+
+  it("理由の内訳を出し、押すとその理由の設問だけに絞り、いちばん多い理由の対策を案内する", async () => {
+    ROWS.listening = [
+      { itemId: "l0001", questionNo: 1, correct: false },
+      { itemId: "l0001", questionNo: 2, correct: false },
+      { itemId: "l0002", questionNo: 1, correct: false },
+    ];
+    vi.mocked(findQuestionSet).mockImplementation(async (_f, id) => ({ ...LISTENING_SET, id, title: id }));
+    renderPage();
+    await userEvent.click(screen.getByRole("tab", { name: "リスニング 2" }));
+    expect(screen.queryByRole("group", { name: "理由の内訳" })).toBeNull();
+
+    // 選択肢は設問ごとにあるので、各設問の「聞き取れなかった」を押す
+    const picks = await screen.findAllByRole("button", { name: "聞き取れなかった" });
+    expect(picks).toHaveLength(3);
+    await userEvent.click(picks[0]);
+    await userEvent.click(picks[1]);
+    await userEvent.click((await screen.findAllByRole("button", { name: "語句を知らなかった" }))[2]);
+
+    const summary = screen.getByRole("group", { name: "理由の内訳" });
+    expect(summary.textContent).toContain("聞き取れなかった 2");
+    expect(summary.textContent).toContain("語句を知らなかった 1");
+    expect(summary.textContent).toContain("ディクテーション");
+
+    await userEvent.click(screen.getByRole("button", { name: /^語句を知らなかった 1$/ }));
+    expect(screen.getAllByText(/^Q\d\./)).toHaveLength(1);
+
+    await userEvent.click(screen.getByRole("button", { name: /^語句を知らなかった 1$/ }));
+    expect(screen.getAllByText(/^Q\d\./)).toHaveLength(3);
+    ROWS.listening = [
+      { itemId: "l0001", questionNo: 2, correct: false },
+      { itemId: "l0001", questionNo: 1, correct: true },
+    ];
   });
 
   it("間違えた問題が無い技能は、その旨を出す", async () => {
