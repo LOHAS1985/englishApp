@@ -27,6 +27,7 @@ public class BackupService {
       "review_items",
       "speaking_records",
       "dictation_records",
+      "shadowing_records",
       "study_logs",
       "wordbook_words",
       "wordbook_bundled_deleted",

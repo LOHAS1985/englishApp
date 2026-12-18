@@ -60,7 +60,7 @@ describe("ホーム", () => {
     expect(names("試験対策").join()).toMatch(/TOEIC.*英検/);
     expect(within(screen.getByRole("group", { name: "単語帳" })).getByRole("button", { name: "4択" })).toBeTruthy();
     expect(within(screen.getByRole("region", { name: "語彙・文法" })).getByRole("button", { name: "文法の教科書" })).toBeTruthy();
-    expect(names("耳の練習")).toEqual(["音の聞き分け", "ディクテーション"]);
+    expect(names("耳の練習")).toEqual(["音の聞き分け", "ディクテーション", "シャドーイング"]);
     // 区分に入れないカードは、見出しなしで末尾に並ぶ
     const all = screen.getAllByRole("button").map((b) => b.textContent);
     expect(all.slice(-2)).toEqual(["間違えた問題", "物語"]);

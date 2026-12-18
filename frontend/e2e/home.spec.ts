@@ -141,7 +141,7 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await expect(menu.getByRole("button", { name: /^間違えた問題/ })).toBeVisible();
     // 学習メニューの中を、自然にまとまる3つの区分に分ける(間違えた問題・物語は区分に入れない)
     await expect(menu.getByRole("heading", { level: 3 })).toHaveText(["試験対策", "語彙・文法", "耳の練習"]);
-    await expect(menu.getByRole("region", { name: "耳の練習" }).getByRole("button")).toHaveText(["音の聞き分け", "ディクテーション"]);
+    await expect(menu.getByRole("region", { name: "耳の練習" }).getByRole("button")).toHaveText(["音の聞き分け", "ディクテーション", "シャドーイング"]);
     await expect(menu.getByRole("region", { name: "試験対策" }).getByRole("button", { name: /^物語/ })).toHaveCount(0);
     await page.locator("main, body").first().screenshot({ path: "test-results/home-desktop.png" });
 

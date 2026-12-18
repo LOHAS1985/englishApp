@@ -166,6 +166,7 @@ export default function Home() {
               <HomeSection title="耳の練習">
                 <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
                 <LinkCard label="ディクテーション" onClick={() => navigate("/dictation")} />
+                <LinkCard label="シャドーイング" onClick={() => navigate("/shadowing")} />
               </HomeSection>
               <HomeSection>
                 <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />

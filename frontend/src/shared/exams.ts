@@ -136,6 +136,7 @@ export const TYPE_LABELS: Record<string, string> = {
   "idiom-fill": "イディオム 穴埋め",
   "minimal-pair": "音の聞き分け",
   dictation: "ディクテーション",
+  shadowing: "シャドーイング",
   vocab: "語彙(英検 大問1)",
   "eiken-cloze": "英検 大問2",
   "eiken-long": "英検 大問3",
