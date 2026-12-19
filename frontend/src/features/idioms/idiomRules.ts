@@ -83,10 +83,26 @@ function kanjiBigrams(text: string): Set<string> {
   return out;
 }
 
-/** 2つの訳が、同じ漢字の語(2文字以上)を含むか。含めば、同じ意味の別のイディオムかもしれない */
+/** 訳を「、」で区切った言い方の一覧。かっこ書きと「〜」「～」を除く(「〜に関して、〜について」→「に関して」「について」) */
+function meaningParts(text: string): Set<string> {
+  return new Set(
+    text
+      .replace(/[(（][^)）]*[)）]/g, "")
+      .split("、")
+      .map((p) => p.replace(/[〜～]/g, "").trim())
+      .filter((p) => p !== ""),
+  );
+}
+
+/**
+ * 2つの訳が近い意味か。同じ漢字の語(2文字以上)を含むか、「、」で区切った言い方のどれかが同じなら近いとみなす
+ * (例: as if と as though は「まるで～のように」、so that と in order that は「～するために」。かなだけの訳は漢字で見分けられないため)
+ */
 export function similarMeaning(a: string, b: string): boolean {
   const x = kanjiBigrams(a);
   for (const g of kanjiBigrams(b)) if (x.has(g)) return true;
+  const parts = meaningParts(a);
+  for (const p of meaningParts(b)) if (parts.has(p)) return true;
   return false;
 }
 

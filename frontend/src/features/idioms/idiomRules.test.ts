@@ -131,6 +131,12 @@ describe("近い意味の訳は誤答に入れない", () => {
     expect(similarMeaning("〜に頼る", "〜に頼って暮らす")).toBe(false); // 漢字1文字だけの共通は見ない
   });
 
+  it("「、」で区切った言い方のどれかが同じ訳も、近い意味とみなす(かなだけの訳)", () => {
+    expect(similarMeaning("～するために、～できるように", "〜するために")).toBe(true);
+    expect(similarMeaning("～について、～に関して", "〜に関して")).toBe(true);
+    expect(similarMeaning("まるで～のように", "～のような")).toBe(false);
+  });
+
   it("近い意味の訳があっても、ほかに候補があれば誤答には使わない", () => {
     const list = [
       mk("answer", "〜を中止する"),
