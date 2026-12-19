@@ -9,7 +9,8 @@ export default function LevelBadge() {
 
   useEffect(() => {
     // 画面を移るたびに取り直し、解答した分の経験値を反映する(失敗してもヘッダーは表示する)
-    fetchLevel()
+    // ヘッダーの表示。画面は待たないので、遅くても起動中の通知を出さない
+    fetchLevel({ background: true })
       .then(setLevel)
       .catch(() => setLevel(null));
   }, []);

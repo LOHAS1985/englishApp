@@ -158,7 +158,10 @@ export function refreshHistory(feature: PracticeFeature): Promise<void> {
   if (running) return running;
   if (loadOutbox().some((e) => e.feature === feature)) return Promise.resolve();
   const sentBefore = sentCount;
-  const task = send(`/api/practice/history?feature=${feature}`, "履歴の取得に失敗しました")
+  // 出題は待たない裏の通信なので、遅くても起動中の通知を出さない(解いている途中に出て、待たされているように見えるため)
+  const task = send(`/api/practice/history?feature=${feature}`, "履歴の取得に失敗しました", undefined, undefined, {
+    background: true,
+  })
     .then((res) => res.json() as Promise<AnswerRow[]>)
     .then((rows) => {
       if (sentCount === sentBefore && !loadOutbox().some((e) => e.feature === feature)) saveHistory(feature, rows);
@@ -191,7 +194,10 @@ export function flushOutbox(): Promise<void> {
       const entry = loadOutbox().find((e) => !waiting.has(e.id));
       if (!entry) return;
       try {
-        await send(entry.path, "記録の保存に失敗しました", jsonBody("POST", entry.body));
+        // 解答の記録は裏で送る(画面は待たない)。送れていない間は「未送信の解答記録」の件数を出す
+        await send(entry.path, "記録の保存に失敗しました", jsonBody("POST", entry.body), undefined, {
+          background: true,
+        });
       } catch (e) {
         if (e instanceof HttpError && e.status === 404 && Date.now() - entry.createdAt < NOT_FOUND_RETRY_MS) {
           waiting.add(entry.id);

@@ -32,7 +32,9 @@ export async function fetchSpeakingSet(exclude?: string | null, resumeId?: strin
 
 /** 1セット取り組んだ(模範解答を見た)ことを学習ログに残す */
 export async function completeSpeakingSet(setId: string, durationSeconds: number) {
-  await send("/api/speaking/complete", "記録の保存に失敗しました", jsonBody("POST", { setId, durationSeconds }));
+  await send("/api/speaking/complete", "記録の保存に失敗しました", jsonBody("POST", { setId, durationSeconds }), undefined, {
+    background: true,
+  });
 }
 
 export interface SpeakingScoreResult {
@@ -73,6 +75,8 @@ export async function scoreSpeakingAnswer(
     "/api/speaking/score",
     { setId, part, transcript, speakingSeconds, audioWavBase64 },
     "採点に失敗しました",
+    // AI の採点は数十秒かかることがあり、画面が「採点中」を出すので、起動中の通知は出さない
+    { background: true },
   );
 }
 

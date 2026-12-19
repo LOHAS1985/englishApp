@@ -16,7 +16,8 @@ export function useSessionXp() {
 
   useEffect(() => {
     let cancelled = false;
-    fetchLevel()
+    // 学習を始めたときの経験値。画面は待たないので、遅くても起動中の通知を出さない
+    fetchLevel({ background: true })
       .then((l) => {
         if (!cancelled) baseline.current = { xp: l.totalXp, level: l.level };
       })

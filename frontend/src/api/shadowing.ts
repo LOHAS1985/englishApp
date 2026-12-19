@@ -28,5 +28,7 @@ export function fetchShadowingFeedback(setId: string, sentenceIndex: number, aud
     "/api/shadowing/feedback",
     { setId, sentenceIndex, audioWavBase64 },
     "AI のフィードバックを取得できませんでした",
+    // AI の判定は時間がかかることがあり、画面が「AI が聞いています」を出すので、起動中の通知は出さない
+    { background: true },
   );
 }

@@ -66,6 +66,25 @@ const errorResponse = (status: number) =>
   });
 
 describe("enqueueAnswer と flushOutbox", () => {
+  it("記録の送信は裏の通信なので、応答が遅くても「サーバーを起動しています」を出さない", async () => {
+    vi.useFakeTimers();
+    try {
+      let respond!: (r: Response) => void;
+      fetchMock.mockImplementation(() => new Promise<Response>((resolve) => (respond = resolve)));
+      const { enqueueAnswer, flushOutbox } = await loadOutbox();
+      const { isServerWaking, WAKING_NOTICE_MS } = await import("./http");
+
+      enqueueAnswer("grammar", "/api/grammar/answer", { questionId: "g1", choice: "B" }, [row("g1", false)]);
+      await vi.advanceTimersByTimeAsync(WAKING_NOTICE_MS * 3);
+      expect(isServerWaking()).toBe(false);
+
+      respond(okResponse());
+      await flushOutbox();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("送れた記録は送信待ちの列から消え、正しい内容で送られる", async () => {
     fetchMock.mockResolvedValue(okResponse());
     const { enqueueAnswer, flushOutbox, pendingCount } = await loadOutbox();

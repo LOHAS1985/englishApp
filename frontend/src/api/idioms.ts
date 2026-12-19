@@ -83,5 +83,8 @@ export function setIdiomColor(idiomId: string, color: IdiomColor) {
     `/api/idioms/${idiomId}/color`,
     "色の変更に失敗しました",
     jsonBody("PUT", { color }),
+    undefined,
+    // 画面は保存を待たずに色を変えるので、裏の通信として扱う(遅くても起動中の通知を出さない)
+    { background: true },
   );
 }

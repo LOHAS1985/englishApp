@@ -1,6 +1,6 @@
 /** 学習ログ・弱点・レベル・難易度の成績の API。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 
-import { getJson } from "./http";
+import { getJson, type SendOptions } from "./http";
 
 // 学習ログの集計と復習(間隔反復)
 /** 技能。story(物語・読書)は読解に入れず単独で数え、今日のメニューの技能の順位には入れない */
@@ -101,7 +101,9 @@ let backendCommitInFlight: Promise<string | null> | null = null;
 
 /** 動いているサーバーの commit(`/info`。画面の版と比べるのに使う)。取れなければ null。同時の呼び出しは1回に共有する */
 export function fetchBackendCommit() {
-  backendCommitInFlight ??= getJson<{ commit?: string }>("/info", "版の取得に失敗しました")
+  backendCommitInFlight ??= getJson<{ commit?: string }>("/info", "版の取得に失敗しました", undefined, undefined, {
+    background: true,
+  })
     .then((info) => info.commit ?? null)
     .catch(() => null)
     .finally(() => {
@@ -110,8 +112,9 @@ export function fetchBackendCommit() {
   return backendCommitInFlight;
 }
 
-export async function fetchLevel() {
-  return getJson<LevelSummary>("/api/level", "レベルの取得に失敗しました");
+/** options.background: ヘッダーのレベル表示など、画面が待たない取得。遅くても起動中の通知を出さない */
+export async function fetchLevel(options?: SendOptions) {
+  return getJson<LevelSummary>("/api/level", "レベルの取得に失敗しました", undefined, undefined, options);
 }
 
 /** 難易度4(難関)の成績。available は問題集の難易度4の数、answered・correct は解いた設問数と正解数 */

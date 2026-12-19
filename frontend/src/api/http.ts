@@ -159,6 +159,6 @@ export function jsonBody(method: "POST" | "PUT", body: unknown): RequestInit {
   };
 }
 
-export async function postJson<T>(path: string, body: unknown, fallbackError: string) {
-  return getJson<T>(path, fallbackError, jsonBody("POST", body));
+export async function postJson<T>(path: string, body: unknown, fallbackError: string, options?: SendOptions) {
+  return getJson<T>(path, fallbackError, jsonBody("POST", body), undefined, options);
 }

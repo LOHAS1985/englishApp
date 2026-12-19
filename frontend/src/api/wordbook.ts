@@ -121,7 +121,10 @@ export async function registerReadingWord(word: string, sentence: string) {
 }
 
 export async function setWordbookColor(id: number, color: WordbookColor) {
-  return getJson<WordbookWord>(`/api/wordbook/words/${id}/color`, "色の変更に失敗しました", jsonBody("PUT", { color }));
+  // 画面は保存を待たずに色を変えるので、裏の通信として扱う(遅くても起動中の通知を出さない)
+  return getJson<WordbookWord>(`/api/wordbook/words/${id}/color`, "色の変更に失敗しました", jsonBody("PUT", { color }), undefined, {
+    background: true,
+  });
 }
 
 export async function setWordbookMeaning(id: number, meaningJa: string) {

@@ -49,6 +49,8 @@ export async function scoreWritingAnswer(
     "/api/writing/score",
     { questionId, answer, durationSeconds },
     "採点に失敗しました",
+    // AI の採点は数十秒かかることがあり、画面が「採点中」を出すので、起動中の通知は出さない
+    { background: true },
   );
 }
 
