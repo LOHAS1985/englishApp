@@ -28,3 +28,8 @@ CLAUDE.md の「11. 要対応事項」から移した、対応済みの項目。
 
 ### 対応済み(20261207)
 - [x] テストが不足: 読解・リスニング・スピーキング・模試・履歴・バックアップの Controller の API テストと、模試(`Mock.tsx`・結果画面)・英検の語彙(`Vocab.tsx`)・イディオムの4択(`IdiomChoice.tsx`)・MyPage の学習時間とスピーキング履歴の欄の部品テスト、スマホ幅(360・390px)の横はみ出しの e2e(`mobile.spec.ts`)を追加
+
+### 対応済み(20261219)
+- [x] Render の不要な環境変数 `JWT_SECRET` / `ADMIN_REGISTRATION_SECRET` / `GUARDIAN_API_KEY` を削除した(利用者が対応)
+- [x] Render の Build Filters の Included Paths に `backend/**` を入れた(利用者が対応)
+- [x] cron-job.org による起動維持の ping は、運用をやめた(利用者の判断)
