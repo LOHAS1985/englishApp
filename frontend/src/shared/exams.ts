@@ -137,6 +137,7 @@ export const TYPE_LABELS: Record<string, string> = {
   "minimal-pair": "音の聞き分け",
   dictation: "ディクテーション",
   shadowing: "シャドーイング",
+  paraphrase: "言い換え",
   vocab: "語彙(英検 大問1)",
   "eiken-cloze": "英検 大問2",
   "eiken-long": "英検 大問3",

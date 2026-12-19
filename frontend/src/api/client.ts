@@ -16,3 +16,4 @@ export * from "./idioms";
 export * from "./minimalPairs";
 export * from "./dictation";
 export * from "./shadowing";
+export * from "./paraphrase";

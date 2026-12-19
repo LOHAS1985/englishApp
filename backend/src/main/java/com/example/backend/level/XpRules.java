@@ -66,7 +66,9 @@ public final class XpRules {
       // ディクテーションは1文を聞き直しながら書くので、1文に40秒ほどかかる
       Map.entry("dictation", 8),
       // シャドーイングは1文を聞いて声に出すので、ディクテーションと同じにする
-      Map.entry("shadowing", 8));
+      Map.entry("shadowing", 8),
+      // 言い換えは短い4択なので、語彙・Part 5 と同じにする
+      Map.entry("paraphrase", 8));
   static final int DEFAULT_BASE_XP = 10;
   /** 技能1つにつきのボーナスに数えない技能(物語。時間の経験値には入る) */
   static final Set<String> BONUS_EXCLUDED_SKILLS = Set.of("story");

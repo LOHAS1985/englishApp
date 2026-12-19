@@ -59,6 +59,7 @@ const SCREENS: [string, string][] = [
   ["文法の教科書", "/grammar-book"],
   ["物語", "/stories"],
   ["シャドーイング", "/shadowing"],
+  ["言い換えドリル", "/paraphrase"],
 ];
 
 /** 横にはみ出している要素(画面の幅より右にある要素)を、原因が分かるよう最大5つ返す */

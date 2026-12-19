@@ -74,6 +74,7 @@ english-app/
 | GET | `/api/dictation/history` | ディクテーションの最近の解答(新しい順・100件)。画面は聞き取れなかった語の一覧に使う |
 | POST | `/api/shadowing/answer` | シャドーイング(1文を声に出す練習)の記録。ブラウザの音声認識の文字起こし(`spoken`)を `DictationGrader` で英文と比べて `shadowing_records` と学習ログ(技能 speaking・形式 `shadowing`。語の8割以上が合えば正解)に保存し、一致した語の数を返す。文は `DictationBank` のもの。画面の送信待ちの列が送る |
 | POST | `/api/shadowing/feedback` | 録音(`audioWavBase64`。16kHz・モノラルの WAV の base64)を Gemini に聞かせ、発音・リズムの目安(`score` 0〜4・`unclearWords`・`feedback`・`tip`)を返す。録音は保存しない。利用者が押したときだけ呼ぶ |
+| POST | `/api/paraphrase/answer` | 言い換えドリルの解答を学習ログ(技能 reading・形式 `paraphrase`)に保存し、正誤を返す。出題・採点は画面が同梱の問題(`generated/paraphrase.json`)で行い、サーバーは同じ規則で採点し直す |
 | POST     | `/api/idioms/choice/answer`(`/fill/answer`) | イディオムの4択(日本語訳を選ぶ)・穴埋めの解答を学習ログに保存し、色と復習の状態(`idiom_progress`)に反映する。間違えると赤になる |
 | GET | `/api/idioms/history` | イディオムの最近の解答(直近10件、新しい順。学習ログの `idiom-choice`・`idiom-fill` から引く。メニューの「最近の解答」) |
 | GET / PUT | `/api/idioms/progress` / `/api/idioms/{id}/color` | イディオムの色(無色・赤・黄・青)と復習日の一覧 / 色の変更。出題の選び方は単語帳と同じ(画面の `idiomProgress.ts`) |

@@ -22,6 +22,11 @@ CLAUDE.md の要点の詳細。学習の方針を変えるときに読む。
   - 発音・リズムは、利用者が「AI に発音を聞いてもらう」を押したときだけ、録音(16kHz・モノラルの WAV。`recordingToWavBase64`)を `POST /api/shadowing/feedback` で Gemini に聞かせる。点(0〜4)・聞き取りにくかった語(英文にある語だけ採用)・日本語のコメントと次に試すことを返す。参考値で、録音は保存せず、無料枠を使うので毎回は呼ばない。
   - 記録は `POST /api/shadowing/answer`(送信待ちの列。サーバーも同じ規則で採点し直す)。`shadowing_records`(V31)と学習ログ(技能 speaking・形式 `shadowing`)に残す。経験値は1文を8(ディクテーションと同じ)。
   - イヤホンをつけて練習するよう画面で案内する(スピーカーの音が録音と音声認識に入ると、判定がずれるため)。
+- **言い換えドリル**: `/paraphrase`(`features/paraphrase/`、`backend/.../paraphrase/`、問題集 `questions/paraphrase/*.json`。2026-12-19。補助の練習で、今日のメニューには入れない)。
+  - TOEIC Part 7 の「closest in meaning to」、正解が本文の言い換えになっている設問、英検の長文の内容一致に効く。本文の表現と選択肢の表現を結びつける練習。
+  - 2種類の4択: 語句の言い換え(`kind: word`。英文の語句に下線を引き、最も近い意味を選ぶ。`target` は英文に1回だけ現れる)と、文の言い換え(`kind: sentence`。同じ内容を表す文を選ぶ)。
+  - 出題・採点は画面(`paraphraseRules.ts`。出題は一巡・重複なし)。間違えた問題は4問後に出し直す(音の聞き分けと同じ)。記録は `POST /api/paraphrase/answer`(送信待ちの列)で、学習ログの技能は reading。経験値は1問8(語彙と同じ)。
+  - 問題は Claude が作る(`docs/question-authoring.md`)。誤答は「別の句動詞」「逆の意味」「前置詞だけが同じ」など、取り違えやすいものにして、正解が2つ取れないようにする。正解が一番長い設問の割合は 40% まで(`ParaphraseTests`)。
 - **間違えた問題の一覧**: `/mistakes`(`features/mistakes/`。ホームの「見直し」から開く。2026-12-05)。
   - 文法・語彙・読解・リスニングで、最後に解いたときに間違えた問題(設問)を新しい順に出す(`mistakeRules.ts` の `latestMistakes`。あとで正解した設問は出さない)。
   - もとは出題用にブラウザへ保存している解答履歴(`outbox.ts` の `historyRows`。送信待ちの解答も含む)と同梱の問題集(`localQuestions.ts` の `findChoiceQuestion` / `findQuestionSet`)なので、サーバーを待たずに出る。
