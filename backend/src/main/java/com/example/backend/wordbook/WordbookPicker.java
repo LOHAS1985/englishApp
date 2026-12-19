@@ -101,7 +101,7 @@ final class WordbookPicker {
     List<WordbookWord> candidates = others.stream()
         .filter(w -> !WordForms.sameWord(w.getWord(), correct.getWord()))
         .filter(w -> w.getMeaningJa() != null && !w.getMeaningJa().isBlank()
-            && !w.getMeaningJa().equals(correct.getMeaningJa()))
+            && !choiceText(w.getMeaningJa()).equals(choiceText(correct.getMeaningJa())))
         .toList();
     // 類義語の訳を避けた候補だけで足りればそれを使い、足りなければ(単語帳が小さいとき)重なりを許す
     List<WordbookWord> distinctMeaning = candidates.stream()
@@ -132,8 +132,9 @@ final class WordbookPicker {
       boolean sameGroup = group != null && group.equals(group(w));
       boolean sameStyle = style == style(w.getMeaningJa());
       List<String> target = tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1));
-      if (!target.contains(w.getMeaningJa())) {
-        target.add(w.getMeaningJa());
+      String text = choiceText(w.getMeaningJa());
+      if (!target.contains(text)) {
+        target.add(text);
       }
     }
     List<String> picked = new ArrayList<>();
@@ -149,6 +150,27 @@ final class WordbookPicker {
       }
     }
     return List.copyOf(picked);
+  }
+
+  private static final java.util.regex.Pattern ENGLISH_PARENTHESIS =
+      java.util.regex.Pattern.compile("[(（][^)）]*[A-Za-z][^)）]*[)）]");
+
+  /**
+   * 4択の選択肢に出す訳。英字を含むかっこ書き(例:「（spectacles で）眼鏡」「(rely on で)」)を外す。
+   * かっこ書きに見出し語の綴りが入っていると、英単語と見比べるだけで正解が分かってしまうため。
+   * 正解・誤答の両方から同じように外す。外した残りが空になる訳は元のまま返す。
+   * 解答後の画面には、かっこ書きを含む元の訳(meaningJa)を出す。
+   */
+  public static String choiceText(String meaning) {
+    if (meaning == null) {
+      return null;
+    }
+    String text = ENGLISH_PARENTHESIS.matcher(meaning).replaceAll("")
+        .replaceAll("、{2,}", "、")
+        .replaceAll("^、|、$", "")
+        .replaceAll("\\s{2,}", " ")
+        .trim();
+    return text.isEmpty() ? meaning : text;
   }
 
   /** 訳の書き方の種類。0: かっこ書きなし、1: 日本語だけのかっこ書き(例:「(法律)を制定する」)、2: 英字を含むかっこ書き(例:「(on で)」) */

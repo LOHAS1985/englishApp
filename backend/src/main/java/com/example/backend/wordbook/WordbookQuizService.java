@@ -64,10 +64,10 @@ public class WordbookQuizService {
     List<WordbookWord> ready = wordService.ownedWords().stream().filter(WordbookWord::canAskChoice).toList();
     WordbookWord target = WordbookPicker.pick(ready, exclude, today(), random);
     List<String> choices = new ArrayList<>(WordbookPicker.distractors(target, ready, WRONG_CHOICES, random));
-    choices.add(target.getMeaningJa());
+    String answer = WordbookPicker.choiceText(target.getMeaningJa());
+    choices.add(answer);
     Collections.shuffle(choices, random);
-    return new ChoiceQuestionView(target.getId(), target.getWord(), choices, target.getLevel(),
-        target.getMeaningJa());
+    return new ChoiceQuestionView(target.getId(), target.getWord(), choices, target.getLevel(), answer);
   }
 
   @Transactional
@@ -77,9 +77,11 @@ public class WordbookQuizService {
       throw new IllegalArgumentException("この単語は訳がまだ揃っていないので、4択では答えられません");
     }
     String selected = request.selectedMeaning() == null ? "" : request.selectedMeaning().trim();
-    boolean correct = selected.equals(word.getMeaningJa());
+    // 選択肢はかっこ書きを外した訳(choiceText)。古い画面が元の訳を送ってきても正解にする
+    String answer = WordbookPicker.choiceText(word.getMeaningJa());
+    boolean correct = selected.equals(answer) || selected.equals(word.getMeaningJa());
     record("wordbook-choice", word, correct, request.durationSeconds());
-    return result(word, correct, word.getMeaningJa());
+    return result(word, correct, answer);
   }
 
   public FillQuestionView fillQuestion(Set<Long> exclude) {

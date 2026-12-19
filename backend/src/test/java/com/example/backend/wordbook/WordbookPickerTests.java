@@ -241,7 +241,8 @@ class WordbookPickerTests {
         withPos(8, "curb", "v", "を抑制する"));
     for (long seed = 0; seed < 30; seed++) {
       assertThat(WordbookPicker.distractors(correct, pool, 3, new Random(seed)))
-          .containsExactlyInAnyOrder("を(on に)基づかせる", "を(on に)基礎づける", "を(after で)模倣する");
+          // 選択肢では英字のかっこ書きを外して出す(choiceText)
+          .containsExactlyInAnyOrder("を基づかせる", "を基礎づける", "を模倣する");
     }
     // かっこ書きの無い正解には、かっこ書きの無い誤答だけを付ける
     WordbookWord plain = withPos(9, "abolish", "v", "を廃止する");
@@ -250,6 +251,34 @@ class WordbookPickerTests {
     for (long seed = 0; seed < 30; seed++) {
       assertThat(WordbookPicker.distractors(plain, pool2, 3, new Random(seed)))
           .containsExactlyInAnyOrder("を捨てる", "を押し上げる", "を抑制する");
+    }
+  }
+
+  @Test
+  void choiceTextDropsParenthesesThatShowTheEnglishWord() {
+    // 「（spectacles で）」のように見出し語の綴りが見えると、英単語と見比べるだけで正解が分かる
+    assertThat(WordbookPicker.choiceText("光景、見もの、（spectacles で）眼鏡")).isEqualTo("光景、見もの、眼鏡");
+    assertThat(WordbookPicker.choiceText("(rely on で)に頼る、を当てにする")).isEqualTo("に頼る、を当てにする");
+    assertThat(WordbookPicker.choiceText("（troops で）軍隊、部隊、群れ")).isEqualTo("軍隊、部隊、群れ");
+    assertThat(WordbookPicker.choiceText("もし～ならば、～という条件で（providing that も同じ）"))
+        .isEqualTo("もし～ならば、～という条件で");
+    // 日本語だけのかっこ書きと、かっこの外の英字(ATM・X線)は残す
+    assertThat(WordbookPicker.choiceText("(法律)を制定する")).isEqualTo("(法律)を制定する");
+    assertThat(WordbookPicker.choiceText("現金自動預け払い機、ATM")).isEqualTo("現金自動預け払い機、ATM");
+    assertThat(WordbookPicker.choiceText("(of で)")).isEqualTo("(of で)");
+  }
+
+  @Test
+  void distractorsNeverShowTheSameTextAsTheCorrectChoice() {
+    WordbookWord correct = withPos(1, "troop", "n", "（troops で）軍隊");
+    List<WordbookWord> pool = List.of(correct,
+        withPos(2, "army", "n", "軍隊"),
+        withPos(3, "apple", "n", "りんご"),
+        withPos(4, "desk", "n", "机"),
+        withPos(5, "pen", "n", "ペン"));
+    for (long seed = 0; seed < 20; seed++) {
+      assertThat(WordbookPicker.distractors(correct, pool, 3, new Random(seed)))
+          .containsExactlyInAnyOrder("りんご", "机", "ペン");
     }
   }
 
