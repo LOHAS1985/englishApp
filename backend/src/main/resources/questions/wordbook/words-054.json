@@ -1061,7 +1061,10 @@
     "example": {
       "en": "The company strongly denied the accusation that it had hidden safety problems from its customers.",
       "answer": "accusation",
-      "ja": "その会社は、安全上の問題を顧客に隠していたという非難を強く否定した。"
+      "ja": "その会社は、安全上の問題を顧客に隠していたという非難を強く否定した。",
+      "accept": [
+        "allegation"
+      ]
     },
     "senses": [
       {
@@ -1249,7 +1252,10 @@
     "example": {
       "en": "The bank is investigating an allegation that one of its employees leaked customer information.",
       "answer": "allegation",
-      "ja": "その銀行は、従業員の一人が顧客情報を漏らしたという申し立てを調査している。"
+      "ja": "その銀行は、従業員の一人が顧客情報を漏らしたという申し立てを調査している。",
+      "accept": [
+        "accusation"
+      ]
     },
     "senses": [
       {
