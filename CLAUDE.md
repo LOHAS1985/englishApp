@@ -210,7 +210,7 @@ SPRING_PROFILES_ACTIVE=prod SPRING_JPA_HIBERNATE_DDL_AUTO=validate ./mvnw test
 未完了だけを1行ずつ書く。詳しい手順・経緯は [docs/open-tasks.md](docs/open-tasks.md)。対応したら [docs/todo-archive.md](docs/todo-archive.md) に移す。
 
 ### 本人の作業が必要(コード外の設定)
-- [ ] 単語帳の同梱語 6,002 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
+- [ ] 単語帳の同梱語 5,920 語の意味・英文を人が確かめる(Claude が作成。公式リストではない)
 - [ ] 使う端末(最大5台)を登録し、管理画面で心当たりのない端末がないか確かめる(`APP_ACCESS_KEY` は設定済み)
 - [ ] アクセスログの週次レポートと学習記録のバックアップのメール(Secrets は設定済みで、2026-12-07 の定期実行は成功)が Gmail に届いているか、バックアップの添付がパスフレーズで復号できるかを確かめる
 

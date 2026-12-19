@@ -50,10 +50,12 @@ class BundledWordsTests {
 
   @Test
   void wordsAreUniqueEnglishHeadwords() {
-    // 英小文字の語。due to・as long as のような2語以上の語(空白1つで区切って5語まで)も入れてよい
+    // 英小文字の1語だけ。given that・in front of のような2語以上の語句はイディオム(questions/idioms)で扱う
+    // (登録した語は2語以上も入れられるが、同梱語には入れない。2026-12-20 に82語句を削除)
     Set<String> seen = new HashSet<>();
     for (BundledWord item : all) {
       assertThat(WordForms.isHeadword(item.word())).as(item.id() + " " + item.word() + " の形").isTrue();
+      assertThat(item.word()).as(item.id() + " " + item.word() + " は2語以上の語句").doesNotContain(" ");
       assertThat(seen.add(item.word().toLowerCase())).as("重複: " + item.word()).isTrue();
     }
   }

@@ -202,6 +202,8 @@ node scripts/questions/plan.js today 10  # 今日の作業(定期実行は10セ�
 
 **削除した語**: 今の目標(TOEIC 930・英検準1級)には早い難しい語は、2026-12-16 に456語を削除した(専門語・英検1級レベルの難語・準1級でも出る難しめの C1/C2 語227語と、CEFR-J B1〜B2 から足した語のうち水準4の229語)。JSON から語を消すと、次の起動で利用者の単語帳からも消える(`BundledWordSeeder`)。消した語の番号は詰めずに抜けたままにする(利用者の単語帳の語は番号で同梱語と結び付いているので、詰めると別の語に変わる)。新しい語は最大の番号の次から付ける。削除した語は足し直さない(227語の一覧は Claude Doc「単語帳 難しい語の一覧(2026年12月16日)」)。
 
+**1語だけにする**: 同梱語は1語の英単語だけ。given that・in front of・for example のような2語以上の語句は単語帳に入れず、イディオム(`questions/idioms`)で扱う(2026-12-20 に82語句を単語帳から削除した。`BundledWordsTests` が検出する)。
+
 ```json
 {"id": "w0202", "word": "hamper", "pos": "v", "level": 3, "meaningJa": "を妨げる",
  "example": {"en": "Heavy snow hampered rescue efforts ...", "answer": "hampered", "ja": "大雪が...救助活動を妨げた。", "accept": ["hindered"]},
