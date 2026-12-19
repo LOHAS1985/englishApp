@@ -98,14 +98,18 @@ final class WordbookPicker {
    * @throws IllegalArgumentException 候補が足りないとき
    */
   static List<String> distractors(WordbookWord correct, List<WordbookWord> others, int count, Random random) {
+    // 単語帳は約6,000語あり、Render の無料プラン(CPU 0.1)では出題のたびの計算が数秒になるので、
+    // 正解側の値は1回だけ求め、ほかの語は安い条件(訳の有無)から順に調べる
+    String correctText = choiceText(correct.getMeaningJa());
+    java.util.Set<String> correctKeys = meaningKeys(correct.getMeaningJa());
     List<WordbookWord> candidates = others.stream()
+        .filter(w -> w.getMeaningJa() != null && !w.getMeaningJa().isBlank())
+        .filter(w -> !choiceText(w.getMeaningJa()).equals(correctText))
         .filter(w -> !WordForms.sameWord(w.getWord(), correct.getWord()))
-        .filter(w -> w.getMeaningJa() != null && !w.getMeaningJa().isBlank()
-            && !choiceText(w.getMeaningJa()).equals(choiceText(correct.getMeaningJa())))
         .toList();
     // 類義語の訳を避けた候補だけで足りればそれを使い、足りなければ(単語帳が小さいとき)重なりを許す
     List<WordbookWord> distinctMeaning = candidates.stream()
-        .filter(w -> !overlaps(w.getMeaningJa(), correct.getMeaningJa())).toList();
+        .filter(w -> java.util.Collections.disjoint(meaningKeys(w.getMeaningJa()), correctKeys)).toList();
     List<String> picked = pickMeanings(correct, distinctMeaning, count, random);
     if (picked.size() < count) {
       picked = pickMeanings(correct, candidates, count, random);
@@ -127,18 +131,17 @@ final class WordbookPicker {
     String group = group(correct);
     int style = style(correct.getMeaningJa());
     // 0: 同じ品詞・同じ書き方、1: 同じ品詞・別の書き方、2: ほかの品詞・同じ書き方、3: ほかの品詞・別の書き方
-    List<List<String>> tiers = List.of(new ArrayList<>(), new ArrayList<>(), new ArrayList<>(), new ArrayList<>());
+    // 重複の確認は集合で行う(リストの contains だと語数の2乗の時間がかかる)
+    List<java.util.Set<String>> tiers = List.of(new java.util.LinkedHashSet<>(), new java.util.LinkedHashSet<>(),
+        new java.util.LinkedHashSet<>(), new java.util.LinkedHashSet<>());
     for (WordbookWord w : candidates) {
       boolean sameGroup = group != null && group.equals(group(w));
       boolean sameStyle = style == style(w.getMeaningJa());
-      List<String> target = tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1));
-      String text = choiceText(w.getMeaningJa());
-      if (!target.contains(text)) {
-        target.add(text);
-      }
+      tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1)).add(choiceText(w.getMeaningJa()));
     }
     List<String> picked = new ArrayList<>();
-    for (List<String> tier : tiers) {
+    for (java.util.Set<String> set : tiers) {
+      List<String> tier = new ArrayList<>(set);
       Collections.shuffle(tier, random);
       for (String meaning : tier) {
         if (picked.size() >= count) {
@@ -154,6 +157,11 @@ final class WordbookPicker {
 
   private static final java.util.regex.Pattern ENGLISH_PARENTHESIS =
       java.util.regex.Pattern.compile("[(（][^)）]*[A-Za-z][^)）]*[)）]");
+  private static final java.util.regex.Pattern REPEATED_COMMA = java.util.regex.Pattern.compile("、{2,}");
+  private static final java.util.regex.Pattern EDGE_COMMA = java.util.regex.Pattern.compile("^、|、$");
+  private static final java.util.regex.Pattern SPACES = java.util.regex.Pattern.compile("\\s{2,}");
+  private static final java.util.regex.Pattern PARENTHESIS = java.util.regex.Pattern.compile("[(（]([^)）]*)[)）]");
+  private static final java.util.regex.Pattern ANY_PARENTHESIS = java.util.regex.Pattern.compile("[(（].*?[)）]");
 
   /**
    * 4択の選択肢に出す訳。英字を含むかっこ書き(例:「（spectacles で）眼鏡」「(rely on で)」)を外す。
@@ -165,11 +173,13 @@ final class WordbookPicker {
     if (meaning == null) {
       return null;
     }
-    String text = ENGLISH_PARENTHESIS.matcher(meaning).replaceAll("")
-        .replaceAll("、{2,}", "、")
-        .replaceAll("^、|、$", "")
-        .replaceAll("\\s{2,}", " ")
-        .trim();
+    if (meaning.indexOf('(') < 0 && meaning.indexOf('（') < 0) {
+      return meaning;
+    }
+    String text = ENGLISH_PARENTHESIS.matcher(meaning).replaceAll("");
+    text = REPEATED_COMMA.matcher(text).replaceAll("、");
+    text = EDGE_COMMA.matcher(text).replaceAll("");
+    text = SPACES.matcher(text).replaceAll(" ").trim();
     return text.isEmpty() ? meaning : text;
   }
 
@@ -178,10 +188,10 @@ final class WordbookPicker {
     if (meaning == null) {
       return 0;
     }
-    java.util.regex.Matcher m = java.util.regex.Pattern.compile("[(（]([^)）]*)[)）]").matcher(meaning);
+    java.util.regex.Matcher m = PARENTHESIS.matcher(meaning);
     int style = 0;
     while (m.find()) {
-      style = Math.max(style, m.group(1).matches(".*[A-Za-z].*") ? 2 : 1);
+      style = Math.max(style, m.group(1).chars().anyMatch(c -> c < 128 && Character.isLetter(c)) ? 2 : 1);
     }
     return style;
   }
@@ -212,7 +222,7 @@ final class WordbookPicker {
       return keys;
     }
     for (String part : meaning.split("、")) {
-      String key = part.replaceAll("[(（].*?[)）]", "").trim();
+      String key = ANY_PARENTHESIS.matcher(part).replaceAll("").trim();
       if (key.startsWith("を") || key.startsWith("に")) {
         key = key.substring(1);
       }

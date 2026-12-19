@@ -131,13 +131,21 @@ final class WordForms {
   private WordForms() {
   }
 
+  // 4択の誤答を選ぶとき、単語帳の全語(約6,000語)について毎回呼ばれるので、正規表現は使い回す
+  private static final Pattern SPACES = Pattern.compile("\\s+");
+  private static final Pattern TRAILING_MARKS = Pattern.compile("[.,;:!?\"'。、]+$");
+  private static final Pattern LOWER_LETTERS = Pattern.compile("[a-z]+");
+  /** 変化形の作り置き(綴りを揃えた語 → 変化形)。同梱語と登録した語の数だけなので、上限を超えたら作り置かない */
+  private static final Map<String, Set<String>> INFLECTION_CACHE = new java.util.concurrent.ConcurrentHashMap<>();
+  private static final int INFLECTION_CACHE_LIMIT = 50_000;
+
   /** 答え合わせ・照合用に綴りを揃える(前後の空白、大文字小文字、末尾の記号を無視する) */
   static String normalize(String text) {
     if (text == null) {
       return "";
     }
-    String s = text.trim().toLowerCase(Locale.ROOT).replaceAll("\\s+", " ");
-    return s.replaceAll("[.,;:!?\"'。、]+$", "");
+    String s = SPACES.matcher(text.trim().toLowerCase(Locale.ROOT)).replaceAll(" ");
+    return TRAILING_MARKS.matcher(s).replaceAll("");
   }
 
   /** 同じ語の原形。不規則変化の形なら原形を返し、それ以外はそのまま */
@@ -149,6 +157,18 @@ final class WordForms {
   /** 原形から作れる変化形すべて(原形を含む)。原形でない語を渡したら、先に原形へ戻してから作る */
   static Set<String> inflectionsOf(String word) {
     String normalized = normalize(word);
+    Set<String> cached = INFLECTION_CACHE.get(normalized);
+    if (cached != null) {
+      return cached;
+    }
+    Set<String> forms = java.util.Collections.unmodifiableSet(buildInflections(normalized));
+    if (INFLECTION_CACHE.size() < INFLECTION_CACHE_LIMIT) {
+      INFLECTION_CACHE.put(normalized, forms);
+    }
+    return forms;
+  }
+
+  private static Set<String> buildInflections(String normalized) {
     int space = normalized.indexOf(' ');
     if (space > 0) {
       // 2語以上の語は先頭の語だけを変化させる(take over → took over・taking over)。due to のように先頭が
@@ -160,10 +180,10 @@ final class WordForms {
       }
       return forms;
     }
-    String lemma = lemmaOf(word);
+    String lemma = lemmaOf(normalized);
     Set<String> forms = new LinkedHashSet<>();
     forms.add(lemma);
-    if (!lemma.matches("[a-z]+")) {
+    if (!LOWER_LETTERS.matcher(lemma).matches()) {
       return forms;
     }
     forms.addAll(IRREGULAR_FORMS.getOrDefault(lemma, Set.of()));

@@ -1,5 +1,6 @@
 /** API の入り口。機能ごとのファイル(api/<機能>.ts)に分けてあり、ここからまとめて再エクスポートする */
-export { DEVICE_REGISTRATION_REQUIRED_EVENT, hasDeviceToken, saveDeviceToken } from "./http";
+export { DEVICE_REGISTRATION_REQUIRED_EVENT, hasDeviceToken, saveDeviceToken, waitWithNotice } from "./http";
+export type { SendOptions } from "./http";
 export { flushOutbox, pendingCount } from "./outbox";
 export * from "./common";
 export * from "./writing";

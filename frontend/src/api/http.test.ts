@@ -61,6 +61,27 @@ describe("send", () => {
     expect(changes).toEqual([true, false]);
   });
 
+  it("裏の通信(先読み)は遅くても通知を出さず、画面が待ち始めてから5秒で通知を出す", async () => {
+    let respond!: (r: Response) => void;
+    vi.stubGlobal("fetch", vi.fn(() => new Promise<Response>((resolve) => (respond = resolve))));
+    const { send, isServerWaking, waitWithNotice, WAKING_NOTICE_MS } = await load();
+
+    const background = send("/api/wordbook/quiz/choice", "失敗", undefined, undefined, { background: true });
+    await vi.advanceTimersByTimeAsync(WAKING_NOTICE_MS * 3);
+    expect(isServerWaking()).toBe(false);
+
+    // 「次の問題」を押して、先読みの結果を待ち始める
+    const waiting = waitWithNotice(background);
+    await vi.advanceTimersByTimeAsync(WAKING_NOTICE_MS - 1);
+    expect(isServerWaking()).toBe(false);
+    await vi.advanceTimersByTimeAsync(2);
+    expect(isServerWaking()).toBe(true);
+
+    respond(new Response("{}", { status: 200 }));
+    await waiting;
+    expect(isServerWaking()).toBe(false);
+  });
+
   it("すぐ応答が返れば、起動中の通知は出さない", async () => {
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response("{}", { status: 200 })));
     const { send, isServerWaking, subscribeServerWaking, WAKING_NOTICE_MS } = await load();

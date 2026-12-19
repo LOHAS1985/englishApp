@@ -93,4 +93,18 @@ describe("イディオムの穴埋め", () => {
 
     expect(screen.getByText(/ホームに戻るまでにすべて出しました/)).toBeTruthy();
   });
+
+  it("解答後は 1〜4 で色を切り替える(解答前の入力欄では数字をそのまま入力する)", async () => {
+    open();
+    const user = userEvent.setup();
+    const box = await screen.findByRole("textbox", { name: "空欄に入る語句" });
+    await user.type(box, "2");
+    expect((box as HTMLInputElement).value).toBe("2");
+    expect(vi.mocked(api.setIdiomColor)).not.toHaveBeenCalled();
+
+    await user.click(screen.getByRole("button", { name: "答えを見る" }));
+    await user.keyboard("4");
+    expect(screen.getByRole("button", { name: "青(覚えた)" }).getAttribute("aria-pressed")).toBe("true");
+    expect(vi.mocked(api.setIdiomColor)).toHaveBeenLastCalledWith("i003", "BLUE");
+  });
 });

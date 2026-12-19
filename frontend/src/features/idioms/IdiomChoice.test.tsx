@@ -86,7 +86,11 @@ describe("イディオムの4択(読み上げとキー操作)", () => {
     await user.keyboard("b");
     expect(screen.getByRole("status")).toBeTruthy();
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
-    await user.keyboard("1"); // 解答済みなので無視
+    await user.keyboard("1"); // 解答済みなので選び直さず、色を無色にする
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
+    await user.keyboard("3");
+    expect(screen.getByRole("button", { name: "黄(あいまい)" }).getAttribute("aria-pressed")).toBe("true");
+    await user.keyboard("e"); // 文字のキーは色に使わない
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
     await user.keyboard("{Enter}");
     expect(screen.queryByRole("status")).toBeNull();

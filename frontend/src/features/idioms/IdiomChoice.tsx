@@ -13,7 +13,7 @@ import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import PronounceButton from "../wordbook/PronounceButton";
 import { pronounce } from "../wordbook/pronounce";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
-import { LEVEL_LABELS } from "../wordbook/wordbookRules";
+import { COLOR_ORDER, LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
@@ -116,6 +116,13 @@ export default function IdiomChoice() {
       },
       onEnter: () => {
         if (result && idioms) show(idioms);
+      },
+      // 解答後は 1〜4 で色を切り替える(単語帳と同じ)
+      onNumber: (n) => {
+        const next = COLOR_ORDER[n - 1];
+        if (!result || !current || !next) return false;
+        idiomProgress.changeColor(current.id, next);
+        return true;
       },
     };
   });

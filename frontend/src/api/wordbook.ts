@@ -1,7 +1,7 @@
 /** 単語帳の API(色・出題・登録・統計)。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 
 import { fetchHistory } from "./common";
-import { getJson, jsonBody, postJson, send } from "./http";
+import { getJson, jsonBody, postJson, send, type SendOptions } from "./http";
 
 // 単語帳(英単語の色・出題・登録)。色は利用者が手動で付け、出題の頻度に使う
 export type WordbookColor = "NONE" | "BLUE" | "YELLOW" | "RED";
@@ -141,10 +141,13 @@ export async function deleteWordbookWord(id: number) {
   await send(`/api/wordbook/words/${id}`, "削除に失敗しました", { method: "DELETE" });
 }
 
-export async function fetchWordbookChoice(exclude: number[]) {
+export async function fetchWordbookChoice(exclude: number[], options?: SendOptions) {
   return getJson<WordbookChoiceQuestion>(
     `/api/wordbook/quiz/choice?${wordbookExclude(exclude)}`,
     "問題の取得に失敗しました",
+    undefined,
+    undefined,
+    options,
   );
 }
 
@@ -156,10 +159,13 @@ export async function submitWordbookChoice(wordId: number, selectedMeaning: stri
   );
 }
 
-export async function fetchWordbookFill(exclude: number[]) {
+export async function fetchWordbookFill(exclude: number[], options?: SendOptions) {
   return getJson<WordbookFillQuestion>(
     `/api/wordbook/quiz/fill?${wordbookExclude(exclude)}`,
     "問題の取得に失敗しました",
+    undefined,
+    undefined,
+    options,
   );
 }
 

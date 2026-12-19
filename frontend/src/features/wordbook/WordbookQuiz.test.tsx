@@ -8,6 +8,7 @@ import {
   fetchWordbookFill,
   submitWordbookChoice,
   submitWordbookFill,
+  setWordbookColor,
   type WordbookAnswerResult,
   type WordbookChoiceQuestion,
 } from "../../api/client";
@@ -22,6 +23,7 @@ vi.mock("../../api/client", () => ({
   submitWordbookChoice: vi.fn(),
   submitWordbookFill: vi.fn(),
   setWordbookColor: vi.fn(),
+  waitWithNotice: <T,>(promise: Promise<T>) => promise,
 }));
 
 const question = (wordId: number, word: string): WordbookChoiceQuestion => ({
@@ -426,5 +428,28 @@ describe("単語帳: 終了する", () => {
 
     const end = await screen.findByRole("button", { name: "終了する" });
     expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+  });
+});
+
+describe("単語帳の4択: 数字キーで色を切り替える", () => {
+  it("解答後は 1〜4 で色(無色・赤・黄・青)を切り替え、選択肢は選び直さない", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce(question(1, "defer"))
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(setWordbookColor).mockReset().mockResolvedValue({} as never);
+    renderQuiz();
+    const user = userEvent.setup();
+    await screen.findByText("defer");
+
+    await user.keyboard("1"); // 解答前は選択肢を選ぶ
+    expect(submitWordbookChoice).toHaveBeenCalledTimes(1);
+    await screen.findByRole("button", { name: "次の問題" });
+
+    await user.keyboard("4");
+    await waitFor(() => expect(setWordbookColor).toHaveBeenCalledWith(1, "BLUE"));
+    expect(screen.getByRole("button", { name: "青(覚えた)" }).getAttribute("aria-pressed")).toBe("true");
+    await user.keyboard("2");
+    await waitFor(() => expect(setWordbookColor).toHaveBeenLastCalledWith(1, "RED"));
+    expect(submitWordbookChoice).toHaveBeenCalledTimes(1);
   });
 });

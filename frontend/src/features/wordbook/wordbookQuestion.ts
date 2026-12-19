@@ -1,4 +1,10 @@
-import { fetchWordbookChoice, fetchWordbookFill, type WordbookChoiceQuestion, type WordbookFillQuestion } from "../../api/client";
+import {
+  fetchWordbookChoice,
+  fetchWordbookFill,
+  type SendOptions,
+  type WordbookChoiceQuestion,
+  type WordbookFillQuestion,
+} from "../../api/client";
 
 export type Kind = "choice" | "fill";
 
@@ -7,8 +13,8 @@ export type Question =
   | { kind: "fill"; data: WordbookFillQuestion };
 
 /** 直近に出した語(exclude)を避けて1問取る */
-export function fetchQuestion(kind: Kind, exclude: number[]): Promise<Question> {
+export function fetchQuestion(kind: Kind, exclude: number[], options?: SendOptions): Promise<Question> {
   return kind === "fill"
-    ? fetchWordbookFill(exclude).then((data) => ({ kind, data }))
-    : fetchWordbookChoice(exclude).then((data) => ({ kind, data }));
+    ? fetchWordbookFill(exclude, options).then((data) => ({ kind, data }))
+    : fetchWordbookChoice(exclude, options).then((data) => ({ kind, data }));
 }

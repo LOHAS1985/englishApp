@@ -6,6 +6,7 @@ import {
   setWordbookColor,
   submitWordbookChoice,
   submitWordbookFill,
+  waitWithNotice,
   type WordbookAnswerResult,
   type WordbookColor,
 } from "../../api/client";
@@ -16,7 +17,7 @@ import AnswerResultPanel from "./AnswerResultPanel";
 import { type Kind, type Question, fetchQuestion } from "./wordbookQuestion";
 import PronounceButton from "./PronounceButton";
 import { pronounce } from "./pronounce";
-import { LEVEL_LABELS } from "./wordbookRules";
+import { COLOR_ORDER, LEVEL_LABELS } from "./wordbookRules";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
@@ -72,7 +73,11 @@ export default function WordbookQuiz() {
     setQuestion(next);
     setCount((c) => c + 1);
     // 表示中の語も出した語に入っているので、先読みで同じ語は選ばれない
-    prefetchRef.current = { kind: next.kind, promise: fetchQuestion(next.kind, shownIds()).catch(() => null) };
+    // 先読みは裏の通信なので、遅くても起動中の通知を出さない(答えを読んでいる間に出て、待たされているように見えるため)
+    prefetchRef.current = {
+      kind: next.kind,
+      promise: fetchQuestion(next.kind, shownIds(), { background: true }).catch(() => null),
+    };
   };
 
   // 画面を開いたとき(形式が変わったとき)に最初の1問を出す
@@ -114,7 +119,8 @@ export default function WordbookQuiz() {
     setLoading(true);
     try {
       // 先読みが失敗していたら(null)、その場で取り直す
-      show((prefetched ? await prefetched : null) ?? (await fetchQuestion(kind, shownIds())));
+      // 先読みがまだ終わっていなければ、ここから待つことになるので、待たせている間だけ通知を出す
+      show((prefetched ? await waitWithNotice(prefetched) : null) ?? (await fetchQuestion(kind, shownIds())));
     } catch (e) {
       setQuestion(null);
       setError(messageOf(e, "出題に失敗しました"));
@@ -184,22 +190,6 @@ export default function WordbookQuiz() {
     if (question?.kind === "choice") void pronounce(question.data.word);
   }, [question]);
 
-  // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)
-  const keyActions = useRef<QuizKeyActions>({});
-  useEffect(() => {
-    keyActions.current = {
-      onChoice: (index) => {
-        if (question?.kind !== "choice" || result) return;
-        const choice = question.data.choices[index];
-        if (choice !== undefined) void answerChoice(choice);
-      },
-      onEnter: () => {
-        if (result) void nextQuestion();
-      },
-    };
-  });
-  useQuizKeys(!loading && !error && question !== null && !submitting, keyActions);
-
   /** 色を保存している途中か。保存が終わるまで、続けて変えない */
   const colorPendingRef = useRef(false);
 
@@ -219,6 +209,29 @@ export default function WordbookQuiz() {
       colorPendingRef.current = false;
     }
   };
+
+  // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)。解答後は 1〜4 で色
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (index) => {
+        if (question?.kind !== "choice" || result) return;
+        const choice = question.data.choices[index];
+        if (choice !== undefined) void answerChoice(choice);
+      },
+      onEnter: () => {
+        if (result) void nextQuestion();
+      },
+      // 解答後は 1〜4 で色を切り替える(色のボタンと同じ並び: 無色・赤・黄・青)
+      onNumber: (n) => {
+        const next = COLOR_ORDER[n - 1];
+        if (!result || !next) return false;
+        void changeColor(next);
+        return true;
+      },
+    };
+  });
+  useQuizKeys(!loading && !error && question !== null && !submitting, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">

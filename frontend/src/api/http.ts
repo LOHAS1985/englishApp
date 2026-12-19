@@ -65,10 +65,42 @@ export function subscribeServerWaking(listener: () => void) {
 export const isServerWaking = () => slowRequests > 0;
 
 /**
+ * 通信の付け足しの指定。background は、利用者が待っていない裏の通信(次の問題の先読みなど)。
+ * 遅くても「サーバーを起動しています」を出さない(答えを読んでいる間に出て、待たされているように見えるため)。
+ * 裏の通信の結果を待つことになったら、waitWithNotice で包んで、待たせている間だけ通知を出す
+ */
+export type SendOptions = { background?: boolean };
+
+/** 画面が裏の通信(background)の結果を待つ。5秒たっても終わらなければ、起動中の通知を出す */
+export async function waitWithNotice<T>(promise: Promise<T>): Promise<T> {
+  let slow = false;
+  const slowTimer = setTimeout(() => {
+    slow = true;
+    slowRequests++;
+    notifySlow();
+  }, WAKING_NOTICE_MS);
+  try {
+    return await promise;
+  } finally {
+    clearTimeout(slowTimer);
+    if (slow) {
+      slowRequests--;
+      notifySlow();
+    }
+  }
+}
+
+/**
  * API を呼ぶ。待ちの上限(timeoutMs)を超えたら打ち切る。通信の失敗は、ブラウザの英語のメッセージ(Failed to fetch など)
  * ではなく日本語の文言にする。5秒たっても応答がなければ、サーバー起動中の通知を出す。
  */
-export async function send(path: string, fallbackError: string, init?: RequestInit, timeoutMs = REQUEST_TIMEOUT_MS) {
+export async function send(
+  path: string,
+  fallbackError: string,
+  init?: RequestInit,
+  timeoutMs = REQUEST_TIMEOUT_MS,
+  options: SendOptions = {},
+) {
   const headers = new Headers(init?.headers);
   const token = loadDeviceToken();
   if (token) headers.set("X-Device-Token", token);
@@ -76,11 +108,13 @@ export async function send(path: string, fallbackError: string, init?: RequestIn
   const controller = new AbortController();
   const timeoutTimer = setTimeout(() => controller.abort(), timeoutMs);
   let slow = false;
-  const slowTimer = setTimeout(() => {
-    slow = true;
-    slowRequests++;
-    notifySlow();
-  }, WAKING_NOTICE_MS);
+  const slowTimer = options.background
+    ? undefined
+    : setTimeout(() => {
+        slow = true;
+        slowRequests++;
+        notifySlow();
+      }, WAKING_NOTICE_MS);
   let res: Response;
   try {
     res = await fetch(`${API_BASE}${path}`, { ...init, headers, signal: controller.signal });
@@ -106,8 +140,14 @@ export async function send(path: string, fallbackError: string, init?: RequestIn
   return res;
 }
 
-export async function getJson<T>(path: string, fallbackError: string, init?: RequestInit, timeoutMs?: number) {
-  const res = await send(path, fallbackError, init, timeoutMs);
+export async function getJson<T>(
+  path: string,
+  fallbackError: string,
+  init?: RequestInit,
+  timeoutMs?: number,
+  options?: SendOptions,
+) {
+  const res = await send(path, fallbackError, init, timeoutMs, options);
   return res.json() as Promise<T>;
 }
 

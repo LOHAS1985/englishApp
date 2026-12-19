@@ -10,7 +10,8 @@ import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
-import { LEVEL_LABELS } from "../wordbook/wordbookRules";
+import { COLOR_ORDER, LEVEL_LABELS } from "../wordbook/wordbookRules";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
@@ -84,6 +85,20 @@ export default function IdiomFill() {
   useEffect(() => {
     if (result) nextButtonRef.current?.focus();
   }, [result]);
+
+  // キーボード: 解答後は 1〜4 で色を切り替える(単語帳と同じ。解答前は入力欄なので数字は入力に使う)
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onNumber: (n) => {
+        const next = COLOR_ORDER[n - 1];
+        if (!result || !current || !next) return false;
+        idiomProgress.changeColor(current.id, next);
+        return true;
+      },
+    };
+  });
+  useQuizKeys(!!current && !!result, keyActions);
 
   /** 採点は画面で行い、記録は裏で送る。答えを見るときは空の答えを送る(不正解として記録する) */
   const submit = (answer: string, revealed: boolean) => {
