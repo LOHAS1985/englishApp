@@ -98,6 +98,22 @@ class WordbookEditTests {
   @Test
   void listStillWorksWithEditedWords() {
     when(repository.findByUserIdOrderByIdAsc(USER)).thenReturn(List.of(word));
+    when(repository.signature(USER)).thenReturn(new WordbookWordRepository.Signature() {
+      @Override
+      public long getCount() {
+        return 1;
+      }
+
+      @Override
+      public long getMaxId() {
+        return 5;
+      }
+
+      @Override
+      public java.time.LocalDateTime getMaxUpdatedAt() {
+        return null;
+      }
+    });
     assertThat(service.list(null, null)).hasSize(1);
   }
 }

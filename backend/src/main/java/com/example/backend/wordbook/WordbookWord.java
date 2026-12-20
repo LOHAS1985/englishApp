@@ -3,6 +3,7 @@ package com.example.backend.wordbook;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.concurrent.atomic.AtomicLong;
 
 /** 単語帳の1語。同梱語・読解から登録した語・手動で登録した語のいずれも同じ表に持つ */
 @Entity
@@ -102,6 +103,23 @@ public class WordbookWord {
 
   @Column(name = "updated_at", nullable = false)
   private LocalDateTime updatedAt;
+
+  /**
+   * この実行の中で語を保存・削除した回数。WordbookService の一覧のキャッシュの印に入れる
+   * (更新日時は同じ時刻に2語を変えると最大値が変わらないことがあるので、それを補う)
+   */
+  private static final AtomicLong CHANGES = new AtomicLong();
+
+  static long changeCount() {
+    return CHANGES.get();
+  }
+
+  @PostPersist
+  @PostUpdate
+  @PostRemove
+  void countChange() {
+    CHANGES.incrementAndGet();
+  }
 
   protected WordbookWord() {
   }

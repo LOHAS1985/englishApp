@@ -31,12 +31,12 @@ public class WordbookUnlockService {
   /** 解放前の語が残っていれば、すべて解放する。単語帳を開くたびに呼ばれる(残っていなければ何もしない) */
   @Transactional
   public void releaseIfDue() {
-    List<WordbookWord> locked = repository.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId()).stream()
-        .filter(w -> !w.isUnlocked())
-        .toList();
-    if (locked.isEmpty()) {
+    Long userId = currentUserProvider.getCurrentUserId();
+    // 単語帳を開くたび・出題のたびに呼ばれるので、まず件数だけを確かめる(全語の読み込みは解放するときだけ)
+    if (!repository.existsByUserIdAndUnlockedFalse(userId)) {
       return;
     }
+    List<WordbookWord> locked = repository.findByUserIdAndUnlockedFalseOrderByIdAsc(userId);
     locked.forEach(w -> {
       w.setUnlocked(true);
       repository.save(w);

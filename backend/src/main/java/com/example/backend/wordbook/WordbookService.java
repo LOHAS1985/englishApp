@@ -1,5 +1,6 @@
 package com.example.backend.wordbook;
 
+import com.example.backend.common.SignatureCache;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.wordbook.BundledWordBank.Sense;
 import com.example.backend.wordbook.WordbookWord.Source;
@@ -30,6 +31,16 @@ public class WordbookService {
   private final CurrentUserProvider currentUserProvider;
   private final BundledWordBank bundledWords;
   private final WordbookEnrichmentService enrichment;
+  /**
+   * 出せる単語の一覧のキャッシュ。出題1問ごと・一覧・統計のたびに全語(約6,000語)を DB から読むと、
+   * CPU 0.1 の本番で待ちが長くなるので、語が変わるまで読み直さない。中の語は読むだけに使い、変えないこと
+   * (変えるときは owned(id) で読み直した語を変えて保存する)
+   */
+  private final SignatureCache<List<WordbookWord>> ownedCache = new SignatureCache<>();
+
+  /** キャッシュの印。DB の件数・最大 ID・最大の更新日時と、この実行での保存・削除の回数 */
+  private record OwnedKey(Long userId, long count, long maxId, LocalDateTime maxUpdatedAt, long changes) {
+  }
 
   public WordbookService(WordbookWordRepository repository, DeletedBundledWordRepository deletedBundled,
       WordbookUnlockService unlocks, CurrentUserProvider currentUserProvider, BundledWordBank bundledWords,
@@ -61,7 +72,14 @@ public class WordbookService {
    */
   public List<WordbookWord> ownedWords() {
     unlocks.releaseIfDue();
-    return allOwnedWords().stream().filter(WordbookWord::isUnlocked).toList();
+    Long userId = currentUserProvider.getCurrentUserId();
+    // 印を先に読んでから全件を読む(読む間に語が変わっても、次の呼び出しで印が変わって読み直される)
+    long changes = WordbookWord.changeCount();
+    WordbookWordRepository.Signature signature = repository.signature(userId);
+    OwnedKey key = new OwnedKey(userId, signature.getCount(), signature.getMaxId(), signature.getMaxUpdatedAt(),
+        changes);
+    return ownedCache.get(key, () -> List.copyOf(
+        repository.findByUserIdOrderByIdAsc(userId).stream().filter(WordbookWord::isUnlocked).toList()));
   }
 
   /** 利用者の語すべて(解放前の同梱語を含む)。重複の確認や、同梱語の投入に使う */
