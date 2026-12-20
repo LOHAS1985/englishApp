@@ -164,5 +164,6 @@ describe("近い意味の訳は誤答に入れない", () => {
       expect(options).toHaveLength(4);
       for (const o of options) if (o.id !== i.id) expect(similarMeaning(o.meaningJa, i.meaningJa)).toBe(false);
     }
-  });
+    // 全語句(900語句あまり)の4択を作るので、CI では既定の5秒を超えることがある
+  }, 30_000);
 });
