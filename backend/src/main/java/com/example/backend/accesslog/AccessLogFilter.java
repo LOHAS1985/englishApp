@@ -4,6 +4,7 @@ import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
@@ -19,7 +20,9 @@ public class AccessLogFilter extends OncePerRequestFilter {
   private final AccessLogService accessLogService;
   private final ErrorEventService errorEvents;
 
-  public AccessLogFilter(AccessLogService accessLogService, ErrorEventService errorEvents) {
+  // フィルタはサーバーが接続を受け付ける前に作られる。どちらも DB を使うので、@Lazy で最初の /api 呼び出しまで作らない
+  // (DB の接続・Flyway・Hibernate の準備を、ポートが開いた後に回して起動を速くする)
+  public AccessLogFilter(@Lazy AccessLogService accessLogService, @Lazy ErrorEventService errorEvents) {
     this.accessLogService = accessLogService;
     this.errorEvents = errorEvents;
   }

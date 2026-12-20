@@ -66,7 +66,9 @@ public class AccessLogService {
       });
   private long dropped;
 
-  public AccessLogService(AccessLogRepository repository, GeoIpService geoIpService, AppStateRepository states,
+  // 起動時(ポートが開く前)に作られるので、DB と地域の推定の部品は @Lazy にして、使うときまで作らない(起動を速くする)
+  public AccessLogService(@Lazy AccessLogRepository repository, @Lazy GeoIpService geoIpService,
+      @Lazy AppStateRepository states,
       @Value("${access-log.retention-days:90}") int retentionDays) {
     this.repository = repository;
     this.geoIpService = geoIpService;

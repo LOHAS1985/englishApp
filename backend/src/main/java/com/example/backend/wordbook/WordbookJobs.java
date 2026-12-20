@@ -35,9 +35,11 @@ public class WordbookJobs {
   private final WordbookTranslationService translationService;
   private final AppStateRepository states;
 
-  public WordbookJobs(BundledWordSeeder seeder, WordbookScheduleBackfill scheduleBackfill,
-      WordbookExampleRepair exampleRepair, WordbookEnrichmentService enrichment,
-      WordbookTranslationService translationService, AppStateRepository states) {
+  // 起動時(ポートが開く前)に作られるので、DB を使う部品はすべて @Lazy にして、使うとき(起動の処理・定期処理)まで作らない。
+  // DB の接続・Flyway・Hibernate の準備をポートが開いた後に回し、Render の起動を速くする
+  public WordbookJobs(@Lazy BundledWordSeeder seeder, @Lazy WordbookScheduleBackfill scheduleBackfill,
+      @Lazy WordbookExampleRepair exampleRepair, @Lazy WordbookEnrichmentService enrichment,
+      @Lazy WordbookTranslationService translationService, @Lazy AppStateRepository states) {
     this.seeder = seeder;
     this.scheduleBackfill = scheduleBackfill;
     this.exampleRepair = exampleRepair;

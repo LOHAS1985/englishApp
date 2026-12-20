@@ -4,6 +4,7 @@ import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
@@ -24,19 +25,22 @@ public class DeviceFilter extends OncePerRequestFilter {
 
   private final DeviceService deviceService;
 
-  public DeviceFilter(DeviceService deviceService) {
+  // フィルタはサーバーが接続を受け付ける前に作られる。DeviceService は DB を使うので、@Lazy で最初の /api 呼び出しまで作らない
+  // (DB の接続・Flyway・Hibernate の準備を、ポートが開いた後に回して起動を速くする)
+  public DeviceFilter(@Lazy DeviceService deviceService) {
     this.deviceService = deviceService;
   }
 
   @Override
   protected boolean shouldNotFilter(HttpServletRequest request) {
     String path = request.getRequestURI();
-    return !deviceService.enabled()
-        || "OPTIONS".equals(request.getMethod())
+    // パスで決まる除外を先に判定し、/health などでは DeviceService を作らない
+    return "OPTIONS".equals(request.getMethod())
         || !path.startsWith("/api/")
         || path.startsWith("/api/access-logs")
         || path.startsWith("/api/backup")
-        || path.equals("/api/devices/register");
+        || path.equals("/api/devices/register")
+        || !deviceService.enabled();
   }
 
   @Override
