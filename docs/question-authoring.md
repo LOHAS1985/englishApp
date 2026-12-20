@@ -208,8 +208,8 @@ node scripts/questions/plan.js today 10  # 今日の作業(定期実行は10セ�
 
 **単語帳とイディオムの分け方**(2026-12-20 に利用者が決めた決まり): **句全体で一つの名詞になる語句(複合名詞)は単語帳、それ以外の2語以上の語句はイディオム**で扱う。
 - 単語帳: 2語以上で一つの物や事を指す名詞。climate change・credit card・real estate など(品詞 `pos` は `n`)。
-- イディオム(`questions/idioms`): 文の中でつなぐ働きをする語句(given that・due to・as long as・in front of)、句動詞(take over)、慣用表現(in charge of・upside down)、名詞以外の語句(de facto・environmentally friendly)。
-- 迷ったとき: a・the を付けて名詞として使えるなら単語帳、後ろに名詞や文を続けて使うならイディオム。
+- イディオム(`questions/idioms`): 文の中でつなぐ働きをする語句(given that・due to・as long as・in front of)、句動詞(take over)、慣用表現(in charge of・upside down)、名詞以外の語句(de facto・environmentally friendly)、**比喩の名詞句**(a red herring・a piece of cake・the bottom line・a white lie など、語の文字どおりの意味から全体の意味が出てこない名詞句。2026-12-20 に利用者が決めた)。
+- 迷ったとき: 文字どおりの意味の名詞句で、a・the を付けて名詞として使えるなら単語帳、比喩の名詞句か、後ろに名詞や文を続けて使うならイディオム。
 - 同じ語句を両方に入れない。`BundledWordsTests` が、2語以上の同梱語は品詞が名詞か、イディオムと重なっていないかを検査する(2026-12-20 に前置詞句・接続句など82件を単語帳から削除してイディオムへ移し、同じ日に CEFR-J B1〜B2 の複合名詞39語(w7005〜w7043)を単語帳に、名詞以外の3語句(i937〜i939)をイディオムに足した)。
 - 複合名詞は語形変化を先頭の語にしか付けない(`WordForms`)ので、例文の答えは単数形(見出し語のまま)にする。イディオムの4択は、訳の一部(「、」で区切った言い方)が同じ語句を誤答に使わない(`idiomRules.ts` の `similarMeaning`)ので、同じ意味の語句を足してもよい。
 
