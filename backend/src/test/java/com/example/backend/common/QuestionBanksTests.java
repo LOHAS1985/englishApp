@@ -113,6 +113,42 @@ class QuestionBanksTests {
     assertSpreadPerFormat(all);
   }
 
+  /** 長さの偏りを検査するリスニングの4択(TOEIC Part 3・4、英検 Part 1〜3) */
+  private static final java.util.Set<String> LISTENING_FOUR_CHOICE = java.util.Set.of(
+      "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3");
+
+  /**
+   * リスニングの4択で、聞かずに「一番長い選択肢」を選んだときの当たり率(同じ長さが並べば等分)を形式ごとに 37% までにする。
+   * 2026-12-20 の分析で 52〜56% 当たっていたので、誤答を長くして 33〜35% に下げた(偶然なら 25%)。
+   * あわせて、正解が一番長い誤答より 2 割以上長い設問(見ただけで分かる)を形式ごとに 2% までにする(直した後は 0)。
+   */
+  @Test
+  void listeningCorrectChoiceCannotBeGuessedByLength() {
+    java.util.Map<String, double[]> byType = new java.util.TreeMap<>(); // {最長を選んだ当たり, 2割以上長い数, 設問数}
+    for (QuestionSet s : new ListeningQuestionBank(MAPPER).all()) {
+      if (!LISTENING_FOUR_CHOICE.contains(s.type())) {
+        continue;
+      }
+      for (SetQuestion q : s.questions()) {
+        List<String> choices = q.choices();
+        int answer = LETTERS.indexOf(q.answer());
+        int max = choices.stream().mapToInt(String::length).max().orElse(0);
+        long ties = choices.stream().filter(c -> c.length() == max).count();
+        int longestWrong = java.util.stream.IntStream.range(0, choices.size()).filter(i -> i != answer)
+            .map(i -> choices.get(i).length()).max().orElse(0);
+        double[] c = byType.computeIfAbsent(s.type(), k -> new double[3]);
+        c[0] += choices.get(answer).length() == max ? 1.0 / ties : 0;
+        c[1] += choices.get(answer).length() >= longestWrong * 1.2 ? 1 : 0;
+        c[2]++;
+      }
+    }
+    assertThat(byType.keySet()).as("検査する形式の問題が無い").isNotEmpty();
+    byType.forEach((type, c) -> {
+      assertThat(c[0] * 100 / c[2]).as(type + ": 一番長い選択肢を選んだときの当たり率(%)").isLessThanOrEqualTo(37.0);
+      assertThat(c[1] * 100 / c[2]).as(type + ": 正解が一番長い誤答より2割以上長い設問の割合(%)").isLessThanOrEqualTo(2.0);
+    });
+  }
+
   /**
    * 正解の選択肢が一番長い割合の上限(形式ごと)。正解だけが長く詳しいと、本文を理解しなくても当たってしまい、
    * 正答率が実力より高く出る(docs/question-authoring.md の「4.1」で禁止している書き方)。
@@ -123,11 +159,12 @@ class QuestionBanksTests {
       java.util.Map.entry("eiken-long", 86),
       java.util.Map.entry("toeic-part1", 60),
       java.util.Map.entry("toeic-part2", 45), // 2026-11-30 に誤答を作り直して 75 → 41%
-      java.util.Map.entry("eiken-part1", 56),
-      java.util.Map.entry("eiken-part2", 52),
-      java.util.Map.entry("eiken-part3", 54),
-      java.util.Map.entry("toeic-part3", 52),
-      java.util.Map.entry("toeic-part4", 50),
+      // 2026-12-20 に誤答を長くして 49〜53 → 30%(リスニング Part 3・4、英検 Part 1〜3)
+      java.util.Map.entry("eiken-part1", 32),
+      java.util.Map.entry("eiken-part2", 32),
+      java.util.Map.entry("eiken-part3", 32),
+      java.util.Map.entry("toeic-part3", 32),
+      java.util.Map.entry("toeic-part4", 32),
       java.util.Map.entry("toeic-part7", 47),
       java.util.Map.entry("eiken-cloze", 32),
       java.util.Map.entry("toeic-part6", 31));
