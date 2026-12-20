@@ -50,12 +50,21 @@ class BundledWordsTests {
 
   @Test
   void wordsAreUniqueEnglishHeadwords() {
-    // 英小文字の1語だけ。given that・in front of のような2語以上の語句はイディオム(questions/idioms)で扱う
-    // (登録した語は2語以上も入れられるが、同梱語には入れない。2026-12-20 に82語句を削除)
+    // 英小文字の1語か、climate change・credit card のように句全体で一つの名詞になる複合名詞(品詞 n)だけ。
+    // given that・due to・take over のような、文の中でつなぐ語句・句動詞・慣用表現はイディオム(questions/idioms)で扱う
+    // (2026-12-20 に利用者が決めた区別。迷ったら、a・the を付けて名詞として使えるなら単語帳)
+    Set<String> idioms = new HashSet<>();
+    for (var idiom : new com.example.backend.idiom.IdiomBank(MAPPER).all()) {
+      idioms.add(idiom.phrase().toLowerCase());
+    }
     Set<String> seen = new HashSet<>();
     for (BundledWord item : all) {
       assertThat(WordForms.isHeadword(item.word())).as(item.id() + " " + item.word() + " の形").isTrue();
-      assertThat(item.word()).as(item.id() + " " + item.word() + " は2語以上の語句").doesNotContain(" ");
+      if (item.word().contains(" ")) {
+        assertThat(item.pos()).as(item.id() + " " + item.word() + " は2語以上なので複合名詞(n)だけ。ほかの語句はイディオムへ")
+            .isEqualTo("n");
+      }
+      assertThat(idioms).as(item.id() + " " + item.word() + " はイディオムにもある").doesNotContain(item.word().toLowerCase());
       assertThat(seen.add(item.word().toLowerCase())).as("重複: " + item.word()).isTrue();
     }
   }
