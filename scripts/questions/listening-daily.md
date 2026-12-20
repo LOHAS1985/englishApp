@@ -48,6 +48,7 @@ node scripts/questions/plan.js today 10   # 毎回実行し直す(前の回の p
 
 - レベル1・2 も作る。基準は docs/question-authoring.md の 4.2「レベル1・2 の作り方」に従う。特に、**レベル1 は正解を本文と同じ語で書く(言い換えない)**、**TOEIC Part 2 のレベル1・2 は問いかけに直接答える応答を正解にする**。
 - **TOEIC Part 2 は、正解の3割前後に問いかけと同じ語を使う**(誤答だけに同じ語を入れない)。詳しくは docs/question-authoring.md の「TOEIC Part 2」の項と `Part2WordOverlapTests`。
+- **TOEIC Part 2 は、正解・誤答の型を書き分ける**:誤答2つは別の型(同じ語・似た音・連想・別の疑問詞への答え・時制のずれ・期間・疑問詞への Yes/No・遠回しに見えて噛み合わない・Yes/No の後が噛み合わない)にし、語・音のひっかけは誤答1つまでを基本にする。「分からない」「〜に聞いて」、質問で返す形、時を含む応答は、正解にも誤答にも使う。詳しくは docs/question-authoring.md の「正解・誤答の型を書き分ける」と `Part2PatternTests`。
 - TOEIC Part 4・英検 Part 2・Part 3 の話し手(`Narrator`)は男性の声なので、男性として書く(3 の「リスニングの `script`」)。
 
 ## 4. 仕上げと確認
