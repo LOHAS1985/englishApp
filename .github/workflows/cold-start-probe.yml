@@ -1,0 +1,49 @@
+name: Measure cold start
+
+# Render 無料プランが寝ている深夜に /health を1回だけ叩き、起きて応答するまでの待ち時間を記録する。
+# keep-alive は日本時間 6:00〜23:00 だけ動くので、23:15 ごろから朝まではサーバーが寝ている。
+# 1晩に1回、起こしてから約15分で再び寝るので、Render の無料枠(月750時間)の使用は月8時間ほど。
+# 結果は実行ログと実行の概要(Summary)に1行で出る。URL は secret のまま出さない。
+on:
+  schedule:
+    - cron: "30 16 * * *" # UTC。JST 1:30
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Wake the backend once and time it
+        env:
+          API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
+        run: |
+          if [ -z "$API_BASE_URL" ]; then
+            echo "secret VITE_API_BASE_URL is not set"; exit 1
+          fi
+          base="${API_BASE_URL%/}"
+          # GitHub の定期実行は数時間遅れることがある。日本時間 0:00〜5:00 の外なら測らない(起きている時間帯の値が混ざるため)
+          h=$((10#$(TZ=Asia/Tokyo date +%H)))
+          if [ "$h" -ge 5 ]; then
+            echo "日本時間 ${h}時。0:00〜5:00 の外なので測らない"; exit 0
+          fi
+          start=$(date +%s.%N); tries=0; code=000
+          # 起動中は約60秒で 503 が返るので、200 が返るまで(最大5分)試し続ける
+          while :; do
+            tries=$((tries + 1))
+            code=$(curl -sS --max-time 120 -o /dev/null -w "%{http_code}" "$base/health" || echo 000)
+            echo "try ${tries}: status=${code} (開始から$(awk -v s="$start" -v n="$(date +%s.%N)" 'BEGIN{printf "%.1f", n-s}')秒)"
+            [ "$code" = "200" ] && break
+            [ "$(awk -v s="$start" -v n="$(date +%s.%N)" 'BEGIN{print (n-s>300)}')" = "1" ] && break
+            sleep 5
+          done
+          total=$(awk -v s="$start" -v n="$(date +%s.%N)" 'BEGIN{printf "%.1f", n-s}')
+          commit=$(curl -sS --max-time 30 "$base/info" | sed -n 's/.*"commit" *: *"\([0-9a-f]\{7\}\).*/\1/p')
+          note=""
+          [ "$(awk -v t="$total" 'BEGIN{print (t<5)}')" = "1" ] && note="(すでに起きていた。寝起きの値ではない)"
+          line="$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M') JST cold-start wait=${total}s tries=${tries} status=${code} commit=${commit:-unknown} ${note}"
+          echo "$line"
+          echo "$line" >> "$GITHUB_STEP_SUMMARY"
+          [ "$code" = "200" ]
