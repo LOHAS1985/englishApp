@@ -54,7 +54,7 @@ class IdiomFillTests {
   void anUnknownIdiomIsNotFound() throws Exception {
     long before = studyLogs.count();
     mvc.perform(post("/api/idioms/fill/answer").contentType(MediaType.APPLICATION_JSON)
-        .content(body("i999", "x", "idiom-fill-test-3")))
+        .content(body("i000", "x", "idiom-fill-test-3")))
         .andExpect(status().isNotFound());
     assertThat(studyLogs.count()).isEqualTo(before);
   }

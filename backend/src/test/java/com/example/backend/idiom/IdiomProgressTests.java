@@ -39,7 +39,7 @@ class IdiomProgressTests {
         .andExpect(jsonPath("$.color").value("BLUE"));
     mvc.perform(put("/api/idioms/i020/color").contentType(MediaType.APPLICATION_JSON).content("{\"color\":\"PINK\"}"))
         .andExpect(status().isBadRequest());
-    mvc.perform(put("/api/idioms/i999/color").contentType(MediaType.APPLICATION_JSON).content("{\"color\":\"RED\"}"))
+    mvc.perform(put("/api/idioms/i000/color").contentType(MediaType.APPLICATION_JSON).content("{\"color\":\"RED\"}"))
         .andExpect(status().isNotFound());
   }
 }
