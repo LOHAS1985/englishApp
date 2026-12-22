@@ -1,0 +1,624 @@
+{
+ "id": "r0116",
+ "paragraphs": [
+  [
+   {
+    "en": "For many years, overnight sleeper trains in Europe were in decline as travelers turned to cheap flights.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many years,",
+      "ja": "長年の間"
+     },
+     {
+      "role": "S",
+      "en": "overnight sleeper trains in Europe",
+      "ja": "ヨーロッパの夜行寝台列車は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Europe",
+        "ja": "ヨーロッパの",
+        "note": "trains を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "であった"
+     },
+     {
+      "role": "C",
+      "en": "in decline",
+      "ja": "衰退している状態"
+     },
+     {
+      "role": "M",
+      "en": "as travelers turned to cheap flights.",
+      "ja": "旅行者が格安の航空便に移るにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "travelers",
+        "ja": "旅行者が"
+       },
+       {
+        "role": "V",
+        "en": "turned",
+        "ja": "移った"
+       },
+       {
+        "role": "M",
+        "en": "to cheap flights",
+        "ja": "安い飛行機に"
+       }
+      ]
+     }
+    ],
+    "structure": "in decline が補語。as 節は衰退と並行して起きたこと(理由でもある)を示す。",
+    "ja": "長年、旅行者が格安航空に流れるにつれて、ヨーロッパの夜行寝台列車は衰退していた。",
+    "points": [
+     {
+      "label": "in decline",
+      "text": "前置詞句が状態を表す補語になる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "turn to",
+      "text": "「(代わりの手段に)頼る、移る」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Several railway companies stopped their night services, arguing that they were too expensive to run.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several railway companies",
+      "ja": "いくつかの鉄道会社は"
+     },
+     {
+      "role": "V",
+      "en": "stopped",
+      "ja": "やめた"
+     },
+     {
+      "role": "O",
+      "en": "their night services,",
+      "ja": "夜行の運行を"
+     },
+     {
+      "role": "M",
+      "en": "arguing that they were too expensive to run.",
+      "ja": "運行費が高すぎると主張して",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "arguing",
+        "ja": "主張して"
+       },
+       {
+        "role": "O",
+        "en": "that they were too expensive to run",
+        "ja": "それらは運行するには高すぎると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらは(夜行便は)"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "であった"
+         },
+         {
+          "role": "C",
+          "en": "too expensive to run",
+          "ja": "運行するには高すぎる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "too C to do は「C すぎて〜できない」。run の目的語は主語の they。",
+    "ja": "いくつかの鉄道会社は、運行費がかかりすぎるとして夜行列車の運行をやめた。",
+    "points": [
+     {
+      "label": "too … to do",
+      "text": "否定の意味を含む。to run の後に them は置かない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "分詞構文(理由)",
+      "text": "arguing は運行停止の言い分を添える",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Recently, however, night trains have made a surprising comeback.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently,",
+      "ja": "最近"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "night trains",
+      "ja": "夜行列車は"
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "果たした"
+     },
+     {
+      "role": "O",
+      "en": "a surprising comeback.",
+      "ja": "驚きの復活を"
+     }
+    ],
+    "structure": "however が過去の衰退との対比。make a comeback で「復活する」。",
+    "ja": "しかし最近、夜行列車は意外な復活を遂げている。",
+    "points": [
+     {
+      "label": "make a comeback",
+      "text": "名詞を使った「復活する」",
+      "chapter": "noun"
+     },
+     {
+      "label": "現在完了",
+      "text": "最近の変化の結果が今も見える",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason is growing concern about climate change.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason",
+      "ja": "理由の1つは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "growing concern about climate change.",
+      "ja": "気候変動への関心の高まり",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "高まっている",
+        "note": "concern を修飾する現在分詞"
+       },
+       {
+        "role": "M",
+        "en": "about climate change",
+        "ja": "気候変動についての",
+        "note": "concern の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "One reason は「復活の理由の1つ」。後の文の Moreover が2つ目を続ける。",
+    "ja": "理由の1つは、気候変動への懸念の高まりである。",
+    "points": [
+     {
+      "label": "growing + 名詞",
+      "text": "「増しつつある〜」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "A train journey produces far less carbon dioxide than a flight over the same distance, and some travelers now choose trains for environmental reasons.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A train journey",
+      "ja": "列車の旅は"
+     },
+     {
+      "role": "V",
+      "en": "produces",
+      "ja": "出す"
+     },
+     {
+      "role": "O",
+      "en": "far less carbon dioxide than a flight over the same distance,",
+      "ja": "同じ距離の飛行機よりはるかに少ない二酸化炭素を",
+      "children": [
+       {
+        "role": "M",
+        "en": "far",
+        "ja": "はるかに",
+        "note": "less を強調"
+       },
+       {
+        "role": "M",
+        "en": "than a flight over the same distance",
+        "ja": "同じ距離の航空便より",
+        "children": [
+         {
+          "role": "M",
+          "en": "over the same distance",
+          "ja": "同じ距離を移動する",
+          "note": "flight を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some travelers",
+      "ja": "一部の旅行者は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "trains",
+      "ja": "列車を"
+     },
+     {
+      "role": "M",
+      "en": "for environmental reasons.",
+      "ja": "環境上の理由で"
+     }
+    ],
+    "structure": "前半は比較、後半はその結果起きている行動。",
+    "ja": "列車の移動は、同じ距離を飛行機で行くよりも二酸化炭素の排出がはるかに少なく、今では環境への配慮から列車を選ぶ旅行者もいる。",
+    "points": [
+     {
+      "label": "far less + 不可算名詞",
+      "text": "carbon dioxide は数えないので less、強調は far",
+      "chapter": "comparison"
+     },
+     {
+      "label": "for … reasons",
+      "text": "「〜の理由で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, night trains allow passengers to save the cost of a hotel by sleeping on board and arriving in the city center in the morning.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "night trains",
+      "ja": "夜行列車は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "passengers",
+      "ja": "乗客が"
+     },
+     {
+      "role": "C",
+      "en": "to save the cost of a hotel by sleeping on board and arriving in the city center in the morning.",
+      "ja": "車内で寝て朝に中心部に着くことで宿代を節約することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to save",
+        "ja": "節約する"
+       },
+       {
+        "role": "O",
+        "en": "the cost of a hotel",
+        "ja": "ホテル代を"
+       },
+       {
+        "role": "M",
+        "en": "by sleeping on board and arriving in the city center in the morning",
+        "ja": "車中で眠り朝に都心に着くことで",
+        "children": [
+         {
+          "role": "V",
+          "en": "sleeping",
+          "ja": "寝ること"
+         },
+         {
+          "role": "M",
+          "en": "on board",
+          "ja": "車内で"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "arriving",
+          "ja": "到着すること"
+         },
+         {
+          "role": "M",
+          "en": "in the city center",
+          "ja": "市の中心に"
+         },
+         {
+          "role": "M",
+          "en": "in the morning",
+          "ja": "朝に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do。by の後に sleeping と arriving の2つの動名詞が並ぶ。",
+    "ja": "さらに、夜行列車なら車内で眠り、朝には街の中心に到着できるので、ホテル代を節約できる。",
+    "points": [
+     {
+      "label": "by -ing の並列",
+      "text": "2つそろって節約の手段になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "on board",
+      "text": "「乗車・乗船して」の副詞句",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "New routes have opened between major cities, and some governments are providing financial support.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "New routes",
+      "ja": "新しい路線が"
+     },
+     {
+      "role": "V",
+      "en": "have opened",
+      "ja": "開通した"
+     },
+     {
+      "role": "M",
+      "en": "between major cities,",
+      "ja": "主要都市の間に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some governments",
+      "ja": "一部の政府は"
+     },
+     {
+      "role": "V",
+      "en": "are providing",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "financial support.",
+      "ja": "資金面の支援を"
+     }
+    ],
+    "structure": "opened は自動詞「開通する」。完了した動きと継続中の支援を並べる。",
+    "ja": "主要都市を結ぶ新路線が開設され、資金援助をしている政府もある。",
+    "points": [
+     {
+      "label": "自動詞の open",
+      "text": "「(路線・店が)開く」。受け身にしなくてよい",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, operators face challenges.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでもなお"
+     },
+     {
+      "role": "S",
+      "en": "operators",
+      "ja": "運行会社は"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面している"
+     },
+     {
+      "role": "O",
+      "en": "challenges.",
+      "ja": "課題に"
+     }
+    ],
+    "structure": "好調な話の後に課題へ移る短い文。",
+    "ja": "それでも、運行会社は課題を抱えている。",
+    "points": [
+     {
+      "label": "face(他動詞)",
+      "text": "「〜に直面する」で前置詞は不要",
+      "chapter": "verb"
+     },
+     {
+      "label": "nevertheless",
+      "text": "前の内容を認めたうえで反対のことを述べる副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Tickets are often more expensive than flights, and many routes do not have enough seats to meet demand, with trains fully booked months in advance during busy seasons.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tickets",
+      "ja": "切符は"
+     },
+     {
+      "role": "V",
+      "en": "are often",
+      "ja": "しばしば〜である"
+     },
+     {
+      "role": "C",
+      "en": "more expensive than flights,",
+      "ja": "飛行機より高い"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many routes",
+      "ja": "多くの路線は"
+     },
+     {
+      "role": "V",
+      "en": "do not have",
+      "ja": "持たない"
+     },
+     {
+      "role": "O",
+      "en": "enough seats to meet demand,",
+      "ja": "需要を満たすのに十分な席を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to meet demand",
+        "ja": "需要を満たすだけの",
+        "note": "enough と呼応する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to meet",
+          "ja": "満たす"
+         },
+         {
+          "role": "O",
+          "en": "demand",
+          "ja": "需要を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "with trains fully booked months in advance during busy seasons.",
+      "ja": "繁忙期には何か月も前に列車が満席になる状態で",
+      "note": "with + 名詞 + 分詞の付帯状況",
+      "children": [
+       {
+        "role": "S",
+        "en": "trains",
+        "ja": "列車が",
+        "note": "分詞の意味上の主語"
+       },
+       {
+        "role": "V",
+        "en": "fully booked",
+        "ja": "完全に予約されて"
+       },
+       {
+        "role": "M",
+        "en": "months in advance",
+        "ja": "数か月前に"
+       },
+       {
+        "role": "M",
+        "en": "during busy seasons",
+        "ja": "混雑する季節に"
+       }
+      ]
+     }
+    ],
+    "structure": "with + O + 過去分詞で「O が〜された状態で」。席が足りない様子の具体例。",
+    "ja": "切符は航空券より高いことが多く、多くの路線では需要に見合う座席がなく、繁忙期には何か月も前に満席になる。",
+    "points": [
+     {
+      "label": "with O + 過去分詞",
+      "text": "付帯状況。trains are booked の関係",
+      "chapter": "participle"
+     },
+     {
+      "label": "期間 + in advance",
+      "text": "「〜前に(あらかじめ)」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

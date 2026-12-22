@@ -1,0 +1,1728 @@
+{
+ "id": "r0138",
+ "paragraphs": [
+  [
+   {
+    "en": "In popular accounts of science, discoveries often appear to happen in moments of sudden inspiration.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In popular accounts of science,",
+      "ja": "一般向けの科学の語りでは、",
+      "children": [
+       {
+        "role": "M",
+        "en": "of science",
+        "ja": "科学の",
+        "note": "accounts の内容"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "discoveries",
+      "ja": "発見は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "appear to happen",
+      "ja": "起こるように見える"
+     },
+     {
+      "role": "M",
+      "en": "in moments of sudden inspiration.",
+      "ja": "突然のひらめきの瞬間に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of sudden inspiration",
+        "ja": "突然のひらめきの",
+        "note": "moments の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "appear to happen で「起こるように見える」。文頭の In popular accounts が「そう語られている」という視点を示し、次の文の In reality と対になる。",
+    "ja": "世間一般の科学の語り方では、発見は突然のひらめきの瞬間に起こるように見えることが多い。",
+    "points": [
+     {
+      "label": "account の意味",
+      "text": "ここは「口座」ではなく「説明・語り」",
+      "chapter": "noun"
+     },
+     {
+      "label": "appear to do",
+      "text": "「〜するように見える」。実際は違うかもしれないという含み",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In reality, most research involves many experiments that do not work.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In reality,",
+      "ja": "実際には、"
+     },
+     {
+      "role": "S",
+      "en": "most research",
+      "ja": "ほとんどの研究は"
+     },
+     {
+      "role": "V",
+      "en": "involves",
+      "ja": "伴う"
+     },
+     {
+      "role": "O",
+      "en": "many experiments that do not work.",
+      "ja": "うまくいかない多くの実験を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that do not work",
+        "ja": "うまくいかない",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "do not work",
+          "ja": "成功しない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "単文。most research は不可算名詞の主語なので involves。experiments を that 節が後ろから説明する。",
+    "ja": "実際には、大半の研究はうまくいかない実験を数多く含んでいる。",
+    "points": [
+     {
+      "label": "work の意味",
+      "text": "ここでは「うまくいく・機能する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "research は不可算名詞",
+      "text": "most research(研究の大部分)で、動詞は単数の involves",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Scientists spend years testing ideas, and the majority of their hypotheses turn out to be wrong.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "spend",
+      "ja": "費やす"
+     },
+     {
+      "role": "O",
+      "en": "years",
+      "ja": "何年も"
+     },
+     {
+      "role": "M",
+      "en": "testing ideas,",
+      "ja": "考えを試すことに",
+      "note": "spend 時間 doing",
+      "children": [
+       {
+        "role": "V",
+        "en": "testing",
+        "ja": "試すこと"
+       },
+       {
+        "role": "O",
+        "en": "ideas",
+        "ja": "考えを"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the majority of their hypotheses",
+      "ja": "彼らの仮説の大多数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of their hypotheses",
+        "ja": "仮説のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "turn out to be",
+      "ja": "〜だと分かる"
+     },
+     {
+      "role": "C",
+      "en": "wrong.",
+      "ja": "間違っている"
+     }
+    ],
+    "structure": "spend years doing で「何年も〜して過ごす」。後半は turn out to be C で「結局 C だと判明する」。",
+    "ja": "科学者は何年もかけて考えを検証し、仮説の大多数は誤りだと分かる。",
+    "points": [
+     {
+      "label": "spend + 時間 + -ing",
+      "text": "「〜して時間を使う」。in は普通省く",
+      "chapter": "gerund"
+     },
+     {
+      "label": "the majority of + 複数名詞",
+      "text": "動詞は hypotheses に合わせて複数扱いの turn",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers argue that these failures are not a waste of time but an essential part of the scientific process.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that these failures are not a waste of time but an essential part of the scientific process.",
+      "ja": "こうした失敗は時間の無駄ではなく、科学の過程に不可欠な一部だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "these failures",
+        "ja": "こうした失敗は"
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "a waste of time",
+        "ja": "時間の無駄",
+        "children": [
+         {
+          "role": "M",
+          "en": "of time",
+          "ja": "時間の"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "そうではなく"
+       },
+       {
+        "role": "C",
+        "en": "an essential part of the scientific process",
+        "ja": "科学の営みの不可欠な一部",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the scientific process",
+          "ja": "科学的過程の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not A but B の形が that 節の補語にある。A と B はどちらも名詞句。",
+    "ja": "こうした失敗は時間の無駄ではなく、科学研究の過程に欠かせない一部だと主張する研究者もいる。",
+    "points": [
+     {
+      "label": "not A but B",
+      "text": "「A ではなく B」。but を「しかし」と読まない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a waste of",
+      "text": "「〜の無駄」。waste は名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Even well-known scientists have described their careers as a long series of experiments that did not work.",
+    "pattern": "第5文型(SVOC)に相当",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even well-known scientists",
+      "ja": "有名な科学者でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "well-known",
+        "ja": "有名な",
+        "note": "複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have described",
+      "ja": "述べてきた"
+     },
+     {
+      "role": "O",
+      "en": "their careers",
+      "ja": "自分の経歴を"
+     },
+     {
+      "role": "C",
+      "en": "as a long series of experiments that did not work.",
+      "ja": "うまくいかない実験の長い連続として",
+      "note": "describe O as C",
+      "children": [
+       {
+        "role": "M",
+        "en": "of experiments that did not work",
+        "ja": "うまくいかなかった実験の",
+        "children": [
+         {
+          "role": "M",
+          "en": "that did not work",
+          "ja": "うまくいかなかった",
+          "note": "主格の関係代名詞節"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "describe O as C で「O を C と言い表す」。as 以下が O の説明になっている。",
+    "ja": "著名な科学者でさえ、自分の研究人生を、うまくいかなかった実験が延々と続くものだったと語っている。",
+    "points": [
+     {
+      "label": "describe A as B",
+      "text": "「A を B と表現する」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "a series of",
+      "text": "「一連の〜」。series は単複同形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The physicist Thomas Edison is often quoted as saying that he had not failed but had simply found many ways that did not work.",
+    "pattern": "第3文型(SVO)の受動的な形",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The physicist Thomas Edison",
+      "ja": "物理学者のトーマス・エジソンは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Thomas Edison",
+        "ja": "トーマス・エジソン",
+        "note": "The physicist の具体名"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is often quoted as saying",
+      "ja": "〜と言ったとしばしば引用される"
+     },
+     {
+      "role": "O",
+      "en": "that he had not failed but had simply found many ways that did not work.",
+      "ja": "失敗したのではなく、うまくいかない方法をたくさん見つけただけだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "he",
+        "ja": "自分は"
+       },
+       {
+        "role": "V",
+        "en": "had not failed",
+        "ja": "失敗したのではなかった"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "むしろ"
+       },
+       {
+        "role": "V",
+        "en": "had simply found",
+        "ja": "ただ見つけただけだった"
+       },
+       {
+        "role": "O",
+        "en": "many ways that did not work",
+        "ja": "うまくいかない多くの方法を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that did not work",
+          "ja": "効果がなかった",
+          "note": "主格の関係代名詞節"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be quoted as saying that ...「〜と言ったと引用される」。had は「言った」時点より前の出来事を表す。not ... but ... の対比。",
+    "ja": "物理学者のトーマス・エジソンは、自分は失敗したのではなく、うまくいかない方法を数多く見つけただけだと言った、とよく引用されている。",
+    "points": [
+     {
+      "label": "過去完了の時制",
+      "text": "saying の内容の中で、言う時点より前のことなので had + 過去分詞",
+      "chapter": "tense"
+     },
+     {
+      "label": "be quoted as doing",
+      "text": "「〜していると引用される」。as の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One problem is that failed experiments are rarely published.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One problem",
+      "ja": "一つの問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that failed experiments are rarely published.",
+      "ja": "失敗した実験がめったに公表されないこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語節"
+       },
+       {
+        "role": "S",
+        "en": "failed experiments",
+        "ja": "失敗した実験は"
+       },
+       {
+        "role": "V",
+        "en": "are rarely published",
+        "ja": "めったに公表されない"
+       }
+      ]
+     }
+    ],
+    "structure": "One problem is that ...「問題の一つは…ということ」。failed は過去分詞で experiments を前から修飾している。",
+    "ja": "一つの問題は、失敗した実験が公表されることはめったにないという点である。",
+    "points": [
+     {
+      "label": "rarely の否定",
+      "text": "否定語なので文全体が「めったに〜ない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "failed の働き",
+      "text": "「失敗に終わった」という分詞が名詞を前から説明",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Scientific journals tend to prefer studies with positive, exciting results, a tendency known as publication bias.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientific journals",
+      "ja": "科学雑誌は"
+     },
+     {
+      "role": "V",
+      "en": "tend to prefer",
+      "ja": "好む傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "studies with positive, exciting results,",
+      "ja": "肯定的で刺激的な結果の研究を",
+      "children": [
+       {
+        "role": "M",
+        "en": "with positive, exciting results",
+        "ja": "前向きで注目を引く結果の"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a tendency known as publication bias.",
+      "ja": "それは出版バイアスとして知られる傾向",
+      "note": "直前の内容全体の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as publication bias",
+        "ja": "出版バイアスとして知られる",
+        "note": "過去分詞の後置修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の a tendency は、「雑誌が肯定的な研究を好むこと」全体の言い換え。known as が後ろから説明する。",
+    "ja": "科学雑誌は肯定的で目を引く結果を出した研究を好む傾向があり、これは出版バイアスと呼ばれている。",
+    "points": [
+     {
+      "label": "文内容の同格",
+      "text": "名詞+修飾語で前の内容をまとめて名前を付ける",
+      "chapter": "sentence"
+     },
+     {
+      "label": "be known as と be known for",
+      "text": "as は呼び名、for は「〜で有名」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "As a result, other scientists may not know that a particular approach has already been tried and failed, and they may waste time and money repeating the same experiments.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "other scientists",
+      "ja": "他の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "may not know",
+      "ja": "知らないかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that a particular approach has already been tried and failed,",
+      "ja": "ある方法がすでに試されて失敗したことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a particular approach",
+        "ja": "特定の手法が"
+       },
+       {
+        "role": "V",
+        "en": "has already been tried",
+        "ja": "すでに試された"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "failed",
+        "ja": "失敗した",
+        "note": "has を共有する現在完了"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "may waste",
+      "ja": "無駄にするかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "time and money",
+      "ja": "時間と費用を"
+     },
+     {
+      "role": "M",
+      "en": "repeating the same experiments.",
+      "ja": "同じ実験を繰り返して",
+      "note": "waste O doing",
+      "children": [
+       {
+        "role": "V",
+        "en": "repeating",
+        "ja": "繰り返すこと"
+       },
+       {
+        "role": "O",
+        "en": "the same experiments",
+        "ja": "同じ実験を"
+       }
+      ]
+     }
+    ],
+    "structure": "has already been tried and (has) failed。tried は受け身、failed は能動で、has を共有する。後半は waste time doing。",
+    "ja": "その結果、ほかの科学者は、ある方法がすでに試されて失敗していることを知らず、同じ実験を繰り返して時間と費用を無駄にするかもしれない。",
+    "points": [
+     {
+      "label": "受動と能動の並列",
+      "text": "been tried(試された)と failed(失敗した)では主語との関係が違う",
+      "chapter": "voice"
+     },
+     {
+      "label": "waste + 目的語 + -ing",
+      "text": "「〜することに…を浪費する」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Publication bias can also give a misleading picture of how effective a treatment or method really is.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Publication bias",
+      "ja": "出版バイアスは"
+     },
+     {
+      "role": "M",
+      "en": "can also",
+      "ja": "また〜しうる"
+     },
+     {
+      "role": "V",
+      "en": "give",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "a misleading picture of how effective a treatment or method really is.",
+      "ja": "ある治療法や方法が実際どれほど効果的かについて誤った像を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of how effective a treatment or method really is",
+        "ja": "どれほど効果的かという",
+        "note": "picture の中身",
+        "children": [
+         {
+          "role": "C",
+          "en": "how effective",
+          "ja": "どれほど効果的か",
+          "note": "is の補語が前に出る"
+         },
+         {
+          "role": "S",
+          "en": "a treatment or method",
+          "ja": "治療や手法が"
+         },
+         {
+          "role": "M",
+          "en": "really",
+          "ja": "本当に"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "〜である"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "picture は「全体像・理解」。of の後は間接疑問で、how effective がまとまって節の頭に来る。",
+    "ja": "出版バイアスは、ある治療法や手法が実際どれほど有効なのかについて、誤った印象を与えることもある。",
+    "points": [
+     {
+      "label": "前置詞+間接疑問",
+      "text": "of how ... is の形。語順は肯定文",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "misleading",
+      "text": "「誤解を招く」。現在分詞由来の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In medical research, this problem can have serious consequences.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In medical research,",
+      "ja": "医学研究では、"
+     },
+     {
+      "role": "S",
+      "en": "this problem",
+      "ja": "この問題は"
+     },
+     {
+      "role": "V",
+      "en": "can have",
+      "ja": "もちうる"
+     },
+     {
+      "role": "O",
+      "en": "serious consequences.",
+      "ja": "深刻な結果を"
+     }
+    ],
+    "structure": "単文。次の文で consequences の具体例が示される。",
+    "ja": "医学研究では、この問題は深刻な結果を招くおそれがある。",
+    "points": [
+     {
+      "label": "have consequences",
+      "text": "「影響・結果を生む」。consequence は悪い結果を指すことが多い",
+      "chapter": "noun"
+     },
+     {
+      "label": "可能性の can",
+      "text": "一般に起こりうることを述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "If only the trials that show a drug works are published, doctors may believe the drug is more effective than it really is and prescribe it to patients who will not benefit.",
+    "pattern": "第3文型(SVO)(条件節が前に付く)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If only the trials that show a drug works are published,",
+      "ja": "薬が効くことを示す試験だけが公表されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "only the trials that show a drug works",
+        "ja": "薬が効くと示す試験だけが",
+        "children": [
+         {
+          "role": "M",
+          "en": "only",
+          "ja": "〜だけ"
+         },
+         {
+          "role": "M",
+          "en": "that show a drug works",
+          "ja": "薬が効くことを示す",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "show",
+            "ja": "示す"
+           },
+           {
+            "role": "O",
+            "en": "a drug works",
+            "ja": "薬が効くと",
+            "note": "that が省略された節"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are published",
+        "ja": "公表される"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "may believe",
+      "ja": "信じるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the drug is more effective than it really is",
+      "ja": "その薬が実際以上に効くと",
+      "note": "that が省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "the drug",
+        "ja": "その薬は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "more effective than it really is",
+        "ja": "本当より効果的",
+        "children": [
+         {
+          "role": "M",
+          "en": "than it really is",
+          "ja": "実際よりも",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "really is",
+            "ja": "本当に〜である"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "prescribe",
+      "ja": "処方する"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "to patients who will not benefit.",
+      "ja": "効果を得られない患者に",
+      "children": [
+       {
+        "role": "M",
+        "en": "who will not benefit",
+        "ja": "利益を得ない",
+        "note": "主格の関係代名詞節"
+       }
+      ]
+     }
+    ],
+    "structure": "If 節の主語が長く、the trials that show (that) a drug works まで。are published が述語。主節は may believe ... and (may) prescribe。",
+    "ja": "薬が効くことを示した試験だけが公表されれば、医師はその薬を実際以上に有効だと信じ、効果のない患者に処方してしまうかもしれない。",
+    "points": [
+     {
+      "label": "条件節の現在形",
+      "text": "未来や一般の話でも if 節は現在形",
+      "chapter": "tense"
+     },
+     {
+      "label": "more effective than it really is",
+      "text": "「実際よりも効果的だ(と思う)」。is の後の effective が省略されている",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To address this problem, some journals now publish studies regardless of their results, as long as the research methods are sound.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To address this problem,",
+      "ja": "この問題に対処するため、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To address",
+        "ja": "対処するために"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some journals",
+      "ja": "一部の雑誌は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "publish",
+      "ja": "掲載する"
+     },
+     {
+      "role": "O",
+      "en": "studies",
+      "ja": "研究を"
+     },
+     {
+      "role": "M",
+      "en": "regardless of their results,",
+      "ja": "結果にかかわらず"
+     },
+     {
+      "role": "M",
+      "en": "as long as the research methods are sound.",
+      "ja": "研究方法が確かであるかぎり",
+      "children": [
+       {
+        "role": "接",
+        "en": "as long as",
+        "ja": "〜するかぎり"
+       },
+       {
+        "role": "S",
+        "en": "the research methods",
+        "ja": "研究の方法が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "sound",
+        "ja": "妥当で信頼できる"
+       }
+      ]
+     }
+    ],
+    "structure": "To address は目的。regardless of は前置詞で、as long as は条件の接続詞。",
+    "ja": "この問題に対応するため、研究方法がしっかりしていれば、結果の如何を問わず研究を掲載する雑誌も出てきている。",
+    "points": [
+     {
+      "label": "regardless of",
+      "text": "「〜に関係なく」。後ろは名詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "sound の形容詞",
+      "text": "「音」ではなく「しっかりした、妥当な」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In a system called registered reports, scientists submit their research plans before conducting experiments.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a system called registered reports,",
+      "ja": "「登録報告」と呼ばれる仕組みでは",
+      "children": [
+       {
+        "role": "M",
+        "en": "called registered reports",
+        "ja": "登録報告と呼ばれる",
+        "note": "過去分詞が system を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "submit",
+      "ja": "提出する"
+     },
+     {
+      "role": "O",
+      "en": "their research plans",
+      "ja": "研究計画を"
+     },
+     {
+      "role": "M",
+      "en": "before conducting experiments.",
+      "ja": "実験を行う前に",
+      "children": [
+       {
+        "role": "V",
+        "en": "conducting",
+        "ja": "行うこと"
+       },
+       {
+        "role": "O",
+        "en": "experiments",
+        "ja": "実験を"
+       }
+      ]
+     }
+    ],
+    "structure": "a system called X で「X と呼ばれる仕組み」。before の後は動名詞。",
+    "ja": "「登録報告」と呼ばれる制度では、科学者は実験を行う前に研究計画を提出する。",
+    "points": [
+     {
+      "label": "called の後置修飾",
+      "text": "名詞+called+名前で呼び名を示す",
+      "chapter": "participle"
+     },
+     {
+      "label": "before doing",
+      "text": "before は前置詞としても使え、後ろに動名詞を置く",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "If the plan is accepted, the journal agrees to publish the study whatever the outcome.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If the plan is accepted,",
+      "ja": "計画が採択されれば",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "the plan",
+        "ja": "計画が"
+       },
+       {
+        "role": "V",
+        "en": "is accepted",
+        "ja": "受理される"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the journal",
+      "ja": "雑誌は"
+     },
+     {
+      "role": "V",
+      "en": "agrees",
+      "ja": "同意する"
+     },
+     {
+      "role": "O",
+      "en": "to publish the study",
+      "ja": "その研究を掲載することに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to publish",
+        "ja": "掲載することを"
+       },
+       {
+        "role": "O",
+        "en": "the study",
+        "ja": "その研究を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "whatever the outcome.",
+      "ja": "結果がどうであれ",
+      "note": "be動詞が省かれた譲歩節"
+     }
+    ],
+    "structure": "whatever the outcome は whatever the outcome may be の省略形で、「結果がどうであっても」。",
+    "ja": "計画が認められれば、雑誌は結果がどうであれ研究を掲載することに同意する。",
+    "points": [
+     {
+      "label": "agree to do",
+      "text": "「〜することに同意する」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "whatever の譲歩",
+      "text": "「〜がどうであろうと」。省略されて名詞だけ残る",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Supporters say this encourages careful research design and reduces the pressure to produce dramatic findings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べている"
+     },
+     {
+      "role": "O",
+      "en": "this encourages careful research design and reduces the pressure to produce dramatic findings.",
+      "ja": "これが慎重な研究設計を促し、劇的な発見を出す圧力を減らすと",
+      "note": "that が省略された節",
+      "children": [
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "この仕組みは"
+       },
+       {
+        "role": "V",
+        "en": "encourages",
+        "ja": "促す"
+       },
+       {
+        "role": "O",
+        "en": "careful research design",
+        "ja": "注意深い研究の設計を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "reduces",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "the pressure to produce dramatic findings",
+        "ja": "劇的な発見を出せという圧力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to produce dramatic findings",
+          "ja": "派手な結果を出すための",
+          "note": "pressure の中身"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that 省略。節の中で encourages と reduces が and で並ぶ。",
+    "ja": "支持者は、この方式は丁寧な研究設計を促し、劇的な成果を出さなければならないという圧力を和らげると述べている。",
+    "points": [
+     {
+      "label": "pressure to do",
+      "text": "「〜せよという圧力」。不定詞が pressure の内容",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "this が指すもの",
+      "text": "前の文までの登録報告の仕組み全体",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "In addition, some online databases now allow researchers to share results that might never appear in traditional journals, such as experiments that could not be repeated.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "some online databases",
+      "ja": "一部のオンラインデータベースは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にしている"
+     },
+     {
+      "role": "O",
+      "en": "researchers",
+      "ja": "研究者が"
+     },
+     {
+      "role": "C",
+      "en": "to share results that might never appear in traditional journals,",
+      "ja": "従来の雑誌には載らないかもしれない結果を共有することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to share",
+        "ja": "共有すること"
+       },
+       {
+        "role": "O",
+        "en": "results that might never appear in traditional journals",
+        "ja": "従来の雑誌には決して載らないかもしれない結果を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that might never appear in traditional journals",
+          "ja": "従来の雑誌に載らない可能性のある",
+          "note": "主格の関係代名詞節"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as experiments that could not be repeated.",
+      "ja": "再現できなかった実験などを",
+      "note": "results の例",
+      "children": [
+       {
+        "role": "M",
+        "en": "that could not be repeated",
+        "ja": "再現できなかった",
+        "note": "主格の関係代名詞節"
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to share。results に that 節が付き、さらに such as で例が示される。",
+    "ja": "また、今ではオンラインのデータベースの中に、再現できなかった実験など、従来の雑誌には載りそうにない結果を研究者が共有できるものもある。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "never と might",
+      "text": "might never は「決して…ないかもしれない」という推量",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Funding organizations have also begun to require that the results of all studies they support be made public.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Funding organizations",
+      "ja": "資金提供団体は"
+     },
+     {
+      "role": "V",
+      "en": "have also begun",
+      "ja": "また始めている"
+     },
+     {
+      "role": "O",
+      "en": "to require that the results of all studies they support be made public.",
+      "ja": "支援するすべての研究の結果を公表するよう求めることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to require",
+        "ja": "要求することを"
+       },
+       {
+        "role": "O",
+        "en": "that the results of all studies they support be made public",
+        "ja": "支援する研究の結果が公開されることを",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "the results of all studies they support",
+          "ja": "支援する全研究の結果が",
+          "children": [
+           {
+            "role": "M",
+            "en": "they support",
+            "ja": "団体が支援する",
+            "note": "目的格の関係代名詞が省略"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "be made",
+          "ja": "される",
+          "note": "要求を表す節の原形(仮定法現在)"
+         },
+         {
+          "role": "C",
+          "en": "public",
+          "ja": "公に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "require that S + 動詞の原形。results は複数だが be になる。studies の後に that が省かれ、they support が付く。",
+    "ja": "資金を出す団体も、支援するすべての研究の結果を公開するよう義務づけ始めている。",
+    "points": [
+     {
+      "label": "仮定法現在",
+      "text": "require, demand, suggest などの後の that 節は原形(または should+原形)",
+      "chapter": "mood"
+     },
+     {
+      "label": "make O public",
+      "text": "受け身の be made public は「公表される」",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Failure has also led to some important discoveries by accident.",
+    "pattern": "第3文型(SVO)(lead to を1つの他動詞とみる)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Failure",
+      "ja": "失敗は"
+     },
+     {
+      "role": "V",
+      "en": "has also led to",
+      "ja": "また〜につながった"
+     },
+     {
+      "role": "O",
+      "en": "some important discoveries",
+      "ja": "いくつかの重要な発見に"
+     },
+     {
+      "role": "M",
+      "en": "by accident.",
+      "ja": "偶然に"
+     }
+    ],
+    "structure": "lead to は「〜という結果になる」の意味の句動詞で、直後の名詞を目的語のように読む。by accident は副詞句。",
+    "ja": "失敗がきっかけで、偶然、重要な発見が生まれたこともある。",
+    "points": [
+     {
+      "label": "lead to",
+      "text": "「〜に至る・引き起こす」",
+      "chapter": "verb"
+     },
+     {
+      "label": "by accident",
+      "text": "「偶然に」。on purpose の反対",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Penicillin, the first widely used antibiotic, was discovered when Alexander Fleming noticed that mold had contaminated one of his experiments and killed the bacteria around it.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Penicillin, the first widely used antibiotic,",
+      "ja": "最初に広く使われた抗生物質であるペニシリンは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "the first widely used antibiotic",
+        "ja": "広く使われた最初の抗生物質",
+        "note": "Penicillin の言い換え"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was discovered",
+      "ja": "発見された"
+     },
+     {
+      "role": "M",
+      "en": "when Alexander Fleming noticed that mold had contaminated one of his experiments and killed the bacteria around it.",
+      "ja": "フレミングが、カビが実験の一つを汚染して周りの細菌を殺したことに気づいた時に",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜した時に"
+       },
+       {
+        "role": "S",
+        "en": "Alexander Fleming",
+        "ja": "アレクサンダー・フレミングが"
+       },
+       {
+        "role": "V",
+        "en": "noticed",
+        "ja": "気づいた"
+       },
+       {
+        "role": "O",
+        "en": "that mold had contaminated one of his experiments and killed the bacteria around it",
+        "ja": "カビが汚染して細菌を殺したことに",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "mold",
+          "ja": "カビが"
+         },
+         {
+          "role": "V",
+          "en": "had contaminated",
+          "ja": "汚染していた"
+         },
+         {
+          "role": "O",
+          "en": "one of his experiments",
+          "ja": "彼の実験の一つを"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "killed",
+          "ja": "殺していた",
+          "note": "had を共有"
+         },
+         {
+          "role": "O",
+          "en": "the bacteria around it",
+          "ja": "その周りの細菌を",
+          "children": [
+           {
+            "role": "M",
+            "en": "around it",
+            "ja": "カビの周囲の"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の後に同格がコンマで挟まる。when 節の中の that 節は、noticed より前の出来事なので過去完了。",
+    "ja": "広く使われた最初の抗生物質であるペニシリンは、アレクサンダー・フレミングが、実験の一つにカビが混入し、周りの細菌が死んでいるのに気づいたことから発見された。",
+    "points": [
+     {
+      "label": "過去完了の並列",
+      "text": "had contaminated ... and (had) killed。気づいた時点より前に起きていた",
+      "chapter": "tense"
+     },
+     {
+      "label": "one of + 複数名詞",
+      "text": "one of his experiments は「彼の実験の一つ」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Such stories remind us that unexpected results, even when they appear to be mistakes, can sometimes open new paths of research.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such stories",
+      "ja": "こうした話は"
+     },
+     {
+      "role": "V",
+      "en": "remind",
+      "ja": "思い出させる"
+     },
+     {
+      "role": "O1",
+      "en": "us",
+      "ja": "私たちに"
+     },
+     {
+      "role": "O2",
+      "en": "that unexpected results, even when they appear to be mistakes, can sometimes open new paths of research.",
+      "ja": "予想外の結果は、間違いに見える時でも、研究の新しい道を開くことがあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "unexpected results",
+        "ja": "予想外の結果が"
+       },
+       {
+        "role": "M",
+        "en": "even when they appear to be mistakes",
+        "ja": "間違いのように見える時でさえ",
+        "note": "挿入の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "even when",
+          "ja": "〜の時でさえ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "appear to be",
+          "ja": "〜のように見える"
+         },
+         {
+          "role": "C",
+          "en": "mistakes",
+          "ja": "誤り"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can sometimes open",
+        "ja": "時に開くことがある"
+       },
+       {
+        "role": "O",
+        "en": "new paths of research",
+        "ja": "研究の新しい道を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of research",
+          "ja": "研究の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "remind 人 that ...。that 節の主語と述語の間に even when 節が挿入されている。",
+    "ja": "こうした話は、予想外の結果は、たとえ失敗のように見えても、研究の新しい道を開くことがあると教えてくれる。",
+    "points": [
+     {
+      "label": "remind O that",
+      "text": "「O に〜ということを思い出させる」。第4文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "挿入節の読み方",
+      "text": "コンマ間を一旦飛ばすと results can open の骨格が見える",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some universities have even started courses that encourage students to discuss their failed experiments openly, hoping to reduce the fear of failure that can prevent young researchers from taking risks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some universities",
+      "ja": "一部の大学は"
+     },
+     {
+      "role": "V",
+      "en": "have even started",
+      "ja": "さらには開講し始めた"
+     },
+     {
+      "role": "O",
+      "en": "courses that encourage students to discuss their failed experiments openly,",
+      "ja": "学生に失敗した実験を率直に話し合うよう促す授業を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that encourage students to discuss their failed experiments openly",
+        "ja": "学生に〜するよう促す",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "encourage",
+          "ja": "促す"
+         },
+         {
+          "role": "O",
+          "en": "students",
+          "ja": "学生に"
+         },
+         {
+          "role": "C",
+          "en": "to discuss their failed experiments openly",
+          "ja": "失敗した実験を率直に議論することを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "hoping to reduce the fear of failure that can prevent young researchers from taking risks.",
+      "ja": "若い研究者が危険を冒すのを妨げる失敗への恐れを減らしたいと考えて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "hoping",
+        "ja": "期待して"
+       },
+       {
+        "role": "O",
+        "en": "to reduce the fear of failure that can prevent young researchers from taking risks",
+        "ja": "失敗への恐れを減らすことを",
+        "children": [
+         {
+          "role": "M",
+          "en": "that can prevent young researchers from taking risks",
+          "ja": "若手の挑戦を妨げうる",
+          "note": "主格の関係代名詞節。the fear を説明",
+          "children": [
+           {
+            "role": "V",
+            "en": "can prevent",
+            "ja": "妨げうる"
+           },
+           {
+            "role": "O",
+            "en": "young researchers",
+            "ja": "若い研究者を"
+           },
+           {
+            "role": "M",
+            "en": "from taking risks",
+            "ja": "挑戦することから"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "courses に that 節が付く。コンマ以下の hoping は大学の意図を表す分詞構文。that can prevent の先行詞は the fear of failure。",
+    "ja": "さらには、学生に失敗した実験を率直に語り合うよう促す講座を始めた大学もあり、若い研究者がリスクを取るのを妨げる失敗への恐れを和らげたいと考えている。",
+    "points": [
+     {
+      "label": "prevent O from doing",
+      "text": "「O が〜するのを妨げる」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "分詞構文の意味上の主語",
+      "text": "hoping の主語は文の主語 Some universities",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

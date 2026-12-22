@@ -1,0 +1,1855 @@
+{
+ "id": "r0174",
+ "paragraphs": [
+  [
+   {
+    "en": "It is often claimed that human attention spans have become shorter because of smartphones and social media.",
+    "pattern": "形式主語構文(受動態)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "(以下のことが)"
+     },
+     {
+      "role": "V",
+      "en": "is often claimed",
+      "ja": "しばしば主張される"
+     },
+     {
+      "role": "真S",
+      "en": "that human attention spans have become shorter because of smartphones and social media.",
+      "ja": "スマートフォンやSNSのせいで人間の集中持続時間は短くなった、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "human attention spans",
+        "ja": "人間が注意を保てる時間は"
+       },
+       {
+        "role": "V",
+        "en": "have become",
+        "ja": "なってきた"
+       },
+       {
+        "role": "C",
+        "en": "shorter",
+        "ja": "より短く"
+       },
+       {
+        "role": "M",
+        "en": "because of smartphones and social media",
+        "ja": "スマホとソーシャルメディアが原因で"
+       }
+      ]
+     }
+    ],
+    "structure": "It is claimed that ... は「〜と主張されている」。It は「それ」ではなく後ろの that 節の代わり。",
+    "ja": "スマートフォンやソーシャルメディアのせいで人間の集中力の持続時間は短くなった、とよく言われる。",
+    "points": [
+     {
+      "label": "It is + 過去分詞 + that",
+      "text": "誰が言っているかを示さず、世間の通説として紹介する書き出し。筆者はこの後で検証する",
+      "chapter": "voice"
+     },
+     {
+      "label": "because of",
+      "text": "後ろは名詞。because(接続詞)と区別する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A widely reported statistic even suggested that people now have shorter attention spans than goldfish.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A widely reported statistic",
+      "ja": "広く報じられたある統計は",
+      "children": [
+       {
+        "role": "M",
+        "en": "widely reported",
+        "ja": "広く伝えられた",
+        "note": "過去分詞が statistic を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "even suggested",
+      "ja": "さえ示唆した"
+     },
+     {
+      "role": "O",
+      "en": "that people now have shorter attention spans than goldfish.",
+      "ja": "人は今や金魚より集中持続時間が短い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人間は"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今では"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "shorter attention spans than goldfish",
+        "ja": "金魚より短い集中時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "than goldfish",
+          "ja": "金魚よりも"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "even が「驚くべきことに」というニュアンスを足す。than goldfish の後には have や attention spans が省略されている。",
+    "ja": "広く報じられたある統計は、今や人間の集中力の持続時間は金魚より短い、とまで示していた。",
+    "points": [
+     {
+      "label": "than の後の省略",
+      "text": "than goldfish (do) 。比べるのは「人の持続時間」と「金魚の持続時間」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "過去形 suggested",
+      "text": "当時そう報じられたという過去の話。現在も正しいという主張ではない",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "This idea has been repeated in newspapers, business presentations, and books, and many people accept it as a fact.",
+    "pattern": "受動態 + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "has been repeated",
+      "ja": "繰り返されてきた"
+     },
+     {
+      "role": "M",
+      "en": "in newspapers, business presentations, and books,",
+      "ja": "新聞、ビジネスの発表、本の中で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人が"
+     },
+     {
+      "role": "V",
+      "en": "accept",
+      "ja": "受け入れている"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "as a fact.",
+      "ja": "事実として"
+     }
+    ],
+    "structure": "and で主語が idea から many people に変わる。前半は広まり方、後半は受け止められ方。",
+    "ja": "この考えは新聞やビジネス発表、書籍で繰り返し取り上げられ、多くの人が事実として受け入れている。",
+    "points": [
+     {
+      "label": "accept A as B",
+      "text": "「AをBとして受け入れる」。as の後は「どんなものとして」か",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在完了の受動",
+      "text": "has been repeated は今まで何度も繰り返されてきたという継続的な反復",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "However, researchers who study attention say that the claim is not supported by scientific evidence.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "researchers who study attention",
+      "ja": "注意力を研究する研究者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who study attention",
+        "ja": "注意を研究している",
+        "note": "researchers を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "study",
+          "ja": "研究する"
+         },
+         {
+          "role": "O",
+          "en": "attention",
+          "ja": "注意力を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the claim is not supported by scientific evidence.",
+      "ja": "その主張は科学的根拠に支えられていない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the claim",
+        "ja": "その説は"
+       },
+       {
+        "role": "V",
+        "en": "is not supported",
+        "ja": "裏づけられていない"
+       },
+       {
+        "role": "M",
+        "en": "by scientific evidence",
+        "ja": "科学的な証拠によって"
+       }
+      ]
+     }
+    ],
+    "structure": "通説を紹介した後の反論。主語の who 節を飛ばして say を見つける。",
+    "ja": "しかし、注意力を研究する専門家は、この主張には科学的な裏づけがないと言う。",
+    "points": [
+     {
+      "label": "However の役割",
+      "text": "ここから筆者の本題(通説の否定)が始まるので、読解問題の根拠になりやすい",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "support の意味",
+      "text": "「支持する」だけでなく「(証拠が)裏づける」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The claim spread quickly partly because it was simple and memorable, and partly because it matched many people's feelings that they were finding it harder to concentrate.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The claim",
+      "ja": "この説は"
+     },
+     {
+      "role": "V",
+      "en": "spread",
+      "ja": "広まった"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "急速に"
+     },
+     {
+      "role": "M",
+      "en": "partly because it was simple and memorable,",
+      "ja": "1つには、単純で覚えやすかったからであり、",
+      "children": [
+       {
+        "role": "M",
+        "en": "partly",
+        "ja": "部分的には",
+        "note": "because 節全体を修飾"
+       },
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "was",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "simple and memorable",
+        "ja": "単純で記憶に残る"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "partly because it matched many people's feelings that they were finding it harder to concentrate.",
+      "ja": "1つには、集中しづらくなっているという多くの人の実感に合ったからだ",
+      "children": [
+       {
+        "role": "M",
+        "en": "partly",
+        "ja": "一部には"
+       },
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが"
+       },
+       {
+        "role": "V",
+        "en": "matched",
+        "ja": "一致した"
+       },
+       {
+        "role": "O",
+        "en": "many people's feelings that they were finding it harder to concentrate",
+        "ja": "集中するのが難しくなってきたという人々の感覚に",
+        "children": [
+         {
+          "role": "同格",
+          "en": "that they were finding it harder to concentrate",
+          "ja": "自分たちは集中がより難しくなっていると感じる、という",
+          "note": "feelings の内容(同格の that)",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "彼らは"
+           },
+           {
+            "role": "V",
+            "en": "were finding",
+            "ja": "感じつつあった"
+           },
+           {
+            "role": "仮O",
+            "en": "it",
+            "ja": "(そのことを)"
+           },
+           {
+            "role": "C",
+            "en": "harder",
+            "ja": "より難しい"
+           },
+           {
+            "role": "真O",
+            "en": "to concentrate",
+            "ja": "集中することを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "partly because A, and partly because B で理由を2つ並べる。2つ目の feelings の後の that は、中に欠けた要素がないので同格。",
+    "ja": "この説が急速に広まったのは、単純で覚えやすかったことに加え、集中しにくくなっているという多くの人の実感と合っていたからでもある。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "feelings that they ... の that 節は完全な文で、feelings の中身そのもの。関係代名詞なら節内に欠けがある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "find it C to do",
+      "text": "「〜するのがCだと感じる」。it は to concentrate を指す形式目的語",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "partly because の反復",
+      "text": "理由が1つではないことを示し、対になる形で読ませる",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One problem is that \"attention span\" is not a single, fixed ability that can be measured with one number.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One problem",
+      "ja": "問題の1つは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that \"attention span\" is not a single, fixed ability that can be measured with one number.",
+      "ja": "「注意の持続時間」は、1つの数値で測れるような単一で固定された能力ではない、ということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "\"attention span\"",
+        "ja": "「集中持続時間」は"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "ではない"
+       },
+       {
+        "role": "C",
+        "en": "a single, fixed ability that can be measured with one number",
+        "ja": "1つの数で測定できる単一の一定した能力",
+        "children": [
+         {
+          "role": "M",
+          "en": "that can be measured with one number",
+          "ja": "1つの数値で測ることのできる",
+          "note": "ability を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは",
+            "note": "主格"
+           },
+           {
+            "role": "V",
+            "en": "can be measured",
+            "ja": "測定されうる"
+           },
+           {
+            "role": "M",
+            "en": "with one number",
+            "ja": "1つの数で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C が that 節(名詞節)で、その中の C の ability にまた関係代名詞の that が付く。2つの that の働きは別。",
+    "ja": "問題の1つは、「集中持続時間」は1つの数字で測れるような単一で不変の能力ではないということだ。",
+    "points": [
+     {
+      "label": "2種類の that",
+      "text": "is の後の that は「〜ということ」の接続詞、ability の後の that は主格の関係代名詞",
+      "chapter": "relative"
+     },
+     {
+      "label": "single, fixed",
+      "text": "コンマで並んだ形容詞はどちらも ability にかかる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "How long a person can concentrate depends heavily on the task, their interest in it, and the situation.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "How long a person can concentrate",
+      "ja": "人がどのくらい集中できるかは",
+      "children": [
+       {
+        "role": "接",
+        "en": "How long",
+        "ja": "どれほど長く",
+        "note": "間接疑問の疑問詞"
+       },
+       {
+        "role": "S",
+        "en": "a person",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "can concentrate",
+        "ja": "集中できる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "depends",
+      "ja": "左右される"
+     },
+     {
+      "role": "M",
+      "en": "heavily",
+      "ja": "大きく"
+     },
+     {
+      "role": "M",
+      "en": "on the task, their interest in it, and the situation.",
+      "ja": "作業内容、それへの関心、状況に",
+      "children": [
+       {
+        "role": "M",
+        "en": "their interest in it",
+        "ja": "それに対する本人の関心",
+        "children": [
+         {
+          "role": "M",
+          "en": "in it",
+          "ja": "その作業への",
+          "note": "it = the task"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "How long ... concentrate という疑問詞節全体が主語。節は単数扱いなので depends。",
+    "ja": "人がどれだけ長く集中できるかは、作業の内容、本人の興味、そして状況に大きく左右される。",
+    "points": [
+     {
+      "label": "疑問詞節が主語",
+      "text": "「〜かどうか」「どれだけ〜か」のかたまりは3人称単数として扱う",
+      "chapter": "agreement"
+     },
+     {
+      "label": "単数の they",
+      "text": "a person を受けて their を使うのは、性別を限定しない現代的な用法",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "A student who loses focus during a boring lecture after ten minutes may spend hours absorbed in a video game or a novel.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A student who loses focus during a boring lecture after ten minutes",
+      "ja": "退屈な講義では10分で集中が切れる学生が",
+      "children": [
+       {
+        "role": "同格",
+        "en": "A student",
+        "ja": "ある学生",
+        "note": "主語の中心"
+       },
+       {
+        "role": "M",
+        "en": "who loses focus during a boring lecture after ten minutes",
+        "ja": "つまらない授業では10分後に集中をなくす",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "loses",
+          "ja": "失う"
+         },
+         {
+          "role": "O",
+          "en": "focus",
+          "ja": "集中を"
+         },
+         {
+          "role": "M",
+          "en": "during a boring lecture",
+          "ja": "退屈な講義中に"
+         },
+         {
+          "role": "M",
+          "en": "after ten minutes",
+          "ja": "10分経つと"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may spend",
+      "ja": "費やすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "hours",
+      "ja": "何時間も"
+     },
+     {
+      "role": "M",
+      "en": "absorbed in a video game or a novel.",
+      "ja": "ゲームや小説に夢中になって",
+      "note": "過去分詞の分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "absorbed",
+        "ja": "没頭した状態で",
+        "note": "being が省略"
+       },
+       {
+        "role": "M",
+        "en": "in a video game or a novel",
+        "ja": "テレビゲームや小説に"
+       }
+      ]
+     }
+    ],
+    "structure": "who 節が長いので、本当の V の may spend を見つける。spend hours の後の absorbed は「夢中になって」という状態。",
+    "ja": "退屈な講義では10分で集中が切れる学生が、ゲームや小説には何時間も没頭することがある。",
+    "points": [
+     {
+      "label": "spend time + 分詞",
+      "text": "spend hours absorbed(過去分詞)は受け身の状態。doing の形と同じ構造",
+      "chapter": "participle"
+     },
+     {
+      "label": "may の役割",
+      "text": "例示として「〜することもある」と可能性を示している",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists also point out that the goldfish statistic could not be traced back to any reliable study.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the goldfish statistic could not be traced back to any reliable study.",
+      "ja": "金魚の統計は信頼できる研究にたどることができなかった、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the goldfish statistic",
+        "ja": "金魚の数字は"
+       },
+       {
+        "role": "V",
+        "en": "could not be traced back",
+        "ja": "さかのぼって突き止められなかった"
+       },
+       {
+        "role": "M",
+        "en": "to any reliable study",
+        "ja": "信頼に足るどの研究にも"
+       }
+      ]
+     }
+    ],
+    "structure": "be traced back to ... は「〜まで出所をたどられる」。not ... any で「どれにも〜ない」。",
+    "ja": "また心理学者は、金魚の統計はその出どころとなる信頼できる研究を突き止められなかったと指摘する。",
+    "points": [
+     {
+      "label": "trace A back to B",
+      "text": "「AをたどってBに行き着く」。受動態でも back to が残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "not any の全否定",
+      "text": "「信頼できる研究は1つも見つからない」という意味",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Even the idea that goldfish have very short memories appears to be false.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even the idea that goldfish have very short memories",
+      "ja": "金魚は記憶がとても短いという考えでさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "さえ",
+        "note": "主語全体を強調"
+       },
+       {
+        "role": "同格",
+        "en": "that goldfish have very short memories",
+        "ja": "金魚の記憶は非常に短いという",
+        "note": "idea の内容(同格)",
+        "children": [
+         {
+          "role": "S",
+          "en": "goldfish",
+          "ja": "金魚は"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "very short memories",
+          "ja": "とても短い記憶を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "思われる"
+     },
+     {
+      "role": "C",
+      "en": "to be false.",
+      "ja": "誤りであるように"
+     }
+    ],
+    "structure": "idea that ... は同格の that。長い主語の後の appears が述語。",
+    "ja": "金魚は記憶力がごく短いという考えさえ、誤りのようだ。",
+    "points": [
+     {
+      "label": "appear to be",
+      "text": "「〜らしい・〜に見える」。断定を避ける",
+      "chapter": "verb"
+     },
+     {
+      "label": "同格の that と主語",
+      "text": "the idea that ... の中の have は節内の動詞。文の動詞は appears",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Experiments have shown that goldfish can be trained to respond to sounds and colors and can remember what they have learned for months.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experiments",
+      "ja": "実験は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that goldfish can be trained to respond to sounds and colors and can remember what they have learned for months.",
+      "ja": "金魚は音や色に反応するよう訓練でき、学んだことを何か月も覚えていられる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "goldfish",
+        "ja": "金魚は"
+       },
+       {
+        "role": "V",
+        "en": "can be trained",
+        "ja": "訓練されうる"
+       },
+       {
+        "role": "M",
+        "en": "to respond to sounds and colors",
+        "ja": "音や色に反応するように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to respond",
+          "ja": "反応する"
+         },
+         {
+          "role": "M",
+          "en": "to sounds and colors",
+          "ja": "音と色に"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "can remember",
+        "ja": "覚えていられる"
+       },
+       {
+        "role": "O",
+        "en": "what they have learned",
+        "ja": "学んだことを",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "こと",
+          "note": "先行詞を含む関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "金魚が"
+         },
+         {
+          "role": "V",
+          "en": "have learned",
+          "ja": "学んだ"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "for months",
+        "ja": "何か月もの間"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中で can be trained と can remember が並ぶ。for months は remember にかかる(学んだ期間ではなく、覚えている期間)。",
+    "ja": "実験により、金魚は音や色に反応するよう訓練でき、覚えたことを何か月も記憶していることが示されている。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "the things which と同じ。remember の目的語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "for months の係り方",
+      "text": "文末の期間表現は離れた remember にかかることがあるので意味で判断する",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This does not mean that digital technology has no effect on how we focus.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味するわけではない"
+     },
+     {
+      "role": "O",
+      "en": "that digital technology has no effect on how we focus.",
+      "ja": "デジタル技術が私たちの集中の仕方に何の影響もない、ということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "digital technology",
+        "ja": "デジタル技術が"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "no effect",
+        "ja": "まったくない影響を"
+       },
+       {
+        "role": "M",
+        "en": "on how we focus",
+        "ja": "私たちの集中の仕方に",
+        "children": [
+         {
+          "role": "接",
+          "en": "how",
+          "ja": "〜する仕方",
+          "note": "名詞節を作る"
+         },
+         {
+          "role": "S",
+          "en": "we",
+          "ja": "私たちが"
+         },
+         {
+          "role": "V",
+          "en": "focus",
+          "ja": "集中する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "This は前段落全体(通説は誤り)を指す。「だからといって無影響ではない」と行き過ぎた解釈を打ち消す転換点。",
+    "ja": "とはいえ、デジタル技術が私たちの集中の仕方に何の影響も与えないというわけではない。",
+    "points": [
+     {
+      "label": "not mean that no",
+      "text": "二重の否定で「影響はある」という結論になる。訳し方の向きに注意",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "how + SV",
+      "text": "前置詞 on の後に置く「〜する仕方」という名詞節",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Studies have found that frequent interruptions, such as notifications from smartphones, make it harder for people to complete tasks efficiently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that frequent interruptions, such as notifications from smartphones, make it harder for people to complete tasks efficiently.",
+      "ja": "スマホの通知などの頻繁な中断は、人が作業を効率よく終えることを難しくする、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "frequent interruptions, such as notifications from smartphones,",
+        "ja": "スマホの通知のような度重なる中断は",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as notifications from smartphones",
+          "ja": "たとえば携帯の通知",
+          "note": "interruptions の例"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "する"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(以下のことを)"
+       },
+       {
+        "role": "C",
+        "en": "harder",
+        "ja": "より難しく"
+       },
+       {
+        "role": "M",
+        "en": "for people",
+        "ja": "人々にとって",
+        "note": "to complete の意味上の主語"
+       },
+       {
+        "role": "真O",
+        "en": "to complete tasks efficiently",
+        "ja": "仕事を効率的に完了することを"
+       }
+      ]
+     }
+    ],
+    "structure": "節の中は make it C for 人 to do。主語の後の例示の挿入を飛ばして make を見つける。",
+    "ja": "研究によれば、スマートフォンの通知のような頻繁な中断は、作業を効率よくこなすことを難しくする。",
+    "points": [
+     {
+      "label": "for A to do",
+      "text": "不定詞の意味上の主語を for で示す。「人が〜すること」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "形式目的語 it",
+      "text": "make it harder の it は後ろの to complete を指し、訳には出さない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "After being interrupted, it can take several minutes to fully return to the original task.",
+    "pattern": "It takes + 時間 + to do",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After being interrupted,",
+      "ja": "中断された後は、",
+      "children": [
+       {
+        "role": "V",
+        "en": "being interrupted",
+        "ja": "中断されること",
+        "note": "after の後の受動態の動名詞"
+       }
+      ]
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(時間が)"
+     },
+     {
+      "role": "V",
+      "en": "can take",
+      "ja": "かかることがある"
+     },
+     {
+      "role": "O",
+      "en": "several minutes",
+      "ja": "数分が"
+     },
+     {
+      "role": "真S",
+      "en": "to fully return to the original task.",
+      "ja": "元の作業に完全に戻るのに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to fully return",
+        "ja": "完全に戻る"
+       },
+       {
+        "role": "M",
+        "en": "to the original task",
+        "ja": "もとの仕事へ"
+       }
+      ]
+     }
+    ],
+    "structure": "it は形式主語で、時間がかかる対象は後ろの to 不定詞。最初の After 句の「中断された人」は文の一般的な人。",
+    "ja": "一度中断されると、元の作業に完全に戻るまで数分かかることがある。",
+    "points": [
+     {
+      "label": "It takes 時間 to do",
+      "text": "「〜するのに…かかる」の定型。can が付くと「かかることもある」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "being + 過去分詞",
+      "text": "動名詞の受動形で「される」こと。after interrupting だと「中断する」になってしまう",
+      "chapter": "gerund"
+     },
+     {
+      "label": "to fully return",
+      "text": "不定詞の to と動詞の間に副詞を入れる形。強調したい fully を動詞の直前に置いている",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some research also suggests that simply having a phone visible on a desk can reduce performance on tasks that require careful thinking, even if the phone is not used.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some research",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that simply having a phone visible on a desk can reduce performance on tasks that require careful thinking, even if the phone is not used.",
+      "ja": "携帯が机の上で見えるだけで、たとえ使わなくても、慎重な思考を要する作業の成績が下がりうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "simply having a phone visible on a desk",
+        "ja": "電話を机の上に見える状態で置くだけのことが",
+        "children": [
+         {
+          "role": "V",
+          "en": "having",
+          "ja": "〜の状態にしておくこと",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "a phone",
+          "ja": "携帯を"
+         },
+         {
+          "role": "C",
+          "en": "visible on a desk",
+          "ja": "机の上で見える状態に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can reduce",
+        "ja": "下げうる"
+       },
+       {
+        "role": "O",
+        "en": "performance on tasks that require careful thinking",
+        "ja": "慎重な思考が必要な課題の成績を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that require careful thinking",
+          "ja": "注意深い思考を要する",
+          "note": "tasks を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "require",
+            "ja": "必要とする"
+           },
+           {
+            "role": "O",
+            "en": "careful thinking",
+            "ja": "丁寧な思考を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even if the phone is not used",
+        "ja": "携帯が使われなくても",
+        "children": [
+         {
+          "role": "接",
+          "en": "even if",
+          "ja": "たとえ〜でも"
+         },
+         {
+          "role": "S",
+          "en": "the phone",
+          "ja": "携帯が"
+         },
+         {
+          "role": "V",
+          "en": "is not used",
+          "ja": "使われない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は動名詞句 having a phone visible(have O C)。even if が「使わなくても」という意外性を足す。",
+    "ja": "また、携帯電話が机の上に見えるだけで、使わなくても、よく考える必要のある作業の出来が悪くなる可能性を示す研究もある。",
+    "points": [
+     {
+      "label": "have O C",
+      "text": "「Oを〜の状態にしておく」。visible が a phone の補語",
+      "chapter": "sentence"
+     },
+     {
+      "label": "even if",
+      "text": "事実かどうかに関係なく「たとえ〜でも」。even though は事実を認める",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Multitasking may also reduce efficiency.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Multitasking",
+      "ja": "同時に複数の作業をすることも"
+     },
+     {
+      "role": "V",
+      "en": "may also reduce",
+      "ja": "下げるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "efficiency.",
+      "ja": "効率を"
+     }
+    ],
+    "structure": "次の文で理由が説明される短い主題文。also で携帯の影響に続く別の要因を追加。",
+    "ja": "マルチタスクも効率を下げる可能性がある。",
+    "points": [
+     {
+      "label": "may also",
+      "text": "推量の may で、証拠が限定的であることを踏まえた言い方",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Although many people believe they can do several things at once, research suggests that the brain actually switches rapidly between tasks, which can lead to more mistakes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although many people believe they can do several things at once,",
+      "ja": "多くの人が一度にいくつかのことができると信じているが、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "many people",
+        "ja": "多くの人は"
+       },
+       {
+        "role": "V",
+        "en": "believe",
+        "ja": "思い込んでいる"
+       },
+       {
+        "role": "O",
+        "en": "they can do several things at once",
+        "ja": "同時に複数のことができると",
+        "note": "that 省略",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らは"
+         },
+         {
+          "role": "V",
+          "en": "can do",
+          "ja": "できる"
+         },
+         {
+          "role": "O",
+          "en": "several things",
+          "ja": "いくつかのことを"
+         },
+         {
+          "role": "M",
+          "en": "at once",
+          "ja": "同時に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the brain actually switches rapidly between tasks, which can lead to more mistakes.",
+      "ja": "脳は実際には作業の間を素早く切り替えているのであり、それがミスを増やしうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the brain",
+        "ja": "脳は"
+       },
+       {
+        "role": "M",
+        "en": "actually",
+        "ja": "実際には"
+       },
+       {
+        "role": "V",
+        "en": "switches",
+        "ja": "切り替わる"
+       },
+       {
+        "role": "M",
+        "en": "rapidly between tasks",
+        "ja": "作業間をすばやく"
+       },
+       {
+        "role": "M",
+        "en": "which can lead to more mistakes",
+        "ja": "そのことが多くの誤りにつながりうる",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは",
+          "note": "素早く切り替えること全体"
+         },
+         {
+          "role": "V",
+          "en": "can lead to",
+          "ja": "引き起こしうる"
+         },
+         {
+          "role": "O",
+          "en": "more mistakes",
+          "ja": "より多くのミスを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Although 節で通念を述べ、主節で research が否定する。最後の which は「切り替え」という出来事を受ける。",
+    "ja": "多くの人は一度に複数のことをこなせると信じているが、研究は、脳は実際には作業を素早く切り替えているだけで、それがミスの増加につながると示している。",
+    "points": [
+     {
+      "label": "actually の対比",
+      "text": "people believe と対になり「本当は違う」と示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "lead to + 結果",
+      "text": "「〜につながる」。原因が主語、結果が to の後",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Experts therefore suggest that, rather than worrying about a decline in our natural ability to pay attention, we should focus on managing our environment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "したがって"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案する"
+     },
+     {
+      "role": "O",
+      "en": "that, rather than worrying about a decline in our natural ability to pay attention, we should focus on managing our environment.",
+      "ja": "生まれつきの注意力の衰えを心配するより、環境を整えることに集中すべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "rather than worrying about a decline in our natural ability to pay attention,",
+        "ja": "注意を払う生来の力の低下を気にするよりも",
+        "children": [
+         {
+          "role": "V",
+          "en": "worrying",
+          "ja": "心配すること",
+          "note": "動名詞"
+         },
+         {
+          "role": "M",
+          "en": "about a decline in our natural ability to pay attention",
+          "ja": "私たちの生まれつきの注意力の低下について",
+          "children": [
+           {
+            "role": "M",
+            "en": "to pay attention",
+            "ja": "注意を向ける",
+            "note": "ability の内容を示す不定詞"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "we",
+        "ja": "私たちは"
+       },
+       {
+        "role": "V",
+        "en": "should focus on",
+        "ja": "力を注ぐべきだ"
+       },
+       {
+        "role": "O",
+        "en": "managing our environment",
+        "ja": "環境を管理することに",
+        "children": [
+         {
+          "role": "V",
+          "en": "managing",
+          "ja": "整えること"
+         },
+         {
+          "role": "O",
+          "en": "our environment",
+          "ja": "身の回りの環境を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that の直後に長い rather than の句が挟まるので、節の S は後の we。コンマを手がかりに読み飛ばす。",
+    "ja": "そこで専門家は、生まれつきの注意力が衰えることを心配するよりも、環境を整えることに力を入れるべきだと提案している。",
+    "points": [
+     {
+      "label": "ability to do",
+      "text": "「〜する能力」。to 不定詞が ability を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "rather than -ing",
+      "text": "「〜するより(むしろ)」。対比される側を先に出して、結論の we should を引き立てる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "suggest that S should V",
+      "text": "提案の内容を should で表す。should を省いて原形にすることもある",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Turning off unnecessary notifications, keeping phones out of sight while studying or working, and setting specific times to check messages can help people concentrate.",
+    "pattern": "第5文型(SVOC: help O + 原形)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Turning off unnecessary notifications, keeping phones out of sight while studying or working, and setting specific times to check messages",
+      "ja": "不要な通知を切ること、勉強や仕事中は携帯を見えない所に置くこと、メッセージを確認する時間を決めることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Turning off",
+        "ja": "切ること",
+        "note": "1つ目の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "unnecessary notifications",
+        "ja": "いらない通知を"
+       },
+       {
+        "role": "V",
+        "en": "keeping",
+        "ja": "保つこと",
+        "note": "2つ目"
+       },
+       {
+        "role": "O",
+        "en": "phones",
+        "ja": "携帯を"
+       },
+       {
+        "role": "C",
+        "en": "out of sight",
+        "ja": "見えない状態に"
+       },
+       {
+        "role": "M",
+        "en": "while studying or working",
+        "ja": "勉強や仕事の間は",
+        "children": [
+         {
+          "role": "V",
+          "en": "studying or working",
+          "ja": "勉強したり働いたりする",
+          "note": "while+分詞"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "setting",
+        "ja": "決めること",
+        "note": "3つ目"
+       },
+       {
+        "role": "O",
+        "en": "specific times to check messages",
+        "ja": "メッセージを見る特定の時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to check messages",
+          "ja": "連絡を確認する",
+          "note": "times を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can help",
+      "ja": "助けになりうる"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人々が"
+     },
+     {
+      "role": "C",
+      "en": "concentrate.",
+      "ja": "集中するのを"
+     }
+    ],
+    "structure": "3つの動名詞句が長い主語を作り、最後に can help people concentrate が来る。",
+    "ja": "不要な通知をオフにし、勉強や仕事中はスマホを目に入らない所に置き、メッセージを確認する時間を決めれば、集中しやすくなる。",
+    "points": [
+     {
+      "label": "help O + 原形",
+      "text": "help people concentrate は「人が集中できるようにする」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "while -ing",
+      "text": "while (they are) studying の省略。主節の主語と同じ人が勉強する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "out of sight",
+      "text": "「視界の外に」。keep O out of sight は「Oを隠しておく」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Teachers and employers can also help by designing tasks and meetings that allow people to focus without constant interruptions.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teachers and employers",
+      "ja": "教師や雇用主は"
+     },
+     {
+      "role": "V",
+      "en": "can also help",
+      "ja": "力になれる"
+     },
+     {
+      "role": "M",
+      "en": "by designing tasks and meetings that allow people to focus without constant interruptions.",
+      "ja": "絶え間ない中断なしで集中できる作業や会議を設計することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "by designing",
+        "ja": "設計することによって"
+       },
+       {
+        "role": "O",
+        "en": "tasks and meetings",
+        "ja": "作業と会議を"
+       },
+       {
+        "role": "M",
+        "en": "that allow people to focus without constant interruptions",
+        "ja": "人が中断されずに集中できるような",
+        "note": "tasks and meetings を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "可能にする"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "C",
+          "en": "to focus without constant interruptions",
+          "ja": "絶えず邪魔されることなく集中するのを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help は目的語を取らず「役に立つ」の意味。by 以下が方法を示し、that 節がどんな作業・会議かを限定する。",
+    "ja": "教師や雇用主も、たびたび中断されずに集中できるような課題や会議を設計することで力になれる。",
+    "points": [
+     {
+      "label": "自動詞の help",
+      "text": "後ろに目的語がなくても「役立つ」という意味になる",
+      "chapter": "verb"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「Oが〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some people also find it helpful to work in short, focused periods followed by brief breaks, a method that allows them to rest without losing track of their tasks.",
+    "pattern": "第5文型(SVOC、形式目的語)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "中には"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "感じる"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(そのことを)"
+     },
+     {
+      "role": "C",
+      "en": "helpful",
+      "ja": "役立つと"
+     },
+     {
+      "role": "真O",
+      "en": "to work in short, focused periods followed by brief breaks, a method that allows them to rest without losing track of their tasks.",
+      "ja": "短く集中した時間のあとに短い休憩をはさんで働くことを。それは作業の流れを見失わずに休める方法である",
+      "children": [
+       {
+        "role": "V",
+        "en": "to work",
+        "ja": "働くこと"
+       },
+       {
+        "role": "M",
+        "en": "in short, focused periods followed by brief breaks",
+        "ja": "短い休憩が続く、短く集中した区切りで",
+        "children": [
+         {
+          "role": "M",
+          "en": "followed by brief breaks",
+          "ja": "その後に短い休憩が来る",
+          "note": "periods を修飾する過去分詞"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "a method that allows them to rest without losing track of their tasks",
+        "ja": "作業を見失わずに休める方法",
+        "note": "前の働き方の言い換え",
+        "children": [
+         {
+          "role": "M",
+          "en": "that allows them to rest without losing track of their tasks",
+          "ja": "仕事の流れを追えなくならずに休ませてくれる",
+          "note": "method を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "allows",
+            "ja": "可能にする"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "彼らが"
+           },
+           {
+            "role": "C",
+            "en": "to rest without losing track of their tasks",
+            "ja": "作業を把握したまま休むことを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "find it helpful to do。コンマの後の a method は前の to work 以下全体の言い換え。",
+    "ja": "短時間集中して取り組み、その後に短い休憩を入れる働き方が役立つと感じる人もいる。これなら作業の流れを見失わずに休める。",
+    "points": [
+     {
+      "label": "find it C to do",
+      "text": "it は to work を受ける形式目的語。it helpful の形を目印にする",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "followed by",
+      "text": "「後に〜が続く」。A followed by B は時間順が A → B",
+      "chapter": "participle"
+     },
+     {
+      "label": "lose track of",
+      "text": "「〜を見失う・把握できなくなる」という熟語",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

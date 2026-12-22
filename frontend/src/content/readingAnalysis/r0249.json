@@ -1,0 +1,1730 @@
+{
+ "id": "r0249",
+ "paragraphs": [
+  [
+   {
+    "en": "When people think about pollution, they usually imagine dirty air or contaminated water.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When people think about pollution,",
+      "ja": "人が汚染について考えるとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "think about",
+        "ja": "思い浮かべる"
+       },
+       {
+        "role": "O",
+        "en": "pollution",
+        "ja": "汚染を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "usually",
+      "ja": "たいてい"
+     },
+     {
+      "role": "V",
+      "en": "imagine",
+      "ja": "思い描く"
+     },
+     {
+      "role": "O",
+      "en": "dirty air or contaminated water.",
+      "ja": "汚れた空気や汚染された水を",
+      "children": [
+       {
+        "role": "M",
+        "en": "contaminated",
+        "ja": "汚染された",
+        "note": "water を修飾する過去分詞"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節。主節は一般論を述べ、次の文で「しかし騒音も」と話題を切り出すための前置きになっている。",
+    "ja": "汚染と聞くと、人はたいてい汚れた空気や汚染された水を思い浮かべる。",
+    "points": [
+     {
+      "label": "総称の people / they",
+      "text": "特定の誰かではなく世間一般の人を指す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "過去分詞の前置修飾",
+      "text": "分詞1語なら名詞の前に置く。contaminated water は「汚染された水」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Noise, however, is also a serious environmental threat to health.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Noise,",
+      "ja": "騒音は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし",
+      "note": "前文の「空気や水」と対比"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "やはり"
+     },
+     {
+      "role": "C",
+      "en": "a serious environmental threat to health.",
+      "ja": "健康に対する深刻な環境上の脅威",
+      "children": [
+       {
+        "role": "M",
+        "en": "environmental",
+        "ja": "環境の"
+       },
+       {
+        "role": "M",
+        "en": "to health",
+        "ja": "健康への",
+        "note": "threat の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "however が主語の直後に入り、Noise を対比の焦点にしている。本文全体の主題を示す文。",
+    "ja": "しかし、騒音もまた、健康を脅かす深刻な環境問題である。",
+    "points": [
+     {
+      "label": "threat to",
+      "text": "「〜に対する脅威」。of ではなく to を使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "無冠詞の noise",
+      "text": "騒音一般は数えられない名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "According to the World Health Organization, traffic noise is the second most harmful environmental factor in Western Europe after air pollution.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "According to the World Health Organization,",
+      "ja": "世界保健機関によると",
+      "note": "情報源"
+     },
+     {
+      "role": "S",
+      "en": "traffic noise",
+      "ja": "交通騒音は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "the second most harmful environmental factor in Western Europe after air pollution.",
+      "ja": "西ヨーロッパで、大気汚染に次いで2番目に有害な環境要因",
+      "children": [
+       {
+        "role": "M",
+        "en": "the second most harmful",
+        "ja": "2番目に有害な",
+        "note": "序数 + 最上級"
+       },
+       {
+        "role": "M",
+        "en": "in Western Europe",
+        "ja": "西ヨーロッパにおいて",
+        "note": "範囲"
+       },
+       {
+        "role": "M",
+        "en": "after air pollution",
+        "ja": "大気汚染の次に",
+        "note": "1位が何かを示す"
+       }
+      ]
+     }
+    ],
+    "structure": "According to + 組織名で出典を示してから SVC。C の中心は factor。",
+    "ja": "世界保健機関によれば、西ヨーロッパでは交通騒音は大気汚染に次いで2番目に有害な環境要因である。",
+    "points": [
+     {
+      "label": "the second + 最上級",
+      "text": "「2番目に〜な」。after air pollution が1位を明らかにする",
+      "chapter": "comparison"
+     },
+     {
+      "label": "according to",
+      "text": "「〜によると」。第三者の情報を引くときに使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Millions of people living near busy roads, railways, and airports are regularly exposed to sound levels that exceed recommended limits, often without realizing that it may be affecting their health.",
+    "pattern": "第1文型(SV)の受動態(be exposed to)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Millions of people living near busy roads, railways, and airports",
+      "ja": "交通量の多い道路や鉄道、空港の近くに住む何百万もの人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "living near busy roads, railways, and airports",
+        "ja": "にぎやかな道路・鉄道・空港の近くに暮らす",
+        "note": "people を後ろから修飾する現在分詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are regularly exposed",
+      "ja": "日常的にさらされている",
+      "note": "受動態"
+     },
+     {
+      "role": "O",
+      "en": "to sound levels that exceed recommended limits,",
+      "ja": "推奨される限度を超える音量に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that exceed recommended limits",
+        "ja": "推奨限度を上回る",
+        "note": "sound levels を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その音量が"
+         },
+         {
+          "role": "V",
+          "en": "exceed",
+          "ja": "超える"
+         },
+         {
+          "role": "O",
+          "en": "recommended limits",
+          "ja": "勧告された上限を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often without realizing that it may be affecting their health.",
+      "ja": "しばしば、それが健康に影響しているかもしれないと気づかないまま",
+      "children": [
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "realizing",
+        "ja": "気づくこと",
+        "note": "without の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "that it may be affecting their health",
+        "ja": "それが健康に影響しているかもしれないということに",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが",
+          "note": "= 音にさらされること"
+         },
+         {
+          "role": "V",
+          "en": "may be affecting",
+          "ja": "影響しつつあるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "their health",
+          "ja": "自分の健康に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語(living ... airports)の後に are exposed to。文末の without doing 以下は「気づかずに」という様子の説明。",
+    "ja": "交通量の多い道路や鉄道、空港の近くに住む何百万人もの人々が、推奨基準を超える音に日常的にさらされており、しかもそれが健康に影響しているかもしれないと気づいていないことが多い。",
+    "points": [
+     {
+      "label": "be exposed to",
+      "text": "「〜にさらされる」。to は前置詞で後ろは名詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "may be affecting",
+      "text": "助動詞 + be + 現在分詞で「今まさに影響しつつあるかもしれない」",
+      "chapter": "modal"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜することなしに」。realizing の意味上の主語は文の主語",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The most obvious effect of noise is disturbed sleep.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most obvious effect of noise",
+      "ja": "騒音の最も分かりやすい影響は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of noise",
+        "ja": "騒音の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "disturbed sleep.",
+      "ja": "妨げられた眠り(睡眠の乱れ)",
+      "children": [
+       {
+        "role": "M",
+        "en": "disturbed",
+        "ja": "乱された",
+        "note": "sleep を修飾する過去分詞"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の要旨を述べる短い文。以下でその仕組みを説明する。",
+    "ja": "騒音の最も分かりやすい影響は、睡眠が妨げられることである。",
+    "points": [
+     {
+      "label": "最上級",
+      "text": "the most obvious は長い形容詞の最上級",
+      "chapter": "comparison"
+     },
+     {
+      "label": "disturbed sleep",
+      "text": "「妨げられた睡眠」は日本語では「睡眠の妨げ」と名詞的に訳すと自然",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Even when people do not fully wake up, loud sounds during the night can cause the body to react as if it were facing a threat.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Even when people do not fully wake up,",
+      "ja": "人が完全には目を覚まさないときでさえ",
+      "children": [
+       {
+        "role": "接",
+        "en": "Even when",
+        "ja": "〜するときでさえ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "do not fully wake up",
+        "ja": "完全には起きない",
+        "note": "not fully は部分否定"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "loud sounds during the night",
+      "ja": "夜間の大きな音は",
+      "children": [
+       {
+        "role": "M",
+        "en": "during the night",
+        "ja": "夜の間の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can cause",
+      "ja": "引き起こすことがある"
+     },
+     {
+      "role": "O",
+      "en": "the body",
+      "ja": "体に"
+     },
+     {
+      "role": "C",
+      "en": "to react as if it were facing a threat.",
+      "ja": "危険に直面しているかのように反応させる",
+      "note": "cause O to do",
+      "children": [
+       {
+        "role": "V",
+        "en": "to react",
+        "ja": "反応する"
+       },
+       {
+        "role": "M",
+        "en": "as if it were facing a threat",
+        "ja": "まるで脅威に立ち向かっているかのように",
+        "children": [
+         {
+          "role": "接",
+          "en": "as if",
+          "ja": "まるで〜のように"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それ(体)が"
+         },
+         {
+          "role": "V",
+          "en": "were facing",
+          "ja": "直面している",
+          "note": "仮定法過去"
+         },
+         {
+          "role": "O",
+          "en": "a threat",
+          "ja": "脅威に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Even when 節(譲歩的な時)+ 無生物主語の cause O to do。react の様子を as if 節が説明する。",
+    "ja": "完全に目覚めない場合でも、夜中の大きな音は、体を危険に直面しているかのように反応させることがある。",
+    "points": [
+     {
+      "label": "as if + 仮定法過去",
+      "text": "実際には脅威ではないので are ではなく were",
+      "chapter": "mood"
+     },
+     {
+      "label": "cause O to do",
+      "text": "「O に〜させる」。原因が主語になる堅い使役表現",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Heart rate and blood pressure rise, and stress hormones are released.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Heart rate and blood pressure",
+      "ja": "心拍数と血圧が"
+     },
+     {
+      "role": "V",
+      "en": "rise,",
+      "ja": "上がる",
+      "note": "自動詞"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "stress hormones",
+      "ja": "ストレスホルモンが"
+     },
+     {
+      "role": "V",
+      "en": "are released.",
+      "ja": "放出される",
+      "note": "受動態"
+     }
+    ],
+    "structure": "2つの短い節を and でつなぎ、体に起こることを順に並べる。",
+    "ja": "心拍数と血圧が上昇し、ストレスホルモンが分泌される。",
+    "points": [
+     {
+      "label": "rise と raise",
+      "text": "rise は「上がる」という自動詞。「上げる」は他動詞の raise",
+      "chapter": "verb"
+     },
+     {
+      "label": "受動態を使う理由",
+      "text": "ホルモンを出すのは体だと分かっているので by を省き、ホルモンを主語にする",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Over months and years, these repeated reactions may contribute to long-term health problems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over months and years,",
+      "ja": "何か月、何年とたつうちに"
+     },
+     {
+      "role": "S",
+      "en": "these repeated reactions",
+      "ja": "こうした繰り返しの反応は",
+      "children": [
+       {
+        "role": "M",
+        "en": "repeated",
+        "ja": "繰り返される"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may contribute to",
+      "ja": "一因となる可能性がある"
+     },
+     {
+      "role": "O",
+      "en": "long-term health problems.",
+      "ja": "長期的な健康問題の"
+     }
+    ],
+    "structure": "Over + 期間で「〜のうちに」。contribute to をひとまとまりの他動詞のように読む。",
+    "ja": "何か月、何年にもわたると、こうした反応の繰り返しは長期的な健康問題の一因となるかもしれない。",
+    "points": [
+     {
+      "label": "contribute to",
+      "text": "「〜の一因となる」。直接の唯一の原因とは言わない控えめな表現",
+      "chapter": "preposition"
+     },
+     {
+      "label": "over の期間",
+      "text": "「〜の間に徐々に」という積み重ねを表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Large studies have linked living near airports or major roads to higher rates of high blood pressure, heart disease, and stroke, even after taking into account other factors such as income and air quality.",
+    "pattern": "第3文型(SVO + to ~)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Large studies",
+      "ja": "大規模な研究は"
+     },
+     {
+      "role": "V",
+      "en": "have linked",
+      "ja": "結びつけてきた"
+     },
+     {
+      "role": "O",
+      "en": "living near airports or major roads",
+      "ja": "空港や幹線道路の近くに住むことを",
+      "note": "動名詞句",
+      "children": [
+       {
+        "role": "V",
+        "en": "living",
+        "ja": "住むこと"
+       },
+       {
+        "role": "M",
+        "en": "near airports or major roads",
+        "ja": "空港や主要道路の近くに"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to higher rates of high blood pressure, heart disease, and stroke,",
+      "ja": "高血圧、心臓病、脳卒中の高い発生率と",
+      "children": [
+       {
+        "role": "M",
+        "en": "of high blood pressure, heart disease, and stroke",
+        "ja": "高血圧・心臓病・脳卒中の",
+        "note": "rates の中身"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even after taking into account other factors such as income and air quality.",
+      "ja": "収入や大気の質などほかの要因を考慮に入れた後でもなお",
+      "children": [
+       {
+        "role": "V",
+        "en": "taking into account",
+        "ja": "考慮に入れること",
+        "note": "前置詞 after の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "other factors such as income and air quality",
+        "ja": "収入や大気質のようなほかの要因を",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as income and air quality",
+          "ja": "収入や空気の質といった"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "link A to B(A を B と関連づける)。A が動名詞句、B が higher rates of ... の長い名詞句。take into account の目的語が長いので into account の後ろに回っている。",
+    "ja": "大規模な研究では、収入や大気の質といったほかの要因を考慮してもなお、空港や幹線道路の近くに住むことは、高血圧、心臓病、脳卒中の発症率の高さと関連していることが示されている。",
+    "points": [
+     {
+      "label": "take into account O",
+      "text": "本来は take O into account。O が長いと後ろに置く",
+      "chapter": "verb"
+     },
+     {
+      "label": "link A to B",
+      "text": "因果と断定せず「関連がある」と述べる言い方",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Noise may also affect children's development.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Noise",
+      "ja": "騒音は"
+     },
+     {
+      "role": "V",
+      "en": "may also affect",
+      "ja": "また影響を与えるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "children's development.",
+      "ja": "子どもの発達に"
+     }
+    ],
+    "structure": "also で、健康の話に続く新しい影響(子どもの発達)を導入する段落の冒頭文。",
+    "ja": "騒音は子どもの発達にも影響を及ぼすかもしれない。",
+    "points": [
+     {
+      "label": "affect と effect",
+      "text": "affect は「影響する」という動詞、effect は主に「影響」という名詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "children's",
+      "text": "複数形が -s でない名詞の所有格は 's を付ける",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In one well-known study, researchers compared schools located under flight paths with similar schools in quieter areas.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one well-known study,",
+      "ja": "ある有名な研究では"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者が"
+     },
+     {
+      "role": "V",
+      "en": "compared",
+      "ja": "比較した"
+     },
+     {
+      "role": "O",
+      "en": "schools located under flight paths",
+      "ja": "飛行経路の下にある学校を",
+      "children": [
+       {
+        "role": "M",
+        "en": "located under flight paths",
+        "ja": "航路の下に位置する",
+        "note": "schools を後ろから修飾する過去分詞句"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "with similar schools in quieter areas.",
+      "ja": "より静かな地域の似た学校と",
+      "children": [
+       {
+        "role": "M",
+        "en": "in quieter areas",
+        "ja": "もっと静かな地区にある"
+       }
+      ]
+     }
+    ],
+    "structure": "compare A with B(A を B と比べる)。A も B も schools で、場所の条件が対になっている。",
+    "ja": "ある有名な研究で、研究者は飛行経路の下にある学校と、より静かな地域の似た条件の学校とを比較した。",
+    "points": [
+     {
+      "label": "located の働き",
+      "text": "compared が文の述語で、located は「位置する」という後置修飾の分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "compare A with B",
+      "text": "違いを調べる比較。compare A to B は「A を B にたとえる」の意味でも使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Children at the noisier schools had more difficulty with reading and memory tasks, and their performance improved after a nearby airport was closed.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Children at the noisier schools",
+      "ja": "騒がしいほうの学校の子どもたちは",
+      "children": [
+       {
+        "role": "M",
+        "en": "at the noisier schools",
+        "ja": "より騒音の多い学校の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "抱えた"
+     },
+     {
+      "role": "O",
+      "en": "more difficulty with reading and memory tasks,",
+      "ja": "読解や記憶の課題でより多くの苦労を",
+      "children": [
+       {
+        "role": "M",
+        "en": "with reading and memory tasks",
+        "ja": "読みと記憶の課題に関して"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "their performance",
+      "ja": "彼らの成績は"
+     },
+     {
+      "role": "V",
+      "en": "improved",
+      "ja": "改善した"
+     },
+     {
+      "role": "M",
+      "en": "after a nearby airport was closed.",
+      "ja": "近くの空港が閉鎖された後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜した後に"
+       },
+       {
+        "role": "S",
+        "en": "a nearby airport",
+        "ja": "近隣の空港が"
+       },
+       {
+        "role": "V",
+        "en": "was closed",
+        "ja": "閉鎖された"
+       }
+      ]
+     }
+    ],
+    "structure": "前半で比較の結果、後半で「空港閉鎖後に改善」という裏付けを示す。",
+    "ja": "騒音の多い学校の子どもは読解や記憶の課題により苦労していたが、近くの空港が閉鎖されると成績が向上した。",
+    "points": [
+     {
+      "label": "have difficulty with",
+      "text": "「〜に苦労する」。with + 名詞、または difficulty (in) doing",
+      "chapter": "noun"
+     },
+     {
+      "label": "noisier",
+      "text": "2つのグループの比較なので比較級。the が付いて「騒がしいほうの」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Teachers in such schools also reported spending more time repeating instructions and waiting for aircraft to pass, which reduced the time available for learning.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teachers in such schools",
+      "ja": "そうした学校の教師は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in such schools",
+        "ja": "そのような学校の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "also reported",
+      "ja": "また報告した"
+     },
+     {
+      "role": "O",
+      "en": "spending more time repeating instructions and waiting for aircraft to pass,",
+      "ja": "指示を繰り返したり飛行機が通り過ぎるのを待ったりするのにより多くの時間を費やしていると",
+      "children": [
+       {
+        "role": "V",
+        "en": "spending",
+        "ja": "費やすこと",
+        "note": "report の目的語の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "more time",
+        "ja": "より多くの時間を"
+       },
+       {
+        "role": "M",
+        "en": "repeating instructions and waiting for aircraft to pass",
+        "ja": "指示を繰り返し、飛行機の通過を待つことに",
+        "note": "spend 時間 doing",
+        "children": [
+         {
+          "role": "V",
+          "en": "repeating",
+          "ja": "繰り返すこと"
+         },
+         {
+          "role": "O",
+          "en": "instructions",
+          "ja": "指示を"
+         },
+         {
+          "role": "V",
+          "en": "waiting",
+          "ja": "待つこと"
+         },
+         {
+          "role": "M",
+          "en": "for aircraft to pass",
+          "ja": "飛行機が通り過ぎるのを",
+          "note": "wait for A to do"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which reduced the time available for learning.",
+      "ja": "そのことが学習に使える時間を減らした",
+      "note": "前の内容を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "= 指示の繰り返しや待ち時間"
+       },
+       {
+        "role": "V",
+        "en": "reduced",
+        "ja": "減らした"
+       },
+       {
+        "role": "O",
+        "en": "the time available for learning",
+        "ja": "学習に充てられる時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "available for learning",
+          "ja": "勉強に使える",
+          "note": "形容詞句が time を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "report doing(〜したと報告する)。spend time doing の doing が2つ並び、最後の「, which」が前の内容全体を受ける。",
+    "ja": "そうした学校の教師も、指示を言い直したり飛行機が通過するのを待ったりする時間が増え、その分、学習に使える時間が減ったと報告した。",
+    "points": [
+     {
+      "label": "spend + 時間 + doing",
+      "text": "「〜するのに時間を費やす」。to do にはしない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "wait for A to do",
+      "text": "「A が〜するのを待つ」。aircraft は単複同形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "内容を受ける which",
+      "text": "time ではなく前の状況全体が「時間を減らした」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason noise pollution receives less attention than other forms of pollution is that its effects are gradual and difficult to see.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason noise pollution receives less attention than other forms of pollution",
+      "ja": "騒音汚染がほかの汚染より注目されない理由の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "noise pollution receives less attention than other forms of pollution",
+        "ja": "騒音公害はほかの種類の汚染より関心を集めない",
+        "note": "reason を説明する節(関係副詞 why の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "noise pollution",
+          "ja": "騒音汚染が"
+         },
+         {
+          "role": "V",
+          "en": "receives",
+          "ja": "受ける"
+         },
+         {
+          "role": "O",
+          "en": "less attention",
+          "ja": "より少ない注目を"
+         },
+         {
+          "role": "M",
+          "en": "than other forms of pollution",
+          "ja": "ほかの形の汚染よりも"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that its effects are gradual and difficult to see.",
+      "ja": "その影響がゆっくりで目に見えにくいということだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "its effects",
+        "ja": "その影響は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "gradual and difficult to see",
+        "ja": "徐々に現れ、見えにくい",
+        "children": [
+         {
+          "role": "M",
+          "en": "to see",
+          "ja": "見るのが",
+          "note": "difficult を限定する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "One reason (why) S V is that ... の型。pollution の直後の is が文全体の動詞。",
+    "ja": "騒音公害がほかの汚染ほど注目されない理由の1つは、その影響が徐々に現れ、目に見えにくいことである。",
+    "points": [
+     {
+      "label": "why の省略",
+      "text": "reason の後の関係副詞 why はよく省かれ、名詞の後にすぐ節が来る",
+      "chapter": "relative"
+     },
+     {
+      "label": "difficult to see",
+      "text": "主語 effects が see の意味上の目的語",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "People often say that they have \"gotten used to\" the sound of traffic, but research suggests that the body continues to react even when the mind no longer notices.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People",
+      "ja": "人々は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that they have \"gotten used to\" the sound of traffic,",
+      "ja": "交通の音には「慣れた」と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分たちは"
+       },
+       {
+        "role": "V",
+        "en": "have \"gotten used to\"",
+        "ja": "慣れてしまった"
+       },
+       {
+        "role": "O",
+        "en": "the sound of traffic",
+        "ja": "車の音に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the body continues to react even when the mind no longer notices.",
+      "ja": "意識がもう気づかなくなっても体は反応し続けると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the body",
+        "ja": "体は"
+       },
+       {
+        "role": "V",
+        "en": "continues to react",
+        "ja": "反応し続ける"
+       },
+       {
+        "role": "M",
+        "en": "even when the mind no longer notices",
+        "ja": "頭がもはや気づかないときでさえ",
+        "children": [
+         {
+          "role": "接",
+          "en": "even when",
+          "ja": "〜するときでさえ"
+         },
+         {
+          "role": "S",
+          "en": "the mind",
+          "ja": "意識が"
+         },
+         {
+          "role": "V",
+          "en": "no longer notices",
+          "ja": "もう気づかない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but の前が人々の実感、後が研究の示す事実。the body と the mind が対比されている。",
+    "ja": "人はよく交通の音には「もう慣れた」と言うが、研究によれば、意識では気づかなくなっても体は反応し続けている。",
+    "points": [
+     {
+      "label": "get used to + 名詞",
+      "text": "「〜に慣れる」。to は前置詞。used to do(以前は〜した)と区別する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」。notice の目的語(音)は省かれている",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the people most affected are frequently those with lower incomes, who are more likely to live in cheaper housing next to highways or industrial areas.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "the people most affected",
+      "ja": "最も影響を受ける人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "most affected",
+        "ja": "最も被害を受けている",
+        "note": "people を後ろから修飾する過去分詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "frequently",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "those with lower incomes, who are more likely to live in cheaper housing next to highways or industrial areas.",
+      "ja": "低所得の人々(幹線道路や工業地帯の隣の安い住宅に住む可能性が高い)",
+      "children": [
+       {
+        "role": "M",
+        "en": "with lower incomes",
+        "ja": "収入の低い",
+        "note": "those を修飾"
+       },
+       {
+        "role": "M",
+        "en": "who are more likely to live in cheaper housing next to highways or industrial areas",
+        "ja": "その人々はより安い住まいに住みがちである",
+        "note": "非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "are more likely to live",
+          "ja": "住む可能性がより高い"
+         },
+         {
+          "role": "M",
+          "en": "in cheaper housing next to highways or industrial areas",
+          "ja": "高速道路や工業地域の隣の安価な住宅に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の most affected は後置修飾で、動詞は are。those は people の意味。「, who」以下がその理由の説明になる。",
+    "ja": "さらに、最も影響を受けるのは低所得層であることが多い。そうした人々は、幹線道路や工業地帯に隣接する安い住宅に住む可能性が高いからだ。",
+    "points": [
+     {
+      "label": "those with",
+      "text": "「〜を持つ人々」。those who have と同じ",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "非制限の who の理由の含み",
+      "text": "コンマ付きの節が「というのも〜」と説明を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "As a result, noise can contribute to health inequalities between different groups in society.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "noise",
+      "ja": "騒音は"
+     },
+     {
+      "role": "V",
+      "en": "can contribute to",
+      "ja": "一因になりうる"
+     },
+     {
+      "role": "O",
+      "en": "health inequalities between different groups in society.",
+      "ja": "社会の異なる集団の間の健康格差の",
+      "children": [
+       {
+        "role": "M",
+        "en": "between different groups in society",
+        "ja": "社会の中の様々な層の間の",
+        "note": "inequalities を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "前の文の事実から導く結論。contribute to の後が生まれる結果。",
+    "ja": "その結果、騒音は社会の階層間の健康格差を広げる一因になりうる。",
+    "points": [
+     {
+      "label": "between と among",
+      "text": "層と層の差を対比するので between を使っている",
+      "chapter": "preposition"
+     },
+     {
+      "label": "可能性の can",
+      "text": "「〜することがありうる」",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Cities have begun to take a range of measures to reduce noise.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Cities",
+      "ja": "都市は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to take a range of measures to reduce noise.",
+      "ja": "騒音を減らすためのさまざまな対策をとることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to take",
+        "ja": "とること",
+        "note": "begin to do"
+       },
+       {
+        "role": "O",
+        "en": "a range of measures",
+        "ja": "一連の対策を"
+       },
+       {
+        "role": "M",
+        "en": "to reduce noise",
+        "ja": "騒音を減らすための",
+        "note": "measures を修飾する形容詞的用法(目的とも取れる)"
+       }
+      ]
+     }
+    ],
+    "structure": "have begun to take O。to が2回出るが、1つ目は begun の目的語、2つ目は measures の目的を示す。",
+    "ja": "都市は、騒音を減らすためのさまざまな対策を取り始めている。",
+    "points": [
+     {
+      "label": "take measures",
+      "text": "「対策を講じる」という結びつき。measure は「寸法」ではなく「手段」",
+      "chapter": "noun"
+     },
+     {
+      "label": "a range of",
+      "text": "「さまざまな〜」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "These include building sound barriers along highways, using quieter road surfaces, and lowering speed limits at night.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These",
+      "ja": "これら(の対策)は"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含む"
+     },
+     {
+      "role": "O",
+      "en": "building sound barriers along highways, using quieter road surfaces, and lowering speed limits at night.",
+      "ja": "高速道路沿いの防音壁の建設、より静かな路面の使用、夜間の制限速度の引き下げを",
+      "children": [
+       {
+        "role": "V",
+        "en": "building",
+        "ja": "建てること",
+        "note": "1つ目の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "sound barriers along highways",
+        "ja": "幹線道路沿いの防音壁を"
+       },
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使うこと",
+        "note": "2つ目"
+       },
+       {
+        "role": "O",
+        "en": "quieter road surfaces",
+        "ja": "音の出にくい舗装を"
+       },
+       {
+        "role": "V",
+        "en": "lowering",
+        "ja": "下げること",
+        "note": "3つ目"
+       },
+       {
+        "role": "O",
+        "en": "speed limits",
+        "ja": "速度制限を"
+       },
+       {
+        "role": "M",
+        "en": "at night",
+        "ja": "夜間の"
+       }
+      ]
+     }
+    ],
+    "structure": "include の目的語が A, B, and C の3つの動名詞句。",
+    "ja": "その中には、高速道路沿いに防音壁を設けること、音の静かな舗装を使うこと、夜間の制限速度を下げることなどがある。",
+    "points": [
+     {
+      "label": "include + 動名詞",
+      "text": "不定詞は目的語にできない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "並列の形をそろえる",
+      "text": "building, using, lowering と -ing でそろえると切れ目が分かる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have also introduced rules limiting the hours during which airplanes can take off and land.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "一部の都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also introduced",
+      "ja": "また導入した"
+     },
+     {
+      "role": "O",
+      "en": "rules limiting the hours during which airplanes can take off and land.",
+      "ja": "飛行機が離着陸できる時間帯を制限する規則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "limiting the hours during which airplanes can take off and land",
+        "ja": "航空機の発着できる時間を限る",
+        "note": "rules を後ろから修飾する現在分詞句",
+        "children": [
+         {
+          "role": "V",
+          "en": "limiting",
+          "ja": "制限する"
+         },
+         {
+          "role": "O",
+          "en": "the hours",
+          "ja": "時間帯を"
+         },
+         {
+          "role": "M",
+          "en": "during which airplanes can take off and land",
+          "ja": "その間に飛行機が離着陸できる",
+          "note": "hours を限定する関係詞節",
+          "children": [
+           {
+            "role": "接",
+            "en": "during which",
+            "ja": "その時間の間に",
+            "note": "前置詞 + 関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "airplanes",
+            "ja": "飛行機が"
+           },
+           {
+            "role": "V",
+            "en": "can take off and land",
+            "ja": "離陸し着陸できる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rules に limiting 句、その中の hours に during which 節と、修飾が二重に入れ子になっている。",
+    "ja": "飛行機が離着陸できる時間帯を制限する規則を設けた都市もある。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "during which は airplanes can take off during the hours の during が前に出た形",
+      "chapter": "relative"
+     },
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "rules that limit と同じ",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The growing number of electric vehicles may help as well, although at higher speeds most noise comes from tires rather than engines.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The growing number of electric vehicles",
+      "ja": "増え続ける電気自動車は",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "増えつつある",
+        "note": "number を修飾する現在分詞"
+       },
+       {
+        "role": "M",
+        "en": "of electric vehicles",
+        "ja": "電気自動車の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may help",
+      "ja": "役立つかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "as well,",
+      "ja": "同様に"
+     },
+     {
+      "role": "M",
+      "en": "although at higher speeds most noise comes from tires rather than engines.",
+      "ja": "もっとも、高速では騒音の大半はエンジンではなくタイヤから出るのだが",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが",
+        "note": "譲歩"
+       },
+       {
+        "role": "M",
+        "en": "at higher speeds",
+        "ja": "速度が高いと"
+       },
+       {
+        "role": "S",
+        "en": "most noise",
+        "ja": "ほとんどの騒音は"
+       },
+       {
+        "role": "V",
+        "en": "comes from",
+        "ja": "出る"
+       },
+       {
+        "role": "O",
+        "en": "tires rather than engines",
+        "ja": "エンジンよりもむしろタイヤから"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は may help as well と短く、although 節で効果の限界を付け加える。",
+    "ja": "電気自動車の増加も役に立つかもしれないが、速度が高くなると騒音の大部分はエンジンではなくタイヤから発生する。",
+    "points": [
+     {
+      "label": "the number of は単数",
+      "text": "中心の名詞は number。ここは may があるので形には現れないが「数」が主語",
+      "chapter": "agreement"
+     },
+     {
+      "label": "A rather than B",
+      "text": "「B よりむしろ A」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "as well",
+      "text": "文末で「〜もまた」。too と同じ",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Experts argue that noise should be treated as a public health issue, and that city planners should consider it as seriously as air quality when designing new neighborhoods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張している"
+     },
+     {
+      "role": "O",
+      "en": "that noise should be treated as a public health issue,",
+      "ja": "騒音は公衆衛生の問題として扱われるべきだと",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "noise",
+        "ja": "騒音は"
+       },
+       {
+        "role": "V",
+        "en": "should be treated",
+        "ja": "扱われるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "as a public health issue",
+        "ja": "公衆衛生上の課題として"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that city planners should consider it as seriously as air quality when designing new neighborhoods.",
+      "ja": "都市計画者は新しい住宅地を設計するとき、大気の質と同じくらい真剣にそれを考慮すべきだと",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "city planners",
+        "ja": "都市計画の担当者は"
+       },
+       {
+        "role": "V",
+        "en": "should consider",
+        "ja": "考慮すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "= noise"
+       },
+       {
+        "role": "M",
+        "en": "as seriously as air quality",
+        "ja": "大気の質と同じほど真剣に"
+       },
+       {
+        "role": "M",
+        "en": "when designing new neighborhoods",
+        "ja": "新しい地区を設計する際に",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜するとき",
+          "note": "後ろに they are が省かれている"
+         },
+         {
+          "role": "V",
+          "en": "designing",
+          "ja": "設計する"
+         },
+         {
+          "role": "O",
+          "en": "new neighborhoods",
+          "ja": "新しい住宅地区を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue [that ...], and [that ...] の2つの that 節が目的語。2つ目の that があることで、そこも専門家の主張だと分かる。",
+    "ja": "専門家は、騒音は公衆衛生の問題として扱うべきであり、都市計画の担当者は新しい住宅地を設計する際、大気の質と同じくらい真剣に騒音を考慮すべきだと主張している。",
+    "points": [
+     {
+      "label": "as ~ as",
+      "text": "「B と同じくらい〜に」。consider の様子なので副詞 seriously",
+      "chapter": "comparison"
+     },
+     {
+      "label": "when doing",
+      "text": "when they are designing の they are を省いた形",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

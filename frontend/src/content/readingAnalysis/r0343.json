@@ -1,0 +1,1615 @@
+{
+ "id": "r0343",
+ "paragraphs": [
+  [
+   {
+    "en": "Most people think of heating as something that burns fuel, such as gas or oil.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most people",
+      "ja": "たいていの人は"
+     },
+     {
+      "role": "V",
+      "en": "think of",
+      "ja": "考える"
+     },
+     {
+      "role": "O",
+      "en": "heating",
+      "ja": "暖房を"
+     },
+     {
+      "role": "C",
+      "en": "as something that burns fuel, such as gas or oil.",
+      "ja": "ガスや石油などの燃料を燃やすものだと",
+      "children": [
+       {
+        "role": "M",
+        "en": "that burns fuel,",
+        "ja": "燃料を燃焼させる",
+        "note": "something を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "burns",
+          "ja": "燃やす"
+         },
+         {
+          "role": "O",
+          "en": "fuel,",
+          "ja": "燃料を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as gas or oil.",
+        "ja": "たとえばガスや灯油などの",
+        "note": "fuel の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "think of A as B(A を B だと考える)。as 以下が O の説明で、something に関係代名詞節が付く。",
+    "ja": "たいていの人は、暖房とはガスや石油などの燃料を燃やすものだと考えている。",
+    "points": [
+     {
+      "label": "think of A as B",
+      "text": "regard A as B と同じ型。of と as の位置を押さえる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "something + 関係詞",
+      "text": "「〜するもの」。something が先行詞のとき that がよく使われる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Yet a growing number of cities are turning to a quieter source of warmth: the ground beneath their streets.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし",
+      "note": "前の一般的な考えをひっくり返す"
+     },
+     {
+      "role": "S",
+      "en": "a growing number of cities",
+      "ja": "ますます多くの都市が",
+      "children": [
+       {
+        "role": "M",
+        "en": "a growing number of",
+        "ja": "増えつつある数の",
+        "note": "まとまりで cities を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are turning to",
+      "ja": "目を向けつつある"
+     },
+     {
+      "role": "O",
+      "en": "a quieter source of warmth:",
+      "ja": "もっと静かな熱源に"
+     },
+     {
+      "role": "同格",
+      "en": "the ground beneath their streets.",
+      "ja": "すなわち通りの下の地面",
+      "note": "コロンの後で source の正体を明かす",
+      "children": [
+       {
+        "role": "M",
+        "en": "beneath their streets.",
+        "ja": "街路の下にある",
+        "note": "ground を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "a growing number of + 複数名詞は複数扱い(are)。コロンの後は a quieter source の言い換え。",
+    "ja": "しかし、もっと静かな熱源、つまり街路の下の地面に目を向ける都市が増えている。",
+    "points": [
+     {
+      "label": "a number of の一致",
+      "text": "「多くの〜」なので複数扱い。the number of(〜の数)は単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "現在進行形(変化の途中)",
+      "text": "are turning で、移行が今進んでいることを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "A few meters below the surface, the temperature stays nearly the same throughout the year, usually between 10 and 15 degrees Celsius.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "A few meters below the surface,",
+      "ja": "地表から数メートル下では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "A few meters",
+        "ja": "数メートル",
+        "note": "below の距離を示す"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the temperature",
+      "ja": "温度は"
+     },
+     {
+      "role": "V",
+      "en": "stays",
+      "ja": "保たれる"
+     },
+     {
+      "role": "C",
+      "en": "nearly the same",
+      "ja": "ほぼ同じに"
+     },
+     {
+      "role": "M",
+      "en": "throughout the year,",
+      "ja": "一年を通して"
+     },
+     {
+      "role": "M",
+      "en": "usually between 10 and 15 degrees Celsius.",
+      "ja": "ふつうは摂氏10度から15度の間で"
+     }
+    ],
+    "structure": "stay + 形容詞で「〜のままである」。文末の usually between 以下は、the same の具体的な値の補足。",
+    "ja": "地表から数メートル下では、温度は年間を通してほとんど変わらず、通常は摂氏10度から15度の間にある。",
+    "points": [
+     {
+      "label": "stay C",
+      "text": "「〜の状態を保つ」。remain に近い",
+      "chapter": "verb"
+     },
+     {
+      "label": "between A and B",
+      "text": "「A と B の間」。数値の範囲を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A ground-source heat pump takes advantage of this stability.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A ground-source heat pump",
+      "ja": "地中熱ヒートポンプは"
+     },
+     {
+      "role": "V",
+      "en": "takes advantage of",
+      "ja": "利用する"
+     },
+     {
+      "role": "O",
+      "en": "this stability.",
+      "ja": "この安定性を"
+     }
+    ],
+    "structure": "take advantage of をひとつの動詞のように読む。this stability は前の文の「温度が変わらないこと」。",
+    "ja": "地中熱ヒートポンプは、この温度の安定を利用している。",
+    "points": [
+     {
+      "label": "take advantage of",
+      "text": "「〜を活用する」。文脈によっては「つけ込む」にもなる",
+      "chapter": "verb"
+     },
+     {
+      "label": "総称の a",
+      "text": "A ... pump は「地中熱ヒートポンプというもの」全般を指す",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In winter, it extracts heat from the soil and raises its temperature for use in buildings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In winter,",
+      "ja": "冬には、"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "extracts",
+      "ja": "取り出す"
+     },
+     {
+      "role": "O",
+      "en": "heat",
+      "ja": "熱を"
+     },
+     {
+      "role": "M",
+      "en": "from the soil",
+      "ja": "土の中から"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "raises",
+      "ja": "上げる",
+      "note": "主語は同じ it"
+     },
+     {
+      "role": "O",
+      "en": "its temperature",
+      "ja": "その熱の温度を"
+     },
+     {
+      "role": "M",
+      "en": "for use in buildings.",
+      "ja": "建物で使えるように",
+      "children": [
+       {
+        "role": "M",
+        "en": "in buildings.",
+        "ja": "建物内での",
+        "note": "use の場所"
+       }
+      ]
+     }
+    ],
+    "structure": "it extracts A from B and raises C。its は heat を指し、取り出した熱を高温にする。",
+    "ja": "冬には、土から熱をくみ上げ、建物で利用できるようにその温度を高める。",
+    "points": [
+     {
+      "label": "三人称単数の並列",
+      "text": "extracts と raises の両方に s が付くので、主語が共通だと分かる",
+      "chapter": "agreement"
+     },
+     {
+      "label": "raise と rise",
+      "text": "raise は他動詞で目的語を取る。rise は自動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In summer, the process can run in reverse, moving heat out of the building and into the ground.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In summer,",
+      "ja": "夏には、"
+     },
+     {
+      "role": "S",
+      "en": "the process",
+      "ja": "この過程は"
+     },
+     {
+      "role": "V",
+      "en": "can run",
+      "ja": "働くことができる"
+     },
+     {
+      "role": "M",
+      "en": "in reverse,",
+      "ja": "逆向きに"
+     },
+     {
+      "role": "M",
+      "en": "moving heat out of the building and into the ground.",
+      "ja": "熱を建物の外へ、地中へと移しながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "moving",
+        "ja": "移して",
+        "note": "主節の内容を具体的に説明する"
+       },
+       {
+        "role": "O",
+        "en": "heat",
+        "ja": "熱を"
+       },
+       {
+        "role": "M",
+        "en": "out of the building",
+        "ja": "建物の中から外へ"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "into the ground.",
+        "ja": "地面の中へ"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ + moving は分詞構文で、「逆向きに働く」とはどういうことかを述べる。out of と into が移動の起点と終点を対にしている。",
+    "ja": "夏には、この仕組みは逆向きに働き、熱を建物から地中へと移すことができる。",
+    "points": [
+     {
+      "label": "分詞構文(付帯状況)",
+      "text": "「そして〜する」と、主節の動作に伴うことを続ける",
+      "chapter": "participle"
+     },
+     {
+      "label": "in reverse",
+      "text": "「逆に、反対の順で」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The technology is not new, but the way it is used in cities is changing.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The technology",
+      "ja": "この技術は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "new,",
+      "ja": "新しい"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the way it is used in cities",
+      "ja": "都市での使われ方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "it is used in cities",
+        "ja": "それが都市で使われる",
+        "note": "way の後に関係副詞 that や how を置かない形",
+        "children": [
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "その技術が"
+         },
+         {
+          "role": "V",
+          "en": "is used",
+          "ja": "使われる"
+         },
+         {
+          "role": "M",
+          "en": "in cities",
+          "ja": "都市の中で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is changing.",
+      "ja": "変わりつつある"
+     }
+    ],
+    "structure": "but の後の主語は the way + S V(〜のされ方)。動詞は is changing で、直前の used ではない。",
+    "ja": "この技術は新しいものではないが、都市での使い方は変わりつつある。",
+    "points": [
+     {
+      "label": "the way S V",
+      "text": "「〜する仕方」。the way how とは言わない",
+      "chapter": "relative"
+     },
+     {
+      "label": "進行形(変化)",
+      "text": "is changing は変化の最中であることを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In a typical house, a heat pump needs a large area of land for pipes, which many urban homes do not have.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a typical house,",
+      "ja": "一般的な住宅では、"
+     },
+     {
+      "role": "S",
+      "en": "a heat pump",
+      "ja": "ヒートポンプは"
+     },
+     {
+      "role": "V",
+      "en": "needs",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "a large area of land for pipes,",
+      "ja": "配管用の広い土地を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of land for pipes,",
+        "ja": "管を埋める土地の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which many urban homes do not have.",
+      "ja": "それを多くの都市の住宅は持っていない",
+      "note": "非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "O",
+        "en": "which",
+        "ja": "それを",
+        "note": "a large area of land を受ける have の目的語"
+       },
+       {
+        "role": "S",
+        "en": "many urban homes",
+        "ja": "多くの都会の家は"
+       },
+       {
+        "role": "V",
+        "en": "do not have.",
+        "ja": "持っていない"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ + which は土地の広さを受け、「しかしそれは多くの都市の家にはない」と情報を足す。",
+    "ja": "ふつうの住宅では、ヒートポンプには配管を埋める広い土地が必要だが、都市の住宅の多くにはそれがない。",
+    "points": [
+     {
+      "label": "目的格の which",
+      "text": "which の後に S V があり、have の目的語が欠けている",
+      "chapter": "relative"
+     },
+     {
+      "label": "総称の a heat pump",
+      "text": "一般論として述べる単数形",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some cities have begun building shared systems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めている"
+     },
+     {
+      "role": "O",
+      "en": "building shared systems.",
+      "ja": "共有型の設備を建設することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "building",
+        "ja": "建設すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "shared systems.",
+        "ja": "共同利用の仕組みを"
+       }
+      ]
+     }
+    ],
+    "structure": "begin doing の形。shared は「共有された」という過去分詞で systems を前から修飾する。",
+    "ja": "そのため、共同で利用する仕組みを作り始めた都市もある。",
+    "points": [
+     {
+      "label": "begin doing",
+      "text": "begin to do でもよい。始まった活動が続く感じがある",
+      "chapter": "gerund"
+     },
+     {
+      "label": "過去分詞の前置修飾",
+      "text": "shared systems「共有される設備」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Pipes are installed under roads during other construction work, and they connect to a district network that serves dozens of apartment blocks.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Pipes",
+      "ja": "配管は"
+     },
+     {
+      "role": "V",
+      "en": "are installed",
+      "ja": "設置される"
+     },
+     {
+      "role": "M",
+      "en": "under roads",
+      "ja": "道路の下に"
+     },
+     {
+      "role": "M",
+      "en": "during other construction work,",
+      "ja": "ほかの工事の際に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "connect to",
+      "ja": "接続する"
+     },
+     {
+      "role": "O",
+      "en": "a district network that serves dozens of apartment blocks.",
+      "ja": "何十棟もの集合住宅に供給する地域の配管網に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that serves dozens of apartment blocks.",
+        "ja": "多数のマンションに熱を届ける",
+        "note": "network を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その網は"
+         },
+         {
+          "role": "V",
+          "en": "serves",
+          "ja": "供給する"
+         },
+         {
+          "role": "O",
+          "en": "dozens of apartment blocks.",
+          "ja": "数十の集合住宅に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は受動態、後半は能動態の connect to。district network に that 節がかかる。",
+    "ja": "配管はほかの工事に合わせて道路の下に敷かれ、何十棟もの集合住宅に熱を供給する地域の配管網につながれる。",
+    "points": [
+     {
+      "label": "受動態の行為者省略",
+      "text": "誰が設置するかは重要でないので by がない",
+      "chapter": "voice"
+     },
+     {
+      "label": "dozens of",
+      "text": "「何十もの」。具体的な数の dozen には s を付けないが、この形では付く",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Engineers can then balance the heat taken from one building against the heat returned by another.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "V",
+      "en": "can then balance",
+      "ja": "そうすれば釣り合わせることができる"
+     },
+     {
+      "role": "O",
+      "en": "the heat taken from one building",
+      "ja": "ある建物から取った熱を",
+      "children": [
+       {
+        "role": "M",
+        "en": "taken from one building",
+        "ja": "1つの建物から引き出された",
+        "note": "過去分詞句が heat を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "against the heat returned by another.",
+      "ja": "別の建物から戻された熱と",
+      "children": [
+       {
+        "role": "M",
+        "en": "returned by another.",
+        "ja": "別の建物が戻した",
+        "note": "過去分詞句が後ろから heat を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "balance A against B(A と B を釣り合わせる)。A も B も「the heat + 過去分詞句」で形がそろっている。",
+    "ja": "そうすれば技術者は、ある建物から取り出す熱と、別の建物が地中に戻す熱との釣り合いを取ることができる。",
+    "points": [
+     {
+      "label": "分詞の対比",
+      "text": "taken と returned が、熱の出と入りを示す",
+      "chapter": "participle"
+     },
+     {
+      "label": "then の意味",
+      "text": "「そうなると」と、前の仕組みの結果を示す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "This approach spreads the construction cost across many users and makes the system more efficient than a set of separate units would be.",
+    "pattern": "SVO + SVOC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This approach",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "spreads",
+      "ja": "分散させる"
+     },
+     {
+      "role": "O",
+      "en": "the construction cost",
+      "ja": "建設費を"
+     },
+     {
+      "role": "M",
+      "en": "across many users",
+      "ja": "多くの利用者の間に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "makes",
+      "ja": "する"
+     },
+     {
+      "role": "O",
+      "en": "the system",
+      "ja": "仕組みを"
+     },
+     {
+      "role": "C",
+      "en": "more efficient than a set of separate units would be.",
+      "ja": "別々の装置を並べた場合より効率的に",
+      "children": [
+       {
+        "role": "M",
+        "en": "than a set of separate units would be.",
+        "ja": "個別の機器一式がそうであるよりも",
+        "children": [
+         {
+          "role": "S",
+          "en": "a set of separate units",
+          "ja": "ばらばらの装置の集まりが"
+         },
+         {
+          "role": "V",
+          "en": "would be.",
+          "ja": "であるだろうより",
+          "note": "be の後の efficient は省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は共通で、spreads と makes の2つの動詞。than の後の would be は「もし別々の装置にした場合なら」という仮定を含む。",
+    "ja": "この方法なら建設費を多くの利用者で分け合うことができ、仕組み全体も、個別の装置をいくつも置く場合より効率がよくなる。",
+    "points": [
+     {
+      "label": "仮定の would",
+      "text": "実際には採らない別々の装置の場合を想像して述べる",
+      "chapter": "mood"
+     },
+     {
+      "label": "make O C",
+      "text": "「O を C にする」。C は比較級の形容詞句",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The main obstacle is cost.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The main obstacle",
+      "ja": "最大の障害は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "cost.",
+      "ja": "費用"
+     }
+    ],
+    "structure": "段落の主題文。cost はここでは不可算名詞で「費用(の問題)」。",
+    "ja": "一番の障害は費用である。",
+    "points": [
+     {
+      "label": "無冠詞の cost",
+      "text": "「お金がかかること」という抽象的な意味では冠詞を付けない",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Drilling deep boreholes or laying pipes under a road can be expensive, and the savings on energy bills may take many years to repay the initial investment.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Drilling deep boreholes or laying pipes under a road",
+      "ja": "深い穴を掘ったり道路の下に管を敷いたりすることは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Drilling",
+        "ja": "掘削すること"
+       },
+       {
+        "role": "O",
+        "en": "deep boreholes",
+        "ja": "深い掘削孔を"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "laying",
+        "ja": "敷設すること"
+       },
+       {
+        "role": "O",
+        "en": "pipes",
+        "ja": "配管を"
+       },
+       {
+        "role": "M",
+        "en": "under a road",
+        "ja": "道の下に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "になりうる"
+     },
+     {
+      "role": "C",
+      "en": "expensive,",
+      "ja": "高額"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the savings on energy bills",
+      "ja": "光熱費の節約分は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on energy bills",
+        "ja": "光熱料金における"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may take",
+      "ja": "かかるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "many years",
+      "ja": "何年も"
+     },
+     {
+      "role": "M",
+      "en": "to repay the initial investment.",
+      "ja": "初期投資を回収するのに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to repay",
+        "ja": "取り戻すのに"
+       },
+       {
+        "role": "O",
+        "en": "the initial investment.",
+        "ja": "最初の投資額を"
+       }
+      ]
+     }
+    ],
+    "structure": "前半の主語は2つの動名詞を or で並べたもの。後半は take + 時間 + to do で「〜するのに…かかる」。",
+    "ja": "深い掘削や道路下への配管敷設には高い費用がかかることがあり、光熱費の節約分で初期投資を取り戻すには何年もかかるかもしれない。",
+    "points": [
+     {
+      "label": "動名詞の主語",
+      "text": "Drilling A or laying B で1つの主語。can be なので数の一致は表に出ない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "take + 時間 + to do",
+      "text": "時間の長さを表す take。主語は時間を要するもの",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Several municipalities have responded by offering subsidies, but these are often limited to new buildings.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several municipalities",
+      "ja": "いくつかの自治体は"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by offering subsidies,",
+      "ja": "補助金を出すことで",
+      "children": [
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供する",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "subsidies,",
+        "ja": "助成金を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "these",
+      "ja": "これらは"
+     },
+     {
+      "role": "V",
+      "en": "are often limited",
+      "ja": "しばしば限定されている"
+     },
+     {
+      "role": "M",
+      "en": "to new buildings.",
+      "ja": "新しい建物に"
+     }
+    ],
+    "structure": "these は subsidies を指す。be limited to で「〜に限られる」。",
+    "ja": "いくつかの自治体は補助金を出して対応しているが、対象が新築の建物に限られることが多い。",
+    "points": [
+     {
+      "label": "be limited to",
+      "text": "to は範囲の限度を示す前置詞で、後ろは名詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "these の指示",
+      "text": "直前の複数名詞 subsidies を受ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Owners of older homes are left with few options, since they would need to dig up their gardens or floors to install the equipment.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Owners of older homes",
+      "ja": "古い家の所有者には",
+      "children": [
+       {
+        "role": "M",
+        "en": "of older homes",
+        "ja": "築年数の古い住宅の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are left",
+      "ja": "残されている"
+     },
+     {
+      "role": "M",
+      "en": "with few options,",
+      "ja": "ほとんど選択肢がない状態で"
+     },
+     {
+      "role": "M",
+      "en": "since they would need to dig up their gardens or floors to install the equipment.",
+      "ja": "設備を入れるには庭や床を掘り返さなければならないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由を表す"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "所有者は"
+       },
+       {
+        "role": "V",
+        "en": "would need to dig up",
+        "ja": "掘り返す必要が出てくる"
+       },
+       {
+        "role": "O",
+        "en": "their gardens or floors",
+        "ja": "自宅の庭や床を"
+       },
+       {
+        "role": "M",
+        "en": "to install the equipment.",
+        "ja": "装置を設置するために",
+        "note": "目的の不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "be left with A(A しかない状態に置かれる)。since は「〜以来」ではなく理由。would は「もし設置するなら」という仮定。",
+    "ja": "古い家の持ち主には、装置を取り付けるには庭や床を掘り返さねばならないため、選べる手段がほとんどない。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "相手も分かるような理由を示す。because より軽い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "few",
+      "text": "a が付かない few は「ほとんどない」という否定の意味",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Critics also point out that the systems depend on electricity to run the pumps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the systems depend on electricity to run the pumps.",
+      "ja": "この設備はポンプを動かすのに電気を頼っていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the systems",
+        "ja": "その設備は"
+       },
+       {
+        "role": "V",
+        "en": "depend on",
+        "ja": "依存する"
+       },
+       {
+        "role": "O",
+        "en": "electricity",
+        "ja": "電力に"
+       },
+       {
+        "role": "M",
+        "en": "to run the pumps.",
+        "ja": "ポンプを動かすために",
+        "children": [
+         {
+          "role": "V",
+          "en": "to run",
+          "ja": "運転するために",
+          "note": "他動詞の run"
+         },
+         {
+          "role": "O",
+          "en": "the pumps.",
+          "ja": "ポンプを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out that の形。also により、費用に続く2つ目の批判を足す。",
+    "ja": "批判する人々はまた、この仕組みがポンプを動かすのに電力を必要とすることも指摘する。",
+    "points": [
+     {
+      "label": "他動詞の run",
+      "text": "「(機械を)動かす」。自動詞の「走る」とは違う",
+      "chapter": "verb"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "何のために電気が要るかを示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Their environmental value therefore depends on how that electricity is produced, and a pump powered by coal-fired plants gives far less benefit than one powered by wind or solar power.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their environmental value",
+      "ja": "その環境面の価値は"
+     },
+     {
+      "role": "V",
+      "en": "therefore depends on",
+      "ja": "それゆえ左右される"
+     },
+     {
+      "role": "O",
+      "en": "how that electricity is produced,",
+      "ja": "その電気がどのように作られるかに",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どうやって"
+       },
+       {
+        "role": "S",
+        "en": "that electricity",
+        "ja": "その電力が"
+       },
+       {
+        "role": "V",
+        "en": "is produced,",
+        "ja": "生産される"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a pump powered by coal-fired plants",
+      "ja": "石炭火力発電で動くポンプは",
+      "children": [
+       {
+        "role": "M",
+        "en": "powered by coal-fired plants",
+        "ja": "石炭火力の発電所から電力を得る",
+        "note": "過去分詞句が pump を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "gives",
+      "ja": "もたらす"
+     },
+     {
+      "role": "O",
+      "en": "far less benefit than one powered by wind or solar power.",
+      "ja": "風力や太陽光で動くものよりはるかに小さい恩恵を",
+      "children": [
+       {
+        "role": "M",
+        "en": "far",
+        "ja": "はるかに",
+        "note": "比較級 less を強める"
+       },
+       {
+        "role": "M",
+        "en": "than one powered by wind or solar power.",
+        "ja": "風力や太陽光で動くポンプよりも",
+        "children": [
+         {
+          "role": "M",
+          "en": "powered by wind or solar power.",
+          "ja": "風力や太陽光発電で動く",
+          "note": "one(= pump)を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は depend on + how 節。後半は far less A than B で、one は pump の代わり。",
+    "ja": "したがって環境面の価値は発電の方法次第であり、石炭火力で動くポンプの効果は、風力や太陽光で動くものよりずっと小さい。",
+    "points": [
+     {
+      "label": "比較級の強調 far",
+      "text": "very は比較級には使えず、far や much で強める",
+      "chapter": "comparison"
+     },
+     {
+      "label": "代名詞の one",
+      "text": "同じ種類の別のものを指し、pump の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these challenges, supporters argue that the technology deserves wider attention.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these challenges,",
+      "ja": "こうした課題があるにもかかわらず、"
+     },
+     {
+      "role": "S",
+      "en": "supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the technology deserves wider attention.",
+      "ja": "この技術はもっと広く注目されるに値すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the technology",
+        "ja": "この技術は"
+       },
+       {
+        "role": "V",
+        "en": "deserves",
+        "ja": "値する"
+       },
+       {
+        "role": "O",
+        "en": "wider attention.",
+        "ja": "より幅広い関心に"
+       }
+      ]
+     }
+    ],
+    "structure": "Despite + 名詞で譲歩し、主節で支持者の反論を述べる。",
+    "ja": "こうした課題はあるものの、支持者はこの技術がもっと注目されるべきだと主張する。",
+    "points": [
+     {
+      "label": "despite",
+      "text": "前置詞なので後ろは名詞。in spite of と同じ意味",
+      "chapter": "preposition"
+     },
+     {
+      "label": "deserve",
+      "text": "「〜に値する」。進行形にしない状態動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because the heat source is underground and stable, the systems do not depend on the weather, and they produce no smoke at the point where the heat is used.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the heat source is underground and stable,",
+      "ja": "熱源が地下にあって安定しているため、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the heat source",
+        "ja": "熱の供給源は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "underground and stable,",
+        "ja": "地中にあり安定している"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the systems",
+      "ja": "この設備は"
+     },
+     {
+      "role": "V",
+      "en": "do not depend on",
+      "ja": "依存しない"
+     },
+     {
+      "role": "O",
+      "en": "the weather,",
+      "ja": "天候に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "produce",
+      "ja": "出す"
+     },
+     {
+      "role": "O",
+      "en": "no smoke",
+      "ja": "煙をまったく出さない"
+     },
+     {
+      "role": "M",
+      "en": "at the point where the heat is used.",
+      "ja": "熱が使われる場所で",
+      "children": [
+       {
+        "role": "M",
+        "en": "where the heat is used.",
+        "ja": "熱を利用する",
+        "note": "point を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "the heat",
+          "ja": "熱が"
+         },
+         {
+          "role": "V",
+          "en": "is used.",
+          "ja": "使われる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節 + 主節2つ。no smoke の no が否定を作る。at the point where で「〜する現場では」。",
+    "ja": "熱源が地下にあって安定しているので、この仕組みは天候に左右されず、熱を使う場所で煙を出すこともない。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "the point where S V。場所や地点を表す名詞に続く",
+      "chapter": "relative"
+     },
+     {
+      "label": "no + 名詞",
+      "text": "「少しも〜ない」と名詞を否定する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have begun to combine them with waste heat from factories and sewage treatment plants, which further reduces the need for fossil fuels.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "一部の都市は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めている"
+     },
+     {
+      "role": "O",
+      "en": "to combine them with waste heat from factories and sewage treatment plants,",
+      "ja": "それを工場や下水処理場の廃熱と組み合わせることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to combine",
+        "ja": "組み合わせること"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらの設備を"
+       },
+       {
+        "role": "M",
+        "en": "with waste heat from factories and sewage treatment plants,",
+        "ja": "工場や下水処理施設からの排熱と",
+        "children": [
+         {
+          "role": "M",
+          "en": "from factories and sewage treatment plants,",
+          "ja": "それらの施設から出る",
+          "note": "heat の出どころ"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which further reduces the need for fossil fuels.",
+      "ja": "そのことがさらに化石燃料の必要を減らす",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "組み合わせること"
+       },
+       {
+        "role": "V",
+        "en": "further reduces",
+        "ja": "いっそう減らす"
+       },
+       {
+        "role": "O",
+        "en": "the need for fossil fuels.",
+        "ja": "化石燃料への需要を"
+       }
+      ]
+     }
+    ],
+    "structure": "begin to combine A with B。コンマ + which は前の行為全体を受けるので、動詞は単数の reduces。",
+    "ja": "工場や下水処理場の廃熱と組み合わせ始めた都市もあり、そうすることで化石燃料の必要性はさらに下がる。",
+    "points": [
+     {
+      "label": "which と単数動詞",
+      "text": "先行詞が「〜すること」という内容なので単数扱いになる",
+      "chapter": "agreement"
+     },
+     {
+      "label": "combine A with B",
+      "text": "「A を B と組み合わせる」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "If the cost can be brought down and the power supply cleaned up, these systems may become a common feature of city life rather than a rare experiment.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If the cost can be brought down and the power supply cleaned up,",
+      "ja": "費用を下げ、電力供給をクリーンにできれば、",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし"
+       },
+       {
+        "role": "S",
+        "en": "the cost",
+        "ja": "費用が"
+       },
+       {
+        "role": "V",
+        "en": "can be brought down",
+        "ja": "引き下げられる"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "the power supply",
+        "ja": "電力の供給が"
+       },
+       {
+        "role": "V",
+        "en": "cleaned up,",
+        "ja": "浄化される",
+        "note": "can be が省略されている"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "these systems",
+      "ja": "これらの設備は"
+     },
+     {
+      "role": "V",
+      "en": "may become",
+      "ja": "なるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "a common feature of city life rather than a rare experiment.",
+      "ja": "まれな実験ではなく都市生活のありふれた一部に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of city life",
+        "ja": "都市の暮らしの"
+       },
+       {
+        "role": "M",
+        "en": "rather than a rare experiment.",
+        "ja": "珍しい試みというより"
+       }
+      ]
+     }
+    ],
+    "structure": "If 節の中は the cost can be brought down and the power supply (can be) cleaned up。2つ目の受動態の can be が省略されている点がつまずきどころ。",
+    "ja": "費用を抑え、電力をより環境にやさしいものにできれば、こうした仕組みは珍しい実験ではなく、都市生活の当たり前の一部になるかもしれない。",
+    "points": [
+     {
+      "label": "共通語句の省略",
+      "text": "and の後で can be を繰り返さない。cleaned は過去分詞",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "bring down の受動態",
+      "text": "句動詞の down は受動態でも残る",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ]
+ ]
+}

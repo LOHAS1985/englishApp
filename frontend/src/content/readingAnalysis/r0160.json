@@ -1,0 +1,787 @@
+{
+ "id": "r0160",
+ "paragraphs": [
+  [
+   {
+    "en": "During the twentieth century, many rivers in Europe and North America were straightened and lined with concrete.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "During the twentieth century,",
+      "ja": "20世紀の間に、"
+     },
+     {
+      "role": "S",
+      "en": "many rivers in Europe and North America",
+      "ja": "ヨーロッパと北米の多くの川は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Europe and North America",
+        "ja": "欧州と北米の",
+        "note": "rivers を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were straightened and lined",
+      "ja": "まっすぐにされ、内張りされた",
+      "note": "were が2つの過去分詞に共通"
+     },
+     {
+      "role": "M",
+      "en": "with concrete.",
+      "ja": "コンクリートで"
+     }
+    ],
+    "structure": "受動態の単文。with concrete は意味の上では lined にかかる(straighten は「直線化する」)。",
+    "ja": "20世紀には、ヨーロッパや北米の多くの川がまっすぐに改修され、コンクリートで固められた。",
+    "points": [
+     {
+      "label": "be lined with",
+      "text": "「〜で内側を覆われる」。line は「裏張りする」という動詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "straighten",
+      "text": "straight + -en で「まっすぐにする」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Engineers believed that this would help control flooding and make the land beside rivers available for farming and housing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "V",
+      "en": "believed",
+      "ja": "信じていた"
+     },
+     {
+      "role": "O",
+      "en": "that this would help control flooding and make the land beside rivers available for farming and housing.",
+      "ja": "これが洪水の抑制に役立ち、川沿いの土地を農業や住宅に使えるようにすると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "このことが",
+        "note": "川の直線化と護岸"
+       },
+       {
+        "role": "V",
+        "en": "would help control",
+        "ja": "抑えるのに役立つだろう",
+        "note": "時制の一致で will が would"
+       },
+       {
+        "role": "O",
+        "en": "flooding",
+        "ja": "洪水を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "〜にする",
+        "note": "would につながる2つ目の動詞"
+       },
+       {
+        "role": "O",
+        "en": "the land beside rivers",
+        "ja": "川のそばの土地を",
+        "children": [
+         {
+          "role": "M",
+          "en": "beside rivers",
+          "ja": "川沿いの"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "available for farming and housing",
+        "ja": "農業や住宅に利用できる状態に"
+       }
+      ]
+     }
+    ],
+    "structure": "that this would (help control flooding) and (make O C)。make O C の O は the land beside rivers まで、C は available。",
+    "ja": "技術者たちは、こうすれば洪水を抑えやすくなり、川沿いの土地を農地や宅地として使えるようになると考えていた。",
+    "points": [
+     {
+      "label": "時制の一致の would",
+      "text": "過去から見た未来の予想",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "make O available for",
+      "text": "「O を〜に使えるようにする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help control は「抑制に役立つ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "However, scientists now understand that these changes sometimes made problems worse.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "understand",
+      "ja": "理解している"
+     },
+     {
+      "role": "O",
+      "en": "that these changes sometimes made problems worse.",
+      "ja": "こうした改変が時に問題を悪化させたと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these changes",
+        "ja": "これらの変更は"
+       },
+       {
+        "role": "M",
+        "en": "sometimes",
+        "ja": "場合によっては"
+       },
+       {
+        "role": "V",
+        "en": "made",
+        "ja": "〜にした"
+       },
+       {
+        "role": "O",
+        "en": "problems",
+        "ja": "問題を"
+       },
+       {
+        "role": "C",
+        "en": "worse",
+        "ja": "より悪い状態に",
+        "note": "bad の比較級"
+       }
+      ]
+     }
+    ],
+    "structure": "過去の考え(believed)と現在の理解(now understand)の対比。that 節は make O C。",
+    "ja": "しかし現在、科学者は、こうした改修がかえって問題を悪化させた場合があったことを理解している。",
+    "points": [
+     {
+      "label": "make O worse",
+      "text": "「O を悪化させる」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "現在形と過去形の使い分け",
+      "text": "理解しているのは今、悪化させたのは過去",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Straight concrete channels carry water downstream more quickly, which can cause more serious floods in towns further down the river.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Straight concrete channels",
+      "ja": "まっすぐなコンクリートの水路は"
+     },
+     {
+      "role": "V",
+      "en": "carry",
+      "ja": "運ぶ"
+     },
+     {
+      "role": "O",
+      "en": "water",
+      "ja": "水を"
+     },
+     {
+      "role": "M",
+      "en": "downstream",
+      "ja": "下流へ"
+     },
+     {
+      "role": "M",
+      "en": "more quickly,",
+      "ja": "より速く、"
+     },
+     {
+      "role": "M",
+      "en": "which can cause more serious floods in towns further down the river.",
+      "ja": "そのことが川のさらに下流の町で、より深刻な洪水を引き起こすことがある",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "水が速く流れること"
+       },
+       {
+        "role": "V",
+        "en": "can cause",
+        "ja": "引き起こしうる"
+       },
+       {
+        "role": "O",
+        "en": "more serious floods",
+        "ja": "より深刻な洪水を"
+       },
+       {
+        "role": "M",
+        "en": "in towns further down the river",
+        "ja": "川のずっと下の町で",
+        "children": [
+         {
+          "role": "M",
+          "en": "further down the river",
+          "ja": "さらに下流の",
+          "note": "towns を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O ..., which ...。which は water や downstream ではなく「速く流すこと」全体を指す。",
+    "ja": "直線化されたコンクリートの水路は水をより速く下流へ運ぶため、下流の町でより大きな洪水を引き起こすことがある。",
+    "points": [
+     {
+      "label": "内容を受ける which",
+      "text": "前の節全体が先行詞。「それが原因で」と訳す",
+      "chapter": "relative"
+     },
+     {
+      "label": "further",
+      "text": "far の比較級で、ここは距離の「さらに先」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, some regions have begun to \"rewild\" their rivers by removing concrete and allowing them to follow their natural curves again.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "some regions",
+      "ja": "いくつかの地域は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to \"rewild\" their rivers",
+      "ja": "川を「再野生化」することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to \"rewild\"",
+        "ja": "自然の状態に戻すこと"
+       },
+       {
+        "role": "O",
+        "en": "their rivers",
+        "ja": "自分たちの川を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by removing concrete and allowing them to follow their natural curves again.",
+      "ja": "コンクリートを取り除き、川が再び自然な蛇行に沿って流れるようにすることで",
+      "children": [
+       {
+        "role": "M",
+        "en": "by removing concrete",
+        "ja": "コンクリートを撤去することで",
+        "children": [
+         {
+          "role": "V",
+          "en": "removing",
+          "ja": "取り除くこと"
+         },
+         {
+          "role": "O",
+          "en": "concrete",
+          "ja": "コンクリートを"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "allowing them to follow their natural curves again",
+        "ja": "川がまた自然の曲がりに沿えるようにする",
+        "children": [
+         {
+          "role": "V",
+          "en": "allowing",
+          "ja": "許すこと"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "川が"
+         },
+         {
+          "role": "C",
+          "en": "to follow their natural curves again",
+          "ja": "再び本来の曲線をたどることを",
+          "children": [
+           {
+            "role": "V",
+            "en": "to follow",
+            "ja": "たどること"
+           },
+           {
+            "role": "O",
+            "en": "their natural curves",
+            "ja": "本来の蛇行を"
+           },
+           {
+            "role": "M",
+            "en": "again",
+            "ja": "再び"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "begin to do + by doing A and doing B。removing と allowing が by を共有し、allow O to do の O(them)は rivers。",
+    "ja": "その結果、コンクリートを撤去し、川がもとの蛇行した流れに戻れるようにすることで、川の「再自然化」を始めた地域がある。",
+    "points": [
+     {
+      "label": "by + 動名詞の並列",
+      "text": "手段が2つ。2つ目の by は省略",
+      "chapter": "gerund"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Areas of land beside the river are left as wetlands that can store extra water during heavy rain.",
+    "pattern": "第2文型(SVC)(leave O as C の受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Areas of land beside the river",
+      "ja": "川沿いの土地の区域は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of land",
+        "ja": "土地の"
+       },
+       {
+        "role": "M",
+        "en": "beside the river",
+        "ja": "川の横の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are left",
+      "ja": "残される",
+      "note": "leave O C の受動態"
+     },
+     {
+      "role": "C",
+      "en": "as wetlands that can store extra water during heavy rain.",
+      "ja": "大雨のときに余分な水をためられる湿地として",
+      "children": [
+       {
+        "role": "M",
+        "en": "as wetlands",
+        "ja": "湿地として"
+       },
+       {
+        "role": "M",
+        "en": "that can store extra water during heavy rain",
+        "ja": "豪雨時に余った水を蓄えられる",
+        "note": "wetlands を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その湿地は)"
+         },
+         {
+          "role": "V",
+          "en": "can store",
+          "ja": "ためられる"
+         },
+         {
+          "role": "O",
+          "en": "extra water",
+          "ja": "余分な水を"
+         },
+         {
+          "role": "M",
+          "en": "during heavy rain",
+          "ja": "大雨の間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "能動態なら They leave areas of land as wetlands。主語の中心は Areas(複数)なので are。",
+    "ja": "川沿いの土地の一部は、大雨の際にあふれた水を蓄えられる湿地として残される。",
+    "points": [
+     {
+      "label": "be left as",
+      "text": "「〜として残される」",
+      "chapter": "voice"
+     },
+     {
+      "label": "during + 名詞",
+      "text": "期間を表す前置詞。節を続けるなら while",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "These wetlands also provide homes for fish, birds, and insects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These wetlands",
+      "ja": "こうした湿地は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "homes",
+      "ja": "すみかを"
+     },
+     {
+      "role": "M",
+      "en": "for fish, birds, and insects.",
+      "ja": "魚、鳥、昆虫に"
+     }
+    ],
+    "structure": "provide A for B の単文。also が洪水対策以外の利点を追加する。",
+    "ja": "この湿地は、魚や鳥、昆虫のすみかにもなる。",
+    "points": [
+     {
+      "label": "provide A for B",
+      "text": "「B に A を提供する」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "fish の複数形",
+      "text": "fish は単数と複数が同じ形",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Rewilding projects are not always welcomed, however.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rewilding projects",
+      "ja": "再自然化の事業は"
+     },
+     {
+      "role": "V",
+      "en": "are not always welcomed,",
+      "ja": "いつも歓迎されるとは限らない"
+     },
+     {
+      "role": "M",
+      "en": "however.",
+      "ja": "しかしながら"
+     }
+    ],
+    "structure": "受動態の部分否定。however は文末。",
+    "ja": "もっとも、再自然化の事業がいつも歓迎されるわけではない。",
+    "points": [
+     {
+      "label": "not always の部分否定",
+      "text": "「歓迎されないこともある」という意味",
+      "chapter": "adverb"
+     },
+     {
+      "label": "受動態 are welcomed",
+      "text": "歓迎する側(住民など)は次の文で示される",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Farmers may lose land that they have used for generations, and some residents worry about changes to the landscape they are used to.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers",
+      "ja": "農家は"
+     },
+     {
+      "role": "V",
+      "en": "may lose",
+      "ja": "失うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "land that they have used for generations,",
+      "ja": "何世代も使ってきた土地を",
+      "children": [
+       {
+        "role": "O",
+        "en": "land",
+        "ja": "土地を"
+       },
+       {
+        "role": "M",
+        "en": "that they have used for generations",
+        "ja": "彼らが代々利用してきた",
+        "note": "land を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "(その土地を)",
+          "note": "目的格の関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "have used",
+          "ja": "使ってきた"
+         },
+         {
+          "role": "M",
+          "en": "for generations",
+          "ja": "何世代にもわたって"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some residents",
+      "ja": "一部の住民は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "M",
+      "en": "about changes to the landscape they are used to.",
+      "ja": "慣れ親しんだ景色が変わることを",
+      "children": [
+       {
+        "role": "M",
+        "en": "to the landscape",
+        "ja": "景観への",
+        "note": "changes の対象"
+       },
+       {
+        "role": "M",
+        "en": "they are used to",
+        "ja": "彼らが見慣れている",
+        "note": "landscape を修飾。関係代名詞が省略されている",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "are used to",
+          "ja": "慣れている",
+          "note": "to の目的語が先行詞 landscape"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で農家と住民の2つの懸念を並べる。文末の they are used to は the landscape (that) they are used to で、to の後ろが欠けているのは先行詞が目的語だから。",
+    "ja": "農家は何世代にもわたって使ってきた土地を失うかもしれず、慣れ親しんだ風景が変わることを心配する住民もいる。",
+    "points": [
+     {
+      "label": "be used to + 名詞",
+      "text": "「〜に慣れている」。used to do(以前は〜した)とは別",
+      "chapter": "adjective"
+     },
+     {
+      "label": "前置詞が残る関係詞節",
+      "text": "the landscape they are used to のように to が節の最後に残る",
+      "chapter": "relative"
+     },
+     {
+      "label": "for generations",
+      "text": "「何世代もの間」。現在完了の継続と使う",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Nonetheless, supporters argue that the long-term benefits for both people and nature are worth the cost.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nonetheless,",
+      "ja": "それでもなお、"
+     },
+     {
+      "role": "S",
+      "en": "supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the long-term benefits for both people and nature are worth the cost.",
+      "ja": "人と自然の両方にもたらす長期的な利益は、その代償に見合うと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the long-term benefits for both people and nature",
+        "ja": "人間と自然の双方への長期的な恩恵は",
+        "children": [
+         {
+          "role": "M",
+          "en": "for both people and nature",
+          "ja": "人にも自然にも向けた"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "worth the cost",
+        "ja": "費用(代償)に値する"
+       }
+      ]
+     }
+    ],
+    "structure": "argue that S is worth O。主語の中心は benefits なので are。worth は後ろに名詞をとる形容詞。",
+    "ja": "それでも支持者は、人間と自然の双方にとっての長期的な恩恵は、払う代償に十分見合うと主張している。",
+    "points": [
+     {
+      "label": "be worth + 名詞",
+      "text": "「〜に値する」。前置詞を入れない",
+      "chapter": "adjective"
+     },
+     {
+      "label": "nonetheless",
+      "text": "nevertheless と同じ「それでもやはり」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

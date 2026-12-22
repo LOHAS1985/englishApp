@@ -1,0 +1,762 @@
+{
+ "id": "r0153",
+ "paragraphs": [
+  [
+   {
+    "en": "The fashion industry is often criticized for its impact on the environment.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The fashion industry",
+      "ja": "ファッション業界は"
+     },
+     {
+      "role": "V",
+      "en": "is often criticized",
+      "ja": "しばしば批判される",
+      "note": "受動態"
+     },
+     {
+      "role": "M",
+      "en": "for its impact on the environment.",
+      "ja": "環境への影響のことで",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the environment",
+        "ja": "環境への",
+        "note": "impact の向かう先"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。for は批判の理由。",
+    "ja": "ファッション業界は、環境に与える影響についてよく批判される。",
+    "points": [
+     {
+      "label": "be criticized for",
+      "text": "「〜のことで批判される」。理由は for で示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "often の位置",
+      "text": "be 動詞の後、過去分詞の前に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Producing new clothes requires large amounts of water and energy, and many garments are thrown away after being worn only a few times.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Producing new clothes",
+      "ja": "新しい服を作ることは",
+      "note": "動名詞句が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Producing",
+        "ja": "生産すること"
+       },
+       {
+        "role": "O",
+        "en": "new clothes",
+        "ja": "新品の服を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "large amounts of water and energy,",
+      "ja": "大量の水とエネルギーを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many garments",
+      "ja": "多くの衣服は"
+     },
+     {
+      "role": "V",
+      "en": "are thrown away",
+      "ja": "捨てられる"
+     },
+     {
+      "role": "M",
+      "en": "after being worn only a few times.",
+      "ja": "ほんの数回着られた後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜の後で",
+        "note": "前置詞として動名詞を従える"
+       },
+       {
+        "role": "V",
+        "en": "being worn",
+        "ja": "着られること",
+        "note": "動名詞の受動態"
+       },
+       {
+        "role": "M",
+        "en": "only a few times",
+        "ja": "数回だけ"
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は生産の負担、後は廃棄の問題。after being worn は after they have been worn と同じ内容。",
+    "ja": "新しい服の生産には大量の水とエネルギーが必要で、しかも多くの衣類は数回着ただけで捨てられる。",
+    "points": [
+     {
+      "label": "受動態の動名詞",
+      "text": "being + 過去分詞で「〜されること」。服は着られる側",
+      "chapter": "gerund"
+     },
+     {
+      "label": "動名詞の主語は単数扱い",
+      "text": "Producing ... が主語なので requires",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "In response, more consumers are now choosing to buy used clothes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これを受けて、"
+     },
+     {
+      "role": "S",
+      "en": "more consumers",
+      "ja": "より多くの消費者が"
+     },
+     {
+      "role": "V",
+      "en": "are now choosing",
+      "ja": "今、選んでいる"
+     },
+     {
+      "role": "O",
+      "en": "to buy used clothes.",
+      "ja": "古着を買うことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to buy",
+        "ja": "買うこと"
+       },
+       {
+        "role": "O",
+        "en": "used clothes",
+        "ja": "中古の服を"
+       }
+      ]
+     }
+    ],
+    "structure": "choose to do の進行形。In response は前の段落の問題への反応であることを示す。",
+    "ja": "こうした状況を受けて、古着を買うことを選ぶ消費者が増えている。",
+    "points": [
+     {
+      "label": "in response",
+      "text": "「それに応じて」。問題の後に対応を述べるつなぎ語",
+      "chapter": "sentence"
+     },
+     {
+      "label": "進行形 are choosing",
+      "text": "増えつつある最近の傾向を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Online platforms that allow people to sell their used items have grown rapidly, especially among young people.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Online platforms that allow people to sell their used items",
+      "ja": "人々が中古品を売れるオンラインサービスは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that allow people to sell their used items",
+        "ja": "中古品の販売を可能にする",
+        "note": "platforms を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(それは)",
+          "note": "主格の関係代名詞。platforms に合わせて allow"
+         },
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "可能にする"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人が"
+         },
+         {
+          "role": "C",
+          "en": "to sell their used items",
+          "ja": "自分の中古品を売ることを",
+          "children": [
+           {
+            "role": "V",
+            "en": "to sell",
+            "ja": "売ること"
+           },
+           {
+            "role": "O",
+            "en": "their used items",
+            "ja": "使った品物を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have grown",
+      "ja": "成長してきた"
+     },
+     {
+      "role": "M",
+      "en": "rapidly,",
+      "ja": "急速に、"
+     },
+     {
+      "role": "M",
+      "en": "especially among young people.",
+      "ja": "特に若者の間で"
+     }
+    ],
+    "structure": "主語は Online platforms から items まで。本動詞は have grown で、関係詞節の中の allow と区別する。",
+    "ja": "個人が不用品を売れるオンラインの取引サービスは、特に若者の間で急成長している。",
+    "points": [
+     {
+      "label": "長い主語",
+      "text": "名詞 + that 節の後に2つ目の動詞(have grown)が出たら、そこが本動詞",
+      "chapter": "sentence"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters say that buying second-hand clothing reduces waste and saves money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that buying second-hand clothing reduces waste and saves money.",
+      "ja": "古着を買うことはごみを減らし、お金の節約になると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "buying second-hand clothing",
+        "ja": "中古衣料を買うことは",
+        "note": "動名詞句"
+       },
+       {
+        "role": "V",
+        "en": "reduces",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "waste",
+        "ja": "廃棄物を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "saves",
+        "ja": "節約する",
+        "note": "主語は共通"
+       },
+       {
+        "role": "O",
+        "en": "money",
+        "ja": "お金を"
+       }
+      ]
+     }
+    ],
+    "structure": "say that [動名詞の主語] reduces ... and saves ...。2つの動詞に三単現の -s。",
+    "ja": "支持者は、古着を買えばごみが減り、お金の節約にもなると言う。",
+    "points": [
+     {
+      "label": "動名詞の主語",
+      "text": "「〜すること」が主語なら単数。「〜すれば」と訳すと自然",
+      "chapter": "gerund"
+     },
+     {
+      "label": "second-hand",
+      "text": "「中古の」。used の言い換え",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In addition, it allows people to find unique items that are no longer sold in stores.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "古着を買うこと"
+     },
+     {
+      "role": "V",
+      "en": "allows",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人が"
+     },
+     {
+      "role": "C",
+      "en": "to find unique items that are no longer sold in stores.",
+      "ja": "もう店では売られていない独特の品を見つけることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to find",
+        "ja": "見つけること"
+       },
+       {
+        "role": "O",
+        "en": "unique items",
+        "ja": "個性的な品物を"
+       },
+       {
+        "role": "M",
+        "en": "that are no longer sold in stores",
+        "ja": "店ではもう販売されていない",
+        "note": "items を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(それは)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "are no longer sold",
+          "ja": "もはや売られていない",
+          "note": "受動態"
+         },
+         {
+          "role": "M",
+          "en": "in stores",
+          "ja": "店頭で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "it allows O to do の中の目的語 unique items に、関係詞節が付く。it は前の文の buying second-hand clothing。",
+    "ja": "そのうえ、もう店頭では売られていない個性的な品を見つけることもできる。",
+    "points": [
+     {
+      "label": "no longer + 受動態",
+      "text": "「もはや〜されていない」。以前は売られていたという含み",
+      "chapter": "adverb"
+     },
+     {
+      "label": "it の指す内容",
+      "text": "前文の動名詞句全体を受ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some major fashion brands have even started their own resale services to attract environmentally conscious customers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some major fashion brands",
+      "ja": "大手ファッションブランドの中には"
+     },
+     {
+      "role": "V",
+      "en": "have even started",
+      "ja": "始めたところさえある"
+     },
+     {
+      "role": "O",
+      "en": "their own resale services",
+      "ja": "独自の再販サービスを"
+     },
+     {
+      "role": "M",
+      "en": "to attract environmentally conscious customers.",
+      "ja": "環境意識の高い客を引きつけるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to attract",
+        "ja": "引きつけるために"
+       },
+       {
+        "role": "O",
+        "en": "environmentally conscious customers",
+        "ja": "環境を気にかける顧客を",
+        "children": [
+         {
+          "role": "M",
+          "en": "environmentally",
+          "ja": "環境の面で",
+          "note": "conscious を修飾する副詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O + 目的の不定詞。even は「古着サービスの側だけでなく、新品を売る大手までも」という驚き。",
+    "ja": "環境意識の高い顧客を取り込むために、自社で再販サービスを始めた大手ブランドさえある。",
+    "points": [
+     {
+      "label": "even",
+      "text": "意外な事実を強調して「〜さえ」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "their own",
+      "text": "「自社独自の」。own は所有格の後で強調する",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, critics note that the popularity of second-hand shopping has not reduced the overall amount of clothing people buy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "note",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the popularity of second-hand shopping has not reduced the overall amount of clothing people buy.",
+      "ja": "古着の人気は、人々が買う衣類の総量を減らしてはいないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the popularity of second-hand shopping",
+        "ja": "古着の買い物の人気は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of second-hand shopping",
+          "ja": "中古品を買うことの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "has not reduced",
+        "ja": "減らしていない"
+       },
+       {
+        "role": "O",
+        "en": "the overall amount of clothing people buy",
+        "ja": "人々が買う衣服の全体量を",
+        "children": [
+         {
+          "role": "M",
+          "en": "people buy",
+          "ja": "人が購入する",
+          "note": "関係代名詞が省略され clothing を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "note that S has not reduced O。目的語の後ろの people buy は、(that) を補って「人々が買う」。",
+    "ja": "しかし批判する人々は、古着の人気が高まっても、人々が買う衣類の総量は減っていないと指摘する。",
+    "points": [
+     {
+      "label": "note that",
+      "text": "「〜という点に注意を促す・指摘する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "clothing people buy は「人が買う衣類」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some shoppers purchase cheap used items, wear them once, and then sell them again.",
+    "pattern": "SVO(述語が3つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some shoppers",
+      "ja": "一部の買い物客は"
+     },
+     {
+      "role": "V",
+      "en": "purchase",
+      "ja": "購入し、"
+     },
+     {
+      "role": "O",
+      "en": "cheap used items,",
+      "ja": "安い中古品を"
+     },
+     {
+      "role": "V",
+      "en": "wear",
+      "ja": "着て、"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "once,",
+      "ja": "一度だけ"
+     },
+     {
+      "role": "接",
+      "en": "and then",
+      "ja": "そしてその後"
+     },
+     {
+      "role": "V",
+      "en": "sell",
+      "ja": "売る"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "again.",
+      "ja": "また"
+     }
+    ],
+    "structure": "Some shoppers が purchase, wear, sell の3つを順に行う。A, B, and then C の並びが時間の順。",
+    "ja": "安い中古品を買って一度だけ着て、また売るという買い物客もいる。",
+    "points": [
+     {
+      "label": "3つの動詞の並列",
+      "text": "主語は最初の1回だけで、動作が起きる順に並ぶ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "purchase",
+      "text": "buy のやや改まった言い方",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "To make a real difference, experts say, consumers need to buy fewer clothes overall rather than simply changing where they shop.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To make a real difference,",
+      "ja": "本当に状況を変えるには、",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "To make",
+        "ja": "生み出すには"
+       },
+       {
+        "role": "O",
+        "en": "a real difference",
+        "ja": "実際の違いを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say,",
+      "ja": "言う、",
+      "note": "発言の途中に置かれた挿入の形"
+     },
+     {
+      "role": "O",
+      "en": "consumers need to buy fewer clothes overall rather than simply changing where they shop.",
+      "ja": "消費者は買う場所を変えるだけでなく、全体として買う服を減らす必要があると",
+      "children": [
+       {
+        "role": "S",
+        "en": "consumers",
+        "ja": "消費者は"
+       },
+       {
+        "role": "V",
+        "en": "need to buy",
+        "ja": "買う必要がある"
+       },
+       {
+        "role": "O",
+        "en": "fewer clothes",
+        "ja": "より少ない服を"
+       },
+       {
+        "role": "M",
+        "en": "overall",
+        "ja": "全体として"
+       },
+       {
+        "role": "M",
+        "en": "rather than simply changing where they shop",
+        "ja": "単に買う場所を変えるのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "changing",
+          "ja": "変えること"
+         },
+         {
+          "role": "M",
+          "en": "simply",
+          "ja": "単に"
+         },
+         {
+          "role": "O",
+          "en": "where they shop",
+          "ja": "どこで買い物をするか",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "M",
+            "en": "where",
+            "ja": "どこで"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "彼らが"
+           },
+           {
+            "role": "V",
+            "en": "shop",
+            "ja": "買い物をする"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "「To make ..., experts say, consumers need ...」。experts say は文の途中に入った形で、本来は Experts say (that) to make ..., consumers need ...。To make の句は consumers need の目的を述べる。",
+    "ja": "専門家によると、本当に状況を変えるためには、消費者は単に買う場所を変えるのではなく、服を買う量そのものを減らす必要がある。",
+    "points": [
+     {
+      "label": "挿入の experts say",
+      "text": "コンマではさんだ S + say は「専門家によると」と先に訳すと分かりやすい",
+      "chapter": "sentence"
+     },
+     {
+      "label": "make a difference",
+      "text": "「変化をもたらす・効果がある」",
+      "chapter": "verb"
+     },
+     {
+      "label": "where they shop",
+      "text": "「買い物をする場所」という名詞節",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

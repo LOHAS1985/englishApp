@@ -1,0 +1,742 @@
+{
+ "id": "r0112",
+ "paragraphs": [
+  [
+   {
+    "en": "Many people now spend several hours a day looking at their smartphones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "spend",
+      "ja": "費やす"
+     },
+     {
+      "role": "O",
+      "en": "several hours a day",
+      "ja": "1日に数時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "a day",
+        "ja": "1日につき",
+        "note": "「〜につき」の a"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "looking at their smartphones.",
+      "ja": "スマートフォンを見て",
+      "children": [
+       {
+        "role": "V",
+        "en": "looking at",
+        "ja": "見ながら",
+        "note": "spend + 時間 + -ing"
+       },
+       {
+        "role": "O",
+        "en": "their smartphones",
+        "ja": "スマホを"
+       }
+      ]
+     }
+    ],
+    "structure": "spend 時間 -ing で「〜して時間を過ごす」。looking の前に in を置くこともある。",
+    "ja": "今や多くの人が、1日に何時間もスマートフォンを見て過ごしている。",
+    "points": [
+     {
+      "label": "spend time -ing",
+      "text": "時間の使い道は to do ではなく -ing で表す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "a day",
+      "text": "「1日あたり」。per と同じ働きの冠詞",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In response, a trend known as \"digital detox\" has emerged, in which people stop using digital devices for a period of time.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対して"
+     },
+     {
+      "role": "S",
+      "en": "a trend known as \"digital detox\"",
+      "ja": "「デジタルデトックス」として知られる流行が",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as \"digital detox\"",
+        "ja": "デジタル断ちと呼ばれる",
+        "note": "過去分詞が trend を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has emerged,",
+      "ja": "現れた"
+     },
+     {
+      "role": "M",
+      "en": "in which people stop using digital devices for a period of time.",
+      "ja": "その中では人々が一定期間デジタル機器を使うのをやめる",
+      "note": "trend の中身を足す",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which",
+        "ja": "その流行では",
+        "note": "in the trend にあたる"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "stop",
+        "ja": "やめる"
+       },
+       {
+        "role": "O",
+        "en": "using digital devices",
+        "ja": "デジタル機器を使うことを"
+       },
+       {
+        "role": "M",
+        "en": "for a period of time",
+        "ja": "一定の期間"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の後に has emerged。, in which は離れた a trend を補足する(関係代名詞の直前にあるのは動詞でも先行詞は主語)。",
+    "ja": "これに対し、一定期間デジタル機器の使用を断つ「デジタルデトックス」と呼ばれる流行が生まれた。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "in which の後は完全な文。which は trend を指す",
+      "chapter": "relative"
+     },
+     {
+      "label": "stop -ing",
+      "text": "「〜するのをやめる」。stop to do(立ち止まって〜する)との違い",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some take a break for a single day, while others join retreats where devices are collected at the start of a week-long stay.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある人は"
+     },
+     {
+      "role": "V",
+      "en": "take",
+      "ja": "取る"
+     },
+     {
+      "role": "O",
+      "en": "a break",
+      "ja": "休みを"
+     },
+     {
+      "role": "M",
+      "en": "for a single day,",
+      "ja": "たった1日"
+     },
+     {
+      "role": "M",
+      "en": "while others join retreats where devices are collected at the start of a week-long stay.",
+      "ja": "一方でほかの人は、1週間の滞在の初めに機器を回収される合宿に参加する",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で"
+       },
+       {
+        "role": "S",
+        "en": "others",
+        "ja": "ほかの人は"
+       },
+       {
+        "role": "V",
+        "en": "join",
+        "ja": "参加する"
+       },
+       {
+        "role": "O",
+        "en": "retreats where devices are collected at the start of a week-long stay",
+        "ja": "合宿に",
+        "children": [
+         {
+          "role": "M",
+          "en": "where devices are collected at the start of a week-long stay",
+          "ja": "そこでは機器が最初に集められる",
+          "note": "retreats を修飾する関係副詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "devices",
+            "ja": "機器が"
+           },
+           {
+            "role": "V",
+            "en": "are collected",
+            "ja": "回収される"
+           },
+           {
+            "role": "M",
+            "en": "at the start of a week-long stay",
+            "ja": "1週間の滞在の始めに"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Some …, while others … の対比。retreats の後の where 節がその中身。",
+    "ja": "1日だけ休む人もいれば、1週間の滞在の初めに端末を預ける合宿に参加する人もいる。",
+    "points": [
+     {
+      "label": "some … others …",
+      "text": "同じ人々を2通りに分けて述べる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "week-long",
+      "text": "ハイフンで結んだ形容詞。「1週間にわたる」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Participants often report feeling calmer and sleeping better.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告する"
+     },
+     {
+      "role": "O",
+      "en": "feeling calmer and sleeping better.",
+      "ja": "より落ち着き、よく眠れると感じることを",
+      "note": "動名詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "feeling",
+        "ja": "感じること"
+       },
+       {
+        "role": "C",
+        "en": "calmer",
+        "ja": "より穏やかに"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "sleeping",
+        "ja": "眠ること"
+       },
+       {
+        "role": "M",
+        "en": "better",
+        "ja": "よりよく"
+       }
+      ]
+     }
+    ],
+    "structure": "report の目的語に feeling と sleeping の2つの動名詞が並ぶ。比較の相手は「デトックス前」で省略。",
+    "ja": "参加者は、気持ちが落ち着き、よく眠れるようになったと語ることが多い。",
+    "points": [
+     {
+      "label": "report -ing",
+      "text": "「〜だと報告する」。目的語に動名詞を取る",
+      "chapter": "gerund"
+     },
+     {
+      "label": "feel + 比較級",
+      "text": "calmer は feel の補語で、副詞ではなく形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "However, scientists say that the evidence for long-term benefits is limited.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the evidence for long-term benefits is limited.",
+      "ja": "長期的な効果の根拠は限られていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the evidence for long-term benefits",
+        "ja": "長期的な利点の根拠は",
+        "children": [
+         {
+          "role": "M",
+          "en": "for long-term benefits",
+          "ja": "長期の利益についての",
+          "note": "evidence を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "limited",
+        "ja": "限られた状態"
+       }
+      ]
+     }
+    ],
+    "structure": "However で前の好意的な報告に留保をつける。",
+    "ja": "しかし科学者は、長期的な効果を示す根拠は限られていると言う。",
+    "points": [
+     {
+      "label": "evidence は不可算",
+      "text": "複数形にせず is で受ける",
+      "chapter": "noun"
+     },
+     {
+      "label": "evidence for",
+      "text": "「〜を裏づける証拠」は for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In some studies, people felt better during the detox but returned to their old habits as soon as it ended.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some studies,",
+      "ja": "いくつかの研究では"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "felt",
+      "ja": "感じた"
+     },
+     {
+      "role": "C",
+      "en": "better",
+      "ja": "調子が良いと"
+     },
+     {
+      "role": "M",
+      "en": "during the detox",
+      "ja": "デトックスの期間中は"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "returned",
+      "ja": "戻った"
+     },
+     {
+      "role": "M",
+      "en": "to their old habits",
+      "ja": "以前の習慣に"
+     },
+     {
+      "role": "M",
+      "en": "as soon as it ended.",
+      "ja": "それが終わるとすぐに",
+      "children": [
+       {
+        "role": "接",
+        "en": "as soon as",
+        "ja": "〜するとすぐに"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "デトックスが"
+       },
+       {
+        "role": "V",
+        "en": "ended",
+        "ja": "終わった"
+       }
+      ]
+     }
+    ],
+    "structure": "but で同じ主語の2つの述語を対比。as soon as 節は returned にかかる。",
+    "ja": "いくつかの研究では、参加者はデトックス中は気分がよくなったものの、終わるとすぐに元の習慣に戻ってしまった。",
+    "points": [
+     {
+      "label": "as soon as",
+      "text": "「〜するやいなや」。過去の文では過去形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "felt better",
+      "text": "well の比較級で「体調・気分がよくなった」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "This suggests that short breaks alone may not change habits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that short breaks alone may not change habits.",
+      "ja": "短い中断だけでは習慣は変わらないかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "short breaks alone",
+        "ja": "短期の休止だけでは"
+       },
+       {
+        "role": "V",
+        "en": "may not change",
+        "ja": "変えないかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "habits",
+        "ja": "習慣を"
+       }
+      ]
+     }
+    ],
+    "structure": "This は前の研究結果全体。that 節は may not で控えめな否定。",
+    "ja": "このことから、短い中断だけでは習慣は変わらない可能性がある。",
+    "points": [
+     {
+      "label": "指示代名詞 This",
+      "text": "直前の文の内容をまとめて受ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "may not",
+      "text": "「〜しないかもしれない」。禁止ではなく推量",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For this reason, some psychologists recommend making small, permanent changes rather than taking dramatic breaks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため"
+     },
+     {
+      "role": "S",
+      "en": "some psychologists",
+      "ja": "一部の心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "making small, permanent changes rather than taking dramatic breaks.",
+      "ja": "思い切った中断ではなく、小さく長続きする変化を",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "すること"
+       },
+       {
+        "role": "O",
+        "en": "small, permanent changes",
+        "ja": "小さく恒久的な変化を"
+       },
+       {
+        "role": "M",
+        "en": "rather than taking dramatic breaks",
+        "ja": "極端な休止をするのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "taking",
+          "ja": "取ること"
+         },
+         {
+          "role": "O",
+          "en": "dramatic breaks",
+          "ja": "大がかりな中断を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend -ing の形。rather than の後も taking と動名詞をそろえる。",
+    "ja": "そのため一部の心理学者は、大げさに使用を断つのではなく、小さくても続けられる変化を勧めている。",
+    "points": [
+     {
+      "label": "recommend -ing",
+      "text": "to do ではなく動名詞を目的語に取る",
+      "chapter": "gerund"
+     },
+     {
+      "label": "コンマで並ぶ形容詞",
+      "text": "small, permanent はどちらも changes を修飾する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "For example, people might turn off notifications, keep their phones out of the bedroom, or set specific times for checking email.",
+    "pattern": "SVO + SVOC + SVO",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "might turn off",
+      "ja": "切ってもよい"
+     },
+     {
+      "role": "O",
+      "en": "notifications,",
+      "ja": "通知を"
+     },
+     {
+      "role": "V",
+      "en": "keep",
+      "ja": "置いておく"
+     },
+     {
+      "role": "O",
+      "en": "their phones",
+      "ja": "携帯を"
+     },
+     {
+      "role": "C",
+      "en": "out of the bedroom,",
+      "ja": "寝室の外に"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "または"
+     },
+     {
+      "role": "V",
+      "en": "set",
+      "ja": "決める"
+     },
+     {
+      "role": "O",
+      "en": "specific times for checking email.",
+      "ja": "メールを確認する特定の時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for checking email",
+        "ja": "メール確認のための",
+        "note": "times を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "checking",
+          "ja": "確認すること"
+         },
+         {
+          "role": "O",
+          "en": "email",
+          "ja": "メールを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "might の後の turn off, keep, or set の3つの原形が並ぶ。keep O C は「O を C の状態にしておく」。",
+    "ja": "たとえば、通知を切る、スマートフォンを寝室に持ち込まない、メールを確認する時間を決める、といったことが考えられる。",
+    "points": [
+     {
+      "label": "提案の might",
+      "text": "「〜してもよいだろう」と柔らかく勧める",
+      "chapter": "modal"
+     },
+     {
+      "label": "keep O out of",
+      "text": "場所を示す句が目的語の状態を表す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Such steps, they argue, are easier to maintain in everyday life.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such steps,",
+      "ja": "そうした手立ては"
+     },
+     {
+      "role": "挿入",
+      "en": "they argue,",
+      "ja": "彼らの主張では"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "easier to maintain in everyday life.",
+      "ja": "日常生活で続けやすい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to maintain in everyday life",
+        "ja": "日々の暮らしで維持するのに",
+        "note": "easier を限定する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to maintain",
+          "ja": "維持すること"
+         },
+         {
+          "role": "M",
+          "en": "in everyday life",
+          "ja": "日常で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "they argue を外すと Such steps are easier to maintain。主語が maintain の意味上の目的語。",
+    "ja": "こうした手立てのほうが、日常生活では続けやすいというのが彼らの主張だ。",
+    "points": [
+     {
+      "label": "挿入の they argue",
+      "text": "文の途中に「誰の主張か」を差し込む",
+      "chapter": "sentence"
+     },
+     {
+      "label": "easy to do の構文",
+      "text": "主語 steps が to maintain の目的語にあたる",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

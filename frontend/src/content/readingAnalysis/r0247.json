@@ -1,0 +1,1945 @@
+{
+ "id": "r0247",
+ "paragraphs": [
+  [
+   {
+    "en": "Many people carry wallets full of point cards or have smartphones filled with store apps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "carry",
+      "ja": "持ち歩いている",
+      "note": "1つ目の動詞"
+     },
+     {
+      "role": "O",
+      "en": "wallets full of point cards",
+      "ja": "ポイントカードでいっぱいの財布を",
+      "children": [
+       {
+        "role": "M",
+        "en": "full of point cards",
+        "ja": "ポイントカードでいっぱいの",
+        "note": "wallets を後ろから修飾する形容詞句"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは",
+      "note": "carry と have の2つの述語をつなぐ"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている",
+      "note": "主語は Many people のまま"
+     },
+     {
+      "role": "O",
+      "en": "smartphones filled with store apps.",
+      "ja": "店のアプリで埋まったスマートフォンを",
+      "children": [
+       {
+        "role": "M",
+        "en": "filled with store apps",
+        "ja": "店のアプリでいっぱいの",
+        "note": "過去分詞句が smartphones を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Many people に、carry O と have O の2つの述語が or で並ぶ。どちらの目的語にも「〜でいっぱいの」という後ろからの修飾が付き、full of と filled with が対になっている。",
+    "ja": "多くの人が、ポイントカードでぎっしりの財布を持ち歩いたり、店のアプリで埋まったスマートフォンを持っていたりする。",
+    "points": [
+     {
+      "label": "full of の後置",
+      "text": "full は of 以下を伴って長くなると、名詞の後ろに置く。wallets (that are) full of と考える",
+      "chapter": "adjective"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "filled は述語動詞ではなく「満たされた」。動詞は have で、filled 以下は smartphones の説明",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Loyalty programs, which reward customers with points, discounts, or free items for repeated purchases, have become a standard part of modern shopping.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Loyalty programs, which reward customers with points, discounts, or free items for repeated purchases,",
+      "ja": "ポイント制度は",
+      "note": "文全体の主語",
+      "children": [
+       {
+        "role": "M",
+        "en": "which reward customers with points, discounts, or free items for repeated purchases,",
+        "ja": "(その制度は)繰り返し買うとポイントや値引き、無料の品を客に与える",
+        "note": "非制限用法の関係代名詞節が主語を補足",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは",
+          "note": "= Loyalty programs"
+         },
+         {
+          "role": "V",
+          "en": "reward",
+          "ja": "報いる"
+         },
+         {
+          "role": "O",
+          "en": "customers",
+          "ja": "客に"
+         },
+         {
+          "role": "M",
+          "en": "with points, discounts, or free items",
+          "ja": "ポイント、値引き、または無料の品で",
+          "note": "reward A with B の B"
+         },
+         {
+          "role": "M",
+          "en": "for repeated purchases",
+          "ja": "繰り返しの購入に対して",
+          "note": "何への見返りかを示す"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なった",
+      "note": "現在完了形"
+     },
+     {
+      "role": "C",
+      "en": "a standard part of modern shopping.",
+      "ja": "現代の買い物のごく普通の一部に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of modern shopping",
+        "ja": "現代の買い物の",
+        "note": "part を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Loyalty programs の直後にコンマで関係詞節が挟まり、動詞 have become はその後ろのコンマの先にある。2つのコンマの間をいったん外して「Loyalty programs have become ...」と骨組みをつかむ。",
+    "ja": "繰り返し利用する客にポイントや値引き、無料の品を与えるポイント制度は、今や現代の買い物に欠かせないものになっている。",
+    "points": [
+     {
+      "label": "非制限用法の which",
+      "text": "先行詞を絞り込むのではなく「ロイヤルティ・プログラムというのは〜するもの」と定義を挟んでいる",
+      "chapter": "relative"
+     },
+     {
+      "label": "reward A with B for C",
+      "text": "「C に対して A(人)に B を与える」。with は与える物、for は理由",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在完了",
+      "text": "have become は「普及した結果、今は当たり前だ」という現在の状態を述べる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Airlines introduced some of the first large-scale programs in the 1980s, offering free flights to frequent travelers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Airlines",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "introduced",
+      "ja": "導入した",
+      "note": "過去形"
+     },
+     {
+      "role": "O",
+      "en": "some of the first large-scale programs",
+      "ja": "最初期の大規模な制度のいくつかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the first large-scale programs",
+        "ja": "最初の大規模な制度のうちの",
+        "note": "some の範囲を示す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in the 1980s,",
+      "ja": "1980年代に"
+     },
+     {
+      "role": "M",
+      "en": "offering free flights to frequent travelers.",
+      "ja": "よく利用する客に無料の航空券を提供する形で",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供して"
+       },
+       {
+        "role": "O",
+        "en": "free flights",
+        "ja": "無料のフライトを"
+       },
+       {
+        "role": "M",
+        "en": "to frequent travelers",
+        "ja": "頻繁に利用する旅行者に",
+        "note": "offer A to B の B"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は Airlines introduced O で完結し、コンマの後の offering 以下が「どんな制度を導入したのか」を付け足す。",
+    "ja": "航空会社は1980年代に、頻繁に利用する客に無料の航空券を提供する形で、大規模な制度の先駆けとなるものを導入した。",
+    "points": [
+     {
+      "label": "分詞構文(付帯状況)",
+      "text": "コンマ + offering は「そして〜を提供した」。意味上の主語は主節の Airlines",
+      "chapter": "participle"
+     },
+     {
+      "label": "some of the first",
+      "text": "「最初のもののいくつか」。唯一の最初ではなく、初期の例の1つだという控えめな言い方",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Today, supermarkets, coffee shops, and even gas stations compete to attract members, and in some countries the average household belongs to more than a dozen programs.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では"
+     },
+     {
+      "role": "S",
+      "en": "supermarkets, coffee shops, and even gas stations",
+      "ja": "スーパー、コーヒー店、さらにはガソリンスタンドまでが"
+     },
+     {
+      "role": "V",
+      "en": "compete",
+      "ja": "競い合っている",
+      "note": "1つ目の節の動詞"
+     },
+     {
+      "role": "M",
+      "en": "to attract members,",
+      "ja": "会員を引き寄せようと",
+      "note": "目的を表す不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to attract",
+        "ja": "引き寄せるために"
+       },
+       {
+        "role": "O",
+        "en": "members",
+        "ja": "会員を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの節をつなぐ"
+     },
+     {
+      "role": "M",
+      "en": "in some countries",
+      "ja": "国によっては"
+     },
+     {
+      "role": "S",
+      "en": "the average household",
+      "ja": "平均的な世帯は"
+     },
+     {
+      "role": "V",
+      "en": "belongs to",
+      "ja": "加入している",
+      "note": "belong to で1つの動詞のように働く"
+     },
+     {
+      "role": "O",
+      "en": "more than a dozen programs.",
+      "ja": "12を超える制度に"
+     }
+    ],
+    "structure": "and の前は compete to do(〜しようと競う)、後は in some countries で範囲を限ってから主語 the average household が来る。",
+    "ja": "今日では、スーパーやコーヒー店、ガソリンスタンドまでもが会員獲得を競っており、国によっては平均的な世帯が12以上の制度に加入している。",
+    "points": [
+     {
+      "label": "a dozen",
+      "text": "「1ダース=12」。more than a dozen は「十数個」の感覚でも使う",
+      "chapter": "noun"
+     },
+     {
+      "label": "不定詞の副詞的用法(目的)",
+      "text": "compete to attract は「引き寄せるために競う」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "At first glance, these programs seem to be a simple way for businesses to thank their customers.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At first glance,",
+      "ja": "一見すると",
+      "note": "後で別の見方が出てくる合図"
+     },
+     {
+      "role": "S",
+      "en": "these programs",
+      "ja": "これらの制度は"
+     },
+     {
+      "role": "V",
+      "en": "seem",
+      "ja": "思える"
+     },
+     {
+      "role": "C",
+      "en": "to be a simple way for businesses to thank their customers.",
+      "ja": "企業が客に感謝を示すための単純な方法であるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to be",
+        "ja": "〜であるように",
+        "note": "seem to be C"
+       },
+       {
+        "role": "C",
+        "en": "a simple way",
+        "ja": "単純な方法"
+       },
+       {
+        "role": "M",
+        "en": "for businesses to thank their customers",
+        "ja": "企業が客に感謝するための",
+        "note": "way を修飾する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "for businesses",
+          "ja": "企業が",
+          "note": "不定詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to thank",
+          "ja": "感謝する"
+         },
+         {
+          "role": "O",
+          "en": "their customers",
+          "ja": "自社の客に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S seem to be C の形。a simple way の後ろの for A to do は「A が〜する方法」。At first glance があるので、筆者はこの後で「実はそうではない」と続ける。",
+    "ja": "一見すると、こうした制度は企業が客に感謝を伝えるための単純な手段のように思える。",
+    "points": [
+     {
+      "label": "seem to be",
+      "text": "「〜であるように思われる」。見かけの印象であって事実とは限らない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "for A to do",
+      "text": "to の前の for businesses が「感謝する」の主語を示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Economists, however, point out that they serve several other purposes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists,",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら",
+      "note": "前の文の見かけを打ち消す"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that they serve several other purposes.",
+      "ja": "それらはほかにもいくつかの目的を果たしていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節を作る"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらは",
+        "note": "= these programs"
+       },
+       {
+        "role": "V",
+        "en": "serve",
+        "ja": "果たしている"
+       },
+       {
+        "role": "O",
+        "en": "several other purposes",
+        "ja": "ほかのいくつかの目的を"
+       }
+      ]
+     }
+    ],
+    "structure": "S, however, V that ... の形。however は主語と動詞の間に挟まれている。",
+    "ja": "しかし経済学者は、こうした制度にはほかにもいくつかの狙いがあると指摘する。",
+    "points": [
+     {
+      "label": "however の位置",
+      "text": "文頭だけでなく主語の後にも置ける。直前の語(Economists)を対比の焦点にする響きがある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "serve a purpose",
+      "text": "「目的にかなう、役割を果たす」という決まった言い方",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "One is to make it costly for customers to switch to a competitor.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One",
+      "ja": "その1つは",
+      "note": "= one of the purposes"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to make it costly for customers to switch to a competitor.",
+      "ja": "客が競合他社に乗り換えることを高くつくものにすることだ",
+      "note": "名詞的用法の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to make",
+        "ja": "〜にすること"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "形式目的語",
+        "note": "後ろの to switch を指す"
+       },
+       {
+        "role": "C",
+        "en": "costly",
+        "ja": "代償の大きいものに"
+       },
+       {
+        "role": "M",
+        "en": "for customers",
+        "ja": "客にとって",
+        "note": "to switch の意味上の主語"
+       },
+       {
+        "role": "真O",
+        "en": "to switch to a competitor",
+        "ja": "競合他社に乗り換えること"
+       }
+      ]
+     }
+    ],
+    "structure": "One is to do(1つは〜することだ)の中が、make it C for A to do(A が〜するのを C にする)という第5文型になっている。",
+    "ja": "その1つは、客が他社に乗り換えると損をするようにすることである。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "make の直後に長い to 以下を置けないので、it を置いて後ろに回す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "one の指す内容",
+      "text": "前の several other purposes のうちの1つ。続けて別の目的が述べられると予測できる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "A traveler who has collected thousands of points with one airline may choose that airline even when another offers a cheaper ticket, because changing would mean losing progress toward a reward.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A traveler who has collected thousands of points with one airline",
+      "ja": "旅行者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who has collected thousands of points with one airline",
+        "ja": "ある航空会社で何千ポイントもためた",
+        "note": "A traveler を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "has collected",
+          "ja": "ためてきた"
+         },
+         {
+          "role": "O",
+          "en": "thousands of points",
+          "ja": "何千ものポイントを"
+         },
+         {
+          "role": "M",
+          "en": "with one airline",
+          "ja": "ある1社で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may choose",
+      "ja": "選ぶかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that airline",
+      "ja": "その航空会社を"
+     },
+     {
+      "role": "M",
+      "en": "even when another offers a cheaper ticket,",
+      "ja": "別の会社がもっと安い航空券を出していても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even when",
+        "ja": "〜する場合でさえ"
+       },
+       {
+        "role": "S",
+        "en": "another",
+        "ja": "別の会社が",
+        "note": "= another airline"
+       },
+       {
+        "role": "V",
+        "en": "offers",
+        "ja": "提示する"
+       },
+       {
+        "role": "O",
+        "en": "a cheaper ticket",
+        "ja": "より安い航空券を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because changing would mean losing progress toward a reward.",
+      "ja": "乗り換えれば特典への積み上げを失うことになるからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "changing",
+        "ja": "乗り換えることは",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "V",
+        "en": "would mean",
+        "ja": "意味することになる"
+       },
+       {
+        "role": "O",
+        "en": "losing progress toward a reward",
+        "ja": "特典に向けた進み具合を失うことを",
+        "note": "動名詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は A traveler may choose that airline。主語に who 節が付き、後ろに even when(譲歩)と because(理由)の2つの副詞節が続く長い文。",
+    "ja": "ある航空会社で何千ポイントもためた旅行者は、他社の航空券のほうが安くても、乗り換えれば特典に向けた積み重ねが無駄になるため、その会社を選ぶかもしれない。",
+    "points": [
+     {
+      "label": "would の仮定",
+      "text": "changing would mean は「もし乗り換えたら〜になるだろう」。動名詞 changing が if 節の役目をしている",
+      "chapter": "mood"
+     },
+     {
+      "label": "mean doing",
+      "text": "mean の後の動名詞は「〜することを意味する」。mean to do(〜するつもりだ)と区別する",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Psychological research also suggests that people become more motivated as they approach a goal, so a card that is almost full encourages customers to visit more often.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychological research",
+      "ja": "心理学の研究は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that people become more motivated as they approach a goal,",
+      "ja": "人は目標に近づくほどやる気が高まると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人は"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "more motivated",
+        "ja": "より意欲的に"
+       },
+       {
+        "role": "M",
+        "en": "as they approach a goal",
+        "ja": "目標に近づくにつれて",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜につれて"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "人が"
+         },
+         {
+          "role": "V",
+          "en": "approach",
+          "ja": "近づく"
+         },
+         {
+          "role": "O",
+          "en": "a goal",
+          "ja": "目標に",
+          "note": "approach は他動詞なので to は不要"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから",
+      "note": "前の内容を理由にして結果を述べる"
+     },
+     {
+      "role": "S",
+      "en": "a card that is almost full",
+      "ja": "カードは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that is almost full",
+        "ja": "満点に近い",
+        "note": "a card を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "almost full",
+          "ja": "ほとんどいっぱい"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "encourages",
+      "ja": "促す"
+     },
+     {
+      "role": "O",
+      "en": "customers",
+      "ja": "客を"
+     },
+     {
+      "role": "C",
+      "en": "to visit more often.",
+      "ja": "もっと頻繁に来店するように"
+     }
+    ],
+    "structure": "research suggests that ... の後に、so で「a card encourages O to do」という結果の節が続く。so 以下は無生物主語の文。",
+    "ja": "また心理学の研究によれば、人は目標に近づくほど意欲が高まるので、あと少しでいっぱいになるカードは客の来店回数を増やす働きをする。",
+    "points": [
+     {
+      "label": "encourage O to do",
+      "text": "「O が〜するよう促す」。目的語と不定詞の間に主語と述語の関係がある",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "as の比例の意味",
+      "text": "more などの比較級と一緒だと「〜するにつれて」と読む",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Perhaps even more valuable to companies is the information that loyalty programs provide.",
+    "pattern": "第2文型(SVC)の倒置(CVS)",
+    "chunks": [
+     {
+      "role": "C",
+      "en": "Perhaps even more valuable to companies",
+      "ja": "企業にとっておそらくさらに価値があるのは",
+      "note": "補語が文頭に出た倒置",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "さらに",
+        "note": "比較級を強める"
+       },
+       {
+        "role": "M",
+        "en": "to companies",
+        "ja": "企業にとって",
+        "note": "valuable にかかる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "S",
+      "en": "the information that loyalty programs provide",
+      "ja": "その情報",
+      "note": "本当の主語",
+      "children": [
+       {
+        "role": "M",
+        "en": "that loyalty programs provide",
+        "ja": "ポイント制度がもたらす",
+        "note": "the information を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "provide の目的語"
+         },
+         {
+          "role": "S",
+          "en": "loyalty programs",
+          "ja": "ポイント制度が"
+         },
+         {
+          "role": "V",
+          "en": "provide",
+          "ja": "提供する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ふつうの語順は The information that ... is perhaps even more valuable to companies。長い主語を後ろに回し、前の段落とつながる比較の語句 even more valuable を文頭に置いている。",
+    "ja": "企業にとっておそらくいっそう価値があるのは、ポイント制度から得られる情報である。",
+    "points": [
+     {
+      "label": "補語の前置による倒置",
+      "text": "文頭が形容詞なら、be の後ろに主語を探す。even more は「前に述べた利点よりもなお」",
+      "chapter": "inversion"
+     },
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "provide の目的語が欠けているので、that はその代わり。省略もできる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Every time a member uses a card or app, the company learns what was bought, when, and where.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Every time a member uses a card or app,",
+      "ja": "会員がカードやアプリを使うたびに",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Every time",
+        "ja": "〜するたびに",
+        "note": "名詞句が接続詞のように働く"
+       },
+       {
+        "role": "S",
+        "en": "a member",
+        "ja": "会員が"
+       },
+       {
+        "role": "V",
+        "en": "uses",
+        "ja": "使う"
+       },
+       {
+        "role": "O",
+        "en": "a card or app",
+        "ja": "カードやアプリを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the company",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "learns",
+      "ja": "知る"
+     },
+     {
+      "role": "O",
+      "en": "what was bought, when, and where.",
+      "ja": "何が、いつ、どこで買われたのかを",
+      "note": "間接疑問",
+      "children": [
+       {
+        "role": "S",
+        "en": "what",
+        "ja": "何が"
+       },
+       {
+        "role": "V",
+        "en": "was bought",
+        "ja": "買われたのか",
+        "note": "受動態"
+       },
+       {
+        "role": "M",
+        "en": "when, and where",
+        "ja": "いつ、どこで",
+        "note": "when (it was bought) and where (it was bought) の省略"
+       }
+      ]
+     }
+    ],
+    "structure": "Every time 節 + 主節。learns の目的語は疑問詞 what で始まる間接疑問で、when と where はその後に動詞を省いて並べてある。",
+    "ja": "会員がカードやアプリを使うたびに、企業は何がいつどこで買われたかを知る。",
+    "points": [
+     {
+      "label": "every time S V",
+      "text": "whenever と同じ「〜するたびに」。節の中は現在形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "間接疑問",
+      "text": "what was bought は疑問詞が主語なので、語順は平叙文と同じ",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "By analyzing this data, businesses can predict customers' needs and send them personalized offers.",
+    "pattern": "SVO + SVOO",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By analyzing this data,",
+      "ja": "このデータを分析することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "analyzing",
+        "ja": "分析すること",
+        "note": "前置詞 by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "this data",
+        "ja": "このデータを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "businesses",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "can predict",
+      "ja": "予測できる",
+      "note": "1つ目の動詞"
+     },
+     {
+      "role": "O",
+      "en": "customers' needs",
+      "ja": "客が必要とするものを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送ることができる",
+      "note": "can は send にもかかる"
+     },
+     {
+      "role": "O1",
+      "en": "them",
+      "ja": "彼らに",
+      "note": "= customers"
+     },
+     {
+      "role": "O2",
+      "en": "personalized offers.",
+      "ja": "一人ひとりに合わせた特典を"
+     }
+    ],
+    "structure": "By doing で手段を示し、主語 businesses に can predict と (can) send の2つの述語が付く。",
+    "ja": "このデータを分析すれば、企業は客のニーズを予測し、一人ひとりに合わせた特典を送ることができる。",
+    "points": [
+     {
+      "label": "by doing",
+      "text": "「〜することによって」。手段を表す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "send O1 O2",
+      "text": "「人に物を送る」。send offers to them とも言える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "A supermarket might notice that a customer has started buying baby products and then send coupons for related items.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A supermarket",
+      "ja": "あるスーパーが"
+     },
+     {
+      "role": "V",
+      "en": "might notice",
+      "ja": "気づくかもしれない",
+      "note": "1つ目の動詞"
+     },
+     {
+      "role": "O",
+      "en": "that a customer has started buying baby products",
+      "ja": "ある客が赤ちゃん用品を買い始めたことに",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a customer",
+        "ja": "ある客が"
+       },
+       {
+        "role": "V",
+        "en": "has started",
+        "ja": "始めた"
+       },
+       {
+        "role": "O",
+        "en": "buying baby products",
+        "ja": "赤ちゃん用品を買うことを",
+        "note": "動名詞句"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and then",
+      "ja": "そしてそれから"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送るかもしれない",
+      "note": "might は send にもかかる"
+     },
+     {
+      "role": "O",
+      "en": "coupons for related items.",
+      "ja": "関連商品のクーポンを",
+      "children": [
+       {
+        "role": "M",
+        "en": "for related items",
+        "ja": "関連する品物向けの",
+        "note": "coupons を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "might notice と (might) send が and then で結ばれた、具体例の文。that 節の中は has started buying と現在完了になっている。",
+    "ja": "たとえばスーパーは、ある客が赤ちゃん用品を買い始めたことに気づき、そのあと関連商品のクーポンを送るかもしれない。",
+    "points": [
+     {
+      "label": "例示の might",
+      "text": "実際にありうる場面を「こんなこともあるだろう」と挙げる",
+      "chapter": "modal"
+     },
+     {
+      "label": "start doing",
+      "text": "start の目的語に動名詞。買い物が繰り返し始まったことを表す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some companies earn significant income by sharing such data with other businesses, which has led to concerns about privacy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "earn",
+      "ja": "得ている"
+     },
+     {
+      "role": "O",
+      "en": "significant income",
+      "ja": "かなりの収入を"
+     },
+     {
+      "role": "M",
+      "en": "by sharing such data with other businesses,",
+      "ja": "そうしたデータを他の企業と共有することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "sharing",
+        "ja": "共有すること"
+       },
+       {
+        "role": "O",
+        "en": "such data",
+        "ja": "そうしたデータを"
+       },
+       {
+        "role": "M",
+        "en": "with other businesses",
+        "ja": "他の企業と"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which has led to concerns about privacy.",
+      "ja": "そのことがプライバシーへの懸念を招いている",
+      "note": "前の内容全体を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "直前の名詞ではなく「データを共有して稼ぐこと」"
+       },
+       {
+        "role": "V",
+        "en": "has led to",
+        "ja": "つながってきた"
+       },
+       {
+        "role": "O",
+        "en": "concerns about privacy",
+        "ja": "プライバシーに関する懸念に"
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後の「, which」は先行詞が名詞1語ではなく、前の節の内容全体。動詞が has と単数になっていることも手がかりになる。",
+    "ja": "そうしたデータを他社と共有して多額の収入を得ている企業もあり、そのことがプライバシーをめぐる懸念につながっている。",
+    "points": [
+     {
+      "label": "前文全体を受ける which",
+      "text": "「そしてそれが〜」と訳し下ろす。businesses を受けるなら have になるはず",
+      "chapter": "relative"
+     },
+     {
+      "label": "lead to",
+      "text": "「〜を引き起こす」。原因が主語、結果が to の後",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Whether loyalty programs actually increase profits is less certain than it might appear.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether loyalty programs actually increase profits",
+      "ja": "ポイント制度が実際に利益を増やすのかどうかは",
+      "note": "名詞節が主語",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "loyalty programs",
+        "ja": "ポイント制度が"
+       },
+       {
+        "role": "V",
+        "en": "actually increase",
+        "ja": "実際に増やす"
+       },
+       {
+        "role": "O",
+        "en": "profits",
+        "ja": "利益を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "less certain than it might appear.",
+      "ja": "見かけほど確かではない",
+      "children": [
+       {
+        "role": "M",
+        "en": "than it might appear",
+        "ja": "そう見えるかもしれないのと比べて",
+        "children": [
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "状況を指す。後に (to be) が省かれている"
+         },
+         {
+          "role": "V",
+          "en": "might appear",
+          "ja": "見えるかもしれない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Whether から profits までが1つの主語。is の前で区切る。than it might appear は「一見そう思えるほどには」という意味。",
+    "ja": "ポイント制度が本当に利益を増やすのかどうかは、思われているほどはっきりしていない。",
+    "points": [
+     {
+      "label": "Whether 節が主語",
+      "text": "節は単数扱いなので is。文頭の whether は「〜かどうか」で、譲歩の「〜であろうと」ではない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "less ... than",
+      "text": "「〜ほど…ではない」。less certain than it appears は「見た目より不確か」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Because so many competitors offer similar rewards, programs often fail to create real loyalty; instead, customers simply join several programs and continue to shop wherever prices are lowest.",
+    "pattern": "SVO + SVO(セミコロンで結ぶ2文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because so many competitors offer similar rewards,",
+      "ja": "非常に多くの競合が似た特典を出しているため",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "so many competitors",
+        "ja": "とても多くの競合が"
+       },
+       {
+        "role": "V",
+        "en": "offer",
+        "ja": "提供する"
+       },
+       {
+        "role": "O",
+        "en": "similar rewards",
+        "ja": "似たような特典を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "programs",
+      "ja": "制度は"
+     },
+     {
+      "role": "V",
+      "en": "often fail",
+      "ja": "しばしば失敗する"
+     },
+     {
+      "role": "O",
+      "en": "to create real loyalty;",
+      "ja": "本当の愛着を生み出すことに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to create",
+        "ja": "生み出すこと"
+       },
+       {
+        "role": "O",
+        "en": "real loyalty",
+        "ja": "本物の忠誠心を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "instead,",
+      "ja": "その代わりに"
+     },
+     {
+      "role": "S",
+      "en": "customers",
+      "ja": "客は"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "ただ単に"
+     },
+     {
+      "role": "V",
+      "en": "join",
+      "ja": "加入し"
+     },
+     {
+      "role": "O",
+      "en": "several programs",
+      "ja": "いくつもの制度に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "continue",
+      "ja": "続ける"
+     },
+     {
+      "role": "O",
+      "en": "to shop wherever prices are lowest.",
+      "ja": "価格が一番安い所ならどこででも買い物することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to shop",
+        "ja": "買い物をすること"
+       },
+       {
+        "role": "M",
+        "en": "wherever prices are lowest",
+        "ja": "値段が最も安い場所ならどこでも",
+        "children": [
+         {
+          "role": "接",
+          "en": "wherever",
+          "ja": "〜するところならどこでも",
+          "note": "複合関係副詞"
+         },
+         {
+          "role": "S",
+          "en": "prices",
+          "ja": "値段が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "lowest",
+          "ja": "最も安い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は Because 節 + fail to do、後半は instead で「代わりに実際に起きていること」を述べる。customers の述語は join と continue の2つ。",
+    "ja": "非常に多くの競合が似た特典を提供しているため、制度は本当の愛着を生めないことが多い。客はただいくつもの制度に入り、結局いちばん安い店で買い続けるのである。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜できない、〜しそこなう」。否定語を使わずに打ち消しの意味になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "セミコロンと instead",
+      "text": "「;」は関係の深い2文を区切り、instead が「そうではなく」とつなぐ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "wherever",
+      "text": "= at any place where。ここでは「安ければどの店でも」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Rewards also represent a cost, and unused points can become a financial burden when companies must record them as debts on their accounts.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rewards",
+      "ja": "特典は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "represent",
+      "ja": "〜にあたる"
+     },
+     {
+      "role": "O",
+      "en": "a cost,",
+      "ja": "費用に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "unused points",
+      "ja": "使われていないポイントは"
+     },
+     {
+      "role": "V",
+      "en": "can become",
+      "ja": "なりうる"
+     },
+     {
+      "role": "C",
+      "en": "a financial burden",
+      "ja": "財政上の重荷に"
+     },
+     {
+      "role": "M",
+      "en": "when companies must record them as debts on their accounts.",
+      "ja": "企業がそれを会計上の負債として計上しなければならない場合には",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "companies",
+        "ja": "企業が"
+       },
+       {
+        "role": "V",
+        "en": "must record",
+        "ja": "記録しなければならない"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "= unused points"
+       },
+       {
+        "role": "M",
+        "en": "as debts",
+        "ja": "負債として"
+       },
+       {
+        "role": "M",
+        "en": "on their accounts",
+        "ja": "帳簿の上で"
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は represent O、後は become C。when 節は後半の「重荷になる」条件を示す。",
+    "ja": "特典には費用もかかる。そして未使用のポイントは、企業が会計上の負債として計上しなければならない場合、財務の重荷になりうる。",
+    "points": [
+     {
+      "label": "represent の意味",
+      "text": "ここでは「表す」より「〜に相当する、〜となる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "record A as B",
+      "text": "「A を B として記録する」。as は資格・扱いを示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have found that the most successful programs are not those that offer the largest discounts but those that make members feel recognized, for example through special services or early access to new products.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that the most successful programs are not those that offer the largest discounts but those that make members feel recognized, for example through special services or early access to new products.",
+      "ja": "最も成功している制度は、値引きが最大のものではなく、会員に大切にされていると感じさせるものだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the most successful programs",
+        "ja": "最も成功している制度は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not those that offer the largest discounts",
+        "ja": "最大の値引きをするものではなく",
+        "note": "not A but B の A",
+        "children": [
+         {
+          "role": "M",
+          "en": "that offer the largest discounts",
+          "ja": "最も大きな値引きを提供する",
+          "note": "those を限定する関係代名詞節"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but those that make members feel recognized,",
+        "ja": "会員に認められていると感じさせるものだ",
+        "note": "B",
+        "children": [
+         {
+          "role": "M",
+          "en": "that make members feel recognized",
+          "ja": "会員が認められていると感じるようにする",
+          "note": "those を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "make",
+            "ja": "させる"
+           },
+           {
+            "role": "O",
+            "en": "members",
+            "ja": "会員に"
+           },
+           {
+            "role": "C",
+            "en": "feel recognized",
+            "ja": "認められていると感じる"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "for example through special services or early access to new products",
+        "ja": "たとえば特別なサービスや新商品の先行利用を通じて",
+        "note": "感じさせる方法の例"
+       }
+      ]
+     }
+    ],
+    "structure": "have found that S are not A but B。A も B も those that ... の形でそろえてある。those は programs の繰り返しを避ける代名詞。",
+    "ja": "いくつかの研究によると、最も成功している制度は値引き幅が最も大きいものではなく、特別なサービスや新商品をいち早く使える機会などを通じて、会員に「自分は大切にされている」と感じさせるものである。",
+    "points": [
+     {
+      "label": "not A but B",
+      "text": "「A ではなく B」。筆者の主張は but の後にある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "make O 原形",
+      "text": "使役の make。feel の後の recognized は過去分詞で「認められた」状態",
+      "chapter": "verb"
+     },
+     {
+      "label": "those that",
+      "text": "= the programs that。ones でも言い換えられる",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As consumers become more aware of how their information is used, companies may need to rethink their approach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As consumers become more aware of how their information is used,",
+      "ja": "消費者が自分の情報の使われ方をより意識するようになるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "consumers",
+        "ja": "消費者が"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "more aware of how their information is used",
+        "ja": "自分の情報がどう使われるかをより意識して",
+        "children": [
+         {
+          "role": "M",
+          "en": "of how their information is used",
+          "ja": "情報がどのように使われるかについて",
+          "note": "aware of + 間接疑問"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "may need",
+      "ja": "必要があるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "to rethink their approach.",
+      "ja": "やり方を考え直すことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to rethink",
+        "ja": "考え直すこと"
+       },
+       {
+        "role": "O",
+        "en": "their approach",
+        "ja": "自分たちの手法を"
+       }
+      ]
+     }
+    ],
+    "structure": "As 節(変化)+ 主節(それに伴う対応)。aware of の後に how 節がそのまま続く。",
+    "ja": "自分の情報がどう使われているかへの消費者の意識が高まるにつれ、企業はやり方を見直す必要が出てくるかもしれない。",
+    "points": [
+     {
+      "label": "aware of + 疑問詞節",
+      "text": "前置詞の後に how S V の節を置ける",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "may need to",
+      "text": "「〜する必要があるかもしれない」。将来の予想を控えめに述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some experts predict that future programs will need to offer clearer explanations of how data is collected and allow members more control over it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "predict",
+      "ja": "予測している"
+     },
+     {
+      "role": "O",
+      "en": "that future programs will need to offer clearer explanations of how data is collected and allow members more control over it.",
+      "ja": "今後の制度は、データの集め方をより分かりやすく説明し、会員にそれをより管理できるようにする必要があるだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "future programs",
+        "ja": "将来の制度は"
+       },
+       {
+        "role": "V",
+        "en": "will need",
+        "ja": "必要になる"
+       },
+       {
+        "role": "O",
+        "en": "to offer clearer explanations of how data is collected",
+        "ja": "データの収集方法をより明確に説明すること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to offer",
+          "ja": "提供すること"
+         },
+         {
+          "role": "O",
+          "en": "clearer explanations",
+          "ja": "より明確な説明を"
+         },
+         {
+          "role": "M",
+          "en": "of how data is collected",
+          "ja": "データがどう集められるかについての"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "to offer と (to) allow を並べる"
+       },
+       {
+        "role": "O",
+        "en": "allow members more control over it",
+        "ja": "会員にそれを管理する力をもっと与えること",
+        "children": [
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "与えること",
+          "note": "to が省かれた不定詞"
+         },
+         {
+          "role": "O1",
+          "en": "members",
+          "ja": "会員に"
+         },
+         {
+          "role": "O2",
+          "en": "more control over it",
+          "ja": "それに対するより大きな管理権を",
+          "note": "it = data"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "predict that S will need to A and (to) B の形。allow は predict と並ぶのではなく、offer と並んでいる点に注意(will need to の後なので allow は原形。predict と並ぶなら「, and …」の主語は experts になるが、意味が通らない)。",
+    "ja": "専門家の中には、今後の制度はデータの収集方法をより明確に説明し、会員がそのデータを今より自分で管理できるようにする必要が出てくると予測する人もいる。",
+    "points": [
+     {
+      "label": "allow A B",
+      "text": "「A に B を認める、与える」の第4文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "control over",
+      "text": "「〜に対する支配・管理」。over が対象を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Businesses that fail to earn customers' trust, they warn, may find that points alone are not enough to keep them coming back.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Businesses that fail to earn customers' trust,",
+      "ja": "企業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that fail to earn customers' trust,",
+        "ja": "客の信頼を得られない",
+        "note": "Businesses を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その企業は"
+         },
+         {
+          "role": "V",
+          "en": "fail",
+          "ja": "できない"
+         },
+         {
+          "role": "O",
+          "en": "to earn customers' trust",
+          "ja": "客の信頼を得ることが"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they warn,",
+      "ja": "と彼らは警告する",
+      "note": "they = Some experts"
+     },
+     {
+      "role": "V",
+      "en": "may find",
+      "ja": "気づくかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that points alone are not enough to keep them coming back.",
+      "ja": "ポイントだけでは客をつなぎとめるのに十分でないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "points alone",
+        "ja": "ポイントだけでは",
+        "note": "alone は名詞の後に置いて「〜だけ」"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not enough",
+        "ja": "十分でない"
+       },
+       {
+        "role": "M",
+        "en": "to keep them coming back",
+        "ja": "彼らに戻ってきてもらい続けるには",
+        "children": [
+         {
+          "role": "V",
+          "en": "to keep",
+          "ja": "保つには"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "彼らを",
+          "note": "= customers"
+         },
+         {
+          "role": "C",
+          "en": "coming back",
+          "ja": "戻ってくる状態に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語(Businesses that ...)と動詞 may find の間に they warn が挿入されている。本来は They warn that businesses ... may find ... という内容。",
+    "ja": "客の信頼を得られない企業は、ポイントだけでは客に繰り返し来てもらうのに足りないと思い知ることになるかもしれない、と彼らは警告する。",
+    "points": [
+     {
+      "label": "挿入の they warn",
+      "text": "発言者を示す言葉が文中に入る形。前の文の experts の話が続いている",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "keep O doing",
+      "text": "「O に〜させ続ける」。coming は現在分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "enough to do",
+      "text": "「〜するのに十分な」。否定と合わせて「〜するには足りない」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

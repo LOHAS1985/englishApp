@@ -1,0 +1,1888 @@
+{
+ "id": "r0132",
+ "paragraphs": [
+  [
+   {
+    "en": "Almost everyone yawns, yet scientists still do not fully understand why.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Almost everyone",
+      "ja": "ほとんど誰もが",
+      "children": [
+       {
+        "role": "M",
+        "en": "Almost",
+        "ja": "ほぼ",
+        "note": "everyone にかかる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "yawns,",
+      "ja": "あくびをする"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "それなのに"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "いまだに"
+     },
+     {
+      "role": "V",
+      "en": "do not fully understand",
+      "ja": "完全には理解していない"
+     },
+     {
+      "role": "O",
+      "en": "why.",
+      "ja": "なぜなのかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ(あくびをするのか)",
+        "note": "why people yawn の people yawn が省略されている"
+       }
+      ]
+     }
+    ],
+    "structure": "yet で「身近な行動」と「理由は未解明」を対比する。文末の why は1語で名詞節の働きをする。",
+    "ja": "ほとんど誰もがあくびをするのに、科学者はその理由をいまだに十分には理解していない。",
+    "points": [
+     {
+      "label": "not fully の部分否定",
+      "text": "「全くわからない」ではなく「完全にはわかっていない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "疑問詞だけの節",
+      "text": "直前の内容から補えるとき、why の後の S+V は省略できる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Humans begin yawning even before birth, and many other animals, including dogs, cats, and fish, also yawn.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Humans",
+      "ja": "人間は"
+     },
+     {
+      "role": "V",
+      "en": "begin",
+      "ja": "始める"
+     },
+     {
+      "role": "O",
+      "en": "yawning",
+      "ja": "あくびをすることを"
+     },
+     {
+      "role": "M",
+      "en": "even before birth,",
+      "ja": "生まれる前から",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "〜でさえ",
+        "note": "before birth を強調"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many other animals, including dogs, cats, and fish,",
+      "ja": "犬、猫、魚を含む多くのほかの動物は",
+      "children": [
+       {
+        "role": "M",
+        "en": "including dogs, cats, and fish",
+        "ja": "犬・猫・魚などを含めて",
+        "note": "animals の例"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "yawn.",
+      "ja": "あくびをする"
+     }
+    ],
+    "structure": "and で人間と動物の2つの文を並べる。including のかたまりを飛ばすと many other animals also yawn。",
+    "ja": "人間は生まれる前からあくびをし始め、犬や猫、魚など、ほかの多くの動物もあくびをする。",
+    "points": [
+     {
+      "label": "begin+動名詞",
+      "text": "begin yawning は begin to yawn とほぼ同じ",
+      "chapter": "gerund"
+     },
+     {
+      "label": "including",
+      "text": "「〜を含めて」。分詞の形をした前置詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "For a long time, the most common explanation was that yawning brings more oxygen into the body when oxygen levels are low.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For a long time,",
+      "ja": "長い間、"
+     },
+     {
+      "role": "S",
+      "en": "the most common explanation",
+      "ja": "最も一般的な説明は"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "that yawning brings more oxygen into the body when oxygen levels are low.",
+      "ja": "あくびは酸素の量が少ないときに体内により多くの酸素を取り入れる、というもの",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "yawning",
+        "ja": "あくびは"
+       },
+       {
+        "role": "V",
+        "en": "brings",
+        "ja": "取り込む"
+       },
+       {
+        "role": "O",
+        "en": "more oxygen",
+        "ja": "より多くの酸素を"
+       },
+       {
+        "role": "M",
+        "en": "into the body",
+        "ja": "体の中へ"
+       },
+       {
+        "role": "M",
+        "en": "when oxygen levels are low",
+        "ja": "酸素の水準が低いときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "oxygen levels",
+          "ja": "酸素の濃度が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "low",
+          "ja": "低い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S was [that S V O when S V C]。was の後の that 節全体が「説明」の中身。",
+    "ja": "長い間、最も一般的だった説明は、あくびは酸素が不足しているときに体内へより多くの酸素を取り込むためのものだ、というものだった。",
+    "points": [
+     {
+      "label": "that 節内の現在形",
+      "text": "説明の内容が一般的な事実として述べられているので brings のまま",
+      "chapter": "tense"
+     },
+     {
+      "label": "the most common",
+      "text": "most を使う最上級。前に期間の句があるので「その間で最も一般的」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "However, experiments have failed to support this idea.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "experiments",
+      "ja": "実験は"
+     },
+     {
+      "role": "V",
+      "en": "have failed to support",
+      "ja": "裏づけられなかった"
+     },
+     {
+      "role": "O",
+      "en": "this idea.",
+      "ja": "この考えを"
+     }
+    ],
+    "structure": "fail to do は「〜できない・〜しない」という否定の意味をもつ1まとまりの動詞句。",
+    "ja": "しかし、実験ではこの考えを裏づける結果は得られていない。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "not を使わずに否定を表す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "現在完了の結果",
+      "text": "これまでの実験の結果として今も裏づけがない",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "When people breathed air with extra oxygen, they did not yawn less, and when they breathed air with less oxygen, they did not yawn more.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When people breathed air with extra oxygen,",
+      "ja": "人々が酸素を多く含む空気を吸ったとき、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "被験者が"
+       },
+       {
+        "role": "V",
+        "en": "breathed",
+        "ja": "吸った"
+       },
+       {
+        "role": "O",
+        "en": "air with extra oxygen",
+        "ja": "酸素を追加した空気を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with extra oxygen",
+          "ja": "余分の酸素を含む"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "did not yawn",
+      "ja": "あくびが減ることはなく"
+     },
+     {
+      "role": "M",
+      "en": "less,",
+      "ja": "より少なくは"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "when they breathed air with less oxygen,",
+      "ja": "酸素の少ない空気を吸ったとき、",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "breathed",
+        "ja": "吸った"
+       },
+       {
+        "role": "O",
+        "en": "air with less oxygen",
+        "ja": "酸素のより少ない空気を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with less oxygen",
+          "ja": "少なめの酸素を含む"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "did not yawn",
+      "ja": "あくびが増えることもなかった"
+     },
+     {
+      "role": "M",
+      "en": "more.",
+      "ja": "より多くは"
+     }
+    ],
+    "structure": "「When 節+主節」を and で2組、対称に並べる。酸素が多くても少なくても回数は変わらない、ということ。",
+    "ja": "酸素を多く含む空気を吸ってもあくびは減らず、酸素の少ない空気を吸っても増えなかった。",
+    "points": [
+     {
+      "label": "not ... less/more",
+      "text": "「より少なく(多く)するということはなかった」。「変化なし」と意訳できる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "less の2つの品詞",
+      "text": "less oxygen の less は形容詞、yawn less の less は副詞",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "The idea seemed logical because people often yawn when they are tired or bored, situations in which breathing tends to become slow and shallow.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "その考えは"
+     },
+     {
+      "role": "V",
+      "en": "seemed",
+      "ja": "思われた"
+     },
+     {
+      "role": "C",
+      "en": "logical",
+      "ja": "筋が通っているように"
+     },
+     {
+      "role": "M",
+      "en": "because people often yawn when they are tired or bored, situations in which breathing tends to become slow and shallow.",
+      "ja": "人は疲れたり退屈したりするとあくびをすることが多く、そういう状況では呼吸が遅く浅くなりがちだから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人は"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "yawn",
+        "ja": "あくびをする"
+       },
+       {
+        "role": "M",
+        "en": "when they are tired or bored",
+        "ja": "疲れていたり退屈していたりするときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その人が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "tired or bored",
+          "ja": "疲れた、または退屈した状態"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "situations in which breathing tends to become slow and shallow",
+        "ja": "(それらは)呼吸がゆっくり浅くなりやすい状況",
+        "note": "tired or bored の状態を言い換える",
+        "children": [
+         {
+          "role": "M",
+          "en": "in which breathing tends to become slow and shallow",
+          "ja": "その状況では呼吸が遅く浅くなりがちだ",
+          "note": "situations を修飾する関係詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "breathing",
+            "ja": "呼吸が"
+           },
+           {
+            "role": "V",
+            "en": "tends to become",
+            "ja": "〜になりがちだ"
+           },
+           {
+            "role": "C",
+            "en": "slow and shallow",
+            "ja": "遅く浅い状態に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "seem C に because 節。because 節の中の when 節の後で、コンマ+situations が「疲れた・退屈な状態」をまとめて言い換える。",
+    "ja": "この考えが理屈に合うように思えたのは、人は疲れたときや退屈したときによくあくびをし、そうした状況では呼吸がゆっくり浅くなりやすいからだ。",
+    "points": [
+     {
+      "label": "seem C",
+      "text": "「〜に思える」。実際は違ったという含みがある",
+      "chapter": "sentence"
+     },
+     {
+      "label": "in which",
+      "text": "situations を受けて in those situations の意味",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A more recent theory suggests that yawning helps cool the brain.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A more recent theory",
+      "ja": "より新しい説は",
+      "children": [
+       {
+        "role": "M",
+        "en": "more recent",
+        "ja": "より最近の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that yawning helps cool the brain.",
+      "ja": "あくびは脳を冷やすのに役立つ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "yawning",
+        "ja": "あくびは"
+       },
+       {
+        "role": "V",
+        "en": "helps cool",
+        "ja": "冷やすのを助ける"
+       },
+       {
+        "role": "O",
+        "en": "the brain",
+        "ja": "脳を"
+       }
+      ]
+     }
+    ],
+    "structure": "theory を主語にした suggest that。前の段落の酸素説に代わる新しい説の提示。",
+    "ja": "より新しい説では、あくびは脳を冷やすのに役立つとされる。",
+    "points": [
+     {
+      "label": "help+原形",
+      "text": "helps (to) cool。後ろの the brain は cool の目的語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比較級 more recent",
+      "text": "酸素説と比べて「より新しい」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "According to this view, taking a deep breath of air and stretching the jaw increases blood flow to the head and brings in cooler air, lowering the brain's temperature.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "According to this view,",
+      "ja": "この見方によれば、"
+     },
+     {
+      "role": "S",
+      "en": "taking a deep breath of air and stretching the jaw",
+      "ja": "深く息を吸い込み、あごを伸ばすことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "taking",
+        "ja": "取ること",
+        "note": "主語の動名詞(1つ目)"
+       },
+       {
+        "role": "O",
+        "en": "a deep breath of air",
+        "ja": "空気の深い一呼吸を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "stretching",
+        "ja": "伸ばすこと",
+        "note": "主語の動名詞(2つ目)"
+       },
+       {
+        "role": "O",
+        "en": "the jaw",
+        "ja": "あごを"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "increases",
+      "ja": "増やす"
+     },
+     {
+      "role": "O",
+      "en": "blood flow to the head",
+      "ja": "頭への血流を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to the head",
+        "ja": "頭へ向かう"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "brings in",
+      "ja": "取り入れる"
+     },
+     {
+      "role": "O",
+      "en": "cooler air,",
+      "ja": "より冷たい空気を"
+     },
+     {
+      "role": "M",
+      "en": "lowering the brain's temperature.",
+      "ja": "そうして脳の温度を下げる",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "lowering",
+        "ja": "下げて"
+       },
+       {
+        "role": "O",
+        "en": "the brain's temperature",
+        "ja": "脳の温度を"
+       }
+      ]
+     }
+    ],
+    "structure": "2つの動作を1つのまとまりと捉えて主語にしているので、動詞は単数の increases, brings。lowering は結果。",
+    "ja": "この見方によれば、深く息を吸い、あごを大きく開くことで頭への血流が増え、冷たい空気が入ってきて、脳の温度が下がる。",
+    "points": [
+     {
+      "label": "一体の動作は単数扱い",
+      "text": "taking ... and stretching ... は、あくびという1つの行為なので increases",
+      "chapter": "agreement"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": ", lowering は「そして下げる」と前から訳す",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Supporting this theory, one study found that people yawned more often in moderate temperatures than in very hot or very cold weather.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Supporting this theory,",
+      "ja": "この説を裏づけるものとして、",
+      "note": "文頭の分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "Supporting",
+        "ja": "支持して"
+       },
+       {
+        "role": "O",
+        "en": "this theory",
+        "ja": "この説を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "one study",
+      "ja": "ある研究は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that people yawned more often in moderate temperatures than in very hot or very cold weather.",
+      "ja": "人は非常に暑いまたは寒い天候より、ほどよい気温のときによくあくびをする、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々は"
+       },
+       {
+        "role": "V",
+        "en": "yawned",
+        "ja": "あくびをした"
+       },
+       {
+        "role": "M",
+        "en": "more often",
+        "ja": "より頻繁に"
+       },
+       {
+        "role": "M",
+        "en": "in moderate temperatures",
+        "ja": "穏やかな気温の中で"
+       },
+       {
+        "role": "M",
+        "en": "than in very hot or very cold weather",
+        "ja": "とても暑いか寒い天気のときより"
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の Supporting は主語 one study を意味上の主語にする。比較は in moderate temperatures と in ... weather の2つの状況。",
+    "ja": "この説を裏づけるように、ある研究では、人はひどく暑いときや寒いときよりも、ほどよい気温のときによくあくびをすることがわかった。",
+    "points": [
+     {
+      "label": "比較の対象をそろえる",
+      "text": "than の後も in ... の前置詞句にして、in 句どうしを比べる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "文頭の現在分詞",
+      "text": "「この説を支持することとして」。this study supports の関係",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "When the air is too hot, a yawn cannot cool the brain, and when it is very cold, cooling is unnecessary.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When the air is too hot,",
+      "ja": "空気が暑すぎるとき、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "the air",
+        "ja": "空気が"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "too hot",
+        "ja": "暑すぎる"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a yawn",
+      "ja": "あくびは"
+     },
+     {
+      "role": "V",
+      "en": "cannot cool",
+      "ja": "冷やせない"
+     },
+     {
+      "role": "O",
+      "en": "the brain,",
+      "ja": "脳を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "when it is very cold,",
+      "ja": "とても寒いときには、",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "気温が",
+        "note": "天候・寒暖の it"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "very cold",
+        "ja": "とても寒い"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "cooling",
+      "ja": "冷却は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "unnecessary.",
+      "ja": "不要"
+     }
+    ],
+    "structure": "暑すぎる場合と寒すぎる場合を and で並べ、前の研究結果の理由を説明する。",
+    "ja": "空気が暑すぎると、あくびをしても脳は冷やせず、非常に寒いときには、そもそも冷やす必要がない。",
+    "points": [
+     {
+      "label": "too の否定的な含み",
+      "text": "「暑すぎて(役に立たない)」。very とは違う",
+      "chapter": "adverb"
+     },
+     {
+      "label": "冠詞 a yawn",
+      "text": "「1回のあくび」という数えられる名詞。cooling は「冷却」という行為",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have also observed that yawning tends to occur during transitions between states of alertness, such as just after waking up or shortly before going to sleep, when brain temperature is thought to change.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have also observed",
+      "ja": "また観察してきた"
+     },
+     {
+      "role": "O",
+      "en": "that yawning tends to occur during transitions between states of alertness, such as just after waking up or shortly before going to sleep, when brain temperature is thought to change.",
+      "ja": "あくびは覚醒の状態が切り替わるとき(起きた直後や寝る少し前など。脳の温度が変わると考えられている時間)に起こりやすい、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "yawning",
+        "ja": "あくびは"
+       },
+       {
+        "role": "V",
+        "en": "tends to occur",
+        "ja": "起こる傾向がある"
+       },
+       {
+        "role": "M",
+        "en": "during transitions between states of alertness",
+        "ja": "目覚めの度合いの状態が移り変わる間に",
+        "children": [
+         {
+          "role": "M",
+          "en": "between states of alertness",
+          "ja": "覚醒状態と状態の間の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as just after waking up or shortly before going to sleep",
+        "ja": "たとえば起床直後や就寝の少し前",
+        "note": "transitions の例",
+        "children": [
+         {
+          "role": "M",
+          "en": "just after waking up",
+          "ja": "目覚めたすぐ後"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "または"
+         },
+         {
+          "role": "M",
+          "en": "shortly before going to sleep",
+          "ja": "眠りにつく少し前"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "when brain temperature is thought to change",
+        "ja": "そのとき脳の温度が変化すると考えられている",
+        "note": "直前の時間帯を補足する非制限用法の関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "brain temperature",
+          "ja": "脳の温度は"
+         },
+         {
+          "role": "V",
+          "en": "is thought to change",
+          "ja": "変わると考えられている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "observe that の節が文末まで続く。such as で例を挟み、, when はその例の時間帯を説明する。",
+    "ja": "研究者はまた、あくびは起きた直後や寝る少し前など、目の覚め具合が切り替わるときに起こりやすいことも観察している。そうした時間帯には脳の温度が変化すると考えられている。",
+    "points": [
+     {
+      "label": "be thought to do",
+      "text": "It is thought that brain temperature changes の書き換え",
+      "chapter": "voice"
+     },
+     {
+      "label": "非制限用法の when",
+      "text": "「そしてそのときには」と情報を足す",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Yawning is also famously contagious: seeing or even reading about someone yawning can make us yawn.",
+    "pattern": "SVC + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Yawning",
+      "ja": "あくびは"
+     },
+     {
+      "role": "V",
+      "en": "is also famously",
+      "ja": "また〜として有名である",
+      "children": [
+       {
+        "role": "M",
+        "en": "famously",
+        "ja": "よく知られているように"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "contagious:",
+      "ja": "うつるもの"
+     },
+     {
+      "role": "接",
+      "en": ":",
+      "ja": "つまり"
+     },
+     {
+      "role": "S",
+      "en": "seeing or even reading about someone yawning",
+      "ja": "誰かがあくびするのを見たり、それについて読んだりするだけでも",
+      "children": [
+       {
+        "role": "V",
+        "en": "seeing",
+        "ja": "見ること",
+        "note": "主語の動名詞(1つ目)"
+       },
+       {
+        "role": "接",
+        "en": "or even",
+        "ja": "あるいは〜さえ"
+       },
+       {
+        "role": "V",
+        "en": "reading about",
+        "ja": "〜について読むこと",
+        "note": "主語の動名詞(2つ目)"
+       },
+       {
+        "role": "O",
+        "en": "someone yawning",
+        "ja": "誰かがあくびをしているの",
+        "note": "seeing と about の共通の目的語",
+        "children": [
+         {
+          "role": "M",
+          "en": "yawning",
+          "ja": "あくびをしている",
+          "note": "現在分詞が someone を後ろから説明"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can make",
+      "ja": "〜させることがある"
+     },
+     {
+      "role": "O",
+      "en": "us",
+      "ja": "私たちに"
+     },
+     {
+      "role": "C",
+      "en": "yawn.",
+      "ja": "あくびを"
+     }
+    ],
+    "structure": "コロンの後が contagious の説明。seeing と reading about は someone yawning を共通の目的語にする。make O+原形は使役。",
+    "ja": "あくびは、うつることでも有名だ。誰かがあくびをするのを見たり、あくびについて読んだりするだけでも、こちらもあくびが出ることがある。",
+    "points": [
+     {
+      "label": "make O+原形",
+      "text": "「O に〜させる」。原因がそうさせるときの使役",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "目的語の共有",
+      "text": "seeing (someone yawning) or reading about (someone yawning)",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers believe this may be linked to empathy, the ability to understand other people's feelings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "this may be linked to empathy, the ability to understand other people's feelings.",
+      "ja": "これは共感、つまり他人の気持ちを理解する能力と関係しているかもしれない、と",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "これは",
+        "note": "あくびがうつること"
+       },
+       {
+        "role": "V",
+        "en": "may be linked to",
+        "ja": "結びついているかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "empathy",
+        "ja": "共感に"
+       },
+       {
+        "role": "同格",
+        "en": "the ability to understand other people's feelings",
+        "ja": "他者の感情を理解する力",
+        "note": "empathy の言い換え",
+        "children": [
+         {
+          "role": "M",
+          "en": "to understand other people's feelings",
+          "ja": "ほかの人の気持ちを理解する",
+          "note": "ability の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe の後の that が省略されている。コンマ以下は empathy という語の定義。",
+    "ja": "これは共感、つまり他人の気持ちを理解する力と関係があるのではないかと考える研究者もいる。",
+    "points": [
+     {
+      "label": "定義の同格",
+      "text": "専門的な語の直後にコンマ+言い換えを置いて意味を示す",
+      "chapter": "noun"
+     },
+     {
+      "label": "be linked to",
+      "text": "「〜と関連している」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Studies have found that people are more likely to catch yawns from family members and friends than from strangers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that people are more likely to catch yawns from family members and friends than from strangers.",
+      "ja": "人は見知らぬ人より、家族や友人からあくびがうつりやすい、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人は"
+       },
+       {
+        "role": "V",
+        "en": "are more likely to catch",
+        "ja": "もらう可能性がより高い"
+       },
+       {
+        "role": "O",
+        "en": "yawns",
+        "ja": "あくびを"
+       },
+       {
+        "role": "M",
+        "en": "from family members and friends",
+        "ja": "家族や友人から"
+       },
+       {
+        "role": "M",
+        "en": "than from strangers",
+        "ja": "他人からより"
+       }
+      ]
+     }
+    ],
+    "structure": "than の後にも from があるので、比べているのは「誰からうつるか」。",
+    "ja": "研究によれば、あくびは他人からよりも、家族や友人からのほうがうつりやすい。",
+    "points": [
+     {
+      "label": "catch の意味",
+      "text": "「(病気などが)うつる・もらう」。catch a cold と同じ",
+      "chapter": "verb"
+     },
+     {
+      "label": "be more likely to do",
+      "text": "「〜する可能性がより高い」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Young children, who are still developing social skills, usually do not show contagious yawning until around the age of four or five.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Young children, who are still developing social skills,",
+      "ja": "まだ社会性を発達させている途中の幼い子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are still developing social skills",
+        "ja": "社交の能力がまだ育っている途中の",
+        "note": "children を補足する非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その子どもたちは"
+         },
+         {
+          "role": "V",
+          "en": "are still developing",
+          "ja": "まだ伸ばしている"
+         },
+         {
+          "role": "O",
+          "en": "social skills",
+          "ja": "社会的な能力を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "usually",
+      "ja": "普通は"
+     },
+     {
+      "role": "V",
+      "en": "do not show",
+      "ja": "見せない"
+     },
+     {
+      "role": "O",
+      "en": "contagious yawning",
+      "ja": "うつるあくびを"
+     },
+     {
+      "role": "M",
+      "en": "until around the age of four or five.",
+      "ja": "4、5歳ごろまでは",
+      "children": [
+       {
+        "role": "M",
+        "en": "around",
+        "ja": "〜ごろ"
+       },
+       {
+        "role": "M",
+        "en": "of four or five",
+        "ja": "4歳か5歳という",
+        "note": "age の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "主語に非制限用法の who 節が挟まる。not ... until は「〜になって初めて」と読む。",
+    "ja": "社会性がまだ発達途上の幼い子どもは、ふつう4、5歳ごろになるまで、あくびがうつる様子を見せない。",
+    "points": [
+     {
+      "label": "not ... until",
+      "text": "「〜まで…ない」=「〜になって…し始める」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "非制限用法の意味",
+      "text": "この who 節は理由の含みがあり「まだ発達中なので」と読める",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Contagious yawning has also been observed in some animals, including chimpanzees and dogs.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Contagious yawning",
+      "ja": "あくびの伝染は"
+     },
+     {
+      "role": "V",
+      "en": "has also been observed",
+      "ja": "また観察されている"
+     },
+     {
+      "role": "M",
+      "en": "in some animals, including chimpanzees and dogs.",
+      "ja": "チンパンジーや犬などの一部の動物で",
+      "children": [
+       {
+        "role": "M",
+        "en": "including chimpanzees and dogs",
+        "ja": "チンパンジーと犬を含む",
+        "note": "animals の例"
+       }
+      ]
+     }
+    ],
+    "structure": "現在完了の受動態の単文。also で人間以外の例へ話を広げる。",
+    "ja": "あくびがうつる現象は、チンパンジーや犬など、一部の動物でも観察されている。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "has been observed は「これまでに確認されている」",
+      "chapter": "voice"
+     },
+     {
+      "label": "contagious yawning",
+      "text": "yawning は動名詞で、形容詞 contagious が前から修飾する",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "In one experiment, dogs yawned after watching their owners yawn, suggesting that the behavior may be connected to social bonds even across species.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment,",
+      "ja": "ある実験では、"
+     },
+     {
+      "role": "S",
+      "en": "dogs",
+      "ja": "犬が"
+     },
+     {
+      "role": "V",
+      "en": "yawned",
+      "ja": "あくびをした"
+     },
+     {
+      "role": "M",
+      "en": "after watching their owners yawn,",
+      "ja": "飼い主があくびするのを見た後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜した後で"
+       },
+       {
+        "role": "V",
+        "en": "watching",
+        "ja": "見ること"
+       },
+       {
+        "role": "O",
+        "en": "their owners",
+        "ja": "飼い主が"
+       },
+       {
+        "role": "C",
+        "en": "yawn",
+        "ja": "あくびをするのを",
+        "note": "知覚動詞 watch+O+原形"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "suggesting that the behavior may be connected to social bonds even across species.",
+      "ja": "それはこの行動が種を超えても社会的な絆と結びついている可能性を示している",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "suggesting",
+        "ja": "示唆して"
+       },
+       {
+        "role": "O",
+        "en": "that the behavior may be connected to social bonds even across species",
+        "ja": "その行動は種の違いを超えた絆とも関係しうると",
+        "children": [
+         {
+          "role": "S",
+          "en": "the behavior",
+          "ja": "その行動は"
+         },
+         {
+          "role": "V",
+          "en": "may be connected to",
+          "ja": "つながりがあるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "social bonds",
+          "ja": "社会的な結びつきと"
+         },
+         {
+          "role": "M",
+          "en": "even across species",
+          "ja": "異なる種の間でさえ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は dogs yawned だけ。after 以下が条件、suggesting 以下は実験結果全体から言えること。",
+    "ja": "ある実験では、犬は飼い主があくびをするのを見た後にあくびをした。これは、この行動が、種の違いを超えて社会的な絆と結びついている可能性を示している。",
+    "points": [
+     {
+      "label": "watch O+原形",
+      "text": "「O が〜するのを見る」。知覚動詞の形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "文の内容を受ける分詞構文",
+      "text": ", suggesting の主語は owners ではなく前の事実全体",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Although these theories offer interesting possibilities, many questions remain.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although these theories offer interesting possibilities,",
+      "ja": "これらの説は興味深い可能性を示すものの、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "these theories",
+        "ja": "これらの理論は"
+       },
+       {
+        "role": "V",
+        "en": "offer",
+        "ja": "提示する"
+       },
+       {
+        "role": "O",
+        "en": "interesting possibilities",
+        "ja": "面白い可能性を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many questions",
+      "ja": "多くの疑問が"
+     },
+     {
+      "role": "V",
+      "en": "remain.",
+      "ja": "残っている"
+     }
+    ],
+    "structure": "譲歩の Although 節+短い主節。remain はここでは「残っている」という自動詞。",
+    "ja": "これらの説は興味深い可能性を示しているが、多くの疑問が残されている。",
+    "points": [
+     {
+      "label": "although",
+      "text": "文と文をつなぐ接続詞。despite なら後ろは名詞",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "自動詞 remain",
+      "text": "目的語も補語もなく「まだ残っている」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Yawning may serve different purposes in different situations, and it is possible that no single explanation can account for all yawns.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Yawning",
+      "ja": "あくびは"
+     },
+     {
+      "role": "V",
+      "en": "may serve",
+      "ja": "果たしているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "different purposes",
+      "ja": "異なる目的を"
+     },
+     {
+      "role": "M",
+      "en": "in different situations,",
+      "ja": "異なる状況で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(後ろの that 節を指す)"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "possible",
+      "ja": "ありうる"
+     },
+     {
+      "role": "真S",
+      "en": "that no single explanation can account for all yawns.",
+      "ja": "1つの説明ではすべてのあくびを説明できない、ということは",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "no single explanation",
+        "ja": "どんな単一の説明も〜ない"
+       },
+       {
+        "role": "V",
+        "en": "can account for",
+        "ja": "説明できる"
+       },
+       {
+        "role": "O",
+        "en": "all yawns",
+        "ja": "あらゆるあくびを"
+       }
+      ]
+     }
+    ],
+    "structure": "and の後は It is possible that ... の形式主語構文。no が主語にあるので that 節全体が否定になる。",
+    "ja": "あくびは状況によって違う役割を果たしているのかもしれず、1つの説明だけですべてのあくびを説明することはできない可能性もある。",
+    "points": [
+     {
+      "label": "account for",
+      "text": "「〜の理由を説明する」。「占める」の意味もある",
+      "chapter": "verb"
+     },
+     {
+      "label": "形式主語の it",
+      "text": "長い that 節を後ろに回すために it を置く",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "As one scientist put it, yawning is a simple behavior with a surprisingly complicated story.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As one scientist put it,",
+      "ja": "ある科学者の言葉を借りれば、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜のように"
+       },
+       {
+        "role": "S",
+        "en": "one scientist",
+        "ja": "ある科学者が"
+       },
+       {
+        "role": "V",
+        "en": "put",
+        "ja": "表現した",
+        "note": "過去形(put は形が変わらない)"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "そのことを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "yawning",
+      "ja": "あくびは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a simple behavior with a surprisingly complicated story.",
+      "ja": "驚くほど複雑な背景をもつ単純な行動",
+      "children": [
+       {
+        "role": "M",
+        "en": "with a surprisingly complicated story",
+        "ja": "意外なほど込み入った事情をもつ",
+        "note": "behavior を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "As S put it は「S の言い方では」という決まった形。後ろに引用内容の主節が続く。",
+    "ja": "ある科学者の言葉を借りれば、あくびとは、驚くほど複雑な事情を抱えた単純な行動なのである。",
+    "points": [
+     {
+      "label": "put の意味",
+      "text": "「置く」ではなく「言い表す」",
+      "chapter": "verb"
+     },
+     {
+      "label": "様態の as",
+      "text": "「〜が言うように」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Researchers continue to study yawning partly because it may help them understand broader questions, such as how the brain regulates its own temperature and how social behaviors spread between individuals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "continue to study",
+      "ja": "研究し続けている"
+     },
+     {
+      "role": "O",
+      "en": "yawning",
+      "ja": "あくびを"
+     },
+     {
+      "role": "M",
+      "en": "partly because it may help them understand broader questions, such as how the brain regulates its own temperature and how social behaviors spread between individuals.",
+      "ja": "一つには、脳が自らの温度をどう調節するか、社会的行動が個体間でどう広がるかといった、より大きな問題の理解に役立つかもしれないから",
+      "children": [
+       {
+        "role": "接",
+        "en": "partly because",
+        "ja": "一部には〜だから"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "研究すること・あくび"
+       },
+       {
+        "role": "V",
+        "en": "may help",
+        "ja": "助けになるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "研究者が"
+       },
+       {
+        "role": "C",
+        "en": "understand broader questions",
+        "ja": "より広い問いを理解するのに",
+        "note": "help O+原形"
+       },
+       {
+        "role": "M",
+        "en": "such as how the brain regulates its own temperature and how social behaviors spread between individuals",
+        "ja": "たとえば脳の温度調節や社会的行動の広がり方",
+        "note": "questions の具体例",
+        "children": [
+         {
+          "role": "O",
+          "en": "how the brain regulates its own temperature",
+          "ja": "脳がどのように自分の温度を調節するか",
+          "children": [
+           {
+            "role": "S",
+            "en": "the brain",
+            "ja": "脳が"
+           },
+           {
+            "role": "V",
+            "en": "regulates",
+            "ja": "調節する"
+           },
+           {
+            "role": "O",
+            "en": "its own temperature",
+            "ja": "それ自身の温度を"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "O",
+          "en": "how social behaviors spread between individuals",
+          "ja": "社会的な行動がどう個体間に広がるか",
+          "children": [
+           {
+            "role": "S",
+            "en": "social behaviors",
+            "ja": "社会的な行動が"
+           },
+           {
+            "role": "V",
+            "en": "spread",
+            "ja": "広がる"
+           },
+           {
+            "role": "M",
+            "en": "between individuals",
+            "ja": "個体と個体の間で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は短く、partly because 以下が長い理由。such as の後に how で始まる名詞節が2つ並ぶ。",
+    "ja": "研究者があくびの研究を続けている理由の1つは、脳が自分の温度をどう調節しているのか、社会的な行動が個体から個体へどう広がるのかといった、より広い疑問を解く助けになるかもしれないからである。",
+    "points": [
+     {
+      "label": "partly because",
+      "text": "理由がほかにもあることを示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "help O+原形",
+      "text": "「O が〜するのに役立つ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some doctors have also noted that unusually frequent yawning can occasionally be a sign of certain medical conditions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some doctors",
+      "ja": "一部の医師は"
+     },
+     {
+      "role": "V",
+      "en": "have also noted",
+      "ja": "また指摘している"
+     },
+     {
+      "role": "O",
+      "en": "that unusually frequent yawning can occasionally be a sign of certain medical conditions.",
+      "ja": "異常に頻繁なあくびは、時としてある種の病気の兆しである可能性がある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "unusually frequent yawning",
+        "ja": "普段と違って頻繁なあくびは",
+        "children": [
+         {
+          "role": "M",
+          "en": "unusually",
+          "ja": "異常に",
+          "note": "frequent を修飾する副詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can occasionally be",
+        "ja": "時には〜でありうる"
+       },
+       {
+        "role": "C",
+        "en": "a sign of certain medical conditions",
+        "ja": "特定の病気のしるし",
+        "children": [
+         {
+          "role": "M",
+          "en": "of certain medical conditions",
+          "ja": "ある種の疾患の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "note that の形。can と occasionally で、断定を避けた慎重な言い方になっている。",
+    "ja": "また、異常に頻繁なあくびは、まれに何らかの病気の兆候である場合もあると指摘する医師もいる。",
+    "points": [
+     {
+      "label": "medical condition",
+      "text": "condition は「状態・条件」ではなく「病気・疾患」",
+      "chapter": "noun"
+     },
+     {
+      "label": "can の可能性",
+      "text": "「〜である場合がある」",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ]
+ ]
+}

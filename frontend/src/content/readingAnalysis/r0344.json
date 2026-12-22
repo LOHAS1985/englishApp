@@ -1,0 +1,1894 @@
+{
+ "id": "r0344",
+ "paragraphs": [
+  [
+   {
+    "en": "Free returns have become one of the most powerful tools in online retail.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Free returns",
+      "ja": "無料返品は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "one of the most powerful tools in online retail.",
+      "ja": "ネット通販で最も強力な手段の1つに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most powerful tools",
+        "ja": "最も効果的な手段のうちの"
+       },
+       {
+        "role": "M",
+        "en": "in online retail.",
+        "ja": "ネット小売りにおける"
+       }
+      ]
+     }
+    ],
+    "structure": "one of the + 最上級 + 複数名詞。主語は複数だが、C の one は「その中の1つ」で問題ない。",
+    "ja": "無料返品は、オンライン小売りで最も強力な武器の一つになった。",
+    "points": [
+     {
+      "label": "one of the 最上級",
+      "text": "後ろの名詞は必ず複数形(tools)",
+      "chapter": "comparison"
+     },
+     {
+      "label": "現在完了(結果)",
+      "text": "have become で「そうなって今に至る」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "A customer can order three pairs of shoes, keep the one that fits, and send the other two back at no charge.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A customer",
+      "ja": "客は"
+     },
+     {
+      "role": "V",
+      "en": "can order",
+      "ja": "注文できる"
+     },
+     {
+      "role": "O",
+      "en": "three pairs of shoes,",
+      "ja": "靴を3足"
+     },
+     {
+      "role": "V",
+      "en": "keep",
+      "ja": "手元に残し"
+     },
+     {
+      "role": "O",
+      "en": "the one that fits,",
+      "ja": "合う1足を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that fits,",
+        "ja": "サイズがぴったりの",
+        "note": "one を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "fits,",
+          "ja": "合う"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送る"
+     },
+     {
+      "role": "O",
+      "en": "the other two",
+      "ja": "残りの2足を"
+     },
+     {
+      "role": "M",
+      "en": "back at no charge.",
+      "ja": "無料で返送する",
+      "children": [
+       {
+        "role": "M",
+        "en": "back",
+        "ja": "送り返して"
+       },
+       {
+        "role": "M",
+        "en": "at no charge.",
+        "ja": "料金なしで"
+       }
+      ]
+     }
+    ],
+    "structure": "can の後に order, keep, and send の3つの原形が並ぶ(A, B, and C)。keep と send の前に can は繰り返さない。",
+    "ja": "客は靴を3足注文し、合う1足だけを残して、残りの2足を無料で返送できる。",
+    "points": [
+     {
+      "label": "the one / the other two",
+      "text": "3つのうち特定の1つが the one、残り全部が the other two",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "原形の並列",
+      "text": "3つの動詞がすべて can に続く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Shoppers love this freedom, and many retailers say it helps them win sales from rivals.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Shoppers",
+      "ja": "買い物客は"
+     },
+     {
+      "role": "V",
+      "en": "love",
+      "ja": "大好きだ"
+     },
+     {
+      "role": "O",
+      "en": "this freedom,",
+      "ja": "この自由が"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many retailers",
+      "ja": "多くの小売業者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "it helps them win sales from rivals.",
+      "ja": "それがライバルから売り上げを奪うのに役立つと",
+      "children": [
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その方針は",
+        "note": "say の後の that が省かれている"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "役立つ"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "自社が"
+       },
+       {
+        "role": "C",
+        "en": "win sales from rivals.",
+        "ja": "競合から売上を取るのに",
+        "note": "help + O + 原形",
+        "children": [
+         {
+          "role": "V",
+          "en": "win",
+          "ja": "勝ち取る"
+         },
+         {
+          "role": "O",
+          "en": "sales",
+          "ja": "売り上げを"
+         },
+         {
+          "role": "M",
+          "en": "from rivals.",
+          "ja": "競争相手から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文。後半は say (that) S V。it helps them win は「それのおかげで彼らは勝ち取れる」。",
+    "ja": "買い物客はこの自由を大いに歓迎しており、多くの小売業者は、それが競合他社から売り上げを奪う助けになると言う。",
+    "points": [
+     {
+      "label": "help O do",
+      "text": "help の後は原形でも to 不定詞でもよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "接続詞 that の省略",
+      "text": "say の後の that はよく省かれる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "However, the policy carries costs that are rarely visible to the customer.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかしながら、",
+      "note": "利点から問題点への転換"
+     },
+     {
+      "role": "S",
+      "en": "the policy",
+      "ja": "この方針は"
+     },
+     {
+      "role": "V",
+      "en": "carries",
+      "ja": "伴う"
+     },
+     {
+      "role": "O",
+      "en": "costs that are rarely visible to the customer.",
+      "ja": "客にはめったに見えない費用を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are rarely visible to the customer.",
+        "ja": "利用者の目にはほとんど触れない",
+        "note": "costs を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その費用は"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "rarely visible",
+          "ja": "まず見えない",
+          "note": "rarely は否定に近い副詞"
+         },
+         {
+          "role": "M",
+          "en": "to the customer.",
+          "ja": "客にとって"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "carry costs で「費用を伴う」。costs の内容は次の文以降で説明される。",
+    "ja": "しかし、この方針には、客の目にはまず見えないコストが付いてくる。",
+    "points": [
+     {
+      "label": "rarely",
+      "text": "「めったに〜ない」という否定の意味を含む",
+      "chapter": "adverb"
+     },
+     {
+      "label": "visible to",
+      "text": "「〜に見える」。見る側を to で示す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Every returned item must be collected, inspected, cleaned, repackaged, and placed back on a shelf, and many items cannot be resold at full price afterward.",
+    "pattern": "SV + SV(重文・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Every returned item",
+      "ja": "返品された商品はどれも",
+      "children": [
+       {
+        "role": "M",
+        "en": "returned",
+        "ja": "返品された",
+        "note": "過去分詞が前から item を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "must be collected, inspected, cleaned, repackaged, and placed",
+      "ja": "回収され、検品され、洗浄され、再包装され、並べられなければならない"
+     },
+     {
+      "role": "M",
+      "en": "back on a shelf,",
+      "ja": "棚に戻して"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many items",
+      "ja": "多くの商品は"
+     },
+     {
+      "role": "V",
+      "en": "cannot be resold",
+      "ja": "再販できない"
+     },
+     {
+      "role": "M",
+      "en": "at full price",
+      "ja": "定価では"
+     },
+     {
+      "role": "M",
+      "en": "afterward.",
+      "ja": "その後は"
+     }
+    ],
+    "structure": "must be の後に過去分詞が5つ並び、最後が placed back on a shelf。Every + 単数名詞は単数扱い。",
+    "ja": "返品された商品はすべて回収し、点検し、清掃し、包装し直して棚に戻さなければならず、その後は定価で売り直せないものも多い。",
+    "points": [
+     {
+      "label": "過去分詞の列挙",
+      "text": "must be は最初に1回だけで、5つすべてにかかる",
+      "chapter": "voice"
+     },
+     {
+      "label": "at full price",
+      "text": "価格を表す前置詞は at",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "These steps add up quickly for a company that handles millions of parcels each year.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These steps",
+      "ja": "こうした工程は"
+     },
+     {
+      "role": "V",
+      "en": "add up",
+      "ja": "積み重なる"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "あっという間に"
+     },
+     {
+      "role": "M",
+      "en": "for a company that handles millions of parcels each year.",
+      "ja": "毎年何百万個もの荷物を扱う会社にとって",
+      "children": [
+       {
+        "role": "M",
+        "en": "that handles millions of parcels each year.",
+        "ja": "年間で膨大な小包を扱う",
+        "note": "company を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その会社は"
+         },
+         {
+          "role": "V",
+          "en": "handles",
+          "ja": "扱う"
+         },
+         {
+          "role": "O",
+          "en": "millions of parcels",
+          "ja": "何百万もの小包を"
+         },
+         {
+          "role": "M",
+          "en": "each year.",
+          "ja": "毎年"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "add up は「積もって大きな額になる」という自動詞の句動詞。for 以下が影響を受ける側。",
+    "ja": "年に何百万個もの荷物を扱う会社では、こうした工程の負担はたちまち膨れ上がる。",
+    "points": [
+     {
+      "label": "add up",
+      "text": "目的語なしで「合計がかさむ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "millions of",
+      "text": "漠然とした多数は millions と複数形にして of を付ける",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The largest cost is not the postage but the labor and the lost value of goods.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The largest cost",
+      "ja": "最大の費用は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not the postage but the labor and the lost value of goods.",
+      "ja": "送料ではなく、人件費と商品価値の損失",
+      "children": [
+       {
+        "role": "C",
+        "en": "not the postage",
+        "ja": "郵送料ではなく"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "the labor and the lost value of goods.",
+        "ja": "労働と、失われた商品の価値",
+        "children": [
+         {
+          "role": "M",
+          "en": "lost",
+          "ja": "失われた",
+          "note": "過去分詞が value を修飾"
+         },
+         {
+          "role": "M",
+          "en": "of goods.",
+          "ja": "商品の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not A but B。B は the labor と the lost value の2つ。",
+    "ja": "一番大きな負担は送料ではなく、手間にかかる人件費と、商品の価値が下がることである。",
+    "points": [
+     {
+      "label": "not A but B",
+      "text": "「A ではなく B」。同じ品詞のかたまりを対にする",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "labor は不可算",
+      "text": "「労働(力)」の意味では複数にしない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In many cases, processing a single return costs more than the original shipping charge.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cases,",
+      "ja": "多くの場合、"
+     },
+     {
+      "role": "S",
+      "en": "processing a single return",
+      "ja": "たった1件の返品を処理することは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "processing",
+        "ja": "処理すること"
+       },
+       {
+        "role": "O",
+        "en": "a single return",
+        "ja": "1回分の返品を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "costs",
+      "ja": "費用がかかる"
+     },
+     {
+      "role": "O",
+      "en": "more than the original shipping charge.",
+      "ja": "最初の配送料より多く",
+      "children": [
+       {
+        "role": "M",
+        "en": "than the original shipping charge.",
+        "ja": "もともとの送料よりも"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞の主語は単数扱いなので costs。cost more than A で「A より高くつく」。",
+    "ja": "多くの場合、返品1件の処理には、最初の配送料以上の費用がかかる。",
+    "points": [
+     {
+      "label": "動名詞主語の一致",
+      "text": "processing ~ は1つの行為なので三単現の s",
+      "chapter": "agreement"
+     },
+     {
+      "label": "return の名詞用法",
+      "text": "「返品(1件)」という可算名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Even when an item is sold again, the company has already paid for two trips and the time of several workers, so the profit from the original sale is often reduced.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Even when an item is sold again,",
+      "ja": "商品が再び売れた場合でさえ、",
+      "note": "時・譲歩の副詞節",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "〜でさえ",
+        "note": "when 節を強調"
+       },
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するときに"
+       },
+       {
+        "role": "S",
+        "en": "an item",
+        "ja": "ある商品が"
+       },
+       {
+        "role": "V",
+        "en": "is sold",
+        "ja": "売られる"
+       },
+       {
+        "role": "M",
+        "en": "again,",
+        "ja": "もう一度"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the company",
+      "ja": "会社は"
+     },
+     {
+      "role": "V",
+      "en": "has already paid for",
+      "ja": "すでに支払っている"
+     },
+     {
+      "role": "O",
+      "en": "two trips and the time of several workers,",
+      "ja": "2回分の配送と数人の従業員の時間に対して",
+      "children": [
+       {
+        "role": "M",
+        "en": "of several workers,",
+        "ja": "複数の作業員の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "the profit from the original sale",
+      "ja": "最初の販売の利益は",
+      "children": [
+       {
+        "role": "M",
+        "en": "from the original sale",
+        "ja": "当初の取引から出た"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is often reduced.",
+      "ja": "しばしば減ってしまう"
+     }
+    ],
+    "structure": "Even when 節 + 主節。so 以下が結果。pay for の for の後は、お金を払う対象(2回の輸送と人の時間)。",
+    "ja": "商品が売り直せたとしても、会社はすでに往復2回分の輸送費と数人分の作業時間を負担しているため、最初の販売で得た利益は目減りすることが多い。",
+    "points": [
+     {
+      "label": "even when",
+      "text": "「〜のときでさえ」。予想に反することを述べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "pay for",
+      "text": "「〜の代金を払う」。pay + 金額とは区別する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some returned goods are sent to outlet stores or sold in bulk to discount dealers, often at a small fraction of their original price.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some returned goods",
+      "ja": "返品された品の一部は"
+     },
+     {
+      "role": "V",
+      "en": "are sent",
+      "ja": "送られる"
+     },
+     {
+      "role": "M",
+      "en": "to outlet stores",
+      "ja": "アウトレット店に"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "sold",
+      "ja": "売られる",
+      "note": "are が省略された受動態"
+     },
+     {
+      "role": "M",
+      "en": "in bulk",
+      "ja": "まとめて"
+     },
+     {
+      "role": "M",
+      "en": "to discount dealers,",
+      "ja": "安売り業者に"
+     },
+     {
+      "role": "M",
+      "en": "often at a small fraction of their original price.",
+      "ja": "しばしば元の値段のごく一部で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of their original price.",
+        "ja": "もとの価格の"
+       }
+      ]
+     }
+    ],
+    "structure": "are sent ... or (are) sold ... の並列。文末の at 以下は価格。a fraction of は「ほんの一部」。",
+    "ja": "返品された商品の一部はアウトレット店に回されたり、安売り業者にまとめて売られたりするが、値段は元のほんの何分の一かであることが多い。",
+    "points": [
+     {
+      "label": "受動態の並列",
+      "text": "or の後の are を省略している",
+      "chapter": "voice"
+     },
+     {
+      "label": "a fraction of",
+      "text": "「〜の何分の一か」で、非常に小さい割合を表す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Others are donated or thrown away, because the cost of checking and repairing them is higher than the expected sale.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの品は"
+     },
+     {
+      "role": "V",
+      "en": "are donated or thrown away,",
+      "ja": "寄付されるか捨てられる"
+     },
+     {
+      "role": "M",
+      "en": "because the cost of checking and repairing them is higher than the expected sale.",
+      "ja": "点検や修理の費用が見込まれる売り上げより高いから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the cost of checking and repairing them",
+        "ja": "それらを点検し直す費用は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of checking and repairing them",
+          "ja": "それらを調べて修繕する",
+          "note": "動名詞が of の目的語"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "higher than the expected sale.",
+        "ja": "予想される販売額より高い",
+        "children": [
+         {
+          "role": "M",
+          "en": "expected",
+          "ja": "見込まれる",
+          "note": "過去分詞が sale を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Others = other returned goods。throw away の受動態は thrown away。because 節の主語の核は cost(単数)。",
+    "ja": "点検や修理の費用が予想される販売額を上回るため、寄付されたり廃棄されたりする品もある。",
+    "points": [
+     {
+      "label": "others",
+      "text": "Some に対する「ほかのもの」。残り全部ではない",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "前置詞 + 動名詞",
+      "text": "of checking and repairing。2つの動名詞が them を共有する",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Such outcomes are invisible in the company's sales figures, which record the original purchase as a success.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such outcomes",
+      "ja": "こうした結末は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "invisible in the company's sales figures,",
+      "ja": "会社の売上の数字には表れない",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the company's sales figures,",
+        "ja": "企業の販売データの中では"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which record the original purchase as a success.",
+      "ja": "その数字は元の購入を成功として記録する",
+      "note": "非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その数字は",
+        "note": "figures を受ける"
+       },
+       {
+        "role": "V",
+        "en": "record",
+        "ja": "記録する"
+       },
+       {
+        "role": "O",
+        "en": "the original purchase",
+        "ja": "当初の購入を"
+       },
+       {
+        "role": "C",
+        "en": "as a success.",
+        "ja": "成功だったと"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ + which は figures の説明。record A as B(A を B として記録する)。複数の figures を受けるので record。",
+    "ja": "こうした結末は会社の売上の数字には現れない。その数字では、最初の購入が成功として記録されるからである。",
+    "points": [
+     {
+      "label": "record A as B",
+      "text": "as の後が「どう扱うか」を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "which の先行詞と一致",
+      "text": "動詞が複数形なので company ではなく figures だと分かる",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Retailers have responded in several ways.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Retailers",
+      "ja": "小売業者は"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "in several ways.",
+      "ja": "いくつかの方法で"
+     }
+    ],
+    "structure": "段落の主題文。以下で方法が1つずつ挙げられる。",
+    "ja": "小売業者は、いくつかの方法で対処してきた。",
+    "points": [
+     {
+      "label": "in ~ way",
+      "text": "「〜な方法で」は in を使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some charge a small fee for returns, which discourages customers from ordering items they do not intend to keep.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の業者は"
+     },
+     {
+      "role": "V",
+      "en": "charge",
+      "ja": "請求する"
+     },
+     {
+      "role": "O",
+      "en": "a small fee for returns,",
+      "ja": "返品に少額の手数料を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for returns,",
+        "ja": "返品に対する"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which discourages customers from ordering items they do not intend to keep.",
+      "ja": "それは、手元に置くつもりのない品を客が注文するのを思いとどまらせる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "手数料を取ること"
+       },
+       {
+        "role": "V",
+        "en": "discourages",
+        "ja": "抑える"
+       },
+       {
+        "role": "O",
+        "en": "customers",
+        "ja": "客が"
+       },
+       {
+        "role": "M",
+        "en": "from ordering items they do not intend to keep.",
+        "ja": "返すつもりの品を注文することを",
+        "children": [
+         {
+          "role": "接",
+          "en": "from",
+          "ja": "〜しないように"
+         },
+         {
+          "role": "V",
+          "en": "ordering",
+          "ja": "注文する"
+         },
+         {
+          "role": "O",
+          "en": "items they do not intend to keep.",
+          "ja": "持ち続ける気のない商品を",
+          "children": [
+           {
+            "role": "M",
+            "en": "they do not intend to keep.",
+            "ja": "客が保持するつもりのない",
+            "note": "目的格の関係代名詞の省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "discourage A from doing(A に〜する気を失わせる)。items の後は they do not intend to keep が直接かかり、keep の目的語が items。",
+    "ja": "一部の業者は返品に少額の手数料を課し、それによって、手元に残すつもりのない商品を客が注文するのを抑えている。",
+    "points": [
+     {
+      "label": "discourage A from doing",
+      "text": "「A が〜するのを妨げる」。from の後は動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "items (that) they do not intend to keep",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Others offer store credit instead of refunds, so the money stays with the company longer.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの業者は"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "store credit instead of refunds,",
+      "ja": "返金の代わりに店内で使えるポイントを",
+      "children": [
+       {
+        "role": "M",
+        "en": "instead of refunds,",
+        "ja": "払い戻しではなく"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そうすれば"
+     },
+     {
+      "role": "S",
+      "en": "the money",
+      "ja": "そのお金は"
+     },
+     {
+      "role": "V",
+      "en": "stays",
+      "ja": "とどまる"
+     },
+     {
+      "role": "M",
+      "en": "with the company",
+      "ja": "会社の手元に"
+     },
+     {
+      "role": "M",
+      "en": "longer.",
+      "ja": "より長く"
+     }
+    ],
+    "structure": "so は結果を表し、「ポイントにすれば、お金は会社に残り続ける」と読む。",
+    "ja": "返金の代わりに自社で使えるクレジットを渡し、代金が会社に長くとどまるようにする業者もある。",
+    "points": [
+     {
+      "label": "store credit",
+      "text": "「その店でのみ使える残高」を表す不可算の名詞",
+      "chapter": "noun"
+     },
+     {
+      "label": "longer",
+      "text": "long の比較級。返金する場合と比べて",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "A few companies have started to ask customers to explain why they are returning an item, and then use the answers to improve product descriptions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A few companies",
+      "ja": "いくつかの会社は"
+     },
+     {
+      "role": "V",
+      "en": "have started",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to ask customers to explain why they are returning an item,",
+      "ja": "客に返品の理由を説明するよう求めることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to ask",
+        "ja": "頼むこと"
+       },
+       {
+        "role": "O",
+        "en": "customers",
+        "ja": "客に"
+       },
+       {
+        "role": "C",
+        "en": "to explain why they are returning an item,",
+        "ja": "返品の理由を述べるように",
+        "note": "ask O to do",
+        "children": [
+         {
+          "role": "V",
+          "en": "to explain",
+          "ja": "説明する"
+         },
+         {
+          "role": "O",
+          "en": "why they are returning an item,",
+          "ja": "なぜ商品を返すのかを",
+          "children": [
+           {
+            "role": "M",
+            "en": "why",
+            "ja": "なぜ"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "客が"
+           },
+           {
+            "role": "V",
+            "en": "are returning",
+            "ja": "返そうとしている"
+           },
+           {
+            "role": "O",
+            "en": "an item,",
+            "ja": "品物を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and then",
+      "ja": "そしてそれから"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う",
+      "note": "前の to に続く原形"
+     },
+     {
+      "role": "O",
+      "en": "the answers",
+      "ja": "その回答を"
+     },
+     {
+      "role": "M",
+      "en": "to improve product descriptions.",
+      "ja": "商品説明を改善するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to improve",
+        "ja": "良くするために"
+       },
+       {
+        "role": "O",
+        "en": "product descriptions.",
+        "ja": "商品の説明文を"
+       }
+      ]
+     }
+    ],
+    "structure": "have started to ask ... and then use ...。use の前の to は省略されていて、ask と並列。",
+    "ja": "客に返品の理由を尋ね、その答えを商品説明の改善に役立て始めた会社もある。",
+    "points": [
+     {
+      "label": "ask O to do",
+      "text": "「O に〜するよう頼む」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "to の後の並列",
+      "text": "to ask A and then (to) use B",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some stores have also placed return counters inside their shops, so that staff can check items on the spot and send the good ones back to the shelf quickly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some stores",
+      "ja": "一部の店は"
+     },
+     {
+      "role": "V",
+      "en": "have also placed",
+      "ja": "また設置してきた"
+     },
+     {
+      "role": "O",
+      "en": "return counters",
+      "ja": "返品カウンターを"
+     },
+     {
+      "role": "M",
+      "en": "inside their shops,",
+      "ja": "店舗の中に"
+     },
+     {
+      "role": "M",
+      "en": "so that staff can check items on the spot and send the good ones back to the shelf quickly.",
+      "ja": "店員がその場で品を確認し、良いものをすぐ棚に戻せるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "staff",
+        "ja": "店員が"
+       },
+       {
+        "role": "V",
+        "en": "can check",
+        "ja": "点検できる"
+       },
+       {
+        "role": "O",
+        "en": "items",
+        "ja": "商品を"
+       },
+       {
+        "role": "M",
+        "en": "on the spot",
+        "ja": "その場で"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "send",
+        "ja": "戻す"
+       },
+       {
+        "role": "O",
+        "en": "the good ones",
+        "ja": "状態の良いものを"
+       },
+       {
+        "role": "M",
+        "en": "back to the shelf",
+        "ja": "棚へ"
+       },
+       {
+        "role": "M",
+        "en": "quickly.",
+        "ja": "素早く"
+       }
+      ]
+     }
+    ],
+    "structure": "S V O M + so that S can V ... and V ...。ones は items の代わり。",
+    "ja": "店舗内に返品窓口を設け、店員がその場で商品を確認して、状態の良いものをすぐ売り場に戻せるようにした店もある。",
+    "points": [
+     {
+      "label": "so that S can",
+      "text": "目的を表す節",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "staff の数",
+      "text": "集合名詞で、ここでは複数の店員をまとめて指す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Sizing guides with accurate measurements have also been shown to reduce returns, since many customers return clothing simply because it does not fit.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sizing guides with accurate measurements",
+      "ja": "正確な寸法の載ったサイズ案内は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with accurate measurements",
+        "ja": "正しい寸法を示した",
+        "note": "guides を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have also been shown",
+      "ja": "示されてもいる"
+     },
+     {
+      "role": "C",
+      "en": "to reduce returns,",
+      "ja": "返品を減らすと",
+      "note": "be shown to do",
+      "children": [
+       {
+        "role": "V",
+        "en": "to reduce",
+        "ja": "減らすこと"
+       },
+       {
+        "role": "O",
+        "en": "returns,",
+        "ja": "返品を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since many customers return clothing simply because it does not fit.",
+      "ja": "多くの客は単にサイズが合わないという理由で服を返すので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "many customers",
+        "ja": "多くの客は"
+       },
+       {
+        "role": "V",
+        "en": "return",
+        "ja": "返品する"
+       },
+       {
+        "role": "O",
+        "en": "clothing",
+        "ja": "衣類を"
+       },
+       {
+        "role": "M",
+        "en": "simply because it does not fit.",
+        "ja": "ただ合わないというだけの理由で",
+        "children": [
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜だから"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "その服が"
+         },
+         {
+          "role": "V",
+          "en": "does not fit.",
+          "ja": "体に合わない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "A have been shown to do は「A が〜することが明らかになっている」。since 節の中にさらに because 節がある。",
+    "ja": "正確な寸法を示すサイズ表も返品を減らすことが分かっている。多くの客は、単に体に合わないという理由で衣類を返すからである。",
+    "points": [
+     {
+      "label": "be shown to do",
+      "text": "show O to do の受動態。主語が to 以下の意味上の主語",
+      "chapter": "voice"
+     },
+     {
+      "label": "since と because の入れ子",
+      "text": "since は全体の理由、because は客が返す理由",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Still, customers are unlikely to accept higher costs without complaint.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Still,",
+      "ja": "それでも、"
+     },
+     {
+      "role": "S",
+      "en": "customers",
+      "ja": "客は"
+     },
+     {
+      "role": "V",
+      "en": "are unlikely to accept",
+      "ja": "受け入れそうにない"
+     },
+     {
+      "role": "O",
+      "en": "higher costs",
+      "ja": "高くなる費用を"
+     },
+     {
+      "role": "M",
+      "en": "without complaint.",
+      "ja": "不満なしに"
+     }
+    ],
+    "structure": "be unlikely to do + without complaint で「文句を言わずに受け入れるとは考えにくい」と二重に否定の意味が重なる。",
+    "ja": "それでも、客が値上がりを文句も言わずに受け入れるとは考えにくい。",
+    "points": [
+     {
+      "label": "副詞の still",
+      "text": "「それでもなお」と前の対策に留保を付ける",
+      "chapter": "adverb"
+     },
+     {
+      "label": "be unlikely to do",
+      "text": "可能性が低いことを表す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Many shoppers have come to expect free returns, and a retailer that removes them may lose buyers to competitors.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many shoppers",
+      "ja": "多くの買い物客は"
+     },
+     {
+      "role": "V",
+      "en": "have come to expect",
+      "ja": "期待するようになった"
+     },
+     {
+      "role": "O",
+      "en": "free returns,",
+      "ja": "無料返品を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a retailer that removes them",
+      "ja": "それをなくす小売店は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that removes them",
+        "ja": "無料返品を廃止する",
+        "note": "retailer を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その店は"
+         },
+         {
+          "role": "V",
+          "en": "removes",
+          "ja": "取り除く"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may lose",
+      "ja": "失うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "buyers",
+      "ja": "購入者を"
+     },
+     {
+      "role": "M",
+      "en": "to competitors.",
+      "ja": "競合他社に",
+      "note": "取られる相手"
+     }
+    ],
+    "structure": "come to do(〜するようになる)。lose A to B は「A を B に奪われる」。them は free returns を指す。",
+    "ja": "多くの買い物客は返品無料を当然と考えるようになっており、それを廃止した店は、客を競合に奪われるかもしれない。",
+    "points": [
+     {
+      "label": "come to do",
+      "text": "状態の変化。become to do とは言わない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "lose A to B",
+      "text": "to は失ったものが行く先",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some shoppers, however, would gladly accept a small charge if they knew the reason behind it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some shoppers,",
+      "ja": "一部の客は、"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "V",
+      "en": "would gladly accept",
+      "ja": "喜んで受け入れるだろう"
+     },
+     {
+      "role": "O",
+      "en": "a small charge",
+      "ja": "少額の料金を"
+     },
+     {
+      "role": "M",
+      "en": "if they knew the reason behind it.",
+      "ja": "その背景の理由を知っていれば",
+      "note": "仮定法過去",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その客が"
+       },
+       {
+        "role": "V",
+        "en": "knew",
+        "ja": "知っていたら",
+        "note": "現在の事実と違う仮定"
+       },
+       {
+        "role": "O",
+        "en": "the reason behind it.",
+        "ja": "その裏にある事情を",
+        "children": [
+         {
+          "role": "M",
+          "en": "behind it.",
+          "ja": "料金の背後にある"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S would V O if S 過去形。現状では理由が知らされていないことが前提になっている。",
+    "ja": "とはいえ、理由が分かれば少額の料金を喜んで払うという客もいるだろう。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "if they knew + would accept で「実際は知らないが、知れば」",
+      "chapter": "mood"
+     },
+     {
+      "label": "gladly",
+      "text": "「喜んで」。would と合わせて意欲を表す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The most realistic path, experts suggest, is a combination of clearer information before purchase and fairer rules after it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most realistic path,",
+      "ja": "最も現実的な道は、"
+     },
+     {
+      "role": "挿入",
+      "en": "experts suggest,",
+      "ja": "専門家の示すところでは、",
+      "note": "文の中に割り込んだ S V",
+      "children": [
+       {
+        "role": "S",
+        "en": "experts",
+        "ja": "専門家は"
+       },
+       {
+        "role": "V",
+        "en": "suggest,",
+        "ja": "示唆する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a combination of clearer information before purchase and fairer rules after it.",
+      "ja": "購入前のより明確な情報と購入後のより公正なルールの組み合わせ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of clearer information before purchase",
+        "ja": "買う前の分かりやすい情報と",
+        "children": [
+         {
+          "role": "M",
+          "en": "before purchase",
+          "ja": "購入前の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "and fairer rules after it.",
+        "ja": "購入後のもっと公平な規則との",
+        "children": [
+         {
+          "role": "M",
+          "en": "after it.",
+          "ja": "買った後の",
+          "note": "it は purchase"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "experts suggest が挿入されているので、外すと The most realistic path is a combination of A and B。",
+    "ja": "専門家によれば、最も現実的な道は、購入前の情報をより分かりやすくし、購入後のルールをより公平にするという組み合わせである。",
+    "points": [
+     {
+      "label": "挿入の S V",
+      "text": "I think や experts suggest は文の途中に入れられる",
+      "chapter": "sentence"
+     },
+     {
+      "label": "before と after の対",
+      "text": "同じ形の句を並べて「前」と「後」を対比する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "If returns are made easy but costs are shared more openly, the policy can continue without quietly draining profit.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If returns are made easy but costs are shared more openly,",
+      "ja": "返品を簡単にしつつ、費用をもっと開かれた形で分担すれば、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし"
+       },
+       {
+        "role": "S",
+        "en": "returns",
+        "ja": "返品が"
+       },
+       {
+        "role": "V",
+        "en": "are made",
+        "ja": "される"
+       },
+       {
+        "role": "C",
+        "en": "easy",
+        "ja": "簡単な状態に",
+        "note": "make O C の受動態"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "S",
+        "en": "costs",
+        "ja": "費用が"
+       },
+       {
+        "role": "V",
+        "en": "are shared",
+        "ja": "分担される"
+       },
+       {
+        "role": "M",
+        "en": "more openly,",
+        "ja": "より透明に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the policy",
+      "ja": "この方針は"
+     },
+     {
+      "role": "V",
+      "en": "can continue",
+      "ja": "続けられる"
+     },
+     {
+      "role": "M",
+      "en": "without quietly draining profit.",
+      "ja": "ひそかに利益を削ることなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "without",
+        "ja": "〜せずに"
+       },
+       {
+        "role": "M",
+        "en": "quietly",
+        "ja": "気づかれないうちに"
+       },
+       {
+        "role": "V",
+        "en": "draining",
+        "ja": "流出させる",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "profit.",
+        "ja": "利益を"
+       }
+      ]
+     }
+    ],
+    "structure": "If 節に受動態が2つ(but で接続)。make returns easy の受動態が returns are made easy。",
+    "ja": "返品のしやすさを保ちながら、費用はもっと透明な形で分かち合うようにすれば、利益が知らぬ間に流れ出ることなく、この方針を続けられる。",
+    "points": [
+     {
+      "label": "make O C の受動態",
+      "text": "O が主語になり、C はそのまま後ろに残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜することなしに」。副詞 quietly が動名詞を修飾する",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The question is not whether free returns should exist, but who should pay for the freedom they offer.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The question",
+      "ja": "問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not whether free returns should exist,",
+      "ja": "無料返品が存在すべきかどうかではなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "free returns",
+        "ja": "返品無料の制度が"
+       },
+       {
+        "role": "V",
+        "en": "should exist,",
+        "ja": "あるべきである"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "そうではなく"
+     },
+     {
+      "role": "C",
+      "en": "who should pay for the freedom they offer.",
+      "ja": "それがもたらす自由の代金を誰が払うべきか",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "誰が",
+        "note": "疑問代名詞が主語"
+       },
+       {
+        "role": "V",
+        "en": "should pay for",
+        "ja": "支払うべきか"
+       },
+       {
+        "role": "O",
+        "en": "the freedom they offer.",
+        "ja": "返品無料が与える自由の代価を",
+        "children": [
+         {
+          "role": "M",
+          "en": "they offer.",
+          "ja": "それらが提供する",
+          "note": "目的格の関係代名詞の省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The question is not A, but B。A は whether 節、B は who で始まる節。they は free returns。",
+    "ja": "問われているのは、無料返品があるべきかどうかではなく、それがもたらす自由の代償を誰が負担すべきかである。",
+    "points": [
+     {
+      "label": "補語の疑問詞節",
+      "text": "whether 節も who 節も名詞の働きをする",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "the freedom (that) they offer",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

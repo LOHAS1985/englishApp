@@ -2,18 +2,20 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { toHeadword } from "../wordbook/wordbookRules";
 import DictionarySearch from "./DictionarySearch";
+import { useExamLocked } from "./examLock";
 
 /** 辞書ボタンを出さない画面(辞書ページ自身と管理画面) */
 const HIDDEN_PATHS = ["/dictionary", "/admin"];
 
 /**
  * どの画面からでも辞書を引けるようにする、右下のボタンとパネル。
- * パネルは画面を覆わないので、本文や選択肢を見ながら調べられる。閉じても入力は残る。
+ * パネルは画面を覆わないので、本文や選択肢を見ながら調べられる。閉じても入力は残る。模試の実施中は出さない。
  */
 export default function DictionaryDock() {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const locked = useExamLocked();
 
   useEffect(() => {
     if (!open) return;
@@ -24,7 +26,7 @@ export default function DictionaryDock() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [open]);
 
-  if (HIDDEN_PATHS.includes(pathname)) return null;
+  if (locked || HIDDEN_PATHS.includes(pathname)) return null;
 
   return (
     <>

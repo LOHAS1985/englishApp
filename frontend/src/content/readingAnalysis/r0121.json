@@ -1,0 +1,689 @@
+{
+ "id": "r0121",
+ "paragraphs": [
+  [
+   {
+    "en": "Scientists are increasingly asking members of the public to help with research.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are increasingly asking",
+      "ja": "ますます頼むようになっている",
+      "note": "現在進行形で傾向の変化を表す",
+      "children": [
+       {
+        "role": "M",
+        "en": "increasingly",
+        "ja": "ますます"
+       }
+      ]
+     },
+     {
+      "role": "O",
+      "en": "members of the public",
+      "ja": "一般の人々に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the public",
+        "ja": "一般市民の",
+        "note": "members を修飾"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "to help with research.",
+      "ja": "研究を手伝うようにと",
+      "note": "ask O to do の to 不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to help",
+        "ja": "手伝うこと"
+       },
+       {
+        "role": "M",
+        "en": "with research",
+        "ja": "研究に関して"
+       }
+      ]
+     }
+    ],
+    "structure": "ask O to do(O に〜するよう頼む)の形。members of the public までが頼まれる相手で、to help が頼む内容。are と asking の間に increasingly が入る。",
+    "ja": "科学者が一般の人々に研究への協力を求めることが、ますます増えている。",
+    "points": [
+     {
+      "label": "ask O to do",
+      "text": "「O に〜してと頼む」。O が help する人になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "increasingly と進行形",
+      "text": "「だんだん増えつつある」という途中の変化を表す組み合わせ",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In so-called citizen science projects, volunteers collect data such as bird sightings, weather measurements, or photographs of stars.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In so-called citizen science projects,",
+      "ja": "いわゆる市民科学のプロジェクトでは、",
+      "children": [
+       {
+        "role": "M",
+        "en": "so-called",
+        "ja": "いわゆる",
+        "note": "呼び名を紹介する形容詞"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "volunteers",
+      "ja": "ボランティアは"
+     },
+     {
+      "role": "V",
+      "en": "collect",
+      "ja": "集める"
+     },
+     {
+      "role": "O",
+      "en": "data such as bird sightings, weather measurements, or photographs of stars.",
+      "ja": "鳥の目撃情報、気象の測定値、星の写真などのデータを",
+      "children": [
+       {
+        "role": "O",
+        "en": "data",
+        "ja": "データを"
+       },
+       {
+        "role": "M",
+        "en": "such as bird sightings, weather measurements, or photographs of stars",
+        "ja": "鳥の目撃、気象測定、星の写真のような",
+        "note": "data の例を示す",
+        "children": [
+         {
+          "role": "M",
+          "en": "of stars",
+          "ja": "星の",
+          "note": "photographs を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "M + S + V + O の単文。such as の後は3つの名詞が A, B, or C の形で並び、or は「例はどれでもよい」という挙げ方。",
+    "ja": "いわゆる市民科学のプロジェクトでは、ボランティアが鳥の目撃情報や気象の測定値、星の写真といったデータを集める。",
+    "points": [
+     {
+      "label": "so-called",
+      "text": "「世に言う〜」。直後の用語が専門的な呼び名であることを知らせる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "data such as",
+      "text": "data は例をとって具体化している。such as の後には名詞を並べる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Because thousands of people can take part, these projects can collect huge amounts of data that professional researchers could never gather on their own.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because thousands of people can take part,",
+      "ja": "何千人もの人が参加できるので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "thousands of people",
+        "ja": "何千人もの人が"
+       },
+       {
+        "role": "V",
+        "en": "can take part",
+        "ja": "参加できる",
+        "note": "take part は自動詞扱いの熟語"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "these projects",
+      "ja": "こうしたプロジェクトは"
+     },
+     {
+      "role": "V",
+      "en": "can collect",
+      "ja": "集められる"
+     },
+     {
+      "role": "O",
+      "en": "huge amounts of data that professional researchers could never gather on their own.",
+      "ja": "専門の研究者が独力では決して集められないほど大量のデータを",
+      "children": [
+       {
+        "role": "O",
+        "en": "huge amounts of data",
+        "ja": "膨大な量のデータを"
+       },
+       {
+        "role": "M",
+        "en": "that professional researchers could never gather on their own",
+        "ja": "専門研究者が自力では決して収集できない",
+        "note": "data を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "(そのデータを)",
+          "note": "目的格の関係代名詞。gather の目的語"
+         },
+         {
+          "role": "S",
+          "en": "professional researchers",
+          "ja": "専門の研究者は"
+         },
+         {
+          "role": "V",
+          "en": "could never gather",
+          "ja": "決して集められないだろう"
+         },
+         {
+          "role": "M",
+          "en": "on their own",
+          "ja": "自分たちだけで"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節 + 主節。最後の that 以下は gather の目的語が欠けた関係詞節で、先行詞は data(huge amounts of data)。",
+    "ja": "何千人もが参加できるので、こうしたプロジェクトは、専門の研究者だけでは到底集められない膨大なデータを収集できる。",
+    "points": [
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "gather の後に目的語が無いことが、関係代名詞だと見抜く手がかり。省略も可能",
+      "chapter": "relative"
+     },
+     {
+      "label": "仮定の could",
+      "text": "could never は「(たとえやろうとしても)できないだろう」。on their own に「自分たちだけなら」という仮定が含まれる",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For example, an annual bird count in North America involves tens of thousands of volunteers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "an annual bird count in North America",
+      "ja": "北米で毎年行われる野鳥の個体数調査には",
+      "children": [
+       {
+        "role": "M",
+        "en": "annual",
+        "ja": "年に一度の"
+       },
+       {
+        "role": "M",
+        "en": "in North America",
+        "ja": "北米の",
+        "note": "count を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "involves",
+      "ja": "関わっている"
+     },
+     {
+      "role": "O",
+      "en": "tens of thousands of volunteers.",
+      "ja": "何万人ものボランティアが",
+      "children": [
+       {
+        "role": "M",
+        "en": "tens of thousands of",
+        "ja": "何万もの",
+        "note": "volunteers の数を表す"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は count(数え上げる調査)。involve は「(人を)参加させる」で、直訳は「調査が何万人を巻き込む」。",
+    "ja": "たとえば、北米で毎年実施される野鳥調査には、何万人ものボランティアが参加している。",
+    "points": [
+     {
+      "label": "tens of thousands of",
+      "text": "「何万もの」。漠然とした大きな数では thousand に s が付き、of が続く",
+      "chapter": "noun"
+     },
+     {
+      "label": "involve",
+      "text": "「〜を伴う・参加させる」。目的語を主語にして訳すと自然",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The data they collect has helped scientists understand how climate change is affecting bird migration.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The data they collect",
+      "ja": "彼らが集めるデータは",
+      "children": [
+       {
+        "role": "M",
+        "en": "they collect",
+        "ja": "彼らが集める",
+        "note": "目的格の関係代名詞が省略された節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが",
+          "note": "ボランティア"
+         },
+         {
+          "role": "V",
+          "en": "collect",
+          "ja": "集める"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has helped",
+      "ja": "役立ってきた"
+     },
+     {
+      "role": "O",
+      "en": "scientists",
+      "ja": "科学者が"
+     },
+     {
+      "role": "C",
+      "en": "understand how climate change is affecting bird migration.",
+      "ja": "気候変動が鳥の渡りにどう影響しているかを理解するのに",
+      "note": "help O do の原形不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "understand",
+        "ja": "理解する"
+       },
+       {
+        "role": "O",
+        "en": "how climate change is affecting bird migration",
+        "ja": "気候変動が渡り鳥の移動にどう影響しているか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "climate change",
+          "ja": "気候変動が"
+         },
+         {
+          "role": "V",
+          "en": "is affecting",
+          "ja": "影響している最中である"
+         },
+         {
+          "role": "O",
+          "en": "bird migration",
+          "ja": "鳥の渡りに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The data と they collect の間に which / that が省略されている。名詞の直後に S+V が来たら省略を疑う。主語の中心は The data で、ここでは単数扱いなので has。",
+    "ja": "彼らが集めたデータは、気候変動が鳥の渡りにどのような影響を与えているかを、科学者が理解するのに役立ってきた。",
+    "points": [
+     {
+      "label": "help O do",
+      "text": "「O が〜するのを助ける」。to は省いても省かなくてもよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "the data (that) they collect。目的格の関係代名詞は省ける",
+      "chapter": "relative"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "how の後は「S + V」の順で、how is climate change affecting とはしない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Similarly, online projects allow volunteers to classify galaxies or identify animals in camera-trap photos from their own homes.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Similarly,",
+      "ja": "同様に、",
+      "note": "鳥の調査と同じ例をもう1つ加える"
+     },
+     {
+      "role": "S",
+      "en": "online projects",
+      "ja": "オンラインのプロジェクトは"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "volunteers",
+      "ja": "ボランティアが"
+     },
+     {
+      "role": "C",
+      "en": "to classify galaxies or identify animals in camera-trap photos from their own homes.",
+      "ja": "自宅にいながら銀河を分類したり、自動撮影カメラの写真の動物を特定したりできるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to classify galaxies",
+        "ja": "銀河を分類すること"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "V",
+        "en": "identify animals",
+        "ja": "動物を特定すること",
+        "note": "2つ目の不定詞。to は省略されている"
+       },
+       {
+        "role": "M",
+        "en": "in camera-trap photos",
+        "ja": "自動撮影カメラの写真に写った",
+        "note": "animals を修飾"
+       },
+       {
+        "role": "M",
+        "en": "from their own homes",
+        "ja": "自分の家から",
+        "note": "classify と identify の両方にかかる"
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to (do A) or (do B)。from their own homes は直前の photos ではなく、作業を行う場所なので2つの動詞全体を修飾する。",
+    "ja": "同様に、オンラインのプロジェクトでは、ボランティアは自宅にいながら銀河を分類したり、自動撮影カメラの写真に写る動物を見分けたりできる。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "直訳は「O が〜するのを可能にする」。「O は〜できる」と訳すと自然",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "修飾先の判断",
+      "text": "文末の from ... は、すぐ前の名詞ではなく意味の合う動詞にかかることがある",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some scientists have worried about the quality of data collected by amateurs.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some scientists",
+      "ja": "一部の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have worried",
+      "ja": "心配してきた"
+     },
+     {
+      "role": "M",
+      "en": "about the quality of data collected by amateurs.",
+      "ja": "素人が集めたデータの質について",
+      "children": [
+       {
+        "role": "M",
+        "en": "the quality of data",
+        "ja": "データの質",
+        "children": [
+         {
+          "role": "M",
+          "en": "of data",
+          "ja": "データの"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "collected by amateurs",
+        "ja": "素人によって集められた",
+        "note": "過去分詞句が data を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "worry は自動詞で、心配の対象は about で示す。collected は述語ではなく data を説明する過去分詞(述語は have worried)。",
+    "ja": "アマチュアが集めるデータの質を心配してきた科学者もいる。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "data (which is) collected by amateurs。「集められた」という受け身の関係",
+      "chapter": "participle"
+     },
+     {
+      "label": "worry about",
+      "text": "「〜を心配する」。現在完了は以前から今まで続く懸念を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "However, studies have shown that, with clear instructions and checks, volunteer data can be as accurate as that of experts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that, with clear instructions and checks, volunteer data can be as accurate as that of experts.",
+      "ja": "明確な指示と確認があれば、ボランティアのデータは専門家のものと同じくらい正確になりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "with clear instructions and checks",
+        "ja": "はっきりした指示と点検があれば",
+        "note": "with が条件を表す"
+       },
+       {
+        "role": "S",
+        "en": "volunteer data",
+        "ja": "ボランティアのデータは"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜になりうる"
+       },
+       {
+        "role": "C",
+        "en": "as accurate as that of experts",
+        "ja": "専門家のデータと同じくらい正確な",
+        "children": [
+         {
+          "role": "M",
+          "en": "as accurate as",
+          "ja": "〜と同程度に正確",
+          "note": "原級比較"
+         },
+         {
+          "role": "M",
+          "en": "that of experts",
+          "ja": "専門家のそれ(データ)",
+          "note": "that = the data"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "studies have shown [that, (条件), S can be as ~ as ...]。that の直後のコンマは、割り込んだ with 句の始まり。2つ目の that は接続詞ではなく代名詞。",
+    "ja": "しかし、明確な指示と確認の仕組みがあれば、ボランティアのデータは専門家のデータに劣らず正確になりうることが、研究で示されている。",
+    "points": [
+     {
+      "label": "代名詞 that of",
+      "text": "that of experts = the data of experts。比べる対象を「データ同士」にそろえる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "条件の with",
+      "text": "「〜があれば」。if there are clear instructions と言い換えられる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "原級比較 as ... as",
+      "text": "「同じくらい〜」。専門家を超えるとは言っていない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In addition, many participants say the projects have increased their interest in science and nature.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "many participants",
+      "ja": "多くの参加者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "the projects have increased their interest in science and nature.",
+      "ja": "プロジェクトによって科学や自然への関心が高まったと",
+      "note": "that の省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "the projects",
+        "ja": "そのプロジェクトが"
+       },
+       {
+        "role": "V",
+        "en": "have increased",
+        "ja": "高めた"
+       },
+       {
+        "role": "O",
+        "en": "their interest",
+        "ja": "彼らの関心を"
+       },
+       {
+        "role": "M",
+        "en": "in science and nature",
+        "ja": "科学と自然への",
+        "note": "interest in の形"
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that が省略され、S(the projects)V(have increased)O が続く。「プロジェクトが関心を増やした」という無生物主語。",
+    "ja": "さらに多くの参加者が、プロジェクトのおかげで科学や自然への関心が高まったと話している。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "物事を主語にした文は「〜のおかげで…した」と訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "interest in",
+      "text": "「〜への関心」。前置詞は in",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

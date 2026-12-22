@@ -1,0 +1,1683 @@
+{
+ "id": "r0171",
+ "paragraphs": [
+  [
+   {
+    "en": "As populations grow and droughts become more frequent, many regions are struggling to find enough fresh water.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As populations grow and droughts become more frequent,",
+      "ja": "人口が増え、干ばつがより頻繁になるにつれて、",
+      "note": "時・比例を表す副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜するにつれて",
+        "note": "2つの節をまとめて導く"
+       },
+       {
+        "role": "S",
+        "en": "populations",
+        "ja": "人口が"
+       },
+       {
+        "role": "V",
+        "en": "grow",
+        "ja": "増える"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "droughts",
+        "ja": "干ばつが"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "〜になる"
+       },
+       {
+        "role": "C",
+        "en": "more frequent",
+        "ja": "より頻繁に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many regions",
+      "ja": "多くの地域は"
+     },
+     {
+      "role": "V",
+      "en": "are struggling",
+      "ja": "苦労している"
+     },
+     {
+      "role": "M",
+      "en": "to find enough fresh water.",
+      "ja": "十分な淡水を確保しようとして",
+      "note": "struggle とともに働く不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to find",
+        "ja": "見つけようと"
+       },
+       {
+        "role": "O",
+        "en": "enough fresh water",
+        "ja": "十分な淡水を"
+       }
+      ]
+     }
+    ],
+    "structure": "As の節が文の前半全体を占め、主節は many regions are struggling から。As の中には SV(populations grow)と SVC(droughts become more frequent)が and で並ぶ。",
+    "ja": "人口が増え、干ばつが頻発するようになるにつれ、多くの地域が十分な淡水の確保に苦しんでいる。",
+    "points": [
+     {
+      "label": "比例の as",
+      "text": "grow や become のような変化を表す動詞と使うと「〜するにつれて」の意味になりやすい。理由の as と取り違えない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "struggle to do",
+      "text": "「〜しようと苦労する」。進行形なので、今まさに苦闘が続いている状況を描いている",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "One solution that has been adopted in countries such as Israel, Saudi Arabia, and Australia is desalination, the process of removing salt from seawater to make it drinkable.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One solution that has been adopted in countries such as Israel, Saudi Arabia, and Australia",
+      "ja": "イスラエル、サウジアラビア、オーストラリアなどの国々で採用されてきた解決策の1つは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "One solution",
+        "ja": "1つの解決策",
+        "note": "主語の中心語"
+       },
+       {
+        "role": "M",
+        "en": "that has been adopted in countries such as Israel, Saudi Arabia, and Australia",
+        "ja": "〜などの国で採用されてきた",
+        "note": "One solution を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは",
+          "note": "主格の関係代名詞(=solution)"
+         },
+         {
+          "role": "V",
+          "en": "has been adopted",
+          "ja": "採用されてきた",
+          "note": "現在完了の受動態"
+         },
+         {
+          "role": "M",
+          "en": "in countries such as Israel, Saudi Arabia, and Australia",
+          "ja": "イスラエル・サウジアラビア・豪州といった国々で",
+          "children": [
+           {
+            "role": "M",
+            "en": "such as Israel, Saudi Arabia, and Australia",
+            "ja": "〜のような",
+            "note": "countries の具体例"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "desalination,",
+      "ja": "淡水化"
+     },
+     {
+      "role": "同格",
+      "en": "the process of removing salt from seawater to make it drinkable.",
+      "ja": "すなわち、海水を飲めるようにするために塩を取り除く工程",
+      "note": "desalination の言い換え(定義)",
+      "children": [
+       {
+        "role": "M",
+        "en": "of removing salt from seawater",
+        "ja": "海水から塩を取り除くという",
+        "note": "process の中身を示す",
+        "children": [
+         {
+          "role": "V",
+          "en": "removing",
+          "ja": "取り除くこと",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "salt",
+          "ja": "塩を"
+         },
+         {
+          "role": "M",
+          "en": "from seawater",
+          "ja": "海水から"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "to make it drinkable",
+        "ja": "それを飲めるようにするために",
+        "note": "目的を表す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to make",
+          "ja": "〜にするために"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを",
+          "note": "= seawater"
+         },
+         {
+          "role": "C",
+          "en": "drinkable",
+          "ja": "飲用可能に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は One solution から Australia までで、本当の V は is。C の desalination の後にコンマを置き、同格の the process ... が定義を与える。",
+    "ja": "イスラエル、サウジアラビア、オーストラリアなどで採用されてきた解決策の1つが淡水化、つまり海水から塩分を除いて飲用にする工程である。",
+    "points": [
+     {
+      "label": "長い主語と V の発見",
+      "text": "that 節内の has been adopted は述語に見えるが節の中の動詞。主節の動詞は最後の is",
+      "chapter": "relative"
+     },
+     {
+      "label": "コンマによる同格",
+      "text": "専門用語の直後に the process of ... を置き、知らない語でも意味が取れるようにしている",
+      "chapter": "noun"
+     },
+     {
+      "label": "make O C",
+      "text": "make it drinkable は「それを飲めるようにする」。drinkable は drink+able の形容詞",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Today, more than 20,000 desalination plants operate around the world, supplying water to hundreds of millions of people.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "現在では、"
+     },
+     {
+      "role": "S",
+      "en": "more than 20,000 desalination plants",
+      "ja": "2万を超える淡水化施設が"
+     },
+     {
+      "role": "V",
+      "en": "operate",
+      "ja": "稼働している"
+     },
+     {
+      "role": "M",
+      "en": "around the world,",
+      "ja": "世界中で"
+     },
+     {
+      "role": "M",
+      "en": "supplying water to hundreds of millions of people.",
+      "ja": "そして何億もの人々に水を供給している",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "supplying",
+        "ja": "供給しながら",
+        "note": "現在分詞"
+       },
+       {
+        "role": "O",
+        "en": "water",
+        "ja": "水を"
+       },
+       {
+        "role": "M",
+        "en": "to hundreds of millions of people",
+        "ja": "何億人もの人々に"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は operate(稼働する)で目的語がない。コンマの後の supplying が、稼働の結果・付帯状況を付け足す。",
+    "ja": "現在、世界では2万を超える淡水化施設が稼働し、何億もの人々に水を届けている。",
+    "points": [
+     {
+      "label": "結果を表す分詞構文",
+      "text": "文末の , doing は「そして〜している」と前の内容の結果や補足を続ける。意味上の主語は plants",
+      "chapter": "participle"
+     },
+     {
+      "label": "hundreds of millions of",
+      "text": "「何億もの」。具体的な数がないときは hundred, million に s が付き of が入る",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The technology is especially important in the Middle East, where some countries now obtain the majority of their drinking water from the sea.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The technology",
+      "ja": "この技術は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "especially important",
+      "ja": "特に重要",
+      "children": [
+       {
+        "role": "M",
+        "en": "especially",
+        "ja": "特に",
+        "note": "important を強める"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in the Middle East,",
+      "ja": "中東で"
+     },
+     {
+      "role": "M",
+      "en": "where some countries now obtain the majority of their drinking water from the sea.",
+      "ja": "そこでは、今や飲み水の大半を海から得ている国もある",
+      "note": "非制限用法の関係副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "そしてそこでは",
+        "note": "先行詞は the Middle East"
+       },
+       {
+        "role": "S",
+        "en": "some countries",
+        "ja": "いくつかの国は"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今では"
+       },
+       {
+        "role": "V",
+        "en": "obtain",
+        "ja": "得ている"
+       },
+       {
+        "role": "O",
+        "en": "the majority of their drinking water",
+        "ja": "自国の飲料水の大部分を"
+       },
+       {
+        "role": "M",
+        "en": "from the sea",
+        "ja": "海から"
+       }
+      ]
+     }
+    ],
+    "structure": "前半の SVC で述べ、コンマ+where で「なぜ中東で重要か」の具体的な事情を足している。",
+    "ja": "この技術は中東でとりわけ重要で、今では飲料水の大半を海から得ている国もある。",
+    "points": [
+     {
+      "label": "固有名詞を先行詞にする where",
+      "text": "the Middle East はすでに特定されているので、コンマを打って情報を足すだけの非制限用法になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "the majority of",
+      "text": "「〜の大部分」。過半数を超えることを表し、some countries の some と合わせて「そういう国もある」と限定している",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The most common method, known as reverse osmosis, forces seawater through special membranes that allow water molecules to pass but block salt.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most common method, known as reverse osmosis,",
+      "ja": "逆浸透として知られる最も一般的な方法は",
+      "children": [
+       {
+        "role": "同格",
+        "en": "The most common method",
+        "ja": "最も一般的な方法",
+        "note": "主語の中心"
+       },
+       {
+        "role": "M",
+        "en": "known as reverse osmosis",
+        "ja": "逆浸透という名で知られる",
+        "note": "過去分詞句がコンマで挿入され method を補足"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "forces",
+      "ja": "無理に通す"
+     },
+     {
+      "role": "O",
+      "en": "seawater",
+      "ja": "海水を"
+     },
+     {
+      "role": "M",
+      "en": "through special membranes that allow water molecules to pass but block salt.",
+      "ja": "水の分子は通すが塩は遮る特殊な膜を通して",
+      "children": [
+       {
+        "role": "M",
+        "en": "that allow water molecules to pass but block salt",
+        "ja": "水分子は通して塩は阻む",
+        "note": "membranes を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(膜)は",
+          "note": "主格。先行詞が複数なので動詞は allow"
+         },
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "許す"
+         },
+         {
+          "role": "O",
+          "en": "water molecules",
+          "ja": "水の分子が"
+         },
+         {
+          "role": "C",
+          "en": "to pass",
+          "ja": "通るのを"
+         },
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "しかし"
+         },
+         {
+          "role": "V",
+          "en": "block",
+          "ja": "遮る",
+          "note": "allow と並ぶ2つ目の動詞"
+         },
+         {
+          "role": "O",
+          "en": "salt",
+          "ja": "塩を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の後の known as ... はコンマに挟まれた挿入なので、飛ばして method forces と読む。through 以下の膜の説明では allow と block が対になる。",
+    "ja": "逆浸透と呼ばれる最も一般的な方式では、水の分子は通して塩分は遮る特殊な膜に、海水を無理やり通す。",
+    "points": [
+     {
+      "label": "無生物主語 + force",
+      "text": "「方法が海水を押し通す」は、日本語では「この方法では〜に海水を通す」と主語を手段のように訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「Oが〜するのを可能にする」。ここでは膜がふるいの役目をすることを表す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Improvements in this technology have greatly reduced the amount of energy required, and the cost of desalinated water has fallen significantly over the past few decades.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Improvements in this technology",
+      "ja": "この技術の改良は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in this technology",
+        "ja": "この技術における",
+        "note": "Improvements を限定"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have greatly reduced",
+      "ja": "大幅に減らしてきた"
+     },
+     {
+      "role": "O",
+      "en": "the amount of energy required,",
+      "ja": "必要なエネルギーの量を",
+      "children": [
+       {
+        "role": "M",
+        "en": "required",
+        "ja": "必要とされる",
+        "note": "過去分詞1語が後ろから energy を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the cost of desalinated water",
+      "ja": "淡水化した水の費用は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of desalinated water",
+        "ja": "淡水化された水の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has fallen",
+      "ja": "下がってきた"
+     },
+     {
+      "role": "M",
+      "en": "significantly",
+      "ja": "大きく"
+     },
+     {
+      "role": "M",
+      "en": "over the past few decades.",
+      "ja": "ここ数十年で"
+     }
+    ],
+    "structure": "and の前後で主語が変わる(改良 → 費用)。前半は他動詞 reduce、後半は自動詞 fall で、原因と結果の関係になっている。",
+    "ja": "この技術の改良により必要なエネルギーは大幅に減り、淡水化水のコストもここ数十年で大きく下がった。",
+    "points": [
+     {
+      "label": "over the past few decades と現在完了",
+      "text": "「過去数十年にわたって」は現在まで続く期間なので、両方の節が現在完了になっている",
+      "chapter": "tense"
+     },
+     {
+      "label": "required の位置",
+      "text": "1語の過去分詞でも「(その作業に)必要とされる」という一時的な意味では名詞の後に置くことがある",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "In some places, it is now cheaper than transporting fresh water over long distances.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some places,",
+      "ja": "地域によっては、"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "前文の desalinated water を受ける"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "C",
+      "en": "cheaper than transporting fresh water over long distances.",
+      "ja": "淡水を長距離運ぶより安い",
+      "children": [
+       {
+        "role": "M",
+        "en": "than transporting fresh water over long distances",
+        "ja": "淡水を遠くまで輸送することより",
+        "note": "比較の相手",
+        "children": [
+         {
+          "role": "V",
+          "en": "transporting",
+          "ja": "運ぶこと",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "fresh water",
+          "ja": "淡水を"
+         },
+         {
+          "role": "M",
+          "en": "over long distances",
+          "ja": "長い距離にわたって"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "cheaper than の後に動名詞のかたまりが来て、「淡水化した水」と「水を遠くから運ぶという行為」を比べている。",
+    "ja": "今では地域によっては、淡水を遠方から運ぶよりも安くすむ。",
+    "points": [
+     {
+      "label": "than + 動名詞",
+      "text": "than は比較の基準を示し、後ろに名詞の働きをする動名詞を置ける",
+      "chapter": "comparison"
+     },
+     {
+      "label": "代名詞 it の指すもの",
+      "text": "天候や形式主語ではなく、直前の段落内容である淡水化水を指す。指示語は前の文の名詞に戻って確かめる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Large plants can produce hundreds of thousands of cubic meters of fresh water every day, and smaller, portable units have been developed for use on ships, islands, and in emergencies after natural disasters.",
+    "pattern": "SVO + SV(重文、後半は受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Large plants",
+      "ja": "大型の施設は"
+     },
+     {
+      "role": "V",
+      "en": "can produce",
+      "ja": "生産できる"
+     },
+     {
+      "role": "O",
+      "en": "hundreds of thousands of cubic meters of fresh water",
+      "ja": "何十万立方メートルもの淡水を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of fresh water",
+        "ja": "淡水の",
+        "note": "cubic meters の中身"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "every day,",
+      "ja": "毎日"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "smaller, portable units",
+      "ja": "より小型で持ち運べる装置は"
+     },
+     {
+      "role": "V",
+      "en": "have been developed",
+      "ja": "開発されてきた"
+     },
+     {
+      "role": "M",
+      "en": "for use on ships, islands, and in emergencies after natural disasters.",
+      "ja": "船上や島、そして自然災害後の緊急時に使うために",
+      "children": [
+       {
+        "role": "M",
+        "en": "on ships, islands",
+        "ja": "船や島で",
+        "note": "on が ships と islands の両方にかかる"
+       },
+       {
+        "role": "M",
+        "en": "and in emergencies after natural disasters",
+        "ja": "また自然災害後の非常時に",
+        "note": "前置詞が in に替わって並ぶ",
+        "children": [
+         {
+          "role": "M",
+          "en": "after natural disasters",
+          "ja": "自然災害の後の",
+          "note": "emergencies を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "大型施設(Large plants)と小型装置(smaller units)を対比する重文。for use の後は on ...と in ...の2系統の場所・場面が並ぶ。",
+    "ja": "大型施設は毎日何十万立方メートルもの淡水を生産できる一方、船舶や島、自然災害後の緊急時に使う小型の可搬式装置も開発されている。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "have been developed は「すでに開発されて、今使える状態にある」という意味合い",
+      "chapter": "voice"
+     },
+     {
+      "label": "前置詞の並列",
+      "text": "A, B, and in C の形では、and の後の in が新しい前置詞句の始まり。islands までが on の範囲と読む",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some countries have also built plants that combine desalination with power generation, using waste heat from power stations to help remove salt from seawater.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have also built",
+      "ja": "また建設している"
+     },
+     {
+      "role": "O",
+      "en": "plants that combine desalination with power generation,",
+      "ja": "淡水化と発電を組み合わせた施設を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that combine desalination with power generation",
+        "ja": "淡水化を発電と結びつける",
+        "note": "plants を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その施設は",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "combine",
+          "ja": "組み合わせる"
+         },
+         {
+          "role": "O",
+          "en": "desalination",
+          "ja": "淡水化を"
+         },
+         {
+          "role": "M",
+          "en": "with power generation",
+          "ja": "発電と"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "using waste heat from power stations to help remove salt from seawater.",
+      "ja": "発電所の排熱を利用して海水からの塩の除去を助ける形で",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "利用して"
+       },
+       {
+        "role": "O",
+        "en": "waste heat from power stations",
+        "ja": "発電所からの廃熱を"
+       },
+       {
+        "role": "M",
+        "en": "to help remove salt from seawater",
+        "ja": "海水の脱塩に役立てるために",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to help remove",
+          "ja": "取り除くのを助けるために",
+          "note": "help + 原形"
+         },
+         {
+          "role": "O",
+          "en": "salt",
+          "ja": "塩を"
+         },
+         {
+          "role": "M",
+          "en": "from seawater",
+          "ja": "海水から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は「国々は施設を建てた」。関係詞節がどんな施設かを、コンマ後の using がどうやって組み合わせるかを説明する。",
+    "ja": "また、発電所の排熱を海水の脱塩に利用し、淡水化と発電を一体化した施設を建てた国もある。",
+    "points": [
+     {
+      "label": "combine A with B",
+      "text": "「AをBと組み合わせる」。with の相手を見つけると対応がつかみやすい",
+      "chapter": "preposition"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help の後は to を省いた原形が使える。to help remove は「取り除く助けとするため」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, desalination has environmental drawbacks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "desalination",
+      "ja": "淡水化には"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "environmental drawbacks.",
+      "ja": "環境面の欠点が"
+     }
+    ],
+    "structure": "段落の主題文。これまでの利点の話から欠点の話へ切り替わり、以下の文が具体例になる。",
+    "ja": "しかし、淡水化には環境上の欠点もある。",
+    "points": [
+     {
+      "label": "段落冒頭の However",
+      "text": "論の向きが反転する目印。次に続く文は「どんな欠点か」を順に挙げると予測して読む",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The process produces a large amount of brine, a highly concentrated salt solution, which is usually pumped back into the sea.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The process",
+      "ja": "この工程は"
+     },
+     {
+      "role": "V",
+      "en": "produces",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "a large amount of brine,",
+      "ja": "大量の濃い塩水を"
+     },
+     {
+      "role": "同格",
+      "en": "a highly concentrated salt solution,",
+      "ja": "つまり非常に濃度の高い塩の溶液",
+      "note": "brine の定義"
+     },
+     {
+      "role": "M",
+      "en": "which is usually pumped back into the sea.",
+      "ja": "それはふつう海へ戻される",
+      "note": "非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそれは",
+        "note": "先行詞は brine(=salt solution)"
+       },
+       {
+        "role": "M",
+        "en": "usually",
+        "ja": "通常は"
+       },
+       {
+        "role": "V",
+        "en": "is usually pumped back",
+        "ja": "通常くみ戻される",
+        "note": "usually を挟んだ受動態"
+       },
+       {
+        "role": "M",
+        "en": "into the sea",
+        "ja": "海の中へ"
+       }
+      ]
+     }
+    ],
+    "structure": "brine の後に同格の説明、さらに which が続く。コンマが2つあっても主節は SVO だけ。",
+    "ja": "この工程では大量のブライン、すなわち高濃度の塩水が生じ、通常は海へ戻して排出される。",
+    "points": [
+     {
+      "label": "同格で難語を説明",
+      "text": "brine を知らなくても、直後の a highly concentrated salt solution が意味を教えてくれる",
+      "chapter": "noun"
+     },
+     {
+      "label": "コンマ + which",
+      "text": "情報を追加する用法で、「そしてそれは」と前から訳し下ろすと流れが保てる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Because brine is heavier than seawater, it can sink to the ocean floor and harm marine life.",
+    "pattern": "SV + SVO(主語は共通)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because brine is heavier than seawater,",
+      "ja": "ブラインは海水より重いので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "brine",
+        "ja": "濃い塩水は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "heavier than seawater",
+        "ja": "海水より重い"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "= brine"
+     },
+     {
+      "role": "V",
+      "en": "can sink",
+      "ja": "沈むことがあり"
+     },
+     {
+      "role": "M",
+      "en": "to the ocean floor",
+      "ja": "海底へ"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "harm",
+      "ja": "害を与える",
+      "note": "can を共有する2つ目の動詞"
+     },
+     {
+      "role": "O",
+      "en": "marine life.",
+      "ja": "海の生き物に"
+     }
+    ],
+    "structure": "Because の節の後、主語 it に動詞が2つ(can sink / (can) harm)。原因 → 沈下 → 被害という順に進む。",
+    "ja": "ブラインは海水より重いため、海底に沈んで海洋生物に害を及ぼすおそれがある。",
+    "points": [
+     {
+      "label": "共通の助動詞",
+      "text": "and harm の harm は sinks ではなく原形なので、can がここにもかかると分かる",
+      "chapter": "modal"
+     },
+     {
+      "label": "marine life",
+      "text": "life は「生き物全体」を指す不可算名詞として使われ、複数形にしない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In addition, many plants are powered by fossil fuels, which contributes to climate change, the very problem that is making droughts worse.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "many plants",
+      "ja": "多くの施設は"
+     },
+     {
+      "role": "V",
+      "en": "are powered",
+      "ja": "動力を得ている"
+     },
+     {
+      "role": "M",
+      "en": "by fossil fuels,",
+      "ja": "化石燃料によって"
+     },
+     {
+      "role": "M",
+      "en": "which contributes to climate change, the very problem that is making droughts worse.",
+      "ja": "そしてそのことが、干ばつを悪化させているまさにその問題である気候変動の一因となる",
+      "note": "前の節全体を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "先行詞は「化石燃料で動いていること」全体"
+       },
+       {
+        "role": "V",
+        "en": "contributes to",
+        "ja": "一因となる"
+       },
+       {
+        "role": "O",
+        "en": "climate change",
+        "ja": "気候変動の"
+       },
+       {
+        "role": "同格",
+        "en": "the very problem that is making droughts worse",
+        "ja": "まさに干ばつを悪化させている問題",
+        "note": "climate change の言い換え",
+        "children": [
+         {
+          "role": "M",
+          "en": "that is making droughts worse",
+          "ja": "干ばつをより深刻にしている",
+          "note": "problem を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それが",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "is making",
+            "ja": "〜にしつつある"
+           },
+           {
+            "role": "O",
+            "en": "droughts",
+            "ja": "干ばつを"
+           },
+           {
+            "role": "C",
+            "en": "worse",
+            "ja": "よりひどく"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which が前文全体を受けるので、動詞が単数 contributes になっている。その後ろの the very problem ... が皮肉な点を強調する。",
+    "ja": "さらに、多くの施設は化石燃料で稼働しており、それが気候変動、つまり干ばつを悪化させている当の問題の一因となっている。",
+    "points": [
+     {
+      "label": "文全体を先行詞にする which",
+      "text": "fossil fuels が先行詞なら contribute になるはず。単数の contributes から「そうしていること」を指すと分かる",
+      "chapter": "relative"
+     },
+     {
+      "label": "the very + 名詞",
+      "text": "very は「まさにその」という形容詞で、水不足対策が水不足の原因を助長する矛盾を際立たせる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The intake pipes that draw seawater into plants can also trap fish and other small organisms, and the construction of large plants can damage coastal habitats.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The intake pipes that draw seawater into plants",
+      "ja": "海水を施設に取り込む取水管は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that draw seawater into plants",
+        "ja": "海水を施設へ引き込む",
+        "note": "pipes を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(管)は"
+         },
+         {
+          "role": "V",
+          "en": "draw",
+          "ja": "吸い込む"
+         },
+         {
+          "role": "O",
+          "en": "seawater",
+          "ja": "海水を"
+         },
+         {
+          "role": "M",
+          "en": "into plants",
+          "ja": "施設の中へ"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also trap",
+      "ja": "また閉じ込めることがある"
+     },
+     {
+      "role": "O",
+      "en": "fish and other small organisms,",
+      "ja": "魚やほかの小さな生物を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the construction of large plants",
+      "ja": "大型施設の建設は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of large plants",
+        "ja": "大型施設の",
+        "note": "construction の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can damage",
+      "ja": "損なうことがある"
+     },
+     {
+      "role": "O",
+      "en": "coastal habitats.",
+      "ja": "沿岸の生息地を"
+     }
+    ],
+    "structure": "被害の例を2つ並べる重文。前半の主語は関係詞節で長いので、can also trap を見つけて区切る。後半の主語は「取水管」ではなく「建設」に変わる。",
+    "ja": "海水を取り込む取水管に魚などの小さな生物が吸い込まれることもあり、大型施設の建設が沿岸の生息地を壊すおそれもある。",
+    "points": [
+     {
+      "label": "draw の意味",
+      "text": "「描く」ではなく「引き込む・吸い上げる」。into があることで移動の意味と判断できる",
+      "chapter": "verb"
+     },
+     {
+      "label": "can の「〜することもある」",
+      "text": "ここの can は能力ではなく、起こりうる被害を述べる可能性の用法",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers are working on ways to address these problems.",
+    "pattern": "第3文型(SVO、work on を1つの他動詞とみなす)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者たちは"
+     },
+     {
+      "role": "V",
+      "en": "are working on",
+      "ja": "取り組んでいる"
+     },
+     {
+      "role": "O",
+      "en": "ways to address these problems.",
+      "ja": "こうした問題に対処する方法に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to address these problems",
+        "ja": "これらの問題に対処するための",
+        "note": "ways を修飾する不定詞の形容詞的用法",
+        "children": [
+         {
+          "role": "V",
+          "en": "to address",
+          "ja": "対処する"
+         },
+         {
+          "role": "O",
+          "en": "these problems",
+          "ja": "これらの問題に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "段落の導入。these problems は前段落の環境面の欠点全体を指し、以下で解決策を紹介する。",
+    "ja": "研究者たちは、これらの問題を解決する方法の研究を進めている。",
+    "points": [
+     {
+      "label": "ways to do",
+      "text": "「〜する方法」。to 以下がどんな方法かを後ろから説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "address の意味",
+      "text": "「住所」ではなく動詞で「(問題に)取り組む・対処する」。読解で頻出",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some plants now use solar or wind power, and scientists are developing methods to extract valuable minerals, such as lithium and magnesium, from brine so that it can be sold rather than discarded.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some plants",
+      "ja": "一部の施設は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今や"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使っている"
+     },
+     {
+      "role": "O",
+      "en": "solar or wind power,",
+      "ja": "太陽光や風力を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "methods to extract valuable minerals, such as lithium and magnesium, from brine so that it can be sold rather than discarded.",
+      "ja": "ブラインからリチウムやマグネシウムなどの有用鉱物を取り出し、捨てずに売れるようにする方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to extract valuable minerals, such as lithium and magnesium, from brine",
+        "ja": "ブラインから有用鉱物を抽出する",
+        "note": "methods を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to extract",
+          "ja": "抽出する"
+         },
+         {
+          "role": "O",
+          "en": "valuable minerals",
+          "ja": "価値ある鉱物を"
+         },
+         {
+          "role": "M",
+          "en": "such as lithium and magnesium",
+          "ja": "リチウムやマグネシウムといった",
+          "note": "minerals の例"
+         },
+         {
+          "role": "M",
+          "en": "from brine",
+          "ja": "濃縮塩水から"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "so that it can be sold rather than discarded",
+        "ja": "捨てられるのではなく売れるように",
+        "note": "目的の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "〜できるように"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが",
+          "note": "取り出した側の brine(または抽出物)を指す"
+         },
+         {
+          "role": "V",
+          "en": "can be sold",
+          "ja": "売られうる"
+         },
+         {
+          "role": "M",
+          "en": "rather than discarded",
+          "ja": "廃棄されるのではなく",
+          "note": "(be) discarded の be が省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は現状(再生可能エネルギー)、後半は開発中の技術。extract A from B の A と B の間に such as の例が割り込むので、from brine を見落とさない。",
+    "ja": "再生可能エネルギーの太陽光や風力を使う施設も現れており、科学者はブラインからリチウムやマグネシウムなどの有用な鉱物を取り出して、捨てずに販売できるようにする手法を開発中だ。",
+    "points": [
+     {
+      "label": "so that S can V",
+      "text": "「Sが〜できるように」という目的。結果ではなく狙いを述べている",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "A rather than B",
+      "text": "can be sold rather than (be) discarded のように、対になる過去分詞を並べて「BではなくA」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Experts emphasize, however, that desalination should not replace efforts to use water more efficiently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "emphasize,",
+      "ja": "強調する"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかしながら",
+      "note": "前の解決策の話に注意を加える"
+     },
+     {
+      "role": "O",
+      "en": "that desalination should not replace efforts to use water more efficiently.",
+      "ja": "淡水化を、水をより効率的に使う努力の代わりにしてはならない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "desalination",
+        "ja": "淡水化が"
+       },
+       {
+        "role": "V",
+        "en": "should not replace",
+        "ja": "取って代わるべきではない"
+       },
+       {
+        "role": "O",
+        "en": "efforts to use water more efficiently",
+        "ja": "水をより効率よく使おうとする取り組みに",
+        "children": [
+         {
+          "role": "M",
+          "en": "to use water more efficiently",
+          "ja": "水をもっと効率的に使うという",
+          "note": "efforts の内容を示す不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "V と that 節の間に however がコンマで挿入されている。目的語は that 節全体。",
+    "ja": "ただし専門家は、淡水化を水の効率的な利用努力の代わりにすべきではないと強調している。",
+    "points": [
+     {
+      "label": "文中の however",
+      "text": "文頭でなくても役割は同じで、前の内容に条件や対比を付ける。コンマを手がかりに飛ばして読める",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "replace の語法",
+      "text": "replace A は「Aに取って代わる」。後ろに with は要らず、目的語は置き換えられる側",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Fixing leaking pipes and recycling wastewater are often cheaper and have less impact on the environment.",
+    "pattern": "SVC + SVO(主語は共通)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Fixing leaking pipes and recycling wastewater",
+      "ja": "水漏れする管の修理と廃水の再利用は",
+      "children": [
+       {
+        "role": "V",
+        "en": "Fixing",
+        "ja": "直すこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "leaking pipes",
+        "ja": "漏れている管を",
+        "children": [
+         {
+          "role": "M",
+          "en": "leaking",
+          "ja": "漏れている",
+          "note": "現在分詞が pipes を前から修飾"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "と"
+       },
+       {
+        "role": "V",
+        "en": "recycling",
+        "ja": "再利用すること"
+       },
+       {
+        "role": "O",
+        "en": "wastewater",
+        "ja": "廃水を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "often cheaper",
+      "ja": "多くの場合より安く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "しかも"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "less impact on the environment.",
+      "ja": "環境への影響がより小さく",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the environment",
+        "ja": "環境に対する"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞2つが and で結ばれた主語なので複数扱い(are, have)。cheaper と less impact の比較相手は文脈上「淡水化」。",
+    "ja": "漏水管の修理や排水の再利用は、多くの場合、淡水化より安く、環境への負荷も小さい。",
+    "points": [
+     {
+      "label": "動名詞2つの主語",
+      "text": "単独の動名詞なら単数だが、A and B で2つの行為を指すので複数の動詞を使う",
+      "chapter": "agreement"
+     },
+     {
+      "label": "比較対象の省略",
+      "text": "than desalination は言わなくても分かるので省かれる。何と比べているかを補って読む",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In many cities, a significant share of treated water is lost through leaks before it ever reaches homes, so repairing old pipes can save large amounts of water at relatively low cost.",
+    "pattern": "SV(受動態)+ SVO(so による重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cities,",
+      "ja": "多くの都市では、"
+     },
+     {
+      "role": "S",
+      "en": "a significant share of treated water",
+      "ja": "処理された水のかなりの割合が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of treated water",
+        "ja": "浄水処理した水の",
+        "note": "treated は過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is lost",
+      "ja": "失われる"
+     },
+     {
+      "role": "M",
+      "en": "through leaks",
+      "ja": "漏水を通じて"
+     },
+     {
+      "role": "M",
+      "en": "before it ever reaches homes,",
+      "ja": "家庭に届きもしないうちに",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その水が"
+       },
+       {
+        "role": "M",
+        "en": "ever",
+        "ja": "そもそも"
+       },
+       {
+        "role": "V",
+        "en": "reaches",
+        "ja": "到達する"
+       },
+       {
+        "role": "O",
+        "en": "homes",
+        "ja": "家々に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "repairing old pipes",
+      "ja": "古い管を直すことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "repairing",
+        "ja": "修理すること"
+       },
+       {
+        "role": "O",
+        "en": "old pipes",
+        "ja": "古い水道管を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can save",
+      "ja": "節約できる"
+     },
+     {
+      "role": "O",
+      "en": "large amounts of water",
+      "ja": "大量の水を"
+     },
+     {
+      "role": "M",
+      "en": "at relatively low cost.",
+      "ja": "比較的低い費用で"
+     }
+    ],
+    "structure": "前半が事実(漏水で失われる)、so の後が結論(だから修理が効く)。before 節は前半にかかる。",
+    "ja": "多くの都市では、浄化した水のかなりの部分が家庭に届く前に漏水で失われているため、古い配管を直せば比較的安い費用で大量の水を節約できる。",
+    "points": [
+     {
+      "label": "before ... ever",
+      "text": "ever は「そもそも・一度も」の強調で、「届くことすらないまま」というニュアンスになる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "接続詞 so",
+      "text": "「それで・だから」と前の内容を理由にして結果を続ける等位接続詞。so that(目的)とは別",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

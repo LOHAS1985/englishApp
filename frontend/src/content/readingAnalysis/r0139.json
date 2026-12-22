@@ -1,0 +1,1690 @@
+{
+ "id": "r0139",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent years, an increasing number of companies have tested a four-day workweek, in which employees work fewer hours without a cut in pay.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年、"
+     },
+     {
+      "role": "S",
+      "en": "an increasing number of companies",
+      "ja": "ますます多くの企業が"
+     },
+     {
+      "role": "V",
+      "en": "have tested",
+      "ja": "試してきた"
+     },
+     {
+      "role": "O",
+      "en": "a four-day workweek, in which employees work fewer hours without a cut in pay.",
+      "ja": "週4日勤務を。そこでは社員は給与を減らされずに短く働く",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which employees work fewer hours without a cut in pay",
+        "ja": "その制度では〜",
+        "note": "非制限用法の前置詞+関係代名詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "in which",
+          "ja": "そこでは",
+          "note": "= in a four-day workweek"
+         },
+         {
+          "role": "S",
+          "en": "employees",
+          "ja": "従業員が"
+         },
+         {
+          "role": "V",
+          "en": "work",
+          "ja": "働く"
+         },
+         {
+          "role": "M",
+          "en": "fewer hours",
+          "ja": "より少ない時間"
+         },
+         {
+          "role": "M",
+          "en": "without a cut in pay",
+          "ja": "給与の削減なしで"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の in which は a four-day workweek の説明。「そしてその制度の中では」と前から読む。",
+    "ja": "近年、給料を減らさずに労働時間を短くする週4日勤務制を試す企業がますます増えている。",
+    "points": [
+     {
+      "label": "前置詞+関係代名詞",
+      "text": "in which の後は欠けのない完全な文",
+      "chapter": "relative"
+     },
+     {
+      "label": "a cut in pay",
+      "text": "「給与の削減」。cut in + 対象",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The idea is based on the belief that people can achieve the same results in less time if they are well rested and motivated.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "その考えは"
+     },
+     {
+      "role": "V",
+      "en": "is based on",
+      "ja": "〜に基づいている"
+     },
+     {
+      "role": "O",
+      "en": "the belief that people can achieve the same results in less time if they are well rested and motivated.",
+      "ja": "十分に休み意欲があれば、人はより短い時間で同じ成果を出せるという信念に",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that people can achieve the same results in less time if they are well rested and motivated",
+        "ja": "〜という",
+        "note": "the belief の中身を示す同格の that",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "can achieve",
+          "ja": "達成できる"
+         },
+         {
+          "role": "O",
+          "en": "the same results",
+          "ja": "同じ成果を"
+         },
+         {
+          "role": "M",
+          "en": "in less time",
+          "ja": "より短い時間で"
+         },
+         {
+          "role": "M",
+          "en": "if they are well rested and motivated",
+          "ja": "十分に休み意欲があれば",
+          "children": [
+           {
+            "role": "接",
+            "en": "if",
+            "ja": "もし"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "人が"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "〜である"
+           },
+           {
+            "role": "C",
+            "en": "well rested and motivated",
+            "ja": "よく休んで意欲がある"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the belief の後の that は関係代名詞ではなく、同格の that(後ろが欠けのない文)。",
+    "ja": "この発想は、十分に休養して意欲があれば、人はより短い時間で同じ成果を上げられる、という考えに基づいている。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "belief, idea, fact などの後に中身を説明する完全な文が続く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "in less time",
+      "text": "time は不可算なので less",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "One of the largest trials was conducted in the United Kingdom in 2022, involving about 60 companies and nearly 3,000 employees.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One of the largest trials",
+      "ja": "最大規模の試験の一つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the largest trials",
+        "ja": "最大級の試験のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was conducted",
+      "ja": "実施された"
+     },
+     {
+      "role": "M",
+      "en": "in the United Kingdom",
+      "ja": "英国で"
+     },
+     {
+      "role": "M",
+      "en": "in 2022,",
+      "ja": "2022年に"
+     },
+     {
+      "role": "M",
+      "en": "involving about 60 companies and nearly 3,000 employees.",
+      "ja": "約60社と3,000人近くの社員が参加して",
+      "note": "分詞構文(付帯状況)",
+      "children": [
+       {
+        "role": "V",
+        "en": "involving",
+        "ja": "含んで"
+       },
+       {
+        "role": "O",
+        "en": "about 60 companies and nearly 3,000 employees",
+        "ja": "約60社と約3,000人の従業員を"
+       }
+      ]
+     }
+    ],
+    "structure": "One of + 最上級 + 複数名詞は単数扱い(was)。コンマの後の involving は、試験の規模を付け足す。",
+    "ja": "最大規模の試験の一つは2022年に英国で行われ、約60社と3,000人近い従業員が参加した。",
+    "points": [
+     {
+      "label": "one of the + 最上級",
+      "text": "後ろは必ず複数名詞で、主語の数は one に合わせる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "involving の分詞構文",
+      "text": "「〜を対象に」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The trial was organized by a non-profit group together with researchers from several universities, who collected data on productivity, employee health, and company finances throughout the period.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The trial",
+      "ja": "この試験は"
+     },
+     {
+      "role": "V",
+      "en": "was organized",
+      "ja": "運営された"
+     },
+     {
+      "role": "M",
+      "en": "by a non-profit group together with researchers from several universities,",
+      "ja": "非営利団体が複数の大学の研究者と共に",
+      "children": [
+       {
+        "role": "M",
+        "en": "together with researchers from several universities",
+        "ja": "研究者と一緒に",
+        "children": [
+         {
+          "role": "M",
+          "en": "from several universities",
+          "ja": "いくつかの大学の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "who collected data on productivity, employee health, and company finances throughout the period.",
+      "ja": "その研究者たちは期間中を通じて生産性、社員の健康、会社の財務のデータを集めた",
+      "note": "非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "collected",
+        "ja": "集めた"
+       },
+       {
+        "role": "O",
+        "en": "data on productivity, employee health, and company finances",
+        "ja": "生産性・健康・財務に関するデータを",
+        "children": [
+         {
+          "role": "M",
+          "en": "on productivity, employee health, and company finances",
+          "ja": "3項目についての"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "throughout the period",
+        "ja": "期間全体を通じて"
+       }
+      ]
+     }
+    ],
+    "structure": ", who の先行詞は直前の researchers。「そして彼らが」と読む。",
+    "ja": "この試験は非営利団体が複数の大学の研究者とともに実施し、研究者は期間を通じて生産性、従業員の健康、企業の財務に関するデータを収集した。",
+    "points": [
+     {
+      "label": "非制限用法の who",
+      "text": "先行詞に説明を加える。訳は後ろに続ける",
+      "chapter": "relative"
+     },
+     {
+      "label": "data on",
+      "text": "「〜に関するデータ」。on は「について」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The results were largely positive.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The results",
+      "ja": "結果は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "largely positive.",
+      "ja": "おおむね好ましい",
+      "children": [
+       {
+        "role": "M",
+        "en": "largely",
+        "ja": "おおむね"
+       }
+      ]
+     }
+    ],
+    "structure": "短い話題文。次の文以降で内容が列挙される。",
+    "ja": "結果はおおむね良好だった。",
+    "points": [
+     {
+      "label": "largely の意味",
+      "text": "「大部分は」で、大きさの large とは違う意味合い",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Most companies reported that productivity and revenue stayed the same or increased during the six-month trial.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most companies",
+      "ja": "ほとんどの企業は"
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "that productivity and revenue stayed the same or increased during the six-month trial.",
+      "ja": "生産性と収益は6か月の試験中、維持か増加したと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "productivity and revenue",
+        "ja": "生産性と収益が"
+       },
+       {
+        "role": "V",
+        "en": "stayed",
+        "ja": "保った"
+       },
+       {
+        "role": "C",
+        "en": "the same",
+        "ja": "同じに"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "increased",
+        "ja": "増えた"
+       },
+       {
+        "role": "M",
+        "en": "during the six-month trial",
+        "ja": "6か月の試験の間"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中で stayed the same と increased が or で並ぶ。six-month はハイフンで結んだ形容詞で month に s が付かない。",
+    "ja": "ほとんどの企業は、6か月の試験中、生産性と収益は変わらないか増えたと報告した。",
+    "points": [
+     {
+      "label": "stay + 形容詞",
+      "text": "stay the same は「同じ状態を保つ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "数詞+名詞の形容詞化",
+      "text": "six-month(単数形)",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Employees said they felt less stressed and had more time for family and hobbies, and the number of sick days fell.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Employees",
+      "ja": "社員は"
+     },
+     {
+      "role": "V",
+      "en": "said",
+      "ja": "述べた"
+     },
+     {
+      "role": "O",
+      "en": "they felt less stressed and had more time for family and hobbies,",
+      "ja": "ストレスが減り、家族や趣味の時間が増えたと",
+      "note": "that が省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分たちは"
+       },
+       {
+        "role": "V",
+        "en": "felt",
+        "ja": "感じた"
+       },
+       {
+        "role": "C",
+        "en": "less stressed",
+        "ja": "ストレスがより少ないと"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "had",
+        "ja": "持った"
+       },
+       {
+        "role": "O",
+        "en": "more time for family and hobbies",
+        "ja": "家族や趣味のためのより多くの時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for family and hobbies",
+          "ja": "家族と趣味のための"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "S",
+      "en": "the number of sick days",
+      "ja": "病欠の日数が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of sick days",
+        "ja": "病欠の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "fell.",
+      "ja": "減った"
+     }
+    ],
+    "structure": "said の後の that 省略。最後の and の後は主語が the number に変わる。",
+    "ja": "従業員はストレスが減って家族や趣味に使える時間が増えたと話し、病欠の日数も減った。",
+    "points": [
+     {
+      "label": "the number of は単数",
+      "text": "中心語は number",
+      "chapter": "agreement"
+     },
+     {
+      "label": "feel + 形容詞の比較級",
+      "text": "less stressed は「以前より負担を感じない」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "After the trial, the majority of the participating companies decided to continue with the shorter week.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the trial,",
+      "ja": "試験の後、"
+     },
+     {
+      "role": "S",
+      "en": "the majority of the participating companies",
+      "ja": "参加企業の大多数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the participating companies",
+        "ja": "参加した企業の"
+       },
+       {
+        "role": "M",
+        "en": "participating",
+        "ja": "参加する",
+        "note": "現在分詞が companies を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "decided to continue",
+      "ja": "続けることに決めた"
+     },
+     {
+      "role": "M",
+      "en": "with the shorter week.",
+      "ja": "短い週の勤務を"
+     }
+    ],
+    "structure": "decide to do、continue with A で「A を続ける」。主語の中心は the majority。",
+    "ja": "試験の後、参加企業の大半が短縮勤務を続けることを決めた。",
+    "points": [
+     {
+      "label": "continue with",
+      "text": "「〜を引き続き行う」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the shorter week の the",
+      "text": "試験で使った短い週を指す",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Employers also noted an unexpected benefit: job advertisements that mentioned a four-day week attracted far more applicants than before, making it easier to recruit skilled workers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Employers",
+      "ja": "雇用主は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "noted",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "an unexpected benefit:",
+      "ja": "予想外の利点を"
+     },
+     {
+      "role": "同格",
+      "en": "job advertisements that mentioned a four-day week attracted far more applicants than before,",
+      "ja": "週4日勤務に触れた求人は以前よりはるかに多くの応募者を集めた",
+      "note": "コロンの後で benefit の中身",
+      "children": [
+       {
+        "role": "S",
+        "en": "job advertisements that mentioned a four-day week",
+        "ja": "週4日勤務を掲げた求人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "that mentioned a four-day week",
+          "ja": "週4日に言及した",
+          "note": "主格の関係代名詞節"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "attracted",
+        "ja": "引きつけた"
+       },
+       {
+        "role": "O",
+        "en": "far more applicants than before",
+        "ja": "以前よりはるかに多くの応募者を",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "比較級を強める"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "making it easier to recruit skilled workers.",
+      "ja": "熟練した人材を採用しやすくした",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "〜にして"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       },
+       {
+        "role": "真O",
+        "en": "to recruit skilled workers",
+        "ja": "熟練労働者を雇うことを"
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後が利点の説明で、完全な文になっている。making の意味上の主語は前の文の内容全体。",
+    "ja": "雇用主は予想外の利点にも気づいた。週4日勤務をうたった求人には以前よりはるかに多くの応募があり、熟練した人材を採用しやすくなったのだ。",
+    "points": [
+     {
+      "label": "far + 比較級",
+      "text": "far は「ずっと、はるかに」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "make it + 形容詞 + to do",
+      "text": "it は後ろの to 不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some managers were surprised to find that customers barely noticed the change.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some managers",
+      "ja": "一部の管理職は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "surprised to find that customers barely noticed the change.",
+      "ja": "顧客がほとんど変化に気づかなかったと知って驚いた",
+      "children": [
+       {
+        "role": "M",
+        "en": "to find that customers barely noticed the change",
+        "ja": "知って",
+        "note": "感情の原因を表す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to find",
+          "ja": "知って"
+         },
+         {
+          "role": "O",
+          "en": "that customers barely noticed the change",
+          "ja": "客がほぼ気づかないことを",
+          "children": [
+           {
+            "role": "S",
+            "en": "customers",
+            "ja": "顧客は"
+           },
+           {
+            "role": "M",
+            "en": "barely",
+            "ja": "ほとんど〜ない"
+           },
+           {
+            "role": "V",
+            "en": "noticed",
+            "ja": "気づいた"
+           },
+           {
+            "role": "O",
+            "en": "the change",
+            "ja": "その変化に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be surprised to do「〜して驚く」。barely は否定に近い意味。",
+    "ja": "顧客が変化にほとんど気づかなかったことを知り、驚いた管理職もいた。",
+    "points": [
+     {
+      "label": "感情の原因の不定詞",
+      "text": "surprised to find は「分かって驚く」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "barely",
+      "text": "「かろうじて〜」から「ほとんど〜ない」の意味",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, critics point out several limitations.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批評家は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘している"
+     },
+     {
+      "role": "O",
+      "en": "several limitations.",
+      "ja": "いくつかの限界を"
+     }
+    ],
+    "structure": "段落の話題文。これ以降が試験の弱点。",
+    "ja": "しかし、批判的な人々は、この結果にはいくつかの限界があると指摘している。",
+    "points": [
+     {
+      "label": "critic の意味",
+      "text": "ここは「批判する人」。評論家に限らない",
+      "chapter": "noun"
+     },
+     {
+      "label": "limitation",
+      "text": "「制約・限界」。可算名詞の複数形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The companies that joined the trial did so voluntarily, so they may have been especially suited to the change.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The companies that joined the trial",
+      "ja": "試験に参加した企業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that joined the trial",
+        "ja": "試験に参加した",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "joined",
+          "ja": "参加した"
+         },
+         {
+          "role": "O",
+          "en": "the trial",
+          "ja": "試験に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "did so",
+      "ja": "そうした"
+     },
+     {
+      "role": "M",
+      "en": "voluntarily,",
+      "ja": "自発的に"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "may have been",
+      "ja": "〜だったのかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "especially suited to the change.",
+      "ja": "変化にとりわけ向いていた",
+      "children": [
+       {
+        "role": "M",
+        "en": "to the change",
+        "ja": "変化に"
+       }
+      ]
+     }
+    ],
+    "structure": "did so は joined the trial の繰り返しを避けた代動詞。may have been は過去についての推量。",
+    "ja": "試験に参加した企業は自ら望んで参加したので、この変化にとくに適した会社だった可能性がある。",
+    "points": [
+     {
+      "label": "may have + 過去分詞",
+      "text": "「〜だったのかもしれない」という過去の推量",
+      "chapter": "modal"
+     },
+     {
+      "label": "do so",
+      "text": "前の動詞句(参加した)の代わり",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many were small businesses in fields such as marketing and technology, where work can be organized flexibly.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many",
+      "ja": "多くは"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "small businesses in fields such as marketing and technology, where work can be organized flexibly.",
+      "ja": "マーケティングや技術の分野の小企業。そこでは仕事を柔軟に組める",
+      "children": [
+       {
+        "role": "M",
+        "en": "in fields such as marketing and technology",
+        "ja": "〜のような分野の",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as marketing and technology",
+          "ja": "マーケティングや技術などの"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "where work can be organized flexibly",
+        "ja": "そこでは仕事が柔軟に組める",
+        "note": "非制限用法の関係副詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "work",
+          "ja": "仕事は"
+         },
+         {
+          "role": "V",
+          "en": "can be organized",
+          "ja": "組み立てられる"
+         },
+         {
+          "role": "M",
+          "en": "flexibly",
+          "ja": "柔軟に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Many は Many (of the companies)。, where の先行詞は fields。",
+    "ja": "その多くはマーケティングやテクノロジーなどの分野の小規模な企業で、そうした分野では仕事の進め方を柔軟に組める。",
+    "points": [
+     {
+      "label": "代名詞の many",
+      "text": "後ろの名詞を省いて「多くの企業」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "関係副詞 where",
+      "text": "場所だけでなく分野や状況も先行詞にできる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "It is less clear how a four-day week would work in industries such as healthcare, manufacturing, or retail, where staff must be present at fixed times.",
+    "pattern": "第2文型(SVC)(It is C + 疑問詞節)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "形式主語"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "less clear",
+      "ja": "より不明確"
+     },
+     {
+      "role": "真S",
+      "en": "how a four-day week would work in industries such as healthcare, manufacturing, or retail, where staff must be present at fixed times.",
+      "ja": "医療、製造、小売のような決まった時間に人が要る業界で週4日がどう機能するか",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "a four-day week",
+        "ja": "週4日制が"
+       },
+       {
+        "role": "V",
+        "en": "would work",
+        "ja": "機能するだろう"
+       },
+       {
+        "role": "M",
+        "en": "in industries such as healthcare, manufacturing, or retail",
+        "ja": "〜などの産業で"
+       },
+       {
+        "role": "M",
+        "en": "where staff must be present at fixed times",
+        "ja": "そこでは職員は決まった時間に居なければならない",
+        "note": "非制限用法の関係副詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "staff",
+          "ja": "職員は"
+         },
+         {
+          "role": "V",
+          "en": "must be",
+          "ja": "いなければならない"
+         },
+         {
+          "role": "C",
+          "en": "present",
+          "ja": "出勤して"
+         },
+         {
+          "role": "M",
+          "en": "at fixed times",
+          "ja": "決まった時間に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "It は how 節を指す形式主語。less clear は「前の例ほど明らかではない」。",
+    "ja": "医療、製造、小売のように、従業員が決まった時間に勤務しなければならない業種で週4日制がどう機能するのかは、それほどはっきりしない。",
+    "points": [
+     {
+      "label": "形式主語 It + 疑問詞節",
+      "text": "長い how 節を後ろに回している",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "would の仮定",
+      "text": "実際には試していないので「仮にやったら」の would",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Critics also note that six months may be too short to judge the long-term effects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "note",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that six months may be too short to judge the long-term effects.",
+      "ja": "6か月は長期の影響を判断するには短すぎるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "six months",
+        "ja": "6か月は"
+       },
+       {
+        "role": "V",
+        "en": "may be",
+        "ja": "〜かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "too short",
+        "ja": "短すぎる"
+       },
+       {
+        "role": "M",
+        "en": "to judge the long-term effects",
+        "ja": "長期的な影響を判断するには",
+        "children": [
+         {
+          "role": "V",
+          "en": "to judge",
+          "ja": "判断する"
+         },
+         {
+          "role": "O",
+          "en": "the long-term effects",
+          "ja": "長期の影響を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "too ... to do で「〜するには…すぎる」。six months はひとまとまりの期間なので、形は複数でも単数扱いにもなる。",
+    "ja": "批判する人々は、長期的な影響を判断するには6か月では短すぎるかもしれないとも指摘している。",
+    "points": [
+     {
+      "label": "too A to do",
+      "text": "「A すぎて〜できない」という否定の意味を含む",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "note の意味",
+      "text": "「述べる・指摘する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some employees may work especially hard at first because they want the trial to succeed, but this enthusiasm may not last.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some employees",
+      "ja": "一部の社員は"
+     },
+     {
+      "role": "V",
+      "en": "may work",
+      "ja": "働くかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "especially hard",
+      "ja": "特に熱心に"
+     },
+     {
+      "role": "M",
+      "en": "at first",
+      "ja": "最初のうちは"
+     },
+     {
+      "role": "M",
+      "en": "because they want the trial to succeed,",
+      "ja": "試験を成功させたいと思っているから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "want",
+        "ja": "望む"
+       },
+       {
+        "role": "O",
+        "en": "the trial",
+        "ja": "試験が"
+       },
+       {
+        "role": "C",
+        "en": "to succeed",
+        "ja": "成功することを"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this enthusiasm",
+      "ja": "この熱意は"
+     },
+     {
+      "role": "V",
+      "en": "may not last.",
+      "ja": "続かないかもしれない"
+     }
+    ],
+    "structure": "want O to do「O が〜することを望む」。but の後の last は動詞。",
+    "ja": "試験を成功させたいという思いから、最初は特に熱心に働く社員がいるかもしれないが、その意欲は長続きしないかもしれない。",
+    "points": [
+     {
+      "label": "want O to do",
+      "text": "第5文型。「O に〜してほしい」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "last の動詞",
+      "text": "「続く」。「最後の」ではない",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To make the shorter week work, many companies changed the way they operated.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To make the shorter week work,",
+      "ja": "短い週をうまく機能させるために、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To make",
+        "ja": "〜させるために"
+       },
+       {
+        "role": "O",
+        "en": "the shorter week",
+        "ja": "短い週を"
+       },
+       {
+        "role": "C",
+        "en": "work",
+        "ja": "うまくいくように",
+        "note": "make O 原形"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many companies",
+      "ja": "多くの企業は"
+     },
+     {
+      "role": "V",
+      "en": "changed",
+      "ja": "変えた"
+     },
+     {
+      "role": "O",
+      "en": "the way they operated.",
+      "ja": "自分たちの業務の進め方を",
+      "children": [
+       {
+        "role": "M",
+        "en": "they operated",
+        "ja": "会社が運営していた",
+        "note": "the way の後の関係詞が省略"
+       }
+      ]
+     }
+    ],
+    "structure": "make O work(O をうまくいかせる)。the way S V は「S が V するやり方」で、how に置き換えられる。",
+    "ja": "短い週勤務をうまく機能させるため、多くの企業は仕事の進め方を変えた。",
+    "points": [
+     {
+      "label": "make + O + 原形",
+      "text": "使役。work はここで「うまく回る」",
+      "chapter": "verb"
+     },
+     {
+      "label": "the way S V",
+      "text": "how は併用しない",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "They reduced the number and length of meetings, set times when employees could work without interruptions, and used technology to automate routine tasks.",
+    "pattern": "第3文型(SVO)(述語が3つ並ぶ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "reduced",
+      "ja": "減らした"
+     },
+     {
+      "role": "O",
+      "en": "the number and length of meetings,",
+      "ja": "会議の回数と長さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of meetings",
+        "ja": "会議の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "set",
+      "ja": "定めた"
+     },
+     {
+      "role": "O",
+      "en": "times when employees could work without interruptions,",
+      "ja": "社員が邪魔されずに働ける時間帯を",
+      "children": [
+       {
+        "role": "M",
+        "en": "when employees could work without interruptions",
+        "ja": "〜できる",
+        "note": "関係副詞節。times を説明",
+        "children": [
+         {
+          "role": "S",
+          "en": "employees",
+          "ja": "社員が"
+         },
+         {
+          "role": "V",
+          "en": "could work",
+          "ja": "働けた"
+         },
+         {
+          "role": "M",
+          "en": "without interruptions",
+          "ja": "中断されずに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "used",
+      "ja": "使った"
+     },
+     {
+      "role": "O",
+      "en": "technology",
+      "ja": "技術を"
+     },
+     {
+      "role": "M",
+      "en": "to automate routine tasks.",
+      "ja": "定型業務を自動化するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to automate",
+        "ja": "自動化するために"
+       },
+       {
+        "role": "O",
+        "en": "routine tasks",
+        "ja": "決まった作業を"
+       }
+      ]
+     }
+    ],
+    "structure": "They reduced ..., set ..., and used ... の3つの動作が並ぶ。set はここでは過去形。",
+    "ja": "会議の回数と時間を減らし、社員が邪魔されずに仕事をできる時間帯を設け、定型業務の自動化に技術を活用した。",
+    "points": [
+     {
+      "label": "set の過去形",
+      "text": "set-set-set。前後の reduced, used から過去と分かる",
+      "chapter": "verb"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "to automate は「〜するために」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some experts suggest that these changes, rather than the extra day off itself, may be the main reason for the improvements in productivity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that these changes, rather than the extra day off itself, may be the main reason for the improvements in productivity.",
+      "ja": "追加の休日そのものよりも、こうした変更が生産性向上の主な理由かもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "these changes",
+        "ja": "これらの変化が"
+       },
+       {
+        "role": "挿入",
+        "en": "rather than the extra day off itself",
+        "ja": "追加の休日それ自体よりもむしろ"
+       },
+       {
+        "role": "V",
+        "en": "may be",
+        "ja": "〜かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "the main reason for the improvements in productivity",
+        "ja": "生産性向上の主な理由",
+        "children": [
+         {
+          "role": "M",
+          "en": "for the improvements in productivity",
+          "ja": "生産性の改善の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "these changes と may be の間に rather than の挿入がある。これを飛ばすと changes may be the reason。",
+    "ja": "一部の専門家は、生産性が向上した主な理由は、休日が1日増えたこと自体よりも、こうした変更にあるのではないかと指摘している。",
+    "points": [
+     {
+      "label": "A rather than B",
+      "text": "「B ではなく A」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "suggest が「示唆する」の時",
+      "text": "that 節は普通の時制。提案の意味なら原形になる",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "If so, even companies that keep a five-day week might benefit from adopting similar practices.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If so,",
+      "ja": "もしそうなら、"
+     },
+     {
+      "role": "S",
+      "en": "even companies that keep a five-day week",
+      "ja": "週5日を続ける企業でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "that keep a five-day week",
+        "ja": "5日勤務を続ける",
+        "note": "主格の関係代名詞節"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might benefit",
+      "ja": "恩恵を受けるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "from adopting similar practices.",
+      "ja": "似たやり方を取り入れることで",
+      "children": [
+       {
+        "role": "V",
+        "en": "adopting",
+        "ja": "採用すること"
+       },
+       {
+        "role": "O",
+        "en": "similar practices",
+        "ja": "同様の取り組みを"
+       }
+      ]
+     }
+    ],
+    "structure": "If so は前の内容を「もしそうなら」と受ける省略表現。benefit from doing で「〜することで利益を得る」。",
+    "ja": "もしそうなら、週5日勤務を続ける企業でも、同様の取り組みを導入することで利益を得られるかもしれない。",
+    "points": [
+     {
+      "label": "If so",
+      "text": "so が前の文全体の代わりになる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "might の控えめさ",
+      "text": "may より可能性を弱く述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some companies that tried the four-day week also found that it required careful coordination with clients, who expected to be able to contact staff on any weekday.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some companies that tried the four-day week",
+      "ja": "週4日を試した一部の企業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that tried the four-day week",
+        "ja": "週4日を試した",
+        "note": "主格の関係代名詞節"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "that it required careful coordination with clients, who expected to be able to contact staff on any weekday.",
+      "ja": "それには顧客との綿密な調整が必要だと。顧客はどの平日も社員に連絡できると期待していた",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(週4日制)は"
+       },
+       {
+        "role": "V",
+        "en": "required",
+        "ja": "必要とした"
+       },
+       {
+        "role": "O",
+        "en": "careful coordination with clients",
+        "ja": "顧客との注意深い調整を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with clients",
+          "ja": "顧客との"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "who expected to be able to contact staff on any weekday",
+        "ja": "その顧客は平日のいつでも職員に連絡できると思っていた",
+        "note": "非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "顧客は"
+         },
+         {
+          "role": "V",
+          "en": "expected",
+          "ja": "期待していた"
+         },
+         {
+          "role": "O",
+          "en": "to be able to contact staff on any weekday",
+          "ja": "どの平日でも社員と連絡がとれることを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "found that 節の中の clients を , who が後から説明する。expect to be able to do は「〜できると思っている」。",
+    "ja": "週4日制を試した企業の中には、平日ならいつでも担当者と連絡が取れると期待する顧客との、綿密な調整が必要だと分かった会社もあった。",
+    "points": [
+     {
+      "label": "be able to の不定詞",
+      "text": "不定詞では can が使えないので be able to",
+      "chapter": "modal"
+     },
+     {
+      "label": "any weekday",
+      "text": "肯定文の any は「どの〜でも」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Many solved this by having employees take different days off.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many",
+      "ja": "多くの企業は"
+     },
+     {
+      "role": "V",
+      "en": "solved",
+      "ja": "解決した"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "この問題を"
+     },
+     {
+      "role": "M",
+      "en": "by having employees take different days off.",
+      "ja": "社員に別々の日に休ませることで",
+      "children": [
+       {
+        "role": "V",
+        "en": "having",
+        "ja": "させること"
+       },
+       {
+        "role": "O",
+        "en": "employees",
+        "ja": "社員に"
+       },
+       {
+        "role": "C",
+        "en": "take different days off",
+        "ja": "違う日を休みに取る",
+        "note": "have O 原形"
+       }
+      ]
+     }
+    ],
+    "structure": "have O do は「O に〜してもらう」の使役。take a day off は「1日休む」。",
+    "ja": "多くの企業は、社員に別々の曜日を休みにしてもらうことでこの問題を解決した。",
+    "points": [
+     {
+      "label": "使役の have",
+      "text": "have + 人 + 原形。強制よりも「そうしてもらう」の感じ",
+      "chapter": "verb"
+     },
+     {
+      "label": "take + 日 + off",
+      "text": "「〜日休みを取る」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

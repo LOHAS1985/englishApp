@@ -1,0 +1,681 @@
+{
+ "id": "r0119",
+ "paragraphs": [
+  [
+   {
+    "en": "Diamonds have long been valued for their rarity.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Diamonds",
+      "ja": "ダイヤモンドは"
+     },
+     {
+      "role": "V",
+      "en": "have long been valued",
+      "ja": "長い間、価値を認められてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "for their rarity.",
+      "ja": "希少性ゆえに"
+     }
+    ],
+    "structure": "受動態の単文。have と been の間に long(長い間)が入っている。for は評価の理由を表す。",
+    "ja": "ダイヤモンドは、その希少さゆえに長く珍重されてきた。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "have been valued は過去から今まで「価値があるとされ続けている」という継続。次の文の Today との対比の出発点",
+      "chapter": "tense"
+     },
+     {
+      "label": "be valued for",
+      "text": "「〜の点で評価される」。for の後に評価される理由を置く",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Today, however, scientists can produce diamonds in laboratories that are practically identical to natural ones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "can produce",
+      "ja": "作ることができる"
+     },
+     {
+      "role": "O",
+      "en": "diamonds in laboratories that are practically identical to natural ones.",
+      "ja": "天然のものとほぼ同じダイヤモンドを研究室で",
+      "children": [
+       {
+        "role": "O",
+        "en": "diamonds",
+        "ja": "ダイヤモンドを"
+       },
+       {
+        "role": "M",
+        "en": "in laboratories",
+        "ja": "研究室で",
+        "note": "can produce にかかる場所の句。diamonds と関係詞節の間に割り込んでいる"
+       },
+       {
+        "role": "M",
+        "en": "that are practically identical to natural ones",
+        "ja": "天然ものと実質的に同じ",
+        "note": "先行詞は diamonds の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(そのダイヤは)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "practically identical to natural ones",
+          "ja": "天然のものと実質的に同一",
+          "children": [
+           {
+            "role": "M",
+            "en": "practically",
+            "ja": "事実上",
+            "note": "identical を弱めて修飾"
+           },
+           {
+            "role": "M",
+            "en": "to natural ones",
+            "ja": "天然のものに",
+            "note": "identical to の「比べる相手」"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that の先行詞は直前の laboratories ではなく diamonds。後ろの are practically identical to natural ones(天然物と同じ)の内容から分かる。in laboratories がはさまって先行詞と関係詞が離れている点がつまずきどころ。",
+    "ja": "しかし今日では、科学者は天然のものとほとんど変わらないダイヤモンドを研究室で作ることができる。",
+    "points": [
+     {
+      "label": "先行詞から離れた関係代名詞",
+      "text": "diamonds ... that の形。直前の名詞に決めつけず、動詞 are と意味が合う名詞を探す",
+      "chapter": "relative"
+     },
+     {
+      "label": "代名詞 ones",
+      "text": "natural ones = natural diamonds。複数の可算名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "They have the same chemical structure and hardness, and even experts need special equipment to tell them apart.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは",
+      "note": "人工ダイヤを指す"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "the same chemical structure and hardness,",
+      "ja": "同じ化学構造と硬さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "the same",
+        "ja": "同じ",
+        "note": "「天然ものと同じ」の相手は前の文から分かるので省略"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "even experts",
+      "ja": "専門家でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "〜でさえ",
+        "note": "experts を強調"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "need",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "special equipment",
+      "ja": "特別な装置を"
+     },
+     {
+      "role": "M",
+      "en": "to tell them apart.",
+      "ja": "それらを見分けるために",
+      "note": "不定詞の副詞的用法(目的)",
+      "children": [
+       {
+        "role": "V",
+        "en": "to tell them apart",
+        "ja": "見分けるために",
+        "note": "tell ... apart で「区別する」"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それら(人工と天然)を",
+        "note": "代名詞は tell と apart の間に置く"
+       }
+      ]
+     }
+    ],
+    "structure": "2つの文を and で結ぶ。後半の to tell them apart は special equipment を修飾するとも読めるが、「見分けるために装置が要る」という目的の関係。them は人工ダイヤと天然ダイヤの両方をまとめて指す。",
+    "ja": "人工のものは天然ものと同じ化学構造と硬さを持ち、専門家でも見分けるには特殊な装置が必要である。",
+    "points": [
+     {
+      "label": "tell A apart",
+      "text": "「A を見分ける」。代名詞が目的語のときは tell them apart の語順になる",
+      "chapter": "verb"
+     },
+     {
+      "label": "目的の to 不定詞",
+      "text": "「見分けるには」と条件のように訳すと自然になる",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Lab-grown diamonds are usually much cheaper than mined diamonds, and their popularity has grown rapidly, especially among younger buyers.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lab-grown diamonds",
+      "ja": "研究室で作られたダイヤは",
+      "children": [
+       {
+        "role": "M",
+        "en": "Lab-grown",
+        "ja": "研究室育ちの",
+        "note": "「名詞+過去分詞」の複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "usually",
+      "ja": "通常"
+     },
+     {
+      "role": "C",
+      "en": "much cheaper than mined diamonds,",
+      "ja": "採掘されたダイヤよりずっと安く、",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "はるかに",
+        "note": "比較級 cheaper を強調"
+       },
+       {
+        "role": "M",
+        "en": "than mined diamonds",
+        "ja": "採掘ダイヤより",
+        "note": "mined は「掘り出された」の過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "their popularity",
+      "ja": "その人気は"
+     },
+     {
+      "role": "V",
+      "en": "has grown",
+      "ja": "高まってきた",
+      "note": "grow は自動詞"
+     },
+     {
+      "role": "M",
+      "en": "rapidly,",
+      "ja": "急速に、"
+     },
+     {
+      "role": "M",
+      "en": "especially among younger buyers.",
+      "ja": "特に若い購入者の間で",
+      "children": [
+       {
+        "role": "M",
+        "en": "among younger buyers",
+        "ja": "若い購入者の間で",
+        "note": "younger は「比較的若い層」"
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は現在の一般的な事実(are)、後は過去から今への変化(has grown)。especially 以下はどの層で人気が伸びたかの補足。",
+    "ja": "人工ダイヤはたいてい採掘されたダイヤよりはるかに安く、特に若い購入者の間で急速に人気が高まっている。",
+    "points": [
+     {
+      "label": "比較級の強調 much",
+      "text": "比較級は very ではなく much, far, a lot などで強める",
+      "chapter": "comparison"
+     },
+     {
+      "label": "grow の現在完了",
+      "text": "has grown は「増えて今に至る」。rapidly がその伸び方を示す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Many of these consumers say they prefer lab-grown stones because mining can damage the environment and has sometimes been linked to poor working conditions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of these consumers",
+      "ja": "こうした消費者の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these consumers",
+        "ja": "これらの消費者のうちの",
+        "note": "Many の範囲を示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "they prefer lab-grown stones because mining can damage the environment and has sometimes been linked to poor working conditions.",
+      "ja": "採掘は環境を壊すことがあり、劣悪な労働環境と結び付けられたこともあるので、人工の石を好むと",
+      "note": "say の後の that が省略されている",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分たちは"
+       },
+       {
+        "role": "V",
+        "en": "prefer",
+        "ja": "より好む"
+       },
+       {
+        "role": "O",
+        "en": "lab-grown stones",
+        "ja": "人工の石を"
+       },
+       {
+        "role": "M",
+        "en": "because mining can damage the environment and has sometimes been linked to poor working conditions",
+        "ja": "採掘は環境を傷つけうるし、劣悪な労働条件と関連付けられたこともあるから",
+        "note": "理由の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "mining",
+          "ja": "採掘は",
+          "note": "動名詞由来の名詞"
+         },
+         {
+          "role": "V",
+          "en": "can damage",
+          "ja": "損なうことがある"
+         },
+         {
+          "role": "O",
+          "en": "the environment",
+          "ja": "環境を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "has sometimes been linked",
+          "ja": "時に結び付けられてきた",
+          "note": "現在完了の受動態"
+         },
+         {
+          "role": "M",
+          "en": "to poor working conditions",
+          "ja": "劣悪な労働環境に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Many ... say (that) they prefer X because ...。because 節の主語 mining に、can damage と has been linked の2つの述語が and で並ぶ。has の前に主語が無いのは mining が共通だから。",
+    "ja": "こうした消費者の多くは、採掘は環境を損なうことがあり、また劣悪な労働環境との関係が指摘されたこともあるので、人工の石を選ぶと言う。",
+    "points": [
+     {
+      "label": "that の省略",
+      "text": "say の直後に they ... と S+V が来るのは、接続詞 that が省かれた形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be linked to",
+      "text": "「〜と関連がある(とされる)」。sometimes を入れて、すべての採掘がそうではないと限定している",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "On the other hand, the traditional diamond industry argues that natural diamonds have a unique history that makes them more meaningful as gifts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On the other hand,",
+      "ja": "その一方で、",
+      "note": "人工を支持する意見と対比する"
+     },
+     {
+      "role": "S",
+      "en": "the traditional diamond industry",
+      "ja": "昔ながらのダイヤ業界は"
+     },
+     {
+      "role": "V",
+      "en": "argues",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that natural diamonds have a unique history that makes them more meaningful as gifts.",
+      "ja": "天然ダイヤには、贈り物としてより意味深いものにする独自の歴史があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "argues の目的語を作る"
+       },
+       {
+        "role": "S",
+        "en": "natural diamonds",
+        "ja": "天然ダイヤは"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "a unique history that makes them more meaningful as gifts",
+        "ja": "それらを贈り物としてより意味のあるものにする独特の歴史を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that makes them more meaningful as gifts",
+          "ja": "それらをより意味深くする",
+          "note": "history を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その歴史が)",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "makes",
+            "ja": "〜にする"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "それらを",
+            "note": "天然ダイヤ"
+           },
+           {
+            "role": "C",
+            "en": "more meaningful",
+            "ja": "より意味のある状態に"
+           },
+           {
+            "role": "M",
+            "en": "as gifts",
+            "ja": "贈り物として"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that が2回出るが働きが違う。1つ目は「〜ということ」の接続詞、2つ目は history を先行詞とする関係代名詞。2つ目の節の中は make O C の第5文型。",
+    "ja": "一方、従来のダイヤモンド業界は、天然ダイヤには唯一無二の歴史があり、だからこそ贈り物としてより特別な意味を持つと主張している。",
+    "points": [
+     {
+      "label": "接続詞の that と関係代名詞の that",
+      "text": "後ろが完全な文なら接続詞、主語や目的語が欠けていれば関係代名詞。2つ目は makes の主語が欠けている",
+      "chapter": "relative"
+     },
+     {
+      "label": "make O C",
+      "text": "「O を C にする」。歴史のおかげで天然ダイヤが特別になる、という因果を表す",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The rise of lab-grown diamonds has caused the prices of both types to fall.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The rise of lab-grown diamonds",
+      "ja": "人工ダイヤの台頭は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of lab-grown diamonds",
+        "ja": "人工ダイヤの",
+        "note": "何が台頭したのか"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has caused",
+      "ja": "引き起こした"
+     },
+     {
+      "role": "O",
+      "en": "the prices of both types",
+      "ja": "両方の種類の価格が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of both types",
+        "ja": "両タイプの",
+        "note": "天然と人工の両方"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "to fall.",
+      "ja": "下がるという状態を",
+      "note": "to 不定詞が目的格補語"
+     }
+    ],
+    "structure": "cause O to do(O が〜する原因になる)。the prices が fall の意味上の主語になる。主語の The rise は「台頭」という名詞。",
+    "ja": "人工ダイヤの台頭により、両方のダイヤモンドの価格が下がっている。",
+    "points": [
+     {
+      "label": "cause O to do",
+      "text": "「O に〜させる(原因となる)」。無生物の主語とよく使い、「〜のせいで O が…する」と訳す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "名詞の rise と動詞の fall",
+      "text": "rise は「台頭」、後ろの fall は価格の「下落」。同じ文で上下が逆の対象を述べている",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some analysts believe that, in the future, diamonds may lose their special status, becoming affordable accessories rather than rare luxury items.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some analysts",
+      "ja": "一部のアナリストは"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that, in the future, diamonds may lose their special status, becoming affordable accessories rather than rare luxury items.",
+      "ja": "将来、ダイヤは特別な地位を失い、希少なぜいたく品ではなく手の届く装飾品になるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "in the future",
+        "ja": "将来は",
+        "note": "that の直後に割り込む時の句"
+       },
+       {
+        "role": "S",
+        "en": "diamonds",
+        "ja": "ダイヤは"
+       },
+       {
+        "role": "V",
+        "en": "may lose",
+        "ja": "失うかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "their special status",
+        "ja": "その特別な地位を"
+       },
+       {
+        "role": "M",
+        "en": "becoming affordable accessories rather than rare luxury items",
+        "ja": "そして希少な高級品ではなく手頃な装飾品になる",
+        "note": "分詞構文(結果)",
+        "children": [
+         {
+          "role": "V",
+          "en": "becoming",
+          "ja": "〜になって"
+         },
+         {
+          "role": "C",
+          "en": "affordable accessories",
+          "ja": "手の届くアクセサリーに"
+         },
+         {
+          "role": "M",
+          "en": "rather than rare luxury items",
+          "ja": "珍しいぜいたく品というより"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe の目的語は that 以下全部。that の直後のコンマにはさまれた in the future を飛ばすと diamonds may lose が見える。コンマ+becoming は「その結果〜になる」と前の内容を受ける分詞構文。",
+    "ja": "一部のアナリストは、将来ダイヤモンドは特別な地位を失い、希少な高級品ではなく、手軽に買えるアクセサリーになるかもしれないと考えている。",
+    "points": [
+     {
+      "label": "結果を表す分詞構文",
+      "text": ", becoming ... は and may become ... と同じ。意味上の主語は diamonds",
+      "chapter": "participle"
+     },
+     {
+      "label": "A rather than B",
+      "text": "「B ではなく A」。前に出た A が後の姿、B がこれまでの姿",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1935 @@
+{
+ "id": "r0295",
+ "paragraphs": [
+  [
+   {
+    "en": "In a number of countries, voting is not just a right but a duty.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a number of countries,",
+      "ja": "いくつもの国では"
+     },
+     {
+      "role": "S",
+      "en": "voting",
+      "ja": "投票することは",
+      "note": "動名詞が主語"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not just a right but a duty.",
+      "ja": "単なる権利ではなく義務でもある"
+     }
+    ],
+    "structure": "not just A but (also) B の形で C が2つ並ぶ。強調されるのは後ろの a duty。",
+    "ja": "いくつもの国では、投票は単なる権利ではなく義務である。",
+    "points": [
+     {
+      "label": "not just A but B",
+      "text": "「A だけでなく B でもある」。not only A but also B と同じ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a number of",
+      "text": "「いくつもの」。the number of(〜の数)と区別する",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In Australia, for example, citizens who fail to cast a ballot in federal elections without a valid reason may receive a small fine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Australia,",
+      "ja": "オーストラリアでは"
+     },
+     {
+      "role": "M",
+      "en": "for example,",
+      "ja": "たとえば",
+      "note": "前の文の「義務」の具体例"
+     },
+     {
+      "role": "S",
+      "en": "citizens who fail to cast a ballot in federal elections without a valid reason",
+      "ja": "正当な理由なく連邦選挙で投票しない国民は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who fail to cast a ballot in federal elections without a valid reason",
+        "ja": "連邦の選挙で正当な理由もなく票を投じない",
+        "note": "citizens を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その国民は"
+         },
+         {
+          "role": "V",
+          "en": "fail to cast",
+          "ja": "投じない"
+         },
+         {
+          "role": "O",
+          "en": "a ballot",
+          "ja": "票を"
+         },
+         {
+          "role": "M",
+          "en": "in federal elections",
+          "ja": "連邦選挙で"
+         },
+         {
+          "role": "M",
+          "en": "without a valid reason",
+          "ja": "正当な理由なしに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may receive",
+      "ja": "受けることがある"
+     },
+     {
+      "role": "O",
+      "en": "a small fine.",
+      "ja": "少額の罰金を"
+     }
+    ],
+    "structure": "主語 citizens に who 節(reason まで)が付き、may receive が本当の動詞。",
+    "ja": "たとえばオーストラリアでは、正当な理由なく連邦選挙で投票しなかった国民には、少額の罰金が科されることがある。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "ここは失敗ではなく「〜しない」。義務を怠るという含み",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "cast a ballot",
+      "text": "「票を投じる」という決まった結びつき。cast は過去形も cast",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Supporters of such laws argue that compulsory voting produces governments that better reflect the views of the whole population, rather than only the most motivated groups.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of such laws",
+      "ja": "そうした法律の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such laws",
+        "ja": "そのような法律の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that compulsory voting produces governments that better reflect the views of the whole population, rather than only the most motivated groups.",
+      "ja": "義務投票は、最も熱心な集団だけでなく国民全体の意見をよりよく反映する政府を生むと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "compulsory voting",
+        "ja": "義務投票は"
+       },
+       {
+        "role": "V",
+        "en": "produces",
+        "ja": "生み出す"
+       },
+       {
+        "role": "O",
+        "en": "governments that better reflect the views of the whole population, rather than only the most motivated groups",
+        "ja": "最も意欲的な集団だけより国民全体の見解をよく映す政府を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that better reflect the views of the whole population",
+          "ja": "国民全体の考えをよりよく反映する",
+          "note": "governments を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その政府は"
+           },
+           {
+            "role": "V",
+            "en": "better reflect",
+            "ja": "よりよく反映する"
+           },
+           {
+            "role": "O",
+            "en": "the views of the whole population",
+            "ja": "全人口の意見を"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "rather than only the most motivated groups",
+          "ja": "最も熱心な層だけではなく",
+          "note": "the whole population と対比"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that の中に、もう1つ governments を修飾する that 節が入る二重構造。1つ目の that は接続詞、2つ目は主格の関係代名詞。",
+    "ja": "こうした法律の支持者は、義務投票制は、特に熱心な層の意見だけでなく国民全体の意見をよりよく反映する政府を生むと主張している。",
+    "points": [
+     {
+      "label": "2種類の that",
+      "text": "argue that の後は文が完全、governments that の後は主語が欠けている",
+      "chapter": "relative"
+     },
+     {
+      "label": "better の位置",
+      "text": "reflect better の副詞 better が動詞の前に出た形",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Critics, however, question whether forcing people to participate can really strengthen democracy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics,",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "question",
+      "ja": "疑問を投げかける"
+     },
+     {
+      "role": "O",
+      "en": "whether forcing people to participate can really strengthen democracy.",
+      "ja": "参加を強制することで本当に民主主義が強まるのかどうかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "forcing people to participate",
+        "ja": "人々に参加を強制することが",
+        "note": "動名詞句が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "forcing",
+          "ja": "強いること"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々に"
+         },
+         {
+          "role": "C",
+          "en": "to participate",
+          "ja": "参加するように",
+          "note": "force O to do"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can really strengthen",
+        "ja": "本当に強くできる"
+       },
+       {
+        "role": "O",
+        "en": "democracy",
+        "ja": "民主主義を"
+       }
+      ]
+     }
+    ],
+    "structure": "question は「疑う」という他動詞で、目的語が whether 節。節の主語は forcing people to participate の全体。",
+    "ja": "しかし批判派は、人々に参加を強いることで本当に民主主義が強くなるのか疑問視している。",
+    "points": [
+     {
+      "label": "question whether",
+      "text": "「〜かどうか疑う」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "force O to do",
+      "text": "「O に無理やり〜させる」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The strongest argument for compulsion concerns turnout inequality.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The strongest argument for compulsion",
+      "ja": "強制を支持する最も強力な論拠は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for compulsion",
+        "ja": "義務化に賛成する",
+        "note": "for は「賛成の」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "concerns",
+      "ja": "〜に関するものだ"
+     },
+     {
+      "role": "O",
+      "en": "turnout inequality.",
+      "ja": "投票率の格差"
+     }
+    ],
+    "structure": "concerns はここでは動詞「〜に関係する」。名詞の「懸念」と取らない。",
+    "ja": "義務化を支持する最も強い論拠は、投票率の不平等に関するものである。",
+    "points": [
+     {
+      "label": "concern の動詞用法",
+      "text": "「〜に関わる、〜を扱う」。主語が単数なので -s",
+      "chapter": "verb"
+     },
+     {
+      "label": "turnout",
+      "text": "「投票者数・投票率」。turn out(繰り出す)から来た名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In voluntary systems, people with higher incomes, more education, and stable housing tend to vote in greater numbers.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In voluntary systems,",
+      "ja": "任意投票の制度では"
+     },
+     {
+      "role": "S",
+      "en": "people with higher incomes, more education, and stable housing",
+      "ja": "所得が高く、教育を多く受け、住まいが安定した人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with higher incomes, more education, and stable housing",
+        "ja": "高収入・高学歴・安定した住居を持つ",
+        "note": "people を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tend to vote",
+      "ja": "投票する傾向がある"
+     },
+     {
+      "role": "M",
+      "en": "in greater numbers.",
+      "ja": "より多く"
+     }
+    ],
+    "structure": "with の目的語が3つ並ぶ。in greater numbers は「より多くの人数が」という形で、vote を説明する。",
+    "ja": "任意投票の制度では、所得や学歴が高く住居の安定している人ほど、多く投票する傾向がある。",
+    "points": [
+     {
+      "label": "in great numbers",
+      "text": "「大勢で」。比較級 greater でほかの層との比較を示す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "tend to do",
+      "text": "断定を避けて一般的な傾向を述べる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "As a result, politicians may focus their attention on the concerns of these groups while neglecting younger voters or residents of poorer neighborhoods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "politicians",
+      "ja": "政治家は"
+     },
+     {
+      "role": "V",
+      "en": "may focus",
+      "ja": "集中させるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "their attention",
+      "ja": "関心を"
+     },
+     {
+      "role": "M",
+      "en": "on the concerns of these groups",
+      "ja": "これらの集団の関心事に",
+      "note": "focus A on B の B",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these groups",
+        "ja": "これらの層の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "while neglecting younger voters or residents of poorer neighborhoods.",
+      "ja": "その一方で若い有権者や貧しい地域の住民をおろそかにして",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜しながら",
+        "note": "後ろに they are が省かれている"
+       },
+       {
+        "role": "V",
+        "en": "neglecting",
+        "ja": "軽視して"
+       },
+       {
+        "role": "O",
+        "en": "younger voters or residents of poorer neighborhoods",
+        "ja": "若い有権者や貧しい地区の住民を"
+       }
+      ]
+     }
+    ],
+    "structure": "focus A on B + while doing(対比)。concerns はここでは名詞「関心事」で、前の文章の concerns(動詞)と品詞が違う。",
+    "ja": "その結果、政治家はこうした層の関心事にばかり注意を向け、若い有権者や貧しい地域の住民をおろそかにするおそれがある。",
+    "points": [
+     {
+      "label": "while doing",
+      "text": "「〜する一方で」。主節と対照的な行動を示す",
+      "chapter": "participle"
+     },
+     {
+      "label": "focus A on B",
+      "text": "「A を B に向ける」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When voting becomes mandatory, the pool of voters becomes broader, and candidates have a reason to appeal to people they would otherwise ignore.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When voting becomes mandatory,",
+      "ja": "投票が義務になると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "voting",
+        "ja": "投票が"
+       },
+       {
+        "role": "V",
+        "en": "becomes",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "mandatory",
+        "ja": "義務に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the pool of voters",
+      "ja": "投票者の集まりは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of voters",
+        "ja": "有権者の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "becomes",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "broader,",
+      "ja": "より幅広く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "candidates",
+      "ja": "候補者は"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "a reason to appeal to people they would otherwise ignore.",
+      "ja": "そうでなければ無視するような人々に訴える理由を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to appeal to people they would otherwise ignore",
+        "ja": "本来なら目を向けない人に働きかけるという",
+        "note": "reason を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to appeal to",
+          "ja": "訴えかける"
+         },
+         {
+          "role": "O",
+          "en": "people they would otherwise ignore",
+          "ja": "さもなければ無視する人々に",
+          "children": [
+           {
+            "role": "M",
+            "en": "they would otherwise ignore",
+            "ja": "彼らが普通なら相手にしない",
+            "note": "people を限定する節(目的格の関係代名詞の省略)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の後に、becomes broader と have a reason の2つの節が and で並ぶ。people の直後の they は新しい節の主語。",
+    "ja": "投票が義務になると有権者の層が広がり、候補者には、そうでなければ無視するであろう人々にも訴えかける理由が生まれる。",
+    "points": [
+     {
+      "label": "otherwise と would",
+      "text": "otherwise は「そうでなければ」で仮定の条件を含むので would が使われる",
+      "chapter": "mood"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "people (whom) they would ignore。名詞 + 主語 + 動詞の並びで気づく",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers have found that compulsory voting narrows the gap in turnout between rich and poor.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that compulsory voting narrows the gap in turnout between rich and poor.",
+      "ja": "義務投票は富裕層と貧困層の投票率の差を縮めると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "compulsory voting",
+        "ja": "義務投票は"
+       },
+       {
+        "role": "V",
+        "en": "narrows",
+        "ja": "狭める"
+       },
+       {
+        "role": "O",
+        "en": "the gap in turnout between rich and poor",
+        "ja": "貧富の間の投票率の差を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in turnout",
+          "ja": "投票率における",
+          "note": "何の差か"
+         },
+         {
+          "role": "M",
+          "en": "between rich and poor",
+          "ja": "富める人と貧しい人の間の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have found that S V O。gap に in(分野)と between(どの間)の2つの修飾が付く。",
+    "ja": "一部の研究者は、義務投票制が富裕層と貧困層の投票率の差を縮めることを明らかにしている。",
+    "points": [
+     {
+      "label": "rich and poor",
+      "text": "対にして並べる場合は冠詞を省くことがある",
+      "chapter": "article"
+     },
+     {
+      "label": "現在形 narrows",
+      "text": "一般的に成り立つ事実として述べるので、found の後でも現在形",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Opponents see the issue differently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Opponents",
+      "ja": "反対派は"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見る"
+     },
+     {
+      "role": "O",
+      "en": "the issue",
+      "ja": "この問題を"
+     },
+     {
+      "role": "M",
+      "en": "differently.",
+      "ja": "違ったふうに"
+     }
+    ],
+    "structure": "ここから反対意見に移る段落の冒頭文。differently は「賛成派とは違って」。",
+    "ja": "反対派はこの問題を違った角度から見ている。",
+    "points": [
+     {
+      "label": "see の意味",
+      "text": "「見る」ではなく「捉える、考える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "比較対象の省略",
+      "text": "differently の後の from supporters は文脈で分かるので省かれる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "They argue that a vote cast by someone who does not want to vote is not a true expression of political will.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a vote cast by someone who does not want to vote is not a true expression of political will.",
+      "ja": "投票したくない人が投じた票は政治的意思の本当の表明ではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a vote cast by someone who does not want to vote",
+        "ja": "投票を望まない人が投じた一票は",
+        "children": [
+         {
+          "role": "M",
+          "en": "cast by someone who does not want to vote",
+          "ja": "投票したくない人によって投じられた",
+          "note": "vote を修飾する過去分詞句",
+          "children": [
+           {
+            "role": "M",
+            "en": "who does not want to vote",
+            "ja": "投票したいと思っていない",
+            "note": "someone を限定する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "ではない"
+       },
+       {
+        "role": "C",
+        "en": "a true expression of political will",
+        "ja": "政治的な意思の真の表れ"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語が a vote から want to vote までと長く、その後の is not が述語。cast は過去形ではなく過去分詞。",
+    "ja": "彼らは、投票したくない人が投じた票は、政治的な意思を本当に表したものではないと主張する。",
+    "points": [
+     {
+      "label": "cast の形",
+      "text": "cast-cast-cast。前に a vote があり後ろに by があるので「投じられた」",
+      "chapter": "participle"
+     },
+     {
+      "label": "will の名詞用法",
+      "text": "political will は「政治的意思」。助動詞の will ではない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some people, forced to the polls, may cast an empty ballot or choose at random, which could add noise rather than wisdom to the result.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people, forced to the polls,",
+      "ja": "無理に投票所へ行かされた一部の人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "forced to the polls",
+        "ja": "投票所に行くことを強いられて",
+        "note": "挿入された分詞構文"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may cast",
+      "ja": "投じるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "an empty ballot",
+      "ja": "白票を"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "at random,",
+      "ja": "でたらめに"
+     },
+     {
+      "role": "M",
+      "en": "which could add noise rather than wisdom to the result.",
+      "ja": "そうした行動は結果に知恵ではなく雑音を加えかねない",
+      "note": "前の内容を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "could add",
+        "ja": "加えるおそれがある"
+       },
+       {
+        "role": "O",
+        "en": "noise rather than wisdom",
+        "ja": "知恵というより雑音を"
+       },
+       {
+        "role": "M",
+        "en": "to the result",
+        "ja": "結果に",
+        "note": "add A to B"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の直後に分詞句 forced ... polls がコンマで挟まれ、述語は may cast と (may) choose。文末の which は「白票やでたらめな選択」全体を指す。",
+    "ja": "投票所に行かされた人の中には、白票を投じたり適当に選んだりする人もいるかもしれず、それは選挙結果に賢明な判断ではなく雑音を加えることになりかねない。",
+    "points": [
+     {
+      "label": "分詞構文の挿入",
+      "text": "(being) forced で「強制されたので」と理由も含む",
+      "chapter": "participle"
+     },
+     {
+      "label": "could の推量",
+      "text": "「〜する可能性がある」。may よりさらに控えめな仮定の響き",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Others point out that the requirement falls most heavily on those who already feel alienated from politics, and that a fine may deepen their resentment toward the state rather than reconnect them to public life.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの人々は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the requirement falls most heavily on those who already feel alienated from politics,",
+      "ja": "この義務は、すでに政治から疎外されていると感じる人に最も重くのしかかると",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the requirement",
+        "ja": "その義務は"
+       },
+       {
+        "role": "V",
+        "en": "falls",
+        "ja": "のしかかる"
+       },
+       {
+        "role": "M",
+        "en": "most heavily",
+        "ja": "最も重く"
+       },
+       {
+        "role": "M",
+        "en": "on those who already feel alienated from politics",
+        "ja": "政治に疎外感を持つ人々の上に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who already feel alienated from politics",
+          "ja": "すでに政治から締め出されたと感じている",
+          "note": "those を限定"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that a fine may deepen their resentment toward the state rather than reconnect them to public life.",
+      "ja": "罰金は彼らを公的な生活に結び直すどころか国への反感を深めかねないと",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a fine",
+        "ja": "罰金は"
+       },
+       {
+        "role": "V",
+        "en": "may deepen",
+        "ja": "深めるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "their resentment toward the state",
+        "ja": "国家に対する彼らの憤りを",
+        "children": [
+         {
+          "role": "M",
+          "en": "toward the state",
+          "ja": "国に向けた"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than reconnect them to public life",
+        "ja": "彼らを社会生活に再びつなげるのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "reconnect",
+          "ja": "結び直す",
+          "note": "deepen と対比される原形"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "彼らを"
+         },
+         {
+          "role": "M",
+          "en": "to public life",
+          "ja": "公の生活へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out の目的語に that 節が2つ。2つ目の中の rather than の後は、may に続く原形 reconnect で deepen とそろえてある。",
+    "ja": "また、この義務はすでに政治に疎外感を抱いている人に最も重くのしかかり、罰金は彼らを社会参加に引き戻すどころか、国への反感を深めるおそれがあると指摘する人もいる。",
+    "points": [
+     {
+      "label": "A rather than B(動詞の並列)",
+      "text": "「B するどころか A する」。B も原形にそろえる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "feel alienated",
+      "text": "feel + 過去分詞で「疎外されていると感じる」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The question, then, is whether turnout itself is the right goal.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The question,",
+      "ja": "問題は"
+     },
+     {
+      "role": "M",
+      "en": "then,",
+      "ja": "そうすると"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "whether turnout itself is the right goal.",
+      "ja": "投票率そのものが正しい目標なのかどうか",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "turnout itself",
+        "ja": "投票率それ自体が",
+        "note": "itself は強調"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "the right goal",
+        "ja": "適切な目標"
+       }
+      ]
+     }
+    ],
+    "structure": "The question is whether ... の型。then は「ここまでの議論を踏まえると」。",
+    "ja": "そうなると問題は、投票率そのものが正しい目標なのかどうかということである。",
+    "points": [
+     {
+      "label": "then の意味",
+      "text": "時の「それから」ではなく「それなら、つまり」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "強調の itself",
+      "text": "「ほかのことではなく投票率自体」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "A high turnout figure can hide other problems, such as a lack of meaningful choice between parties or a public that votes only out of obligation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A high turnout figure",
+      "ja": "高い投票率という数字は"
+     },
+     {
+      "role": "V",
+      "en": "can hide",
+      "ja": "隠すことがある"
+     },
+     {
+      "role": "O",
+      "en": "other problems,",
+      "ja": "ほかの問題を"
+     },
+     {
+      "role": "M",
+      "en": "such as a lack of meaningful choice between parties or a public that votes only out of obligation.",
+      "ja": "たとえば政党間の意味ある選択肢の欠如や、義務感だけで投票する国民といった",
+      "children": [
+       {
+        "role": "M",
+        "en": "a lack of meaningful choice between parties",
+        "ja": "政党の間に実質的な選択肢がないこと",
+        "note": "例の1つ目"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "M",
+        "en": "a public that votes only out of obligation",
+        "ja": "義務だからというだけで投票する有権者層",
+        "note": "例の2つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "that votes only out of obligation",
+          "ja": "義務感からのみ投票する",
+          "note": "public を限定する関係代名詞節"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "such as 以下が other problems の例で、a lack と a public の2つの名詞句が or で並ぶ。",
+    "ja": "投票率の高さという数字の裏には、政党間に意味のある選択肢がないことや、国民が義務感だけで投票していることといった、ほかの問題が隠れている場合がある。",
+    "points": [
+     {
+      "label": "out of",
+      "text": "「〜の気持ちから」。動機を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the public の扱い",
+      "text": "国民をまとまりと見て votes と単数扱いしている",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Some political scientists suggest that the real test of a healthy democracy is not how many people vote, but whether citizens feel that their vote matters and that they understand what they are choosing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some political scientists",
+      "ja": "一部の政治学者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that the real test of a healthy democracy is not how many people vote, but whether citizens feel that their vote matters and that they understand what they are choosing.",
+      "ja": "健全な民主主義を本当に測るものは、何人が投票するかではなく、国民が一票に意味があると感じ、何を選んでいるか理解していると感じるかどうかだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the real test of a healthy democracy",
+        "ja": "健全な民主主義の真の試金石は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not how many people vote,",
+        "ja": "何人が投票するかではなく",
+        "children": [
+         {
+          "role": "S",
+          "en": "how many people",
+          "ja": "どれだけの人が"
+         },
+         {
+          "role": "V",
+          "en": "vote",
+          "ja": "投票するか"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but whether citizens feel that their vote matters and that they understand what they are choosing",
+        "ja": "市民が次のように感じるかどうかだ",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "citizens",
+          "ja": "市民が"
+         },
+         {
+          "role": "V",
+          "en": "feel",
+          "ja": "感じる"
+         },
+         {
+          "role": "O",
+          "en": "that their vote matters",
+          "ja": "自分の票は重要だと",
+          "note": "matter は「重要である」という動詞"
+         },
+         {
+          "role": "O",
+          "en": "that they understand what they are choosing",
+          "ja": "自分が何を選んでいるか分かっていると",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "自分たちは"
+           },
+           {
+            "role": "V",
+            "en": "understand",
+            "ja": "理解している"
+           },
+           {
+            "role": "O",
+            "en": "what they are choosing",
+            "ja": "自分が選んでいるものを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "is not A but B の A が how many 節、B が whether 節。whether 節の中で feel の目的語に that 節が2つ並ぶ。",
+    "ja": "健全な民主主義かどうかの本当の判断基準は、何人が投票するかではなく、国民が自分の一票には意味があると感じ、自分が何を選んでいるかを理解していると感じられるかどうかだ、と指摘する政治学者もいる。",
+    "points": [
+     {
+      "label": "not A but B(節どうし)",
+      "text": "疑問詞節と whether 節という名詞節を対比している",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "自動詞 matter",
+      "text": "「問題となる、大切である」",
+      "chapter": "verb"
+     },
+     {
+      "label": "関係代名詞的な what",
+      "text": "what they are choosing は「選んでいるもの・こと」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "From this perspective, compulsion may be a shortcut that treats the symptom rather than the disease.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "From this perspective,",
+      "ja": "この観点からすると"
+     },
+     {
+      "role": "S",
+      "en": "compulsion",
+      "ja": "強制は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "a shortcut that treats the symptom rather than the disease.",
+      "ja": "病気ではなく症状を治療する近道",
+      "children": [
+       {
+        "role": "M",
+        "en": "that treats the symptom rather than the disease",
+        "ja": "病そのものではなく症状に対処する",
+        "note": "shortcut を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その近道は"
+         },
+         {
+          "role": "V",
+          "en": "treats",
+          "ja": "治療する"
+         },
+         {
+          "role": "O",
+          "en": "the symptom rather than the disease",
+          "ja": "病ではなく症状を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "比喩を使った結論。the symptom は低い投票率、the disease は政治への不信や選択肢の乏しさ。",
+    "ja": "この見方からすれば、義務化は病の原因ではなく症状だけに手を当てる近道なのかもしれない。",
+    "points": [
+     {
+      "label": "A rather than B",
+      "text": "「B ではなく A」。前に書かれた A が実際にしていること",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "比喩の the",
+      "text": "医療の例えで「症状」「病気」を一般化して the を付けている",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Interestingly, the debate has produced a middle path.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Interestingly,",
+      "ja": "興味深いことに",
+      "note": "文全体を修飾する副詞"
+     },
+     {
+      "role": "S",
+      "en": "the debate",
+      "ja": "この論争は"
+     },
+     {
+      "role": "V",
+      "en": "has produced",
+      "ja": "生み出した"
+     },
+     {
+      "role": "O",
+      "en": "a middle path.",
+      "ja": "中間の道を"
+     }
+    ],
+    "structure": "短い文で次の話題(折衷案)を予告する。",
+    "ja": "興味深いことに、この論争からは中間的な道も生まれている。",
+    "points": [
+     {
+      "label": "文修飾の副詞",
+      "text": "Interestingly は「面白く生んだ」ではなく「面白いことに」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "無生物主語",
+      "text": "「論争が道を生んだ」は日本語では「論争から道が生まれた」と訳す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some systems allow voters to avoid penalties by giving a valid reason for abstaining.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some systems",
+      "ja": "ある制度では"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "認めている"
+     },
+     {
+      "role": "O",
+      "en": "voters",
+      "ja": "有権者が"
+     },
+     {
+      "role": "C",
+      "en": "to avoid penalties by giving a valid reason for abstaining.",
+      "ja": "棄権の正当な理由を示すことで罰を免れるのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to avoid",
+        "ja": "避ける"
+       },
+       {
+        "role": "O",
+        "en": "penalties",
+        "ja": "罰則を"
+       },
+       {
+        "role": "M",
+        "en": "by giving a valid reason for abstaining",
+        "ja": "棄権についての正当な理由を述べることで",
+        "children": [
+         {
+          "role": "V",
+          "en": "giving",
+          "ja": "示すこと"
+         },
+         {
+          "role": "O",
+          "en": "a valid reason",
+          "ja": "有効な理由を"
+         },
+         {
+          "role": "M",
+          "en": "for abstaining",
+          "ja": "投票しないことに対する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do。to avoid の手段を by doing が、reason の対象を for doing が説明する。",
+    "ja": "棄権する正当な理由を示せば有権者が罰則を免れられる制度もある。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜するのを許す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "abstain",
+      "text": "「棄権する、控える」の自動詞。for の後なので動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Others have experimented with making voting easier, such as by holding elections on weekends or allowing postal ballots.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの(制度)は"
+     },
+     {
+      "role": "V",
+      "en": "have experimented with",
+      "ja": "試してきた"
+     },
+     {
+      "role": "O",
+      "en": "making voting easier,",
+      "ja": "投票をより簡単にすることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "すること",
+        "note": "with の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "voting",
+        "ja": "投票を"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as by holding elections on weekends or allowing postal ballots.",
+      "ja": "たとえば週末に選挙を行ったり郵便投票を認めたりすることによって",
+      "children": [
+       {
+        "role": "M",
+        "en": "by holding elections on weekends or allowing postal ballots",
+        "ja": "週末開催や郵便投票の許可という手段で",
+        "note": "such as が例を導く",
+        "children": [
+         {
+          "role": "V",
+          "en": "holding",
+          "ja": "開催すること"
+         },
+         {
+          "role": "O",
+          "en": "elections",
+          "ja": "選挙を"
+         },
+         {
+          "role": "M",
+          "en": "on weekends",
+          "ja": "週末に"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "allowing",
+          "ja": "認めること"
+         },
+         {
+          "role": "O",
+          "en": "postal ballots",
+          "ja": "郵便による投票を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "experiment with doing の後に make O C。such as by A or B で方法の例を2つ挙げ、holding と allowing が by にかかる。",
+    "ja": "また、週末に選挙を実施したり郵便投票を認めたりするなど、投票をしやすくする試みを行ってきたところもある。",
+    "points": [
+     {
+      "label": "experiment with",
+      "text": "「〜を試しに行う」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "Others の指す内容",
+      "text": "Some systems ... Others ... の対で「ほかの制度」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "These measures do not force anyone to vote, yet they seem to raise participation among people who would otherwise stay home.",
+    "pattern": "SVOC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These measures",
+      "ja": "これらの対策は"
+     },
+     {
+      "role": "V",
+      "en": "do not force",
+      "ja": "強制はしない"
+     },
+     {
+      "role": "O",
+      "en": "anyone",
+      "ja": "誰にも"
+     },
+     {
+      "role": "C",
+      "en": "to vote,",
+      "ja": "投票するようには"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "seem to raise",
+      "ja": "高めているようだ"
+     },
+     {
+      "role": "O",
+      "en": "participation",
+      "ja": "参加を"
+     },
+     {
+      "role": "M",
+      "en": "among people who would otherwise stay home.",
+      "ja": "そうでなければ家にいたであろう人々の間で",
+      "children": [
+       {
+        "role": "M",
+        "en": "who would otherwise stay home",
+        "ja": "対策がなければ家にとどまるはずの",
+        "note": "people を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "would otherwise stay",
+          "ja": "さもなければとどまるだろう"
+         },
+         {
+          "role": "C",
+          "en": "home",
+          "ja": "家に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "force O to do の否定の後、yet で逆接。後半は seem to do。who 節の otherwise は「こうした対策がなければ」。",
+    "ja": "こうした対策は誰にも投票を強制しないが、それでも、対策がなければ家にいたような人々の投票参加を増やしているようである。",
+    "points": [
+     {
+      "label": "接続詞の yet",
+      "text": "but より改まった「それにもかかわらず」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "would otherwise",
+      "text": "仮定の条件を otherwise が表すので would を使う",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Whether such approaches can match the effect of a legal requirement remains an open question.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether such approaches can match the effect of a legal requirement",
+      "ja": "そうした方法が法的義務の効果に匹敵できるかは",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "such approaches",
+        "ja": "そのような方法が"
+       },
+       {
+        "role": "V",
+        "en": "can match",
+        "ja": "肩を並べられる"
+       },
+       {
+        "role": "O",
+        "en": "the effect of a legal requirement",
+        "ja": "法律上の義務がもつ効果に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "remains",
+      "ja": "依然として〜である"
+     },
+     {
+      "role": "C",
+      "en": "an open question.",
+      "ja": "未解決の問い"
+     }
+    ],
+    "structure": "Whether 節全体が主語で、remains が述語。C は an open question(答えの出ていない問題)。",
+    "ja": "そうした手法が法的な義務付けに匹敵する効果を上げられるかどうかは、まだ分かっていない。",
+    "points": [
+     {
+      "label": "remain C",
+      "text": "「〜のままである」",
+      "chapter": "verb"
+     },
+     {
+      "label": "match の意味",
+      "text": "「試合」ではなく「匹敵する」という他動詞",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Ultimately, the choice between compulsion and persuasion reflects a deeper question about what a citizen owes to the community.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Ultimately,",
+      "ja": "結局のところ"
+     },
+     {
+      "role": "S",
+      "en": "the choice between compulsion and persuasion",
+      "ja": "強制か説得かの選択は",
+      "children": [
+       {
+        "role": "M",
+        "en": "between compulsion and persuasion",
+        "ja": "義務づけと働きかけの間の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "reflects",
+      "ja": "映し出している"
+     },
+     {
+      "role": "O",
+      "en": "a deeper question about what a citizen owes to the community.",
+      "ja": "市民は共同体に何を負っているのかという、より深い問いを",
+      "children": [
+       {
+        "role": "M",
+        "en": "about what a citizen owes to the community",
+        "ja": "市民が社会に対して負うものについての",
+        "note": "question の内容",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を"
+         },
+         {
+          "role": "S",
+          "en": "a citizen",
+          "ja": "市民は"
+         },
+         {
+          "role": "V",
+          "en": "owes",
+          "ja": "負っている"
+         },
+         {
+          "role": "M",
+          "en": "to the community",
+          "ja": "共同体に対して"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "about の後が間接疑問。what は owes の目的語なので前に出ている。",
+    "ja": "結局のところ、強制するか説得するかの選択は、市民は社会に対して何を負っているのかという、より根本的な問いを反映している。",
+    "points": [
+     {
+      "label": "owe A to B",
+      "text": "「B に A を負っている」。A が what になって前に出た形",
+      "chapter": "verb"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "what + S + V。does は使わない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Those who favor compulsion see voting as a shared responsibility, like paying taxes or serving on a jury.",
+    "pattern": "第3文型(SVO + as C)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who favor compulsion",
+      "ja": "強制を支持する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who favor compulsion",
+        "ja": "義務化を好む",
+        "note": "Those を限定する関係代名詞節"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見なす"
+     },
+     {
+      "role": "O",
+      "en": "voting",
+      "ja": "投票を"
+     },
+     {
+      "role": "C",
+      "en": "as a shared responsibility, like paying taxes or serving on a jury.",
+      "ja": "納税や陪審員を務めることのような、分かち合う責任だと",
+      "children": [
+       {
+        "role": "M",
+        "en": "like paying taxes or serving on a jury",
+        "ja": "税を納めたり陪審を務めたりするのと同じような",
+        "children": [
+         {
+          "role": "V",
+          "en": "paying",
+          "ja": "納めること"
+         },
+         {
+          "role": "O",
+          "en": "taxes",
+          "ja": "税を"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "serving on",
+          "ja": "(陪審の)一員を務めること"
+         },
+         {
+          "role": "O",
+          "en": "a jury",
+          "ja": "陪審の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "see A as B(A を B とみなす)。like 以下が責任の具体的なたとえ。",
+    "ja": "義務化を支持する人は、投票を、納税や陪審を務めることと同じように皆で担う責任だと考える。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "like + 動名詞",
+      "text": "like は前置詞なので後ろは -ing",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Those who oppose it see voting as a freedom, and freedoms, they argue, include the freedom not to use them.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who oppose it",
+      "ja": "それに反対する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who oppose it",
+        "ja": "強制に反対する",
+        "note": "it = compulsion"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見なす"
+     },
+     {
+      "role": "O",
+      "en": "voting",
+      "ja": "投票を"
+     },
+     {
+      "role": "C",
+      "en": "as a freedom,",
+      "ja": "自由だと"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "freedoms,",
+      "ja": "自由には"
+     },
+     {
+      "role": "挿入",
+      "en": "they argue,",
+      "ja": "彼らの主張では"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含まれる"
+     },
+     {
+      "role": "O",
+      "en": "the freedom not to use them.",
+      "ja": "それを使わない自由が",
+      "children": [
+       {
+        "role": "M",
+        "en": "not to use them",
+        "ja": "使わないという",
+        "note": "freedom の内容を示す不定詞の否定",
+        "children": [
+         {
+          "role": "V",
+          "en": "not to use",
+          "ja": "行使しないこと"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらを",
+          "note": "= freedoms"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "後半は they argue が主語と動詞の間に挿入されている。They argue that freedoms include ... と同じ内容。",
+    "ja": "反対する人は投票を自由の1つと捉え、そして自由には、それを行使しない自由も含まれると主張する。",
+    "points": [
+     {
+      "label": "不定詞の否定",
+      "text": "not を to の前に置いて not to do",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "挿入の they argue",
+      "text": "誰の意見かを示し、筆者の意見ではないことをはっきりさせる",
+      "chapter": "sequence-narration"
+     }
+    ]
+   }
+  ]
+ ]
+}

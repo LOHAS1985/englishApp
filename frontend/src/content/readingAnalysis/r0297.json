@@ -1,0 +1,2121 @@
+{
+ "id": "r0297",
+ "paragraphs": [
+  [
+   {
+    "en": "Antibiotics are among the most important medical discoveries of the modern era.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Antibiotics",
+      "ja": "抗生物質は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "among the most important medical discoveries of the modern era.",
+      "ja": "近代で最も重要な医学上の発見の1つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the modern era",
+        "ja": "現代の時代の",
+        "note": "discoveries の範囲"
+       }
+      ]
+     }
+    ],
+    "structure": "be among + 最上級 + 複数名詞で「最も〜なものの1つである」。",
+    "ja": "抗生物質は、近代における最も重要な医学的発見の1つである。",
+    "points": [
+     {
+      "label": "among の「〜の1つ」",
+      "text": "one of と同じ意味を among 1語で表せる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "最上級 + 複数形",
+      "text": "「最も重要な発見群」の中の1つ",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Infections that once killed people routinely can now be treated with a short course of pills or an injection.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Infections that once killed people routinely",
+      "ja": "かつてはごく普通に人の命を奪っていた感染症は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that once killed people routinely",
+        "ja": "以前は日常的に人を死なせていた",
+        "note": "Infections を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その感染症は"
+         },
+         {
+          "role": "V",
+          "en": "killed",
+          "ja": "殺していた"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々を"
+         },
+         {
+          "role": "M",
+          "en": "routinely",
+          "ja": "日常的に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can now be treated",
+      "ja": "今では治療できる",
+      "note": "助動詞 + 受動態"
+     },
+     {
+      "role": "M",
+      "en": "with a short course of pills or an injection.",
+      "ja": "短期間の服薬や注射で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of pills",
+        "ja": "錠剤の",
+        "note": "course(一続きの投薬)の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の that 節の once(かつて)と、述語の now(今では)が対比になっている。",
+    "ja": "かつてはごく当たり前に人の命を奪っていた感染症も、今では短期間の飲み薬や1回の注射で治療できる。",
+    "points": [
+     {
+      "label": "a course of",
+      "text": "「一定期間の一連の治療」。「コース」の意味",
+      "chapter": "noun"
+     },
+     {
+      "label": "once / now の対比",
+      "text": "過去形 killed と現在の can be treated で変化を示す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Yet the same drugs that save lives are losing their power.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the same drugs that save lives",
+      "ja": "命を救うその同じ薬が",
+      "children": [
+       {
+        "role": "M",
+        "en": "that save lives",
+        "ja": "命を救う",
+        "note": "drugs を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その薬は"
+         },
+         {
+          "role": "V",
+          "en": "save",
+          "ja": "救う"
+         },
+         {
+          "role": "O",
+          "en": "lives",
+          "ja": "命を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are losing",
+      "ja": "失いつつある",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "their power.",
+      "ja": "その効き目を"
+     }
+    ],
+    "structure": "主語が the same drugs that ... と長く、are losing が述語。",
+    "ja": "しかし、命を救うまさにその薬が、効力を失いつつある。",
+    "points": [
+     {
+      "label": "変化を表す進行形",
+      "text": "are losing は「失いつつある」という途中の変化",
+      "chapter": "tense"
+     },
+     {
+      "label": "the same の皮肉",
+      "text": "「救ってくれる薬自体が」と強調している",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Bacteria evolve, and each time an antibiotic is used, some microbes that survive may carry genes that make them resistant.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Bacteria",
+      "ja": "細菌は"
+     },
+     {
+      "role": "V",
+      "en": "evolve,",
+      "ja": "進化する"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "each time an antibiotic is used,",
+      "ja": "抗生物質が使われるたびに",
+      "children": [
+       {
+        "role": "接",
+        "en": "each time",
+        "ja": "〜するたびに"
+       },
+       {
+        "role": "S",
+        "en": "an antibiotic",
+        "ja": "ある抗生物質が"
+       },
+       {
+        "role": "V",
+        "en": "is used",
+        "ja": "使われる"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some microbes that survive",
+      "ja": "生き残る一部の微生物は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that survive",
+        "ja": "生き延びる",
+        "note": "microbes を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その微生物は"
+         },
+         {
+          "role": "V",
+          "en": "survive",
+          "ja": "生き残る"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may carry",
+      "ja": "持っているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "genes that make them resistant.",
+      "ja": "耐性を持たせる遺伝子を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that make them resistant",
+        "ja": "自らを薬に強くする",
+        "note": "genes を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その遺伝子は"
+         },
+         {
+          "role": "V",
+          "en": "make",
+          "ja": "する"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "彼らを",
+          "note": "= microbes"
+         },
+         {
+          "role": "C",
+          "en": "resistant",
+          "ja": "耐性のある状態に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の後に each time 節が先に来て、その後で主節の some microbes ... may carry。関係代名詞節が2か所にある。",
+    "ja": "細菌は進化するものであり、抗生物質が使われるたびに、生き残った微生物の中には耐性をもたらす遺伝子を持つものがいるかもしれない。",
+    "points": [
+     {
+      "label": "each time S V",
+      "text": "「〜するたびに」。節の中は現在形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "make O C",
+      "text": "「O を C にする」。them は microbes",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Over time, these resistant strains spread, and treatments that once worked become unreliable.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over time,",
+      "ja": "時がたつにつれて"
+     },
+     {
+      "role": "S",
+      "en": "these resistant strains",
+      "ja": "こうした耐性株は"
+     },
+     {
+      "role": "V",
+      "en": "spread,",
+      "ja": "広がり"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "treatments that once worked",
+      "ja": "かつては効いた治療は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that once worked",
+        "ja": "以前は効果があった",
+        "note": "treatments を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その治療は"
+         },
+         {
+          "role": "V",
+          "en": "worked",
+          "ja": "効いた"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "unreliable.",
+      "ja": "あてにならなく"
+     }
+    ],
+    "structure": "work は「効果がある」の自動詞。spread は現在形で主語 strains に合わせた複数。",
+    "ja": "やがてこうした耐性菌の株は広がり、かつては効いた治療法があてにならなくなる。",
+    "points": [
+     {
+      "label": "work の「効く」",
+      "text": "薬や方法が主語のときは「効果がある」",
+      "chapter": "verb"
+     },
+     {
+      "label": "strain",
+      "text": "ここは「緊張」ではなく「菌の系統・株」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Much of the problem comes from overuse.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Much of the problem",
+      "ja": "問題の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the problem",
+        "ja": "その問題の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "comes from",
+      "ja": "〜から生じている"
+     },
+     {
+      "role": "O",
+      "en": "overuse.",
+      "ja": "使いすぎ"
+     }
+    ],
+    "structure": "come from をひとまとまりで読む。段落の主題「使いすぎ」を示す。",
+    "ja": "この問題の大部分は使いすぎから生じている。",
+    "points": [
+     {
+      "label": "much of",
+      "text": "不可算の意味の the problem の「大部分」。単数扱いで comes",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "come from",
+      "text": "「〜に由来する」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Antibiotics are sometimes prescribed for viral illnesses, such as common colds, against which they have no effect.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Antibiotics",
+      "ja": "抗生物質は"
+     },
+     {
+      "role": "V",
+      "en": "are sometimes prescribed",
+      "ja": "時に処方される",
+      "note": "受動態"
+     },
+     {
+      "role": "M",
+      "en": "for viral illnesses, such as common colds, against which they have no effect.",
+      "ja": "風邪などのウイルス性の病気に対して(抗生物質はそれに効果がない)",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as common colds",
+        "ja": "一般的な風邪のような",
+        "note": "viral illnesses の例"
+       },
+       {
+        "role": "M",
+        "en": "against which they have no effect",
+        "ja": "それに対して薬は全く効かない",
+        "note": "illnesses を補足する非制限の関係詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "against which",
+          "ja": "それに対しては",
+          "note": "= and against them"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらは",
+          "note": "= antibiotics"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "no effect",
+          "ja": "効果を全く(持たない)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "受動態 + for + 病名。コンマで such as の例が挟まれ、「, against which」は common colds を含む viral illnesses を受ける。",
+    "ja": "抗生物質は時に、風邪のようなウイルス性の病気に処方されることがあるが、そうした病気には効き目がない。",
+    "points": [
+     {
+      "label": "have an effect against",
+      "text": "「〜に対して効果がある」の against が which の前に出た形",
+      "chapter": "relative"
+     },
+     {
+      "label": "否定の no",
+      "text": "have no effect は「全く効かない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Patients may also stop taking medicine as soon as they feel better, which can leave a few bacteria alive and more capable of resisting the next attack.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "may also stop taking",
+      "ja": "また服用をやめてしまうことがある"
+     },
+     {
+      "role": "O",
+      "en": "medicine",
+      "ja": "薬を"
+     },
+     {
+      "role": "M",
+      "en": "as soon as they feel better,",
+      "ja": "体調が良くなるとすぐに",
+      "children": [
+       {
+        "role": "接",
+        "en": "as soon as",
+        "ja": "〜するとすぐに"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる"
+       },
+       {
+        "role": "C",
+        "en": "better",
+        "ja": "より良く"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can leave a few bacteria alive and more capable of resisting the next attack.",
+      "ja": "そうすると少数の細菌が生き残り、次の攻撃に抵抗しやすくなる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "= 途中でやめること"
+       },
+       {
+        "role": "V",
+        "en": "can leave",
+        "ja": "残しうる"
+       },
+       {
+        "role": "O",
+        "en": "a few bacteria",
+        "ja": "いくらかの細菌を"
+       },
+       {
+        "role": "C",
+        "en": "alive and more capable of resisting the next attack",
+        "ja": "生きたままで次の攻撃にいっそう耐えやすく",
+        "children": [
+         {
+          "role": "M",
+          "en": "of resisting the next attack",
+          "ja": "次の攻撃に抵抗すること"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "stop doing + as soon as 節。「, which」は前の内容全体を受け、leave O C の形を作る。",
+    "ja": "患者は気分が良くなるとすぐ服用をやめてしまうこともあり、そうすると一部の細菌が生き残り、次の攻撃に耐えやすくなってしまうことがある。",
+    "points": [
+     {
+      "label": "stop doing",
+      "text": "「〜するのをやめる」。stop to do(〜するために立ち止まる)と区別する",
+      "chapter": "gerund"
+     },
+     {
+      "label": "leave O C",
+      "text": "「O を C のままにする」。alive と capable が C",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "In addition, large quantities of antibiotics are used in livestock farming, where they may be given to prevent disease in crowded conditions.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "large quantities of antibiotics",
+      "ja": "大量の抗生物質が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of antibiotics",
+        "ja": "抗生物質の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are used",
+      "ja": "使われている"
+     },
+     {
+      "role": "M",
+      "en": "in livestock farming, where they may be given to prevent disease in crowded conditions.",
+      "ja": "畜産で(そこでは密集した環境で病気を防ぐために投与されることがある)",
+      "children": [
+       {
+        "role": "M",
+        "en": "where they may be given to prevent disease in crowded conditions",
+        "ja": "過密な環境で病気の予防として与えられることがある",
+        "note": "livestock farming を補足する非制限の関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "may be given",
+          "ja": "与えられることがある"
+         },
+         {
+          "role": "M",
+          "en": "to prevent disease",
+          "ja": "病気を防ぐために"
+         },
+         {
+          "role": "M",
+          "en": "in crowded conditions",
+          "ja": "混み合った環境で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は quantities で複数なので are。where は「そこでは」。",
+    "ja": "さらに、大量の抗生物質が畜産業で使われており、そこでは過密な飼育環境での病気予防のために投与されることがある。",
+    "points": [
+     {
+      "label": "large quantities of",
+      "text": "「大量の」。中心が quantities なので複数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "非制限の where",
+      "text": "場所・場面に情報を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some of this medicine eventually reaches rivers and soil, where it can influence microbes beyond the farm.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some of this medicine",
+      "ja": "この薬の一部は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this medicine",
+        "ja": "この薬の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "eventually",
+      "ja": "やがて"
+     },
+     {
+      "role": "V",
+      "en": "reaches",
+      "ja": "到達する"
+     },
+     {
+      "role": "O",
+      "en": "rivers and soil,",
+      "ja": "川や土壌に"
+     },
+     {
+      "role": "M",
+      "en": "where it can influence microbes beyond the farm.",
+      "ja": "そこで農場の外の微生物に影響を与えうる",
+      "children": [
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "= some of this medicine"
+       },
+       {
+        "role": "V",
+        "en": "can influence",
+        "ja": "影響しうる"
+       },
+       {
+        "role": "O",
+        "en": "microbes beyond the farm",
+        "ja": "農場の外の微生物に",
+        "children": [
+         {
+          "role": "M",
+          "en": "beyond the farm",
+          "ja": "農場を越えた所の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "reach は他動詞で to は要らない。「, where」は rivers and soil を受けて「そこで」。",
+    "ja": "この薬の一部は最終的に川や土壌に流れ込み、そこで農場の外にいる微生物にも影響を及ぼしうる。",
+    "points": [
+     {
+      "label": "reach の他動詞",
+      "text": "arrive at とは違い前置詞なし",
+      "chapter": "verb"
+     },
+     {
+      "label": "beyond",
+      "text": "「〜を越えた」。影響の範囲が広がることを示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Doctors, who are often under pressure to see patients quickly, sometimes choose antibiotics because it is the easiest way to satisfy a worried patient.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Doctors, who are often under pressure to see patients quickly,",
+      "ja": "医師は、患者を早く診るようにしばしば迫られており",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are often under pressure to see patients quickly",
+        "ja": "しばしば手早く診察する圧力を受けている",
+        "note": "非制限の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "医師は"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "いる"
+         },
+         {
+          "role": "C",
+          "en": "under pressure to see patients quickly",
+          "ja": "患者を早く診るという圧力の下に",
+          "children": [
+           {
+            "role": "M",
+            "en": "to see patients quickly",
+            "ja": "早く患者を診るという",
+            "note": "pressure の内容"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "時に"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "antibiotics",
+      "ja": "抗生物質を"
+     },
+     {
+      "role": "M",
+      "en": "because it is the easiest way to satisfy a worried patient.",
+      "ja": "それが不安な患者を満足させる一番手軽な方法だからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "= 抗生物質を選ぶこと"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "the easiest way to satisfy a worried patient",
+        "ja": "心配する患者を納得させる最も簡単な方法",
+        "children": [
+         {
+          "role": "M",
+          "en": "to satisfy a worried patient",
+          "ja": "不安な患者を満足させる",
+          "note": "way を修飾する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の直後の who 節を飛ばして choose へ。it は antibiotics(複数)ではなく「抗生物質を選ぶという行為」を指すので単数。",
+    "ja": "患者を手早く診る必要にしばしば迫られている医師は、不安を抱える患者を満足させる一番簡単な方法だという理由で、抗生物質を選ぶことがある。",
+    "points": [
+     {
+      "label": "under pressure to do",
+      "text": "「〜するよう圧力を受けて」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "it が行為を指す",
+      "text": "antibiotics なら they。it は「そう選ぶこと」全体",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "This is where antibiotic stewardship comes in.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これこそ"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "where antibiotic stewardship comes in.",
+      "ja": "抗生物質の適正使用(の取り組み)が登場する場面だ",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "〜する所",
+        "note": "名詞節を作る関係副詞(the place where)"
+       },
+       {
+        "role": "S",
+        "en": "antibiotic stewardship",
+        "ja": "抗生物質の適正管理が"
+       },
+       {
+        "role": "V",
+        "en": "comes in",
+        "ja": "役割を果たす・出番となる"
+       }
+      ]
+     }
+    ],
+    "structure": "This is where S V で「ここで S の出番だ」。where 節が補語。",
+    "ja": "ここで登場するのが「抗生物質の適正使用(スチュワードシップ)」である。",
+    "points": [
+     {
+      "label": "This is where ...",
+      "text": "前の問題を受けて解決策を導入する決まった言い方",
+      "chapter": "relative"
+     },
+     {
+      "label": "come in",
+      "text": "「関わってくる、出番になる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Stewardship programs, which are common in many hospitals, aim to encourage careful prescribing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Stewardship programs, which are common in many hospitals,",
+      "ja": "多くの病院で一般的な適正使用プログラムは",
+      "children": [
+       {
+        "role": "M",
+        "en": "which are common in many hospitals",
+        "ja": "それは多くの病院に普通にある",
+        "note": "非制限の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "common",
+          "ja": "一般的な"
+         },
+         {
+          "role": "M",
+          "en": "in many hospitals",
+          "ja": "多くの病院で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "aim",
+      "ja": "目指している"
+     },
+     {
+      "role": "O",
+      "en": "to encourage careful prescribing.",
+      "ja": "慎重な処方を促すことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to encourage",
+        "ja": "促すこと"
+       },
+       {
+        "role": "O",
+        "en": "careful prescribing",
+        "ja": "注意深い処方を",
+        "note": "prescribing は動名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "aim to do(〜することを目指す)。主語の後の which 節は補足情報。",
+    "ja": "多くの病院で一般的になっている適正使用プログラムは、慎重な処方を促すことを目指している。",
+    "points": [
+     {
+      "label": "aim to do",
+      "text": "「〜することを目指す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "形容詞 + 動名詞",
+      "text": "careful prescribing は「慎重に処方すること」。名詞化して形容詞が付く",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "They may include guidelines that match drugs to specific infections, rapid tests that show whether bacteria are present, and feedback to clinicians about their own prescribing habits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは",
+      "note": "= stewardship programs"
+     },
+     {
+      "role": "V",
+      "en": "may include",
+      "ja": "含むことがある"
+     },
+     {
+      "role": "O",
+      "en": "guidelines that match drugs to specific infections, rapid tests that show whether bacteria are present, and feedback to clinicians about their own prescribing habits.",
+      "ja": "特定の感染症に薬を合わせる指針、細菌の有無を示す迅速検査、臨床医への自分の処方傾向の振り返りを",
+      "children": [
+       {
+        "role": "O",
+        "en": "guidelines that match drugs to specific infections,",
+        "ja": "指針",
+        "note": "1つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "that match drugs to specific infections",
+          "ja": "薬を特定の感染症に対応させる",
+          "note": "guidelines を限定"
+         }
+        ]
+       },
+       {
+        "role": "O",
+        "en": "rapid tests that show whether bacteria are present,",
+        "ja": "迅速検査",
+        "note": "2つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "that show whether bacteria are present",
+          "ja": "細菌がいるかを示す",
+          "note": "tests を限定",
+          "children": [
+           {
+            "role": "接",
+            "en": "whether",
+            "ja": "〜かどうか"
+           },
+           {
+            "role": "S",
+            "en": "bacteria",
+            "ja": "細菌が"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "〜である"
+           },
+           {
+            "role": "C",
+            "en": "present",
+            "ja": "存在する"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "feedback to clinicians about their own prescribing habits",
+        "ja": "臨床医への処方習慣に関する報告",
+        "note": "3つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "to clinicians",
+          "ja": "臨床医向けの"
+         },
+         {
+          "role": "M",
+          "en": "about their own prescribing habits",
+          "ja": "自身の処方の癖についての"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "include の目的語が A, B, and C の3項目。それぞれに that 節や前置詞句の説明が付くので、コンマの切れ目を意識する。",
+    "ja": "そうしたプログラムには、特定の感染症に適切な薬を対応させる指針、細菌の有無を調べる迅速検査、臨床医に自身の処方傾向を知らせるフィードバックなどが含まれる。",
+    "points": [
+     {
+      "label": "match A to B",
+      "text": "「A を B に合わせる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "whether + 形容詞 present",
+      "text": "「存在するかどうか」。present はここでは「現在の」ではない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Studies suggest that such programs can reduce unnecessary use without harming patient outcomes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that such programs can reduce unnecessary use without harming patient outcomes.",
+      "ja": "そうした取り組みは患者の治療結果を損なわずに不要な使用を減らせると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such programs",
+        "ja": "そのようなプログラムは"
+       },
+       {
+        "role": "V",
+        "en": "can reduce",
+        "ja": "減らせる"
+       },
+       {
+        "role": "O",
+        "en": "unnecessary use",
+        "ja": "不必要な使用を"
+       },
+       {
+        "role": "M",
+        "en": "without harming patient outcomes",
+        "ja": "患者の経過を悪くせずに",
+        "children": [
+         {
+          "role": "V",
+          "en": "harming",
+          "ja": "損なうこと"
+         },
+         {
+          "role": "O",
+          "en": "patient outcomes",
+          "ja": "患者の治療成績を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that の節の中に without doing が付く。",
+    "ja": "研究からは、こうしたプログラムは患者の治療結果を悪化させることなく、不必要な使用を減らせることが示唆されている。",
+    "points": [
+     {
+      "label": "suggest の意味",
+      "text": "この文では「提案する」ではなく「示唆する」なので that 節に should は使わない",
+      "chapter": "verb"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜せずに」。副作用がないことを示す",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The challenge is that the incentives are not always aligned.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The challenge",
+      "ja": "課題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that the incentives are not always aligned.",
+      "ja": "動機づけが必ずしもそろっていないということだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the incentives",
+        "ja": "誘因は"
+       },
+       {
+        "role": "V",
+        "en": "are not always aligned",
+        "ja": "常に一致しているわけではない",
+        "note": "部分否定"
+       }
+      ]
+     }
+    ],
+    "structure": "The challenge is that ... の型。not always は部分否定。",
+    "ja": "難しいのは、関係者の利害や動機が必ずしも一致していないことである。",
+    "points": [
+     {
+      "label": "not always",
+      "text": "「いつも〜とは限らない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "aligned",
+      "text": "受け身の形で「一直線にそろった=利害が合う」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Developing a new antibiotic is expensive, and once it is approved, companies may be reluctant to invest in it if doctors are told to save it for the most serious cases.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Developing a new antibiotic",
+      "ja": "新しい抗生物質を開発することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Developing",
+        "ja": "開発すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a new antibiotic",
+        "ja": "新しい抗生物質を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "expensive,",
+      "ja": "費用がかかる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "once it is approved,",
+      "ja": "ひとたび承認されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "once",
+        "ja": "いったん〜すると"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "= a new antibiotic"
+       },
+       {
+        "role": "V",
+        "en": "is approved",
+        "ja": "承認される"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "may be reluctant to invest in",
+      "ja": "投資に消極的になるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それに"
+     },
+     {
+      "role": "M",
+      "en": "if doctors are told to save it for the most serious cases.",
+      "ja": "医師がそれを最も重い症例のために取っておくよう言われるなら",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "doctors",
+        "ja": "医師が"
+       },
+       {
+        "role": "V",
+        "en": "are told",
+        "ja": "指示される"
+       },
+       {
+        "role": "O",
+        "en": "to save it for the most serious cases",
+        "ja": "それを重症例に温存するように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to save",
+          "ja": "取っておくこと"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを"
+         },
+         {
+          "role": "M",
+          "en": "for the most serious cases",
+          "ja": "最も重い症例のために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は動名詞が主語。後半は once 節(条件)+ 主節 + if 節。told の後の to save は「言われる内容」。",
+    "ja": "新しい抗生物質の開発には費用がかかり、しかも承認されても、医師に重症例のために温存するよう求められるのなら、企業はその薬への投資に二の足を踏むかもしれない。",
+    "points": [
+     {
+      "label": "be reluctant to do",
+      "text": "「〜したがらない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "be told to do",
+      "text": "tell O to do の受動態",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "A new drug may therefore be used sparingly, which protects it from resistance but provides little profit.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A new drug",
+      "ja": "新しい薬は"
+     },
+     {
+      "role": "M",
+      "en": "may therefore be used",
+      "ja": "そのため使われるかもしれない",
+      "note": "助動詞 + 受動態"
+     },
+     {
+      "role": "M",
+      "en": "sparingly,",
+      "ja": "控えめに"
+     },
+     {
+      "role": "M",
+      "en": "which protects it from resistance but provides little profit.",
+      "ja": "それは耐性から薬を守るが、ほとんど利益を生まない",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "= 控えめに使うこと"
+       },
+       {
+        "role": "V",
+        "en": "protects",
+        "ja": "守る"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "その薬を"
+       },
+       {
+        "role": "M",
+        "en": "from resistance",
+        "ja": "耐性の発生から"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "V",
+        "en": "provides",
+        "ja": "生み出す"
+       },
+       {
+        "role": "O",
+        "en": "little profit",
+        "ja": "ほとんど利益を(生まない)"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態 + 「, which」(前の内容全体)。protects と provides の2つの述語が but で対比される。",
+    "ja": "そのため新薬は控えめにしか使われず、そうすることで耐性から守られはするが、利益はほとんど生まれないことになる。",
+    "points": [
+     {
+      "label": "little の否定",
+      "text": "provide little profit は「ほとんど利益をもたらさない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "内容を受ける which",
+      "text": "先行詞は sparingly に使うこと全体",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Governments have experimented with subsidies and prizes to encourage the development of new drugs, but few such efforts have solved the problem completely.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments",
+      "ja": "各国政府は"
+     },
+     {
+      "role": "V",
+      "en": "have experimented with",
+      "ja": "試みてきた"
+     },
+     {
+      "role": "O",
+      "en": "subsidies and prizes to encourage the development of new drugs,",
+      "ja": "新薬開発を促すための補助金や報奨金を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to encourage the development of new drugs",
+        "ja": "新しい薬の開発を後押しするための",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to encourage",
+          "ja": "促すために"
+         },
+         {
+          "role": "O",
+          "en": "the development of new drugs",
+          "ja": "新薬の開発を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "few such efforts",
+      "ja": "そのような取り組みで〜ものはほとんどない"
+     },
+     {
+      "role": "V",
+      "en": "have solved",
+      "ja": "解決した"
+     },
+     {
+      "role": "O",
+      "en": "the problem",
+      "ja": "その問題を"
+     },
+     {
+      "role": "M",
+      "en": "completely.",
+      "ja": "完全に"
+     }
+    ],
+    "structure": "experiment with の目的語に to 不定詞の目的説明。後半の few は否定で「ほとんど解決できていない」。",
+    "ja": "各国政府は新薬開発を促すために補助金や報奨金を試みてきたが、そうした取り組みで問題を完全に解決したものはほとんどない。",
+    "points": [
+     {
+      "label": "few の否定",
+      "text": "few such efforts は「ほとんどの取り組みが〜ない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "experiment with",
+      "text": "「〜を試験的に用いる」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Patients also have a role.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients",
+      "ja": "患者"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "にもまた"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "a role.",
+      "ja": "役割が"
+     }
+    ],
+    "structure": "also で政府や企業に続き患者の役割を導入する短い文。",
+    "ja": "患者にも果たすべき役割がある。",
+    "points": [
+     {
+      "label": "have a role",
+      "text": "「役割を担う」",
+      "chapter": "noun"
+     },
+     {
+      "label": "単数の a role",
+      "text": "数ある役割のうちの1つという扱い",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "When a doctor explains that an antibiotic would not help a viral infection, the best response is often to accept that rest, fluids, and time are the right treatment.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a doctor explains that an antibiotic would not help a viral infection,",
+      "ja": "医師が抗生物質はウイルス感染には役立たないと説明するとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "a doctor",
+        "ja": "医師が"
+       },
+       {
+        "role": "V",
+        "en": "explains",
+        "ja": "説明する"
+       },
+       {
+        "role": "O",
+        "en": "that an antibiotic would not help a viral infection",
+        "ja": "抗生物質はウイルス感染症に効かないだろうと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "an antibiotic",
+          "ja": "抗生物質は"
+         },
+         {
+          "role": "V",
+          "en": "would not help",
+          "ja": "役立たないだろう"
+         },
+         {
+          "role": "O",
+          "en": "a viral infection",
+          "ja": "ウイルス感染に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the best response",
+      "ja": "最善の対応は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "多くの場合"
+     },
+     {
+      "role": "C",
+      "en": "to accept that rest, fluids, and time are the right treatment.",
+      "ja": "休養・水分・時間が正しい治療だと受け入れること",
+      "children": [
+       {
+        "role": "V",
+        "en": "to accept",
+        "ja": "受け入れること"
+       },
+       {
+        "role": "O",
+        "en": "that rest, fluids, and time are the right treatment",
+        "ja": "休養と水分と時間こそ適切な治療だと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "rest, fluids, and time",
+          "ja": "安静、水分補給、時間が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "the right treatment",
+          "ja": "正しい治療"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節。補語の to accept の目的語がさらに that 節。that 節が2回、入れ子で現れる。",
+    "ja": "医師がウイルス感染には抗生物質は効かないと説明したら、多くの場合、最善の対応は、休養と水分と時間こそが正しい治療だと受け入れることである。",
+    "points": [
+     {
+      "label": "仮定の would",
+      "text": "「仮に使っても役に立たないだろう」という含み",
+      "chapter": "mood"
+     },
+     {
+      "label": "不定詞の名詞的用法",
+      "text": "is to accept で「受け入れることだ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "This is not always easy, especially when a person feels miserable.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "M",
+      "en": "always",
+      "ja": "いつも"
+     },
+     {
+      "role": "C",
+      "en": "easy,",
+      "ja": "簡単"
+     },
+     {
+      "role": "M",
+      "en": "especially when a person feels miserable.",
+      "ja": "特に人がひどくつらいときは",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "a person",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "feels",
+        "ja": "感じる"
+       },
+       {
+        "role": "C",
+        "en": "miserable",
+        "ja": "みじめでつらく"
+       }
+      ]
+     }
+    ],
+    "structure": "not always の部分否定 + especially when で条件を付け足す。",
+    "ja": "これは、特に体がひどくつらいときには、いつも簡単なこととは限らない。",
+    "points": [
+     {
+      "label": "部分否定 not always",
+      "text": "「いつも〜というわけではない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "feel + 形容詞",
+      "text": "「〜の気分がする」。miserably ではない",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Yet a patient who insists on a prescription may be doing more harm than good, not only to themselves but to everyone who later depends on the same medicine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "a patient who insists on a prescription",
+      "ja": "処方を強く求める患者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who insists on a prescription",
+        "ja": "処方箋をしつこく求める",
+        "note": "patient を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その患者は"
+         },
+         {
+          "role": "V",
+          "en": "insists on",
+          "ja": "強く要求する"
+         },
+         {
+          "role": "O",
+          "en": "a prescription",
+          "ja": "処方を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be doing",
+      "ja": "しているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "more harm than good,",
+      "ja": "利益より害のほうを"
+     },
+     {
+      "role": "M",
+      "en": "not only to themselves but to everyone who later depends on the same medicine.",
+      "ja": "自分自身だけでなく、後で同じ薬に頼るすべての人に対して",
+      "children": [
+       {
+        "role": "M",
+        "en": "to themselves",
+        "ja": "自分自身に"
+       },
+       {
+        "role": "M",
+        "en": "to everyone who later depends on the same medicine",
+        "ja": "後に同じ薬に頼る全員に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who later depends on the same medicine",
+          "ja": "将来その薬を必要とする",
+          "note": "everyone を限定"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "do harm to(〜に害を与える)の to 以下が not only A but (also) B で並ぶ。more harm than good は「益より害」。",
+    "ja": "しかし、処方を強く求める患者は、自分自身だけでなく、後で同じ薬に頼ることになるすべての人に対しても、利益より害を与えているかもしれない。",
+    "points": [
+     {
+      "label": "単数の themselves",
+      "text": "性別を特定しない a patient を they で受ける用法",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "not only A but B",
+      "text": "A に加えて B。重点は後ろの B",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "may be doing",
+      "text": "「今していることになるかもしれない」という推量の進行形",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In the long run, the goal is not to abandon antibiotics but to protect them.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the long run,",
+      "ja": "長い目で見れば"
+     },
+     {
+      "role": "S",
+      "en": "the goal",
+      "ja": "目標は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not to abandon antibiotics but to protect them.",
+      "ja": "抗生物質を捨てることではなく守ることだ",
+      "children": [
+       {
+        "role": "C",
+        "en": "not to abandon antibiotics",
+        "ja": "抗生物質を放棄することではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "not to abandon",
+          "ja": "捨てないこと"
+         },
+         {
+          "role": "O",
+          "en": "antibiotics",
+          "ja": "抗生物質を"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but to protect them",
+        "ja": "それらを守ること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to protect",
+          "ja": "守ること"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "抗生物質を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "補語が not to A but to B の形で、不定詞が対になる。",
+    "ja": "長期的に見れば、目標は抗生物質を手放すことではなく、守ることである。",
+    "points": [
+     {
+      "label": "not A but B の不定詞",
+      "text": "両方とも to do にそろえる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in the long run",
+      "text": "「結局は、長期的には」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Every appropriate use preserves a little more of their effectiveness, while every unnecessary dose gives bacteria another chance to adapt.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Every appropriate use",
+      "ja": "適切な使用の1回1回は"
+     },
+     {
+      "role": "V",
+      "en": "preserves",
+      "ja": "保つ"
+     },
+     {
+      "role": "O",
+      "en": "a little more of their effectiveness,",
+      "ja": "その効き目をもう少し多く"
+     },
+     {
+      "role": "M",
+      "en": "while every unnecessary dose gives bacteria another chance to adapt.",
+      "ja": "一方、不必要な1回の投与は細菌に適応の機会をさらに与える",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で",
+        "note": "対比"
+       },
+       {
+        "role": "S",
+        "en": "every unnecessary dose",
+        "ja": "不必要な服用はどれも"
+       },
+       {
+        "role": "V",
+        "en": "gives",
+        "ja": "与える"
+       },
+       {
+        "role": "O1",
+        "en": "bacteria",
+        "ja": "細菌に"
+       },
+       {
+        "role": "O2",
+        "en": "another chance to adapt",
+        "ja": "適応する機会をもう1つ",
+        "children": [
+         {
+          "role": "M",
+          "en": "to adapt",
+          "ja": "適応するための",
+          "note": "chance を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Every + 単数主語で preserves。while の後は give O1 O2 の第4文型。",
+    "ja": "適切に使うたびに薬の効き目は少しずつ守られ、不必要に服用するたびに細菌には適応の機会がまた1つ与えられる。",
+    "points": [
+     {
+      "label": "every は単数扱い",
+      "text": "every use preserves と -s が付く",
+      "chapter": "agreement"
+     },
+     {
+      "label": "while の対比",
+      "text": "「〜する一方で」。2つの結果を並べる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The question for individuals and institutions alike is therefore not only whether a particular treatment helps today, but what it will mean for the medicines that will be needed tomorrow.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The question for individuals and institutions alike",
+      "ja": "個人にも組織にも同じく突きつけられる問いは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for individuals and institutions alike",
+        "ja": "個人も機関も同じように"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is therefore",
+      "ja": "したがって〜である"
+     },
+     {
+      "role": "C",
+      "en": "not only whether a particular treatment helps today, but what it will mean for the medicines that will be needed tomorrow.",
+      "ja": "ある治療が今日役立つかだけでなく、明日必要になる薬にとって何を意味するかだ",
+      "children": [
+       {
+        "role": "C",
+        "en": "not only whether a particular treatment helps today,",
+        "ja": "ある治療が今役立つかどうかだけでなく",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "a particular treatment",
+          "ja": "ある特定の治療が"
+         },
+         {
+          "role": "V",
+          "en": "helps",
+          "ja": "役立つ"
+         },
+         {
+          "role": "M",
+          "en": "today",
+          "ja": "今日"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but what it will mean for the medicines that will be needed tomorrow",
+        "ja": "それが明日必要な薬にどんな意味を持つか",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが",
+          "note": "= その治療"
+         },
+         {
+          "role": "V",
+          "en": "will mean",
+          "ja": "意味するか"
+         },
+         {
+          "role": "M",
+          "en": "for the medicines that will be needed tomorrow",
+          "ja": "将来必要になる薬にとって",
+          "children": [
+           {
+            "role": "M",
+            "en": "that will be needed tomorrow",
+            "ja": "明日必要とされる",
+            "note": "medicines を限定"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not only A but (also) B の A が whether 節、B が what 節。alike は individuals and institutions にかかる「同様に」。",
+    "ja": "したがって、個人にも組織にも問われているのは、ある治療が今役に立つかどうかだけでなく、それが明日必要になる薬にとって何を意味するかである。",
+    "points": [
+     {
+      "label": "A and B alike",
+      "text": "「A も B も同様に」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "2つの名詞節",
+      "text": "whether 節(Yes か No か)と what 節(何か)が並ぶ",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1709 @@
+{
+ "id": "r0136",
+ "paragraphs": [
+  [
+   {
+    "en": "Many people have had the experience of hearing an old song and suddenly remembering a specific moment from their past.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "have had",
+      "ja": "持ったことがある"
+     },
+     {
+      "role": "O",
+      "en": "the experience of hearing an old song and suddenly remembering a specific moment from their past.",
+      "ja": "古い歌を聴いて、急に過去の特定の瞬間を思い出すという経験を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of hearing an old song and suddenly remembering a specific moment from their past",
+        "ja": "古い歌を聴いて急に思い出すという",
+        "note": "experience の中身を示す同格の of",
+        "children": [
+         {
+          "role": "V",
+          "en": "hearing",
+          "ja": "聞くこと"
+         },
+         {
+          "role": "O",
+          "en": "an old song",
+          "ja": "古い歌を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "M",
+          "en": "suddenly",
+          "ja": "突然"
+         },
+         {
+          "role": "V",
+          "en": "remembering",
+          "ja": "思い出すこと"
+         },
+         {
+          "role": "O",
+          "en": "a specific moment",
+          "ja": "特定の瞬間を"
+         },
+         {
+          "role": "M",
+          "en": "from their past",
+          "ja": "自分の過去の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have had the experience of doing で「〜した経験がある」。of の後に hearing と remembering の動名詞が and で並び、どちらも経験の中身。",
+    "ja": "古い歌を耳にして、過去のある瞬間が突然よみがえったという経験をした人は多い。",
+    "points": [
+     {
+      "label": "現在完了(経験)",
+      "text": "have had は「〜したことがある」。had は have の過去分詞",
+      "chapter": "tense"
+     },
+     {
+      "label": "同格の of",
+      "text": "the experience of -ing は「〜するという経験」。of は「の」ではなく中身を言い表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Scientists have long been interested in the strong connection between music and memory, and recent research suggests that this connection may help people with memory problems.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have long been interested in",
+      "ja": "長く関心を持ってきた",
+      "note": "現在完了の受け身の形で「興味がある」"
+     },
+     {
+      "role": "O",
+      "en": "the strong connection between music and memory,",
+      "ja": "音楽と記憶の強い結びつきに",
+      "children": [
+       {
+        "role": "M",
+        "en": "between music and memory",
+        "ja": "音楽と記憶の間の",
+        "note": "connection を説明"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "recent research",
+      "ja": "最近の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that this connection may help people with memory problems.",
+      "ja": "この結びつきは記憶に問題を抱える人の助けになるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this connection",
+        "ja": "この結びつきが"
+       },
+       {
+        "role": "V",
+        "en": "may help",
+        "ja": "役立つかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "people with memory problems",
+        "ja": "記憶に問題のある人々を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with memory problems",
+          "ja": "記憶の問題を抱える",
+          "note": "people を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの文を結ぶ。be interested in は1つの動詞のまとまりとして扱うとよい。後半は suggests + that 節。",
+    "ja": "科学者は以前から音楽と記憶の強い結びつきに関心を寄せており、最近の研究は、この結びつきが記憶に障害のある人の助けになる可能性を示している。",
+    "points": [
+     {
+      "label": "have long been interested in",
+      "text": "long は「長い間」という副詞で、have と過去分詞の間に入る",
+      "chapter": "tense"
+     },
+     {
+      "label": "人を助けるの help",
+      "text": "help people は「人々の役に立つ」。後ろに不定詞がなくても目的語だけで成り立つ",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "This phenomenon is so common that psychologists have given it a name: the reminiscence bump.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This phenomenon",
+      "ja": "この現象は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "so common that psychologists have given it a name: the reminiscence bump.",
+      "ja": "とてもよくあることなので、心理学者は「レミニセンス・バンプ」という名前を付けた",
+      "children": [
+       {
+        "role": "M",
+        "en": "that psychologists have given it a name: the reminiscence bump",
+        "ja": "そのため心理学者が名前を付けた",
+        "note": "so ... that の結果節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ほど・その結果"
+         },
+         {
+          "role": "S",
+          "en": "psychologists",
+          "ja": "心理学者は"
+         },
+         {
+          "role": "V",
+          "en": "have given",
+          "ja": "与えた"
+         },
+         {
+          "role": "O1",
+          "en": "it",
+          "ja": "それに"
+         },
+         {
+          "role": "O2",
+          "en": "a name",
+          "ja": "名前を"
+         },
+         {
+          "role": "同格",
+          "en": "the reminiscence bump",
+          "ja": "レミニセンス・バンプという",
+          "note": "コロンの後で name の中身を示す"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so + 形容詞 + that S V は「とても〜なので…」。コロン以下の the reminiscence bump は、直前の a name の具体的な中身。",
+    "ja": "この現象はとてもよく起こるため、心理学者は「レミニセンス・バンプ」という名前を付けている。",
+    "points": [
+     {
+      "label": "so ... that 構文",
+      "text": "前半の程度が原因で後半の結果になる。it は this phenomenon",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "give O1 O2",
+      "text": "give it a name は「それに名前を与える」の第4文型",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "People tend to remember music from their teenage years and early twenties especially well, a period when many important life events occur.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "tend to remember",
+      "ja": "覚えている傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "music from their teenage years and early twenties",
+      "ja": "十代や20代前半の音楽を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from their teenage years and early twenties",
+        "ja": "十代と20代初めの頃の",
+        "note": "music の時期を示す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "especially well,",
+      "ja": "とりわけよく"
+     },
+     {
+      "role": "同格",
+      "en": "a period when many important life events occur.",
+      "ja": "それは人生の大切な出来事が多く起こる時期である",
+      "note": "前の時期の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "when many important life events occur",
+        "ja": "重要な出来事が多く起こる",
+        "note": "関係副詞節。a period を修飾",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "その時に"
+         },
+         {
+          "role": "S",
+          "en": "many important life events",
+          "ja": "多くの大事な人生の出来事が"
+         },
+         {
+          "role": "V",
+          "en": "occur",
+          "ja": "起こる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "tend to do の文。especially well は remember にかかる。コンマの後の a period は、teenage years and early twenties をまとめて言い換える同格。",
+    "ja": "人は、人生の重要な出来事が多く起こる十代や20代前半に聴いた音楽を、とりわけよく覚えている傾向がある。",
+    "points": [
+     {
+      "label": "関係副詞 when",
+      "text": "先行詞が時を表す a period なので when。in which に置き換えられる",
+      "chapter": "relative"
+     },
+     {
+      "label": "especially well",
+      "text": "well(よく)をさらに especially(特に)が修飾。副詞を副詞が強める",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason music is so memorable is that it activates many different areas of the brain at the same time, including those involved in emotion, movement, and hearing.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason music is so memorable",
+      "ja": "音楽がこれほど記憶に残る理由の一つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "music is so memorable",
+        "ja": "音楽がとても記憶に残る",
+        "note": "reason の後で why が省かれた節",
+        "children": [
+         {
+          "role": "S",
+          "en": "music",
+          "ja": "音楽が"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "so memorable",
+          "ja": "とても覚えやすい"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜ということだ"
+     },
+     {
+      "role": "C",
+      "en": "that it activates many different areas of the brain at the same time, including those involved in emotion, movement, and hearing.",
+      "ja": "脳の多くの領域を同時に活性化させること。感情・運動・聴覚に関わる領域も含まれる",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(音楽)が"
+       },
+       {
+        "role": "V",
+        "en": "activates",
+        "ja": "活性化する"
+       },
+       {
+        "role": "O",
+        "en": "many different areas of the brain",
+        "ja": "脳の多くの異なる領域を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the brain",
+          "ja": "脳の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "at the same time",
+        "ja": "同時に"
+       },
+       {
+        "role": "M",
+        "en": "including those involved in emotion, movement, and hearing",
+        "ja": "〜に関わる領域を含めて",
+        "children": [
+         {
+          "role": "O",
+          "en": "those involved in emotion, movement, and hearing",
+          "ja": "感情、運動、聴覚に関わる領域を",
+          "note": "including の目的語",
+          "children": [
+           {
+            "role": "M",
+            "en": "involved in emotion, movement, and hearing",
+            "ja": "〜に関わっている",
+            "note": "過去分詞が those を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "One reason (why) music is so memorable が長い主語。本当の述語は2つ目の is。C の that 節の末尾の those は areas の繰り返しを避けたもの。",
+    "ja": "音楽がこれほど記憶に残る理由の一つは、感情、運動、聴覚に関わる領域を含め、脳の多くの領域を同時に活性化させることにある。",
+    "points": [
+     {
+      "label": "the reason (why) ... is that",
+      "text": "理由の中身を that 節で示す。why が省かれることも多い",
+      "chapter": "relative"
+     },
+     {
+      "label": "those + 過去分詞",
+      "text": "those (areas) involved in ...「〜に関与している領域」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Memories linked to strong emotions are generally easier to recall, and music often accompanies emotional events such as weddings, graduations, and celebrations.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Memories linked to strong emotions",
+      "ja": "強い感情と結びついた記憶は",
+      "children": [
+       {
+        "role": "M",
+        "en": "linked to strong emotions",
+        "ja": "強い感情と結びついた",
+        "note": "過去分詞の後置修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "generally",
+      "ja": "一般に"
+     },
+     {
+      "role": "C",
+      "en": "easier to recall,",
+      "ja": "思い出しやすい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to recall",
+        "ja": "思い出すには",
+        "note": "主語 memories が recall の目的語にあたる"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "music",
+      "ja": "音楽は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "accompanies",
+      "ja": "伴う"
+     },
+     {
+      "role": "O",
+      "en": "emotional events such as weddings, graduations, and celebrations.",
+      "ja": "結婚式、卒業式、祝い事のような感情の動く出来事に",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as weddings, graduations, and celebrations",
+        "ja": "結婚式や卒業式や祝いのような",
+        "note": "events の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は easier to recall で「思い出すのがより易しい」。後半で、音楽が感情の出来事に付き添うので結びつくという流れになる。linked は述語ではない。",
+    "ja": "強い感情と結びついた記憶は一般に思い出しやすく、音楽は結婚式や卒業式、お祝いといった感情を伴う出来事に付き物である。",
+    "points": [
+     {
+      "label": "過去分詞と述語の区別",
+      "text": "Memories linked の linked は「結びつけられた」で Memories を修飾し、述語は are",
+      "chapter": "participle"
+     },
+     {
+      "label": "accompany の他動詞用法",
+      "text": "「〜に伴う」。前置詞 with を付けない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Brain-imaging studies have also shown that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Brain-imaging studies",
+      "ja": "脳の画像研究は"
+     },
+     {
+      "role": "V",
+      "en": "have also shown",
+      "ja": "また示している"
+     },
+     {
+      "role": "O",
+      "en": "that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
+      "ja": "聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的影響を受けていないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "some regions that process familiar music",
+        "ja": "なじみの音楽を処理する一部の領域は",
+        "children": [
+         {
+          "role": "M",
+          "en": "that process familiar music",
+          "ja": "聞き慣れた音楽を処理する",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "process",
+            "ja": "処理する"
+           },
+           {
+            "role": "O",
+            "en": "familiar music",
+            "ja": "なじみの音楽を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "relatively unaffected",
+        "ja": "比較的影響を受けていない"
+       },
+       {
+        "role": "M",
+        "en": "in the early stages of Alzheimer's disease",
+        "ja": "アルツハイマー病の初期の段階では",
+        "children": [
+         {
+          "role": "M",
+          "en": "of Alzheimer's disease",
+          "ja": "アルツハイマー病の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "show + that 節。that 節の中でさらに that(関係代名詞)が regions を説明するので、that が2回出る。最初の that は接続詞、次は関係代名詞。",
+    "ja": "脳画像の研究でも、聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的損なわれにくいことが示されている。",
+    "points": [
+     {
+      "label": "接続詞の that と関係代名詞の that",
+      "text": "前者は後ろに完全な文、後者は主語が欠けた形になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "unaffected",
+      "text": "un + affected で「影響を受けていない」。分詞由来の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Music also has a regular rhythm and structure, which makes it easier for the brain to predict what comes next.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Music",
+      "ja": "音楽には"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "a regular rhythm and structure,",
+      "ja": "規則的なリズムと構造が",
+      "children": [
+       {
+        "role": "M",
+        "en": "regular",
+        "ja": "規則的な",
+        "note": "rhythm and structure の両方にかかる"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which makes it easier for the brain to predict what comes next.",
+      "ja": "そのおかげで脳は次に何が来るか予測しやすくなる",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "させる"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       },
+       {
+        "role": "真O",
+        "en": "for the brain to predict what comes next",
+        "ja": "脳が次に何が来るかを予測することを",
+        "children": [
+         {
+          "role": "M",
+          "en": "for the brain",
+          "ja": "脳にとって",
+          "note": "to 不定詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to predict",
+          "ja": "予測すること"
+         },
+         {
+          "role": "O",
+          "en": "what comes next",
+          "ja": "次に何が来るかを",
+          "children": [
+           {
+            "role": "S",
+            "en": "what",
+            "ja": "何が"
+           },
+           {
+            "role": "V",
+            "en": "comes",
+            "ja": "来る"
+           },
+           {
+            "role": "M",
+            "en": "next",
+            "ja": "次に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後の , which は「規則的なリズムと構造がある」という内容を受ける。make it easier for A to do の it は後ろの to 不定詞を指す形式目的語。",
+    "ja": "また音楽には規則的なリズムと構造があるので、脳は次に何が来るかを予測しやすい。",
+    "points": [
+     {
+      "label": "make it + 形容詞 + for A to do",
+      "text": "「A が〜することを…にする」。for the brain は to predict の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "間接疑問の what",
+      "text": "what comes next は「何が次に来るか」。what が主語なので語順は変わらない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "This predictability may help explain why song lyrics are often easier to remember than the same words spoken without a melody.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This predictability",
+      "ja": "この予測のしやすさは"
+     },
+     {
+      "role": "V",
+      "en": "may help explain",
+      "ja": "説明する助けになるかもしれない",
+      "note": "help の後に原形不定詞"
+     },
+     {
+      "role": "O",
+      "en": "why song lyrics are often easier to remember than the same words spoken without a melody.",
+      "ja": "なぜ歌詞は、メロディーなしで話された同じ言葉より覚えやすいことが多いのかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "song lyrics",
+        "ja": "歌詞は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "C",
+        "en": "easier to remember than the same words spoken without a melody",
+        "ja": "メロディーなしの同じ言葉より覚えやすい",
+        "children": [
+         {
+          "role": "M",
+          "en": "to remember",
+          "ja": "覚えるには"
+         },
+         {
+          "role": "M",
+          "en": "than the same words spoken without a melody",
+          "ja": "〜より",
+          "note": "比較の相手",
+          "children": [
+           {
+            "role": "M",
+            "en": "spoken without a melody",
+            "ja": "メロディーなしで話された",
+            "note": "過去分詞が words を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help explain の後に why 節(間接疑問)。than の後は名詞で、the same words を spoken 以下が後ろから説明する。",
+    "ja": "この予測しやすさは、歌詞が、メロディーをつけずに口にした同じ言葉よりも覚えやすいことが多い理由を説明する手がかりになるかもしれない。",
+    "points": [
+     {
+      "label": "help + 原形",
+      "text": "help (to) explain。to を省く形が多い",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "the same words spoken",
+      "text": "spoken は過去分詞で「話された」。述語動詞ではない",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This may explain why some patients with dementia who struggle to recognize family members can still sing the songs of their youth.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "may explain",
+      "ja": "説明するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "why some patients with dementia who struggle to recognize family members can still sing the songs of their youth.",
+      "ja": "家族を見分けるのに苦労する認知症患者が、若い頃の歌をなお歌える理由を",
+      "children": [
+       {
+        "role": "接",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "some patients with dementia who struggle to recognize family members",
+        "ja": "家族を認識するのに苦労する認知症の一部の患者が",
+        "children": [
+         {
+          "role": "M",
+          "en": "with dementia",
+          "ja": "認知症の"
+         },
+         {
+          "role": "M",
+          "en": "who struggle to recognize family members",
+          "ja": "家族を見分けるのに苦労する",
+          "note": "主格の関係代名詞節。patients を修飾",
+          "children": [
+           {
+            "role": "V",
+            "en": "struggle to recognize",
+            "ja": "認識に苦労する"
+           },
+           {
+            "role": "O",
+            "en": "family members",
+            "ja": "家族を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "still",
+        "ja": "それでもなお"
+       },
+       {
+        "role": "V",
+        "en": "can",
+        "ja": "〜できる"
+       },
+       {
+        "role": "V",
+        "en": "sing",
+        "ja": "歌う"
+       },
+       {
+        "role": "O",
+        "en": "the songs of their youth",
+        "ja": "若い頃の歌を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their youth",
+          "ja": "自分の若い時代の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "目的語は why 節。節の主語が patients + with dementia + who 節と長く、who 節の後の can still sing が本当の述語。",
+    "ja": "これにより、家族の顔も分からなくなりつつある認知症患者の中に、若い頃の歌を今も歌える人がいる理由が説明できるかもしれない。",
+    "points": [
+     {
+      "label": "struggle to do",
+      "text": "「〜するのに苦労する」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "先行詞と関係詞の間の修飾",
+      "text": "who の先行詞は直前の dementia ではなく patients。意味で判断する",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Care homes in several countries have begun creating personalized playlists for residents based on the music they enjoyed when they were young.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Care homes in several countries",
+      "ja": "いくつかの国の介護施設は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several countries",
+        "ja": "数か国の",
+        "note": "Care homes を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have begun creating",
+      "ja": "作り始めている"
+     },
+     {
+      "role": "O",
+      "en": "personalized playlists for residents based on the music they enjoyed when they were young.",
+      "ja": "若い頃に楽しんだ音楽をもとにした、入居者一人ひとり向けの再生リストを",
+      "children": [
+       {
+        "role": "M",
+        "en": "for residents",
+        "ja": "入居者のための"
+       },
+       {
+        "role": "M",
+        "en": "based on the music they enjoyed when they were young",
+        "ja": "若い頃に好んだ音楽に基づく",
+        "note": "過去分詞句が playlists を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "the music they enjoyed when they were young",
+          "ja": "彼らが若い時に楽しんだ音楽",
+          "children": [
+           {
+            "role": "M",
+            "en": "they enjoyed when they were young",
+            "ja": "若い頃に楽しんだ",
+            "note": "目的格の関係代名詞が省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have begun creating O。O の playlists に for と based on のかたまりが付く。the music の後に that が省かれ、they enjoyed ... が続く。",
+    "ja": "いくつかの国の介護施設では、入居者が若い頃に親しんだ音楽をもとに、一人ひとりに合わせた再生リストを作り始めている。",
+    "points": [
+     {
+      "label": "based on",
+      "text": "「〜に基づいた」。名詞を後ろから説明する分詞句",
+      "chapter": "participle"
+     },
+     {
+      "label": "when 節の中の過去形",
+      "text": "they were young は現在完了の have begun より前の過去の時期",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Staff report that listening to these songs can reduce anxiety and agitation and sometimes encourages patients to talk about their memories.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Staff",
+      "ja": "職員は"
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告している"
+     },
+     {
+      "role": "O",
+      "en": "that listening to these songs can reduce anxiety and agitation and sometimes encourages patients to talk about their memories.",
+      "ja": "これらの歌を聞くことが不安や興奮を和らげ、時に患者が思い出を語るのを促すと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "listening to these songs",
+        "ja": "これらの歌を聞くことは",
+        "note": "動名詞の主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "listening to",
+          "ja": "聞くこと"
+         },
+         {
+          "role": "O",
+          "en": "these songs",
+          "ja": "これらの歌を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can reduce",
+        "ja": "減らすことができる"
+       },
+       {
+        "role": "O",
+        "en": "anxiety and agitation",
+        "ja": "不安と興奮を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "sometimes",
+        "ja": "時には"
+       },
+       {
+        "role": "V",
+        "en": "encourages",
+        "ja": "促す"
+       },
+       {
+        "role": "O",
+        "en": "patients",
+        "ja": "患者に"
+       },
+       {
+        "role": "C",
+        "en": "to talk about their memories",
+        "ja": "思い出を語るように"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は動名詞句。述語は can reduce と (sometimes) encourages の2つが and で並ぶ。can は reduce にだけかかり、encourages は現在形。",
+    "ja": "職員の報告によれば、こうした歌を聴くと不安や興奮が和らぐことがあり、時には患者が自分の思い出を話し出すきっかけにもなる。",
+    "points": [
+     {
+      "label": "encourage O to do",
+      "text": "「O に〜するよう促す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "並列された述語の形の違い",
+      "text": "can reduce と encourages が並ぶ。encourages に三人称の s があるので、主語は listening(単数)",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Some care homes also hold group singing sessions, which give residents a chance to interact with one another.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some care homes",
+      "ja": "一部の介護施設は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "hold",
+      "ja": "開催している"
+     },
+     {
+      "role": "O",
+      "en": "group singing sessions,",
+      "ja": "合唱の集まりを",
+      "children": [
+       {
+        "role": "M",
+        "en": "group singing",
+        "ja": "集団で歌う"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which give residents a chance to interact with one another.",
+      "ja": "それは入居者に互いに交流する機会を与える",
+      "note": "非制限用法。sessions を説明",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それ(集まり)は"
+       },
+       {
+        "role": "V",
+        "en": "give",
+        "ja": "与える"
+       },
+       {
+        "role": "O1",
+        "en": "residents",
+        "ja": "入居者に"
+       },
+       {
+        "role": "O2",
+        "en": "a chance to interact with one another",
+        "ja": "互いに交流する機会を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to interact with one another",
+          "ja": "互いに交わるための",
+          "note": "chance の中身"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後の , which は「そしてそれは」と追加説明。give O1 O2 の形で、a chance に不定詞が後ろから付く。",
+    "ja": "介護施設の中には合唱の時間を設けるところもあり、入居者が互いに交流する機会になっている。",
+    "points": [
+     {
+      "label": "a chance to do",
+      "text": "「〜する機会」。不定詞が chance の内容を示す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "which の後の動詞の数",
+      "text": "give(複数形)から、which の先行詞が sessions だと分かる",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Family members have reported that these sessions provide rare moments when they can connect with loved ones who otherwise seem distant.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Family members",
+      "ja": "家族は"
+     },
+     {
+      "role": "V",
+      "en": "have reported",
+      "ja": "報告している"
+     },
+     {
+      "role": "O",
+      "en": "that these sessions provide rare moments when they can connect with loved ones who otherwise seem distant.",
+      "ja": "こうした集まりは、普段は遠く感じる大切な人とつながれる貴重な瞬間をもたらすと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "these sessions",
+        "ja": "こうした集まりが"
+       },
+       {
+        "role": "V",
+        "en": "provide",
+        "ja": "与える"
+       },
+       {
+        "role": "O",
+        "en": "rare moments when they can connect with loved ones who otherwise seem distant",
+        "ja": "大切な人とつながれるまれな瞬間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "when they can connect with loved ones who otherwise seem distant",
+          "ja": "つながれる時",
+          "note": "関係副詞節。moments を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "who otherwise seem distant",
+            "ja": "そうでなければ遠くに感じられる",
+            "note": "主格の関係代名詞節。loved ones を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "report + that 節。節の中で moments に when 節が付き、その中の loved ones にさらに who 節が付く二重の後置修飾。",
+    "ja": "家族からは、こうした集まりが、ふだんは心が離れているように見える大切な人とつながれる、めったにない瞬間をもたらしてくれるという声が寄せられている。",
+    "points": [
+     {
+      "label": "otherwise の意味",
+      "text": "「(この集まりが)なければ、それ以外の時には」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "seem + 形容詞",
+      "text": "seem distant は「よそよそしく見える」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers caution, however, that music is not a cure for dementia.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "caution,",
+      "ja": "注意を促している"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "O",
+      "en": "that music is not a cure for dementia.",
+      "ja": "音楽は認知症の治療法ではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "music",
+        "ja": "音楽は"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "a cure for dementia",
+        "ja": "認知症の治療法",
+        "children": [
+         {
+          "role": "M",
+          "en": "for dementia",
+          "ja": "認知症に対する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "caution はここでは動詞「注意する」。間に however が挟まれ、前の良い面の話にブレーキをかける。",
+    "ja": "しかし研究者は、音楽は認知症を治すものではないと注意を促している。",
+    "points": [
+     {
+      "label": "caution that",
+      "text": "「〜と注意を促す」。名詞の caution と同じ形だが、ここは動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "a cure for",
+      "text": "「〜の治療法」。前置詞は for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The improvements in mood are often temporary, and music cannot reverse the damage that the disease causes to the brain.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The improvements in mood",
+      "ja": "気分の改善は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in mood",
+        "ja": "気分の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "temporary,",
+      "ja": "一時的な"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "music",
+      "ja": "音楽は"
+     },
+     {
+      "role": "V",
+      "en": "cannot reverse",
+      "ja": "元に戻せない"
+     },
+     {
+      "role": "O",
+      "en": "the damage that the disease causes to the brain.",
+      "ja": "病気が脳に与える損傷を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that the disease causes to the brain",
+        "ja": "病気が脳に引き起こす",
+        "note": "目的格の関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その損傷を",
+          "note": "関係代名詞が目的語"
+         },
+         {
+          "role": "S",
+          "en": "the disease",
+          "ja": "病気が"
+         },
+         {
+          "role": "V",
+          "en": "causes",
+          "ja": "引き起こす"
+         },
+         {
+          "role": "M",
+          "en": "to the brain",
+          "ja": "脳に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの限界を並べる。the damage の後の that は関係代名詞で、causes の目的語にあたる。",
+    "ja": "気分の改善は一時的なことが多く、音楽は病気が脳に与える損傷を元に戻すことはできない。",
+    "points": [
+     {
+      "label": "cause A to B の形",
+      "text": "cause damage to the brain は「脳に損傷を与える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "cannot reverse",
+      "text": "「逆戻りさせられない」。reverse は「(状態を)元に戻す」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, because music programs are inexpensive and have few side effects, many experts believe they are a valuable addition to medical treatment, improving the quality of life for patients and their families.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも、"
+     },
+     {
+      "role": "M",
+      "en": "because music programs are inexpensive and have few side effects,",
+      "ja": "音楽の取り組みは安価で副作用がほとんどないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "music programs",
+        "ja": "音楽プログラムは"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "inexpensive",
+        "ja": "費用がかからない"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "few side effects",
+        "ja": "ほとんどない副作用を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many experts",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "they are a valuable addition to medical treatment,",
+      "ja": "それは医療を補う価値あるものだと",
+      "note": "that が省かれた節",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(プログラム)は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "a valuable addition to medical treatment",
+        "ja": "医療への有益な追加物",
+        "children": [
+         {
+          "role": "M",
+          "en": "to medical treatment",
+          "ja": "治療に加わる"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "improving the quality of life for patients and their families.",
+      "ja": "患者と家族の生活の質を高めて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "improving",
+        "ja": "改善して"
+       },
+       {
+        "role": "O",
+        "en": "the quality of life for patients and their families",
+        "ja": "患者とその家族の生活の質を"
+       }
+      ]
+     }
+    ],
+    "structure": "because 節が主節の前に置かれ、believe の後は接続詞 that の省略。コンマの後の improving は結果・付帯状況を表す。",
+    "ja": "それでも、音楽の取り組みは安価で副作用もほとんどないため、多くの専門家は、患者と家族の生活の質を高める、医療を補う貴重な手段だと考えている。",
+    "points": [
+     {
+      "label": "believe (that) の省略",
+      "text": "believe の直後に S V が来たら that が省かれている",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "分詞構文",
+      "text": "..., improving は「そして〜を高める」と、前の内容に結果を加える",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers are now studying whether regular musical activities, such as learning an instrument or singing in a choir, might help people maintain their memory as they age.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "are now studying",
+      "ja": "現在調べている"
+     },
+     {
+      "role": "O",
+      "en": "whether regular musical activities, such as learning an instrument or singing in a choir, might help people maintain their memory as they age.",
+      "ja": "楽器を習ったり合唱で歌ったりといった定期的な音楽活動が、年を取っても記憶を保つのに役立つかどうかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "regular musical activities, such as learning an instrument or singing in a choir,",
+        "ja": "定期的な音楽活動が",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as learning an instrument or singing in a choir",
+          "ja": "たとえば楽器を習うことや合唱",
+          "note": "activities の例",
+          "children": [
+           {
+            "role": "V",
+            "en": "learning",
+            "ja": "習うこと"
+           },
+           {
+            "role": "O",
+            "en": "an instrument",
+            "ja": "楽器を"
+           },
+           {
+            "role": "接",
+            "en": "or",
+            "ja": "あるいは"
+           },
+           {
+            "role": "V",
+            "en": "singing",
+            "ja": "歌うこと"
+           },
+           {
+            "role": "M",
+            "en": "in a choir",
+            "ja": "合唱団で"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "might help",
+        "ja": "助けるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "C",
+        "en": "maintain their memory",
+        "ja": "記憶を保つのを",
+        "note": "help O (to) do の原形不定詞"
+       },
+       {
+        "role": "M",
+        "en": "as they age",
+        "ja": "年を取るにつれて",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜につれて"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "age",
+          "ja": "年を取る"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "study の目的語が whether 節。節の中の主語と述語の間に such as の例が割り込むので、activities と might help をつなげて読む。",
+    "ja": "楽器を習ったり合唱団で歌ったりするような定期的な音楽活動が、年を重ねても記憶を保つのに役立つかどうかを調べている研究者もいる。",
+    "points": [
+     {
+      "label": "名詞節の whether",
+      "text": "「〜かどうか」。study の目的語になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "age は動詞",
+      "text": "as they age の age は「年を取る」という動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "So far, the results are encouraging but not conclusive.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "So far,",
+      "ja": "これまでのところ、"
+     },
+     {
+      "role": "S",
+      "en": "the results",
+      "ja": "結果は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "encouraging but not conclusive.",
+      "ja": "期待がもてるが、決定的ではない"
+     }
+    ],
+    "structure": "単文。encouraging と not conclusive を but で対比して、まとめの留保を述べる。",
+    "ja": "今のところ、結果は明るい見通しを示しているが、結論を下せるほどではない。",
+    "points": [
+     {
+      "label": "so far",
+      "text": "「これまでのところ」。現時点の状況を述べる言い方",
+      "chapter": "adverb"
+     },
+     {
+      "label": "形容詞の encouraging",
+      "text": "encourage から来た形容詞で「励みになる」という意味",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,693 @@
+{
+ "id": "r0104",
+ "paragraphs": [
+  [
+   {
+    "en": "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Cities",
+      "ja": "都市は"
+     },
+     {
+      "role": "V",
+      "en": "are often",
+      "ja": "しばしば〜である"
+     },
+     {
+      "role": "C",
+      "en": "several degrees warmer than the surrounding countryside,",
+      "ja": "周囲の田園地帯より数度暖かい",
+      "children": [
+       {
+        "role": "M",
+        "en": "several degrees",
+        "ja": "数度",
+        "note": "比較の差を表し warmer を修飾"
+       },
+       {
+        "role": "M",
+        "en": "than the surrounding countryside",
+        "ja": "周辺の田舎より",
+        "note": "比較の相手"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a phenomenon known as the urban heat island effect.",
+      "ja": "それは都市のヒートアイランド効果として知られる現象だ",
+      "note": "前の内容全体の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as the urban heat island effect",
+        "ja": "都市ヒートアイランド効果と呼ばれる",
+        "note": "過去分詞が phenomenon を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の a phenomenon は直前の countryside ではなく、「都市の方が暖かい」という事柄全体と同格。",
+    "ja": "都市は周辺の田園地帯より数度高温になることが多く、この現象は都市のヒートアイランド効果として知られている。",
+    "points": [
+     {
+      "label": "差 + 比較級",
+      "text": "several degrees warmer は「数度だけ暖かい」。差の数値は比較級の前に置く",
+      "chapter": "comparison"
+     },
+     {
+      "label": "known as の後置修飾",
+      "text": "「〜として知られる」。受け身の分詞が名詞を説明する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Buildings and roads absorb heat during the day and release it slowly at night.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Buildings and roads",
+      "ja": "建物と道路は"
+     },
+     {
+      "role": "V",
+      "en": "absorb",
+      "ja": "吸収する"
+     },
+     {
+      "role": "O",
+      "en": "heat",
+      "ja": "熱を"
+     },
+     {
+      "role": "M",
+      "en": "during the day",
+      "ja": "日中に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの動詞を並べる"
+     },
+     {
+      "role": "V",
+      "en": "release",
+      "ja": "放出する"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それ(熱)を"
+     },
+     {
+      "role": "M",
+      "en": "slowly",
+      "ja": "ゆっくり"
+     },
+     {
+      "role": "M",
+      "en": "at night.",
+      "ja": "夜に"
+     }
+    ],
+    "structure": "1つの主語に absorb … と release … の2つの述語。it は heat を指す。昼と夜の対比を読む。",
+    "ja": "建物や道路は日中に熱を吸収し、夜間にゆっくりと放出する。",
+    "points": [
+     {
+      "label": "不変の事実の現在形",
+      "text": "いつでも成り立つ性質なので現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Furthermore, the lack of trees and other plants means there is less shade and less cooling from the evaporation of water.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Furthermore,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "the lack of trees and other plants",
+      "ja": "木やほかの植物の不足は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of trees and other plants",
+        "ja": "木などの植物の",
+        "note": "lack の中身"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "there is less shade and less cooling from the evaporation of water.",
+      "ja": "日陰が少なく、水の蒸発による冷却も少ないということを",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "M",
+        "en": "there",
+        "ja": "(〜がある)"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "ある"
+       },
+       {
+        "role": "S",
+        "en": "less shade and less cooling from the evaporation of water",
+        "ja": "より少ない日陰と、水の蒸発による冷却",
+        "children": [
+         {
+          "role": "M",
+          "en": "from the evaporation of water",
+          "ja": "水の蒸発から生じる",
+          "note": "cooling を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "means の後に that が省かれ、there is 構文が目的語になる。less が shade と cooling の両方の不可算名詞に付く。",
+    "ja": "さらに、木などの植物が少ないということは、日陰も、水分の蒸発による冷却効果も少ないということだ。",
+    "points": [
+     {
+      "label": "less + 不可算名詞",
+      "text": "shade も cooling も数えられないので fewer ではなく less",
+      "chapter": "comparison"
+     },
+     {
+      "label": "there is の一致",
+      "text": "後ろの最初の名詞 less shade が単数扱いなので is",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The effect is more than just uncomfortable.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The effect",
+      "ja": "その効果は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "more than just uncomfortable.",
+      "ja": "ただ不快というだけではないもの",
+      "children": [
+       {
+        "role": "M",
+        "en": "more than just",
+        "ja": "単に〜を超えて",
+        "note": "uncomfortable を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "more than just + 形容詞で「単に〜どころではない」。次の文でより深刻な害を説明する前置き。",
+    "ja": "この現象は、単に不快なだけでは済まない。",
+    "points": [
+     {
+      "label": "more than + 形容詞",
+      "text": "「〜以上のもの」。比較の対象は名詞でなく性質そのもの",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "During heat waves, it can pose serious health risks, particularly for elderly people and those without air conditioning.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "During heat waves,",
+      "ja": "熱波の間"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "ヒートアイランド効果"
+     },
+     {
+      "role": "V",
+      "en": "can pose",
+      "ja": "もたらすおそれがある"
+     },
+     {
+      "role": "O",
+      "en": "serious health risks,",
+      "ja": "深刻な健康上の危険を"
+     },
+     {
+      "role": "M",
+      "en": "particularly for elderly people and those without air conditioning.",
+      "ja": "特に高齢者やエアコンのない人にとって",
+      "children": [
+       {
+        "role": "M",
+        "en": "without air conditioning",
+        "ja": "冷房のない",
+        "note": "those を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "pose a risk が「危険をもたらす」。those は people の代わりで、without 以下が後ろから限定する。",
+    "ja": "熱波の際には、特に高齢者やエアコンのない人々に、深刻な健康被害をもたらすおそれがある。",
+    "points": [
+     {
+      "label": "those = people",
+      "text": "those without …「〜のない人々」。名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "can の可能性",
+      "text": "「〜することがありうる」。能力ではなく起こりうる危険",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Higher temperatures also increase the demand for electricity, which can put pressure on power supplies.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Higher temperatures",
+      "ja": "気温の上昇は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "increase",
+      "ja": "増やす"
+     },
+     {
+      "role": "O",
+      "en": "the demand for electricity,",
+      "ja": "電力の需要を"
+     },
+     {
+      "role": "M",
+      "en": "which can put pressure on power supplies.",
+      "ja": "そしてそのことが電力供給に負担をかけうる",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは",
+        "note": "「需要が増えること」を指す"
+       },
+       {
+        "role": "V",
+        "en": "can put",
+        "ja": "かける可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "pressure",
+        "ja": "圧力を"
+       },
+       {
+        "role": "M",
+        "en": "on power supplies",
+        "ja": "電力供給に"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 S V O の後、, which が前の内容を受けて結果を続ける。",
+    "ja": "気温が高くなると電力需要も増え、電力の供給が逼迫するおそれがある。",
+    "points": [
+     {
+      "label": "前の内容を受ける which",
+      "text": "「そしてそれが」と順に訳すと因果が分かる",
+      "chapter": "relative"
+     },
+     {
+      "label": "put pressure on",
+      "text": "「〜に圧力をかける、逼迫させる」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Many cities are now trying to reduce the problem.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many cities",
+      "ja": "多くの都市は"
+     },
+     {
+      "role": "V",
+      "en": "are now trying",
+      "ja": "今取り組もうとしている"
+     },
+     {
+      "role": "O",
+      "en": "to reduce the problem.",
+      "ja": "この問題を軽くすることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to reduce",
+        "ja": "減らすこと"
+       },
+       {
+        "role": "O",
+        "en": "the problem",
+        "ja": "問題を"
+       }
+      ]
+     }
+    ],
+    "structure": "try to do「〜しようと努める」の現在進行形。段落が対策の話に移る。",
+    "ja": "多くの都市は今、この問題の緩和に取り組んでいる。",
+    "points": [
+     {
+      "label": "現在進行形(取り組みの最中)",
+      "text": "are trying は、今まさに進めている動きを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some are painting roofs white so that they reflect sunlight, while others are planting thousands of trees along streets.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある都市は",
+      "note": "= Some cities"
+     },
+     {
+      "role": "V",
+      "en": "are painting",
+      "ja": "塗っている"
+     },
+     {
+      "role": "O",
+      "en": "roofs",
+      "ja": "屋根を"
+     },
+     {
+      "role": "C",
+      "en": "white",
+      "ja": "白く"
+     },
+     {
+      "role": "M",
+      "en": "so that they reflect sunlight,",
+      "ja": "屋根が日光を反射するように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(屋根)が"
+       },
+       {
+        "role": "V",
+        "en": "reflect",
+        "ja": "反射する"
+       },
+       {
+        "role": "O",
+        "en": "sunlight",
+        "ja": "日光を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "while others are planting thousands of trees along streets.",
+      "ja": "一方でほかの都市は通りに沿って何千本もの木を植えている",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で",
+        "note": "対比"
+       },
+       {
+        "role": "S",
+        "en": "others",
+        "ja": "ほかの都市は"
+       },
+       {
+        "role": "V",
+        "en": "are planting",
+        "ja": "植えている"
+       },
+       {
+        "role": "O",
+        "en": "thousands of trees",
+        "ja": "何千本もの木を"
+       },
+       {
+        "role": "M",
+        "en": "along streets",
+        "ja": "通り沿いに"
+       }
+      ]
+     }
+    ],
+    "structure": "Some …, while others … の対比構文。前半は paint O C(O を C に塗る)、so that 節はその目的。",
+    "ja": "屋根が日光を反射するよう白く塗っている都市もあれば、通り沿いに何千本もの木を植えている都市もある。",
+    "points": [
+     {
+      "label": "paint O C",
+      "text": "色の形容詞が目的語の結果の状態を表す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "some … others …",
+      "text": "「〜するものもあれば…するものもある」と同じ種類を分けて述べる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have found that such measures can lower local temperatures by up to two degrees.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that such measures can lower local temperatures by up to two degrees.",
+      "ja": "そうした対策が地域の気温を最大2度下げうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such measures",
+        "ja": "そのような対策は"
+       },
+       {
+        "role": "V",
+        "en": "can lower",
+        "ja": "下げることができる"
+       },
+       {
+        "role": "O",
+        "en": "local temperatures",
+        "ja": "地域の気温を"
+       },
+       {
+        "role": "M",
+        "en": "by up to two degrees",
+        "ja": "最大で2度だけ",
+        "note": "変化の幅"
+       }
+      ]
+     }
+    ],
+    "structure": "have found の目的語が that 節。by は下がる量を示す。",
+    "ja": "研究者は、こうした対策により地域の気温を最大2度下げられることを明らかにした。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "lower … by two degrees は「2度ぶん下げる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "lower は他動詞",
+      "text": "low の比較級ではなく「下げる」という動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "However, they note that these solutions will have limited effect if they are introduced only in a few neighborhoods, since the effect depends on changes across the whole city.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "note",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that these solutions will have limited effect if they are introduced only in a few neighborhoods, since the effect depends on changes across the whole city.",
+      "ja": "一部の地域だけに導入しても効果は限られる、効果は都市全体の変化に左右されるからだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these solutions",
+        "ja": "これらの解決策は"
+       },
+       {
+        "role": "V",
+        "en": "will have",
+        "ja": "持つだろう"
+       },
+       {
+        "role": "O",
+        "en": "limited effect",
+        "ja": "限られた効果を"
+       },
+       {
+        "role": "M",
+        "en": "if they are introduced only in a few neighborhoods",
+        "ja": "数か所の地区だけに導入される場合",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "are introduced",
+          "ja": "導入される"
+         },
+         {
+          "role": "M",
+          "en": "only in a few neighborhoods",
+          "ja": "ごく一部の地区だけに"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "since the effect depends on changes across the whole city",
+        "ja": "というのも効果は市全体の変化によるからだ",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので",
+          "note": "理由"
+         },
+         {
+          "role": "S",
+          "en": "the effect",
+          "ja": "その効果は"
+         },
+         {
+          "role": "V",
+          "en": "depends on",
+          "ja": "〜次第である"
+         },
+         {
+          "role": "O",
+          "en": "changes across the whole city",
+          "ja": "都市全体にわたる変化"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "note that [S will V if …, since …]。条件の if 節と理由の since 節が1つの that 節に入る。",
+    "ja": "しかし研究者は、こうした対策がいくつかの地区にしか導入されなければ効果は限られると指摘する。効果は都市全体の変化にかかっているからだ。",
+    "points": [
+     {
+      "label": "条件節の現在形",
+      "text": "if 節は未来のことでも are introduced と現在形、主節は will",
+      "chapter": "tense"
+     },
+     {
+      "label": "理由の since",
+      "text": "「〜以来」ではなく「〜だから」。後ろに完了形がないことも手がかり",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

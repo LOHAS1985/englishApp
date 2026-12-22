@@ -1,0 +1,657 @@
+{
+ "id": "r0111",
+ "paragraphs": [
+  [
+   {
+    "en": "In parts of Europe, conservationists are experimenting with an approach called \"rewilding.\"",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In parts of Europe,",
+      "ja": "ヨーロッパの一部では",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Europe",
+        "ja": "ヨーロッパの",
+        "note": "parts を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "conservationists",
+      "ja": "自然保護の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "are experimenting with",
+      "ja": "試している"
+     },
+     {
+      "role": "O",
+      "en": "an approach called \"rewilding.\"",
+      "ja": "「再野生化」と呼ばれる手法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "called \"rewilding.\"",
+        "ja": "「リワイルディング」と呼ばれる",
+        "note": "過去分詞が approach を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "experiment with を他動詞のようにまとめる。called は述語ではなく後置修飾。",
+    "ja": "ヨーロッパの一部では、自然保護に携わる人々が「リワイルディング(再野生化)」という手法を試している。",
+    "points": [
+     {
+      "label": "called + 名詞",
+      "text": "「〜と呼ばれる」。approach (which is) called",
+      "chapter": "participle"
+     },
+     {
+      "label": "experiment with",
+      "text": "「〜を試験的にやってみる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Instead of carefully managing nature, rewilding projects allow nature to restore itself.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of carefully managing nature,",
+      "ja": "自然を注意深く管理する代わりに",
+      "children": [
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "注意深く",
+        "note": "managing を修飾"
+       },
+       {
+        "role": "V",
+        "en": "managing",
+        "ja": "管理すること"
+       },
+       {
+        "role": "O",
+        "en": "nature",
+        "ja": "自然を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "rewilding projects",
+      "ja": "再野生化の計画は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "許す"
+     },
+     {
+      "role": "O",
+      "en": "nature",
+      "ja": "自然が"
+     },
+     {
+      "role": "C",
+      "en": "to restore itself.",
+      "ja": "自分で回復するのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to restore",
+        "ja": "回復させる"
+       },
+       {
+        "role": "O",
+        "en": "itself",
+        "ja": "自分自身を",
+        "note": "再帰代名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "instead of -ing が従来のやり方、主節が新しいやり方。allow O to do は「O が〜するのに任せる」。",
+    "ja": "リワイルディングの取り組みでは、自然を細かく管理するのではなく、自然が自らの力で回復するのに任せる。",
+    "points": [
+     {
+      "label": "restore itself",
+      "text": "目的語が主語と同じ nature なので再帰代名詞",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Animals such as wolves, beavers, and wild horses are reintroduced to areas where they once lived, and natural processes are allowed to shape the landscape.",
+    "pattern": "SV + SVO(重文・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Animals such as wolves, beavers, and wild horses",
+      "ja": "オオカミ、ビーバー、野生の馬などの動物が",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as wolves, beavers, and wild horses",
+        "ja": "たとえばオオカミ、ビーバー、野生の馬",
+        "note": "Animals の例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are reintroduced",
+      "ja": "再び放される"
+     },
+     {
+      "role": "M",
+      "en": "to areas where they once lived,",
+      "ja": "かつて住んでいた地域へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "where they once lived",
+        "ja": "それらが以前住んでいた",
+        "note": "areas を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつて"
+         },
+         {
+          "role": "V",
+          "en": "lived",
+          "ja": "住んでいた"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "natural processes",
+      "ja": "自然の働きが"
+     },
+     {
+      "role": "V",
+      "en": "are allowed to shape",
+      "ja": "形作るのに任せられる"
+     },
+     {
+      "role": "O",
+      "en": "the landscape.",
+      "ja": "景観を"
+     }
+    ],
+    "structure": "受動態の文を2つ and で結ぶ。後半は allow O to do の受け身 be allowed to do。",
+    "ja": "オオカミ、ビーバー、野生の馬などの動物がかつての生息地に再び放され、景観は自然の働きに任せて形作られる。",
+    "points": [
+     {
+      "label": "be allowed to do の受動態",
+      "text": "「〜することを許される=自然に任せる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "once の意味",
+      "text": "過去形の節では「かつて」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Beavers provide a good example.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Beavers",
+      "ja": "ビーバーは"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "a good example.",
+      "ja": "良い例を"
+     }
+    ],
+    "structure": "段落の具体例を出すための短い文。",
+    "ja": "ビーバーがよい例である。",
+    "points": [
+     {
+      "label": "provide an example",
+      "text": "「例になる」。提供するという直訳にしない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "By building dams, they create wetlands that store water, reduce flooding downstream, and provide habitats for many other species.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By building dams,",
+      "ja": "ダムを作ることで",
+      "children": [
+       {
+        "role": "V",
+        "en": "building",
+        "ja": "作ること"
+       },
+       {
+        "role": "O",
+        "en": "dams",
+        "ja": "ダムを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "ビーバーは"
+     },
+     {
+      "role": "V",
+      "en": "create",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "wetlands that store water, reduce flooding downstream, and provide habitats for many other species.",
+      "ja": "水を蓄え、下流の洪水を減らし、ほかの多くの種に生息地を与える湿地を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that store water, reduce flooding downstream, and provide habitats for many other species",
+        "ja": "水を蓄え洪水を減らし住みかを与える",
+        "note": "wetlands を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その湿地は)"
+         },
+         {
+          "role": "V",
+          "en": "store",
+          "ja": "蓄える"
+         },
+         {
+          "role": "O",
+          "en": "water",
+          "ja": "水を"
+         },
+         {
+          "role": "V",
+          "en": "reduce",
+          "ja": "減らす"
+         },
+         {
+          "role": "O",
+          "en": "flooding",
+          "ja": "洪水を"
+         },
+         {
+          "role": "M",
+          "en": "downstream",
+          "ja": "下流での"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "provide",
+          "ja": "与える"
+         },
+         {
+          "role": "O",
+          "en": "habitats",
+          "ja": "生息地を"
+         },
+         {
+          "role": "M",
+          "en": "for many other species",
+          "ja": "ほかの多くの種に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "By -ing が手段。that 節の中で store / reduce / provide の3つの述語が並ぶ。",
+    "ja": "ビーバーはダムを作ることで湿地を生み出し、その湿地が水を蓄え、下流の洪水を減らし、ほかの多くの生物のすみかとなる。",
+    "points": [
+     {
+      "label": "by -ing",
+      "text": "「〜することによって」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係詞節内の3つの並列",
+      "text": "先行詞 wetlands が複数なのでどれも原形",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "However, their dams can also flood farmland, which has made some farmers strongly opposed to their return.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "their dams",
+      "ja": "そのダムは"
+     },
+     {
+      "role": "M",
+      "en": "can also",
+      "ja": "時に",
+      "note": "助動詞は V の前"
+     },
+     {
+      "role": "V",
+      "en": "flood",
+      "ja": "水浸しにする"
+     },
+     {
+      "role": "O",
+      "en": "farmland,",
+      "ja": "農地を"
+     },
+     {
+      "role": "M",
+      "en": "which has made some farmers strongly opposed to their return.",
+      "ja": "そのためビーバーの復帰に強く反対する農家も出ている",
+      "note": "前の内容を受ける",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "has made",
+        "ja": "させてきた"
+       },
+       {
+        "role": "O",
+        "en": "some farmers",
+        "ja": "一部の農家を"
+       },
+       {
+        "role": "C",
+        "en": "strongly opposed to their return",
+        "ja": "その復帰に強く反対する状態に",
+        "children": [
+         {
+          "role": "M",
+          "en": "strongly",
+          "ja": "強く"
+         },
+         {
+          "role": "M",
+          "en": "to their return",
+          "ja": "ビーバーの復帰に",
+          "note": "be opposed to の相手"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": ", which は「農地が水浸しになること」全体を受ける。節内は make O C。",
+    "ja": "しかし、ビーバーのダムは農地を水浸しにすることもあり、そのためビーバーが戻ることに強く反対する農家もいる。",
+    "points": [
+     {
+      "label": "make O C(C が過去分詞)",
+      "text": "opposed は「反対している」という状態の形容詞で、to の後は名詞",
+      "chapter": "sentence"
+     },
+     {
+      "label": "前文を受ける which",
+      "text": "単数扱いで has made となる",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters of rewilding argue that conflicts like these can be managed through careful planning and compensation for landowners.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of rewilding",
+      "ja": "再野生化の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of rewilding",
+        "ja": "再野生化の",
+        "note": "Supporters を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that conflicts like these can be managed through careful planning and compensation for landowners.",
+      "ja": "こうした対立は、慎重な計画と土地所有者への補償で対処できると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "conflicts like these",
+        "ja": "このような対立は",
+        "children": [
+         {
+          "role": "M",
+          "en": "like these",
+          "ja": "このような",
+          "note": "conflicts を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be managed",
+        "ja": "対処されうる"
+       },
+       {
+        "role": "M",
+        "en": "through careful planning and compensation for landowners",
+        "ja": "慎重な計画と地主への補償を通して",
+        "children": [
+         {
+          "role": "M",
+          "en": "for landowners",
+          "ja": "土地の所有者に対する",
+          "note": "compensation を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節は助動詞つきの受動態。through 以下が対処の手段。",
+    "ja": "リワイルディングの支持者は、こうした対立は入念な計画と土地所有者への補償によって解決できると主張する。",
+    "points": [
+     {
+      "label": "助動詞 + be + 過去分詞",
+      "text": "can be managed「管理できる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "through の手段",
+      "text": "「〜を通じて、〜によって」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They also point out that rewilded areas can bring economic benefits, attracting tourists who want to see wildlife and creating new jobs in rural communities that have lost traditional industries.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that rewilded areas can bring economic benefits, attracting tourists who want to see wildlife and creating new jobs in rural communities that have lost traditional industries.",
+      "ja": "再野生化した地域は経済的な利益をもたらし、野生生物を見たい観光客を呼び、伝統産業を失った農村に雇用を生むと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "rewilded areas",
+        "ja": "再野生化された地域は"
+       },
+       {
+        "role": "V",
+        "en": "can bring",
+        "ja": "もたらしうる"
+       },
+       {
+        "role": "O",
+        "en": "economic benefits",
+        "ja": "経済的な利益を"
+       },
+       {
+        "role": "M",
+        "en": "attracting tourists who want to see wildlife and creating new jobs in rural communities that have lost traditional industries",
+        "ja": "観光客を呼び込み、雇用を生み出して",
+        "note": "分詞構文で利益の中身",
+        "children": [
+         {
+          "role": "V",
+          "en": "attracting",
+          "ja": "引きつけて"
+         },
+         {
+          "role": "O",
+          "en": "tourists who want to see wildlife",
+          "ja": "野生生物を見たい観光客を",
+          "children": [
+           {
+            "role": "M",
+            "en": "who want to see wildlife",
+            "ja": "野生生物を見たい",
+            "note": "tourists を限定"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "creating",
+          "ja": "生み出して"
+         },
+         {
+          "role": "O",
+          "en": "new jobs",
+          "ja": "新しい仕事を"
+         },
+         {
+          "role": "M",
+          "en": "in rural communities that have lost traditional industries",
+          "ja": "伝統産業を失った農村地域に",
+          "children": [
+           {
+            "role": "M",
+            "en": "that have lost traditional industries",
+            "ja": "伝統的な産業を失った",
+            "note": "communities を限定"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out that の節に、, attracting … and creating … の2つの分詞が続く。それぞれの名詞に who 節、that 節が付く。",
+    "ja": "また彼らは、再野生化した地域は、野生動物を見たい観光客を呼び込み、従来の産業を失った農村に新しい雇用を生むことで、経済的な利益をもたらしうると指摘する。",
+    "points": [
+     {
+      "label": "分詞の並列",
+      "text": "attracting と creating が and で並び、benefits の具体的な中身を示す",
+      "chapter": "participle"
+     },
+     {
+      "label": "rewilded(過去分詞の形容詞)",
+      "text": "「再野生化された」。areas を前から修飾",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

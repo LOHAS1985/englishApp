@@ -1,0 +1,744 @@
+{
+ "id": "r0152",
+ "paragraphs": [
+  [
+   {
+    "en": "Seaweed has long been an important part of the diet in many Asian countries, but it is now attracting attention around the world for a different reason.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Seaweed",
+      "ja": "海藻は"
+     },
+     {
+      "role": "V",
+      "en": "has long been",
+      "ja": "長い間〜であった"
+     },
+     {
+      "role": "C",
+      "en": "an important part of the diet in many Asian countries,",
+      "ja": "多くのアジア諸国の食事の大切な一部で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the diet",
+        "ja": "食事の",
+        "note": "part の全体"
+       },
+       {
+        "role": "M",
+        "en": "in many Asian countries",
+        "ja": "アジアの多くの国の",
+        "note": "diet を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "is now attracting",
+      "ja": "今、集めている",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "attention",
+      "ja": "注目を"
+     },
+     {
+      "role": "M",
+      "en": "around the world",
+      "ja": "世界中で"
+     },
+     {
+      "role": "M",
+      "en": "for a different reason.",
+      "ja": "別の理由で"
+     }
+    ],
+    "structure": "but の前は昔から今までの事実(現在完了)、後は今起きている変化(現在進行形)。a different reason の中身は次の文以降。",
+    "ja": "海藻は昔から多くのアジアの国々で食事の重要な一部だったが、今、別の理由で世界中の注目を集めている。",
+    "points": [
+     {
+      "label": "現在完了と現在進行形の対比",
+      "text": "has long been(ずっとそうだった)と is now attracting(今まさに)で時の違いを出す",
+      "chapter": "tense"
+     },
+     {
+      "label": "attract attention",
+      "text": "「注目を集める」。attention は不可算名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Scientists believe that seaweed farming could help solve environmental problems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that seaweed farming could help solve environmental problems.",
+      "ja": "海藻の養殖は環境問題の解決に役立つ可能性があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "seaweed farming",
+        "ja": "海藻の養殖は"
+       },
+       {
+        "role": "V",
+        "en": "could help solve",
+        "ja": "解決を助けうる",
+        "note": "help + 原形"
+       },
+       {
+        "role": "O",
+        "en": "environmental problems",
+        "ja": "環境問題を"
+       }
+      ]
+     }
+    ],
+    "structure": "これが「別の理由」の中身。that 節の could は控えめな可能性。",
+    "ja": "科学者は、海藻の養殖が環境問題の解決に役立つかもしれないと考えている。",
+    "points": [
+     {
+      "label": "could の可能性",
+      "text": "過去の意味ではなく「〜しうる」という控えめな推量",
+      "chapter": "modal"
+     },
+     {
+      "label": "help do",
+      "text": "help の直後に原形を置き「〜するのに役立つ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Seaweed grows extremely quickly and absorbs carbon dioxide and nutrients from the water as it grows, without the need for fertilizer or fresh water.",
+    "pattern": "SV + SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Seaweed",
+      "ja": "海藻は"
+     },
+     {
+      "role": "V",
+      "en": "grows",
+      "ja": "成長する"
+     },
+     {
+      "role": "M",
+      "en": "extremely quickly",
+      "ja": "きわめて速く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "absorbs",
+      "ja": "吸収する"
+     },
+     {
+      "role": "O",
+      "en": "carbon dioxide and nutrients",
+      "ja": "二酸化炭素と栄養分を"
+     },
+     {
+      "role": "M",
+      "en": "from the water",
+      "ja": "水中から"
+     },
+     {
+      "role": "M",
+      "en": "as it grows,",
+      "ja": "成長しながら、",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "seaweed"
+       },
+       {
+        "role": "V",
+        "en": "grows",
+        "ja": "成長する"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "without the need for fertilizer or fresh water.",
+      "ja": "肥料も淡水も必要とせずに",
+      "children": [
+       {
+        "role": "M",
+        "en": "for fertilizer or fresh water",
+        "ja": "肥料や真水の",
+        "note": "need の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Seaweed に grows と absorbs の2つの述語。as it grows は吸収が成長と同時に進むことを示し、without 以下は成長の条件が楽であることを述べる。",
+    "ja": "海藻は非常に速く育ち、成長しながら水中の二酸化炭素や栄養分を吸収するが、肥料も真水も要らない。",
+    "points": [
+     {
+      "label": "同時進行の as",
+      "text": "「〜しながら、〜につれて」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "without the need for",
+      "text": "「〜を必要とせずに」。環境への負担が小さいという利点を示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, seaweed farms have been started along the coasts of Europe and North America.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "seaweed farms",
+      "ja": "海藻の養殖場が"
+     },
+     {
+      "role": "V",
+      "en": "have been started",
+      "ja": "始められてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "along the coasts of Europe and North America.",
+      "ja": "ヨーロッパや北米の沿岸で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Europe and North America",
+        "ja": "欧州と北米の",
+        "note": "coasts を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。養殖場を始めた人は重要でないので by は省かれる。",
+    "ja": "その結果、ヨーロッパや北米の沿岸で海藻の養殖場がつくられてきた。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "have been + 過去分詞で「(これまでに)〜されてきた」",
+      "chapter": "voice"
+     },
+     {
+      "label": "along",
+      "text": "細長いもの(海岸)に沿って点在する様子を表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Farmers grow the seaweed on ropes in the ocean and harvest it several times a year.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers",
+      "ja": "養殖業者は"
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "育てる",
+      "note": "ここの grow は他動詞"
+     },
+     {
+      "role": "O",
+      "en": "the seaweed",
+      "ja": "その海藻を"
+     },
+     {
+      "role": "M",
+      "en": "on ropes in the ocean",
+      "ja": "海中のロープで",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the ocean",
+        "ja": "海の中の",
+        "note": "ropes を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "harvest",
+      "ja": "収穫する"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "several times a year.",
+      "ja": "年に数回"
+     }
+    ],
+    "structure": "Farmers (grow O) and (harvest O)。第1段落の grow(自動詞「育つ」)と違い、ここは「育てる」。",
+    "ja": "業者は海中に張ったロープで海藻を育て、年に数回収穫する。",
+    "points": [
+     {
+      "label": "grow の自動詞と他動詞",
+      "text": "目的語があれば「〜を育てる」、無ければ「育つ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "a year の a",
+      "text": "「1年につき」。頻度は times + a + 期間",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "The seaweed can be used not only as food but also as animal feed and as a material for biodegradable packaging.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The seaweed",
+      "ja": "その海藻は"
+     },
+     {
+      "role": "V",
+      "en": "can be used",
+      "ja": "利用できる"
+     },
+     {
+      "role": "M",
+      "en": "not only as food but also as animal feed and as a material for biodegradable packaging.",
+      "ja": "食料としてだけでなく、家畜の飼料や、生分解性の包装の材料としても",
+      "children": [
+       {
+        "role": "M",
+        "en": "not only as food",
+        "ja": "食料としてだけでなく"
+       },
+       {
+        "role": "M",
+        "en": "but also as animal feed",
+        "ja": "家畜の餌としても"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "as a material for biodegradable packaging",
+        "ja": "自然に分解される包装の原料として",
+        "children": [
+         {
+          "role": "M",
+          "en": "for biodegradable packaging",
+          "ja": "生分解性包装のための",
+          "note": "material を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not only A but also B の A と B がどちらも as で始まる句。B の側はさらに as 句が2つ並ぶ。",
+    "ja": "この海藻は食用になるだけでなく、家畜の飼料や、微生物で分解される包装材の原料としても利用できる。",
+    "points": [
+     {
+      "label": "not only A but also B",
+      "text": "「A だけでなく B も」。重点は後ろの B にある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "as の用途",
+      "text": "「〜として」。3つの使い道をそれぞれ as で示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "What is more, some studies suggest that adding small amounts of seaweed to cattle feed can reduce the methane the animals produce.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "What is more,",
+      "ja": "その上、"
+     },
+     {
+      "role": "S",
+      "en": "some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that adding small amounts of seaweed to cattle feed can reduce the methane the animals produce.",
+      "ja": "牛の餌に少量の海藻を加えると、牛が出すメタンを減らせると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "adding small amounts of seaweed to cattle feed",
+        "ja": "牛の飼料に少しの海藻を加えることは",
+        "note": "動名詞句が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "adding",
+          "ja": "加えること"
+         },
+         {
+          "role": "O",
+          "en": "small amounts of seaweed",
+          "ja": "少量の海藻を"
+         },
+         {
+          "role": "M",
+          "en": "to cattle feed",
+          "ja": "牛の餌に",
+          "note": "add A to B"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can reduce",
+        "ja": "減らせる"
+       },
+       {
+        "role": "O",
+        "en": "the methane the animals produce",
+        "ja": "動物が出すメタンを",
+        "children": [
+         {
+          "role": "M",
+          "en": "the animals produce",
+          "ja": "その動物が発生させる",
+          "note": "関係代名詞が省略され methane を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that [doing ... ] can reduce ...。the methane (that) the animals produce は名詞が2つ続くので、間に関係代名詞を補う。",
+    "ja": "さらに、牛の餌に海藻を少量混ぜると、牛が出すメタンを減らせる可能性を示す研究もある。",
+    "points": [
+     {
+      "label": "add A to B",
+      "text": "「B に A を加える」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "the methane the animals produce は「牛が出すメタン」",
+      "chapter": "relative"
+     },
+     {
+      "label": "動名詞の主語",
+      "text": "adding ... 全体が「〜すること」という主語",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Nevertheless, experts warn that the industry must grow carefully.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも、"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告する"
+     },
+     {
+      "role": "O",
+      "en": "that the industry must grow carefully.",
+      "ja": "この産業は慎重に成長しなければならないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the industry",
+        "ja": "この業界は"
+       },
+       {
+        "role": "V",
+        "en": "must grow",
+        "ja": "成長しなければならない"
+       },
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "注意深く"
+       }
+      ]
+     }
+    ],
+    "structure": "利点を並べた後、Nevertheless で注意点へ移る。",
+    "ja": "それでも専門家は、この産業は慎重に発展させなければならないと警告している。",
+    "points": [
+     {
+      "label": "nevertheless",
+      "text": "「それにもかかわらず」。前の利点を認めたうえで反対の内容を出す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "must の必要性",
+      "text": "専門家の強い主張なので should より強い must",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Large farms could block sunlight from reaching the ocean floor and harm other marine life.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Large farms",
+      "ja": "大規模な養殖場は"
+     },
+     {
+      "role": "V",
+      "en": "could block",
+      "ja": "遮るおそれがある"
+     },
+     {
+      "role": "O",
+      "en": "sunlight",
+      "ja": "日光が"
+     },
+     {
+      "role": "M",
+      "en": "from reaching the ocean floor",
+      "ja": "海底に届くのを",
+      "note": "block A from doing",
+      "children": [
+       {
+        "role": "V",
+        "en": "reaching",
+        "ja": "到達すること"
+       },
+       {
+        "role": "O",
+        "en": "the ocean floor",
+        "ja": "海の底に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "harm",
+      "ja": "害する",
+      "note": "could は共通"
+     },
+     {
+      "role": "O",
+      "en": "other marine life.",
+      "ja": "ほかの海の生物を"
+     }
+    ],
+    "structure": "block O from doing(O が〜するのを妨げる)と harm O が、could を共有して並ぶ。",
+    "ja": "大規模な養殖場は日光が海底に届くのを遮り、ほかの海洋生物に害を与えるおそれがある。",
+    "points": [
+     {
+      "label": "block A from doing",
+      "text": "「A が〜するのを妨げる」。from の後は動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "marine life",
+      "text": "life は「生物(全体)」の意味で不可算",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "To avoid this, researchers recommend carefully studying the local ecosystem before new farms are approved.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To avoid this,",
+      "ja": "これを避けるために、",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "To avoid",
+        "ja": "避けるために"
+       },
+       {
+        "role": "O",
+        "en": "this",
+        "ja": "このことを",
+        "note": "日光を遮り生物に害を与えること"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "carefully studying the local ecosystem before new farms are approved.",
+      "ja": "新しい養殖場が認可される前に、地域の生態系を入念に調べることを",
+      "note": "動名詞句が目的語",
+      "children": [
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "注意深く",
+        "note": "studying を修飾"
+       },
+       {
+        "role": "V",
+        "en": "studying",
+        "ja": "調査すること"
+       },
+       {
+        "role": "O",
+        "en": "the local ecosystem",
+        "ja": "その地域の生態系を"
+       },
+       {
+        "role": "M",
+        "en": "before new farms are approved",
+        "ja": "新しい養殖場が承認される前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "new farms",
+          "ja": "新しい養殖場が"
+         },
+         {
+          "role": "V",
+          "en": "are approved",
+          "ja": "認可される",
+          "note": "受動態・現在形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend doing の形。carefully は動名詞の前に置かれ、before 節は「いつ調べるか」を示す。",
+    "ja": "これを防ぐため、研究者は、新しい養殖場を認可する前に地域の生態系を入念に調査するよう勧めている。",
+    "points": [
+     {
+      "label": "recommend doing",
+      "text": "「〜することを勧める」。to 不定詞ではなく動名詞をとる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "before 節の受動態",
+      "text": "認可する側(行政)は述べず、farms を主語にしている",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ]
+ ]
+}

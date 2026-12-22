@@ -1,0 +1,718 @@
+{
+ "id": "r0117",
+ "paragraphs": [
+  [
+   {
+    "en": "Many countries face a growing shortage of caregivers as their populations age.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many countries",
+      "ja": "多くの国は"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面している"
+     },
+     {
+      "role": "O",
+      "en": "a growing shortage of caregivers",
+      "ja": "深刻化する介護の担い手の不足に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of caregivers",
+        "ja": "介護者の",
+        "note": "shortage の中身"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as their populations age.",
+      "ja": "人口が高齢化するにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "their populations",
+        "ja": "その国の人口が"
+       },
+       {
+        "role": "V",
+        "en": "age",
+        "ja": "高齢化する",
+        "note": "age は動詞"
+       }
+      ]
+     }
+    ],
+    "structure": "as 節の age は名詞「年齢」ではなく自動詞。",
+    "ja": "多くの国では、人口の高齢化に伴い、介護の担い手不足が深刻化している。",
+    "points": [
+     {
+      "label": "動詞の age",
+      "text": "「年を取る、高齢化する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "比例の as",
+      "text": "変化が並行して進むことを表す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "To help solve this problem, companies are developing robots that can take on some caregiving tasks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To help solve this problem,",
+      "ja": "この問題の解決に役立てるため",
+      "children": [
+       {
+        "role": "V",
+        "en": "To help",
+        "ja": "役立つために"
+       },
+       {
+        "role": "O",
+        "en": "solve this problem",
+        "ja": "この問題を解決するのに",
+        "note": "help + 原形"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "are developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "robots that can take on some caregiving tasks.",
+      "ja": "介護の仕事の一部を引き受けられるロボットを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can take on some caregiving tasks",
+        "ja": "介護作業の一部を担える",
+        "note": "robots を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(そのロボットは)"
+         },
+         {
+          "role": "V",
+          "en": "can take on",
+          "ja": "引き受けられる"
+         },
+         {
+          "role": "O",
+          "en": "some caregiving tasks",
+          "ja": "一部の介護の仕事を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の不定詞が目的。help の後は to なしの solve。",
+    "ja": "この問題を和らげるため、企業は介護業務の一部を担えるロボットを開発している。",
+    "points": [
+     {
+      "label": "help + 原形",
+      "text": "help (to) solve の to が省かれた形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "take on",
+      "text": "「(仕事を)引き受ける」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some robots help lift patients from their beds, while others remind elderly people to take their medicine or keep them company through simple conversation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some robots",
+      "ja": "あるロボットは"
+     },
+     {
+      "role": "V",
+      "en": "help lift",
+      "ja": "持ち上げるのを助ける"
+     },
+     {
+      "role": "O",
+      "en": "patients",
+      "ja": "患者を"
+     },
+     {
+      "role": "M",
+      "en": "from their beds,",
+      "ja": "ベッドから"
+     },
+     {
+      "role": "M",
+      "en": "while others remind elderly people to take their medicine or keep them company through simple conversation.",
+      "ja": "一方で別のロボットは高齢者に薬を飲むよう知らせたり、簡単な会話で相手をしたりする",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で"
+       },
+       {
+        "role": "S",
+        "en": "others",
+        "ja": "ほかのロボットは"
+       },
+       {
+        "role": "V",
+        "en": "remind",
+        "ja": "思い出させる"
+       },
+       {
+        "role": "O",
+        "en": "elderly people",
+        "ja": "高齢者に"
+       },
+       {
+        "role": "C",
+        "en": "to take their medicine",
+        "ja": "薬を飲むことを"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "keep",
+        "ja": "保つ"
+       },
+       {
+        "role": "O1",
+        "en": "them",
+        "ja": "彼らに"
+       },
+       {
+        "role": "O2",
+        "en": "company",
+        "ja": "付き合いを",
+        "note": "keep O company で「相手をする」"
+       },
+       {
+        "role": "M",
+        "en": "through simple conversation",
+        "ja": "簡単な会話を通じて"
+       }
+      ]
+     }
+    ],
+    "structure": "Some …, while others … の対比。後半は remind O to do と keep O company の2つの述語。",
+    "ja": "患者をベッドから抱え上げるのを手伝うロボットもあれば、高齢者に薬の服用を知らせたり、簡単な会話で話し相手になったりするロボットもある。",
+    "points": [
+     {
+      "label": "remind O to do",
+      "text": "「O に〜するのを思い出させる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "keep O company",
+      "text": "「O の相手をする」という決まった言い方",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In trials, care workers have reported that lifting robots reduce back injuries, which are common in the profession.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In trials,",
+      "ja": "試験運用では"
+     },
+     {
+      "role": "S",
+      "en": "care workers",
+      "ja": "介護職員は"
+     },
+     {
+      "role": "V",
+      "en": "have reported",
+      "ja": "報告している"
+     },
+     {
+      "role": "O",
+      "en": "that lifting robots reduce back injuries, which are common in the profession.",
+      "ja": "持ち上げロボットは、この職業でよくある腰のけがを減らすと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "lifting robots",
+        "ja": "持ち上げ用のロボットは"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "back injuries",
+        "ja": "腰や背中のけがを"
+       },
+       {
+        "role": "M",
+        "en": "which are common in the profession",
+        "ja": "それはこの職業ではよく起こる",
+        "note": "back injuries に説明を足す",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "common",
+          "ja": "よくある"
+         },
+         {
+          "role": "M",
+          "en": "in the profession",
+          "ja": "この職業で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の目的語 back injuries を非制限用法の which が補足。複数なので are。",
+    "ja": "試験運用では、介護職員から、移乗用のロボットによって、この仕事に多い腰のけがが減ったという報告がある。",
+    "points": [
+     {
+      "label": "lifting robots",
+      "text": "lifting は「持ち上げ用の」で、「ロボットを持ち上げる」ではない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "「そしてそのけがは〜」と情報を加える",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "In addition, some elderly people say they enjoy talking with companion robots, especially if they live alone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "some elderly people",
+      "ja": "一部の高齢者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "they enjoy talking with companion robots, especially if they live alone.",
+      "ja": "特に一人暮らしなら、話し相手ロボットと話すのが楽しいと",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "enjoy",
+        "ja": "楽しむ"
+       },
+       {
+        "role": "O",
+        "en": "talking with companion robots",
+        "ja": "話し相手ロボットと話すことを"
+       },
+       {
+        "role": "M",
+        "en": "especially if they live alone",
+        "ja": "特に一人で暮らしている場合",
+        "children": [
+         {
+          "role": "M",
+          "en": "especially",
+          "ja": "特に"
+         },
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "暮らす"
+         },
+         {
+          "role": "M",
+          "en": "alone",
+          "ja": "一人で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that 省略。especially if はどんな人に当てはまるかを限定する。",
+    "ja": "また、特に一人暮らしの場合、話し相手ロボットとの会話が楽しいと言う高齢者もいる。",
+    "points": [
+     {
+      "label": "enjoy -ing",
+      "text": "目的語は動名詞に限る",
+      "chapter": "gerund"
+     },
+     {
+      "label": "live alone",
+      "text": "alone は副詞「一人で」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, critics warn that robots should not replace human contact.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告する"
+     },
+     {
+      "role": "O",
+      "en": "that robots should not replace human contact.",
+      "ja": "ロボットは人との触れ合いに取って代わるべきではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "robots",
+        "ja": "ロボットは"
+       },
+       {
+        "role": "V",
+        "en": "should not replace",
+        "ja": "取って代わるべきではない"
+       },
+       {
+        "role": "O",
+        "en": "human contact",
+        "ja": "人との触れ合いに"
+       }
+      ]
+     }
+    ],
+    "structure": "warn は直接 that 節を取れる。",
+    "ja": "しかし批判する人々は、ロボットが人との触れ合いの代わりになってはならないと警告する。",
+    "points": [
+     {
+      "label": "replace A",
+      "text": "「A に取って代わる」。前置詞は不要",
+      "chapter": "verb"
+     },
+     {
+      "label": "should not",
+      "text": "してはならないという意見",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "They argue that elderly people need emotional support and that relying too much on machines could increase feelings of loneliness.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that elderly people need emotional support",
+      "ja": "高齢者には心の支えが必要だと",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "elderly people",
+        "ja": "高齢者は"
+       },
+       {
+        "role": "V",
+        "en": "need",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "emotional support",
+        "ja": "心の支えを"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that relying too much on machines could increase feelings of loneliness.",
+      "ja": "機械に頼りすぎると孤独感が増すかもしれないと",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "relying too much on machines",
+        "ja": "機械に頼りすぎることは",
+        "note": "動名詞が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "relying",
+          "ja": "頼ること"
+         },
+         {
+          "role": "M",
+          "en": "too much",
+          "ja": "過度に"
+         },
+         {
+          "role": "M",
+          "en": "on machines",
+          "ja": "機械に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could increase",
+        "ja": "強めるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "feelings of loneliness",
+        "ja": "孤独感を"
+       }
+      ]
+     }
+    ],
+    "structure": "argue that A and that B。2つ目の that があるので、and の後も主張の内容だと分かる。",
+    "ja": "彼らは、高齢者には心の支えが必要であり、機械に頼りすぎると孤独感が強まるおそれがあると主張する。",
+    "points": [
+     {
+      "label": "that 節の並列",
+      "text": "2つ目の that を省かないことで切れ目が明確になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "rely on の動名詞",
+      "text": "主語にするときも前置詞 on を残す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Most experts agree that robots work best when they take over physically demanding tasks, giving human caregivers more time to spend with the people they look after.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most experts",
+      "ja": "ほとんどの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "意見が一致している"
+     },
+     {
+      "role": "O",
+      "en": "that robots work best when they take over physically demanding tasks, giving human caregivers more time to spend with the people they look after.",
+      "ja": "ロボットは体力のいる仕事を引き受けて、人の介護者が世話する相手と過ごす時間を増やすときに最も役立つと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "robots",
+        "ja": "ロボットは"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "効果を発揮する"
+       },
+       {
+        "role": "M",
+        "en": "best",
+        "ja": "最もよく"
+       },
+       {
+        "role": "M",
+        "en": "when they take over physically demanding tasks",
+        "ja": "体力的にきつい仕事を引き受けるとき",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜とき"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "take over",
+          "ja": "引き受ける"
+         },
+         {
+          "role": "O",
+          "en": "physically demanding tasks",
+          "ja": "身体的に負担の大きい仕事を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "giving human caregivers more time to spend with the people they look after",
+        "ja": "それによって人の介護者に相手と過ごす時間を与えて",
+        "note": "結果の分詞構文",
+        "children": [
+         {
+          "role": "V",
+          "en": "giving",
+          "ja": "与えて"
+         },
+         {
+          "role": "O1",
+          "en": "human caregivers",
+          "ja": "人の介護者に"
+         },
+         {
+          "role": "O2",
+          "en": "more time to spend with the people they look after",
+          "ja": "世話している人と過ごすより多くの時間を",
+          "children": [
+           {
+            "role": "M",
+            "en": "to spend with the people they look after",
+            "ja": "世話する人々と過ごすための",
+            "note": "time を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "agree that の節に when 節と分詞構文が続く。the people they look after は関係代名詞の省略で、look after の目的語が people。",
+    "ja": "多くの専門家は、ロボットは体力的にきつい作業を代わりに担い、人間の介護者が世話をする相手と過ごす時間を増やせるようにするときに最も役立つ、という点で一致している。",
+    "points": [
+     {
+      "label": "目的格の関係代名詞の省略",
+      "text": "the people (whom) they look after",
+      "chapter": "relative"
+     },
+     {
+      "label": "give O1 O2",
+      "text": "「人に時間を与える」。time の後の to spend が中身",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

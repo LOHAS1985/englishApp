@@ -1,0 +1,700 @@
+{
+ "id": "r0106",
+ "paragraphs": [
+  [
+   {
+    "en": "It is often said that children learn foreign languages more easily than adults.",
+    "pattern": "受動態(It is said that …)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "is often said",
+      "ja": "しばしば言われる"
+     },
+     {
+      "role": "真S",
+      "en": "that children learn foreign languages more easily than adults.",
+      "ja": "子どもは大人より簡単に外国語を身につけると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "children",
+        "ja": "子どもは"
+       },
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "身につける"
+       },
+       {
+        "role": "O",
+        "en": "foreign languages",
+        "ja": "外国語を"
+       },
+       {
+        "role": "M",
+        "en": "more easily than adults",
+        "ja": "大人よりも簡単に",
+        "note": "比較"
+       }
+      ]
+     }
+    ],
+    "structure": "It は that 以下を指す形式主語。一般に言われることを示してから、次の文で反論・修正する。",
+    "ja": "子どもは大人より外国語を楽に習得すると、よく言われる。",
+    "points": [
+     {
+      "label": "It is said that",
+      "text": "「〜と言われている」。誰が言うかを示さない受動態",
+      "chapter": "voice"
+     },
+     {
+      "label": "副詞の比較級",
+      "text": "more easily は learn を修飾する",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "While young children may develop more natural pronunciation, research suggests that older adults can still achieve a high level of skill.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "While young children may develop more natural pronunciation,",
+      "ja": "幼い子どもはより自然な発音を身につけるかもしれないが",
+      "note": "譲歩の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "While",
+        "ja": "〜だが",
+        "note": "譲歩・対比"
+       },
+       {
+        "role": "S",
+        "en": "young children",
+        "ja": "幼い子どもは"
+       },
+       {
+        "role": "V",
+        "en": "may develop",
+        "ja": "身につけるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "more natural pronunciation",
+        "ja": "より自然な発音を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that older adults can still achieve a high level of skill.",
+      "ja": "年長の大人もなお高い技能に到達できると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "older adults",
+        "ja": "年上の大人は"
+       },
+       {
+        "role": "V",
+        "en": "can still achieve",
+        "ja": "それでも到達できる"
+       },
+       {
+        "role": "O",
+        "en": "a high level of skill",
+        "ja": "高い水準の技能を"
+       }
+      ]
+     }
+    ],
+    "structure": "[While 節](認める点), S V that …(本当に言いたい点)。While は「〜の間」ではなく譲歩。",
+    "ja": "発音は幼い子どものほうが自然になるかもしれないが、研究によれば、年長の大人でも高い習熟度に到達できる。",
+    "points": [
+     {
+      "label": "譲歩の while",
+      "text": "主節と対比して「〜ではあるが」。may と組み合わさり、相手の主張を一部認める",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "still",
+      "text": "「年齢が高くても、やはり」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In fact, adults often have advantages over children, such as better study habits and a larger vocabulary in their first language, which helps them understand grammar and new words.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In fact,",
+      "ja": "実際"
+     },
+     {
+      "role": "S",
+      "en": "adults",
+      "ja": "大人は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "advantages over children,",
+      "ja": "子どもに勝る利点を",
+      "children": [
+       {
+        "role": "M",
+        "en": "over children",
+        "ja": "子どもに対する",
+        "note": "advantages を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as better study habits and a larger vocabulary in their first language,",
+      "ja": "たとえばより良い学習習慣や母語の豊富な語彙",
+      "note": "advantages の例",
+      "children": [
+       {
+        "role": "M",
+        "en": "in their first language",
+        "ja": "母語の",
+        "note": "vocabulary を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which helps them understand grammar and new words.",
+      "ja": "そしてそのことが文法や新しい語の理解を助ける",
+      "note": "直前の「母語の語彙が多いこと」を受ける",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らが"
+       },
+       {
+        "role": "C",
+        "en": "understand grammar and new words",
+        "ja": "文法と新語を理解するのを"
+       }
+      ]
+     }
+    ],
+    "structure": "such as の例が2つ並び、末尾の which は主に a larger vocabulary(語彙が多いこと)を受けるので単数の helps。",
+    "ja": "それどころか、大人は学習習慣がよく、母語の語彙が豊富で文法や新しい単語の理解に役立つなど、子どもより有利な点を持つことが多い。",
+    "points": [
+     {
+      "label": "advantage over",
+      "text": "「〜より有利な点」。over が比較の相手",
+      "chapter": "preposition"
+     },
+     {
+      "label": "help O 原形",
+      "text": "them understand で「彼らが理解するのを助ける」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists are also interested in the benefits of language learning for the aging brain.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are also interested",
+      "ja": "また関心を持っている"
+     },
+     {
+      "role": "M",
+      "en": "in the benefits of language learning for the aging brain.",
+      "ja": "老化する脳にとっての言語学習の利点に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of language learning",
+        "ja": "言語学習の",
+        "note": "benefits を修飾"
+       },
+       {
+        "role": "M",
+        "en": "for the aging brain",
+        "ja": "老いていく脳への",
+        "note": "benefits の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "be interested in の後に長い名詞句。aging は「老化していく」の現在分詞。",
+    "ja": "科学者は、言語学習が高齢化する脳にもたらす効果にも関心を寄せている。",
+    "points": [
+     {
+      "label": "現在分詞の前置修飾",
+      "text": "the aging brain は進行中の状態「年を取りつつある脳」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Several studies have found that elderly people who study a new language show improvements in memory and attention.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that elderly people who study a new language show improvements in memory and attention.",
+      "ja": "新しい言語を学ぶ高齢者は記憶力と注意力が向上すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "elderly people who study a new language",
+        "ja": "新しい言語を学ぶ高齢者は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who study a new language",
+          "ja": "新しい言語を学ぶ",
+          "note": "people を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人は"
+           },
+           {
+            "role": "V",
+            "en": "study",
+            "ja": "学ぶ"
+           },
+           {
+            "role": "O",
+            "en": "a new language",
+            "ja": "新しい言語を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "show",
+        "ja": "示す"
+       },
+       {
+        "role": "O",
+        "en": "improvements in memory and attention",
+        "ja": "記憶と注意の改善を"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語に who 節が付く。節内の動詞 study の次に来る show が that 節の述語。",
+    "ja": "いくつかの研究で、新しい言語を学ぶ高齢者は、記憶力や注意力に改善が見られることが分かっている。",
+    "points": [
+     {
+      "label": "主格の関係代名詞 who",
+      "text": "先行詞が複数なので study",
+      "chapter": "relative"
+     },
+     {
+      "label": "improvement in",
+      "text": "「〜の面での向上」は in を使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, some researchers believe that being bilingual may delay the symptoms of dementia by several years, although more evidence is needed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that being bilingual may delay the symptoms of dementia by several years,",
+      "ja": "2言語を話せることが認知症の症状を数年遅らせるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "being bilingual",
+        "ja": "2言語使用者であることは",
+        "note": "動名詞が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "being",
+          "ja": "〜であること"
+         },
+         {
+          "role": "C",
+          "en": "bilingual",
+          "ja": "2言語を話せる"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may delay",
+        "ja": "遅らせるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the symptoms of dementia",
+        "ja": "認知症の症状を"
+       },
+       {
+        "role": "M",
+        "en": "by several years",
+        "ja": "数年分",
+        "note": "差を表す by"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although more evidence is needed.",
+      "ja": "ただしより多くの証拠が必要だが",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "more evidence",
+        "ja": "さらなる証拠が"
+       },
+       {
+        "role": "V",
+        "en": "is needed",
+        "ja": "必要とされる"
+       }
+      ]
+     }
+    ],
+    "structure": "believe that の節の主語は being bilingual。文末の although 節は研究者の説に留保を付ける。",
+    "ja": "さらに、2か国語を話せることは認知症の発症を数年遅らせる可能性があると考える研究者もいる。ただし、裏づけはまだ十分ではない。",
+    "points": [
+     {
+      "label": "being + 形容詞",
+      "text": "「〜であること」を主語にする動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "by + 期間の差",
+      "text": "delay … by several years は「数年ぶん遅らせる」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For these reasons, some community centers now offer language classes designed specifically for seniors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For these reasons,",
+      "ja": "こうした理由で"
+     },
+     {
+      "role": "S",
+      "en": "some community centers",
+      "ja": "一部の地域センターは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "language classes designed specifically for seniors.",
+      "ja": "特に高齢者向けに作られた語学講座を",
+      "children": [
+       {
+        "role": "M",
+        "en": "designed specifically for seniors",
+        "ja": "特に高齢者のために設計された",
+        "note": "過去分詞が classes を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "designed は過去形ではなく過去分詞で、classes を後ろから説明する。述語は offer。",
+    "ja": "こうした理由から、高齢者専用に組まれた語学講座を開く地域センターも出てきている。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "classes (that are) designed for …「〜向けの講座」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Teachers say that the classes work best when they focus on enjoyment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teachers",
+      "ja": "教師は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the classes work best when they focus on enjoyment.",
+      "ja": "授業は楽しさに重点を置くと最もうまくいくと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the classes",
+        "ja": "授業は"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "効果を上げる"
+       },
+       {
+        "role": "M",
+        "en": "best",
+        "ja": "最もよく"
+       },
+       {
+        "role": "M",
+        "en": "when they focus on enjoyment",
+        "ja": "楽しさに焦点を当てるとき",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが(授業が)"
+         },
+         {
+          "role": "V",
+          "en": "focus on",
+          "ja": "重点を置く"
+         },
+         {
+          "role": "O",
+          "en": "enjoyment",
+          "ja": "楽しむこと"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that [S V when S V]。work はここでは「働く」ではなく「効果がある」。",
+    "ja": "講師によると、こうした講座は楽しむことを重視すると最もうまくいくという。",
+    "points": [
+     {
+      "label": "自動詞の work",
+      "text": "「(方法などが)うまくいく」",
+      "chapter": "verb"
+     },
+     {
+      "label": "best(well の最上級)",
+      "text": "副詞の最上級は the を付けないことが多い",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Rather than focusing on tests, they emphasize conversation and cultural topics that learners find enjoyable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than focusing on tests,",
+      "ja": "テストに重点を置くのではなく",
+      "children": [
+       {
+        "role": "V",
+        "en": "focusing on",
+        "ja": "重点を置くこと",
+        "note": "than の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "tests",
+        "ja": "テストに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "重視する"
+     },
+     {
+      "role": "O",
+      "en": "conversation and cultural topics that learners find enjoyable.",
+      "ja": "学習者が楽しいと感じる会話や文化の話題を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that learners find enjoyable",
+        "ja": "学習者が楽しいと思う",
+        "note": "先行詞を修飾する目的格の関係詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "find の目的語"
+         },
+         {
+          "role": "S",
+          "en": "learners",
+          "ja": "学習者が"
+         },
+         {
+          "role": "V",
+          "en": "find",
+          "ja": "感じる"
+         },
+         {
+          "role": "C",
+          "en": "enjoyable",
+          "ja": "楽しいと"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "関係詞節の中は find O C の O が先行詞になった形なので、find の後に目的語がなく形容詞だけが残る。",
+    "ja": "講師はテストに力を入れるのではなく、会話や、学習者が楽しめる文化の話題を大切にしている。",
+    "points": [
+     {
+      "label": "rather than -ing",
+      "text": "「〜するのではなく」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係詞節内の第5文型",
+      "text": "that learners find (it) enjoyable と O を補って読む",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

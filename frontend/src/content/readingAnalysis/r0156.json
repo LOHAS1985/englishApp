@@ -1,0 +1,788 @@
+{
+ "id": "r0156",
+ "paragraphs": [
+  [
+   {
+    "en": "In many cities, a new kind of social event has been gaining popularity: the silent reading party.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cities,",
+      "ja": "多くの都市で、"
+     },
+     {
+      "role": "S",
+      "en": "a new kind of social event",
+      "ja": "新しい種類の交流イベントが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of social event",
+        "ja": "社交イベントの",
+        "note": "kind の中身。kind of の後は無冠詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been gaining",
+      "ja": "得つつある",
+      "note": "現在完了進行形"
+     },
+     {
+      "role": "O",
+      "en": "popularity:",
+      "ja": "人気を:"
+     },
+     {
+      "role": "同格",
+      "en": "the silent reading party.",
+      "ja": "すなわち「サイレント・リーディング・パーティー」",
+      "note": "a new kind of social event の正体"
+     }
+    ],
+    "structure": "主語の「新しいイベント」の名前を、コロンの後で明かす。the silent reading party は popularity ではなく event の言い換え。",
+    "ja": "多くの都市で、ある新しい交流イベントの人気が高まっている。「サイレント・リーディング・パーティー」である。",
+    "points": [
+     {
+      "label": "現在完了進行形",
+      "text": "has been gaining は少し前から今まで人気が上がり続けていること",
+      "chapter": "tense"
+     },
+     {
+      "label": "コロンの言い換え",
+      "text": "予告した内容の名前を後から示す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Participants gather in a café or library, bring their own books, and read quietly for an hour or two.",
+    "pattern": "SV + SVO + SV(述語が3つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "gather",
+      "ja": "集まり、"
+     },
+     {
+      "role": "M",
+      "en": "in a café or library,",
+      "ja": "カフェや図書館に"
+     },
+     {
+      "role": "V",
+      "en": "bring",
+      "ja": "持参し、"
+     },
+     {
+      "role": "O",
+      "en": "their own books,",
+      "ja": "自分の本を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "read",
+      "ja": "読む"
+     },
+     {
+      "role": "M",
+      "en": "quietly",
+      "ja": "静かに"
+     },
+     {
+      "role": "M",
+      "en": "for an hour or two.",
+      "ja": "1、2時間"
+     }
+    ],
+    "structure": "Participants が gather, bring, read の3つを行う A, B, and C の形。",
+    "ja": "参加者はカフェや図書館に集まり、自分の本を持ち寄って、1、2時間静かに読書をする。",
+    "points": [
+     {
+      "label": "動詞の3つの並列",
+      "text": "主語を繰り返さず、行動を順に並べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "an hour or two",
+      "text": "「1、2時間」。one or two hours と同じ",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "At first, the idea may seem strange, since reading is usually considered a solitary activity.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At first,",
+      "ja": "初めは、"
+     },
+     {
+      "role": "S",
+      "en": "the idea",
+      "ja": "その発想は"
+     },
+     {
+      "role": "V",
+      "en": "may seem",
+      "ja": "思えるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "strange,",
+      "ja": "奇妙に"
+     },
+     {
+      "role": "M",
+      "en": "since reading is usually considered a solitary activity.",
+      "ja": "読書はふつう一人でする活動と考えられているので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由"
+       },
+       {
+        "role": "S",
+        "en": "reading",
+        "ja": "読書は"
+       },
+       {
+        "role": "V",
+        "en": "is usually considered",
+        "ja": "ふつう考えられている",
+        "note": "consider O C の受動態"
+       },
+       {
+        "role": "C",
+        "en": "a solitary activity",
+        "ja": "孤独な活動だと"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + 理由の since 節。since 節は consider reading a solitary activity を受動態にした形で、C が後ろに残る。",
+    "ja": "読書はふつう一人でするものと考えられているので、最初はこの発想が不思議に思えるかもしれない。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "「〜以来」ではなく「〜なので」。現在形の節と使われていることで分かる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be considered + 名詞",
+      "text": "「〜と見なされる」。as は無くてよい",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "However, organizers say that many people enjoy being surrounded by others who are doing the same thing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "organizers",
+      "ja": "主催者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that many people enjoy being surrounded by others who are doing the same thing.",
+      "ja": "多くの人は、同じことをしている他の人に囲まれるのを楽しむと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many people",
+        "ja": "多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "enjoy",
+        "ja": "楽しむ"
+       },
+       {
+        "role": "O",
+        "en": "being surrounded by others who are doing the same thing",
+        "ja": "同じことをする人たちに囲まれることを",
+        "note": "受動態の動名詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "being surrounded",
+          "ja": "囲まれること"
+         },
+         {
+          "role": "M",
+          "en": "by others who are doing the same thing",
+          "ja": "同じことをしている他人に",
+          "children": [
+           {
+            "role": "M",
+            "en": "who are doing the same thing",
+            "ja": "同じことをしている最中の",
+            "note": "others を修飾する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "enjoy の後は動名詞で、ここは受動の being surrounded。who 節は others を説明する。",
+    "ja": "しかし主催者によると、多くの人は、同じことをしている人々に囲まれている状態を楽しむのだという。",
+    "points": [
+     {
+      "label": "enjoy being + 過去分詞",
+      "text": "「〜されるのを楽しむ」。enjoy は不定詞をとらない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "who are doing",
+      "text": "関係代名詞節の中の進行形で「今まさに〜している人」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason for the trend is that many people find it difficult to concentrate at home.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason for the trend",
+      "ja": "この流行の理由の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for the trend",
+        "ja": "その傾向の",
+        "note": "reason の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that many people find it difficult to concentrate at home.",
+      "ja": "多くの人が家では集中しにくいと感じていること",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "many people",
+        "ja": "多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "find",
+        "ja": "感じる"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(後ろの不定詞を受ける)"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しいと"
+       },
+       {
+        "role": "真O",
+        "en": "to concentrate at home",
+        "ja": "家で集中することを"
+       }
+      ]
+     }
+    ],
+    "structure": "S is that ...。that 節の中は find it C to do の形式目的語構文。",
+    "ja": "この流行の理由の1つは、家では集中するのが難しいと感じる人が多いことである。",
+    "points": [
+     {
+      "label": "reason is that",
+      "text": "「理由は〜ということだ」。because より that が標準的",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "形式目的語 it",
+      "text": "it は to concentrate を指し、訳さない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Smartphones and other devices constantly compete for their attention.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Smartphones and other devices",
+      "ja": "スマートフォンやその他の機器が"
+     },
+     {
+      "role": "M",
+      "en": "constantly",
+      "ja": "絶えず"
+     },
+     {
+      "role": "V",
+      "en": "compete",
+      "ja": "奪い合う"
+     },
+     {
+      "role": "M",
+      "en": "for their attention.",
+      "ja": "人の注意を求めて"
+     }
+    ],
+    "structure": "compete for A(A を奪い合う)。their は前の文の many people を指す。",
+    "ja": "スマートフォンなどの機器が、絶えず人の注意を引こうと競い合っている。",
+    "points": [
+     {
+      "label": "compete for",
+      "text": "for の後は取り合う対象",
+      "chapter": "preposition"
+     },
+     {
+      "label": "their の指す先",
+      "text": "直前の devices ではなく、前文の people。意味から判断する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "At a reading party, participants are often asked to switch off their phones, which helps them focus on their books.",
+    "pattern": "第1文型(SV)に to 不定詞(ask O to do の受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At a reading party,",
+      "ja": "読書会では、"
+     },
+     {
+      "role": "S",
+      "en": "participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "are often asked",
+      "ja": "しばしば求められる"
+     },
+     {
+      "role": "C",
+      "en": "to switch off their phones,",
+      "ja": "携帯電話の電源を切るように、",
+      "children": [
+       {
+        "role": "V",
+        "en": "to switch off",
+        "ja": "切ること"
+       },
+       {
+        "role": "O",
+        "en": "their phones",
+        "ja": "電話の電源を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which helps them focus on their books.",
+      "ja": "そのことが本に集中する助けになる",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "電源を切ること"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らが"
+       },
+       {
+        "role": "C",
+        "en": "focus on their books",
+        "ja": "本に集中するのを",
+        "note": "help O + 原形"
+       }
+      ]
+     }
+    ],
+    "structure": "are asked to do の後に , which。which は phones ではなく「電源を切ること」を指す。helps と単数になるのがその手がかり。",
+    "ja": "読書会ではたいてい電話の電源を切るように言われるので、本に集中しやすくなる。",
+    "points": [
+     {
+      "label": "内容を受ける which",
+      "text": "前の行為全体が先行詞なので単数扱い(helps)",
+      "chapter": "relative"
+     },
+     {
+      "label": "be asked to do",
+      "text": "「〜するよう頼まれる」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some people say they read more in one evening at such an event than they usually do in a week.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "they read more in one evening at such an event than they usually do in a week.",
+      "ja": "こうした催しの一晩で、ふだん1週間に読むより多く読むと",
+      "note": "that の省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分は"
+       },
+       {
+        "role": "V",
+        "en": "read",
+        "ja": "読む"
+       },
+       {
+        "role": "O",
+        "en": "more",
+        "ja": "より多くの量を"
+       },
+       {
+        "role": "M",
+        "en": "in one evening at such an event",
+        "ja": "そうしたイベントの一晩で"
+       },
+       {
+        "role": "M",
+        "en": "than they usually do in a week",
+        "ja": "ふだん1週間で読むより",
+        "children": [
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜より"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "M",
+          "en": "usually",
+          "ja": "ふだん"
+         },
+         {
+          "role": "V",
+          "en": "do",
+          "ja": "読む",
+          "note": "read の代わりの do"
+         },
+         {
+          "role": "M",
+          "en": "in a week",
+          "ja": "1週間で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say (that) they read more (in one evening) than they do (in a week)。比べているのは「一晩」と「1週間」。do は read を受ける。",
+    "ja": "こうした催しに参加すると、一晩でふだんの1週間分より多く読めると言う人もいる。",
+    "points": [
+     {
+      "label": "代動詞 do",
+      "text": "than 以下の do は read の繰り返しを避ける",
+      "chapter": "verb"
+     },
+     {
+      "label": "such an event",
+      "text": "such は冠詞 an の前に置く",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The events also offer a gentle way to meet new people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The events",
+      "ja": "この催しは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "a gentle way to meet new people.",
+      "ja": "新しい人と出会う穏やかな方法を",
+      "children": [
+       {
+        "role": "O",
+        "en": "a gentle way",
+        "ja": "気軽で穏やかな方法を"
+       },
+       {
+        "role": "M",
+        "en": "to meet new people",
+        "ja": "新しい人と知り合うための",
+        "note": "way を修飾する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "also で集中以外の利点を追加する。to meet は way を後ろから説明する形容詞的用法。",
+    "ja": "こうした催しは、無理なく新しい人と出会える場にもなっている。",
+    "points": [
+     {
+      "label": "a way to do",
+      "text": "「〜する方法」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "gentle",
+      "text": "「優しい」から転じて「押しつけがましくない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "After the reading time, participants can talk about their books if they wish.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the reading time,",
+      "ja": "読書の時間の後、"
+     },
+     {
+      "role": "S",
+      "en": "participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "can talk about",
+      "ja": "話すことができる"
+     },
+     {
+      "role": "O",
+      "en": "their books",
+      "ja": "自分の本について"
+     },
+     {
+      "role": "M",
+      "en": "if they wish.",
+      "ja": "もし望めば",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "wish",
+        "ja": "望む",
+        "note": "後ろに to talk が省略されている"
+       }
+      ]
+     }
+    ],
+    "structure": "talk about を1つの動詞とみて SVO。if they wish は「話したければ」で、義務ではないことを示す。",
+    "ja": "読書の時間が終わると、希望する人は自分の本について語り合える。",
+    "points": [
+     {
+      "label": "if they wish",
+      "text": "wish (to do so) の省略。「よければ」という控えめな条件",
+      "chapter": "sentence"
+     },
+     {
+      "label": "can の許可",
+      "text": "「話してもよい」という任意の行動",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "At the same time, those who prefer not to talk can simply leave, which makes the events attractive to shy people.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At the same time,",
+      "ja": "それと同時に、"
+     },
+     {
+      "role": "S",
+      "en": "those who prefer not to talk",
+      "ja": "話したくない人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who prefer not to talk",
+        "ja": "話さないことを好む",
+        "note": "those を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その人々は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "prefer",
+          "ja": "より好む"
+         },
+         {
+          "role": "O",
+          "en": "not to talk",
+          "ja": "話さないことを",
+          "note": "不定詞の否定は not を to の前に置く"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can simply leave,",
+      "ja": "ただ帰ればよく、"
+     },
+     {
+      "role": "M",
+      "en": "which makes the events attractive to shy people.",
+      "ja": "そのことがこの催しを内気な人にとって魅力的にしている",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "〜にする"
+       },
+       {
+        "role": "O",
+        "en": "the events",
+        "ja": "その催しを"
+       },
+       {
+        "role": "C",
+        "en": "attractive",
+        "ja": "魅力的に"
+       },
+       {
+        "role": "M",
+        "en": "to shy people",
+        "ja": "恥ずかしがりの人にとって"
+       }
+      ]
+     }
+    ],
+    "structure": "those who ... が主語で、本動詞は can leave。, which は「黙って帰れること」を指し、節の中は make O C。",
+    "ja": "一方で、話したくない人はそのまま帰ればよいので、内気な人にも参加しやすい催しになっている。",
+    "points": [
+     {
+      "label": "not to do",
+      "text": "不定詞を否定するときは not を to の直前に置く",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "those who",
+      "text": "「〜な人々」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "内容を受ける which",
+      "text": "単数扱いなので makes",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

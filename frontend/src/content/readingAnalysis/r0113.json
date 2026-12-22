@@ -1,0 +1,655 @@
+{
+ "id": "r0113",
+ "paragraphs": [
+  [
+   {
+    "en": "Vertical farms grow crops indoors in stacked layers, using artificial light instead of sunlight.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Vertical farms",
+      "ja": "垂直農場は"
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "栽培する"
+     },
+     {
+      "role": "O",
+      "en": "crops",
+      "ja": "作物を"
+     },
+     {
+      "role": "M",
+      "en": "indoors",
+      "ja": "屋内で"
+     },
+     {
+      "role": "M",
+      "en": "in stacked layers,",
+      "ja": "積み重ねた段で",
+      "children": [
+       {
+        "role": "M",
+        "en": "stacked",
+        "ja": "積み重ねられた",
+        "note": "layers を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "using artificial light instead of sunlight.",
+      "ja": "日光の代わりに人工の光を使って",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "artificial light",
+        "ja": "人工の光を"
+       },
+       {
+        "role": "M",
+        "en": "instead of sunlight",
+        "ja": "日光の代わりに"
+       }
+      ]
+     }
+    ],
+    "structure": "定義にあたる文。, using 以下は栽培の方法を足す分詞構文。",
+    "ja": "垂直農場では、日光の代わりに人工の光を使い、何段にも重ねた棚で屋内栽培を行う。",
+    "points": [
+     {
+      "label": "付帯状況の分詞構文",
+      "text": "using は「〜を使いながら」で、主語は Vertical farms",
+      "chapter": "participle"
+     },
+     {
+      "label": "instead of",
+      "text": "「〜の代わりに」。後ろは名詞か動名詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Because the plants are grown in carefully controlled conditions, vertical farms can produce crops all year round.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the plants are grown in carefully controlled conditions,",
+      "ja": "植物は入念に管理された環境で育てられるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the plants",
+        "ja": "植物は"
+       },
+       {
+        "role": "V",
+        "en": "are grown",
+        "ja": "育てられる"
+       },
+       {
+        "role": "M",
+        "en": "in carefully controlled conditions",
+        "ja": "注意深く管理された条件で",
+        "children": [
+         {
+          "role": "M",
+          "en": "carefully controlled",
+          "ja": "注意深く管理された",
+          "note": "conditions を前から修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "vertical farms",
+      "ja": "垂直農場は"
+     },
+     {
+      "role": "V",
+      "en": "can produce",
+      "ja": "生産できる"
+     },
+     {
+      "role": "O",
+      "en": "crops",
+      "ja": "作物を"
+     },
+     {
+      "role": "M",
+      "en": "all year round.",
+      "ja": "1年中"
+     }
+    ],
+    "structure": "理由の Because 節が先、主節は S V O。",
+    "ja": "植物は厳密に管理された環境で育てられるため、垂直農場では年間を通して作物を生産できる。",
+    "points": [
+     {
+      "label": "副詞 + 過去分詞 + 名詞",
+      "text": "carefully は controlled を修飾し、全体で形容詞のように働く",
+      "chapter": "participle"
+     },
+     {
+      "label": "all year round",
+      "text": "「一年中」を表す副詞句",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "They use up to 95 percent less water than traditional farms, require no pesticides, and can be located in cities, close to the people who eat the food.",
+    "pattern": "SVO, SVO, and SV(3つの述語の並列)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それら(垂直農場)は"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "up to 95 percent less water than traditional farms,",
+      "ja": "従来の農場より最大95%少ない水を",
+      "children": [
+       {
+        "role": "M",
+        "en": "up to 95 percent",
+        "ja": "最大95%",
+        "note": "less の差の大きさ"
+       },
+       {
+        "role": "M",
+        "en": "than traditional farms",
+        "ja": "従来の農場より"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "no pesticides,",
+      "ja": "農薬を全く(必要と)しない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "can be located",
+      "ja": "置くことができる"
+     },
+     {
+      "role": "M",
+      "en": "in cities,",
+      "ja": "都市の中に"
+     },
+     {
+      "role": "M",
+      "en": "close to the people who eat the food.",
+      "ja": "食べ物を食べる人の近くに",
+      "children": [
+       {
+        "role": "M",
+        "en": "to the people who eat the food",
+        "ja": "その食品を食べる人々に",
+        "note": "close の相手",
+        "children": [
+         {
+          "role": "M",
+          "en": "who eat the food",
+          "ja": "食べ物を食べる",
+          "note": "people を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その人は)"
+           },
+           {
+            "role": "V",
+            "en": "eat",
+            "ja": "食べる"
+           },
+           {
+            "role": "O",
+            "en": "the food",
+            "ja": "その食品を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 They に use / require / can be located の3つの述語がつく。close to … は in cities を言い換えて詳しくする。",
+    "ja": "垂直農場は従来の農場に比べて水の使用量が最大95%少なく、農薬も不要で、都市の中、つまり作物を食べる人の近くに建てることができる。",
+    "points": [
+     {
+      "label": "up to",
+      "text": "「最大で」。上限を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "差 + less … than",
+      "text": "「〜より…%少ない」。割合は less の前に置く",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these advantages, many vertical farming companies have struggled financially.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these advantages,",
+      "ja": "こうした利点にもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "many vertical farming companies",
+      "ja": "多くの垂直農業の会社は"
+     },
+     {
+      "role": "V",
+      "en": "have struggled",
+      "ja": "苦戦している"
+     },
+     {
+      "role": "M",
+      "en": "financially.",
+      "ja": "経営面で"
+     }
+    ],
+    "structure": "Despite + 名詞で前段落の利点を受けて逆接。",
+    "ja": "こうした利点があるにもかかわらず、多くの垂直農業の企業は資金面で苦しんでいる。",
+    "points": [
+     {
+      "label": "despite",
+      "text": "前置詞なので後ろに名詞 these advantages",
+      "chapter": "preposition"
+     },
+     {
+      "label": "自動詞の struggle",
+      "text": "「苦闘する」。現在完了で今も続く状況",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "The main problem is energy.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The main problem",
+      "ja": "主な問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "energy.",
+      "ja": "エネルギー"
+     }
+    ],
+    "structure": "問題を端的に述べる文。次の文で詳しく説明する。",
+    "ja": "最大の問題はエネルギーである。",
+    "points": [
+     {
+      "label": "main(限定用法)",
+      "text": "main は名詞の前だけに置く形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The LED lights and climate control systems needed to grow plants indoors consume huge amounts of electricity, and rising energy prices have made it difficult to earn a profit.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The LED lights and climate control systems needed to grow plants indoors",
+      "ja": "屋内で植物を育てるのに必要な LED 照明と空調設備は",
+      "children": [
+       {
+        "role": "M",
+        "en": "needed to grow plants indoors",
+        "ja": "屋内栽培に必要な",
+        "note": "過去分詞が lights と systems を後ろから修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "needed",
+          "ja": "必要とされる"
+         },
+         {
+          "role": "M",
+          "en": "to grow plants indoors",
+          "ja": "屋内で植物を育てるために"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "consume",
+      "ja": "消費する"
+     },
+     {
+      "role": "O",
+      "en": "huge amounts of electricity,",
+      "ja": "大量の電力を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "rising energy prices",
+      "ja": "エネルギー価格の上昇が"
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "してしまった"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(形式目的語)"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しく"
+     },
+     {
+      "role": "真O",
+      "en": "to earn a profit.",
+      "ja": "利益を出すことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to earn",
+        "ja": "得ること"
+       },
+       {
+        "role": "O",
+        "en": "a profit",
+        "ja": "利益を"
+       }
+      ]
+     }
+    ],
+    "structure": "needed は述語ではなく過去分詞で、述語は consume。後半は make it C to do で、it は to earn a profit。",
+    "ja": "屋内で植物を育てるのに必要な LED 照明や温度管理システムは大量の電力を消費し、エネルギー価格の高騰で利益を出すのが難しくなっている。",
+    "points": [
+     {
+      "label": "過去分詞と述語の区別",
+      "text": "needed の後に consume があるので、needed は修飾語",
+      "chapter": "participle"
+     },
+     {
+      "label": "make it + 形容詞 + to do",
+      "text": "形式目的語。「〜することを…にする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Several well-funded companies have gone out of business in recent years.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several well-funded companies",
+      "ja": "資金が豊富だったいくつかの会社が"
+     },
+     {
+      "role": "V",
+      "en": "have gone",
+      "ja": "なった"
+     },
+     {
+      "role": "M",
+      "en": "out of business",
+      "ja": "廃業の状態に"
+     },
+     {
+      "role": "M",
+      "en": "in recent years.",
+      "ja": "近年"
+     }
+    ],
+    "structure": "go out of business がひとかたまりで「倒産する、廃業する」。",
+    "ja": "ここ数年で、潤沢な資金を得ていた企業でさえ、いくつか廃業している。",
+    "points": [
+     {
+      "label": "go out of business",
+      "text": "go は「ある状態になる」。熟語で覚える",
+      "chapter": "verb"
+     },
+     {
+      "label": "well-funded",
+      "text": "「資金が十分な」。副詞 + 過去分詞の複合形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, the industry is changing its focus.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "the industry",
+      "ja": "業界は"
+     },
+     {
+      "role": "V",
+      "en": "is changing",
+      "ja": "変えつつある"
+     },
+     {
+      "role": "O",
+      "en": "its focus.",
+      "ja": "重点を"
+     }
+    ],
+    "structure": "進行形で「今まさに方向転換している」ことを示す短い文。",
+    "ja": "その結果、業界は力を入れる対象を変えつつある。",
+    "points": [
+     {
+      "label": "現在進行形の変化",
+      "text": "is changing は途中の変化を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Rather than trying to grow all kinds of vegetables, many companies now concentrate on high-value crops such as herbs and strawberries, which can be sold at higher prices.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than trying to grow all kinds of vegetables,",
+      "ja": "あらゆる種類の野菜を育てようとするのではなく",
+      "children": [
+       {
+        "role": "V",
+        "en": "trying",
+        "ja": "試みること"
+       },
+       {
+        "role": "O",
+        "en": "to grow all kinds of vegetables",
+        "ja": "あらゆる野菜を育てることを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many companies",
+      "ja": "多くの会社は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "concentrate on",
+      "ja": "集中している"
+     },
+     {
+      "role": "O",
+      "en": "high-value crops such as herbs and strawberries,",
+      "ja": "ハーブやイチゴなど価値の高い作物に",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as herbs and strawberries",
+        "ja": "たとえばハーブやイチゴ",
+        "note": "crops の例"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can be sold at higher prices.",
+      "ja": "それらはより高い値段で売れる",
+      "note": "直前の作物を補足",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは"
+       },
+       {
+        "role": "V",
+        "en": "can be sold",
+        "ja": "売られうる"
+       },
+       {
+        "role": "M",
+        "en": "at higher prices",
+        "ja": "より高い価格で"
+       }
+      ]
+     }
+    ],
+    "structure": "rather than -ing が否定する方針。concentrate on は1つの動詞として読む。, which は herbs and strawberries(high-value crops)を受ける。",
+    "ja": "今では多くの企業が、あらゆる野菜を育てようとするのではなく、ハーブやイチゴなど高値で売れる高付加価値の作物に絞っている。",
+    "points": [
+     {
+      "label": "rather than -ing",
+      "text": "「〜する代わりに」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "非制限用法 which",
+      "text": "値段が高く売れるという理由を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some are also installing solar panels to reduce their energy costs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある会社は"
+     },
+     {
+      "role": "V",
+      "en": "are also installing",
+      "ja": "また設置している"
+     },
+     {
+      "role": "O",
+      "en": "solar panels",
+      "ja": "ソーラーパネルを"
+     },
+     {
+      "role": "M",
+      "en": "to reduce their energy costs.",
+      "ja": "エネルギー費を減らすために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to reduce",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "their energy costs",
+        "ja": "エネルギー費を"
+       }
+      ]
+     }
+    ],
+    "structure": "Some は Some companies。also が別の対策であることを示す。",
+    "ja": "電気代を抑えるために太陽光パネルを設置し始めた企業もある。",
+    "points": [
+     {
+      "label": "目的の不定詞",
+      "text": "設置のねらいを表す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "代名詞の some",
+      "text": "前の companies を受けて「中には」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

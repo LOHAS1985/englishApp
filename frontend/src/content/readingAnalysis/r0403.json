@@ -1,0 +1,1766 @@
+{
+ "id": "r0403",
+ "paragraphs": [
+  [
+   {
+    "en": "When companies first began to test automated cars, many experts predicted that fully self-driving vehicles would be common on the roads within a few years.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When companies first began to test automated cars,",
+      "ja": "企業が最初に自動運転車の試験を始めた頃、",
+      "note": "時を表す副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜した時",
+        "note": "従属接続詞"
+       },
+       {
+        "role": "S",
+        "en": "companies",
+        "ja": "企業が"
+       },
+       {
+        "role": "M",
+        "en": "first",
+        "ja": "最初に"
+       },
+       {
+        "role": "V",
+        "en": "began",
+        "ja": "始めた"
+       },
+       {
+        "role": "O",
+        "en": "to test automated cars",
+        "ja": "自動運転車を試験することを",
+        "note": "不定詞の名詞的用法",
+        "children": [
+         {
+          "role": "V",
+          "en": "to test",
+          "ja": "試験することを"
+         },
+         {
+          "role": "O",
+          "en": "automated cars",
+          "ja": "自動化された車を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many experts",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "predicted",
+      "ja": "予測した"
+     },
+     {
+      "role": "O",
+      "en": "that fully self-driving vehicles would be common on the roads within a few years.",
+      "ja": "数年以内に完全自動運転車が道路で普通になるだろうと",
+      "note": "that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節を作る接続詞"
+       },
+       {
+        "role": "S",
+        "en": "fully self-driving vehicles",
+        "ja": "完全自動運転の車は"
+       },
+       {
+        "role": "V",
+        "en": "would be",
+        "ja": "なるだろう",
+        "note": "will の過去形"
+       },
+       {
+        "role": "C",
+        "en": "common",
+        "ja": "ありふれたものに"
+       },
+       {
+        "role": "M",
+        "en": "on the roads",
+        "ja": "道路上で"
+       },
+       {
+        "role": "M",
+        "en": "within a few years",
+        "ja": "数年以内に"
+       }
+      ]
+     }
+    ],
+    "structure": "[When節] + S + V + O(that 節)。主節の動詞は predicted で、その目的語の that 節が文末まで続く。when 節の中の first は「最初に〜し始めた頃」という意味で began を修飾する。",
+    "ja": "企業が自動運転車の試験を始めた当初、多くの専門家は、数年以内に完全自動運転車が道路で当たり前になると予測した。",
+    "points": [
+     {
+      "label": "時制の一致(過去から見た未来)",
+      "text": "予測した時点から見た先のことなので、will ではなく would",
+      "chapter": "tense"
+     },
+     {
+      "label": "within + 期間",
+      "text": "「〜以内に」。in a few years が「数年後に」なのと区別する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "That prediction has turned out to be far too optimistic.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "That prediction",
+      "ja": "その予測は"
+     },
+     {
+      "role": "V",
+      "en": "has turned out",
+      "ja": "結局〜だと分かった",
+      "note": "現在完了"
+     },
+     {
+      "role": "C",
+      "en": "to be far too optimistic.",
+      "ja": "あまりにも楽観的すぎる(ものだった)と",
+      "children": [
+       {
+        "role": "V",
+        "en": "to be",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "far too optimistic",
+        "ja": "はるかに楽観的すぎる",
+        "children": [
+         {
+          "role": "M",
+          "en": "far too",
+          "ja": "はるかに〜すぎる",
+          "note": "far が too を強める"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "turn out to be C で「C だと判明する」。前の文の predicted の内容を That prediction がまとめて受け、結果が外れたことを述べる。",
+    "ja": "その予測は、あまりにも楽観的すぎたことが分かった。",
+    "points": [
+     {
+      "label": "turn out to be",
+      "text": "後になって事実が明らかになる言い方。現在完了で「今までの経過から分かった」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "far too + 形容詞",
+      "text": "much too と同じく「あまりに〜すぎる」。too を強めるのは very ではなく far や much",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Most new cars today offer \"driver assistance\" features, such as steering support or automatic braking, but they still require a person to watch the road and be ready to take over.",
+    "pattern": "第3文型(SVO) + 第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most new cars today",
+      "ja": "今日のほとんどの新車は",
+      "children": [
+       {
+        "role": "M",
+        "en": "today",
+        "ja": "今の",
+        "note": "cars を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "備えている"
+     },
+     {
+      "role": "O",
+      "en": "\"driver assistance\" features,",
+      "ja": "「運転支援」機能を"
+     },
+     {
+      "role": "M",
+      "en": "such as steering support or automatic braking,",
+      "ja": "たとえばハンドル操作の補助や自動ブレーキなど",
+      "note": "features の具体例"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし",
+      "note": "2つの節を対比する"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは",
+      "note": "they = 運転支援機能"
+     },
+     {
+      "role": "V",
+      "en": "still require",
+      "ja": "依然として必要とする"
+     },
+     {
+      "role": "O",
+      "en": "a person",
+      "ja": "人が"
+     },
+     {
+      "role": "C",
+      "en": "to watch the road and be ready to take over.",
+      "ja": "道路を見て、運転を引き継げるようにしていることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to watch",
+        "ja": "見ること",
+        "note": "require O to do"
+       },
+       {
+        "role": "O",
+        "en": "the road",
+        "ja": "道路を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "watch と be を並べる(to は共通)"
+       },
+       {
+        "role": "V",
+        "en": "be",
+        "ja": "〜でいること"
+       },
+       {
+        "role": "C",
+        "en": "ready to take over",
+        "ja": "引き継ぐ準備ができた",
+        "children": [
+         {
+          "role": "M",
+          "en": "to take over",
+          "ja": "引き継ぐための",
+          "note": "ready を限定する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but で結ぶ重文。後半は require + 人 + to do(人に〜することを要求する)で、to watch と (to) be ready の2つが並ぶ。",
+    "ja": "現在のほとんどの新車には、ハンドル操作の補助や自動ブレーキといった「運転支援」機能が付いているが、それでも人が道路を見て、いつでも運転を代われるようにしておく必要がある。",
+    "points": [
+     {
+      "label": "require O to do",
+      "text": "「O に〜することを求める」。that 節を使う形と違い、要求される相手が目的語に置かれる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "take over",
+      "text": "「(仕事や操縦を)引き継ぐ」。ここでは目的語なしの自動詞的な使い方",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Fully automatic cars, which need no human attention, remain rare and are limited to certain areas.",
+    "pattern": "第2文型(SVC) + SV(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Fully automatic cars,",
+      "ja": "完全自動の車は"
+     },
+     {
+      "role": "M",
+      "en": "which need no human attention,",
+      "ja": "人の注意を全く必要としない(そういう車は)",
+      "note": "非制限用法の関係詞節が主語を補足",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは",
+        "note": "主格の関係代名詞"
+       },
+       {
+        "role": "V",
+        "en": "need",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "no human attention",
+        "ja": "人の注意をゼロ(=不要)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "remain",
+      "ja": "依然として〜のままである"
+     },
+     {
+      "role": "C",
+      "en": "rare",
+      "ja": "まれな状態"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの述語を並べる"
+     },
+     {
+      "role": "V",
+      "en": "are limited",
+      "ja": "限られている"
+     },
+     {
+      "role": "M",
+      "en": "to certain areas.",
+      "ja": "特定の地域に"
+     }
+    ],
+    "structure": "主語 Fully automatic cars の後に , which … , の補足が挟まり、その後で remain と are limited の2つの動詞が and で並ぶ。",
+    "ja": "人が注意を払う必要のない完全自動運転車は、依然として珍しく、特定の地域に限られている。",
+    "points": [
+     {
+      "label": "remain C",
+      "text": "「C のままである」。進歩が期待ほどではなかったことを示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "コンマで挟むと、車を絞り込むのではなく「そういう車はこういうものだ」と説明を加える",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Several early accidents involving cars in assistance mode attracted wide attention and led regulators to ask for clearer explanations of what these systems can and cannot do.",
+    "pattern": "第3文型(SVO) + 第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several early accidents involving cars in assistance mode",
+      "ja": "支援モードの車が関わった初期のいくつかの事故は",
+      "children": [
+       {
+        "role": "M",
+        "en": "involving cars in assistance mode",
+        "ja": "支援モードの車を巻き込んだ",
+        "note": "現在分詞が accidents を後ろから修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "involving",
+          "ja": "〜を含む"
+         },
+         {
+          "role": "O",
+          "en": "cars",
+          "ja": "車を"
+         },
+         {
+          "role": "M",
+          "en": "in assistance mode",
+          "ja": "支援モードの",
+          "note": "cars を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "attracted",
+      "ja": "集めた"
+     },
+     {
+      "role": "O",
+      "en": "wide attention",
+      "ja": "広い注目を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "attracted と led を並べる"
+     },
+     {
+      "role": "V",
+      "en": "led",
+      "ja": "〜させた"
+     },
+     {
+      "role": "O",
+      "en": "regulators",
+      "ja": "規制当局を"
+     },
+     {
+      "role": "C",
+      "en": "to ask for clearer explanations of what these systems can and cannot do.",
+      "ja": "これらの仕組みに何ができて何ができないかの、より明確な説明を求めるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to ask for",
+        "ja": "〜を求めること",
+        "note": "lead O to do"
+       },
+       {
+        "role": "O",
+        "en": "clearer explanations",
+        "ja": "より明確な説明を"
+       },
+       {
+        "role": "M",
+        "en": "of what these systems can and cannot do",
+        "ja": "これらの仕組みにできることとできないことの",
+        "note": "explanations の内容",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を",
+          "note": "do の目的語になる疑問詞"
+         },
+         {
+          "role": "S",
+          "en": "these systems",
+          "ja": "これらの仕組みが"
+         },
+         {
+          "role": "V",
+          "en": "can and cannot do",
+          "ja": "できる、できない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語(accidents を involving 以下が修飾)の後、attracted と led の2つの動詞が並ぶ。lead O to do は「O を〜するように仕向ける」。文末の what 節は of の目的語。",
+    "ja": "支援モードで走行中の車が関わった初期の事故がいくつか大きな注目を集め、規制当局は、こうした仕組みに何ができて何ができないのかをもっと明確に説明するよう求めることになった。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "accidents involving …「〜が関わる事故」。involving は述語ではなく、本当の動詞は attracted",
+      "chapter": "participle"
+     },
+     {
+      "label": "can and cannot do",
+      "text": "2つの助動詞が1つの do を共有する。what がその do の目的語",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The gap between marketing and reality creates a legal puzzle.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The gap between marketing and reality",
+      "ja": "宣伝と現実の隔たりは",
+      "children": [
+       {
+        "role": "M",
+        "en": "between marketing and reality",
+        "ja": "宣伝と現実の間の",
+        "note": "gap を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "creates",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "a legal puzzle.",
+      "ja": "法律上の難問を"
+     }
+    ],
+    "structure": "between A and B が主語を修飾する単文。puzzle の中身は次の文以降で説明される。",
+    "ja": "宣伝と実態のずれは、法律上の難問を生んでいる。",
+    "points": [
+     {
+      "label": "between A and B",
+      "text": "2つの間の「差・隔たり」を表す the gap between の定番の形",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Engineers describe automation in levels, from basic assistance to complete self-driving, but ordinary drivers often do not know which level their car offers.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "V",
+      "en": "describe",
+      "ja": "説明する"
+     },
+     {
+      "role": "O",
+      "en": "automation",
+      "ja": "自動化を"
+     },
+     {
+      "role": "M",
+      "en": "in levels,",
+      "ja": "段階に分けて"
+     },
+     {
+      "role": "M",
+      "en": "from basic assistance to complete self-driving,",
+      "ja": "基本的な支援から完全な自動運転まで",
+      "note": "段階の範囲"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "ordinary drivers",
+      "ja": "一般の運転者は"
+     },
+     {
+      "role": "V",
+      "en": "often do not know",
+      "ja": "知らないことが多い"
+     },
+     {
+      "role": "O",
+      "en": "which level their car offers.",
+      "ja": "自分の車がどの段階を備えているかを",
+      "note": "間接疑問",
+      "children": [
+       {
+        "role": "O",
+        "en": "which level",
+        "ja": "どの段階を",
+        "note": "offers の目的語。which は疑問形容詞"
+       },
+       {
+        "role": "S",
+        "en": "their car",
+        "ja": "自分の車が"
+       },
+       {
+        "role": "V",
+        "en": "offers",
+        "ja": "提供している"
+       }
+      ]
+     }
+    ],
+    "structure": "but の前後で「技術者の見方」と「運転者の現状」を対比する。後半の目的語は「疑問詞+名詞+S+V」の語順の間接疑問。",
+    "ja": "技術者は、自動化を基本的な支援から完全自動運転までの段階に分けて説明するが、一般の運転者は自分の車がどの段階のものかを知らないことが多い。",
+    "points": [
+     {
+      "label": "間接疑問の語順",
+      "text": "which level their car offers は疑問文の語順(does their car offer)にしない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "from A to B",
+      "text": "範囲の両端を示し、levels の幅を具体的にする",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Accident investigations have shown that some drivers trust assistance systems too much, looking away from the road for long periods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Accident investigations",
+      "ja": "事故調査は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that some drivers trust assistance systems too much, looking away from the road for long periods.",
+      "ja": "一部の運転者が支援の仕組みを信頼しすぎ、長時間道路から目を離していることを",
+      "note": "that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "some drivers",
+        "ja": "一部の運転者は"
+       },
+       {
+        "role": "V",
+        "en": "trust",
+        "ja": "信頼する"
+       },
+       {
+        "role": "O",
+        "en": "assistance systems",
+        "ja": "支援の仕組みを"
+       },
+       {
+        "role": "M",
+        "en": "too much",
+        "ja": "信頼しすぎるほど"
+       },
+       {
+        "role": "M",
+        "en": "looking away from the road for long periods",
+        "ja": "長い間道路から目をそらしながら",
+        "note": "分詞構文",
+        "children": [
+         {
+          "role": "V",
+          "en": "looking away",
+          "ja": "目をそらして"
+         },
+         {
+          "role": "M",
+          "en": "from the road",
+          "ja": "道路から"
+         },
+         {
+          "role": "M",
+          "en": "for long periods",
+          "ja": "長時間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have shown の目的語が that 節。節の末尾の , looking … は drivers が主語の分詞構文で、信頼しすぎる様子を具体的に述べる。",
+    "ja": "事故調査によって、支援システムを過信し、長い間道路から目を離す運転者がいることが分かっている。",
+    "points": [
+     {
+      "label": "分詞構文(付帯状況)",
+      "text": "looking は「そして〜している」と、直前の行動をより具体的に説明する",
+      "chapter": "participle"
+     },
+     {
+      "label": "trust … too much",
+      "text": "too much は動詞を修飾して「度を超して」。assistance を「過信する」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In those cases, the law generally holds the driver responsible, because the system was designed only to help.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In those cases,",
+      "ja": "そのような場合、"
+     },
+     {
+      "role": "S",
+      "en": "the law",
+      "ja": "法律は"
+     },
+     {
+      "role": "M",
+      "en": "generally",
+      "ja": "一般に"
+     },
+     {
+      "role": "V",
+      "en": "holds",
+      "ja": "見なす"
+     },
+     {
+      "role": "O",
+      "en": "the driver",
+      "ja": "運転者を"
+     },
+     {
+      "role": "C",
+      "en": "responsible,",
+      "ja": "責任があると"
+     },
+     {
+      "role": "M",
+      "en": "because the system was designed only to help.",
+      "ja": "その仕組みは手助けするためだけに設計されていたので",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "the system",
+        "ja": "その仕組みは"
+       },
+       {
+        "role": "V",
+        "en": "was designed",
+        "ja": "設計されていた",
+        "note": "受動態"
+       },
+       {
+        "role": "M",
+        "en": "only to help",
+        "ja": "手助けするためだけに",
+        "note": "目的の不定詞。only が限定"
+       }
+      ]
+     }
+    ],
+    "structure": "hold O C で「O を C と見なす」。because 節が、運転者に責任がある理由を示す。",
+    "ja": "そうした場合、仕組みはあくまで補助用に設計されたものなので、法律は一般に運転者に責任があるとする。",
+    "points": [
+     {
+      "label": "hold O responsible",
+      "text": "法律・規則の文脈で「O に責任を負わせる」。hold は「持つ」ではなく「判断する」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "designed (only) to help の to help は「何のために設計されたか」を表す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some companies have also changed the names of their features after critics said the names suggested more independence than the technology actually offered.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "have also changed",
+      "ja": "また変更した"
+     },
+     {
+      "role": "O",
+      "en": "the names of their features",
+      "ja": "機能の名称を"
+     },
+     {
+      "role": "M",
+      "en": "after critics said the names suggested more independence than the technology actually offered.",
+      "ja": "その名称は実際の技術が提供する以上の自律性があるように思わせると批評家が指摘した後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜した後で"
+       },
+       {
+        "role": "S",
+        "en": "critics",
+        "ja": "批判する人々が"
+       },
+       {
+        "role": "V",
+        "en": "said",
+        "ja": "言った"
+       },
+       {
+        "role": "O",
+        "en": "the names suggested more independence than the technology actually offered",
+        "ja": "名称は実際より高い自律性を示唆していると",
+        "note": "that が省略された名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "the names",
+          "ja": "その名称は"
+         },
+         {
+          "role": "V",
+          "en": "suggested",
+          "ja": "示唆した"
+         },
+         {
+          "role": "O",
+          "en": "more independence",
+          "ja": "より高い自律性を"
+         },
+         {
+          "role": "M",
+          "en": "than the technology actually offered",
+          "ja": "その技術が実際に提供したものより",
+          "children": [
+           {
+            "role": "S",
+            "en": "the technology",
+            "ja": "その技術が"
+           },
+           {
+            "role": "M",
+            "en": "actually",
+            "ja": "実際に"
+           },
+           {
+            "role": "V",
+            "en": "offered",
+            "ja": "提供した"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は have changed O。after 節の中で said の後の that が省かれ、さらに比較の than 節が続く3重の構造。",
+    "ja": "一部の企業はまた、名称が実際の技術以上に自律的であるかのような印象を与えると批判されたことを受け、機能の名前を変更した。",
+    "points": [
+     {
+      "label": "接続詞 that の省略",
+      "text": "said の後に S + V が直接続いていたら that 節",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "than の後の省略",
+      "text": "than the technology actually offered は offered の目的語が比較対象なので欠けている",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As automation increases, however, the question changes.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As automation increases,",
+      "ja": "自動化が進むにつれて",
+      "note": "比例の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "automation",
+        "ja": "自動化が"
+       },
+       {
+        "role": "V",
+        "en": "increases",
+        "ja": "進む"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the question",
+      "ja": "問題は"
+     },
+     {
+      "role": "V",
+      "en": "changes.",
+      "ja": "変わる"
+     }
+    ],
+    "structure": "As 節の後に however が挟まり、主節は SV の2語だけ。前段落の「運転者に責任」という結論がここから変わると予告する。",
+    "ja": "しかし、自動化が進むにつれて、問題の性質は変わってくる。",
+    "points": [
+     {
+      "label": "比例の as",
+      "text": "変化を表す動詞と一緒に使うと「〜するにつれて」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "If a car operating in full self-driving mode causes a crash, it seems unreasonable to blame a passenger who was not driving.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If a car operating in full self-driving mode causes a crash,",
+      "ja": "完全自動運転モードで走る車が衝突を起こした場合",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "a car operating in full self-driving mode",
+        "ja": "完全自動運転モードで動いている車が",
+        "children": [
+         {
+          "role": "M",
+          "en": "operating in full self-driving mode",
+          "ja": "完全自動モードで作動中の",
+          "note": "現在分詞が car を後ろから修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "causes",
+        "ja": "引き起こす"
+       },
+       {
+        "role": "O",
+        "en": "a crash",
+        "ja": "衝突事故を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "思える"
+     },
+     {
+      "role": "C",
+      "en": "unreasonable",
+      "ja": "不合理に"
+     },
+     {
+      "role": "真S",
+      "en": "to blame a passenger who was not driving.",
+      "ja": "運転していなかった乗客を責めることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "to blame",
+        "ja": "責めること"
+       },
+       {
+        "role": "O",
+        "en": "a passenger who was not driving",
+        "ja": "運転していなかった乗客を",
+        "children": [
+         {
+          "role": "M",
+          "en": "who was not driving",
+          "ja": "運転していなかった",
+          "note": "passenger を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その人は)"
+           },
+           {
+            "role": "V",
+            "en": "was not driving",
+            "ja": "運転していなかった"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "[If節] + it seems C to do。it は形式主語で、中身は to blame 以下。operating 以下が長いので、If 節の動詞 causes を見つける。",
+    "ja": "完全自動運転モードで走行中の車が事故を起こしたのなら、運転していなかった乗客を責めるのは理にかなわないように思える。",
+    "points": [
+     {
+      "label": "形式主語 it",
+      "text": "it … to do の形で、長い不定詞を後ろに回す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "一般的な条件の直説法",
+      "text": "起こりうる事態なので仮定法ではなく現在形 causes",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Some countries have therefore begun to write laws that place responsibility on the manufacturer, or on the company operating the system, while the automated mode is engaged.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have therefore begun",
+      "ja": "そのため始めた",
+      "note": "therefore が have と begun の間"
+     },
+     {
+      "role": "O",
+      "en": "to write laws that place responsibility on the manufacturer, or on the company operating the system, while the automated mode is engaged.",
+      "ja": "自動モードが作動している間は、製造者やシステムを運用する企業に責任を負わせる法律を作ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to write",
+        "ja": "作ることを"
+       },
+       {
+        "role": "O",
+        "en": "laws that place responsibility on the manufacturer, or on the company operating the system, while the automated mode is engaged",
+        "ja": "責任を…に置く法律を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that place responsibility on the manufacturer, or on the company operating the system, while the automated mode is engaged",
+          "ja": "自動モード中は製造者などに責任を負わせる",
+          "note": "laws を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その法律は)"
+           },
+           {
+            "role": "V",
+            "en": "place",
+            "ja": "置く"
+           },
+           {
+            "role": "O",
+            "en": "responsibility",
+            "ja": "責任を"
+           },
+           {
+            "role": "M",
+            "en": "on the manufacturer",
+            "ja": "製造者に"
+           },
+           {
+            "role": "M",
+            "en": "or on the company operating the system",
+            "ja": "あるいはシステムを運用する企業に",
+            "note": "operating は company を修飾"
+           },
+           {
+            "role": "M",
+            "en": "while the automated mode is engaged",
+            "ja": "自動モードが作動している間",
+            "note": "時の副詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "begin to write laws の laws に that 節が文末まで付く。関係詞節内は place A on B(B に A を負わせる)で、on が2回、最後に while 節。",
+    "ja": "そのためいくつかの国では、自動モードが作動している間は、製造者やシステムを運営する企業に責任を負わせる法律の制定を始めている。",
+    "points": [
+     {
+      "label": "place responsibility on",
+      "text": "「〜に責任を負わせる」。on の後が責任の所在",
+      "chapter": "preposition"
+     },
+     {
+      "label": "主格の関係代名詞 that",
+      "text": "laws that place … の that は節の主語で、動詞は先行詞 laws に合わせて place",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "These laws usually contain an exception: if the user ignored warnings, failed to maintain the vehicle, or modified the software, responsibility may return to the user.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These laws",
+      "ja": "こうした法律には"
+     },
+     {
+      "role": "V",
+      "en": "usually contain",
+      "ja": "通常含まれる"
+     },
+     {
+      "role": "O",
+      "en": "an exception:",
+      "ja": "例外が"
+     },
+     {
+      "role": "同格",
+      "en": "if the user ignored warnings, failed to maintain the vehicle, or modified the software, responsibility may return to the user.",
+      "ja": "つまり利用者が警告を無視したり、車の整備を怠ったり、ソフトを改変した場合、責任は利用者に戻ることがある",
+      "note": "コロン以下が例外の中身",
+      "children": [
+       {
+        "role": "M",
+        "en": "if the user ignored warnings, failed to maintain the vehicle, or modified the software",
+        "ja": "利用者が〜した場合",
+        "note": "条件の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし"
+         },
+         {
+          "role": "S",
+          "en": "the user",
+          "ja": "利用者が"
+         },
+         {
+          "role": "V",
+          "en": "ignored warnings, failed to maintain the vehicle, or modified the software",
+          "ja": "警告を無視した、整備を怠った、ソフトを改変した",
+          "note": "3つの動詞句の並列"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "responsibility",
+        "ja": "責任は"
+       },
+       {
+        "role": "V",
+        "en": "may return",
+        "ja": "戻る可能性がある"
+       },
+       {
+        "role": "M",
+        "en": "to the user",
+        "ja": "利用者に"
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後が exception の内容。if 節の中は ignored / failed to maintain / modified の A, B, or C で、主節は responsibility may return。",
+    "ja": "こうした法律には通常、例外が定められている。利用者が警告を無視した、車の整備を怠った、あるいはソフトウェアを改変した場合には、責任が利用者に戻ることがある。",
+    "points": [
+     {
+      "label": "コロンの働き",
+      "text": "前の名詞 an exception の具体的な中身を続けて示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "fail to do",
+      "text": "「〜しない、〜し損なう」。maintain を怠ったことを表す",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Technology can help to decide such cases.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "can help",
+      "ja": "役立つ"
+     },
+     {
+      "role": "O",
+      "en": "to decide such cases.",
+      "ja": "そうした事件の判断に",
+      "note": "原形・to 不定詞が help の目的語",
+      "children": [
+       {
+        "role": "V",
+        "en": "to decide",
+        "ja": "判断すること"
+       },
+       {
+        "role": "O",
+        "en": "such cases",
+        "ja": "そのような事例を"
+       }
+      ]
+     }
+    ],
+    "structure": "help to do で「〜するのに役立つ」。短い文で、次の段落の話題(記録装置)を導く。",
+    "ja": "技術は、こうした事案の判定に役立つ。",
+    "points": [
+     {
+      "label": "help to do",
+      "text": "to を省いて help decide とも言える",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Many vehicles now carry data recorders that show whether the car or the person was in control at the moment of an accident.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many vehicles",
+      "ja": "多くの車には"
+     },
+     {
+      "role": "V",
+      "en": "now carry",
+      "ja": "今では搭載されている"
+     },
+     {
+      "role": "O",
+      "en": "data recorders that show whether the car or the person was in control at the moment of an accident.",
+      "ja": "事故の瞬間に車と人のどちらが操作していたかを示すデータ記録装置が",
+      "children": [
+       {
+        "role": "M",
+        "en": "that show whether the car or the person was in control at the moment of an accident",
+        "ja": "〜かを示す",
+        "note": "recorders を修飾する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その装置は)"
+         },
+         {
+          "role": "V",
+          "en": "show",
+          "ja": "示す"
+         },
+         {
+          "role": "O",
+          "en": "whether the car or the person was in control at the moment of an accident",
+          "ja": "車と人のどちらが操作していたか",
+          "children": [
+           {
+            "role": "接",
+            "en": "whether",
+            "ja": "〜かどうか",
+            "note": "whether A or B"
+           },
+           {
+            "role": "S",
+            "en": "the car or the person",
+            "ja": "車か人かが"
+           },
+           {
+            "role": "V",
+            "en": "was",
+            "ja": "〜であった"
+           },
+           {
+            "role": "C",
+            "en": "in control",
+            "ja": "操作している状態"
+           },
+           {
+            "role": "M",
+            "en": "at the moment of an accident",
+            "ja": "事故の瞬間に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recorders に that 節が付き、その中の show の目的語が whether 節。2段の入れ子を順にたどる。",
+    "ja": "今では多くの車が、事故の瞬間に車と人のどちらが操作していたかを示すデータ記録装置を備えている。",
+    "points": [
+     {
+      "label": "whether A or B の名詞節",
+      "text": "show の目的語として「A と B のどちらか」を表す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "in control",
+      "text": "「制御している、操作を握っている」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Privacy advocates, however, worry that this information could be used for other purposes, and they ask that clear limits be placed on who may read it.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Privacy advocates,",
+      "ja": "プライバシー擁護派は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "O",
+      "en": "that this information could be used for other purposes,",
+      "ja": "この情報が別の目的に使われるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this information",
+        "ja": "この情報が"
+       },
+       {
+        "role": "V",
+        "en": "could be used",
+        "ja": "使われるかもしれない"
+       },
+       {
+        "role": "M",
+        "en": "for other purposes",
+        "ja": "別の目的に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "ask",
+      "ja": "求めている"
+     },
+     {
+      "role": "O",
+      "en": "that clear limits be placed on who may read it.",
+      "ja": "誰がそれを読めるかに明確な制限を設けるよう",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜するように",
+        "note": "要求の内容"
+       },
+       {
+        "role": "S",
+        "en": "clear limits",
+        "ja": "明確な制限が"
+       },
+       {
+        "role": "V",
+        "en": "be placed",
+        "ja": "設けられる",
+        "note": "原形(仮定法現在)の受動態"
+       },
+       {
+        "role": "M",
+        "en": "on who may read it",
+        "ja": "誰が読んでよいかに対して",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "誰が",
+          "note": "疑問代名詞"
+         },
+         {
+          "role": "V",
+          "en": "may read",
+          "ja": "読んでよい"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry that … と ask that … が and で並ぶ。後半の that 節は be placed と原形になる点と、on の目的語が who 節である点に注意。",
+    "ja": "しかしプライバシー擁護派は、この情報が別の目的に利用されるおそれがあるとして、誰が閲覧できるかに明確な制限を設けるよう求めている。",
+    "points": [
+     {
+      "label": "要求を表す ask that + 原形",
+      "text": "be placed は should が省かれた形。「〜されるべきだと求める」",
+      "chapter": "mood"
+     },
+     {
+      "label": "前置詞 + 疑問詞節",
+      "text": "on who may read it の who 節全体が on の目的語",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Some insurers now offer lower prices to drivers whose vehicles keep detailed records.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some insurers",
+      "ja": "一部の保険会社は"
+     },
+     {
+      "role": "V",
+      "en": "now offer",
+      "ja": "今では提供している"
+     },
+     {
+      "role": "O",
+      "en": "lower prices",
+      "ja": "より安い料金を"
+     },
+     {
+      "role": "M",
+      "en": "to drivers whose vehicles keep detailed records.",
+      "ja": "車が詳しい記録を残す運転者に",
+      "children": [
+       {
+        "role": "M",
+        "en": "whose vehicles keep detailed records",
+        "ja": "その車が詳しい記録を残す",
+        "note": "drivers を修飾する所有格の関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "whose vehicles",
+          "ja": "その人の車が"
+         },
+         {
+          "role": "V",
+          "en": "keep",
+          "ja": "残す"
+         },
+         {
+          "role": "O",
+          "en": "detailed records",
+          "ja": "詳細な記録を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "offer A to B の形。drivers の後の whose 節が対象の運転者を絞る。",
+    "ja": "一部の保険会社は、車に詳しい記録が残る運転者に、割安な保険料を提示している。",
+    "points": [
+     {
+      "label": "所有格の関係代名詞 whose",
+      "text": "whose vehicles = their vehicles。後ろの名詞とまとまって主語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "lower(low の比較級)",
+      "text": "比較対象は「記録がない場合」で、文脈から省かれている",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The central issue is clarity.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The central issue",
+      "ja": "中心的な問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "clarity.",
+      "ja": "分かりやすさ"
+     }
+    ],
+    "structure": "段落の主題を短く言い切る単文。次の文がその理由の説明。",
+    "ja": "肝心なのは、分かりやすさである。",
+    "points": [
+     {
+      "label": "抽象名詞の clarity",
+      "text": "clear の名詞形で、ここでは「何ができ、誰の責任かがはっきりしていること」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "As long as people are unsure what their cars can do and who is responsible when something goes wrong, they may either trust the technology too much or refuse to use it at all.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As long as people are unsure what their cars can do and who is responsible when something goes wrong,",
+      "ja": "人々が自分の車に何ができるか、問題が起きたとき誰が責任を負うのかが分からない限り",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "As long as",
+        "ja": "〜である限り"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "unsure",
+        "ja": "確信がない"
+       },
+       {
+        "role": "O",
+        "en": "what their cars can do",
+        "ja": "自分の車が何をできるのか",
+        "note": "unsure の内容を示す間接疑問"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "2つの疑問詞節を並べる"
+       },
+       {
+        "role": "O",
+        "en": "who is responsible when something goes wrong",
+        "ja": "何かがうまくいかないとき誰に責任があるのか",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "誰が"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "responsible",
+          "ja": "責任がある"
+         },
+         {
+          "role": "M",
+          "en": "when something goes wrong",
+          "ja": "何かが起きた時"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "may either trust",
+      "ja": "信頼しすぎるか"
+     },
+     {
+      "role": "O",
+      "en": "the technology",
+      "ja": "その技術を"
+     },
+     {
+      "role": "M",
+      "en": "too much",
+      "ja": "過度に"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "refuse",
+      "ja": "拒むかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "to use it at all.",
+      "ja": "それを全く使わないことを"
+     }
+    ],
+    "structure": "As long as 節に間接疑問が2つ。主節は either A or B で、trust … と refuse … の2つの動詞が may を共有する。",
+    "ja": "自分の車に何ができ、問題が起きたとき誰が責任を負うのかが分からないままでは、人はその技術を過信するか、まったく使おうとしないかのどちらかになりかねない。",
+    "points": [
+     {
+      "label": "either A or B",
+      "text": "trust と refuse を「どちらか」で並べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "refuse to do … at all",
+      "text": "否定の意味を持つ refuse と at all で「一切〜しようとしない」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many drivers, researchers say, would feel safer if the capabilities of each car were explained in the same simple terms on every model.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many drivers,",
+      "ja": "多くの運転者は"
+     },
+     {
+      "role": "挿入",
+      "en": "researchers say,",
+      "ja": "研究者によれば",
+      "note": "主語と動詞の間に挟まる"
+     },
+     {
+      "role": "V",
+      "en": "would feel",
+      "ja": "感じるだろう"
+     },
+     {
+      "role": "C",
+      "en": "safer",
+      "ja": "より安心だと"
+     },
+     {
+      "role": "M",
+      "en": "if the capabilities of each car were explained in the same simple terms on every model.",
+      "ja": "もし各車の性能が、どの車種でも同じ平易な言葉で説明されていれば",
+      "note": "仮定法過去",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "the capabilities of each car",
+        "ja": "各車の性能が"
+       },
+       {
+        "role": "V",
+        "en": "were explained",
+        "ja": "説明されている(なら)",
+        "note": "仮定法過去の受動態"
+       },
+       {
+        "role": "M",
+        "en": "in the same simple terms",
+        "ja": "同じ平易な言葉で"
+       },
+       {
+        "role": "M",
+        "en": "on every model",
+        "ja": "すべての車種で"
+       }
+      ]
+     }
+    ],
+    "structure": "researchers say を取り出すと Many drivers would feel safer if … 。would と were で現状と違う仮定を表す。",
+    "ja": "研究者によると、どの車種でも各車の機能が同じ平易な言葉で説明されていれば、多くの運転者はより安心できるだろう。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "実際にはそうなっていないことを if + 過去形、主節は would + 原形で述べる。複数主語なので were",
+      "chapter": "mood"
+     },
+     {
+      "label": "挿入節 researchers say",
+      "text": "「研究者が言うには」。文の骨格から外して読む",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

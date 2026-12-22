@@ -1,0 +1,1804 @@
+{
+ "id": "r0144",
+ "paragraphs": [
+  [
+   {
+    "en": "Wolves were once common across much of Europe, but by the early twentieth century, hunting had driven them to extinction in many countries.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wolves",
+      "ja": "オオカミは"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "M",
+      "en": "once",
+      "ja": "かつて"
+     },
+     {
+      "role": "C",
+      "en": "common across much of Europe,",
+      "ja": "ヨーロッパの大部分でありふれた存在",
+      "children": [
+       {
+        "role": "M",
+        "en": "across much of Europe",
+        "ja": "ヨーロッパの広い範囲で"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "by the early twentieth century,",
+      "ja": "20世紀初めまでに"
+     },
+     {
+      "role": "S",
+      "en": "hunting",
+      "ja": "狩猟が"
+     },
+     {
+      "role": "V",
+      "en": "had driven",
+      "ja": "追いやっていた",
+      "note": "過去完了"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "彼ら(オオカミ)を"
+     },
+     {
+      "role": "M",
+      "en": "to extinction in many countries.",
+      "ja": "多くの国で絶滅へと"
+     }
+    ],
+    "structure": "but の前後で「昔は多かった」と「狩猟で絶滅した」を対比する。by(〜までに)が過去のある時点を示すので、後半は過去完了。",
+    "ja": "オオカミはかつてヨーロッパの大部分でごく普通に見られたが、20世紀初めまでには、狩猟によって多くの国で絶滅してしまった。",
+    "points": [
+     {
+      "label": "by + 時点と過去完了",
+      "text": "「その時までにはすでに〜していた」",
+      "chapter": "tense"
+     },
+     {
+      "label": "drive A to B",
+      "text": "「A を B(の状態)に追い込む」。無生物主語 hunting は「狩猟のせいで」と訳せる",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In recent decades, however, legal protection and changes in the countryside have allowed wolves to return.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent decades,",
+      "ja": "ここ数十年で、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "legal protection and changes in the countryside",
+      "ja": "法的な保護と農村の変化が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the countryside",
+        "ja": "田園地域の",
+        "note": "changes を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have allowed",
+      "ja": "可能にした"
+     },
+     {
+      "role": "O",
+      "en": "wolves",
+      "ja": "オオカミが"
+     },
+     {
+      "role": "C",
+      "en": "to return.",
+      "ja": "戻ってくることを"
+     }
+    ],
+    "structure": "allow O to do の文。主語は「保護」と「変化」の2つで、この後の段落でオオカミ復活の原因を述べていく。",
+    "ja": "しかしここ数十年、法による保護と農村部の変化によって、オオカミは戻ってくることができた。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」。無生物主語は「〜のおかげで O は…できた」と訳す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in recent decades と現在完了",
+      "text": "最近の期間から今に続く変化なので have allowed",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Today, there are estimated to be more than 20,000 wolves in Europe, including in countries such as Germany and France, where they had disappeared for over a century.",
+    "pattern": "第1文型(there + V + S)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "仮S",
+      "en": "there",
+      "ja": "(there 構文の形)"
+     },
+     {
+      "role": "V",
+      "en": "are estimated to be",
+      "ja": "いると推定されている"
+     },
+     {
+      "role": "S",
+      "en": "more than 20,000 wolves",
+      "ja": "2万頭を超えるオオカミが"
+     },
+     {
+      "role": "M",
+      "en": "in Europe,",
+      "ja": "ヨーロッパに"
+     },
+     {
+      "role": "M",
+      "en": "including in countries such as Germany and France, where they had disappeared for over a century.",
+      "ja": "ドイツやフランスのような、1世紀以上姿を消していた国々も含めて",
+      "children": [
+       {
+        "role": "M",
+        "en": "in countries such as Germany and France",
+        "ja": "ドイツやフランスなどの国々で",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as Germany and France",
+          "ja": "〜のような",
+          "note": "countries の例"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "where they had disappeared for over a century",
+        "ja": "そこでは1世紀以上いなくなっていた",
+        "note": "countries を補足する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "オオカミは"
+         },
+         {
+          "role": "V",
+          "en": "had disappeared",
+          "ja": "姿を消していた"
+         },
+         {
+          "role": "M",
+          "en": "for over a century",
+          "ja": "100年以上の間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "there are more than … の there are の間に estimated to be が割り込んだ形。including の後は名詞ではなく in countries … という前置詞句が来て「ドイツやフランスでも」の意味。",
+    "ja": "現在、ヨーロッパには2万頭以上のオオカミがいると推定されており、そのなかには1世紀以上もオオカミがいなかったドイツやフランスのような国も含まれる。",
+    "points": [
+     {
+      "label": "There are estimated to be",
+      "text": "It is estimated that there are … の言い換え",
+      "chapter": "voice"
+     },
+     {
+      "label": "非制限用法の where",
+      "text": "「そしてそこでは」と国の事情を付け足す",
+      "chapter": "relative"
+     },
+     {
+      "label": "過去完了と for",
+      "text": "戻ってくるまでの長い不在期間を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "As people moved from rural areas to cities, large areas of farmland were abandoned and returned to forest, creating new habitats.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As people moved from rural areas to cities,",
+      "ja": "人々が農村から都市へ移るにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "moved",
+        "ja": "移った"
+       },
+       {
+        "role": "M",
+        "en": "from rural areas to cities",
+        "ja": "田舎から都市へ"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "large areas of farmland",
+      "ja": "広大な農地が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of farmland",
+        "ja": "農地の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were abandoned and returned",
+      "ja": "放棄され、戻った",
+      "children": [
+       {
+        "role": "V",
+        "en": "were abandoned",
+        "ja": "放棄された",
+        "note": "受動態"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "returned",
+        "ja": "戻った",
+        "note": "自動詞の過去形"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to forest,",
+      "ja": "森林に"
+     },
+     {
+      "role": "M",
+      "en": "creating new habitats.",
+      "ja": "そして新たな生息地を生んだ",
+      "note": "結果を表す分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "creating",
+        "ja": "作り出して"
+       },
+       {
+        "role": "O",
+        "en": "new habitats",
+        "ja": "新しいすみかを"
+       }
+      ]
+     }
+    ],
+    "structure": "As 節の後、large areas of farmland に were abandoned(受動)と returned(能動)の2つが並ぶ。returned の前に were は補わない。",
+    "ja": "人々が農村から都市へ移るにつれて、広大な農地が放棄されて森に戻り、新しい生息地が生まれた。",
+    "points": [
+     {
+      "label": "受動と能動の並列",
+      "text": "農地は「放棄される」側で、「戻る」のは自分なので returned は自動詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": "コンマ+creating で「その結果〜を生んだ」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The number of deer and wild boar also increased, providing wolves with plenty of food.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The number of deer and wild boar",
+      "ja": "シカとイノシシの数も",
+      "children": [
+       {
+        "role": "M",
+        "en": "of deer and wild boar",
+        "ja": "シカとイノシシの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "increased,",
+      "ja": "増えた"
+     },
+     {
+      "role": "M",
+      "en": "providing wolves with plenty of food.",
+      "ja": "そしてオオカミに豊富な食料を与えた",
+      "children": [
+       {
+        "role": "V",
+        "en": "providing",
+        "ja": "与えて"
+       },
+       {
+        "role": "O",
+        "en": "wolves",
+        "ja": "オオカミに"
+       },
+       {
+        "role": "M",
+        "en": "with plenty of food",
+        "ja": "たくさんの食べ物を"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は The number(単数)。コンマ後の providing は、数が増えた結果を続ける分詞構文。",
+    "ja": "シカやイノシシの数も増え、オオカミには食べ物が豊富になった。",
+    "points": [
+     {
+      "label": "provide A with B",
+      "text": "「A に B を与える」。with の後が与える物",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the number of",
+      "text": "「〜の数」が主語なら単数扱い。boar や deer は複数でも形が変わらないことがある",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The return of wolves has been welcomed by many conservationists.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The return of wolves",
+      "ja": "オオカミの復帰は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of wolves",
+        "ja": "オオカミの",
+        "note": "return の主体"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been welcomed",
+      "ja": "歓迎されてきた"
+     },
+     {
+      "role": "M",
+      "en": "by many conservationists.",
+      "ja": "多くの自然保護活動家に"
+     }
+    ],
+    "structure": "現在完了の受動態 has been + 過去分詞。段落の主題文で、以下に歓迎する理由が並ぶ。",
+    "ja": "オオカミが戻ってきたことを、多くの自然保護活動家は歓迎している。",
+    "points": [
+     {
+      "label": "名詞構文 the return of wolves",
+      "text": "wolves returned を名詞にした形。of が主語の関係を表す",
+      "chapter": "noun"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "歓迎が今も続いていることを表す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "As top predators, wolves help control populations of deer and wild boar, which can damage forests and farmland when their numbers become too large.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As top predators,",
+      "ja": "頂点の捕食者として、"
+     },
+     {
+      "role": "S",
+      "en": "wolves",
+      "ja": "オオカミは"
+     },
+     {
+      "role": "V",
+      "en": "help control",
+      "ja": "抑えるのに役立つ"
+     },
+     {
+      "role": "O",
+      "en": "populations of deer and wild boar,",
+      "ja": "シカやイノシシの個体数を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of deer and wild boar",
+        "ja": "シカやイノシシの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can damage forests and farmland when their numbers become too large.",
+      "ja": "それらは数が増えすぎると森や農地に被害を与えることがある",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それら(シカとイノシシ)は"
+       },
+       {
+        "role": "V",
+        "en": "can damage",
+        "ja": "害を与えうる"
+       },
+       {
+        "role": "O",
+        "en": "forests and farmland",
+        "ja": "森林と農地に"
+       },
+       {
+        "role": "M",
+        "en": "when their numbers become too large",
+        "ja": "数が多くなりすぎると",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜すると"
+         },
+         {
+          "role": "S",
+          "en": "their numbers",
+          "ja": "その数が"
+         },
+         {
+          "role": "V",
+          "en": "become",
+          "ja": "なる"
+         },
+         {
+          "role": "C",
+          "en": "too large",
+          "ja": "大きすぎる状態に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help control は「help + 原形」。コンマ+which は deer and wild boar を受け、なぜ抑える必要があるかを説明する。",
+    "ja": "オオカミは食物連鎖の頂点にいる捕食者として、増えすぎると森や農地を荒らすシカやイノシシの数を抑えるのに役立つ。",
+    "points": [
+     {
+      "label": "as の「〜として」",
+      "text": "前置詞の as。立場・役割を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "help + 原形不定詞",
+      "text": "to を省いて help control",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "先行詞に理由となる情報を足している",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Studies in some areas suggest that the presence of wolves changes the behavior of deer, which avoid certain areas, allowing young trees to grow.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies in some areas",
+      "ja": "一部の地域の研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in some areas",
+        "ja": "いくつかの地域の",
+        "note": "Studies を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that the presence of wolves changes the behavior of deer, which avoid certain areas, allowing young trees to grow.",
+      "ja": "オオカミがいるとシカの行動が変わり、シカが特定の場所を避けるので若木が育つと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the presence of wolves",
+        "ja": "オオカミの存在は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of wolves",
+          "ja": "オオカミの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "changes",
+        "ja": "変える"
+       },
+       {
+        "role": "O",
+        "en": "the behavior of deer",
+        "ja": "シカの行動を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of deer",
+          "ja": "シカの"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which avoid certain areas",
+        "ja": "そしてシカは特定の区域を避ける",
+        "note": "deer を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "そのシカは"
+         },
+         {
+          "role": "V",
+          "en": "avoid",
+          "ja": "避ける"
+         },
+         {
+          "role": "O",
+          "en": "certain areas",
+          "ja": "特定の場所を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "allowing young trees to grow",
+        "ja": "その結果、若い木が育てる",
+        "note": "分詞構文",
+        "children": [
+         {
+          "role": "V",
+          "en": "allowing",
+          "ja": "可能にして"
+         },
+         {
+          "role": "O",
+          "en": "young trees",
+          "ja": "若木が"
+         },
+         {
+          "role": "C",
+          "en": "to grow",
+          "ja": "育つことを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S changes O, which V, allowing …]。which の後の動詞が avoid(複数)なので、先行詞は wolves や behavior ではなく deer と文意から読む。allowing は「避ける結果」を表す。",
+    "ja": "一部の地域の研究では、オオカミがいるとシカの行動が変わり、特定の場所を避けるようになるため、若い木が育つことが示されている。",
+    "points": [
+     {
+      "label": "先行詞の見分け",
+      "text": "which avoid は三単現でないので複数名詞 deer(単複同形)を受ける",
+      "chapter": "agreement"
+     },
+     {
+      "label": "allowing O to do",
+      "text": "前の状況全体が原因となって「O が〜できる」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Wolves also tend to target animals that are weak or sick, which some scientists believe can help keep wild populations healthy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wolves",
+      "ja": "オオカミは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "tend to target",
+      "ja": "狙う傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "animals that are weak or sick,",
+      "ja": "弱っていたり病気だったりする動物を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are weak or sick",
+        "ja": "弱いか病気の",
+        "note": "animals を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "weak or sick",
+          "ja": "弱っている、または病気で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which some scientists believe can help keep wild populations healthy.",
+      "ja": "そのことは野生の群れを健康に保つのに役立つと考える科学者もいる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのこと(弱い個体を狙うこと)",
+        "note": "can help の主語"
+       },
+       {
+        "role": "挿入",
+        "en": "some scientists believe",
+        "ja": "一部の科学者の考えでは",
+        "note": "関係詞節に割り込んだ S V"
+       },
+       {
+        "role": "V",
+        "en": "can help keep",
+        "ja": "保つのに役立ちうる"
+       },
+       {
+        "role": "O",
+        "en": "wild populations",
+        "ja": "野生の個体群を"
+       },
+       {
+        "role": "C",
+        "en": "healthy",
+        "ja": "健康に"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ後の which は前の内容を受け、can help の主語。間の some scientists believe は挿入で、これを取り除くと which can help keep … と読める。",
+    "ja": "オオカミはまた、弱った個体や病気の個体を狙う傾向があり、それが野生動物の群れを健康に保つのに役立つと考える科学者もいる。",
+    "points": [
+     {
+      "label": "連鎖関係詞節",
+      "text": "which S believe V の形。believe の後ろに関係代名詞があると考えないこと",
+      "chapter": "relative"
+     },
+     {
+      "label": "keep O C",
+      "text": "「O を C の状態に保つ」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the presence of wolves has attracted tourists who hope to see or hear them in the wild.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "the presence of wolves",
+      "ja": "オオカミがいることは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of wolves",
+        "ja": "オオカミの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has attracted",
+      "ja": "引き寄せてきた"
+     },
+     {
+      "role": "O",
+      "en": "tourists who hope to see or hear them in the wild.",
+      "ja": "野生の姿を見たり声を聞いたりしたい観光客を",
+      "children": [
+       {
+        "role": "M",
+        "en": "who hope to see or hear them in the wild",
+        "ja": "野生で見聞きしたいと望む",
+        "note": "tourists を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "hope to see or hear",
+          "ja": "見たい、聞きたいと望む"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "オオカミを"
+         },
+         {
+          "role": "M",
+          "en": "in the wild",
+          "ja": "野生の状態で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "In addition で利点をもう1つ追加。them は wolves を指し、see or hear の共通の目的語。",
+    "ja": "さらに、オオカミがいることで、野生のオオカミを見たり遠ぼえを聞いたりしたいという観光客も集まってきた。",
+    "points": [
+     {
+      "label": "hope to do",
+      "text": "「〜したいと願う」。hope は不定詞をとる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in the wild",
+      "text": "「野生で」。the wild は名詞「自然の生息地」",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Farmers, however, have often reacted with concern.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers,",
+      "ja": "農家は、"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "have often reacted",
+      "ja": "しばしば反応してきた"
+     },
+     {
+      "role": "M",
+      "en": "with concern.",
+      "ja": "懸念をもって"
+     }
+    ],
+    "structure": "however で話が利点から問題点に変わる段落の主題文。with concern は「心配して」という様子を表す。",
+    "ja": "しかし、農家は不安を示すことが多かった。",
+    "points": [
+     {
+      "label": "with + 抽象名詞",
+      "text": "with concern は副詞のように働き、様子を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "対比の however",
+      "text": "前段落の自然保護活動家の歓迎と、農家の反応を対比する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Wolves sometimes attack sheep and other livestock, causing financial losses and emotional distress.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wolves",
+      "ja": "オオカミは"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "時々"
+     },
+     {
+      "role": "V",
+      "en": "attack",
+      "ja": "襲う"
+     },
+     {
+      "role": "O",
+      "en": "sheep and other livestock,",
+      "ja": "羊などの家畜を"
+     },
+     {
+      "role": "M",
+      "en": "causing financial losses and emotional distress.",
+      "ja": "そして金銭的な損失と精神的な苦痛を引き起こす",
+      "children": [
+       {
+        "role": "V",
+        "en": "causing",
+        "ja": "引き起こして"
+       },
+       {
+        "role": "O",
+        "en": "financial losses and emotional distress",
+        "ja": "経済的損失と心の苦しみを"
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後に、結果を表す分詞構文が続く。",
+    "ja": "オオカミは時に羊などの家畜を襲い、経済的な損失と精神的な苦しみを与える。",
+    "points": [
+     {
+      "label": "結果の分詞構文 causing",
+      "text": "「襲い、それによって〜を生む」と前から訳せる",
+      "chapter": "participle"
+     },
+     {
+      "label": "livestock",
+      "text": "「家畜」の集合名詞で、-s を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In some regions, the number of attacks has increased as wolf populations have grown, leading to calls for wolves to be hunted again.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some regions,",
+      "ja": "一部の地域では、"
+     },
+     {
+      "role": "S",
+      "en": "the number of attacks",
+      "ja": "襲撃の件数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of attacks",
+        "ja": "襲撃の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has increased",
+      "ja": "増えてきた"
+     },
+     {
+      "role": "M",
+      "en": "as wolf populations have grown,",
+      "ja": "オオカミの数が増えるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "wolf populations",
+        "ja": "オオカミの個体数が"
+       },
+       {
+        "role": "V",
+        "en": "have grown",
+        "ja": "増えてきた"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leading to calls for wolves to be hunted again.",
+      "ja": "その結果、オオカミの狩猟再開を求める声が上がっている",
+      "children": [
+       {
+        "role": "V",
+        "en": "leading to",
+        "ja": "〜につながって"
+       },
+       {
+        "role": "O",
+        "en": "calls for wolves to be hunted again",
+        "ja": "再びオオカミを狩るべきだという要望",
+        "children": [
+         {
+          "role": "M",
+          "en": "for wolves to be hunted again",
+          "ja": "オオカミがまた狩られることを求める",
+          "note": "calls の内容",
+          "children": [
+           {
+            "role": "S",
+            "en": "for wolves",
+            "ja": "オオカミが",
+            "note": "不定詞の意味上の主語"
+           },
+           {
+            "role": "V",
+            "en": "to be hunted",
+            "ja": "狩られること",
+            "note": "受動態の不定詞"
+           },
+           {
+            "role": "M",
+            "en": "again",
+            "ja": "再び"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as 節で増加の背景を述べ、leading to で結果を続ける。calls for A to do は「A が〜されるべきだという要求」。",
+    "ja": "地域によっては、オオカミの増加にともなって襲撃の件数も増え、再びオオカミを狩れるようにすべきだという声が上がっている。",
+    "points": [
+     {
+      "label": "to be + 過去分詞",
+      "text": "オオカミは狩られる側なので受動態の不定詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "lead to",
+      "text": "「〜という結果になる」。to は前置詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "These conflicts have made wolves a politically sensitive issue in several countries.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These conflicts",
+      "ja": "こうした対立は"
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "〜にしてきた"
+     },
+     {
+      "role": "O",
+      "en": "wolves",
+      "ja": "オオカミを"
+     },
+     {
+      "role": "C",
+      "en": "a politically sensitive issue in several countries.",
+      "ja": "いくつかの国で政治的に扱いの難しい問題に",
+      "children": [
+       {
+        "role": "M",
+        "en": "politically",
+        "ja": "政治的に",
+        "note": "sensitive を修飾する副詞"
+       }
+      ]
+     }
+    ],
+    "structure": "make O C の形。O の wolves と C の a sensitive issue が「オオカミ=問題」の関係。",
+    "ja": "こうした対立により、オオカミはいくつかの国で政治的に微妙な問題となっている。",
+    "points": [
+     {
+      "label": "make O + 名詞",
+      "text": "C が名詞の場合は O = C。「O を C にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "sensitive issue",
+      "text": "「扱いに注意が必要な問題」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Many farmers in areas where wolves had been absent for generations had stopped using traditional methods of protecting their animals, such as keeping them in enclosures at night, which left their herds especially vulnerable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many farmers in areas where wolves had been absent for generations",
+      "ja": "何世代もオオカミがいなかった地域の多くの農家は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in areas where wolves had been absent for generations",
+        "ja": "オオカミが長く不在だった地域の",
+        "note": "Farmers を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "where wolves had been absent for generations",
+          "ja": "オオカミが何世代もいなかった",
+          "note": "areas を修飾する関係副詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "wolves",
+            "ja": "オオカミが"
+           },
+           {
+            "role": "V",
+            "en": "had been",
+            "ja": "〜だった"
+           },
+           {
+            "role": "C",
+            "en": "absent",
+            "ja": "不在で"
+           },
+           {
+            "role": "M",
+            "en": "for generations",
+            "ja": "何世代もの間"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "had stopped using",
+      "ja": "使うのをやめていた"
+     },
+     {
+      "role": "O",
+      "en": "traditional methods of protecting their animals, such as keeping them in enclosures at night,",
+      "ja": "夜は囲いに入れるといった、家畜を守る昔ながらの方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of protecting their animals",
+        "ja": "動物を守るための",
+        "note": "methods の内容",
+        "children": [
+         {
+          "role": "V",
+          "en": "protecting",
+          "ja": "守ること"
+         },
+         {
+          "role": "O",
+          "en": "their animals",
+          "ja": "自分の家畜を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as keeping them in enclosures at night",
+        "ja": "夜に囲いの中に入れておくことなど",
+        "note": "methods の例",
+        "children": [
+         {
+          "role": "V",
+          "en": "keeping",
+          "ja": "入れておくこと"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "家畜を"
+         },
+         {
+          "role": "M",
+          "en": "in enclosures",
+          "ja": "囲いの中に"
+         },
+         {
+          "role": "M",
+          "en": "at night",
+          "ja": "夜間に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which left their herds especially vulnerable.",
+      "ja": "そのことが群れを特に無防備にした",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのこと(やめていたこと)",
+        "note": "前の節全体を受ける"
+       },
+       {
+        "role": "V",
+        "en": "left",
+        "ja": "〜のままにした"
+       },
+       {
+        "role": "O",
+        "en": "their herds",
+        "ja": "彼らの群れを"
+       },
+       {
+        "role": "C",
+        "en": "especially vulnerable",
+        "ja": "特に弱い状態に"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が for generations まで長く、主節の動詞は had stopped using。where 節の had been と区別する。文末の which は直前の night ではなく「伝統的な方法をやめていた」ことを受ける。",
+    "ja": "何世代もオオカミがいなかった地域では、多くの農家が、夜に家畜を囲いに入れるといった昔ながらの防衛策をやめてしまっており、そのため家畜の群れは特に襲われやすい状態になっていた。",
+    "points": [
+     {
+      "label": "stop doing",
+      "text": "「〜するのをやめる」。stop to do(〜するために立ち止まる)とは意味が違う",
+      "chapter": "gerund"
+     },
+     {
+      "label": "文全体を受ける which",
+      "text": "「そしてそのことが」と訳す",
+      "chapter": "relative"
+     },
+     {
+      "label": "leave O C",
+      "text": "「O を C の状態にしてしまう」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some farmers have also found it difficult to obtain compensation quickly, as officials must first confirm that wolves were responsible for an attack.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some farmers",
+      "ja": "一部の農家は"
+     },
+     {
+      "role": "M",
+      "en": "have also found it difficult to obtain compensation quickly,",
+      "ja": "補償を早く受け取るのも難しいと感じてきた",
+      "children": [
+       {
+        "role": "V",
+        "en": "have also found",
+        "ja": "また感じてきた"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しいと"
+       },
+       {
+        "role": "真O",
+        "en": "to obtain compensation quickly",
+        "ja": "速やかに補償を得ることを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as officials must first confirm that wolves were responsible for an attack.",
+      "ja": "当局がまず襲撃がオオカミによるものだと確認する必要があるため",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "officials",
+        "ja": "担当官は"
+       },
+       {
+        "role": "V",
+        "en": "must first confirm",
+        "ja": "まず確認しなければならない"
+       },
+       {
+        "role": "O",
+        "en": "that wolves were responsible for an attack",
+        "ja": "オオカミが襲撃の原因だったと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "wolves",
+          "ja": "オオカミが"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "だった"
+         },
+         {
+          "role": "C",
+          "en": "responsible for an attack",
+          "ja": "襲撃の原因で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "found it difficult to obtain の it は後ろの不定詞を指す形式目的語。as 節は理由で、その中に confirm の目的語となる that 節が入る。",
+    "ja": "また、当局はまず襲撃がオオカミの仕業だと確認しなければならないため、補償金をすぐに受け取れず苦労している農家もある。",
+    "points": [
+     {
+      "label": "find it C to do",
+      "text": "「〜するのは C だと分かる・感じる」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "be responsible for",
+      "text": "ここは「責任がある」よりも「〜の原因である」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To reduce conflicts, many governments now offer financial support to farmers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To reduce conflicts,",
+      "ja": "対立を減らすために、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To reduce",
+        "ja": "減らすために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "conflicts",
+        "ja": "対立を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many governments",
+      "ja": "多くの政府は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "現在"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "financial support",
+      "ja": "金銭的な支援を"
+     },
+     {
+      "role": "M",
+      "en": "to farmers.",
+      "ja": "農家に"
+     }
+    ],
+    "structure": "文頭の To reduce conflicts が目的を示し、主節が対策を述べる。offer O to 人 の形。",
+    "ja": "対立を和らげるため、現在では多くの政府が農家に資金援助を行っている。",
+    "points": [
+     {
+      "label": "文頭の目的の不定詞",
+      "text": "「〜するために」。不定詞の意味上の主語は主節の主語",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Payments can help farmers buy electric fences and train guard dogs, which have proven effective in protecting herds.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Payments",
+      "ja": "支払われる支援金は"
+     },
+     {
+      "role": "V",
+      "en": "can help",
+      "ja": "助けることができる"
+     },
+     {
+      "role": "O",
+      "en": "farmers",
+      "ja": "農家が"
+     },
+     {
+      "role": "C",
+      "en": "buy electric fences and train guard dogs,",
+      "ja": "電気柵を買い、番犬を訓練するのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "buy",
+        "ja": "購入する"
+       },
+       {
+        "role": "O",
+        "en": "electric fences",
+        "ja": "電気柵を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "train",
+        "ja": "訓練する"
+       },
+       {
+        "role": "O",
+        "en": "guard dogs",
+        "ja": "番犬を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which have proven effective in protecting herds.",
+      "ja": "それらは群れを守るのに効果があると分かっている",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それら(柵と番犬)は"
+       },
+       {
+        "role": "V",
+        "en": "have proven",
+        "ja": "分かってきた"
+       },
+       {
+        "role": "C",
+        "en": "effective in protecting herds",
+        "ja": "家畜を守るのに有効だと",
+        "children": [
+         {
+          "role": "M",
+          "en": "in protecting herds",
+          "ja": "群れを守ることにおいて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help O do の形で、do に当たる buy と train が並ぶ。which は複数の have を受けるので、先行詞は柵と番犬。",
+    "ja": "支援金は、農家が電気柵を購入したり番犬を訓練したりするのに役立つ。これらは家畜の群れを守るのに効果があると実証されている。",
+    "points": [
+     {
+      "label": "prove + 形容詞",
+      "text": "「〜だと判明する」。第2文型の動詞",
+      "chapter": "sentence"
+     },
+     {
+      "label": "in doing",
+      "text": "「〜する点で・〜するのに」。effective がどの面で有効かを示す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Farmers whose animals are killed can also receive compensation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers whose animals are killed",
+      "ja": "家畜を殺された農家は",
+      "children": [
+       {
+        "role": "M",
+        "en": "whose animals are killed",
+        "ja": "飼っている動物が殺された",
+        "note": "Farmers を修飾する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "whose animals",
+          "ja": "その人の動物が"
+         },
+         {
+          "role": "V",
+          "en": "are killed",
+          "ja": "殺される",
+          "note": "受動態"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also receive",
+      "ja": "また受け取ることができる"
+     },
+     {
+      "role": "O",
+      "en": "compensation.",
+      "ja": "補償金を"
+     }
+    ],
+    "structure": "whose 節が主語 Farmers を限定し、「どの農家が」を示す。主節の動詞は can also receive。",
+    "ja": "家畜を殺された農家は、補償を受けることもできる。",
+    "points": [
+     {
+      "label": "所有格の関係代名詞 whose",
+      "text": "whose animals = the farmers' animals",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Experts argue that coexistence between people and wolves is possible, but that it requires both practical measures and ongoing dialogue between conservationists, farmers, and local communities.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that coexistence between people and wolves is possible,",
+      "ja": "人とオオカミの共存は可能だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "coexistence between people and wolves",
+        "ja": "人とオオカミの共存は",
+        "children": [
+         {
+          "role": "M",
+          "en": "between people and wolves",
+          "ja": "人とオオカミの間の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "possible",
+        "ja": "可能"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "O",
+      "en": "that it requires both practical measures and ongoing dialogue between conservationists, farmers, and local communities.",
+      "ja": "それには実際的な対策と、保護活動家・農家・地域社会の継続的な対話の両方が必要だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(共存)は"
+       },
+       {
+        "role": "V",
+        "en": "requires",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "both practical measures and ongoing dialogue",
+        "ja": "現実的な対策と継続する話し合いの両方を"
+       },
+       {
+        "role": "M",
+        "en": "between conservationists, farmers, and local communities",
+        "ja": "保護活動家、農家、地域社会の間の",
+        "note": "dialogue を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "argue [that …], but [that …] と that 節が2つ並ぶ。but の後の that があるので、後半も専門家の主張だと分かる。",
+    "ja": "専門家は、人間とオオカミの共存は可能だが、そのためには実効性のある対策と、保護活動家・農家・地域住民の間の継続的な対話の両方が必要だと主張している。",
+    "points": [
+     {
+      "label": "that 節の並列",
+      "text": "that A, but that B で、B も argue の目的語",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "both A and B",
+      "text": "「A と B の両方」。A は practical measures、B は ongoing dialogue",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In some areas, specially trained teams now respond quickly when wolves are seen near villages, using noise and other methods to scare them away before conflicts occur.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some areas,",
+      "ja": "一部の地域では、"
+     },
+     {
+      "role": "S",
+      "en": "specially trained teams",
+      "ja": "特別に訓練されたチームが",
+      "children": [
+       {
+        "role": "M",
+        "en": "specially trained",
+        "ja": "特別な訓練を受けた",
+        "note": "teams を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "対応する"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "素早く"
+     },
+     {
+      "role": "M",
+      "en": "when wolves are seen near villages,",
+      "ja": "オオカミが村の近くで目撃されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "wolves",
+        "ja": "オオカミが"
+       },
+       {
+        "role": "V",
+        "en": "are seen",
+        "ja": "目撃される"
+       },
+       {
+        "role": "M",
+        "en": "near villages",
+        "ja": "村の近くで"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "using noise and other methods to scare them away before conflicts occur.",
+      "ja": "音などの手段を使い、対立が起きる前に追い払って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って",
+        "note": "付帯状況の分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "noise and other methods",
+        "ja": "大きな音やほかの方法を"
+       },
+       {
+        "role": "M",
+        "en": "to scare them away",
+        "ja": "オオカミを追い払うために",
+        "children": [
+         {
+          "role": "V",
+          "en": "to scare them away",
+          "ja": "彼らを脅して遠ざける"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "before conflicts occur",
+        "ja": "衝突が起こる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "conflicts",
+          "ja": "衝突が"
+         },
+         {
+          "role": "V",
+          "en": "occur",
+          "ja": "起こる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節 teams respond quickly に when 節と using 以下が続く。to scare them away は using の目的を表す。",
+    "ja": "一部の地域では現在、専門の訓練を受けたチームが、オオカミが村の近くで目撃されるとすぐに出動し、音などを使って、問題が起きる前に追い払っている。",
+    "points": [
+     {
+      "label": "句動詞 scare away",
+      "text": "代名詞の目的語は scare them away と間に置く",
+      "chapter": "verb"
+     },
+     {
+      "label": "分詞構文 using",
+      "text": "「〜を使いながら」と対応の方法を加える",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

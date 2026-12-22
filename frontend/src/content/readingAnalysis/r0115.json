@@ -1,0 +1,648 @@
+{
+ "id": "r0115",
+ "paragraphs": [
+  [
+   {
+    "en": "Linguists estimate that around 40 percent of the world's roughly 7,000 languages are in danger of disappearing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Linguists",
+      "ja": "言語学者は"
+     },
+     {
+      "role": "V",
+      "en": "estimate",
+      "ja": "推定する"
+     },
+     {
+      "role": "O",
+      "en": "that around 40 percent of the world's roughly 7,000 languages are in danger of disappearing.",
+      "ja": "世界のおよそ7,000の言語の約40%が消滅の危機にあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "around 40 percent of the world's roughly 7,000 languages",
+        "ja": "世界の約7,000言語の約40%が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the world's roughly 7,000 languages",
+          "ja": "世界のおよそ7,000の言語の",
+          "note": "percent の母体"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "ある"
+       },
+       {
+        "role": "C",
+        "en": "in danger of disappearing",
+        "ja": "消える危険のある状態",
+        "children": [
+         {
+          "role": "M",
+          "en": "of disappearing",
+          "ja": "消えることの",
+          "note": "danger の内容を示す動名詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は percent of + 複数名詞なので動詞は are。around と roughly はどちらも「およそ」。",
+    "ja": "言語学者は、世界におよそ7,000ある言語の約40%が消滅の危機にあると推定している。",
+    "points": [
+     {
+      "label": "percent of + 名詞の一致",
+      "text": "後ろの languages に合わせて複数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "in danger of -ing",
+      "text": "「〜する危険がある」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Many of these languages are spoken by small communities, and when younger generations switch to more widely used languages, the number of speakers falls rapidly.",
+    "pattern": "SV + SV(重文・前半は受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of these languages",
+      "ja": "これらの言語の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these languages",
+        "ja": "これらの言語のうちの",
+        "note": "Many を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are spoken",
+      "ja": "話されている"
+     },
+     {
+      "role": "M",
+      "en": "by small communities,",
+      "ja": "小さな集団によって"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "when younger generations switch to more widely used languages,",
+      "ja": "若い世代がより広く使われる言語に切り替えると",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜とき"
+       },
+       {
+        "role": "S",
+        "en": "younger generations",
+        "ja": "若い世代が"
+       },
+       {
+        "role": "V",
+        "en": "switch",
+        "ja": "切り替える"
+       },
+       {
+        "role": "M",
+        "en": "to more widely used languages",
+        "ja": "より広く使われている言語に",
+        "children": [
+         {
+          "role": "M",
+          "en": "more widely used",
+          "ja": "より広く使われる",
+          "note": "languages を前から修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the number of speakers",
+      "ja": "話者の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of speakers",
+        "ja": "話者の",
+        "note": "number の中身"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "falls",
+      "ja": "減る"
+     },
+     {
+      "role": "M",
+      "en": "rapidly.",
+      "ja": "急速に"
+     }
+    ],
+    "structure": "and の後に when 節が割り込み、その後が2つ目の主節。the number of は単数扱いで falls。",
+    "ja": "これらの言語の多くは小さな共同体で話されており、若い世代がより広く使われる言語に移ると、話し手の数は急速に減っていく。",
+    "points": [
+     {
+      "label": "the number of + 複数名詞",
+      "text": "「〜の数」で単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "more widely used",
+      "text": "「より広く使われている」。比較級 + 過去分詞で名詞を修飾",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "When a language disappears, valuable knowledge can be lost with it.",
+    "pattern": "第1文型(SV)・受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a language disappears,",
+      "ja": "ある言語が消えるとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜とき"
+       },
+       {
+        "role": "S",
+        "en": "a language",
+        "ja": "ある言語が"
+       },
+       {
+        "role": "V",
+        "en": "disappears",
+        "ja": "消える"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "valuable knowledge",
+      "ja": "貴重な知識が"
+     },
+     {
+      "role": "V",
+      "en": "can be lost",
+      "ja": "失われることがある"
+     },
+     {
+      "role": "M",
+      "en": "with it.",
+      "ja": "それと一緒に",
+      "note": "it = language"
+     }
+    ],
+    "structure": "When 節の後に受動態の主節。with it が「言語と共に」を表す。",
+    "ja": "ある言語が消えると、それと一緒に貴重な知識も失われることがある。",
+    "points": [
+     {
+      "label": "knowledge は不可算",
+      "text": "a を付けず valuable knowledge",
+      "chapter": "noun"
+     },
+     {
+      "label": "can be + 過去分詞",
+      "text": "起こりうる受け身",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Many indigenous languages contain detailed words for local plants, animals, and weather patterns that have been passed down for centuries.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many indigenous languages",
+      "ja": "多くの先住民の言語は"
+     },
+     {
+      "role": "V",
+      "en": "contain",
+      "ja": "含んでいる"
+     },
+     {
+      "role": "O",
+      "en": "detailed words for local plants, animals, and weather patterns that have been passed down for centuries.",
+      "ja": "何世紀も受け継がれてきた、地元の植物・動物・天候の型を表す細やかな語彙を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for local plants, animals, and weather patterns",
+        "ja": "地元の植物、動物、天候の型を表す",
+        "note": "words を修飾"
+       },
+       {
+        "role": "M",
+        "en": "that have been passed down for centuries",
+        "ja": "何世紀にもわたり受け継がれてきた",
+        "note": "関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(それらは)"
+         },
+         {
+          "role": "V",
+          "en": "have been passed down",
+          "ja": "受け継がれてきた"
+         },
+         {
+          "role": "M",
+          "en": "for centuries",
+          "ja": "何世紀もの間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の先行詞は文法上は words とも patterns とも取れるが、内容上は「受け継がれてきた」のは語彙(words)と読むのが自然。",
+    "ja": "多くの先住民の言語には、その土地の植物や動物、天候のパターンを表す、何世紀も受け継がれてきた細やかな語彙がある。",
+    "points": [
+     {
+      "label": "離れた先行詞",
+      "text": "関係詞の直前の名詞だけに飛びつかず、意味で words にかける",
+      "chapter": "relative"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "have been passed down は「過去から今まで受け継がれてきた」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "In addition, language is closely connected to cultural identity, and losing it can weaken a community's sense of who they are.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "language",
+      "ja": "言語は"
+     },
+     {
+      "role": "V",
+      "en": "is closely connected",
+      "ja": "密接に結びついている"
+     },
+     {
+      "role": "M",
+      "en": "to cultural identity,",
+      "ja": "文化的な自己認識に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "losing it",
+      "ja": "それを失うことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "losing",
+        "ja": "失うこと",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを(言語を)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can weaken",
+      "ja": "弱めうる"
+     },
+     {
+      "role": "O",
+      "en": "a community's sense of who they are.",
+      "ja": "自分たちが何者かという共同体の感覚を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of who they are",
+        "ja": "自分たちが誰であるかという",
+        "note": "sense の中身",
+        "children": [
+         {
+          "role": "C",
+          "en": "who",
+          "ja": "何者"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "自分たちが"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は受動態、後半は動名詞 losing it が主語。of の後は間接疑問 who they are。",
+    "ja": "また、言語は文化的なアイデンティティーと深く結びついており、言語を失えば、自分たちは何者かという共同体の意識が弱まりかねない。",
+    "points": [
+     {
+      "label": "a community を they で受ける",
+      "text": "集合名詞は構成員と考えると複数の代名詞になる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "who are they ではなく who they are",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Technology is now helping efforts to preserve these languages.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "is now helping",
+      "ja": "今では役立っている"
+     },
+     {
+      "role": "O",
+      "en": "efforts to preserve these languages.",
+      "ja": "これらの言語を保存する取り組みを",
+      "children": [
+       {
+        "role": "M",
+        "en": "to preserve these languages",
+        "ja": "これらの言語を守るための",
+        "note": "efforts を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to preserve",
+          "ja": "保存する"
+         },
+         {
+          "role": "O",
+          "en": "these languages",
+          "ja": "これらの言語を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help の目的語は「人」ではなく efforts(取り組み)。",
+    "ja": "今では技術が、こうした言語を守る取り組みを後押ししている。",
+    "points": [
+     {
+      "label": "efforts to do",
+      "text": "「〜しようとする努力」。不定詞が名詞の中身を示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Communities are recording elderly speakers, creating online dictionaries, and developing language-learning apps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Communities",
+      "ja": "共同体は"
+     },
+     {
+      "role": "V",
+      "en": "are recording",
+      "ja": "録音している"
+     },
+     {
+      "role": "O",
+      "en": "elderly speakers,",
+      "ja": "高齢の話者を"
+     },
+     {
+      "role": "V",
+      "en": "creating",
+      "ja": "作っている",
+      "note": "are を共有"
+     },
+     {
+      "role": "O",
+      "en": "online dictionaries,",
+      "ja": "オンライン辞書を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "language-learning apps.",
+      "ja": "語学学習アプリを"
+     }
+    ],
+    "structure": "現在進行形の are を recording / creating / developing の3つが共有する。",
+    "ja": "共同体では、高齢の話者の声を録音し、オンライン辞書を作り、言語学習アプリを開発している。",
+    "points": [
+     {
+      "label": "進行形の並列",
+      "text": "creating と developing は分詞構文ではなく are -ing の続き",
+      "chapter": "verb"
+     },
+     {
+      "label": "language-learning",
+      "text": "目的語 + -ing の複合形容詞「言語を学ぶための」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Experts note, however, that technology alone cannot save a language.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "note,",
+      "ja": "指摘する"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "O",
+      "en": "that technology alone cannot save a language.",
+      "ja": "技術だけでは言語は救えないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "technology alone",
+        "ja": "技術だけでは"
+       },
+       {
+        "role": "V",
+        "en": "cannot save",
+        "ja": "救えない"
+       },
+       {
+        "role": "O",
+        "en": "a language",
+        "ja": "言語を"
+       }
+      ]
+     }
+    ],
+    "structure": "however が note と that 節の間に挟まる。",
+    "ja": "しかし専門家は、技術だけでは言語を救うことはできないと指摘する。",
+    "points": [
+     {
+      "label": "名詞 + alone",
+      "text": "「〜だけで」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Ultimately, a language survives only if people continue to use it in daily life.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Ultimately,",
+      "ja": "結局のところ"
+     },
+     {
+      "role": "S",
+      "en": "a language",
+      "ja": "言語は"
+     },
+     {
+      "role": "V",
+      "en": "survives",
+      "ja": "生き残る"
+     },
+     {
+      "role": "M",
+      "en": "only if people continue to use it in daily life.",
+      "ja": "人々が日常生活でそれを使い続ける場合にだけ",
+      "children": [
+       {
+        "role": "接",
+        "en": "only if",
+        "ja": "〜する場合に限り",
+        "note": "必要条件"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "continue",
+        "ja": "続ける"
+       },
+       {
+        "role": "O",
+        "en": "to use it",
+        "ja": "それを使うことを"
+       },
+       {
+        "role": "M",
+        "en": "in daily life",
+        "ja": "日常生活で"
+       }
+      ]
+     }
+    ],
+    "structure": "only if 節が唯一の条件を示し、前の文の「技術だけでは足りない」の理由になる。",
+    "ja": "結局、言語は人々が日常的に使い続けてこそ生き残るのである。",
+    "points": [
+     {
+      "label": "only if",
+      "text": "「〜でなければ…ない」と訳すと強調が出る",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "continue to do",
+      "text": "「〜し続ける」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

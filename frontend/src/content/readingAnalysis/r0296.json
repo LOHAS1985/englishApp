@@ -1,0 +1,1866 @@
+{
+ "id": "r0296",
+ "paragraphs": [
+  [
+   {
+    "en": "Few technologies have attracted as much excitement, and as much confusion, as the quantum computer.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Few technologies",
+      "ja": "〜ほどの技術はほとんどない",
+      "note": "few は否定的な「ほとんどない」"
+     },
+     {
+      "role": "V",
+      "en": "have attracted",
+      "ja": "集めてきた"
+     },
+     {
+      "role": "O",
+      "en": "as much excitement, and as much confusion, as the quantum computer.",
+      "ja": "量子コンピューターほどの興奮と、それほどの混乱を",
+      "children": [
+       {
+        "role": "O",
+        "en": "as much excitement, and as much confusion,",
+        "ja": "同じくらいの期待と、同じくらいの混乱を"
+       },
+       {
+        "role": "M",
+        "en": "as the quantum computer",
+        "ja": "量子コンピューターほど",
+        "note": "2つの as much の比較の相手"
+       }
+      ]
+     }
+    ],
+    "structure": "Few S have V as much A as B で「B ほど A を集めた S はほとんどない」。実質は量子コンピューターが最上級級だという意味。",
+    "ja": "量子コンピューターほど大きな期待と、そして大きな誤解を集めてきた技術はほとんどない。",
+    "points": [
+     {
+      "label": "否定語 + as ... as",
+      "text": "「B ほど〜なものはない」で最上級の意味を表す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "few の否定",
+      "text": "a few(少しある)と違い、few は「ほとんどない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Headlines often suggest that these machines will soon solve problems that would take ordinary computers longer than the age of the universe.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Headlines",
+      "ja": "見出しは"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "ほのめかす"
+     },
+     {
+      "role": "O",
+      "en": "that these machines will soon solve problems that would take ordinary computers longer than the age of the universe.",
+      "ja": "こうした機械は、普通のコンピューターなら宇宙の年齢より長くかかる問題をまもなく解くだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these machines",
+        "ja": "これらの機械は"
+       },
+       {
+        "role": "V",
+        "en": "will soon solve",
+        "ja": "まもなく解くだろう"
+       },
+       {
+        "role": "O",
+        "en": "problems that would take ordinary computers longer than the age of the universe",
+        "ja": "普通の計算機なら宇宙の年齢以上かかる問題を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that would take ordinary computers longer than the age of the universe",
+          "ja": "通常のコンピューターに宇宙の年齢より長い時間を要するような",
+          "note": "problems を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その問題は"
+           },
+           {
+            "role": "V",
+            "en": "would take",
+            "ja": "(時間を)要するだろう"
+           },
+           {
+            "role": "O1",
+            "en": "ordinary computers",
+            "ja": "普通のコンピューターに"
+           },
+           {
+            "role": "O2",
+            "en": "longer than the age of the universe",
+            "ja": "宇宙の年齢よりも長い時間を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that の節の中に、problems を修飾する that 節がある。2つ目の that は take の主語になる関係代名詞。",
+    "ja": "見出しはしばしば、こうした機械が、普通のコンピューターなら宇宙の年齢以上の時間がかかる問題を近いうちに解くかのように伝える。",
+    "points": [
+     {
+      "label": "仮定の would",
+      "text": "「もし普通の計算機で解こうとすれば」という条件が主語に隠れている",
+      "chapter": "mood"
+     },
+     {
+      "label": "take 人・物 時間",
+      "text": "「〜に時間がかかる」の第4文型",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "The reality is more complicated.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The reality",
+      "ja": "現実は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "more complicated.",
+      "ja": "もっと複雑だ"
+     }
+    ],
+    "structure": "短い文で前の「見出し」のイメージを打ち消す。比較の相手は「見出しが言う話」。",
+    "ja": "現実はもっと込み入っている。",
+    "points": [
+     {
+      "label": "比較対象の省略",
+      "text": "more の後の than headlines suggest は文脈で分かるので省く",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Quantum computers do not simply work faster than classical ones on every task.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Quantum computers",
+      "ja": "量子コンピューターは"
+     },
+     {
+      "role": "V",
+      "en": "do not simply work",
+      "ja": "ただ単に動くのではない"
+     },
+     {
+      "role": "M",
+      "en": "faster than classical ones",
+      "ja": "古典的なコンピューターより速く",
+      "children": [
+       {
+        "role": "M",
+        "en": "than classical ones",
+        "ja": "従来型のものより",
+        "note": "ones = computers"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "on every task.",
+      "ja": "あらゆる作業で"
+     }
+    ],
+    "structure": "not ... every は部分否定。「すべての作業で速いわけではない」。simply は「単純に〜というわけではない」。",
+    "ja": "量子コンピューターは、どんな作業でも従来型のコンピューターより単に速く動くというものではない。",
+    "points": [
+     {
+      "label": "部分否定",
+      "text": "not と every で「すべてが〜とは限らない」。全否定ではない",
+      "chapter": "adjective"
+     },
+     {
+      "label": "classical",
+      "text": "量子に対する「古典的な=従来の」計算機",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Instead, they use the strange rules of quantum physics to explore certain kinds of problems in a fundamentally different way.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "そうではなく"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "the strange rules of quantum physics",
+      "ja": "量子物理学の奇妙な法則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of quantum physics",
+        "ja": "量子物理の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to explore certain kinds of problems in a fundamentally different way.",
+      "ja": "ある種の問題を根本的に違うやり方で調べるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to explore",
+        "ja": "探るために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "certain kinds of problems",
+        "ja": "ある種類の問題を"
+       },
+       {
+        "role": "M",
+        "en": "in a fundamentally different way",
+        "ja": "根本から異なる方法で"
+       }
+      ]
+     }
+    ],
+    "structure": "Instead は前の否定を受けて「代わりに実際は」。use O to do の形。",
+    "ja": "そうではなく、量子物理学の不思議な法則を利用して、ある種の問題に根本的に異なる方法で取り組むのである。",
+    "points": [
+     {
+      "label": "certain の意味",
+      "text": "名詞の前では「ある〜」。「確かな」ではない",
+      "chapter": "adjective"
+     },
+     {
+      "label": "in a ... way",
+      "text": "「〜なやり方で」。副詞の働き",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The basic unit of a quantum computer, the qubit, can exist in a combination of states rather than only zero or one.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The basic unit of a quantum computer, the qubit,",
+      "ja": "量子コンピューターの基本単位である量子ビットは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a quantum computer",
+        "ja": "量子コンピューターの"
+       },
+       {
+        "role": "同格",
+        "en": "the qubit",
+        "ja": "量子ビット",
+        "note": "基本単位の名前を挿入"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can exist",
+      "ja": "存在できる"
+     },
+     {
+      "role": "M",
+      "en": "in a combination of states",
+      "ja": "複数の状態の組み合わせで",
+      "children": [
+       {
+        "role": "M",
+        "en": "of states",
+        "ja": "状態の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "rather than only zero or one.",
+      "ja": "0か1のどちらか一方だけではなく"
+     }
+    ],
+    "structure": "コンマで挟まれた the qubit は主語の言い換え。rather than 以下は in a combination と対比される。",
+    "ja": "量子コンピューターの基本単位である量子ビットは、0か1のどちらかだけではなく、複数の状態が重なった形で存在できる。",
+    "points": [
+     {
+      "label": "同格のコンマ",
+      "text": "名詞の後に , the qubit, と置いて名前を示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "rather than",
+      "text": "ここでは only zero or one という状態と対比",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Yet this power comes with a serious weakness.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this power",
+      "ja": "この力には"
+     },
+     {
+      "role": "V",
+      "en": "comes with",
+      "ja": "伴っている"
+     },
+     {
+      "role": "O",
+      "en": "a serious weakness.",
+      "ja": "重大な弱点が"
+     }
+    ],
+    "structure": "段落の転換点。前の文の長所(重ね合わせ)を this power で受け、弱点に移る。",
+    "ja": "しかし、この力には重大な弱点がつきまとう。",
+    "points": [
+     {
+      "label": "接続詞の Yet",
+      "text": "文頭で「しかしそれでも」。however より簡潔な逆接",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "come with",
+      "text": "「〜が付いてくる」。長所と欠点がセットであることを示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Qubits are extremely fragile, and even small vibrations, heat, or stray electromagnetic signals can disturb their delicate state.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Qubits",
+      "ja": "量子ビットは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "extremely fragile,",
+      "ja": "きわめて壊れやすい"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "even small vibrations, heat, or stray electromagnetic signals",
+      "ja": "小さな振動や熱、漂う電磁波でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "stray",
+        "ja": "どこからか入り込む",
+        "note": "electromagnetic signals を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can disturb",
+      "ja": "乱すことがある"
+     },
+     {
+      "role": "O",
+      "en": "their delicate state.",
+      "ja": "その繊細な状態を"
+     }
+    ],
+    "structure": "even は後半の3つの原因全体にかかる。A, B, or C の並列。",
+    "ja": "量子ビットは非常に壊れやすく、わずかな振動や熱、周囲から紛れ込む電磁波でさえ、その繊細な状態を乱しうる。",
+    "points": [
+     {
+      "label": "stray の形容詞用法",
+      "text": "「迷い込んだ、本来ないはずの」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "even の焦点",
+      "text": "「〜でさえ」。直後の語句を強める",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "This disturbance, known as noise, causes errors that accumulate as calculations grow longer.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This disturbance, known as noise,",
+      "ja": "この乱れは「ノイズ」として知られ",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as noise",
+        "ja": "ノイズという名で知られる",
+        "note": "挿入された過去分詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "causes",
+      "ja": "引き起こす"
+     },
+     {
+      "role": "O",
+      "en": "errors that accumulate as calculations grow longer.",
+      "ja": "計算が長くなるにつれて積み重なる誤りを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that accumulate as calculations grow longer",
+        "ja": "計算の長さに応じてたまっていく",
+        "note": "errors を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その誤りは"
+         },
+         {
+          "role": "V",
+          "en": "accumulate",
+          "ja": "蓄積する"
+         },
+         {
+          "role": "M",
+          "en": "as calculations grow longer",
+          "ja": "計算が長くなるほど",
+          "children": [
+           {
+            "role": "接",
+            "en": "as",
+            "ja": "〜するにつれて"
+           },
+           {
+            "role": "S",
+            "en": "calculations",
+            "ja": "計算が"
+           },
+           {
+            "role": "V",
+            "en": "grow",
+            "ja": "なる"
+           },
+           {
+            "role": "C",
+            "en": "longer",
+            "ja": "より長く"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語に known as の分詞句が挿入され、動詞は causes。errors の後の that 節の中にさらに as 節がある。",
+    "ja": "ノイズと呼ばれるこの乱れは、計算が長くなるほど積み重なる誤りを引き起こす。",
+    "points": [
+     {
+      "label": "known as",
+      "text": "「〜として知られる」。別名の紹介",
+      "chapter": "participle"
+     },
+     {
+      "label": "grow + 比較級",
+      "text": "grow は「次第に〜になる」の自動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, today's machines are often described as noisy, meaning that they are useful for experiments but not yet for the large, reliable tasks that many people imagine.",
+    "pattern": "第3文型の受動態(describe A as B)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "この理由で"
+     },
+     {
+      "role": "S",
+      "en": "today's machines",
+      "ja": "今日の装置は"
+     },
+     {
+      "role": "V",
+      "en": "are often described",
+      "ja": "よく表現される",
+      "note": "受動態"
+     },
+     {
+      "role": "C",
+      "en": "as noisy,",
+      "ja": "「ノイズが多い」と"
+     },
+     {
+      "role": "M",
+      "en": "meaning that they are useful for experiments but not yet for the large, reliable tasks that many people imagine.",
+      "ja": "つまり実験には役立つが、多くの人が想像する大規模で信頼できる作業にはまだ使えない、という意味で",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "meaning",
+        "ja": "意味して"
+       },
+       {
+        "role": "O",
+        "en": "that they are useful for experiments but not yet for the large, reliable tasks that many people imagine",
+        "ja": "それらは実験には有用だが大きな実用作業にはまだだということを",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "useful for experiments but not yet for the large, reliable tasks that many people imagine",
+          "ja": "実験には役立つが、大きな仕事にはまだ役立たない",
+          "children": [
+           {
+            "role": "M",
+            "en": "for experiments",
+            "ja": "実験用には"
+           },
+           {
+            "role": "M",
+            "en": "but not yet for the large, reliable tasks that many people imagine",
+            "ja": "しかし多くの人が思い描く大規模で確実な仕事にはまだ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "are described as noisy の後、コンマ + meaning that で noisy の意味を説明。but not yet の後は useful が省かれ、tasks には目的格の関係代名詞節 that many people imagine が付く。",
+    "ja": "このため現在の装置はしばしば「ノイズが多い」と表現される。つまり実験には役立つが、多くの人が思い描くような大規模で信頼性の高い作業にはまだ使えないということである。",
+    "points": [
+     {
+      "label": "describe A as B の受動態",
+      "text": "are described as + 形容詞。as の後に形容詞も置ける",
+      "chapter": "voice"
+     },
+     {
+      "label": "meaning の分詞構文",
+      "text": "前の語の意味を「つまり〜」と補う",
+      "chapter": "participle"
+     },
+     {
+      "label": "not yet for",
+      "text": "繰り返しを避けて useful を省いている",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The obvious solution is error correction, in which many physical qubits are linked together to represent a single, more stable logical qubit.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The obvious solution",
+      "ja": "明らかな解決策は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "error correction, in which many physical qubits are linked together to represent a single, more stable logical qubit.",
+      "ja": "誤り訂正だ(そこでは多数の物理量子ビットを結びつけて、より安定した1つの論理量子ビットを表す)",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which many physical qubits are linked together to represent a single, more stable logical qubit",
+        "ja": "その方式では多くの実体の量子ビットを束ねて1つの安定した論理量子ビットにする",
+        "note": "error correction を補足する非制限の関係詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "in which",
+          "ja": "その中で",
+          "note": "= and in it"
+         },
+         {
+          "role": "S",
+          "en": "many physical qubits",
+          "ja": "多数の物理量子ビットが"
+         },
+         {
+          "role": "V",
+          "en": "are linked together",
+          "ja": "一緒につながれる"
+         },
+         {
+          "role": "M",
+          "en": "to represent a single, more stable logical qubit",
+          "ja": "より安定した1つの論理量子ビットを表すために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の error correction の後に「, in which」で仕組みの説明が付く。physical と logical の対比が鍵。",
+    "ja": "当然考えられる解決策は誤り訂正である。これは多数の物理的な量子ビットを結びつけて、より安定した1つの「論理量子ビット」を表現する方式だ。",
+    "points": [
+     {
+      "label": "前置詞 + which(非制限)",
+      "text": "「そこでは」と訳し下ろす",
+      "chapter": "relative"
+     },
+     {
+      "label": "to represent",
+      "text": "目的または結果の不定詞。結びつけて1つを表す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In theory, this approach can protect information from noise.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In theory,",
+      "ja": "理論上は"
+     },
+     {
+      "role": "S",
+      "en": "this approach",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "can protect",
+      "ja": "守ることができる"
+     },
+     {
+      "role": "O",
+      "en": "information",
+      "ja": "情報を"
+     },
+     {
+      "role": "M",
+      "en": "from noise.",
+      "ja": "ノイズから"
+     }
+    ],
+    "structure": "protect A from B。次の文の In practice と対になっている。",
+    "ja": "理論上は、この方法で情報をノイズから守ることができる。",
+    "points": [
+     {
+      "label": "protect A from B",
+      "text": "「A を B から守る」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "In theory / In practice",
+      "text": "「理論上は…だが実際には…」の対比の合図",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In practice, it requires an enormous overhead.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In practice,",
+      "ja": "実際には"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "= this approach"
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "an enormous overhead.",
+      "ja": "膨大な余分の資源を"
+     }
+    ],
+    "structure": "overhead は「本来の目的以外にかかる余分な手間・資源」。次の文で中身が説明される。",
+    "ja": "しかし実際には、この方法には莫大な追加資源が必要になる。",
+    "points": [
+     {
+      "label": "overhead の意味",
+      "text": "ここは副詞「頭上に」ではなく、名詞「間接的にかかるコスト」",
+      "chapter": "noun"
+     },
+     {
+      "label": "単数の an overhead",
+      "text": "まとまった負担を1つのものとして数えている",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "A machine capable of useful error-corrected work may need far more physical qubits than current hardware offers, and building and controlling them is a major engineering challenge.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A machine capable of useful error-corrected work",
+      "ja": "役に立つ誤り訂正つきの作業ができる装置は",
+      "children": [
+       {
+        "role": "M",
+        "en": "capable of useful error-corrected work",
+        "ja": "誤り訂正をした実用的な作業ができる",
+        "note": "machine を後ろから修飾する形容詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may need",
+      "ja": "必要とするかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "far more physical qubits than current hardware offers,",
+      "ja": "現在の装置が提供するよりはるかに多くの物理量子ビットを",
+      "children": [
+       {
+        "role": "M",
+        "en": "than current hardware offers",
+        "ja": "今の機器が備えているより",
+        "children": [
+         {
+          "role": "S",
+          "en": "current hardware",
+          "ja": "現在の装置が"
+         },
+         {
+          "role": "V",
+          "en": "offers",
+          "ja": "提供する"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "building and controlling them",
+      "ja": "それらを作り制御することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "building and controlling",
+        "ja": "作ることと制御すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "= physical qubits"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "a major engineering challenge.",
+      "ja": "大きな工学上の難題"
+     }
+    ],
+    "structure": "主語の capable of 句が長い。than の後は offers の目的語が欠けた形(擬似関係代名詞の than)。後半の building and controlling はまとめて1つの課題なので is。",
+    "ja": "実用的な誤り訂正計算ができる装置には、現在のハードウェアが備えるよりはるかに多くの物理量子ビットが必要かもしれず、それらを作って制御することは工学上の大きな難題である。",
+    "points": [
+     {
+      "label": "capable of",
+      "text": "「〜できる」。machine (that is) capable of",
+      "chapter": "adjective"
+     },
+     {
+      "label": "than の後の欠け",
+      "text": "than S V で目的語が抜けるのは比較の構文",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Researchers therefore disagree about how soon such machines will appear, and some doubt that the timeline announced by companies is realistic.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "そのため"
+     },
+     {
+      "role": "V",
+      "en": "disagree",
+      "ja": "意見が分かれている"
+     },
+     {
+      "role": "M",
+      "en": "about how soon such machines will appear,",
+      "ja": "そうした装置がどれほど早く現れるかについて",
+      "children": [
+       {
+        "role": "接",
+        "en": "how soon",
+        "ja": "どれくらい早く",
+        "note": "間接疑問"
+       },
+       {
+        "role": "S",
+        "en": "such machines",
+        "ja": "そのような装置が"
+       },
+       {
+        "role": "V",
+        "en": "will appear",
+        "ja": "現れるか"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部の人は",
+      "note": "some researchers"
+     },
+     {
+      "role": "V",
+      "en": "doubt",
+      "ja": "疑っている"
+     },
+     {
+      "role": "O",
+      "en": "that the timeline announced by companies is realistic.",
+      "ja": "企業が発表した日程は現実的であるということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the timeline announced by companies",
+        "ja": "企業が発表した予定表は",
+        "children": [
+         {
+          "role": "M",
+          "en": "announced by companies",
+          "ja": "会社側が公表した",
+          "note": "timeline を修飾する過去分詞句"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "realistic",
+        "ja": "現実的"
+       }
+      ]
+     }
+    ],
+    "structure": "disagree about + 疑問詞節。後半の doubt that は「〜とは思わない」。",
+    "ja": "そのため、そうした装置がいつごろ登場するかについては研究者の間でも意見が分かれ、企業が公表している工程表は現実的ではないと疑う人もいる。",
+    "points": [
+     {
+      "label": "doubt that",
+      "text": "「〜ということを疑う」=「〜ではないと思う」。suspect that(〜だろうと思う)と逆",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "how soon の語順",
+      "text": "間接疑問なので how soon + S + will",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One area that has received particular attention is cryptography.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One area that has received particular attention",
+      "ja": "特に注目を集めてきた分野の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that has received particular attention",
+        "ja": "特別な注目を受けてきた",
+        "note": "area を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その分野は"
+         },
+         {
+          "role": "V",
+          "en": "has received",
+          "ja": "受けてきた"
+         },
+         {
+          "role": "O",
+          "en": "particular attention",
+          "ja": "特別な注目を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "cryptography.",
+      "ja": "暗号技術"
+     }
+    ],
+    "structure": "主語に that 節が付き、is が本当の動詞。段落の話題「暗号」を文末で示す。",
+    "ja": "とりわけ注目されてきた分野の1つが暗号である。",
+    "points": [
+     {
+      "label": "文末焦点",
+      "text": "新しい情報 cryptography を後ろに置いて次の話題にする",
+      "chapter": "sentence"
+     },
+     {
+      "label": "主格の that",
+      "text": "has received の主語の働き",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Many current methods for protecting secure communication rely on the difficulty of factoring large numbers, a task that a sufficiently powerful quantum computer could perform much more quickly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many current methods for protecting secure communication",
+      "ja": "安全な通信を守る現在の方法の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for protecting secure communication",
+        "ja": "安全な通信を保護するための"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "rely on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "the difficulty of factoring large numbers,",
+      "ja": "大きな数を素因数分解する難しさに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of factoring large numbers",
+        "ja": "大きな数の因数分解の",
+        "children": [
+         {
+          "role": "V",
+          "en": "factoring",
+          "ja": "因数分解すること"
+         },
+         {
+          "role": "O",
+          "en": "large numbers",
+          "ja": "大きな数を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a task that a sufficiently powerful quantum computer could perform much more quickly.",
+      "ja": "十分に強力な量子コンピューターならはるかに速くこなせるかもしれない作業",
+      "note": "factoring の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "that a sufficiently powerful quantum computer could perform much more quickly",
+        "ja": "強力な量子機ならずっと速くできうる",
+        "note": "task を限定する関係代名詞節(目的格)",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを"
+         },
+         {
+          "role": "S",
+          "en": "a sufficiently powerful quantum computer",
+          "ja": "十分に強力な量子コンピューターが"
+         },
+         {
+          "role": "V",
+          "en": "could perform",
+          "ja": "こなせるだろう"
+         },
+         {
+          "role": "M",
+          "en": "much more quickly",
+          "ja": "はるかに速く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rely on の目的語 the difficulty of factoring の後に、コンマ + a task で同格の説明。task の that は perform の目的語。",
+    "ja": "安全な通信を守る現在の手法の多くは、大きな数の素因数分解が難しいことを拠り所にしているが、これは十分に高性能な量子コンピューターならはるかに速くこなせる可能性がある作業である。",
+    "points": [
+     {
+      "label": "前の語句を言い換える同格",
+      "text": ", a task that ... は factoring large numbers を「という作業」と受け直す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "could の仮定",
+      "text": "「もしそんな装置があれば」という条件を主語が含む",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "This possibility has prompted governments and companies to begin preparing new encryption standards now, even though the machines that could break today's codes do not yet exist.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This possibility",
+      "ja": "この可能性は"
+     },
+     {
+      "role": "V",
+      "en": "has prompted",
+      "ja": "促した"
+     },
+     {
+      "role": "O",
+      "en": "governments and companies",
+      "ja": "政府や企業に"
+     },
+     {
+      "role": "C",
+      "en": "to begin preparing new encryption standards now,",
+      "ja": "今のうちに新しい暗号の規格を準備し始めるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to begin",
+        "ja": "始めること"
+       },
+       {
+        "role": "O",
+        "en": "preparing new encryption standards",
+        "ja": "新しい暗号化の規格を整えることを"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even though the machines that could break today's codes do not yet exist.",
+      "ja": "今の暗号を破れる装置はまだ存在しないにもかかわらず",
+      "children": [
+       {
+        "role": "接",
+        "en": "even though",
+        "ja": "〜にもかかわらず"
+       },
+       {
+        "role": "S",
+        "en": "the machines that could break today's codes",
+        "ja": "現在の暗号を破れる装置は",
+        "children": [
+         {
+          "role": "M",
+          "en": "that could break today's codes",
+          "ja": "今の暗号を解読できる",
+          "note": "machines を限定"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "do not yet exist",
+        "ja": "まだ存在しない"
+       }
+      ]
+     }
+    ],
+    "structure": "prompt O to do の形。even though 節の主語に that 節が付くので、do not exist までが節の述語。",
+    "ja": "この可能性を受けて、今日の暗号を破れる装置はまだ存在しないにもかかわらず、政府や企業は今から新しい暗号規格の準備を始めている。",
+    "points": [
+     {
+      "label": "prompt O to do",
+      "text": "「O に〜するよう促す」。出来事が主語になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "even though",
+      "text": "事実を認める譲歩。even if(仮に〜でも)と区別する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The concern is less about the present than about information that is stolen today and decrypted years later.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The concern",
+      "ja": "心配は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "less",
+      "ja": "〜よりもむしろ…ではなく"
+     },
+     {
+      "role": "C",
+      "en": "about the present",
+      "ja": "現在についてのもの"
+     },
+     {
+      "role": "M",
+      "en": "than about information that is stolen today and decrypted years later.",
+      "ja": "今日盗まれ、何年も後に解読される情報についてのものだ",
+      "children": [
+       {
+        "role": "M",
+        "en": "about information that is stolen today and decrypted years later",
+        "ja": "今盗まれて数年後に解読される情報について",
+        "children": [
+         {
+          "role": "M",
+          "en": "that is stolen today and decrypted years later",
+          "ja": "今日奪われ後年に読まれる",
+          "note": "information を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その情報が"
+           },
+           {
+            "role": "V",
+            "en": "is stolen today",
+            "ja": "今日盗まれる"
+           },
+           {
+            "role": "接",
+            "en": "and",
+            "ja": "そして"
+           },
+           {
+            "role": "V",
+            "en": "decrypted years later",
+            "ja": "数年後に解読される",
+            "note": "is が省かれた受動態"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "less A than B で「A よりむしろ B」。about the present と about information を比べている。",
+    "ja": "懸念されているのは現在のことより、今のうちに盗まれ何年も後になって解読される情報のことなのである。",
+    "points": [
+     {
+      "label": "less A than B",
+      "text": "「A というより B」。重点は B にある",
+      "chapter": "comparison"
+     },
+     {
+      "label": "受動態の並列",
+      "text": "is stolen and (is) decrypted の2つ目の is を省略",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the most realistic near-term uses may lie elsewhere.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "the most realistic near-term uses",
+      "ja": "最も現実的な近い将来の用途は",
+      "children": [
+       {
+        "role": "M",
+        "en": "near-term",
+        "ja": "近い時期の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may lie",
+      "ja": "あるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "elsewhere.",
+      "ja": "別のところに"
+     }
+    ],
+    "structure": "lie は「(〜に)ある」の自動詞。elsewhere は暗号以外の分野。",
+    "ja": "しかし、近い将来で最も現実的な用途は、別の分野にあるのかもしれない。",
+    "points": [
+     {
+      "label": "lie の意味",
+      "text": "「横たわる」から「存在する」。lay(置く)と区別",
+      "chapter": "verb"
+     },
+     {
+      "label": "elsewhere",
+      "text": "「どこか他の所で」という副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Quantum simulation, which models the behavior of molecules and materials, could help chemists design new substances, while certain optimization problems may benefit from quantum methods.",
+    "pattern": "SVOC + SVO(while で対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Quantum simulation, which models the behavior of molecules and materials,",
+      "ja": "分子や物質の振る舞いを模擬する量子シミュレーションは",
+      "children": [
+       {
+        "role": "M",
+        "en": "which models the behavior of molecules and materials",
+        "ja": "それは分子と材料の挙動を再現する",
+        "note": "非制限の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "models",
+          "ja": "模型化する"
+         },
+         {
+          "role": "O",
+          "en": "the behavior of molecules and materials",
+          "ja": "分子や物質の振る舞いを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could help",
+      "ja": "助けるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "chemists",
+      "ja": "化学者が"
+     },
+     {
+      "role": "C",
+      "en": "design new substances,",
+      "ja": "新しい物質を設計するのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "design",
+        "ja": "設計する"
+       },
+       {
+        "role": "O",
+        "en": "new substances",
+        "ja": "新しい物質を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "certain optimization problems",
+      "ja": "ある種の最適化問題は"
+     },
+     {
+      "role": "V",
+      "en": "may benefit from",
+      "ja": "恩恵を受けるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "quantum methods.",
+      "ja": "量子的な手法の"
+     }
+    ],
+    "structure": "主語直後の which 節を飛ばして could help を見つける。while は「その一方で」で別の用途を並べる。",
+    "ja": "分子や物質の振る舞いを再現する量子シミュレーションは、化学者が新物質を設計するのに役立つ可能性があり、また一部の最適化問題には量子的手法が有効かもしれない。",
+    "points": [
+     {
+      "label": "help O 原形",
+      "text": "help の後は to なしでもよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "追加の while",
+      "text": "時や譲歩ではなく「一方〜」と2つの例を並べる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Yet even here, the advantage must be demonstrated rather than assumed.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet even here,",
+      "ja": "しかしここでさえ"
+     },
+     {
+      "role": "S",
+      "en": "the advantage",
+      "ja": "その優位性は"
+     },
+     {
+      "role": "V",
+      "en": "must be demonstrated",
+      "ja": "実証されなければならない",
+      "note": "助動詞 + 受動態"
+     },
+     {
+      "role": "M",
+      "en": "rather than assumed.",
+      "ja": "当然と見なすのではなく"
+     }
+    ],
+    "structure": "be demonstrated rather than (be) assumed。assumed は過去分詞で be が省かれている。",
+    "ja": "とはいえ、この分野においてさえ、優位性は当然視するのではなく実証されなければならない。",
+    "points": [
+     {
+      "label": "A rather than B(過去分詞の並列)",
+      "text": "B の前の be は繰り返さない",
+      "chapter": "voice"
+     },
+     {
+      "label": "even here",
+      "text": "有望とされる分野でも、という強調",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Classical computers continue to improve, and researchers often find that clever algorithms on ordinary machines can match results once thought to require quantum hardware.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Classical computers",
+      "ja": "従来型コンピューターは"
+     },
+     {
+      "role": "V",
+      "en": "continue",
+      "ja": "続けている"
+     },
+     {
+      "role": "O",
+      "en": "to improve,",
+      "ja": "進歩することを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that clever algorithms on ordinary machines can match results once thought to require quantum hardware.",
+      "ja": "普通の機械の巧みなアルゴリズムが、かつては量子装置が必要と考えられた成果に匹敵できると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "clever algorithms on ordinary machines",
+        "ja": "普通の計算機で動く巧妙な手順は",
+        "children": [
+         {
+          "role": "M",
+          "en": "on ordinary machines",
+          "ja": "一般の機械上の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can match",
+        "ja": "肩を並べられる"
+       },
+       {
+        "role": "O",
+        "en": "results once thought to require quantum hardware",
+        "ja": "かつて量子装置が必須とされた成果に",
+        "children": [
+         {
+          "role": "M",
+          "en": "once thought to require quantum hardware",
+          "ja": "以前は量子ハードが要ると思われていた",
+          "note": "results を後ろから修飾する過去分詞句",
+          "children": [
+           {
+            "role": "V",
+            "en": "to require",
+            "ja": "必要とする"
+           },
+           {
+            "role": "O",
+            "en": "quantum hardware",
+            "ja": "量子の装置を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "find that の節の目的語 results に once thought to ... が後ろから付く。thought は過去形ではなく過去分詞。",
+    "ja": "従来型のコンピューターは進歩し続けており、かつては量子ハードウェアが必要と思われた結果に、普通の機械上の巧みなアルゴリズムで匹敵できると研究者が気づくことも少なくない。",
+    "points": [
+     {
+      "label": "be thought to do の後置修飾",
+      "text": "results (that were) once thought to require と考える",
+      "chapter": "participle"
+     },
+     {
+      "label": "once の意味",
+      "text": "ここは「一度」ではなく「かつて」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The lesson, then, is not that quantum computing will fail, but that its progress will likely be uneven and slower than the most enthusiastic predictions.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The lesson,",
+      "ja": "教訓は"
+     },
+     {
+      "role": "M",
+      "en": "then,",
+      "ja": "つまり"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not that quantum computing will fail, but that its progress will likely be uneven and slower than the most enthusiastic predictions.",
+      "ja": "量子計算が失敗するということではなく、その進歩はおそらくむらがあり、最も熱狂的な予測より遅いということだ",
+      "children": [
+       {
+        "role": "C",
+        "en": "not that quantum computing will fail,",
+        "ja": "量子計算が失敗するということではなく",
+        "note": "A",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "quantum computing",
+          "ja": "量子計算が"
+         },
+         {
+          "role": "V",
+          "en": "will fail",
+          "ja": "失敗する"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but that its progress will likely be uneven and slower than the most enthusiastic predictions",
+        "ja": "進歩がまばらで予想より遅いということ",
+        "note": "B",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "its progress",
+          "ja": "その進歩は"
+         },
+         {
+          "role": "V",
+          "en": "will likely be",
+          "ja": "おそらく〜だろう"
+         },
+         {
+          "role": "C",
+          "en": "uneven and slower than the most enthusiastic predictions",
+          "ja": "不均一で、最も熱心な予測より遅い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "is not that A but that B の形。2つの that 節が補語で対比される。then は「結局」。",
+    "ja": "つまり教訓は、量子コンピューティングが失敗するということではなく、その進歩はおそらく一様ではなく、最も楽観的な予測よりもゆっくりだろうということである。",
+    "points": [
+     {
+      "label": "not that A but that B",
+      "text": "補語の that 節を対比。重点は B",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "likely の副詞用法",
+      "text": "will likely be で「おそらく〜だろう」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Each new milestone tends to reveal new obstacles.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Each new milestone",
+      "ja": "新たな節目の1つ1つは"
+     },
+     {
+      "role": "V",
+      "en": "tends to reveal",
+      "ja": "明らかにする傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "new obstacles.",
+      "ja": "新しい障害を"
+     }
+    ],
+    "structure": "Each + 単数名詞なので動詞は tends。無生物主語の文。",
+    "ja": "新しい節目に到達するたびに、新たな障害が見えてくることが多い。",
+    "points": [
+     {
+      "label": "each は単数扱い",
+      "text": "each の付いた主語は -s の付く動詞",
+      "chapter": "agreement"
+     },
+     {
+      "label": "milestone",
+      "text": "道の里程標から「重要な到達点」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "A sensible approach is to judge the field by measurable results rather than by promises, and to remember that the question is not whether quantum computers are powerful in principle, but whether they are useful for a particular problem at a particular cost.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A sensible approach",
+      "ja": "分別のあるやり方は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to judge the field by measurable results rather than by promises, and to remember that the question is not whether quantum computers are powerful in principle, but whether they are useful for a particular problem at a particular cost.",
+      "ja": "約束ではなく測定できる成果でこの分野を評価し、問題は原理的に強力かではなく、特定の問題に特定の費用で役立つかだと忘れないことだ",
+      "children": [
+       {
+        "role": "C",
+        "en": "to judge the field by measurable results rather than by promises",
+        "ja": "約束より数値化できる成果でこの分野を判断すること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to judge",
+          "ja": "判断すること"
+         },
+         {
+          "role": "O",
+          "en": "the field",
+          "ja": "この分野を"
+         },
+         {
+          "role": "M",
+          "en": "by measurable results rather than by promises",
+          "ja": "約束ではなく測れる結果によって"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "C",
+        "en": "to remember that the question is not whether quantum computers are powerful in principle, but whether they are useful for a particular problem at a particular cost",
+        "ja": "問いは何かを心に留めること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remember",
+          "ja": "覚えておくこと"
+         },
+         {
+          "role": "O",
+          "en": "that the question is not whether quantum computers are powerful in principle, but whether they are useful for a particular problem at a particular cost",
+          "ja": "問題は原理上の強さではなく実用性だということを",
+          "children": [
+           {
+            "role": "S",
+            "en": "the question",
+            "ja": "問うべきことは"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "not whether quantum computers are powerful in principle,",
+            "ja": "原理的に強力かどうかではなく"
+           },
+           {
+            "role": "C",
+            "en": "but whether they are useful for a particular problem at a particular cost",
+            "ja": "ある問題に対してある費用で役立つかどうかだ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "補語の不定詞が to judge と to remember の2つ。remember の目的語の that 節の中がさらに not whether A but whether B になっている。",
+    "ja": "賢明な姿勢とは、この分野を約束の言葉ではなく測定できる成果で評価すること、そして問われているのは量子コンピューターが原理的に強力かどうかではなく、特定の問題に見合う費用で役立つかどうかだと忘れないことである。",
+    "points": [
+     {
+      "label": "不定詞の並列",
+      "text": "to judge と to remember がどちらも is の補語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "not whether A but whether B",
+      "text": "2つの「〜かどうか」を対比し、本当の問いを B に置く",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1817 @@
+{
+ "id": "r0128",
+ "paragraphs": [
+  [
+   {
+    "en": "Today, the potato is one of the most important foods in Europe, but this was not always the case.",
+    "pattern": "SVC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "the potato",
+      "ja": "ジャガイモは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "one of the most important foods in Europe,",
+      "ja": "ヨーロッパで最も重要な食べ物の1つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most important foods",
+        "ja": "最も重要な食品のうちの"
+       },
+       {
+        "role": "M",
+        "en": "in Europe",
+        "ja": "ヨーロッパにおける"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this",
+      "ja": "このことは",
+      "note": "「ジャガイモが重要である」という状況"
+     },
+     {
+      "role": "V",
+      "en": "was not always",
+      "ja": "常に〜だったわけではない",
+      "note": "not always は部分否定"
+     },
+     {
+      "role": "C",
+      "en": "the case.",
+      "ja": "実情"
+     }
+    ],
+    "structure": "but の前で現在の姿、後ろで「昔は違った」と述べ、以降の歴史の話を導く。",
+    "ja": "今日、ジャガイモはヨーロッパで最も重要な食べ物の1つだが、昔からそうだったわけではない。",
+    "points": [
+     {
+      "label": "the potato(総称)",
+      "text": "the+単数名詞で「ジャガイモというもの」と種類全体を表す",
+      "chapter": "article"
+     },
+     {
+      "label": "be the case",
+      "text": "「そのとおりである・事実である」。case を「事件」「場合」と訳さない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The plant originated in the Andes Mountains of South America, where it had been grown for thousands of years.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The plant",
+      "ja": "この植物は",
+      "note": "ジャガイモを言い換えている"
+     },
+     {
+      "role": "V",
+      "en": "originated",
+      "ja": "起こった"
+     },
+     {
+      "role": "M",
+      "en": "in the Andes Mountains of South America,",
+      "ja": "南アメリカのアンデス山脈で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of South America",
+        "ja": "南アメリカの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "where it had been grown for thousands of years.",
+      "ja": "そこでは何千年も前から栽培されていた",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "そしてそこでは",
+        "note": "非制限用法の関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "had been grown",
+        "ja": "ずっと栽培されてきていた",
+        "note": "過去完了の受動態"
+       },
+       {
+        "role": "M",
+        "en": "for thousands of years",
+        "ja": "何千年もの間"
+       }
+      ]
+     }
+    ],
+    "structure": "S originated in ... の後、コンマ+where でアンデス山脈の情報を付け足す。",
+    "ja": "この植物の原産地は南アメリカのアンデス山脈で、そこでは何千年にもわたって栽培されていた。",
+    "points": [
+     {
+      "label": "過去完了の受動態",
+      "text": "had been grown は、次の文のスペイン人の到来(過去)より前からの継続",
+      "chapter": "tense"
+     },
+     {
+      "label": "originate は自動詞",
+      "text": "「〜に起源をもつ」。was originated とは普通言わない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Spanish explorers brought potatoes to Europe in the 16th century, but for a long time, Europeans were reluctant to eat them.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Spanish explorers",
+      "ja": "スペインの探検家が"
+     },
+     {
+      "role": "V",
+      "en": "brought",
+      "ja": "持ち込んだ"
+     },
+     {
+      "role": "O",
+      "en": "potatoes",
+      "ja": "ジャガイモを"
+     },
+     {
+      "role": "M",
+      "en": "to Europe",
+      "ja": "ヨーロッパへ"
+     },
+     {
+      "role": "M",
+      "en": "in the 16th century,",
+      "ja": "16世紀に"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "for a long time,",
+      "ja": "長い間、"
+     },
+     {
+      "role": "S",
+      "en": "Europeans",
+      "ja": "ヨーロッパの人々は"
+     },
+     {
+      "role": "V",
+      "en": "were reluctant",
+      "ja": "気が進まなかった"
+     },
+     {
+      "role": "M",
+      "en": "to eat them.",
+      "ja": "それを食べることに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to eat",
+        "ja": "食べること",
+        "note": "reluctant の内容を限定する不定詞"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "ジャガイモを"
+       }
+      ]
+     }
+    ],
+    "structure": "but の後の be reluctant to do は形の上では SVC+不定詞で、意味上は「食べたがらなかった」という1まとまり。",
+    "ja": "スペインの探検家が16世紀にジャガイモをヨーロッパに持ち込んだが、ヨーロッパの人々は長い間、それを食べようとしなかった。",
+    "points": [
+     {
+      "label": "be reluctant to do",
+      "text": "「〜する気になれない」。willing の反対",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "bring A to B",
+      "text": "話題の中心であるヨーロッパへ運んでくるので bring",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The first potatoes to arrive were also quite different from the varieties eaten today.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The first potatoes to arrive",
+      "ja": "最初に到来したジャガイモは",
+      "children": [
+       {
+        "role": "M",
+        "en": "to arrive",
+        "ja": "到着した",
+        "note": "最上級や first を含む名詞を後ろから修飾する不定詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were also",
+      "ja": "また〜だった"
+     },
+     {
+      "role": "C",
+      "en": "quite different from the varieties eaten today.",
+      "ja": "今日食べられている品種とはかなり違う",
+      "children": [
+       {
+        "role": "M",
+        "en": "quite",
+        "ja": "かなり",
+        "note": "different を強める"
+       },
+       {
+        "role": "M",
+        "en": "from the varieties eaten today",
+        "ja": "今日食べられている品種とは",
+        "children": [
+         {
+          "role": "M",
+          "en": "eaten today",
+          "ja": "今日食べられている",
+          "note": "過去分詞が varieties を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は The first potatoes to arrive。to arrive を「到着するために」と目的に読まない。eaten も本動詞ではなく後置修飾。",
+    "ja": "最初に伝わったジャガイモは、現在食べられている品種とはずいぶん違ってもいた。",
+    "points": [
+     {
+      "label": "the first+名詞+to do",
+      "text": "「最初に〜した…」。the first potatoes that arrived と同じ",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "different from",
+      "text": "違いの相手は from で示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They were often small, knobby, and bitter, and they did not grow well in the long summer days of northern Europe, which differ from the conditions in the Andes.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "were often",
+      "ja": "しばしば〜だった"
+     },
+     {
+      "role": "C",
+      "en": "small, knobby, and bitter,",
+      "ja": "小さく、こぶだらけで、苦い"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "did not grow",
+      "ja": "育たなかった"
+     },
+     {
+      "role": "M",
+      "en": "well",
+      "ja": "うまく"
+     },
+     {
+      "role": "M",
+      "en": "in the long summer days of northern Europe, which differ from the conditions in the Andes.",
+      "ja": "北ヨーロッパの日の長い夏には(それはアンデスの条件とは異なる)",
+      "children": [
+       {
+        "role": "M",
+        "en": "of northern Europe",
+        "ja": "北欧の"
+       },
+       {
+        "role": "M",
+        "en": "which differ from the conditions in the Andes",
+        "ja": "アンデスの条件とは違っている",
+        "note": "the long summer days を補足する非制限用法の関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "その長い日々は"
+         },
+         {
+          "role": "V",
+          "en": "differ from",
+          "ja": "〜と異なる"
+         },
+         {
+          "role": "O",
+          "en": "the conditions in the Andes",
+          "ja": "アンデスの環境",
+          "children": [
+           {
+            "role": "M",
+            "en": "in the Andes",
+            "ja": "アンデスでの"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で「見た目と味」と「育ち方」を並べる。which は動詞が differ(複数形)なので、単数の northern Europe ではなく days が先行詞。",
+    "ja": "それらは多くの場合、小さくてでこぼこで苦味があり、しかもアンデスとは条件の違う、日の長い北ヨーロッパの夏にはうまく育たなかった。",
+    "points": [
+     {
+      "label": "動詞の数で先行詞を決める",
+      "text": "differ に三単現の s がないので、先行詞は複数の summer days",
+      "chapter": "relative"
+     },
+     {
+      "label": "long summer days",
+      "text": "「長い夏の日々」、つまり日照時間が長いこと",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "There were several reasons for this suspicion.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "V",
+      "en": "There were",
+      "ja": "〜があった",
+      "note": "There is 構文の「There+be動詞」。There に意味はなく、主語は後ろに来る"
+     },
+     {
+      "role": "S",
+      "en": "several reasons for this suspicion.",
+      "ja": "この疑いにはいくつかの理由が",
+      "children": [
+       {
+        "role": "M",
+        "en": "for this suspicion",
+        "ja": "この不信の",
+        "note": "reasons を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "There were + 主語。this suspicion は前の段落の「食べたがらなかった」気持ちを指し、次の文から理由が並ぶ。",
+    "ja": "この不信感には、いくつかの理由があった。",
+    "points": [
+     {
+      "label": "There 構文の一致",
+      "text": "後ろの主語 several reasons が複数なので were",
+      "chapter": "agreement"
+     },
+     {
+      "label": "reason for",
+      "text": "「〜の理由」は reason of ではなく reason for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The potato belongs to the same plant family as some poisonous species, and its leaves are indeed toxic.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The potato",
+      "ja": "ジャガイモは"
+     },
+     {
+      "role": "V",
+      "en": "belongs to",
+      "ja": "〜に属する"
+     },
+     {
+      "role": "O",
+      "en": "the same plant family as some poisonous species,",
+      "ja": "いくつかの有毒な種と同じ植物の科に",
+      "children": [
+       {
+        "role": "M",
+        "en": "as some poisonous species",
+        "ja": "ある毒草と同じ",
+        "note": "the same ... as の組"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "its leaves",
+      "ja": "その葉は"
+     },
+     {
+      "role": "V",
+      "en": "are indeed",
+      "ja": "実際に〜である"
+     },
+     {
+      "role": "C",
+      "en": "toxic.",
+      "ja": "有毒"
+     }
+    ],
+    "structure": "and の前で分類上の理由、後ろでその裏づけを述べる。indeed は「疑いは根拠のないものではなかった」という強調。",
+    "ja": "ジャガイモはある種の毒草と同じ科の植物で、実際に葉には毒がある。",
+    "points": [
+     {
+      "label": "the same A as B",
+      "text": "「B と同じ A」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "indeed",
+      "text": "「現に・実際に」。前に述べたことを裏づける",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In addition, because potatoes were not mentioned in the Bible, some religious people regarded them with distrust.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "M",
+      "en": "because potatoes were not mentioned in the Bible,",
+      "ja": "ジャガイモは聖書に書かれていないので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "potatoes",
+        "ja": "ジャガイモは"
+       },
+       {
+        "role": "V",
+        "en": "were not mentioned",
+        "ja": "言及されていなかった"
+       },
+       {
+        "role": "M",
+        "en": "in the Bible",
+        "ja": "聖書の中で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some religious people",
+      "ja": "一部の信心深い人々は"
+     },
+     {
+      "role": "V",
+      "en": "regarded",
+      "ja": "見なした"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "with distrust.",
+      "ja": "不信の目で"
+     }
+    ],
+    "structure": "理由の because 節が主節の前に置かれている。regard O with+感情名詞で「O を…の気持ちで見る」。",
+    "ja": "さらに、ジャガイモは聖書に登場しないため、信心深い人々の中にはこれを疑いの目で見る者もいた。",
+    "points": [
+     {
+      "label": "regard の形",
+      "text": "regard A as B(A を B と見なす)と、regard A with B(A を B の感情で見る)",
+      "chapter": "verb"
+     },
+     {
+      "label": "the Bible",
+      "text": "唯一の書物を指す固有の名詞なので the と大文字",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In many regions, potatoes were used mainly as food for animals or were grown as decorative plants in gardens.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many regions,",
+      "ja": "多くの地域では、"
+     },
+     {
+      "role": "S",
+      "en": "potatoes",
+      "ja": "ジャガイモは"
+     },
+     {
+      "role": "V",
+      "en": "were used",
+      "ja": "使われていた"
+     },
+     {
+      "role": "M",
+      "en": "mainly",
+      "ja": "主に"
+     },
+     {
+      "role": "M",
+      "en": "as food for animals",
+      "ja": "動物の餌として",
+      "children": [
+       {
+        "role": "M",
+        "en": "for animals",
+        "ja": "動物のための"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "were grown",
+      "ja": "栽培されていた"
+     },
+     {
+      "role": "M",
+      "en": "as decorative plants in gardens.",
+      "ja": "庭の観賞用植物として",
+      "children": [
+       {
+        "role": "M",
+        "en": "in gardens",
+        "ja": "庭の中の"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態が2つ(were used / were grown)or で結ばれる。主語は共通の potatoes。",
+    "ja": "多くの地域では、ジャガイモは主に家畜の餌に使われるか、庭の観賞用植物として育てられていた。",
+    "points": [
+     {
+      "label": "役割の as",
+      "text": "as food「餌として」、as decorative plants「観賞植物として」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "受動態の並列",
+      "text": "A or B の B でも be 動詞 were を繰り返して形をそろえている",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some doctors of the time even claimed that eating potatoes could cause serious illnesses, and in parts of France, their cultivation was banned for a period in the eighteenth century.",
+    "pattern": "SVO + SV(受動態)(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some doctors of the time",
+      "ja": "当時の一部の医者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the time",
+        "ja": "その時代の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "even claimed",
+      "ja": "主張さえした"
+     },
+     {
+      "role": "O",
+      "en": "that eating potatoes could cause serious illnesses,",
+      "ja": "ジャガイモを食べると重い病気になりうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "eating potatoes",
+        "ja": "ジャガイモを食べることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "eating",
+          "ja": "食べること",
+          "note": "動名詞が節の主語"
+         },
+         {
+          "role": "O",
+          "en": "potatoes",
+          "ja": "ジャガイモを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could cause",
+        "ja": "引き起こすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "serious illnesses",
+        "ja": "重い病気を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in parts of France,",
+      "ja": "フランスの一部では、"
+     },
+     {
+      "role": "S",
+      "en": "their cultivation",
+      "ja": "その栽培は"
+     },
+     {
+      "role": "V",
+      "en": "was banned",
+      "ja": "禁止された"
+     },
+     {
+      "role": "M",
+      "en": "for a period",
+      "ja": "ある期間"
+     },
+     {
+      "role": "M",
+      "en": "in the eighteenth century.",
+      "ja": "18世紀に"
+     }
+    ],
+    "structure": "and の後は that 節の続きではなく、歴史上の事実を述べる独立した文。their は potatoes を指す。",
+    "ja": "当時の医者の中には、ジャガイモを食べると重病になるおそれがあると主張する者さえおり、フランスの一部では18世紀の一時期、栽培が禁止された。",
+    "points": [
+     {
+      "label": "even の強調",
+      "text": "「そこまで言う人もいた」と不信の強さを示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "時制の一致の could",
+      "text": "claimed に合わせて can が could",
+      "chapter": "sequence-narration"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Attitudes began to change in the 18th century, partly because of efforts by governments.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Attitudes",
+      "ja": "人々の態度は"
+     },
+     {
+      "role": "V",
+      "en": "began",
+      "ja": "始まった"
+     },
+     {
+      "role": "O",
+      "en": "to change",
+      "ja": "変わることを"
+     },
+     {
+      "role": "M",
+      "en": "in the 18th century,",
+      "ja": "18世紀に"
+     },
+     {
+      "role": "M",
+      "en": "partly because of efforts by governments.",
+      "ja": "一部には政府の取り組みのおかげで",
+      "children": [
+       {
+        "role": "M",
+        "en": "partly",
+        "ja": "一部には",
+        "note": "理由がほかにもあることを含む"
+       },
+       {
+        "role": "接",
+        "en": "because of",
+        "ja": "〜のために",
+        "note": "後ろは名詞"
+       },
+       {
+        "role": "M",
+        "en": "by governments",
+        "ja": "政府による",
+        "note": "efforts を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "begin to do の形。partly は because of の句全体を限定する。",
+    "ja": "18世紀になると、各国政府の働きかけもあって、こうした態度が変わり始めた。",
+    "points": [
+     {
+      "label": "because of と because",
+      "text": "because of の後は名詞、because の後は S+V",
+      "chapter": "preposition"
+     },
+     {
+      "label": "冠詞のない複数形",
+      "text": "Attitudes は「人々のさまざまな態度」。前の段落の不信感を受ける",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In Prussia, King Frederick the Great ordered farmers to grow potatoes after a series of poor grain harvests.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Prussia,",
+      "ja": "プロイセンでは、"
+     },
+     {
+      "role": "S",
+      "en": "King Frederick the Great",
+      "ja": "フリードリヒ大王は",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Frederick the Great",
+        "ja": "大王フリードリヒ",
+        "note": "the Great は称号"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "ordered",
+      "ja": "命じた"
+     },
+     {
+      "role": "O",
+      "en": "farmers",
+      "ja": "農民に"
+     },
+     {
+      "role": "C",
+      "en": "to grow potatoes",
+      "ja": "ジャガイモを栽培するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to grow",
+        "ja": "栽培すること"
+       },
+       {
+        "role": "O",
+        "en": "potatoes",
+        "ja": "ジャガイモを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "after a series of poor grain harvests.",
+      "ja": "穀物の不作が続いた後に",
+      "children": [
+       {
+        "role": "M",
+        "en": "a series of",
+        "ja": "一連の"
+       }
+      ]
+     }
+    ],
+    "structure": "order O to do で「O に〜するよう命じる」。after 以下は命令の背景。",
+    "ja": "プロイセンでは、穀物の不作が続いた後、フリードリヒ大王が農民にジャガイモを作るよう命じた。",
+    "points": [
+     {
+      "label": "order O to do",
+      "text": "tell, ask より強い命令。O が to 以下の意味上の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "poor harvest",
+      "text": "この poor は「貧しい」ではなく「出来が悪い」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In France, the scientist Antoine-Augustin Parmentier promoted potatoes through public demonstrations and dinners at which every dish contained potatoes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In France,",
+      "ja": "フランスでは、"
+     },
+     {
+      "role": "S",
+      "en": "the scientist Antoine-Augustin Parmentier",
+      "ja": "科学者アントワーヌ=オーギュスタン・パルマンティエが",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Antoine-Augustin Parmentier",
+        "ja": "パルマンティエという人物",
+        "note": "the scientist の名前"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "promoted",
+      "ja": "普及させようとした"
+     },
+     {
+      "role": "O",
+      "en": "potatoes",
+      "ja": "ジャガイモを"
+     },
+     {
+      "role": "M",
+      "en": "through public demonstrations and dinners at which every dish contained potatoes.",
+      "ja": "公開の実演や、全料理にジャガイモを使った夕食会を通じて",
+      "children": [
+       {
+        "role": "M",
+        "en": "at which every dish contained potatoes",
+        "ja": "そこではすべての料理にジャガイモが入っていた",
+        "note": "dinners を修飾する前置詞+関係代名詞の節",
+        "children": [
+         {
+          "role": "M",
+          "en": "at which",
+          "ja": "その夕食会では"
+         },
+         {
+          "role": "S",
+          "en": "every dish",
+          "ja": "どの料理にも"
+         },
+         {
+          "role": "V",
+          "en": "contained",
+          "ja": "含まれていた"
+         },
+         {
+          "role": "O",
+          "en": "potatoes",
+          "ja": "ジャガイモが"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "through の目的語が public demonstrations と dinners の2つで、at which 節は dinners だけを説明する。",
+    "ja": "フランスでは、科学者のパルマンティエが、公開の実演や、すべての料理にジャガイモを使った晩餐会を通じて普及に努めた。",
+    "points": [
+     {
+      "label": "at which",
+      "text": "at the dinners の意味。where に置き換えられる",
+      "chapter": "relative"
+     },
+     {
+      "label": "every+単数",
+      "text": "every dish は単数扱いで「どの皿も」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "According to a popular story, he even had guards protect a potato field during the day, knowing that people would assume the crop was valuable and steal plants at night.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "According to a popular story,",
+      "ja": "よく知られた話によると、",
+      "note": "史実と断定しない言い方"
+     },
+     {
+      "role": "S",
+      "en": "he",
+      "ja": "彼は"
+     },
+     {
+      "role": "V",
+      "en": "even had",
+      "ja": "さえさせた",
+      "note": "使役の have"
+     },
+     {
+      "role": "O",
+      "en": "guards",
+      "ja": "見張りに"
+     },
+     {
+      "role": "C",
+      "en": "protect a potato field",
+      "ja": "ジャガイモ畑を守ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "protect",
+        "ja": "守る",
+        "note": "have の後は原形"
+       },
+       {
+        "role": "O",
+        "en": "a potato field",
+        "ja": "ジャガイモ畑を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "during the day,",
+      "ja": "昼間は"
+     },
+     {
+      "role": "M",
+      "en": "knowing that people would assume the crop was valuable and steal plants at night.",
+      "ja": "人々が作物は貴重だと思い込み、夜に盗むだろうと知っていて",
+      "note": "理由を表す分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "knowing",
+        "ja": "知っていたので"
+       },
+       {
+        "role": "O",
+        "en": "that people would assume the crop was valuable and steal plants at night",
+        "ja": "人々は作物に価値があると考え夜に盗むだろうということを",
+        "children": [
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "would assume",
+          "ja": "思い込むだろう"
+         },
+         {
+          "role": "O",
+          "en": "the crop was valuable",
+          "ja": "その作物は価値がある(と)",
+          "note": "that が省略された節",
+          "children": [
+           {
+            "role": "S",
+            "en": "the crop",
+            "ja": "その作物は"
+           },
+           {
+            "role": "V",
+            "en": "was",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "valuable",
+            "ja": "貴重"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "steal",
+          "ja": "盗む",
+          "note": "would に続く2つ目の原形"
+         },
+         {
+          "role": "O",
+          "en": "plants",
+          "ja": "苗を"
+         },
+         {
+          "role": "M",
+          "en": "at night",
+          "ja": "夜に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have O+原形で「O に〜させる」。knowing 以下は彼の狙いを説明する。and は would の後の assume と steal を結ぶ(was と steal ではない)。",
+    "ja": "よく知られた話では、彼は昼間、ジャガイモ畑に見張りまで立てた。そうすれば人々は貴重な作物だと思い込み、夜に苗を盗んでいくとわかっていたのである。",
+    "points": [
+     {
+      "label": "使役の have",
+      "text": "have+人+原形は「(指示して)〜してもらう」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "並列の相手を形で見つける",
+      "text": "steal は原形なので、同じ原形の assume と並んでいる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Parmentier had good reason for his enthusiasm.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parmentier",
+      "ja": "パルマンティエには"
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "あった"
+     },
+     {
+      "role": "O",
+      "en": "good reason for his enthusiasm.",
+      "ja": "熱心になる十分な理由が",
+      "children": [
+       {
+        "role": "M",
+        "en": "for his enthusiasm",
+        "ja": "彼の熱意の"
+       }
+      ]
+     }
+    ],
+    "structure": "短い文で次の段落内容(理由)を予告する。",
+    "ja": "パルマンティエがこれほど熱心だったのには、もっともな理由があった。",
+    "points": [
+     {
+      "label": "good reason",
+      "text": "good は「十分な・正当な」。この reason は不可算的で a がないこともある",
+      "chapter": "noun"
+     },
+     {
+      "label": "enthusiasm の指すもの",
+      "text": "前の2文の普及活動への熱意"
+     }
+    ]
+   },
+   {
+    "en": "As a soldier, he had been held as a prisoner of war in Prussia, where he survived largely on potatoes and came to appreciate their nutritional value.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a soldier,",
+      "ja": "兵士だったとき、",
+      "note": "この as は「〜として、〜の立場で」"
+     },
+     {
+      "role": "S",
+      "en": "he",
+      "ja": "彼は"
+     },
+     {
+      "role": "V",
+      "en": "had been held",
+      "ja": "拘束されていた"
+     },
+     {
+      "role": "M",
+      "en": "as a prisoner of war in Prussia,",
+      "ja": "プロイセンで戦争捕虜として",
+      "children": [
+       {
+        "role": "M",
+        "en": "of war",
+        "ja": "戦争の",
+        "note": "prisoner of war は「捕虜」"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "where he survived largely on potatoes and came to appreciate their nutritional value.",
+      "ja": "そこで彼は主にジャガイモで生き延び、その栄養価を認めるようになった",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "そしてそこで",
+        "note": "非制限用法の関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "he",
+        "ja": "彼は"
+       },
+       {
+        "role": "V",
+        "en": "survived",
+        "ja": "生き延びた"
+       },
+       {
+        "role": "M",
+        "en": "largely on potatoes",
+        "ja": "主にジャガイモを食べて"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "came to appreciate",
+        "ja": "〜の良さがわかるようになった"
+       },
+       {
+        "role": "O",
+        "en": "their nutritional value",
+        "ja": "その栄養的な価値を"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は過去完了の受動態 had been held。where 節の中で survived と came の2つの動詞が並ぶ。",
+    "ja": "兵士だったころ、彼はプロイセンで戦争捕虜となり、そこで主にジャガイモを食べて生き延び、その栄養価の高さを知ったのである。",
+    "points": [
+     {
+      "label": "had been held の時点",
+      "text": "普及活動をしていた過去より前の出来事なので過去完了",
+      "chapter": "tense"
+     },
+     {
+      "label": "come to do",
+      "text": "「〜するようになる」。become to do とは言わない",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "His efforts were supported by the French king, who reportedly wore potato flowers on his clothing to make the plant fashionable.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "His efforts",
+      "ja": "彼の努力は"
+     },
+     {
+      "role": "V",
+      "en": "were supported",
+      "ja": "支援された"
+     },
+     {
+      "role": "M",
+      "en": "by the French king, who reportedly wore potato flowers on his clothing to make the plant fashionable.",
+      "ja": "フランス国王によって(王はその植物を流行させるため衣服にジャガイモの花を飾ったと伝えられる)",
+      "children": [
+       {
+        "role": "M",
+        "en": "who reportedly wore potato flowers on his clothing to make the plant fashionable",
+        "ja": "伝えられるところでは、その王は花を身につけた",
+        "note": "king を補足する非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その王は"
+         },
+         {
+          "role": "M",
+          "en": "reportedly",
+          "ja": "伝えられるところでは"
+         },
+         {
+          "role": "V",
+          "en": "wore",
+          "ja": "身につけた"
+         },
+         {
+          "role": "O",
+          "en": "potato flowers",
+          "ja": "ジャガイモの花を"
+         },
+         {
+          "role": "M",
+          "en": "on his clothing",
+          "ja": "衣服に"
+         },
+         {
+          "role": "M",
+          "en": "to make the plant fashionable",
+          "ja": "その植物を流行のものにするために",
+          "note": "目的の不定詞",
+          "children": [
+           {
+            "role": "V",
+            "en": "to make",
+            "ja": "〜にする"
+           },
+           {
+            "role": "O",
+            "en": "the plant",
+            "ja": "その植物を"
+           },
+           {
+            "role": "C",
+            "en": "fashionable",
+            "ja": "はやりの状態に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "受動態 + by+行為者。行為者の後に , who が付き、to make O C が目的を表す。",
+    "ja": "彼の取り組みはフランス国王の支援も受けた。国王は、この植物を流行らせるために、衣服にジャガイモの花を飾ったと伝えられている。",
+    "points": [
+     {
+      "label": "reportedly",
+      "text": "「〜と伝えられている」。書き手が事実と断定しない副詞",
+      "chapter": "adverb"
+     },
+     {
+      "label": "make O C",
+      "text": "「O を C にする」第5文型",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The potato's ability to produce large amounts of food on small areas of land made it especially valuable to poor families.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The potato's ability to produce large amounts of food on small areas of land",
+      "ja": "狭い土地で大量の食料を生み出せるジャガイモの能力は",
+      "children": [
+       {
+        "role": "M",
+        "en": "to produce large amounts of food on small areas of land",
+        "ja": "小さな面積で多くの食料を作り出すという",
+        "note": "ability の内容を示す形容詞的用法",
+        "children": [
+         {
+          "role": "V",
+          "en": "to produce",
+          "ja": "生産する"
+         },
+         {
+          "role": "O",
+          "en": "large amounts of food",
+          "ja": "大量の食料を"
+         },
+         {
+          "role": "M",
+          "en": "on small areas of land",
+          "ja": "狭い土地で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "made",
+      "ja": "した"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを",
+      "note": "ジャガイモを指す"
+     },
+     {
+      "role": "C",
+      "en": "especially valuable to poor families.",
+      "ja": "貧しい家庭にとって特に貴重に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to poor families",
+        "ja": "貧しい家族にとって"
+       }
+      ]
+     }
+    ],
+    "structure": "長い無生物主語は land まで。made it valuable の it は the potato。",
+    "ja": "ジャガイモは狭い土地で大量の食料を生産できるため、貧しい家庭にとって特にありがたい作物だった。",
+    "points": [
+     {
+      "label": "ability to do",
+      "text": "「〜する能力」。ability of doing とはしない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "無生物主語の make",
+      "text": "「S が O を C にした」を「S のため O は C になった」と訳す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Historians believe that its spread contributed to population growth in Europe during the 18th and 19th centuries.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Historians",
+      "ja": "歴史学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that its spread contributed to population growth in Europe during the 18th and 19th centuries.",
+      "ja": "その普及が18、19世紀のヨーロッパの人口増加に寄与した、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "its spread",
+        "ja": "その広まりが"
+       },
+       {
+        "role": "V",
+        "en": "contributed to",
+        "ja": "〜の一因となった"
+       },
+       {
+        "role": "O",
+        "en": "population growth in Europe",
+        "ja": "ヨーロッパの人口増加",
+        "children": [
+         {
+          "role": "M",
+          "en": "in Europe",
+          "ja": "欧州における"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "during the 18th and 19th centuries",
+        "ja": "18世紀と19世紀の間に"
+       }
+      ]
+     }
+    ],
+    "structure": "believe の目的語が that 節。spread は名詞「広まること」。",
+    "ja": "歴史学者は、ジャガイモの普及が18世紀から19世紀にかけてのヨーロッパの人口増加の一因になったと考えている。",
+    "points": [
+     {
+      "label": "spread の品詞",
+      "text": "ここでは名詞。its の後ろに来ていることでわかる",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "contribute to",
+      "text": "「〜に貢献する・〜の一因となる」。to は前置詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "However, dependence on a single crop also brought danger.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "dependence on a single crop",
+      "ja": "単一の作物への依存は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on a single crop",
+        "ja": "1種類の作物への",
+        "note": "dependence は depend on と同じく on をとる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "also brought",
+      "ja": "同時にもたらした"
+     },
+     {
+      "role": "O",
+      "en": "danger.",
+      "ja": "危険を"
+     }
+    ],
+    "structure": "利点の話から危険の話へ切り替える短い文。次の文が具体例。",
+    "ja": "しかし、1つの作物に頼ることは危険ももたらした。",
+    "points": [
+     {
+      "label": "抽象名詞の主語",
+      "text": "「1つの作物に頼ったことで危険も生じた」と動詞的にほどくとわかりやすい",
+      "chapter": "noun"
+     },
+     {
+      "label": "also の含み",
+      "text": "恩恵に加えて、という意味",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In the 1840s, a plant disease destroyed potato harvests in Ireland, causing a terrible famine in which about one million people died and many more were forced to emigrate.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the 1840s,",
+      "ja": "1840年代に、"
+     },
+     {
+      "role": "S",
+      "en": "a plant disease",
+      "ja": "ある植物の病気が"
+     },
+     {
+      "role": "V",
+      "en": "destroyed",
+      "ja": "壊滅させた"
+     },
+     {
+      "role": "O",
+      "en": "potato harvests in Ireland,",
+      "ja": "アイルランドのジャガイモの収穫を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Ireland",
+        "ja": "アイルランドの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "causing a terrible famine in which about one million people died and many more were forced to emigrate.",
+      "ja": "それが恐ろしい飢饉を引き起こし、約100万人が死亡し、さらに多くが移住を余儀なくされた",
+      "note": "結果を表す分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "causing",
+        "ja": "引き起こして"
+       },
+       {
+        "role": "O",
+        "en": "a terrible famine",
+        "ja": "ひどい飢饉を"
+       },
+       {
+        "role": "M",
+        "en": "in which about one million people died and many more were forced to emigrate",
+        "ja": "その飢饉では約100万人が死に、もっと多くが移住させられた",
+        "note": "famine を修飾する関係詞節",
+        "children": [
+         {
+          "role": "M",
+          "en": "in which",
+          "ja": "その飢饉の中で"
+         },
+         {
+          "role": "S",
+          "en": "about one million people",
+          "ja": "およそ100万人が"
+         },
+         {
+          "role": "V",
+          "en": "died",
+          "ja": "死亡した"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "S",
+          "en": "many more",
+          "ja": "さらに多くの人が",
+          "note": "many more people の省略"
+         },
+         {
+          "role": "V",
+          "en": "were forced to emigrate",
+          "ja": "国外移住を強いられた"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後の causing は「そしてそれが…を招いた」。in which 節は and で2つの S+V を含む。",
+    "ja": "1840年代、植物の病気がアイルランドのジャガイモを壊滅させ、大飢饉が起こった。約100万人が亡くなり、さらに多くの人々が国外への移住を余儀なくされた。",
+    "points": [
+     {
+      "label": "結果の分詞構文",
+      "text": ", causing の意味上の主語は前の文の内容全体",
+      "chapter": "participle"
+     },
+     {
+      "label": "be forced to do",
+      "text": "「〜せざるを得ない」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Today, scientists use the lessons of the Irish famine to argue for protecting the genetic diversity of crops.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "現在、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使っている"
+     },
+     {
+      "role": "O",
+      "en": "the lessons of the Irish famine",
+      "ja": "アイルランド飢饉の教訓を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the Irish famine",
+        "ja": "アイルランドの飢饉の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to argue for protecting the genetic diversity of crops.",
+      "ja": "作物の遺伝的多様性を守るべきだと訴えるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to argue for",
+        "ja": "〜に賛成の論を唱えるため",
+        "note": "目的の副詞的用法"
+       },
+       {
+        "role": "O",
+        "en": "protecting the genetic diversity of crops",
+        "ja": "作物の遺伝的な多様性を守ること",
+        "children": [
+         {
+          "role": "V",
+          "en": "protecting",
+          "ja": "保護すること",
+          "note": "前置詞 for の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "the genetic diversity of crops",
+          "ja": "作物の遺伝的多様性を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "use A to do「A を使って〜する」。argue for の for は「〜を支持して」。",
+    "ja": "今日、科学者はアイルランド飢饉の教訓を引き合いに出し、作物の遺伝的多様性を守ることの大切さを訴えている。",
+    "points": [
+     {
+      "label": "argue for と argue against",
+      "text": "for は賛成、against は反対の主張",
+      "chapter": "preposition"
+     },
+     {
+      "label": "to 不定詞の目的用法",
+      "text": "use の目的を示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Farmers in the Andes still grow thousands of potato varieties, and seed banks have been established to preserve them in case new diseases appear.",
+    "pattern": "SVO + SV(受動態)(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers in the Andes",
+      "ja": "アンデスの農民は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the Andes",
+        "ja": "アンデス地方の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "still grow",
+      "ja": "今も栽培している"
+     },
+     {
+      "role": "O",
+      "en": "thousands of potato varieties,",
+      "ja": "何千ものジャガイモの品種を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "seed banks",
+      "ja": "種子銀行が"
+     },
+     {
+      "role": "V",
+      "en": "have been established",
+      "ja": "設立されてきた"
+     },
+     {
+      "role": "M",
+      "en": "to preserve them in case new diseases appear.",
+      "ja": "新しい病気が現れた場合に備えてそれらを保存するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to preserve",
+        "ja": "保存するために"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらの品種を"
+       },
+       {
+        "role": "M",
+        "en": "in case new diseases appear",
+        "ja": "新しい病気が現れた場合に備えて",
+        "children": [
+         {
+          "role": "接",
+          "en": "in case",
+          "ja": "〜する場合に備えて"
+         },
+         {
+          "role": "S",
+          "en": "new diseases",
+          "ja": "新たな病気が"
+         },
+         {
+          "role": "V",
+          "en": "appear",
+          "ja": "現れる",
+          "note": "未来のことでも現在形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で「農家による栽培」と「種子銀行による保存」を並べる。them は品種を指す。",
+    "ja": "アンデスの農家は今も何千種類ものジャガイモを栽培しており、新しい病気が現れた場合に備えて品種を保存するための種子銀行も設立されている。",
+    "points": [
+     {
+      "label": "in case の節は現在形",
+      "text": "条件や時の節と同じく will は使わない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "have been established は「設立されて今もある」",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ]
+ ]
+}

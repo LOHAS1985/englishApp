@@ -1,0 +1,2083 @@
+{
+ "id": "r0127",
+ "paragraphs": [
+  [
+   {
+    "en": "Every day, people perform hundreds of actions without thinking about them, from brushing their teeth to checking their phones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Every day,",
+      "ja": "毎日、",
+      "note": "every day は2語で「毎日」という副詞のかたまり"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "perform",
+      "ja": "行う"
+     },
+     {
+      "role": "O",
+      "en": "hundreds of actions",
+      "ja": "何百もの行動を",
+      "children": [
+       {
+        "role": "M",
+        "en": "hundreds of",
+        "ja": "何百もの",
+        "note": "actions にかかる数量表現"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "without thinking about them,",
+      "ja": "それらについて考えることなく",
+      "note": "them は actions を指す",
+      "children": [
+       {
+        "role": "V",
+        "en": "thinking about",
+        "ja": "考えること",
+        "note": "前置詞 without の後なので動名詞"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらのことを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "from brushing their teeth to checking their phones.",
+      "ja": "歯磨きから携帯電話の確認に至るまで",
+      "note": "actions の幅を例で示す",
+      "children": [
+       {
+        "role": "接",
+        "en": "from",
+        "ja": "〜から",
+        "note": "from A to B で範囲を表す"
+       },
+       {
+        "role": "V",
+        "en": "brushing",
+        "ja": "磨くこと",
+        "note": "from の目的語の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "their teeth",
+        "ja": "自分の歯を"
+       },
+       {
+        "role": "接",
+        "en": "to",
+        "ja": "〜まで"
+       },
+       {
+        "role": "V",
+        "en": "checking",
+        "ja": "確認すること"
+       },
+       {
+        "role": "O",
+        "en": "their phones",
+        "ja": "自分の電話を"
+       }
+      ]
+     }
+    ],
+    "structure": "骨組みは people perform hundreds of actions だけ。後ろに「考えずに」という様子と、from ... to ... の具体例が順に足されている。",
+    "ja": "歯を磨くことから携帯電話を確認することまで、人は毎日、何百もの行動を特に考えずに行っている。",
+    "points": [
+     {
+      "label": "without+動名詞",
+      "text": "「〜することなしに」。without to think とは言えない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "from A to B",
+      "text": "A と B に動名詞を置いて、行動の種類の広さを示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Researchers estimate that around 40 percent of our daily behavior is driven by habits rather than conscious decisions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "estimate",
+      "ja": "推定している"
+     },
+     {
+      "role": "O",
+      "en": "that around 40 percent of our daily behavior is driven by habits rather than conscious decisions.",
+      "ja": "日々の行動の約40%は意識的な決定ではなく習慣に動かされている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "estimate の目的語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "around 40 percent of our daily behavior",
+        "ja": "私たちの日常の行動の約40%は",
+        "children": [
+         {
+          "role": "M",
+          "en": "around",
+          "ja": "およそ",
+          "note": "数字にかかる副詞"
+         },
+         {
+          "role": "M",
+          "en": "of our daily behavior",
+          "ja": "日々の行動のうちの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is driven",
+        "ja": "動かされている"
+       },
+       {
+        "role": "M",
+        "en": "by habits rather than conscious decisions",
+        "ja": "意識的な判断よりむしろ習慣によって",
+        "children": [
+         {
+          "role": "接",
+          "en": "rather than",
+          "ja": "〜ではなく",
+          "note": "habits と conscious decisions を対比する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S estimate [that S is driven by A rather than B]。by は A と B の両方にかかる。",
+    "ja": "研究者の推定では、私たちの日常の行動の約40%は、意識的な決定ではなく習慣によって行われている。",
+    "points": [
+     {
+      "label": "percent of+名詞と動詞の数",
+      "text": "of の後の名詞に動詞を合わせる。behavior は不可算なので is",
+      "chapter": "agreement"
+     },
+     {
+      "label": "A rather than B",
+      "text": "「B というより A」。前の A に重点がある",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Understanding how habits form has therefore become an important area of study in psychology.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Understanding how habits form",
+      "ja": "習慣がどのようにできるかを理解することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Understanding",
+        "ja": "理解すること",
+        "note": "動名詞が主語の中心"
+       },
+       {
+        "role": "O",
+        "en": "how habits form",
+        "ja": "習慣がどう形成されるかを",
+        "note": "疑問詞 how が導く名詞節(間接疑問)",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "habits",
+          "ja": "習慣が"
+         },
+         {
+          "role": "V",
+          "en": "form",
+          "ja": "形づくられる",
+          "note": "自動詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has therefore become",
+      "ja": "そのため〜になった",
+      "children": [
+       {
+        "role": "M",
+        "en": "therefore",
+        "ja": "それゆえ",
+        "note": "前の文の内容を理由として受ける"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "an important area of study in psychology.",
+      "ja": "心理学の重要な研究分野に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of study in psychology",
+        "ja": "心理学における研究の"
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の Understanding から form までが主語。habits form を「習慣の形」と名詞に読まず、「習慣ができる」という S+V と読む。本動詞は has become。",
+    "ja": "そのため、習慣がどのように形成されるのかを解明することは、心理学の重要な研究テーマになっている。",
+    "points": [
+     {
+      "label": "動名詞句の主語は単数扱い",
+      "text": "直前に habits があるが、主語の中心は Understanding なので has",
+      "chapter": "agreement"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "how habits form は「疑問詞+S+V」。how do habits form の形にはしない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Because habits require little mental effort, they allow the brain to save energy for tasks that need careful thought.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because habits require little mental effort,",
+      "ja": "習慣はほとんど頭の労力を必要としないので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "habits",
+        "ja": "習慣は"
+       },
+       {
+        "role": "V",
+        "en": "require",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "little mental effort",
+        "ja": "ごくわずかな精神的努力を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "習慣は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "the brain",
+      "ja": "脳が"
+     },
+     {
+      "role": "C",
+      "en": "to save energy for tasks that need careful thought.",
+      "ja": "注意深く考える必要のある作業のためにエネルギーを取っておくことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to save",
+        "ja": "節約すること"
+       },
+       {
+        "role": "O",
+        "en": "energy",
+        "ja": "エネルギーを"
+       },
+       {
+        "role": "M",
+        "en": "for tasks that need careful thought",
+        "ja": "熟考を要する課題のために",
+        "children": [
+         {
+          "role": "M",
+          "en": "that need careful thought",
+          "ja": "慎重な思考を必要とする",
+          "note": "tasks を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その課題は"
+           },
+           {
+            "role": "V",
+            "en": "need",
+            "ja": "必要とする"
+           },
+           {
+            "role": "O",
+            "en": "careful thought",
+            "ja": "注意深い思考を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節(理由)+ 主節。主節は allow O to do。they は habits を指す。",
+    "ja": "習慣は頭をほとんど使わずに済むため、脳はじっくり考える必要のある課題にエネルギーを回すことができる。",
+    "points": [
+     {
+      "label": "little と a little",
+      "text": "little は「ほとんどない」という否定寄りの意味",
+      "chapter": "adjective"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「S のおかげで O は〜できる」。save は「節約して残す」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The same efficiency, however, means that habits can continue long after they have stopped serving a useful purpose.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The same efficiency,",
+      "ja": "その同じ効率のよさは、",
+      "note": "前の文の「省エネ」を指す"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、",
+      "note": "長所が短所にもなるという転換"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "that habits can continue long after they have stopped serving a useful purpose.",
+      "ja": "習慣は役に立たなくなった後もずっと続くことがある、ということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "habits",
+        "ja": "習慣は"
+       },
+       {
+        "role": "V",
+        "en": "can continue",
+        "ja": "続くことがある"
+       },
+       {
+        "role": "M",
+        "en": "long after they have stopped serving a useful purpose",
+        "ja": "有益な目的を果たさなくなってからずっと後まで",
+        "children": [
+         {
+          "role": "M",
+          "en": "long",
+          "ja": "ずっと",
+          "note": "after を強める"
+         },
+         {
+          "role": "接",
+          "en": "after",
+          "ja": "〜した後"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "have stopped",
+          "ja": "やめてしまった"
+         },
+         {
+          "role": "O",
+          "en": "serving a useful purpose",
+          "ja": "役立つ目的を果たすことを",
+          "note": "stop の後の動名詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The same efficiency means that ... の「無生物主語+means that」。that 節の中に、時の節 long after S V が入る。",
+    "ja": "しかし、この効率のよさは裏を返せば、習慣が何の役にも立たなくなった後も長く続いてしまうことがある、ということでもある。",
+    "points": [
+     {
+      "label": "stop doing と stop to do",
+      "text": "stop serving は「果たすのをやめる」。stop to serve なら「果たすために立ち止まる」になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "after 節の現在完了",
+      "text": "「やめてしまった後」と完了していることをはっきりさせる",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "According to one widely used model, a habit consists of three parts: a cue, a routine, and a reward.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "According to one widely used model,",
+      "ja": "広く使われているあるモデルによれば、",
+      "children": [
+       {
+        "role": "M",
+        "en": "widely used",
+        "ja": "広く使われている",
+        "note": "副詞+過去分詞が model を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a habit",
+      "ja": "習慣は"
+     },
+     {
+      "role": "V",
+      "en": "consists of",
+      "ja": "〜から成る",
+      "note": "2語で1つの動詞のまとまり"
+     },
+     {
+      "role": "O",
+      "en": "three parts:",
+      "ja": "3つの部分から"
+     },
+     {
+      "role": "同格",
+      "en": "a cue, a routine, and a reward.",
+      "ja": "すなわち、きっかけ、ルーティン、報酬",
+      "note": "コロンで three parts の中身を並べる"
+     }
+    ],
+    "structure": "According to で情報源を示し、S consists of O。コロン以下が次の文からの説明の見出しになる。",
+    "ja": "広く用いられているモデルによると、習慣は「きっかけ」「ルーティン」「報酬」の3つの要素で成り立っている。",
+    "points": [
+     {
+      "label": "consist of は受け身にしない",
+      "text": "「〜で構成される」でも is consisted of とは言わない。be composed of なら受け身",
+      "chapter": "voice"
+     },
+     {
+      "label": "複合修飾語の過去分詞",
+      "text": "used は「使われている」という受け身の意味",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The cue is a trigger, such as a time of day or a particular place.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The cue",
+      "ja": "きっかけとは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a trigger, such as a time of day or a particular place.",
+      "ja": "1日のうちの時刻や特定の場所などの引き金",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as a time of day or a particular place",
+        "ja": "たとえば時間帯や特定の場所",
+        "note": "trigger の具体例",
+        "children": [
+         {
+          "role": "M",
+          "en": "of day",
+          "ja": "1日のうちの"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前の文の a cue を The cue で受けて定義する文。such as 以下は例。",
+    "ja": "「きっかけ」とは、時間帯や特定の場所といった、行動の引き金になるもののことである。",
+    "points": [
+     {
+      "label": "a から the へ",
+      "text": "1回目は a cue、2回目は「その3要素のきっかけ」と特定されるので the",
+      "chapter": "article"
+     },
+     {
+      "label": "such as",
+      "text": "A, such as B or C の形で A の例を挙げる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The routine is the behavior itself, and the reward is the benefit that the brain receives, which makes it more likely that the behavior will be repeated.",
+    "pattern": "SVC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The routine",
+      "ja": "ルーティンとは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the behavior itself,",
+      "ja": "行動そのもの"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the reward",
+      "ja": "報酬とは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the benefit that the brain receives, which makes it more likely that the behavior will be repeated.",
+      "ja": "脳が受け取る利益(それによって行動が繰り返される可能性が高まる)",
+      "children": [
+       {
+        "role": "M",
+        "en": "that the brain receives",
+        "ja": "脳が受け取る",
+        "note": "benefit を修飾する目的格の関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その利益を"
+         },
+         {
+          "role": "S",
+          "en": "the brain",
+          "ja": "脳が"
+         },
+         {
+          "role": "V",
+          "en": "receives",
+          "ja": "受け取る"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which makes it more likely that the behavior will be repeated",
+        "ja": "そしてそれがあると、その行動が繰り返されやすくなる",
+        "note": "benefit(を受け取ること)を受ける非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "そのことは"
+         },
+         {
+          "role": "V",
+          "en": "makes",
+          "ja": "〜にする"
+         },
+         {
+          "role": "仮O",
+          "en": "it",
+          "ja": "(後ろの that 節を指す)"
+         },
+         {
+          "role": "C",
+          "en": "more likely",
+          "ja": "より起こりやすく"
+         },
+         {
+          "role": "真O",
+          "en": "that the behavior will be repeated",
+          "ja": "その行動が繰り返されることを",
+          "children": [
+           {
+            "role": "S",
+            "en": "the behavior",
+            "ja": "その行動が"
+           },
+           {
+            "role": "V",
+            "en": "will be repeated",
+            "ja": "繰り返されるだろう"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの定義を並べる。後半は benefit に that 節(関係代名詞)が付き、さらに which 節が足される。which の中は make it C that ... の形式目的語構文。",
+    "ja": "「ルーティン」は行動そのもので、「報酬」は脳が得る利益のことである。この利益があることで、その行動は繰り返されやすくなる。",
+    "points": [
+     {
+      "label": "形式目的語の it",
+      "text": "makes it more likely that ... の it は that 節の代わり。「that 以下をより起こりやすくする」と読む",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "that の後の receives に目的語が欠けている。省略することもできる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Over time, the connection between the cue and the routine becomes so strong that the behavior happens almost automatically.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over time,",
+      "ja": "時がたつにつれて、"
+     },
+     {
+      "role": "S",
+      "en": "the connection between the cue and the routine",
+      "ja": "きっかけとルーティンの結びつきは",
+      "children": [
+       {
+        "role": "M",
+        "en": "between the cue and the routine",
+        "ja": "きっかけと行動の間の",
+        "note": "connection を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "becomes",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "so strong",
+      "ja": "非常に強く",
+      "note": "so ... that の前半"
+     },
+     {
+      "role": "M",
+      "en": "that the behavior happens almost automatically.",
+      "ja": "その結果、行動はほとんど自動的に起こる",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "その結果〜",
+        "note": "so と組になる接続詞"
+       },
+       {
+        "role": "S",
+        "en": "the behavior",
+        "ja": "その行動は"
+       },
+       {
+        "role": "V",
+        "en": "happens",
+        "ja": "起こる"
+       },
+       {
+        "role": "M",
+        "en": "almost automatically",
+        "ja": "ほぼ無意識に"
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語 + becomes + so C that S V。so を見たら後ろの that を予想して読む。",
+    "ja": "時間がたつと、きっかけと行動の結びつきは非常に強くなり、その行動はほとんど自動的に起こるようになる。",
+    "points": [
+     {
+      "label": "so ... that 構文",
+      "text": "「とても…なので〜」。前から「とても強くなり、その結果〜」と訳せる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "between A and B",
+      "text": "2者の間の関係を表し、主語の中心は単数の connection なので becomes",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Brain imaging studies support this model.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Brain imaging studies",
+      "ja": "脳の画像研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Brain imaging",
+        "ja": "脳を画像化する",
+        "note": "imaging は「画像化」という名詞で studies にかかる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "support",
+      "ja": "裏づける"
+     },
+     {
+      "role": "O",
+      "en": "this model.",
+      "ja": "このモデルを"
+     }
+    ],
+    "structure": "短い主張の文。次の文がその根拠の具体的な内容になる。",
+    "ja": "脳の画像を使った研究も、このモデルを裏づけている。",
+    "points": [
+     {
+      "label": "名詞が名詞を修飾",
+      "text": "brain imaging studies は後ろの studies が中心。前の名詞は形容詞のように働く",
+      "chapter": "noun"
+     },
+     {
+      "label": "support の意味",
+      "text": "ここは「支持する・裏づける」。this model は前の3要素のモデル",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When a behavior is new, areas of the brain involved in decision-making are highly active, but as the behavior is repeated, activity shifts to a region deep inside the brain that is associated with automatic actions.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a behavior is new,",
+      "ja": "ある行動が新しいときには、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "a behavior",
+        "ja": "ある行動が"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "new",
+        "ja": "目新しい状態"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "areas of the brain involved in decision-making",
+      "ja": "意思決定に関わる脳の領域は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the brain",
+        "ja": "脳の"
+       },
+       {
+        "role": "M",
+        "en": "involved in decision-making",
+        "ja": "意思決定に関わる",
+        "note": "過去分詞が areas を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "highly active,",
+      "ja": "非常に活発"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "as the behavior is repeated,",
+      "ja": "その行動が繰り返されるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "the behavior",
+        "ja": "その行動が"
+       },
+       {
+        "role": "V",
+        "en": "is repeated",
+        "ja": "繰り返される"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "activity",
+      "ja": "活動は"
+     },
+     {
+      "role": "V",
+      "en": "shifts",
+      "ja": "移る"
+     },
+     {
+      "role": "M",
+      "en": "to a region deep inside the brain that is associated with automatic actions.",
+      "ja": "自動的な行為に関係する脳の奥深くの部位へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "deep inside the brain",
+        "ja": "脳の内側深くにある",
+        "note": "region を後ろから修飾"
+       },
+       {
+        "role": "M",
+        "en": "that is associated with automatic actions",
+        "ja": "自動的な動作と結びついている",
+        "note": "region を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その部位は"
+         },
+         {
+          "role": "V",
+          "en": "is associated with",
+          "ja": "関連づけられている"
+         },
+         {
+          "role": "O",
+          "en": "automatic actions",
+          "ja": "無意識の動作と"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "[When 節, S V C], but [as 節, S V] の対称的な形。前半の主語は involved のかたまりが付いて長く、本動詞は are。後半の that の先行詞は直前の brain ではなく a region。",
+    "ja": "行動が新しいうちは、意思決定に関わる脳の領域が活発に働く。しかし、その行動が繰り返されるにつれて、活動の中心は、自動的な動作に関係する脳の深部の領域へと移っていく。",
+    "points": [
+     {
+      "label": "involved の後置修飾",
+      "text": "areas (that are) involved in ...。involved を本動詞と取ると後ろの are が余る",
+      "chapter": "participle"
+     },
+     {
+      "label": "比例の as",
+      "text": "「〜するにつれて」。shift のような変化の動詞と一緒に使われることが多い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "離れた先行詞",
+      "text": "that is associated with は意味から region を説明すると判断する",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This model helps explain why bad habits are so difficult to break.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This model",
+      "ja": "このモデルは"
+     },
+     {
+      "role": "V",
+      "en": "helps explain",
+      "ja": "説明するのに役立つ",
+      "children": [
+       {
+        "role": "V",
+        "en": "explain",
+        "ja": "説明する",
+        "note": "help の後は to のない原形も使える"
+       }
+      ]
+     },
+     {
+      "role": "O",
+      "en": "why bad habits are so difficult to break.",
+      "ja": "なぜ悪い習慣はやめるのがこれほど難しいのかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "bad habits",
+        "ja": "悪い習慣は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "so difficult to break",
+        "ja": "やめるのがそれほど難しい",
+        "children": [
+         {
+          "role": "M",
+          "en": "to break",
+          "ja": "断ち切るには",
+          "note": "difficult の意味を限定する不定詞。主語の habits が break の目的語にあたる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S helps explain [why S V C]。why 節は間接疑問で、平叙文の語順。",
+    "ja": "このモデルは、悪い習慣をやめるのがなぜこれほど難しいのかを理解する手がかりになる。",
+    "points": [
+     {
+      "label": "help+原形",
+      "text": "helps (to) explain「説明の助けになる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "S is difficult to V",
+      "text": "It is difficult to break bad habits. の目的語を主語にした形",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Simply deciding to stop a behavior often fails because the cue and the expected reward are still present.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Simply deciding to stop a behavior",
+      "ja": "ある行動をやめようと決めるだけのことは",
+      "children": [
+       {
+        "role": "M",
+        "en": "Simply",
+        "ja": "単に",
+        "note": "deciding にかかる"
+       },
+       {
+        "role": "V",
+        "en": "deciding",
+        "ja": "決めること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "to stop a behavior",
+        "ja": "行動をやめることを",
+        "note": "decide は to 不定詞をとる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "often fails",
+      "ja": "失敗することが多い"
+     },
+     {
+      "role": "M",
+      "en": "because the cue and the expected reward are still present.",
+      "ja": "きっかけと期待される報酬がまだそこにあるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the cue and the expected reward",
+        "ja": "きっかけと予期している報酬が",
+        "children": [
+         {
+          "role": "M",
+          "en": "expected",
+          "ja": "期待されている",
+          "note": "過去分詞が reward を前から修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "ある"
+       },
+       {
+        "role": "M",
+        "en": "still",
+        "ja": "依然として"
+       },
+       {
+        "role": "C",
+        "en": "present",
+        "ja": "存在する状態で"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Simply から behavior まで。fail は自動詞で「うまくいかない」。because 節が理由を述べる。",
+    "ja": "ただ行動をやめようと決心するだけでは、きっかけと期待する報酬が残ったままなので、失敗することが多い。",
+    "points": [
+     {
+      "label": "主語の動名詞を条件のように訳す",
+      "text": "「決めるだけでは〜」とすると自然な日本語になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "形容詞 present",
+      "text": "ここは「現在の」ではなく「その場にある」。be present の形で使う",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists suggest that a more effective strategy is to keep the cue and the reward but replace the routine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案している"
+     },
+     {
+      "role": "O",
+      "en": "that a more effective strategy is to keep the cue and the reward but replace the routine.",
+      "ja": "より効果的な方法は、きっかけと報酬はそのままにして行動だけを置き換えることだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a more effective strategy",
+        "ja": "より効果的な戦略は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "to keep the cue and the reward but replace the routine",
+        "ja": "きっかけと報酬を保ち、ルーティンを取り替えること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to keep",
+          "ja": "保つこと",
+          "note": "補語になる名詞的用法"
+         },
+         {
+          "role": "O",
+          "en": "the cue and the reward",
+          "ja": "きっかけと報酬を"
+         },
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "しかし"
+         },
+         {
+          "role": "V",
+          "en": "replace",
+          "ja": "置き換える",
+          "note": "to replace の to が省略"
+         },
+         {
+          "role": "O",
+          "en": "the routine",
+          "ja": "行動を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S is to V1 but V2]。but は keep と replace を対比する。この suggest は「〜だと示唆する」の意味なので、that 節は is のまま。",
+    "ja": "心理学者によれば、もっと効果的な方法は、きっかけと報酬は変えずに、行動だけを別のものに置き換えることだという。",
+    "points": [
+     {
+      "label": "suggest の2つの意味",
+      "text": "「提案する(should/原形)」と「示唆する・述べる(通常の時制)」がある。ここは考えを述べているので is",
+      "chapter": "mood"
+     },
+     {
+      "label": "to の共有",
+      "text": "to keep ... but (to) replace。2つ目の to は省略できる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "For example, a person who snacks when feeling stressed at work might go for a short walk instead, which can also reduce stress.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "a person who snacks when feeling stressed at work",
+      "ja": "職場でストレスを感じると間食する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who snacks when feeling stressed at work",
+        "ja": "仕事中にストレスを感じると間食をする",
+        "note": "person を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "snacks",
+          "ja": "間食する",
+          "note": "snack は「間食する」という動詞"
+         },
+         {
+          "role": "M",
+          "en": "when feeling stressed at work",
+          "ja": "職場でストレスを感じるときに",
+          "note": "when (he or she is) feeling の省略",
+          "children": [
+           {
+            "role": "C",
+            "en": "stressed",
+            "ja": "ストレスを受けた状態に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might go for",
+      "ja": "出かけてもよいだろう"
+     },
+     {
+      "role": "O",
+      "en": "a short walk",
+      "ja": "短い散歩に"
+     },
+     {
+      "role": "M",
+      "en": "instead,",
+      "ja": "代わりに、"
+     },
+     {
+      "role": "M",
+      "en": "which can also reduce stress.",
+      "ja": "その散歩はストレスを減らすこともできる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそれは"
+       },
+       {
+        "role": "V",
+        "en": "can also reduce",
+        "ja": "〜も減らせる"
+       },
+       {
+        "role": "O",
+        "en": "stress",
+        "ja": "ストレスを"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が a person から at work まで続き、本動詞は might go for。文末の which は a short walk (に行くこと)を受ける。",
+    "ja": "たとえば、仕事でストレスを感じると間食してしまう人は、代わりに少し散歩に出るとよいかもしれない。散歩はストレスの軽減にもつながる。",
+    "points": [
+     {
+      "label": "when+現在分詞",
+      "text": "接続詞の後の「主語+be」が省略された形",
+      "chapter": "participle"
+     },
+     {
+      "label": "控えめな提案の might",
+      "text": "「〜してみるのもよい」。断定せずに例を示す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Changing the environment can also help.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Changing the environment",
+      "ja": "環境を変えることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Changing",
+        "ja": "変えること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "the environment",
+        "ja": "周りの環境を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also help.",
+      "ja": "役立つこともある",
+      "note": "help は自動詞「効果がある」"
+     }
+    ],
+    "structure": "目的語のない help で終わる短い文。also は、行動の置き換えに加えて別の方法があることを示す。",
+    "ja": "環境を変えることも効果がある。",
+    "points": [
+     {
+      "label": "自動詞の help",
+      "text": "「助けになる・役に立つ」。何に役立つかは文脈(悪習を断つこと)から補う",
+      "chapter": "verb"
+     },
+     {
+      "label": "can の意味",
+      "text": "「〜することがありうる」という可能性",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "For instance, someone who wants to stop checking their phone late at night might charge it in another room, removing the cue entirely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For instance,",
+      "ja": "例を挙げると、"
+     },
+     {
+      "role": "S",
+      "en": "someone who wants to stop checking their phone late at night",
+      "ja": "夜遅くに携帯電話を見るのをやめたい人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who wants to stop checking their phone late at night",
+        "ja": "深夜のスマホ確認をやめたいと思っている",
+        "note": "someone を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "wants",
+          "ja": "望む"
+         },
+         {
+          "role": "O",
+          "en": "to stop checking their phone late at night",
+          "ja": "夜更けに電話を見るのをやめることを",
+          "children": [
+           {
+            "role": "V",
+            "en": "checking",
+            "ja": "確認すること",
+            "note": "stop の目的語の動名詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might charge",
+      "ja": "充電するとよいかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを",
+      "note": "phone を指す"
+     },
+     {
+      "role": "M",
+      "en": "in another room,",
+      "ja": "別の部屋で"
+     },
+     {
+      "role": "M",
+      "en": "removing the cue entirely.",
+      "ja": "そうしてきっかけを完全に取り除く",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "removing",
+        "ja": "取り除いて"
+       },
+       {
+        "role": "O",
+        "en": "the cue",
+        "ja": "きっかけを"
+       },
+       {
+        "role": "M",
+        "en": "entirely",
+        "ja": "すっかり"
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語 + might charge it。コンマ以下の removing は、そうすることで生じる結果を表す。",
+    "ja": "たとえば、深夜にスマートフォンを見るのをやめたい人は、別の部屋で充電するとよいかもしれない。そうすればきっかけそのものがなくなる。",
+    "points": [
+     {
+      "label": "結果を表す分詞構文",
+      "text": ", removing は and this removes と考え、「そうすることで〜」と訳す",
+      "chapter": "participle"
+     },
+     {
+      "label": "単数の their",
+      "text": "someone を受けて性別を限定せず their を使う",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Researchers note that people who appear to have strong self-control often succeed simply because they arrange their surroundings to avoid temptation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "note",
+      "ja": "指摘している"
+     },
+     {
+      "role": "O",
+      "en": "that people who appear to have strong self-control often succeed simply because they arrange their surroundings to avoid temptation.",
+      "ja": "自制心が強そうに見える人がうまくいくのは、誘惑を避けられるように周囲を整えているからにすぎないことが多い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who appear to have strong self-control",
+        "ja": "強い自制心をもつように見える人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who appear to have strong self-control",
+          "ja": "自制心が強いように見える",
+          "note": "people を修飾",
+          "children": [
+           {
+            "role": "V",
+            "en": "appear to have",
+            "ja": "持っているように見える"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "often succeed",
+        "ja": "しばしば成功する"
+       },
+       {
+        "role": "M",
+        "en": "simply because they arrange their surroundings to avoid temptation",
+        "ja": "ただ単に誘惑を避けるよう環境を整えているから",
+        "children": [
+         {
+          "role": "M",
+          "en": "simply",
+          "ja": "単に",
+          "note": "because 節全体にかかる"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "arrange",
+          "ja": "整える"
+         },
+         {
+          "role": "O",
+          "en": "their surroundings",
+          "ja": "自分の身の回りを"
+         },
+         {
+          "role": "M",
+          "en": "to avoid temptation",
+          "ja": "誘惑を避けるために",
+          "note": "目的の副詞的用法"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "note [that S(people who ...)V because S V O]。that 節の本動詞は appear ではなく succeed。",
+    "ja": "研究者によると、自制心が強いように見える人がうまくいくのは、多くの場合、単に誘惑を避けられるように身の回りを整えているからだという。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜するように見える」。実際の自制心とは別だという含みがある",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "simply because",
+      "text": "「単に〜だから」。意志の強さが理由ではないと言っている",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research also challenges the popular belief that it takes 21 days to form a new habit.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research",
+      "ja": "研究は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "challenges",
+      "ja": "疑問を投げかける"
+     },
+     {
+      "role": "O",
+      "en": "the popular belief that it takes 21 days to form a new habit.",
+      "ja": "新しい習慣の形成には21日かかるという通説に",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that it takes 21 days to form a new habit",
+        "ja": "習慣づくりには21日かかるという",
+        "note": "belief の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "仮S",
+          "en": "it",
+          "ja": "(to 以下を指す)"
+         },
+         {
+          "role": "V",
+          "en": "takes",
+          "ja": "必要とする"
+         },
+         {
+          "role": "O",
+          "en": "21 days",
+          "ja": "21日を"
+         },
+         {
+          "role": "真S",
+          "en": "to form a new habit",
+          "ja": "新しい習慣を作ること"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "challenge の目的語は the popular belief で、その内容が that 節。節の中は It takes 時間 to do の構文。",
+    "ja": "また、新しい習慣が身につくには21日かかるという広く信じられている説も、研究によって疑問視されている。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "that の後が欠けのない完全な文なので、関係代名詞ではなく belief の内容を表す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "It takes 期間 to do",
+      "text": "「〜するのに…かかる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "A study at a university in London found that, on average, participants needed 66 days before a new behavior became automatic, and the time ranged widely from 18 to 254 days depending on the person and the behavior.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A study at a university in London",
+      "ja": "ロンドンのある大学の研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "at a university in London",
+        "ja": "ロンドンの大学で行われた"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that, on average, participants needed 66 days before a new behavior became automatic,",
+      "ja": "参加者は新しい行動が自動的になるまで平均66日を要した、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "on average",
+        "ja": "平均して"
+       },
+       {
+        "role": "S",
+        "en": "participants",
+        "ja": "参加者は"
+       },
+       {
+        "role": "V",
+        "en": "needed",
+        "ja": "必要とした"
+       },
+       {
+        "role": "O",
+        "en": "66 days",
+        "ja": "66日を"
+       },
+       {
+        "role": "M",
+        "en": "before a new behavior became automatic",
+        "ja": "新しい行動が自動化するまでに",
+        "children": [
+         {
+          "role": "S",
+          "en": "a new behavior",
+          "ja": "新しい行動が"
+         },
+         {
+          "role": "V",
+          "en": "became",
+          "ja": "なった"
+         },
+         {
+          "role": "C",
+          "en": "automatic",
+          "ja": "自動的に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "the time ranged widely from 18 to 254 days depending on the person and the behavior.",
+      "ja": "その期間は人や行動によって18日から254日まで大きく幅があった、と",
+      "note": "2つ目の節",
+      "children": [
+       {
+        "role": "S",
+        "en": "the time",
+        "ja": "かかる時間は"
+       },
+       {
+        "role": "V",
+        "en": "ranged",
+        "ja": "幅があった"
+       },
+       {
+        "role": "M",
+        "en": "widely",
+        "ja": "大きく"
+       },
+       {
+        "role": "M",
+        "en": "from 18 to 254 days",
+        "ja": "18日から254日まで"
+       },
+       {
+        "role": "M",
+        "en": "depending on the person and the behavior",
+        "ja": "人と行動の内容によって"
+       }
+      ]
+     }
+    ],
+    "structure": "found の目的語が「that 節 and 節」の2つ(2つ目は that が省かれた形)。コンマに挟まれた on average はいったん飛ばして that participants needed と読む。",
+    "ja": "ロンドンのある大学の研究では、新しい行動が自然にできるようになるまで参加者は平均66日を要し、その期間は人と行動の内容によって18日から254日まで大きく異なることがわかった。",
+    "points": [
+     {
+      "label": "depending on",
+      "text": "「〜に応じて」。分詞の形だが前置詞のように使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "range from A to B",
+      "text": "「A から B の範囲に及ぶ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Encouragingly, the researchers found that missing a single day did not significantly affect the process.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Encouragingly,",
+      "ja": "心強いことに、",
+      "note": "文全体への話し手の評価"
+     },
+     {
+      "role": "S",
+      "en": "the researchers",
+      "ja": "その研究者たちは"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "わかった"
+     },
+     {
+      "role": "O",
+      "en": "that missing a single day did not significantly affect the process.",
+      "ja": "1日抜かしても過程に大きな影響はなかった、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "missing a single day",
+        "ja": "たった1日を抜かすことは",
+        "children": [
+         {
+          "role": "V",
+          "en": "missing",
+          "ja": "欠かすこと",
+          "note": "動名詞が節の主語"
+         },
+         {
+          "role": "O",
+          "en": "a single day",
+          "ja": "1日だけを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "did not significantly affect",
+        "ja": "大きくは影響しなかった"
+       },
+       {
+        "role": "O",
+        "en": "the process",
+        "ja": "習慣形成の過程に"
+       }
+      ]
+     }
+    ],
+    "structure": "S found [that 動名詞句 V O]。文頭の副詞は「これは励みになる話だが」と文全体にかかる。",
+    "ja": "心強いことに、研究者たちは、1日くらい抜けても習慣づくりに大きな影響はないことも突き止めた。",
+    "points": [
+     {
+      "label": "文修飾の副詞",
+      "text": "Encouragingly は動詞ではなく文全体を修飾し、It is encouraging that ... の意味",
+      "chapter": "adverb"
+     },
+     {
+      "label": "affect と effect",
+      "text": "affect は動詞「影響する」、effect は主に名詞「影響」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "This suggests that people trying to build new habits should not give up if they occasionally fail, but should focus on being consistent over the long term.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは",
+      "note": "前の文の発見を指す"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that people trying to build new habits should not give up if they occasionally fail, but should focus on being consistent over the long term.",
+      "ja": "新しい習慣を作ろうとしている人は、時々失敗してもあきらめず、長い目で続けることに集中すべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people trying to build new habits",
+        "ja": "新しい習慣を身につけようとしている人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "trying to build new habits",
+          "ja": "新習慣を作ろうとしている",
+          "note": "現在分詞が people を後ろから修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "should not give up",
+        "ja": "あきらめるべきではなく"
+       },
+       {
+        "role": "M",
+        "en": "if they occasionally fail",
+        "ja": "たまに失敗したとしても",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その人たちが"
+         },
+         {
+          "role": "V",
+          "en": "fail",
+          "ja": "失敗する"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "むしろ",
+        "note": "not A but B の形"
+       },
+       {
+        "role": "V",
+        "en": "should focus on",
+        "ja": "専念すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "being consistent over the long term",
+        "ja": "長期的に一貫していることに",
+        "children": [
+         {
+          "role": "V",
+          "en": "being",
+          "ja": "〜であること",
+          "note": "前置詞 on の後の動名詞"
+         },
+         {
+          "role": "C",
+          "en": "consistent",
+          "ja": "継続的な状態"
+         },
+         {
+          "role": "M",
+          "en": "over the long term",
+          "ja": "長期にわたって"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "This suggests [that S should not V1, but should V2]。but の後の should の主語は people のまま。",
+    "ja": "このことから、新しい習慣を身につけようとしている人は、時々失敗してもあきらめるのではなく、長い目で見て継続することを心がけるべきだといえる。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "people (who are) trying ...。trying は本動詞ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "be+形容詞の動名詞",
+      "text": "前置詞の後で形容詞を使うときは being consistent とする",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some experts also recommend linking a new habit to an existing one, such as doing a few minutes of stretching immediately after brushing one's teeth each morning, so that the old routine serves as a reliable cue.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "linking a new habit to an existing one, such as doing a few minutes of stretching immediately after brushing one's teeth each morning,",
+      "ja": "新しい習慣を既存の習慣に結びつけることを(毎朝歯磨きの直後に数分ストレッチするなど)",
+      "children": [
+       {
+        "role": "V",
+        "en": "linking",
+        "ja": "結びつけること",
+        "note": "recommend の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a new habit",
+        "ja": "新しい習慣を"
+       },
+       {
+        "role": "M",
+        "en": "to an existing one",
+        "ja": "すでにある習慣に",
+        "note": "one は habit の代わり"
+       },
+       {
+        "role": "M",
+        "en": "such as doing a few minutes of stretching immediately after brushing one's teeth each morning",
+        "ja": "たとえば毎朝歯を磨いたすぐ後に数分のストレッチをすること",
+        "children": [
+         {
+          "role": "V",
+          "en": "doing",
+          "ja": "すること",
+          "note": "such as の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "a few minutes of stretching",
+          "ja": "数分間のストレッチを"
+         },
+         {
+          "role": "M",
+          "en": "immediately after brushing one's teeth each morning",
+          "ja": "毎朝の歯磨きの直後に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the old routine serves as a reliable cue.",
+      "ja": "古い習慣が確実なきっかけになるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "the old routine",
+        "ja": "以前からの習慣が"
+       },
+       {
+        "role": "V",
+        "en": "serves as",
+        "ja": "〜の役割を果たす"
+       },
+       {
+        "role": "O",
+        "en": "a reliable cue",
+        "ja": "頼れるきっかけの"
+       }
+      ]
+     }
+    ],
+    "structure": "recommend linking A to B。such as ... each morning の長い例を飛ばすと、so that が linking の目的を述べていることがわかる。",
+    "ja": "また、毎朝歯を磨いた直後に数分ストレッチをするなど、新しい習慣を今ある習慣に結びつけて、古い習慣が確かなきっかけになるようにすることを勧める専門家もいる。",
+    "points": [
+     {
+      "label": "so that の目的節",
+      "text": "「〜するために」。can や will を伴うことも、現在形のこともある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "代名詞 one",
+      "text": "an existing one は an existing habit。同じ名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

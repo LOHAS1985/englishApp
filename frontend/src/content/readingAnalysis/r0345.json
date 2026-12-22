@@ -1,0 +1,1807 @@
+{
+ "id": "r0345",
+ "paragraphs": [
+  [
+   {
+    "en": "In 1915, Albert Einstein proposed that gravity is not a force pulling objects together but a curvature of space and time caused by mass.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In 1915,",
+      "ja": "1915年に、"
+     },
+     {
+      "role": "S",
+      "en": "Albert Einstein",
+      "ja": "アルベルト・アインシュタインは"
+     },
+     {
+      "role": "V",
+      "en": "proposed",
+      "ja": "提唱した"
+     },
+     {
+      "role": "O",
+      "en": "that gravity is not a force pulling objects together but a curvature of space and time caused by mass.",
+      "ja": "重力は物を引き寄せる力ではなく、質量が引き起こす時空のゆがみだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "gravity",
+        "ja": "重力は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not a force pulling objects together",
+        "ja": "物体を引き合わせる力ではなく",
+        "note": "not A but B の A",
+        "children": [
+         {
+          "role": "M",
+          "en": "pulling objects together",
+          "ja": "物どうしを引き寄せる",
+          "note": "現在分詞句が force を修飾"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "a curvature of space and time caused by mass.",
+        "ja": "質量が生む空間と時間の曲がり",
+        "note": "not A but B の B",
+        "children": [
+         {
+          "role": "M",
+          "en": "of space and time",
+          "ja": "時空の"
+         },
+         {
+          "role": "M",
+          "en": "caused by mass.",
+          "ja": "質量によって生じる",
+          "note": "過去分詞句が curvature を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S proposed that S is not A but B。A には現在分詞、B には過去分詞の後置修飾が付き、形が対になる。",
+    "ja": "1915年、アルベルト・アインシュタインは、重力とは物体どうしを引き寄せる力ではなく、質量によって生じる時空のゆがみであると提唱した。",
+    "points": [
+     {
+      "label": "時制の一致をしない現在形",
+      "text": "主節が過去でも、理論の内容は普遍の主張なので is のまま",
+      "chapter": "tense"
+     },
+     {
+      "label": "pulling と caused",
+      "text": "能動の意味は現在分詞、受動の意味は過去分詞",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "One consequence of his theory is that violent events, such as two black holes colliding, should send out ripples that travel across the universe at the speed of light.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One consequence of his theory",
+      "ja": "彼の理論の帰結の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of his theory",
+        "ja": "彼の学説の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that violent events, such as two black holes colliding, should send out ripples that travel across the universe at the speed of light.",
+      "ja": "2つのブラックホールの衝突のような激しい出来事が、光速で宇宙を伝わるさざ波を放つはずだということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "violent events,",
+        "ja": "激烈な現象は"
+       },
+       {
+        "role": "M",
+        "en": "such as two black holes colliding,",
+        "ja": "たとえば2つのブラックホールがぶつかるような",
+        "note": "events の例",
+        "children": [
+         {
+          "role": "S",
+          "en": "two black holes",
+          "ja": "2つのブラックホールが",
+          "note": "動名詞 colliding の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "colliding,",
+          "ja": "衝突すること"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "should send out",
+        "ja": "送り出すはずだ",
+        "note": "should は理論上の推量"
+       },
+       {
+        "role": "O",
+        "en": "ripples that travel across the universe at the speed of light.",
+        "ja": "光の速さで宇宙を進む波紋を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that travel across the universe at the speed of light.",
+          "ja": "宇宙を横切って光速で伝わる",
+          "note": "ripples を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "そのさざ波は"
+           },
+           {
+            "role": "V",
+            "en": "travel",
+            "ja": "進む"
+           },
+           {
+            "role": "M",
+            "en": "across the universe",
+            "ja": "宇宙全体を渡って"
+           },
+           {
+            "role": "M",
+            "en": "at the speed of light.",
+            "ja": "光の速度で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is that節。節の主語 violent events の後に例示の挿入があり、動詞は should send out。",
+    "ja": "彼の理論から導かれることの一つは、2つのブラックホールの衝突のような激しい出来事があれば、光の速さで宇宙を伝わる波紋が生じるはずだ、ということである。",
+    "points": [
+     {
+      "label": "推量の should",
+      "text": "「理屈からいって〜はずだ」",
+      "chapter": "modal"
+     },
+     {
+      "label": "such as + 名詞 + -ing",
+      "text": "two black holes colliding は「2つのブラックホールが衝突すること」という動名詞のまとまり",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "For a century, these gravitational waves remained a prediction.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For a century,",
+      "ja": "100年の間、"
+     },
+     {
+      "role": "S",
+      "en": "these gravitational waves",
+      "ja": "こうした重力波は"
+     },
+     {
+      "role": "V",
+      "en": "remained",
+      "ja": "〜のままだった"
+     },
+     {
+      "role": "C",
+      "en": "a prediction.",
+      "ja": "1つの予言"
+     }
+    ],
+    "structure": "remain + 名詞で「〜のままである」。前の文の ripples を gravitational waves と言い換えている。",
+    "ja": "100年もの間、この重力波は理論上の予測にとどまっていた。",
+    "points": [
+     {
+      "label": "remain C",
+      "text": "C には形容詞だけでなく名詞も来る",
+      "chapter": "verb"
+     },
+     {
+      "label": "期間の for",
+      "text": "「〜の間」。長さを表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Physicists could not detect them because the stretching they cause is incredibly small.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Physicists",
+      "ja": "物理学者は"
+     },
+     {
+      "role": "V",
+      "en": "could not detect",
+      "ja": "検出できなかった"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを"
+     },
+     {
+      "role": "M",
+      "en": "because the stretching they cause is incredibly small.",
+      "ja": "それが引き起こす伸びが信じられないほど小さいから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the stretching they cause",
+        "ja": "それらが生む伸びは",
+        "children": [
+         {
+          "role": "M",
+          "en": "they cause",
+          "ja": "重力波が引き起こす",
+          "note": "目的格の関係代名詞の省略",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "重力波が"
+           },
+           {
+            "role": "V",
+            "en": "cause",
+            "ja": "引き起こす"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "incredibly small.",
+        "ja": "途方もなく小さい"
+       }
+      ]
+     }
+    ],
+    "structure": "because 節の主語は the stretching + (that) they cause。cause の直後の is が節の動詞。",
+    "ja": "重力波がもたらす空間の伸び縮みは途方もなく小さいため、物理学者はそれを検出できなかった。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "the stretching (that) they cause is ... と動詞が続けて現れる",
+      "chapter": "relative"
+     },
+     {
+      "label": "一般的な性質の現在形",
+      "text": "主節は過去でも、波の性質は今も同じなので is",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Even a wave strong enough to matter would change the length of a four-kilometer instrument by less than the width of a proton.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even a wave strong enough to matter",
+      "ja": "影響が出るほど強い波でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "〜でさえ",
+        "note": "a wave を強調"
+       },
+       {
+        "role": "M",
+        "en": "strong enough to matter",
+        "ja": "問題になるほど十分に強い",
+        "note": "形容詞句が wave を後ろから修飾",
+        "children": [
+         {
+          "role": "C",
+          "en": "strong enough",
+          "ja": "十分に強い"
+         },
+         {
+          "role": "M",
+          "en": "to matter",
+          "ja": "意味を持つほどに",
+          "note": "enough to do"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "would change",
+      "ja": "変えるにすぎないだろう"
+     },
+     {
+      "role": "O",
+      "en": "the length of a four-kilometer instrument",
+      "ja": "4キロの装置の長さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a four-kilometer instrument",
+        "ja": "長さ4キロの装置の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by less than the width of a proton.",
+      "ja": "陽子の幅より小さい量だけ",
+      "note": "by は変化の差",
+      "children": [
+       {
+        "role": "M",
+        "en": "less than the width of a proton.",
+        "ja": "陽子1個の幅未満"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Even a wave + strong enough to matter。would は「もし届いたとしても」という仮定。by 以下が変化の大きさ。",
+    "ja": "意味のあるほど強い波でさえ、長さ4キロの装置を陽子の幅より小さい分しか変化させない。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "change A by B は「A を B だけ変える」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "形容詞 + enough to do",
+      "text": "enough は形容詞の後ろに置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "主語に含まれる仮定の would",
+      "text": "主語が「仮にそういう波があれば」という条件の働きをする",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Their discovery in 2015 confirmed one of the most unusual predictions of modern physics.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their discovery in 2015",
+      "ja": "2015年のその発見は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in 2015",
+        "ja": "2015年の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "confirmed",
+      "ja": "裏づけた"
+     },
+     {
+      "role": "O",
+      "en": "one of the most unusual predictions of modern physics.",
+      "ja": "現代物理学で最も異例の予言の1つを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most unusual predictions",
+        "ja": "非常に風変わりな予言のうちの"
+       },
+       {
+        "role": "M",
+        "en": "of modern physics.",
+        "ja": "現代の物理学の"
+       }
+      ]
+     }
+    ],
+    "structure": "Their は重力波を指し、「重力波の発見」という意味になる。one of the 最上級 + 複数名詞。",
+    "ja": "2015年に重力波が発見され、現代物理学の中でもとりわけ驚くべき予言の一つが裏づけられた。",
+    "points": [
+     {
+      "label": "所有格の目的格的な意味",
+      "text": "their discovery は「それらを発見すること」で、重力波が発見される側",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "無生物主語",
+      "text": "発見が予言を確認した、は「発見によって確認された」と訳せる",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Detecting such a tiny change requires an instrument of extraordinary sensitivity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Detecting such a tiny change",
+      "ja": "これほど微小な変化を検出することは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Detecting",
+        "ja": "検出すること"
+       },
+       {
+        "role": "O",
+        "en": "such a tiny change",
+        "ja": "そんなに小さな変化を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "an instrument of extraordinary sensitivity.",
+      "ja": "並外れた感度の装置を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of extraordinary sensitivity.",
+        "ja": "驚くほど高感度の",
+        "note": "of + 抽象名詞で性質を表す"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞句が主語で単数扱い(requires)。such a + 形容詞 + 名詞の語順に注意。",
+    "ja": "これほど小さな変化をとらえるには、並外れて感度の高い装置が必要になる。",
+    "points": [
+     {
+      "label": "such a tiny change",
+      "text": "such は冠詞 a の前に置く。so なら so tiny a change",
+      "chapter": "adjective"
+     },
+     {
+      "label": "of + 抽象名詞",
+      "text": "an instrument of sensitivity で「感度を持つ装置」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Modern detectors use two long arms set at right angles, through which laser beams travel.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Modern detectors",
+      "ja": "現代の検出器は"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "two long arms set at right angles, through which laser beams travel.",
+      "ja": "直角に配置され、中をレーザー光が進む2本の長い腕を",
+      "children": [
+       {
+        "role": "M",
+        "en": "set at right angles,",
+        "ja": "直角に置かれた",
+        "note": "過去分詞句が arms を修飾"
+       },
+       {
+        "role": "M",
+        "en": "through which laser beams travel.",
+        "ja": "その中をレーザー光線が通る",
+        "note": "前置詞 + 関係代名詞で arms を説明",
+        "children": [
+         {
+          "role": "M",
+          "en": "through which",
+          "ja": "その中を通って",
+          "note": "which は arms"
+         },
+         {
+          "role": "S",
+          "en": "laser beams",
+          "ja": "レーザー光が"
+         },
+         {
+          "role": "V",
+          "en": "travel.",
+          "ja": "進む"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "two long arms に、set ...(分詞)と through which ...(関係詞節)の2つの説明が付く。set は過去分詞で、動詞は use。",
+    "ja": "現代の検出器は、直角に配置した2本の長い腕を使い、その中をレーザー光が進む。",
+    "points": [
+     {
+      "label": "前置詞 + which",
+      "text": "travel through the arms の through が which の前に出た形",
+      "chapter": "relative"
+     },
+     {
+      "label": "set の活用",
+      "text": "set - set - set。ここは「置かれた」という過去分詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When a gravitational wave passes, it slightly lengthens one arm while shortening the other, which changes the pattern of light when the beams are recombined.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a gravitational wave passes,",
+      "ja": "重力波が通過すると、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "a gravitational wave",
+        "ja": "重力波が"
+       },
+       {
+        "role": "V",
+        "en": "passes,",
+        "ja": "通り過ぎる"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "その波は"
+     },
+     {
+      "role": "V",
+      "en": "slightly lengthens",
+      "ja": "わずかに伸ばす"
+     },
+     {
+      "role": "O",
+      "en": "one arm",
+      "ja": "一方の腕を"
+     },
+     {
+      "role": "M",
+      "en": "while shortening the other,",
+      "ja": "他方を縮めながら",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜する一方で"
+       },
+       {
+        "role": "V",
+        "en": "shortening",
+        "ja": "短くする",
+        "note": "分詞(it is が省略)"
+       },
+       {
+        "role": "O",
+        "en": "the other,",
+        "ja": "もう一方の腕を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which changes the pattern of light when the beams are recombined.",
+      "ja": "そのことが、光線を再び重ねたときの光の模様を変える",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "腕の長さが変わること"
+       },
+       {
+        "role": "V",
+        "en": "changes",
+        "ja": "変える"
+       },
+       {
+        "role": "O",
+        "en": "the pattern of light",
+        "ja": "光の模様を"
+       },
+       {
+        "role": "M",
+        "en": "when the beams are recombined.",
+        "ja": "光線が再び合わさるときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜するとき"
+         },
+         {
+          "role": "S",
+          "en": "the beams",
+          "ja": "光線が"
+         },
+         {
+          "role": "V",
+          "en": "are recombined.",
+          "ja": "再び合成される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S V O + while -ing + , which ...。which は前の「片方を伸ばし片方を縮めること」全体を指し、単数扱い。",
+    "ja": "重力波が通ると、片方の腕がわずかに伸び、もう片方は縮むため、光線を再び合わせたときの光の模様が変化する。",
+    "points": [
+     {
+      "label": "one と the other",
+      "text": "2本のうちの一方と残りの一方",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "while + -ing",
+      "text": "接続詞の後で主語と be を省いた形",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The problem is that many other things also disturb the instrument, such as passing trucks, seismic vibrations, and even changes in air pressure.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The problem",
+      "ja": "問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that many other things also disturb the instrument, such as passing trucks, seismic vibrations, and even changes in air pressure.",
+      "ja": "通るトラックや地震の振動、気圧の変化までも、ほかの多くのものが装置を乱すこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many other things",
+        "ja": "ほかの多くのものが"
+       },
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "同様に"
+       },
+       {
+        "role": "V",
+        "en": "disturb",
+        "ja": "妨害する"
+       },
+       {
+        "role": "O",
+        "en": "the instrument,",
+        "ja": "その装置を"
+       },
+       {
+        "role": "M",
+        "en": "such as passing trucks, seismic vibrations, and even changes in air pressure.",
+        "ja": "たとえば走行中のトラック、地震性の振動、さらには気圧の変化など",
+        "note": "主語 things の例",
+        "children": [
+         {
+          "role": "M",
+          "en": "passing",
+          "ja": "通過する",
+          "note": "現在分詞が trucks を修飾"
+         },
+         {
+          "role": "M",
+          "en": "in air pressure.",
+          "ja": "気圧における",
+          "note": "changes の中身"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The problem is that S V O の形。文末の such as 以下は、直前の instrument ではなく many other things の例。",
+    "ja": "問題は、通り過ぎるトラック、地面の振動、さらには気圧の変化といった、ほかの多くのものも装置を揺さぶることである。",
+    "points": [
+     {
+      "label": "離れた例示",
+      "text": "such as が指す名詞は意味で判断する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "even の強調",
+      "text": "「気圧の変化さえも」と、意外な例を挙げる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Scientists must therefore separate the real signal from this noise, which is why the detectors are built in remote locations and isolated from the ground.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "must therefore separate",
+      "ja": "したがって分離しなければならない"
+     },
+     {
+      "role": "O",
+      "en": "the real signal",
+      "ja": "本物の信号を"
+     },
+     {
+      "role": "M",
+      "en": "from this noise,",
+      "ja": "この雑音から"
+     },
+     {
+      "role": "M",
+      "en": "which is why the detectors are built in remote locations and isolated from the ground.",
+      "ja": "そのため検出器は人里離れた場所に建てられ、地面から遮断されている",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それが",
+        "note": "前の「分離しなければならないこと」"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "why the detectors are built in remote locations and isolated from the ground.",
+        "ja": "〜である理由",
+        "children": [
+         {
+          "role": "接",
+          "en": "why",
+          "ja": "なぜ〜か(〜する理由)"
+         },
+         {
+          "role": "S",
+          "en": "the detectors",
+          "ja": "検出器が"
+         },
+         {
+          "role": "V",
+          "en": "are built",
+          "ja": "建設される"
+         },
+         {
+          "role": "M",
+          "en": "in remote locations",
+          "ja": "遠隔の地に"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "isolated",
+          "ja": "切り離される",
+          "note": "are が省略"
+         },
+         {
+          "role": "M",
+          "en": "from the ground.",
+          "ja": "地面から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "separate A from B。, which is why ... は「だから〜なのだ」という定型の展開。",
+    "ja": "そのため科学者は本物の信号を雑音から選り分けなければならず、だからこそ検出器は遠隔地に建てられ、地面の揺れが伝わらないようになっている。",
+    "points": [
+     {
+      "label": "which is why",
+      "text": "前が理由、why の後が結果。which is because だと逆になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "separate A from B",
+      "text": "from は切り離す相手",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Engineers also measure the background noise for months before a run, so that they know what an ordinary day looks like.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "measure",
+      "ja": "測定する"
+     },
+     {
+      "role": "O",
+      "en": "the background noise",
+      "ja": "背景の雑音を"
+     },
+     {
+      "role": "M",
+      "en": "for months before a run,",
+      "ja": "観測の実施前の何か月もの間",
+      "children": [
+       {
+        "role": "M",
+        "en": "before a run,",
+        "ja": "観測期間の前に",
+        "note": "run は「(装置の)運転期間」"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that they know what an ordinary day looks like.",
+      "ja": "普段の日がどんな状態かを把握できるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "技術者が"
+       },
+       {
+        "role": "V",
+        "en": "know",
+        "ja": "知る"
+       },
+       {
+        "role": "O",
+        "en": "what an ordinary day looks like.",
+        "ja": "通常の日がどのように見えるかを",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "どんなものに",
+          "note": "like の目的語"
+         },
+         {
+          "role": "S",
+          "en": "an ordinary day",
+          "ja": "普通の日が"
+         },
+         {
+          "role": "V",
+          "en": "looks like.",
+          "ja": "〜のように見える"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O + 期間 + so that 節。what A looks like で「A がどんな様子か」。",
+    "ja": "技術者はまた、観測を始める前の数か月間、背景雑音を測定し、ふだんの日の状態を把握しておく。",
+    "points": [
+     {
+      "label": "what ... look like",
+      "text": "様子を尋ねる形の間接疑問。how ... looks like とは言わない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "so that S V",
+      "text": "目的を表す。can を使わず現在形にすることもある",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Noise removal has become the central challenge.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Noise removal",
+      "ja": "雑音の除去は"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なっている"
+     },
+     {
+      "role": "C",
+      "en": "the central challenge.",
+      "ja": "中心的な課題に"
+     }
+    ],
+    "structure": "段落の主題文。Noise removal は「noise を remove すること」を名詞にまとめた表現。",
+    "ja": "雑音を取り除くことが、最も重要な課題になっている。",
+    "points": [
+     {
+      "label": "名詞 + 名詞",
+      "text": "noise removal は「雑音の除去」。前の名詞が目的語の関係",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Teams compare data from detectors that are thousands of kilometers apart, since a true wave should appear at nearly the same moment in each.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teams",
+      "ja": "研究チームは"
+     },
+     {
+      "role": "V",
+      "en": "compare",
+      "ja": "比較する"
+     },
+     {
+      "role": "O",
+      "en": "data from detectors that are thousands of kilometers apart,",
+      "ja": "何千キロも離れた検出器のデータを",
+      "children": [
+       {
+        "role": "M",
+        "en": "from detectors that are thousands of kilometers apart,",
+        "ja": "遠く隔たった検出器から得た",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are thousands of kilometers apart,",
+          "ja": "数千キロ離れている",
+          "note": "detectors を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それらは"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "〜の状態にある"
+           },
+           {
+            "role": "C",
+            "en": "thousands of kilometers apart,",
+            "ja": "何千キロも離れた"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since a true wave should appear at nearly the same moment in each.",
+      "ja": "本物の波ならそれぞれにほぼ同時に現れるはずなので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a true wave",
+        "ja": "本物の波は"
+       },
+       {
+        "role": "V",
+        "en": "should appear",
+        "ja": "現れるはずだ"
+       },
+       {
+        "role": "M",
+        "en": "at nearly the same moment",
+        "ja": "ほぼ同じ瞬間に"
+       },
+       {
+        "role": "M",
+        "en": "in each.",
+        "ja": "それぞれの検出器に"
+       }
+      ]
+     }
+    ],
+    "structure": "compare data from A の後に、理由の since 節。each は each detector。",
+    "ja": "研究チームは、互いに何千キロも離れた検出器のデータを突き合わせる。本物の重力波なら、どの検出器にもほぼ同時に現れるはずだからである。",
+    "points": [
+     {
+      "label": "距離 + apart",
+      "text": "「〜離れて」。距離の名詞は apart の前に置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "代名詞の each",
+      "text": "後ろの名詞を省いて「それぞれ」を表す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "If a signal appears in only one detector, it is usually dismissed as a local disturbance.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If a signal appears in only one detector,",
+      "ja": "ある信号が1台の検出器にしか現れない場合、",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし"
+       },
+       {
+        "role": "S",
+        "en": "a signal",
+        "ja": "信号が"
+       },
+       {
+        "role": "V",
+        "en": "appears",
+        "ja": "現れる"
+       },
+       {
+        "role": "M",
+        "en": "in only one detector,",
+        "ja": "ただ1つの検出器に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "is usually dismissed",
+      "ja": "たいてい退けられる"
+     },
+     {
+      "role": "M",
+      "en": "as a local disturbance.",
+      "ja": "局所的な乱れとして"
+     }
+    ],
+    "structure": "dismiss A as B(A を B として片づける)の受動態。",
+    "ja": "信号が1台の検出器にしか現れなければ、通常はその場所だけの乱れとして除外される。",
+    "points": [
+     {
+      "label": "dismiss A as B",
+      "text": "「重要でない B だとして退ける」",
+      "chapter": "voice"
+     },
+     {
+      "label": "only の位置",
+      "text": "only one detector と数の直前に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Such comparisons take time, and the results must be checked by several independent groups before they are announced.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such comparisons",
+      "ja": "このような比較には"
+     },
+     {
+      "role": "V",
+      "en": "take",
+      "ja": "かかる"
+     },
+     {
+      "role": "O",
+      "en": "time,",
+      "ja": "時間が"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the results",
+      "ja": "その結果は"
+     },
+     {
+      "role": "V",
+      "en": "must be checked",
+      "ja": "確認されなければならない"
+     },
+     {
+      "role": "M",
+      "en": "by several independent groups",
+      "ja": "いくつかの独立した集団によって"
+     },
+     {
+      "role": "M",
+      "en": "before they are announced.",
+      "ja": "発表される前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "結果が"
+       },
+       {
+        "role": "V",
+        "en": "are announced.",
+        "ja": "公表される"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は take time(時間がかかる)、後半は助動詞つき受動態 + before 節。",
+    "ja": "こうした照合には時間がかかり、結果は公表前に、独立した複数のグループによる検証を受けなければならない。",
+    "points": [
+     {
+      "label": "take time",
+      "text": "time は不可算で冠詞なし",
+      "chapter": "verb"
+     },
+     {
+      "label": "must be done",
+      "text": "「〜されなければならない」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "This careful process explains why the first confirmed detection was published only after months of analysis.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This careful process",
+      "ja": "この慎重な手順が"
+     },
+     {
+      "role": "V",
+      "en": "explains",
+      "ja": "説明する"
+     },
+     {
+      "role": "O",
+      "en": "why the first confirmed detection was published only after months of analysis.",
+      "ja": "最初に確認された検出が数か月の分析の後にようやく発表された理由を",
+      "children": [
+       {
+        "role": "接",
+        "en": "why",
+        "ja": "なぜ〜か"
+       },
+       {
+        "role": "S",
+        "en": "the first confirmed detection",
+        "ja": "最初の確実な検出は",
+        "children": [
+         {
+          "role": "M",
+          "en": "confirmed",
+          "ja": "確認された",
+          "note": "過去分詞が detection を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "was published",
+        "ja": "発表された"
+       },
+       {
+        "role": "M",
+        "en": "only after months of analysis.",
+        "ja": "何か月もの解析を経てやっと"
+       }
+      ]
+     }
+    ],
+    "structure": "S explains why S V。無生物主語なので「この手順があるので〜なのだ」と読むと自然。",
+    "ja": "初めて確認された重力波の検出が、何か月もの解析を経てようやく公表されたのは、この慎重な手順のためである。",
+    "points": [
+     {
+      "label": "only after",
+      "text": "「〜した後になって初めて」。遅さを強調する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "why 節が目的語",
+      "text": "「〜する理由」という名詞の働き",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers are now looking at the limits of what detectors can achieve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "are now looking at",
+      "ja": "今、目を向けている"
+     },
+     {
+      "role": "O",
+      "en": "the limits of what detectors can achieve.",
+      "ja": "検出器が達成できることの限界に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of what detectors can achieve.",
+        "ja": "検出器にできることの",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "〜すること",
+          "note": "achieve の目的語にあたる関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "detectors",
+          "ja": "検出器が"
+         },
+         {
+          "role": "V",
+          "en": "can achieve.",
+          "ja": "成し遂げられる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "look at をひとまとまりの動詞として読む。what は「〜するもの」で、of の目的語になる節を作る。",
+    "ja": "研究者は今、検出器の性能がどこまで到達できるのかという限界に目を向けている。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "the things that の意味で、前置詞の目的語にもなる",
+      "chapter": "relative"
+     },
+     {
+      "label": "現在進行形",
+      "text": "今まさに検討が進んでいることを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Improving sensitivity means reducing the thermal motion of the mirrors and the quantum fluctuations of light itself, and each improvement is expensive.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Improving sensitivity",
+      "ja": "感度を高めることは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Improving",
+        "ja": "向上させること"
+       },
+       {
+        "role": "O",
+        "en": "sensitivity",
+        "ja": "感度を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "reducing the thermal motion of the mirrors and the quantum fluctuations of light itself,",
+      "ja": "鏡の熱運動と光そのものの量子ゆらぎを減らすことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "reducing",
+        "ja": "減らすこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "the thermal motion of the mirrors and the quantum fluctuations of light itself,",
+        "ja": "鏡の熱による動きと、光自体の量子的な揺れを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the mirrors",
+          "ja": "鏡の"
+         },
+         {
+          "role": "M",
+          "en": "of light itself,",
+          "ja": "光そのものの",
+          "note": "itself は light を強調"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "each improvement",
+      "ja": "改良の1つ1つが"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "expensive.",
+      "ja": "高価"
+     }
+    ],
+    "structure": "mean doing(〜することを意味する)。reducing の目的語は the thermal motion と the quantum fluctuations の2つ。",
+    "ja": "感度を上げるには、鏡の熱運動と光そのものの量子的なゆらぎを抑える必要があり、改良のたびに多額の費用がかかる。",
+    "points": [
+     {
+      "label": "mean doing と mean to do",
+      "text": "mean doing は「〜ということになる」、mean to do は「〜するつもりだ」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "強調の itself",
+      "text": "「光そのもの」と名詞を強める",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Future detectors may be placed in space, where the arms could be far longer and free from ground vibration.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Future detectors",
+      "ja": "将来の検出器は"
+     },
+     {
+      "role": "V",
+      "en": "may be placed",
+      "ja": "置かれるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "in space,",
+      "ja": "宇宙空間に"
+     },
+     {
+      "role": "M",
+      "en": "where the arms could be far longer and free from ground vibration.",
+      "ja": "そこでは腕をはるかに長くでき、地面の振動もない",
+      "note": "非制限用法の関係副詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "the arms",
+        "ja": "腕は"
+       },
+       {
+        "role": "V",
+        "en": "could be",
+        "ja": "になりうる"
+       },
+       {
+        "role": "C",
+        "en": "far longer and free from ground vibration.",
+        "ja": "ずっと長く、地盤の揺れを受けない状態に",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "longer を強調"
+         },
+         {
+          "role": "M",
+          "en": "from ground vibration.",
+          "ja": "地面の振動から",
+          "note": "free の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ + where は space を受けて「そしてそこでは」と続く。be の後の C は longer と free の2つ。",
+    "ja": "将来の検出器は宇宙に置かれるかもしれない。宇宙なら腕をはるかに長くでき、地面の振動の影響も受けない。",
+    "points": [
+     {
+      "label": "free from",
+      "text": "「〜がない、〜を免れている」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "関係副詞の非制限用法",
+      "text": ", where は前の場所に説明を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Such instruments could detect waves from the early universe that ground-based detectors cannot reach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such instruments",
+      "ja": "そうした装置は"
+     },
+     {
+      "role": "V",
+      "en": "could detect",
+      "ja": "検出できるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "waves from the early universe that ground-based detectors cannot reach.",
+      "ja": "地上の検出器では手が届かない初期宇宙からの波を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from the early universe",
+        "ja": "宇宙の初期から来る"
+       },
+       {
+        "role": "M",
+        "en": "that ground-based detectors cannot reach.",
+        "ja": "地上設置の検出器が到達できない",
+        "note": "waves を限定する目的格の関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "reach の目的語"
+         },
+         {
+          "role": "S",
+          "en": "ground-based detectors",
+          "ja": "地上の検出器が"
+         },
+         {
+          "role": "V",
+          "en": "cannot reach.",
+          "ja": "届かない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "関係代名詞 that の先行詞は直前の universe ではなく waves(地上の検出器がとらえられないのは波)。",
+    "ja": "そのような装置なら、地上の検出器ではとらえられない、初期の宇宙から来る波を検出できる可能性がある。",
+    "points": [
+     {
+      "label": "離れた先行詞",
+      "text": "前置詞句をはさんで関係詞節が元の名詞にかかる",
+      "chapter": "relative"
+     },
+     {
+      "label": "could の推量",
+      "text": "「実現すれば〜できるだろう」という可能性",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Yet they would require new technology that does not yet exist, so the field depends on patience as much as on genius.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "would require",
+      "ja": "必要とするだろう"
+     },
+     {
+      "role": "O",
+      "en": "new technology that does not yet exist,",
+      "ja": "まだ存在しない新技術を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that does not yet exist,",
+        "ja": "今のところ存在しない",
+        "note": "technology を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その技術は"
+         },
+         {
+          "role": "V",
+          "en": "does not yet exist,",
+          "ja": "まだ存在していない"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "the field",
+      "ja": "この分野は"
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "patience as much as on genius.",
+      "ja": "天才と同じくらい忍耐に",
+      "children": [
+       {
+        "role": "M",
+        "en": "as much as on genius.",
+        "ja": "ひらめきと同じ程度に",
+        "note": "on を繰り返して patience と genius を対比"
+       }
+      ]
+     }
+    ],
+    "structure": "A as much as B で「B と同じくらい A」。depend on patience as much as (it depends) on genius。",
+    "ja": "しかし、そのためにはまだ存在しない新技術が必要であり、この分野の進歩には、天才的な発想と同じくらい忍耐が欠かせない。",
+    "points": [
+     {
+      "label": "as much as",
+      "text": "2つの on 句を同等に並べる比較",
+      "chapter": "comparison"
+     },
+     {
+      "label": "not ... yet",
+      "text": "「まだ〜ない」。yet が not の後に入ることもある。文頭の Yet(しかし)とは別",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Each new detector also adds a partner in another country, so that the network of observers grows.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Each new detector",
+      "ja": "新しい検出器が増えるたびに、それは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "adds",
+      "ja": "加える"
+     },
+     {
+      "role": "O",
+      "en": "a partner in another country,",
+      "ja": "別の国の協力相手を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in another country,",
+        "ja": "ほかの国にいる"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the network of observers grows.",
+      "ja": "その結果、観測者のネットワークが広がる",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "その結果",
+        "note": "ここでは目的より結果に近い"
+       },
+       {
+        "role": "S",
+        "en": "the network of observers",
+        "ja": "観測者の網は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of observers",
+          "ja": "観測する人々の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "grows.",
+        "ja": "大きくなる"
+       }
+      ]
+     }
+    ],
+    "structure": "Each + 単数名詞で単数扱い(adds)。so that 以下は、仲間が増えることの結果を述べる。",
+    "ja": "また、新しい検出器ができるたびに別の国の仲間が加わり、観測のネットワークは広がっていく。",
+    "points": [
+     {
+      "label": "so that の結果用法",
+      "text": "「そうして〜になる」。can などを伴わないと結果の意味になりやすい",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "each の一致",
+      "text": "each は単数扱いなので動詞に s が付く",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ]
+ ]
+}

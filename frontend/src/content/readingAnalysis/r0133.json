@@ -1,0 +1,1758 @@
+{
+ "id": "r0133",
+ "paragraphs": [
+  [
+   {
+    "en": "Universal basic income (UBI) is the idea that every adult should receive a regular payment from the government, regardless of whether they work.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Universal basic income (UBI)",
+      "ja": "ユニバーサル・ベーシックインカム(UBI)は",
+      "children": [
+       {
+        "role": "同格",
+        "en": "UBI",
+        "ja": "UBI",
+        "note": "略称"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the idea that every adult should receive a regular payment from the government, regardless of whether they work.",
+      "ja": "すべての大人が、働いているかどうかに関係なく、政府から定期的な給付を受け取るべきだという考え",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that every adult should receive a regular payment from the government",
+        "ja": "成人全員が政府から定期的な支給を受けるべきだという",
+        "note": "idea の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "S",
+          "en": "every adult",
+          "ja": "すべての成人が"
+         },
+         {
+          "role": "V",
+          "en": "should receive",
+          "ja": "受け取るべきだ"
+         },
+         {
+          "role": "O",
+          "en": "a regular payment",
+          "ja": "定期的な支払いを"
+         },
+         {
+          "role": "M",
+          "en": "from the government",
+          "ja": "政府から"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "regardless of whether they work",
+        "ja": "働くかどうかにかかわらず",
+        "children": [
+         {
+          "role": "接",
+          "en": "regardless of",
+          "ja": "〜に関係なく"
+         },
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その人が",
+          "note": "every adult を受ける"
+         },
+         {
+          "role": "V",
+          "en": "work",
+          "ja": "働いている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "UBI is the idea that ... の定義の文。regardless of の後は whether 節。",
+    "ja": "ユニバーサル・ベーシックインカム(UBI)とは、働いているかどうかにかかわらず、すべての成人が政府から定期的にお金を受け取るべきだという考えである。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the idea の中身を表し、that の後は完全な文",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "every を受ける they",
+      "text": "every adult は単数だが、性別を限定しない they で受ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Supporters believe UBI could reduce poverty and give people the security to look for better jobs, start businesses, or care for family members.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "UBI could reduce poverty and give people the security to look for better jobs, start businesses, or care for family members.",
+      "ja": "UBI は貧困を減らし、よりよい仕事を探したり、起業したり、家族の世話をしたりする安心感を人々に与えうる、と",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "UBI",
+        "ja": "UBI は"
+       },
+       {
+        "role": "V",
+        "en": "could reduce",
+        "ja": "減らせるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "poverty",
+        "ja": "貧困を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "give",
+        "ja": "与える",
+        "note": "could に続く2つ目の原形"
+       },
+       {
+        "role": "O1",
+        "en": "people",
+        "ja": "人々に"
+       },
+       {
+        "role": "O2",
+        "en": "the security to look for better jobs, start businesses, or care for family members",
+        "ja": "転職活動、起業、家族の介護などをする安心感を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to look for better jobs, start businesses, or care for family members",
+          "ja": "よりよい職を探し、事業を始め、家族を世話するための",
+          "note": "security の内容",
+          "children": [
+           {
+            "role": "V",
+            "en": "to look for",
+            "ja": "探す"
+           },
+           {
+            "role": "V",
+            "en": "start",
+            "ja": "始める",
+            "note": "to が省略"
+           },
+           {
+            "role": "V",
+            "en": "care for",
+            "ja": "世話をする",
+            "note": "to が省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe (that) UBI could V1 and V2。V2 は give+人+物で、物の security に to の後の3つの動詞が付く。",
+    "ja": "支持者は、UBI は貧困を減らすとともに、よりよい仕事を探す、事業を始める、家族の世話をするといったことができる安心感を人々に与えられると考えている。",
+    "points": [
+     {
+      "label": "security の意味",
+      "text": "「警備」ではなく「(経済的な)安心・保障」",
+      "chapter": "noun"
+     },
+     {
+      "label": "A, B, or C の不定詞",
+      "text": "to は最初の動詞にだけ付き、start, care にも共通する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "As automation threatens to replace many jobs, the idea has attracted growing attention.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As automation threatens to replace many jobs,",
+      "ja": "自動化が多くの仕事に取って代わりそうになるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて・〜なので"
+       },
+       {
+        "role": "S",
+        "en": "automation",
+        "ja": "自動化が"
+       },
+       {
+        "role": "V",
+        "en": "threatens to replace",
+        "ja": "取って代わるおそれがある"
+       },
+       {
+        "role": "O",
+        "en": "many jobs",
+        "ja": "多くの仕事に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "has attracted",
+      "ja": "集めてきた"
+     },
+     {
+      "role": "O",
+      "en": "growing attention.",
+      "ja": "ますます多くの注目を",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "高まる",
+        "note": "現在分詞が attention を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "As 節が背景、主節が結果。threaten to do は「〜する恐れがある」。",
+    "ja": "自動化によって多くの仕事が失われかねない状況になるにつれて、この考えはますます注目を集めている。",
+    "points": [
+     {
+      "label": "threaten to do",
+      "text": "「脅す」ではなく「(よくないことが)起こりそうだ」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "growing の働き",
+      "text": "現在分詞で「増えつつある」。attention は不可算なので a は付かない",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The idea is not new.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "ではない"
+     },
+     {
+      "role": "C",
+      "en": "new.",
+      "ja": "新しいもの"
+     }
+    ],
+    "structure": "ごく短い文で、直前の「最近注目されている」という流れに対して歴史があることを予告する。",
+    "ja": "この考え自体は、新しいものではない。",
+    "points": [
+     {
+      "label": "the idea の指すもの",
+      "text": "UBI の考え。the が既出を示す",
+      "chapter": "article"
+     },
+     {
+      "label": "短文の効果",
+      "text": "次の文の歴史的な例を目立たせる"
+     }
+    ]
+   },
+   {
+    "en": "Thinkers in several centuries have proposed guaranteed incomes, and in the 1970s, a small town in Canada tested a similar program that gave payments to low-income families for several years.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Thinkers in several centuries",
+      "ja": "数世紀にわたる思想家たちは",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several centuries",
+        "ja": "いくつもの世紀の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have proposed",
+      "ja": "提案してきた"
+     },
+     {
+      "role": "O",
+      "en": "guaranteed incomes,",
+      "ja": "保証された所得を",
+      "children": [
+       {
+        "role": "M",
+        "en": "guaranteed",
+        "ja": "保証された",
+        "note": "過去分詞が incomes を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in the 1970s,",
+      "ja": "1970年代には、"
+     },
+     {
+      "role": "S",
+      "en": "a small town in Canada",
+      "ja": "カナダの小さな町が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Canada",
+        "ja": "カナダの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tested",
+      "ja": "試した"
+     },
+     {
+      "role": "O",
+      "en": "a similar program that gave payments to low-income families for several years.",
+      "ja": "低所得世帯に数年間給付を行う似た制度を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that gave payments to low-income families for several years",
+        "ja": "収入の低い家庭に何年か支給を行った",
+        "note": "program を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その制度は"
+         },
+         {
+          "role": "V",
+          "en": "gave",
+          "ja": "支給した"
+         },
+         {
+          "role": "O",
+          "en": "payments",
+          "ja": "給付金を"
+         },
+         {
+          "role": "M",
+          "en": "to low-income families",
+          "ja": "低所得の家庭に"
+         },
+         {
+          "role": "M",
+          "en": "for several years",
+          "ja": "数年間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で「提案の歴史」と「実際の試み」を並べる。前半は現在完了、後半は時が特定されるので過去形。",
+    "ja": "何世紀にもわたって思想家たちが所得の保証を提案してきており、1970年代にはカナダの小さな町が、低所得世帯に数年間お金を支給するという似た制度を試した。",
+    "points": [
+     {
+      "label": "現在完了と過去形",
+      "text": "have proposed は今までの蓄積、tested は in the 1970s という過去の一点",
+      "chapter": "tense"
+     },
+     {
+      "label": "low-income",
+      "text": "ハイフンで結んで名詞の前に置く形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Several countries have tested versions of UBI.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have tested",
+      "ja": "試してきた"
+     },
+     {
+      "role": "O",
+      "en": "versions of UBI.",
+      "ja": "さまざまな形の UBI を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of UBI",
+        "ja": "UBI の"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の主題文。以下でフィンランドなどの例が述べられる。",
+    "ja": "いくつかの国が、形を変えた UBI を試験的に実施してきた。",
+    "points": [
+     {
+      "label": "version",
+      "text": "「版」。ここは「UBI の一種・変形」",
+      "chapter": "noun"
+     },
+     {
+      "label": "現在完了(経験)",
+      "text": "これまでに試したことがある",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In Finland, a two-year experiment from 2017 to 2018 gave 2,000 unemployed people a monthly payment of 560 euros with no conditions attached.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Finland,",
+      "ja": "フィンランドでは、"
+     },
+     {
+      "role": "S",
+      "en": "a two-year experiment from 2017 to 2018",
+      "ja": "2017年から2018年の2年間の実験が",
+      "children": [
+       {
+        "role": "M",
+        "en": "two-year",
+        "ja": "2年間の",
+        "note": "数詞を含む複合形容詞なので year は単数"
+       },
+       {
+        "role": "M",
+        "en": "from 2017 to 2018",
+        "ja": "2017年から2018年にかけての"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "gave",
+      "ja": "与えた"
+     },
+     {
+      "role": "O1",
+      "en": "2,000 unemployed people",
+      "ja": "2,000人の失業者に",
+      "children": [
+       {
+        "role": "M",
+        "en": "unemployed",
+        "ja": "失業している"
+       }
+      ]
+     },
+     {
+      "role": "O2",
+      "en": "a monthly payment of 560 euros with no conditions attached.",
+      "ja": "条件を付けずに毎月560ユーロの給付を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of 560 euros",
+        "ja": "560ユーロの"
+       },
+       {
+        "role": "M",
+        "en": "with no conditions attached",
+        "ja": "何の条件も付けられていない",
+        "children": [
+         {
+          "role": "S",
+          "en": "no conditions",
+          "ja": "どんな条件も〜ない"
+         },
+         {
+          "role": "V",
+          "en": "attached",
+          "ja": "付けられて",
+          "note": "with+O+過去分詞の形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "give+人+物。主語は実験(無生物)。with no conditions attached は「条件なしで」。",
+    "ja": "フィンランドでは、2017年から2018年にかけての2年間の実験で、失業者2,000人に、条件を付けずに月560ユーロが支給された。",
+    "points": [
+     {
+      "label": "with+名詞+過去分詞",
+      "text": "「〜が…された状態で」。条件は「付けられる」側なので過去分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "数詞を含む形容詞",
+      "text": "a two-year experiment の year に s は付かない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Participants could keep the money even if they found work.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "could keep",
+      "ja": "保持できた"
+     },
+     {
+      "role": "O",
+      "en": "the money",
+      "ja": "そのお金を"
+     },
+     {
+      "role": "M",
+      "en": "even if they found work.",
+      "ja": "たとえ仕事を見つけても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even if",
+        "ja": "たとえ〜でも"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "参加者が"
+       },
+       {
+        "role": "V",
+        "en": "found",
+        "ja": "見つけた"
+       },
+       {
+        "role": "O",
+        "en": "work",
+        "ja": "仕事を"
+       }
+      ]
+     }
+    ],
+    "structure": "主節+even if の譲歩節。前の文の「条件なし」の具体的な意味を説明する。",
+    "ja": "参加者は、仕事が見つかっても、そのお金を受け取り続けることができた。",
+    "points": [
+     {
+      "label": "even if と even though",
+      "text": "even if は「仮にそうでも」、even though は「実際そうだが」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "work は不可算",
+      "text": "「仕事」の意味の work には a を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The researchers found that the payments had only a small effect on employment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "わかった"
+     },
+     {
+      "role": "O",
+      "en": "that the payments had only a small effect on employment.",
+      "ja": "給付が雇用に与えた影響はわずかだった、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the payments",
+        "ja": "給付は"
+       },
+       {
+        "role": "V",
+        "en": "had",
+        "ja": "もった"
+       },
+       {
+        "role": "O",
+        "en": "only a small effect",
+        "ja": "ほんの小さな影響を"
+       },
+       {
+        "role": "M",
+        "en": "on employment",
+        "ja": "雇用に対して"
+       }
+      ]
+     }
+    ],
+    "structure": "found that の節は have an effect on の形。",
+    "ja": "研究者によると、この給付が雇用に及ぼした効果は小さなものにとどまった。",
+    "points": [
+     {
+      "label": "have an effect on",
+      "text": "「〜に影響を与える」。affect と同じ意味",
+      "chapter": "preposition"
+     },
+     {
+      "label": "only の含み",
+      "text": "「期待ほどではない」という限定",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "However, participants reported lower levels of stress and greater confidence in their future than a comparison group.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "lower levels of stress and greater confidence in their future than a comparison group.",
+      "ja": "比較対象の集団より低いストレスと、将来への大きな自信を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of stress",
+        "ja": "ストレスの"
+       },
+       {
+        "role": "M",
+        "en": "in their future",
+        "ja": "将来に対する",
+        "note": "confidence の対象"
+       },
+       {
+        "role": "M",
+        "en": "than a comparison group",
+        "ja": "比較対照のグループより",
+        "note": "lower と greater の両方の比較相手"
+       }
+      ]
+     }
+    ],
+    "structure": "目的語が lower levels of stress と greater confidence の2つで、than は両方にかかる。",
+    "ja": "しかし参加者は、比較対象のグループに比べて、ストレスが少なく、将来により強い自信をもっていると回答した。",
+    "points": [
+     {
+      "label": "離れた than",
+      "text": "比較級 lower, greater の相手が文末の than 以下",
+      "chapter": "comparison"
+     },
+     {
+      "label": "confidence in",
+      "text": "「〜への自信・信頼」は in を使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Other trials, in countries such as Kenya and the United States, have produced similar findings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other trials, in countries such as Kenya and the United States,",
+      "ja": "ケニアやアメリカなどの国で行われたほかの試験は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in countries such as Kenya and the United States",
+        "ja": "ケニアや米国といった国々での",
+        "note": "trials を補足",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as Kenya and the United States",
+          "ja": "ケニアや米国のような"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have produced",
+      "ja": "生み出してきた"
+     },
+     {
+      "role": "O",
+      "en": "similar findings.",
+      "ja": "似た結果を"
+     }
+    ],
+    "structure": "コンマで挟まれた場所の句を外すと Other trials have produced similar findings。",
+    "ja": "ケニアやアメリカなどで行われた別の試験でも、同じような結果が得られている。",
+    "points": [
+     {
+      "label": "findings",
+      "text": "「調査でわかったこと」。普通は複数形",
+      "chapter": "noun"
+     },
+     {
+      "label": "other と similar",
+      "text": "前のフィンランドの結果との関係を示す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In these studies, recipients mostly used the money for food, housing, education, and starting small businesses rather than for luxury goods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In these studies,",
+      "ja": "これらの研究では、"
+     },
+     {
+      "role": "S",
+      "en": "recipients",
+      "ja": "受給者は"
+     },
+     {
+      "role": "M",
+      "en": "mostly",
+      "ja": "主に"
+     },
+     {
+      "role": "V",
+      "en": "used",
+      "ja": "使った"
+     },
+     {
+      "role": "O",
+      "en": "the money",
+      "ja": "そのお金を"
+     },
+     {
+      "role": "M",
+      "en": "for food, housing, education, and starting small businesses rather than for luxury goods.",
+      "ja": "ぜいたく品ではなく、食費、住居、教育、小さな事業の立ち上げに",
+      "children": [
+       {
+        "role": "M",
+        "en": "for food, housing, education, and starting small businesses",
+        "ja": "食料、住まい、学び、小規模な起業のために",
+        "children": [
+         {
+          "role": "V",
+          "en": "starting",
+          "ja": "始めること",
+          "note": "for の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "small businesses",
+          "ja": "小さな事業を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than for luxury goods",
+        "ja": "高級品のためではなく"
+       }
+      ]
+     }
+    ],
+    "structure": "use A for B の B が4つ並ぶ。rather than の後にも for があり、使い道どうしを対比する。",
+    "ja": "これらの研究では、受給者はお金を主に、ぜいたく品ではなく、食料、住居、教育、小規模な事業の開業に充てていた。",
+    "points": [
+     {
+      "label": "recipient",
+      "text": "「受け取る人」。receive の名詞形の1つ",
+      "chapter": "noun"
+     },
+     {
+      "label": "A rather than B",
+      "text": "前置詞 for をそろえて比較対象を明確にする",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics argue that a nationwide UBI would be extremely expensive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a nationwide UBI would be extremely expensive.",
+      "ja": "全国規模の UBI は非常に費用がかかるだろう、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a nationwide UBI",
+        "ja": "全国的な UBI は"
+       },
+       {
+        "role": "V",
+        "en": "would be",
+        "ja": "〜になるだろう"
+       },
+       {
+        "role": "C",
+        "en": "extremely expensive",
+        "ja": "極めて高額に"
+       }
+      ]
+     }
+    ],
+    "structure": "argue that の節の would は「もし実施すれば」という仮定を含む。",
+    "ja": "批判する側は、UBI を全国規模で実施すれば莫大な費用がかかると主張する。",
+    "points": [
+     {
+      "label": "仮定の would",
+      "text": "主語の a nationwide UBI に「もし実現したら」という条件が含まれる",
+      "chapter": "mood"
+     },
+     {
+      "label": "nationwide",
+      "text": "「全国的な」。-wide は「〜全体の」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "To give every adult a meaningful payment, governments would likely need to raise taxes significantly or cut other social programs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To give every adult a meaningful payment,",
+      "ja": "すべての大人に意味のある額を給付するためには、",
+      "note": "文頭の目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "To give",
+        "ja": "与えるためには"
+       },
+       {
+        "role": "O1",
+        "en": "every adult",
+        "ja": "すべての成人に"
+       },
+       {
+        "role": "O2",
+        "en": "a meaningful payment",
+        "ja": "意味のある支給を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "would likely need to raise",
+      "ja": "引き上げる必要があるだろう"
+     },
+     {
+      "role": "O",
+      "en": "taxes",
+      "ja": "税金を"
+     },
+     {
+      "role": "M",
+      "en": "significantly",
+      "ja": "大幅に"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "または"
+     },
+     {
+      "role": "V",
+      "en": "cut",
+      "ja": "削る",
+      "note": "need to の後の2つ目の原形"
+     },
+     {
+      "role": "O",
+      "en": "other social programs.",
+      "ja": "ほかの社会保障の制度を"
+     }
+    ],
+    "structure": "文頭の To give は「〜するには」。or は raise と cut を結び、どちらも would likely need to に続く。",
+    "ja": "すべての成人に意味のある額を支給するには、政府はおそらく大幅な増税をするか、ほかの社会保障制度を削らなければならないだろう。",
+    "points": [
+     {
+      "label": "目的の不定詞の文頭用法",
+      "text": "主節の主語 governments が give の意味上の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "likely の副詞用法",
+      "text": "would likely は「おそらく〜だろう」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some also worry that a guaranteed income could reduce people's motivation to work, although most experiments so far have found little evidence of this.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that a guaranteed income could reduce people's motivation to work,",
+      "ja": "保証された所得は人々の働く意欲を下げるかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a guaranteed income",
+        "ja": "所得の保証は"
+       },
+       {
+        "role": "V",
+        "en": "could reduce",
+        "ja": "下げる可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "people's motivation to work",
+        "ja": "人々の労働意欲を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to work",
+          "ja": "働こうという",
+          "note": "motivation の内容"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although most experiments so far have found little evidence of this.",
+      "ja": "もっとも、これまでのほとんどの実験ではその証拠はほぼ見つかっていないが",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "most experiments so far",
+        "ja": "これまでの大部分の実験は",
+        "children": [
+         {
+          "role": "M",
+          "en": "so far",
+          "ja": "これまでの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "have found",
+        "ja": "見つけた"
+       },
+       {
+        "role": "O",
+        "en": "little evidence of this",
+        "ja": "この証拠をほとんど〜ない",
+        "children": [
+         {
+          "role": "M",
+          "en": "of this",
+          "ja": "これ(意欲の低下)の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry that の後に although 節が付き、懸念に対する事実を添える。this は意欲が下がること。",
+    "ja": "所得が保証されると働く意欲が落ちるのではと心配する人もいるが、これまでの実験の大半では、そのような証拠はほとんど見つかっていない。",
+    "points": [
+     {
+      "label": "little evidence",
+      "text": "「証拠がほとんどない」。evidence は不可算",
+      "chapter": "adjective"
+     },
+     {
+      "label": "so far",
+      "text": "「今までのところ」。現在完了と一緒に使う",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Supporters respond that a UBI could replace many existing welfare programs, which are often expensive to administer because officials must check whether each applicant qualifies.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that a UBI could replace many existing welfare programs, which are often expensive to administer because officials must check whether each applicant qualifies.",
+      "ja": "UBI は既存の多くの福祉制度に代わりうる(それらは職員が申請者ごとに資格の有無を確認しなければならず、運営費が高いことが多い)、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a UBI",
+        "ja": "UBI は"
+       },
+       {
+        "role": "V",
+        "en": "could replace",
+        "ja": "取って代われるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "many existing welfare programs",
+        "ja": "今ある多くの福祉制度に",
+        "children": [
+         {
+          "role": "M",
+          "en": "existing",
+          "ja": "現行の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which are often expensive to administer because officials must check whether each applicant qualifies",
+        "ja": "そうした制度は運営に費用がかかりがちだ",
+        "note": "programs を補足する非制限用法の関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらの制度は"
+         },
+         {
+          "role": "V",
+          "en": "are often",
+          "ja": "しばしば〜である"
+         },
+         {
+          "role": "C",
+          "en": "expensive to administer",
+          "ja": "運営するには高くつく"
+         },
+         {
+          "role": "M",
+          "en": "because officials must check whether each applicant qualifies",
+          "ja": "担当者が各申請者の資格を確かめねばならないので",
+          "children": [
+           {
+            "role": "S",
+            "en": "officials",
+            "ja": "担当職員が"
+           },
+           {
+            "role": "V",
+            "en": "must check",
+            "ja": "確認しなければならない"
+           },
+           {
+            "role": "O",
+            "en": "whether each applicant qualifies",
+            "ja": "それぞれの申請者が条件を満たすかを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "respond that の中に which 節、その中に because 節、さらに whether 節が入る四重の構造。前から順に区切って読む。",
+    "ja": "これに対して支持者は、UBI は現行の多くの福祉制度の代わりになりうると答える。そうした制度は、申請者一人一人が受給資格を満たすかを職員が確認しなければならないため、運営費がかさむことが多いからだ。",
+    "points": [
+     {
+      "label": "expensive to do",
+      "text": "「〜するのに費用がかかる」。主語の programs が administer の目的語にあたる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "自動詞の qualify",
+      "text": "「資格がある」。目的語なしで使う",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A simple payment to everyone, they argue, would reduce these administrative costs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A simple payment to everyone,",
+      "ja": "全員への単純な給付は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "to everyone",
+        "ja": "全員に対する"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they argue,",
+      "ja": "彼らの主張では、",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "支持者は"
+       },
+       {
+        "role": "V",
+        "en": "argue",
+        "ja": "主張する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "would reduce",
+      "ja": "減らすだろう"
+     },
+     {
+      "role": "O",
+      "en": "these administrative costs.",
+      "ja": "こうした事務費用を"
+     }
+    ],
+    "structure": "主語と動詞の間に they argue が挿入されている。外すと A simple payment would reduce these costs。",
+    "ja": "全員に一律に支給するだけなら、こうした事務費用は減るはずだというのが彼らの主張だ。",
+    "points": [
+     {
+      "label": "挿入節",
+      "text": "S, they argue, V は They argue that S V と同じ内容",
+      "chapter": "sentence"
+     },
+     {
+      "label": "administrative",
+      "text": "「管理・事務の」。前の文の administer の形容詞",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One challenge in evaluating UBI is that most experiments have been small and temporary.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One challenge in evaluating UBI",
+      "ja": "UBI を評価する際の課題の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "in evaluating UBI",
+        "ja": "UBI の評価における",
+        "children": [
+         {
+          "role": "V",
+          "en": "evaluating",
+          "ja": "評価すること",
+          "note": "in の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "UBI",
+          "ja": "UBI を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that most experiments have been small and temporary.",
+      "ja": "ほとんどの実験が小規模で一時的だったこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "most experiments",
+        "ja": "実験の大半は"
+       },
+       {
+        "role": "V",
+        "en": "have been",
+        "ja": "ずっと〜だった"
+       },
+       {
+        "role": "C",
+        "en": "small and temporary",
+        "ja": "小規模で期間限定"
+       }
+      ]
+     }
+    ],
+    "structure": "One challenge is that ... の形。主語の中心は One challenge で単数。",
+    "ja": "UBI を評価するうえでの課題の1つは、ほとんどの実験が小規模で期間限定だったことである。",
+    "points": [
+     {
+      "label": "in doing",
+      "text": "「〜する際に」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "補語の that 節",
+      "text": "「課題は〜ということだ」と中身を示す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Participants knew the payments would end after a year or two, which may have influenced their behavior.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "knew",
+      "ja": "知っていた"
+     },
+     {
+      "role": "O",
+      "en": "the payments would end after a year or two,",
+      "ja": "給付は1、2年で終わると",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "the payments",
+        "ja": "支給は"
+       },
+       {
+        "role": "V",
+        "en": "would end",
+        "ja": "終わるだろう"
+       },
+       {
+        "role": "M",
+        "en": "after a year or two",
+        "ja": "1年か2年後に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which may have influenced their behavior.",
+      "ja": "そのことが彼らの行動に影響したかもしれない",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "「終わると知っていたこと」を受ける"
+       },
+       {
+        "role": "V",
+        "en": "may have influenced",
+        "ja": "影響したかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "their behavior",
+        "ja": "彼らの行動に"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は、直前の「参加者が期限を知っていた」という内容全体を受ける。",
+    "ja": "参加者は給付が1、2年で終わることを知っていたため、それが行動に影響した可能性がある。",
+    "points": [
+     {
+      "label": "may have+過去分詞",
+      "text": "過去のことへの推量「〜したかもしれない」",
+      "chapter": "modal"
+     },
+     {
+      "label": "時制の一致の would",
+      "text": "knew の時点から見た未来",
+      "chapter": "sequence-narration"
+     }
+    ]
+   },
+   {
+    "en": "A permanent program for an entire population might produce very different results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A permanent program for an entire population",
+      "ja": "国民全体を対象にした恒久的な制度は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for an entire population",
+        "ja": "全住民向けの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might produce",
+      "ja": "生むかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "very different results.",
+      "ja": "まったく違う結果を"
+     }
+    ],
+    "structure": "主語に「もし恒久的に全員を対象にすれば」という条件が含まれ、might で受ける。",
+    "ja": "全住民を対象とする恒久的な制度であれば、まったく違う結果になるかもしれない。",
+    "points": [
+     {
+      "label": "主語に含まれる仮定",
+      "text": "if 節がなくても、主語を「もし〜なら」と訳せる",
+      "chapter": "mood"
+     },
+     {
+      "label": "might の控えめさ",
+      "text": "may より可能性を弱く述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, many economists believe that larger, longer experiments are needed before governments can decide whether UBI is a practical policy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "many economists",
+      "ja": "多くの経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that larger, longer experiments are needed before governments can decide whether UBI is a practical policy.",
+      "ja": "UBI が現実的な政策かどうかを政府が判断する前に、より大規模で長期の実験が必要だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "larger, longer experiments",
+        "ja": "より大きく長い実験が"
+       },
+       {
+        "role": "V",
+        "en": "are needed",
+        "ja": "必要とされる"
+       },
+       {
+        "role": "M",
+        "en": "before governments can decide whether UBI is a practical policy",
+        "ja": "政府が実現性を判断できるようになる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "governments",
+          "ja": "各国政府が"
+         },
+         {
+          "role": "V",
+          "en": "can decide",
+          "ja": "決められる"
+         },
+         {
+          "role": "O",
+          "en": "whether UBI is a practical policy",
+          "ja": "UBI が実行可能な政策かどうかを",
+          "children": [
+           {
+            "role": "S",
+            "en": "UBI",
+            "ja": "UBI が"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "a practical policy",
+            "ja": "現実的な政策"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe that S are needed before S can V whether S V C。時の節と名詞節が順に深くなる。",
+    "ja": "このため多くの経済学者は、UBI が実際に使える政策かどうかを政府が判断するには、まず、より大規模で長期にわたる実験が必要だと考えている。",
+    "points": [
+     {
+      "label": "before の訳し方",
+      "text": "「判断できるようになるには(その前に)〜が必要」と前から訳すと自然",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "whether の名詞節",
+      "text": "decide の目的語で「〜かどうか」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers have also suggested testing UBI in a whole region rather than with selected individuals, so that its effects on local prices, businesses, and community life can be observed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have also suggested",
+      "ja": "また提案している"
+     },
+     {
+      "role": "O",
+      "en": "testing UBI in a whole region rather than with selected individuals,",
+      "ja": "選んだ個人ではなく地域全体で UBI を試すことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "testing",
+        "ja": "試すこと",
+        "note": "suggest の後は動名詞"
+       },
+       {
+        "role": "O",
+        "en": "UBI",
+        "ja": "UBI を"
+       },
+       {
+        "role": "M",
+        "en": "in a whole region",
+        "ja": "地域全体で"
+       },
+       {
+        "role": "M",
+        "en": "rather than with selected individuals",
+        "ja": "選ばれた個人を対象にするのではなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "selected",
+          "ja": "選ばれた",
+          "note": "過去分詞が individuals を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that its effects on local prices, businesses, and community life can be observed.",
+      "ja": "地元の物価、企業、地域生活への影響を観察できるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように"
+       },
+       {
+        "role": "S",
+        "en": "its effects on local prices, businesses, and community life",
+        "ja": "地域の物価、事業、暮らしへの UBI の影響が",
+        "children": [
+         {
+          "role": "M",
+          "en": "on local prices, businesses, and community life",
+          "ja": "地元の価格・企業・地域社会の生活に対する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be observed",
+        "ja": "観察されうる"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest doing の後に、目的の so that 節。in a whole region と with selected individuals を rather than で対比する。",
+    "ja": "また、選ばれた個人ではなく地域全体で UBI を試し、地元の物価や事業、地域の暮らしへの影響を観察できるようにしてはどうかと提案する研究者もいる。",
+    "points": [
+     {
+      "label": "suggest doing",
+      "text": "「〜することを提案する」。suggest to do は不可",
+      "chapter": "gerund"
+     },
+     {
+      "label": "so that S can+受け身",
+      "text": "「〜が観察できるように」と目的を表す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Such a study would be costly, but it could provide much clearer evidence than the experiments carried out so far.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such a study",
+      "ja": "そのような研究は"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "〜だろう"
+     },
+     {
+      "role": "C",
+      "en": "costly,",
+      "ja": "費用がかかる"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "could provide",
+      "ja": "提供できるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "much clearer evidence than the experiments carried out so far.",
+      "ja": "これまで行われた実験よりずっと明確な証拠を",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "はるかに",
+        "note": "比較級 clearer を強める"
+       },
+       {
+        "role": "M",
+        "en": "than the experiments carried out so far",
+        "ja": "これまでに実施された実験より",
+        "children": [
+         {
+          "role": "M",
+          "en": "carried out so far",
+          "ja": "これまで行われた",
+          "note": "過去分詞が experiments を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but で費用の短所と証拠の長所を対比する。carried out は本動詞ではない。",
+    "ja": "そうした研究には費用がかかるだろうが、これまでに行われた実験よりもはるかに明確な証拠が得られる可能性がある。",
+    "points": [
+     {
+      "label": "costly",
+      "text": "-ly で終わるが形容詞で「高くつく」",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "much+比較級",
+      "text": "差が大きいことを表す",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

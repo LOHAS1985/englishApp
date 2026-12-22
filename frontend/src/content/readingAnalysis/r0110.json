@@ -1,0 +1,677 @@
+{
+ "id": "r0110",
+ "paragraphs": [
+  [
+   {
+    "en": "With the rise of remote work, many people now choose to work in cafés rather than at home or in an office.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "With the rise of remote work,",
+      "ja": "リモートワークの広がりとともに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of remote work",
+        "ja": "在宅勤務の",
+        "note": "rise の中身"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "to work in cafés rather than at home or in an office.",
+      "ja": "自宅やオフィスではなくカフェで働くことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to work",
+        "ja": "働くこと",
+        "note": "choose to do"
+       },
+       {
+        "role": "M",
+        "en": "in cafés",
+        "ja": "カフェで"
+       },
+       {
+        "role": "M",
+        "en": "rather than at home or in an office",
+        "ja": "自宅やオフィスではなく",
+        "note": "場所の M 同士を比べる"
+       }
+      ]
+     }
+    ],
+    "structure": "With … が背景を示し、主節は choose to do。rather than の後は in cafés と同じ形の場所の句。",
+    "ja": "リモートワークの普及に伴い、今では自宅やオフィスではなくカフェで働くことを選ぶ人が多い。",
+    "points": [
+     {
+      "label": "with + 名詞(〜につれて)",
+      "text": "「〜とともに」。変化を表す rise と一緒に使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "A rather than B",
+      "text": "「B ではなく A」。比べる2つは同じ形にそろえる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some say that the background noise and activity of a café actually helps them focus.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある人は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the background noise and activity of a café actually helps them focus.",
+      "ja": "カフェの周りの音や人の動きは実は集中の助けになると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the background noise and activity of a café",
+        "ja": "カフェの雑音や活気は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a café",
+          "ja": "カフェの",
+          "note": "noise and activity を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "actually",
+        "ja": "実は"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らが"
+       },
+       {
+        "role": "C",
+        "en": "focus",
+        "ja": "集中するのを",
+        "note": "原形不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は noise and activity の2つだが、ひとまとまりの雰囲気と考えて helps(単数)。help O 原形。",
+    "ja": "カフェのざわめきや活気がかえって集中を助けると言う人もいる。",
+    "points": [
+     {
+      "label": "1つにまとめる主語",
+      "text": "noise and activity を「カフェの雰囲気」1つと見るので単数の動詞",
+      "chapter": "agreement"
+     },
+     {
+      "label": "help O do",
+      "text": "them focus で「彼らが集中するのを助ける」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Research has shown that a moderate level of noise can encourage creative thinking, while complete silence may make it harder for some people to concentrate.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "has shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that a moderate level of noise can encourage creative thinking, while complete silence may make it harder for some people to concentrate.",
+      "ja": "適度な音は創造的な思考を促すが、完全な静けさは一部の人には集中をかえって難しくするかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a moderate level of noise",
+        "ja": "適度な騒音は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of noise",
+          "ja": "音の",
+          "note": "level を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can encourage",
+        "ja": "促すことがある"
+       },
+       {
+        "role": "O",
+        "en": "creative thinking",
+        "ja": "創造的な思考を"
+       },
+       {
+        "role": "M",
+        "en": "while complete silence may make it harder for some people to concentrate",
+        "ja": "一方で完全な静けさは集中を難しくするかもしれない",
+        "children": [
+         {
+          "role": "接",
+          "en": "while",
+          "ja": "一方で",
+          "note": "対比"
+         },
+         {
+          "role": "S",
+          "en": "complete silence",
+          "ja": "完全な静けさは"
+         },
+         {
+          "role": "V",
+          "en": "may make",
+          "ja": "するかもしれない"
+         },
+         {
+          "role": "仮O",
+          "en": "it",
+          "ja": "(形式目的語)"
+         },
+         {
+          "role": "C",
+          "en": "harder",
+          "ja": "より難しく"
+         },
+         {
+          "role": "M",
+          "en": "for some people",
+          "ja": "一部の人にとって",
+          "note": "不定詞の意味上の主語"
+         },
+         {
+          "role": "真O",
+          "en": "to concentrate",
+          "ja": "集中することを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "has shown の目的語が that 節。節内の while は対比で、make it C for A to do の形を含む。",
+    "ja": "研究によれば、適度な雑音は創造的な思考を促すことがある一方、完全な静けさでは、かえって集中しにくくなる人もいる。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "make it harder for A to do で「A が〜するのを難しくする」。it は to concentrate",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "対比の while",
+      "text": "「〜の間」ではなく2つの状況を比べる",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Café owners, however, have mixed feelings about the trend.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Café owners,",
+      "ja": "カフェの経営者は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "mixed feelings about the trend.",
+      "ja": "この流行に複雑な気持ちを",
+      "children": [
+       {
+        "role": "M",
+        "en": "about the trend",
+        "ja": "この傾向についての",
+        "note": "feelings を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "however を主語の直後に挿入して、前段落の利用者側から経営者側へ視点を移す。",
+    "ja": "しかしカフェの経営者は、この流行に複雑な思いを抱いている。",
+    "points": [
+     {
+      "label": "mixed feelings",
+      "text": "「賛否が入り交じった気持ち」の定型表現。feeling はこの意味では複数形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Customers who stay for hours with a laptop often order only one drink, taking up seats that could be used by other customers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Customers who stay for hours with a laptop",
+      "ja": "ノートパソコンを持って何時間も居る客は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who stay for hours with a laptop",
+        "ja": "ノートPCで長時間居座る",
+        "note": "Customers を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "stay",
+          "ja": "居る"
+         },
+         {
+          "role": "M",
+          "en": "for hours",
+          "ja": "何時間も"
+         },
+         {
+          "role": "M",
+          "en": "with a laptop",
+          "ja": "ノートPCを持って"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "order",
+      "ja": "注文する"
+     },
+     {
+      "role": "O",
+      "en": "only one drink,",
+      "ja": "飲み物1杯だけを"
+     },
+     {
+      "role": "M",
+      "en": "taking up seats that could be used by other customers.",
+      "ja": "そのまま他の客が使えるはずの席を占める",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "taking up",
+        "ja": "占領して"
+       },
+       {
+        "role": "O",
+        "en": "seats that could be used by other customers",
+        "ja": "ほかの客が使えるはずの席を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that could be used by other customers",
+          "ja": "ほかの客が使えたはずの",
+          "note": "seats を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その席は)"
+           },
+           {
+            "role": "V",
+            "en": "could be used",
+            "ja": "使われることができる"
+           },
+           {
+            "role": "M",
+            "en": "by other customers",
+            "ja": "ほかの客に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語の後に order。, taking up は主語の客が「〜しながら・その結果」席を占めることを表す。",
+    "ja": "ノートパソコンを開いて何時間も居る客は、飲み物を1杯しか頼まないことが多く、ほかの客が使えるはずの席をふさいでしまう。",
+    "points": [
+     {
+      "label": "分詞構文",
+      "text": "taking の主語は Customers。注文と同時に起きている結果",
+      "chapter": "participle"
+     },
+     {
+      "label": "could の仮定",
+      "text": "実際には使えないが、空いていれば使える、という含み",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some cafés have introduced time limits or banned laptops during busy lunch hours.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "こうした理由で"
+     },
+     {
+      "role": "S",
+      "en": "some cafés",
+      "ja": "一部のカフェは"
+     },
+     {
+      "role": "V",
+      "en": "have introduced",
+      "ja": "導入した"
+     },
+     {
+      "role": "O",
+      "en": "time limits",
+      "ja": "時間制限を"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "banned",
+      "ja": "禁止した"
+     },
+     {
+      "role": "O",
+      "en": "laptops",
+      "ja": "ノートパソコンを"
+     },
+     {
+      "role": "M",
+      "en": "during busy lunch hours.",
+      "ja": "混雑する昼食時に"
+     }
+    ],
+    "structure": "have が introduced と banned の両方にかかる。during 以下は主に後ろの禁止にかかる。",
+    "ja": "そのため一部のカフェでは、利用時間の制限を設けたり、混み合う昼どきのパソコン使用を禁止したりしている。",
+    "points": [
+     {
+      "label": "have の共有",
+      "text": "or の後の banned は過去形ではなく have banned の一部",
+      "chapter": "verb"
+     },
+     {
+      "label": "during",
+      "text": "特定の期間の名詞の前に使う。for(長さ)と区別",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Other cafés have taken a different approach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other cafés",
+      "ja": "ほかのカフェは"
+     },
+     {
+      "role": "V",
+      "en": "have taken",
+      "ja": "取ってきた"
+     },
+     {
+      "role": "O",
+      "en": "a different approach.",
+      "ja": "別の方法を"
+     }
+    ],
+    "structure": "次の文以降の内容を予告する短い文。",
+    "ja": "別のやり方を選んだカフェもある。",
+    "points": [
+     {
+      "label": "other + 複数名詞",
+      "text": "「ほかのいくつかの」。the other(残り全部)とは違う",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "take an approach",
+      "text": "「ある方法を取る」の結びつき",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Rather than discouraging remote workers, they have adapted their business to welcome them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than discouraging remote workers,",
+      "ja": "リモートで働く人を遠ざけるのではなく",
+      "children": [
+       {
+        "role": "V",
+        "en": "discouraging",
+        "ja": "思いとどまらせること"
+       },
+       {
+        "role": "O",
+        "en": "remote workers",
+        "ja": "リモートワーカーを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "そのカフェは"
+     },
+     {
+      "role": "V",
+      "en": "have adapted",
+      "ja": "適応させた"
+     },
+     {
+      "role": "O",
+      "en": "their business",
+      "ja": "自分たちの商売を"
+     },
+     {
+      "role": "M",
+      "en": "to welcome them.",
+      "ja": "彼らを歓迎できるように",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to welcome",
+        "ja": "歓迎する"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らを"
+       }
+      ]
+     }
+    ],
+    "structure": "rather than -ing が否定される方法、主節が実際の方法。they はカフェ、them はリモートワーカー。",
+    "ja": "在宅勤務者を締め出すのではなく、彼らを歓迎できるように営業の形を変えたのである。",
+    "points": [
+     {
+      "label": "discourage",
+      "text": "ここでは「落胆させる」より「利用しないように仕向ける」",
+      "chapter": "verb"
+     },
+     {
+      "label": "代名詞の指す先",
+      "text": "同じ文の they と them は別の人たちなので、前の内容から判断する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "These cafés offer desks, power outlets, and fast internet for an hourly fee, creating a new type of business that combines a café with a shared workspace.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These cafés",
+      "ja": "こうしたカフェは"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "desks, power outlets, and fast internet",
+      "ja": "机、電源、高速のネットを"
+     },
+     {
+      "role": "M",
+      "en": "for an hourly fee,",
+      "ja": "時間単位の料金で"
+     },
+     {
+      "role": "M",
+      "en": "creating a new type of business that combines a café with a shared workspace.",
+      "ja": "それにより、カフェと共有の仕事場を合わせた新しい業態を作り出している",
+      "note": "結果の分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "creating",
+        "ja": "作り出して"
+       },
+       {
+        "role": "O",
+        "en": "a new type of business that combines a café with a shared workspace",
+        "ja": "新しい種類の商売を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that combines a café with a shared workspace",
+          "ja": "カフェと共用オフィスを組み合わせる",
+          "note": "business を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その業態は)"
+           },
+           {
+            "role": "V",
+            "en": "combines",
+            "ja": "組み合わせる"
+           },
+           {
+            "role": "O",
+            "en": "a café",
+            "ja": "カフェを"
+           },
+           {
+            "role": "M",
+            "en": "with a shared workspace",
+            "ja": "共有の仕事場と"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "offer の目的語が3つの並列。, creating 以下は「そうすることで」と結果を添える。",
+    "ja": "こうしたカフェは時間制の料金で机や電源、高速インターネットを提供し、カフェと共有オフィスを兼ねた新しい業態を生み出している。",
+    "points": [
+     {
+      "label": "combine A with B",
+      "text": "「A と B を組み合わせる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": "creating は前の動作から生じることを足して述べる",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

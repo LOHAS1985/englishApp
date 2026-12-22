@@ -1,0 +1,1903 @@
+{
+ "id": "r0145",
+ "paragraphs": [
+  [
+   {
+    "en": "Artificial intelligence (AI) is increasingly being used in medicine.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Artificial intelligence (AI)",
+      "ja": "人工知能(AI)は"
+     },
+     {
+      "role": "V",
+      "en": "is increasingly being used",
+      "ja": "ますます使われつつある",
+      "note": "現在進行形の受動態"
+     },
+     {
+      "role": "M",
+      "en": "in medicine.",
+      "ja": "医療で"
+     }
+    ],
+    "structure": "is being used(進行形の受動態)の間に increasingly が入っている。本文全体の話題を示す文。",
+    "ja": "医療の分野で、人工知能(AI)の活用がますます広がっている。",
+    "points": [
+     {
+      "label": "be being + 過去分詞",
+      "text": "「〜されつつある」。進行中の変化を受け身で表す",
+      "chapter": "voice"
+     },
+     {
+      "label": "increasingly",
+      "text": "「次第に多く」。程度が増している最中という意味",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "One of the most promising areas is the analysis of medical images such as X-rays and scans.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One of the most promising areas",
+      "ja": "最も有望な分野の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most promising areas",
+        "ja": "特に見込みのある分野のうちの",
+        "note": "One を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the analysis of medical images such as X-rays and scans.",
+      "ja": "X線写真やスキャンといった医用画像の解析",
+      "children": [
+       {
+        "role": "M",
+        "en": "of medical images such as X-rays and scans",
+        "ja": "X線やスキャンなどの医用画像の",
+        "note": "analysis の対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as X-rays and scans",
+          "ja": "〜のような",
+          "note": "images の例"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "One of + 最上級 + 複数名詞が主語で、中心は One なので is。C の後ろに「何の解析か」が長く続く。",
+    "ja": "特に期待されている分野の1つが、X線写真やスキャン画像などの医用画像の解析である。",
+    "points": [
+     {
+      "label": "one of the 最上級 + 複数形",
+      "text": "「最も〜なものの1つ」。動詞は単数",
+      "chapter": "agreement"
+     },
+     {
+      "label": "promising",
+      "text": "「見込みがある」という形容詞化した現在分詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "AI systems can be trained using millions of images and learn to identify signs of disease, sometimes detecting problems that human doctors miss.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "AI systems",
+      "ja": "AI システムは"
+     },
+     {
+      "role": "V",
+      "en": "can be trained",
+      "ja": "訓練することができる"
+     },
+     {
+      "role": "M",
+      "en": "using millions of images",
+      "ja": "何百万枚もの画像を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "millions of images",
+        "ja": "数百万の画像を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "learn",
+      "ja": "学ぶ(身につける)"
+     },
+     {
+      "role": "O",
+      "en": "to identify signs of disease,",
+      "ja": "病気の兆候を見分けることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to identify",
+        "ja": "見分けること"
+       },
+       {
+        "role": "O",
+        "en": "signs of disease",
+        "ja": "病気のしるしを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "sometimes detecting problems that human doctors miss.",
+      "ja": "時には人間の医師が見落とす問題を見つけることもある",
+      "children": [
+       {
+        "role": "M",
+        "en": "sometimes",
+        "ja": "時には"
+       },
+       {
+        "role": "V",
+        "en": "detecting",
+        "ja": "検出して"
+       },
+       {
+        "role": "O",
+        "en": "problems that human doctors miss",
+        "ja": "医師が見逃す異常を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that human doctors miss",
+          "ja": "人間の医師が見逃す",
+          "note": "problems を修飾する関係詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格の関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "human doctors",
+            "ja": "人間の医師が"
+           },
+           {
+            "role": "V",
+            "en": "miss",
+            "ja": "見逃す"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "AI systems が can be trained と (can) learn to identify の2つを従える。sometimes detecting 以下は学んだ結果を補足する分詞構文。",
+    "ja": "AI は何百万枚もの画像を使って訓練でき、病気の兆候を見分けることを学び、時には人間の医師が見逃す異常を発見することもある。",
+    "points": [
+     {
+      "label": "learn to do",
+      "text": "「〜できるようになる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "miss の目的語が欠けていることが目印",
+      "chapter": "relative"
+     },
+     {
+      "label": "受動態と能動態の並列",
+      "text": "訓練は「される」側、学ぶのは AI 自身",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "In some studies, AI performed as well as experienced specialists in detecting certain types of cancer.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some studies,",
+      "ja": "いくつかの研究では、"
+     },
+     {
+      "role": "S",
+      "en": "AI",
+      "ja": "AI は"
+     },
+     {
+      "role": "V",
+      "en": "performed",
+      "ja": "成績を出した"
+     },
+     {
+      "role": "M",
+      "en": "as well as experienced specialists",
+      "ja": "経験豊富な専門医と同じくらい良く",
+      "children": [
+       {
+        "role": "M",
+        "en": "experienced",
+        "ja": "経験を積んだ",
+        "note": "specialists を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in detecting certain types of cancer.",
+      "ja": "特定の種類のがんの発見において",
+      "children": [
+       {
+        "role": "V",
+        "en": "detecting",
+        "ja": "発見すること"
+       },
+       {
+        "role": "O",
+        "en": "certain types of cancer",
+        "ja": "ある種のがんを"
+       }
+      ]
+     }
+    ],
+    "structure": "performed as well as A は「A と同じくらいうまくやった」。in detecting は何の成績かを示す。",
+    "ja": "いくつかの研究では、AI は特定の種類のがんの発見において、経験豊富な専門医に匹敵する成績を示した。",
+    "points": [
+     {
+      "label": "as well as の同等比較",
+      "text": "well は perform を修飾する副詞。「〜だけでなく」の as well as ではない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "in + 動名詞",
+      "text": "「〜することにおいて」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Beyond images, AI is also being tested for other tasks, such as predicting which hospital patients are at risk of becoming seriously ill and helping researchers identify promising new medicines.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Beyond images,",
+      "ja": "画像以外でも、"
+     },
+     {
+      "role": "S",
+      "en": "AI",
+      "ja": "AI は"
+     },
+     {
+      "role": "V",
+      "en": "is also being tested",
+      "ja": "また試されている"
+     },
+     {
+      "role": "M",
+      "en": "for other tasks, such as predicting which hospital patients are at risk of becoming seriously ill and helping researchers identify promising new medicines.",
+      "ja": "どの入院患者が重症化しそうかを予測したり、研究者が有望な新薬を見つけるのを助けたりといった、ほかの仕事について",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as predicting which hospital patients are at risk of becoming seriously ill and helping researchers identify promising new medicines",
+        "ja": "重症化の予測や新薬探しの支援など",
+        "note": "other tasks の例",
+        "children": [
+         {
+          "role": "V",
+          "en": "predicting",
+          "ja": "予測すること"
+         },
+         {
+          "role": "O",
+          "en": "which hospital patients are at risk of becoming seriously ill",
+          "ja": "どの患者が重症化する危険があるかを",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "S",
+            "en": "which hospital patients",
+            "ja": "どの入院患者が"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "at risk of becoming seriously ill",
+            "ja": "重い病状になる恐れがある"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "helping",
+          "ja": "助けること"
+         },
+         {
+          "role": "O",
+          "en": "researchers",
+          "ja": "研究者が"
+         },
+         {
+          "role": "C",
+          "en": "identify promising new medicines",
+          "ja": "有望な新薬を特定するのを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "such as の後に predicting … と helping … の2つの動名詞が並ぶ。predicting の目的語は which で始まる間接疑問、helping は help O + 原形。",
+    "ja": "AI は画像以外でも、どの入院患者が重症化する恐れがあるかを予測することや、研究者による有望な新薬の発見を支援することなど、ほかの用途でも試験が進んでいる。",
+    "points": [
+     {
+      "label": "間接疑問",
+      "text": "which + 名詞 + V は「どの〜が…か」。疑問文の語順にしない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "beyond",
+      "text": "「〜を超えて」→「〜以外にも」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters say AI could help address shortages of medical staff.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べる"
+     },
+     {
+      "role": "O",
+      "en": "AI could help address shortages of medical staff.",
+      "ja": "AI は医療人員の不足への対処に役立つ可能性があると",
+      "children": [
+       {
+        "role": "S",
+        "en": "AI",
+        "ja": "AI は"
+       },
+       {
+        "role": "V",
+        "en": "could help address",
+        "ja": "対処する助けになりうる"
+       },
+       {
+        "role": "O",
+        "en": "shortages of medical staff",
+        "ja": "医療スタッフの不足に",
+        "children": [
+         {
+          "role": "M",
+          "en": "of medical staff",
+          "ja": "医療従事者の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that が省略されている。help address は help + 原形。",
+    "ja": "支持する人々は、AI が医療スタッフの不足を補う助けになると言う。",
+    "points": [
+     {
+      "label": "接続詞 that の省略",
+      "text": "say や think の後では that がよく省かれる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "could",
+      "text": "控えめな可能性。「〜できるかもしれない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In many parts of the world, there are not enough specialists to examine every image quickly.",
+    "pattern": "第1文型(there + V + S)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many parts of the world,",
+      "ja": "世界の多くの地域では、"
+     },
+     {
+      "role": "仮S",
+      "en": "there",
+      "ja": "(there 構文の形)"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "いない"
+     },
+     {
+      "role": "S",
+      "en": "enough specialists to examine every image quickly.",
+      "ja": "すべての画像を素早く調べられるだけの専門医が",
+      "children": [
+       {
+        "role": "M",
+        "en": "enough",
+        "ja": "十分な",
+        "note": "specialists を修飾"
+       },
+       {
+        "role": "M",
+        "en": "to examine every image quickly",
+        "ja": "全画像をすぐに調べるのに",
+        "note": "enough と結びつく不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to examine",
+          "ja": "調べる"
+         },
+         {
+          "role": "O",
+          "en": "every image",
+          "ja": "あらゆる画像を"
+         },
+         {
+          "role": "M",
+          "en": "quickly",
+          "ja": "素早く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "there are not enough A to do の形。「〜するのに十分な A がいない」。前の文の不足の具体的な説明。",
+    "ja": "世界の多くの地域では、すべての画像を迅速に読み取れるほど専門医がいない。",
+    "points": [
+     {
+      "label": "enough + 名詞 + to do",
+      "text": "名詞を修飾する enough は名詞の前に置く",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "every + 単数名詞",
+      "text": "「どの〜もすべて」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "AI could check images first and highlight those that need urgent attention, allowing doctors to focus their time where it is most needed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "AI",
+      "ja": "AI は"
+     },
+     {
+      "role": "V",
+      "en": "could check",
+      "ja": "調べることができるだろう"
+     },
+     {
+      "role": "O",
+      "en": "images",
+      "ja": "画像を"
+     },
+     {
+      "role": "M",
+      "en": "first",
+      "ja": "最初に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "highlight",
+      "ja": "目立たせる"
+     },
+     {
+      "role": "O",
+      "en": "those that need urgent attention,",
+      "ja": "緊急の対応が必要なものを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that need urgent attention",
+        "ja": "急ぎの対応がいる",
+        "note": "those を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "need",
+          "ja": "必要とする"
+         },
+         {
+          "role": "O",
+          "en": "urgent attention",
+          "ja": "緊急の注意を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "allowing doctors to focus their time where it is most needed.",
+      "ja": "それにより医師が最も必要な所に時間を集中できる",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "可能にして"
+       },
+       {
+        "role": "O",
+        "en": "doctors",
+        "ja": "医師が"
+       },
+       {
+        "role": "C",
+        "en": "to focus their time where it is most needed",
+        "ja": "最も必要な所に時間を向けることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to focus",
+          "ja": "集中させる"
+         },
+         {
+          "role": "O",
+          "en": "their time",
+          "ja": "自分の時間を"
+         },
+         {
+          "role": "M",
+          "en": "where it is most needed",
+          "ja": "それが一番必要とされる所に",
+          "children": [
+           {
+            "role": "接",
+            "en": "where",
+            "ja": "〜する所に"
+           },
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "時間が"
+           },
+           {
+            "role": "V",
+            "en": "is most needed",
+            "ja": "最も必要とされる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "could check と (could) highlight が並ぶ。those は images のこと。allowing 以下は前の2つの働きの結果で、where 節は「場所」を表す副詞節。",
+    "ja": "AI が先に画像をチェックして急を要するものを示せば、医師は最も必要なところに時間を注げる。",
+    "points": [
+     {
+      "label": "those の代用",
+      "text": "those = those images",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "先行詞のない where",
+      "text": "「〜する所に・場面に」という副詞節を作る",
+      "chapter": "relative"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "This could lead to faster diagnoses and save lives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは"
+     },
+     {
+      "role": "V",
+      "en": "could lead to",
+      "ja": "つながる可能性がある"
+     },
+     {
+      "role": "O",
+      "en": "faster diagnoses",
+      "ja": "より早い診断に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "save",
+      "ja": "救う"
+     },
+     {
+      "role": "O",
+      "en": "lives.",
+      "ja": "命を"
+     }
+    ],
+    "structure": "This は前の文の内容(AI が優先順位をつけること)を指し、lead to と save の2つが並ぶ。",
+    "ja": "そうなれば診断が早まり、命が救われるかもしれない。",
+    "points": [
+     {
+      "label": "前の内容を受ける This",
+      "text": "「このこと」。具体的に何を指すか前の文に戻って確認する",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "diagnosis の複数形",
+      "text": "diagnoses(語尾が -sis → -ses)",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "AI tools may also reduce the burden of paperwork.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "AI tools",
+      "ja": "AI ツールは"
+     },
+     {
+      "role": "V",
+      "en": "may also reduce",
+      "ja": "また減らすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the burden of paperwork.",
+      "ja": "事務作業の負担を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of paperwork",
+        "ja": "書類仕事という",
+        "note": "burden の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "also で、画像解析とは別の利点を追加する短い文。",
+    "ja": "AI ツールは、書類作業の負担を軽くする可能性もある。",
+    "points": [
+     {
+      "label": "the burden of A",
+      "text": "「A という負担」。of は中身を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "may also",
+      "text": "控えめな推量で新しい利点を足す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some systems can listen to conversations between doctors and patients and automatically prepare medical notes, giving doctors more time to spend with the people they treat.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some systems",
+      "ja": "一部のシステムは"
+     },
+     {
+      "role": "V",
+      "en": "can listen to",
+      "ja": "聞き取ることができる"
+     },
+     {
+      "role": "O",
+      "en": "conversations between doctors and patients",
+      "ja": "医師と患者の会話を",
+      "children": [
+       {
+        "role": "M",
+        "en": "between doctors and patients",
+        "ja": "医者と患者の間の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "automatically",
+      "ja": "自動的に"
+     },
+     {
+      "role": "V",
+      "en": "prepare",
+      "ja": "作成する"
+     },
+     {
+      "role": "O",
+      "en": "medical notes,",
+      "ja": "診療記録を"
+     },
+     {
+      "role": "M",
+      "en": "giving doctors more time to spend with the people they treat.",
+      "ja": "医師が治療する人々と過ごす時間を増やす",
+      "children": [
+       {
+        "role": "V",
+        "en": "giving",
+        "ja": "与えて"
+       },
+       {
+        "role": "O1",
+        "en": "doctors",
+        "ja": "医師に"
+       },
+       {
+        "role": "O2",
+        "en": "more time to spend with the people they treat",
+        "ja": "患者と過ごすためのより多くの時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to spend with the people they treat",
+          "ja": "診ている人と過ごすための",
+          "note": "time を修飾する不定詞",
+          "children": [
+           {
+            "role": "M",
+            "en": "they treat",
+            "ja": "医師が治療する",
+            "note": "people を修飾(目的格の関係代名詞の省略)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "can listen to と (can) prepare が並ぶ。giving 以下は give O1 O2 の分詞構文で、結果を表す。",
+    "ja": "医師と患者の会話を聞き取って自動で診療記録を作るシステムもあり、医師は患者と向き合う時間を増やせる。",
+    "points": [
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "time to spend は「過ごすための時間」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "the people (whom) they treat",
+      "chapter": "relative"
+     },
+     {
+      "label": "give O1 O2",
+      "text": "「O1 に O2 を与える」が分詞になった形",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "In some trials, using AI in this way shortened the time patients waited for results by several days.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some trials,",
+      "ja": "いくつかの試験では、"
+     },
+     {
+      "role": "S",
+      "en": "using AI in this way",
+      "ja": "このように AI を使うことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使うこと",
+        "note": "主語になる動名詞"
+       },
+       {
+        "role": "O",
+        "en": "AI",
+        "ja": "AI を"
+       },
+       {
+        "role": "M",
+        "en": "in this way",
+        "ja": "このやり方で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "shortened",
+      "ja": "短縮した"
+     },
+     {
+      "role": "O",
+      "en": "the time patients waited for results",
+      "ja": "患者が結果を待つ時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "patients waited for results",
+        "ja": "患者が検査結果を待った",
+        "note": "time を修飾する節(関係副詞の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "patients",
+          "ja": "患者が"
+         },
+         {
+          "role": "V",
+          "en": "waited for",
+          "ja": "待った"
+         },
+         {
+          "role": "O",
+          "en": "results",
+          "ja": "結果を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by several days.",
+      "ja": "数日分"
+     }
+    ],
+    "structure": "動名詞句が主語。the time の直後の patients waited … は time を説明する節。by は差を表す。",
+    "ja": "いくつかの試験では、このように AI を使うことで、患者が検査結果を待つ期間が数日短くなった。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "「〜だけ」短くなった、の幅を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the time S V",
+      "text": "「S が V する時間」。時を表す名詞の後の関係詞は省かれることが多い",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, there are also concerns.",
+    "pattern": "第1文型(there + V + S)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "仮S",
+      "en": "there",
+      "ja": "(there 構文の形)"
+     },
+     {
+      "role": "V",
+      "en": "are also",
+      "ja": "もある"
+     },
+     {
+      "role": "S",
+      "en": "concerns.",
+      "ja": "懸念"
+     }
+    ],
+    "structure": "利点の話から懸念の話へ切り替える短い主題文。第3段落全体がこの concerns の中身になる。",
+    "ja": "しかし、懸念もある。",
+    "points": [
+     {
+      "label": "there are + 複数名詞",
+      "text": "新しい話題となる物事を持ち出す言い方",
+      "chapter": "sentence"
+     },
+     {
+      "label": "also の意味",
+      "text": "利点だけでなく「懸念もまた」あるということ",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "AI systems learn from the data they are given, and if that data comes mainly from certain groups of people, the systems may be less accurate for others.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "AI systems",
+      "ja": "AI システムは"
+     },
+     {
+      "role": "V",
+      "en": "learn",
+      "ja": "学ぶ"
+     },
+     {
+      "role": "M",
+      "en": "from the data they are given,",
+      "ja": "与えられるデータから",
+      "children": [
+       {
+        "role": "M",
+        "en": "they are given",
+        "ja": "それらに与えられる",
+        "note": "data を修飾(目的格の関係代名詞の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "AI が"
+         },
+         {
+          "role": "V",
+          "en": "are given",
+          "ja": "与えられる",
+          "note": "give O1 O2 の受動態"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "if that data comes mainly from certain groups of people,",
+      "ja": "そのデータが主に特定の人々の集団から来ていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "that data",
+        "ja": "そのデータが"
+       },
+       {
+        "role": "V",
+        "en": "comes",
+        "ja": "来る"
+       },
+       {
+        "role": "M",
+        "en": "mainly from certain groups of people",
+        "ja": "主に一部の人々の層から"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the systems",
+      "ja": "そのシステムは"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "less accurate for others.",
+      "ja": "ほかの人々に対しては精度が低い",
+      "children": [
+       {
+        "role": "M",
+        "en": "for others",
+        "ja": "ほかの人に対して"
+       }
+      ]
+     }
+    ],
+    "structure": "and の後は if 節+主節。the data (that) they are given は give の受動態で、もう1つの目的語 data が先行詞になっている。",
+    "ja": "AI は与えられたデータから学習するため、そのデータが主に特定の集団のものであれば、それ以外の人には精度が落ちるかもしれない。",
+    "points": [
+     {
+      "label": "受動態の後の目的語の欠け",
+      "text": "they are given (the data)。関係代名詞が省かれている",
+      "chapter": "voice"
+     },
+     {
+      "label": "less + 形容詞",
+      "text": "「それほど〜でない」という劣等比較",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "For example, a system trained mostly on images of patients with lighter skin might perform poorly when examining patients with darker skin.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "a system trained mostly on images of patients with lighter skin",
+      "ja": "主に肌の色の薄い患者の画像で訓練されたシステムは",
+      "children": [
+       {
+        "role": "M",
+        "en": "trained mostly on images of patients with lighter skin",
+        "ja": "色の薄い肌の患者画像を中心に訓練された",
+        "note": "system を修飾する過去分詞句",
+        "children": [
+         {
+          "role": "M",
+          "en": "with lighter skin",
+          "ja": "より明るい肌の",
+          "note": "patients を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might perform",
+      "ja": "成績を出すかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "poorly",
+      "ja": "悪く"
+     },
+     {
+      "role": "M",
+      "en": "when examining patients with darker skin.",
+      "ja": "肌の色の濃い患者を調べる時には",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜する時"
+       },
+       {
+        "role": "V",
+        "en": "examining",
+        "ja": "調べる",
+        "note": "when (it is) examining の省略"
+       },
+       {
+        "role": "O",
+        "en": "patients with darker skin",
+        "ja": "より濃い色の肌の患者を"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は skin までの長いかたまりで、trained は過去形の述語ではなく過去分詞。述語は might perform。",
+    "ja": "たとえば、色の薄い肌の患者の画像を主に使って訓練したシステムは、色の濃い肌の患者を診る場合には性能が低くなるかもしれない。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "a system (which has been) trained …。trained を動詞と読むと述語が2つになってしまう",
+      "chapter": "participle"
+     },
+     {
+      "label": "when + 現在分詞",
+      "text": "主語と be 動詞を省いた形で「〜する際に」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "There are also questions about responsibility: if an AI system makes a mistake, it is not clear whether the doctor, the hospital, or the company that developed the system should be held accountable.",
+    "pattern": "第1文型(there + V + S)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "There",
+      "ja": "(there 構文の形)"
+     },
+     {
+      "role": "V",
+      "en": "are also",
+      "ja": "もある"
+     },
+     {
+      "role": "S",
+      "en": "questions about responsibility:",
+      "ja": "責任をめぐる問題",
+      "children": [
+       {
+        "role": "M",
+        "en": "about responsibility",
+        "ja": "責任についての"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "if an AI system makes a mistake, it is not clear whether the doctor, the hospital, or the company that developed the system should be held accountable.",
+      "ja": "つまり、AI が誤った場合、医師・病院・開発会社のだれが責任を負うべきかがはっきりしない",
+      "note": "コロン以下が questions の具体的な内容",
+      "children": [
+       {
+        "role": "M",
+        "en": "if an AI system makes a mistake",
+        "ja": "AI がミスをした場合",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "an AI system",
+          "ja": "AI システムが"
+         },
+         {
+          "role": "V",
+          "en": "makes a mistake",
+          "ja": "間違いをする"
+         }
+        ]
+       },
+       {
+        "role": "仮S",
+        "en": "it",
+        "ja": "後ろの whether 節を指す形式主語"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "ではない"
+       },
+       {
+        "role": "C",
+        "en": "clear",
+        "ja": "明らか"
+       },
+       {
+        "role": "真S",
+        "en": "whether the doctor, the hospital, or the company that developed the system should be held accountable",
+        "ja": "医師か病院か開発した会社が責任を問われるべきなのか",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "the doctor, the hospital, or the company that developed the system",
+          "ja": "医師、病院、またはシステムを作った企業が",
+          "children": [
+           {
+            "role": "M",
+            "en": "that developed the system",
+            "ja": "そのシステムを開発した",
+            "note": "company を修飾"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "should be held",
+          "ja": "見なされるべき"
+         },
+         {
+          "role": "C",
+          "en": "accountable",
+          "ja": "説明責任があると"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後は if 節+形式主語構文。it = whether 以下。whether 節の主語は A, B, or C の3つで、that 節は company だけにかかる。",
+    "ja": "責任の問題もある。AI が誤りを犯した場合、医師、病院、そのシステムを開発した企業のうち、だれが責任を負うべきかは明確でない。",
+    "points": [
+     {
+      "label": "形式主語 it と whether 節",
+      "text": "長い名詞節を後ろに回し、it を前に置く",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "hold A accountable の受動態",
+      "text": "「A に責任を負わせる」→ be held accountable",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Privacy is another issue, since training AI systems requires large amounts of patient data.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Privacy",
+      "ja": "プライバシーは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "another issue,",
+      "ja": "もう1つの問題"
+     },
+     {
+      "role": "M",
+      "en": "since training AI systems requires large amounts of patient data.",
+      "ja": "AI の訓練には大量の患者データが必要だから",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "training AI systems",
+        "ja": "AI システムを訓練することは",
+        "children": [
+         {
+          "role": "V",
+          "en": "training",
+          "ja": "訓練すること"
+         },
+         {
+          "role": "O",
+          "en": "AI systems",
+          "ja": "AI システムを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "requires",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "large amounts of patient data",
+        "ja": "多量の患者情報を"
+       }
+      ]
+     }
+    ],
+    "structure": "since は理由。since 節の主語は動名詞句 training AI systems なので、動詞は単数の requires。",
+    "ja": "AI の訓練には大量の患者データが必要になるため、プライバシーもまた問題である。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "「〜以来」ではなく「〜なので」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "large amounts of + 不可算名詞",
+      "text": "data は量で数えるので amounts を使う",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Hospitals must ensure that this information is protected and that patients understand how it will be used.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hospitals",
+      "ja": "病院は"
+     },
+     {
+      "role": "V",
+      "en": "must ensure",
+      "ja": "確実にしなければならない"
+     },
+     {
+      "role": "O",
+      "en": "that this information is protected",
+      "ja": "この情報が守られることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this information",
+        "ja": "この情報が"
+       },
+       {
+        "role": "V",
+        "en": "is protected",
+        "ja": "保護される"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that patients understand how it will be used.",
+      "ja": "患者がその使われ方を理解することを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "patients",
+        "ja": "患者が"
+       },
+       {
+        "role": "V",
+        "en": "understand",
+        "ja": "理解する"
+       },
+       {
+        "role": "O",
+        "en": "how it will be used",
+        "ja": "それがどのように使われるかを",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "その情報が"
+         },
+         {
+          "role": "V",
+          "en": "will be used",
+          "ja": "使われる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ensure の目的語に that 節が2つ並ぶ。2つ目の中にさらに how の間接疑問がある。",
+    "ja": "病院は、この情報がきちんと保護され、患者が自分の情報の使われ方を理解できるようにしなければならない。",
+    "points": [
+     {
+      "label": "ensure that",
+      "text": "「必ず〜となるようにする」。that 節内は現在形",
+      "chapter": "verb"
+     },
+     {
+      "label": "how S V",
+      "text": "間接疑問は平叙文の語順。it will be used",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Most experts believe that AI will support rather than replace doctors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most experts",
+      "ja": "ほとんどの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that AI will support rather than replace doctors.",
+      "ja": "AI は医師に取って代わるのではなく支えるだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "AI",
+        "ja": "AI は"
+       },
+       {
+        "role": "V",
+        "en": "will support",
+        "ja": "支えるだろう"
+       },
+       {
+        "role": "M",
+        "en": "rather than replace",
+        "ja": "取って代わるのではなく"
+       },
+       {
+        "role": "O",
+        "en": "doctors",
+        "ja": "医師を",
+        "note": "support と replace の共通の目的語"
+       }
+      ]
+     }
+    ],
+    "structure": "A rather than B の A と B が support と replace で、doctors は両方の目的語。",
+    "ja": "多くの専門家は、AI は医師の代わりになるのではなく、医師を支える存在になると考えている。",
+    "points": [
+     {
+      "label": "rather than + 原形",
+      "text": "will support と形をそろえて replace も原形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "共通の目的語",
+      "text": "support (doctors) rather than replace doctors と考える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Medical decisions often involve discussing options with patients, understanding their values, and considering factors that cannot be found in images alone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Medical decisions",
+      "ja": "医療上の判断には"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "involve",
+      "ja": "含まれる"
+     },
+     {
+      "role": "O",
+      "en": "discussing options with patients, understanding their values, and considering factors that cannot be found in images alone.",
+      "ja": "患者と選択肢を話し合い、価値観を理解し、画像だけでは分からない要素を考えることが",
+      "children": [
+       {
+        "role": "V",
+        "en": "discussing",
+        "ja": "話し合うこと"
+       },
+       {
+        "role": "O",
+        "en": "options",
+        "ja": "選択肢を"
+       },
+       {
+        "role": "M",
+        "en": "with patients",
+        "ja": "患者と"
+       },
+       {
+        "role": "V",
+        "en": "understanding",
+        "ja": "理解すること"
+       },
+       {
+        "role": "O",
+        "en": "their values",
+        "ja": "患者の価値観を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "considering",
+        "ja": "考慮すること"
+       },
+       {
+        "role": "O",
+        "en": "factors that cannot be found in images alone",
+        "ja": "画像だけからは見つからない要因を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that cannot be found in images alone",
+          "ja": "画像のみでは分からない",
+          "note": "factors を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "cannot be found",
+            "ja": "見つけられない"
+           },
+           {
+            "role": "M",
+            "en": "in images alone",
+            "ja": "画像だけの中には"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "involve の目的語に3つの動名詞 discussing, understanding, considering が並ぶ。alone は直前の images を限定して「画像だけ」。",
+    "ja": "医療の判断では、患者と選択肢を話し合い、患者の価値観を理解し、画像だけでは読み取れない事情を考慮することがしばしば必要になる。",
+    "points": [
+     {
+      "label": "involve + 動名詞",
+      "text": "involve は不定詞ではなく doing を目的語にとる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "名詞 + alone",
+      "text": "「〜だけ」。名詞の直後に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, many hospitals are using AI as a \"second opinion\" that assists doctors, while leaving final decisions to human professionals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "many hospitals",
+      "ja": "多くの病院は"
+     },
+     {
+      "role": "V",
+      "en": "are using",
+      "ja": "使っている"
+     },
+     {
+      "role": "O",
+      "en": "AI",
+      "ja": "AI を"
+     },
+     {
+      "role": "C",
+      "en": "as a \"second opinion\" that assists doctors,",
+      "ja": "医師を補助する「第二の意見」として",
+      "children": [
+       {
+        "role": "M",
+        "en": "that assists doctors",
+        "ja": "医者を助ける",
+        "note": "a second opinion を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "assists",
+          "ja": "支援する"
+         },
+         {
+          "role": "O",
+          "en": "doctors",
+          "ja": "医師を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "while leaving final decisions to human professionals.",
+      "ja": "最終判断は人間の専門家に任せながら",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜しながら"
+       },
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "任せて"
+       },
+       {
+        "role": "O",
+        "en": "final decisions",
+        "ja": "最終的な決定を"
+       },
+       {
+        "role": "M",
+        "en": "to human professionals",
+        "ja": "人間の専門職に"
+       }
+      ]
+     }
+    ],
+    "structure": "use A as B(A を B として使う)に、while + 現在分詞が付く。while の後は主語 they と are が省かれた形。",
+    "ja": "こうした理由から、多くの病院は AI を医師を助ける「セカンドオピニオン」として使い、最終判断は人間の専門家に委ねている。",
+    "points": [
+     {
+      "label": "leave A to B",
+      "text": "「A を B に任せる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "while doing",
+      "text": "「〜しつつ」。同時に行っていることを添える",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Medical schools have also begun teaching students how AI tools work and what their limitations are, so that future doctors can use them effectively without relying on them too heavily.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Medical schools",
+      "ja": "医学部は"
+     },
+     {
+      "role": "V",
+      "en": "have also begun",
+      "ja": "また始めている"
+     },
+     {
+      "role": "O",
+      "en": "teaching students how AI tools work and what their limitations are,",
+      "ja": "AI ツールの仕組みと限界を学生に教えることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "teaching",
+        "ja": "教えること"
+       },
+       {
+        "role": "O1",
+        "en": "students",
+        "ja": "学生に"
+       },
+       {
+        "role": "O2",
+        "en": "how AI tools work",
+        "ja": "AI の道具がどう働くかを",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "AI tools",
+          "ja": "AI ツールが"
+         },
+         {
+          "role": "V",
+          "en": "work",
+          "ja": "機能する"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O2",
+        "en": "what their limitations are",
+        "ja": "その限界が何かを",
+        "children": [
+         {
+          "role": "C",
+          "en": "what",
+          "ja": "何"
+         },
+         {
+          "role": "S",
+          "en": "their limitations",
+          "ja": "AI の限界が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that future doctors can use them effectively without relying on them too heavily.",
+      "ja": "将来の医師が頼りすぎずに効果的に使えるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように"
+       },
+       {
+        "role": "S",
+        "en": "future doctors",
+        "ja": "これからの医師が"
+       },
+       {
+        "role": "V",
+        "en": "can use",
+        "ja": "使える"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それら(AI ツール)を"
+       },
+       {
+        "role": "M",
+        "en": "effectively",
+        "ja": "効果的に"
+       },
+       {
+        "role": "M",
+        "en": "without relying on them too heavily",
+        "ja": "それに頼りすぎることなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "relying on",
+          "ja": "頼ること"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "AI に"
+         },
+         {
+          "role": "M",
+          "en": "too heavily",
+          "ja": "あまりに大きく"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "begin teaching の teach は O1(students)と O2(2つの間接疑問)をとる。文末の so that 節が教育の目的。",
+    "ja": "医学部でも、将来の医師が AI に過度に依存せずうまく活用できるよう、AI ツールの仕組みやその限界を学生に教え始めている。",
+    "points": [
+     {
+      "label": "2つの間接疑問の並列",
+      "text": "how S V と what S V。どちらも平叙文の語順",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "so that S can",
+      "text": "「S が〜できるように」という目的",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜することなしに」",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

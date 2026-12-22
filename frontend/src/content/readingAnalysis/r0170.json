@@ -1,0 +1,1660 @@
+{
+ "id": "r0170",
+ "paragraphs": [
+  [
+   {
+    "en": "Until recently, much of what we knew about ancient human populations came from studying bones, tools, and other objects left behind.",
+    "pattern": "第1文型(SV + 前置詞句) ※ came from を句動詞とみれば第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Until recently,",
+      "ja": "最近まで"
+     },
+     {
+      "role": "S",
+      "en": "much of what we knew about ancient human populations",
+      "ja": "古代の人類集団について私たちが知っていたことの多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of what we knew about ancient human populations",
+        "ja": "私たちが知っていたことの",
+        "note": "much の範囲",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "こと(を)",
+          "note": "先行詞を含む関係代名詞で knew の目的語"
+         },
+         {
+          "role": "S",
+          "en": "we",
+          "ja": "私たちが"
+         },
+         {
+          "role": "V",
+          "en": "knew",
+          "ja": "知っていた"
+         },
+         {
+          "role": "M",
+          "en": "about ancient human populations",
+          "ja": "古代の人類集団について"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "came from",
+      "ja": "〜から得られた"
+     },
+     {
+      "role": "O",
+      "en": "studying bones, tools, and other objects left behind.",
+      "ja": "残された骨や道具などの物を研究することから",
+      "children": [
+       {
+        "role": "V",
+        "en": "studying",
+        "ja": "研究すること",
+        "note": "from の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "bones, tools, and other objects left behind",
+        "ja": "骨、道具、そのほかの遺物を",
+        "children": [
+         {
+          "role": "M",
+          "en": "left behind",
+          "ja": "後に残された",
+          "note": "objects などを後ろから修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は populations まで。knew は what 節の中の動詞で、主節の動詞は came。",
+    "ja": "最近まで、古代の人類集団について分かっていたことの多くは、残された骨や道具などの遺物の研究から得られたものだった。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "what we knew は the things that we knew。名詞節として of の目的語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "Until recently と過去形",
+      "text": "「最近まではそうだった(今は変わった)」という区切りを示す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "These sources provide valuable information, but they cannot tell us everything about who people were or where they came from.",
+    "pattern": "第3文型(SVO) + 第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These sources",
+      "ja": "これらの情報源は"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "valuable information,",
+      "ja": "貴重な情報を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "cannot tell",
+      "ja": "教えることはできない"
+     },
+     {
+      "role": "O1",
+      "en": "us",
+      "ja": "私たちに"
+     },
+     {
+      "role": "O2",
+      "en": "everything about who people were or where they came from.",
+      "ja": "人々が何者で、どこから来たのかについてのすべてを",
+      "children": [
+       {
+        "role": "M",
+        "en": "about who people were or where they came from",
+        "ja": "人々の正体や出身についての",
+        "children": [
+         {
+          "role": "C",
+          "en": "who",
+          "ja": "誰"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "〜だった"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "M",
+          "en": "where",
+          "ja": "どこ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "came from",
+          "ja": "〜から来た"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but の後は tell us everything。about の後ろに間接疑問が2つ(who ... / where ...)。",
+    "ja": "こうした資料は貴重な情報を与えてくれるが、人々がどんな人で、どこから来たのかをすべて教えてくれるわけではない。",
+    "points": [
+     {
+      "label": "部分否定 cannot ... everything",
+      "text": "「すべては〜できない」。何も分からないという意味ではない",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "who people were は「人々が誰だったか」。疑問文の who were people にはしない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Over the past two decades, however, advances in technology have made it possible to extract and analyze DNA from bones that are thousands of years old.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over the past two decades, however,",
+      "ja": "しかしこの20年で"
+     },
+     {
+      "role": "S",
+      "en": "advances in technology",
+      "ja": "技術の進歩が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in technology",
+        "ja": "技術における"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "〜にした"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(後ろの to 以下を指す)"
+     },
+     {
+      "role": "C",
+      "en": "possible",
+      "ja": "可能に"
+     },
+     {
+      "role": "真O",
+      "en": "to extract and analyze DNA from bones that are thousands of years old.",
+      "ja": "何千年も前の骨から DNA を抽出して分析することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to extract and analyze",
+        "ja": "抽出して分析する",
+        "note": "2つの動詞が O を共有"
+       },
+       {
+        "role": "O",
+        "en": "DNA",
+        "ja": "DNA を"
+       },
+       {
+        "role": "M",
+        "en": "from bones that are thousands of years old",
+        "ja": "数千年前の骨から",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are thousands of years old",
+          "ja": "何千年も経った",
+          "note": "bones を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それらは"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "〜である"
+           },
+           {
+            "role": "C",
+            "en": "thousands of years old",
+            "ja": "何千歳の(何千年も前の)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "make it possible to do「〜することを可能にする」。it は形式目的語で、本体は to extract 以下。",
+    "ja": "しかしこの20年で、技術の進歩により、何千年も前の骨から DNA を取り出して分析できるようになった。",
+    "points": [
+     {
+      "label": "make it possible to do",
+      "text": "無生物主語なので「〜のおかげで…できるようになった」と訳す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "年数 + old",
+      "text": "thousands of years old は「できてから何千年」。物にも old を使う",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "This field, known as ancient DNA research, has transformed our understanding of human history.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This field,",
+      "ja": "この分野は"
+     },
+     {
+      "role": "同格",
+      "en": "known as ancient DNA research,",
+      "ja": "古代 DNA 研究として知られる",
+      "note": "This field を説明する過去分詞の句"
+     },
+     {
+      "role": "V",
+      "en": "has transformed",
+      "ja": "一変させた"
+     },
+     {
+      "role": "O",
+      "en": "our understanding of human history.",
+      "ja": "人類の歴史についての私たちの理解を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of human history",
+        "ja": "人類史の"
+       }
+      ]
+     }
+    ],
+    "structure": "主語と動詞の間に known as ... が挿入されている。",
+    "ja": "古代 DNA 研究と呼ばれるこの分野は、人類の歴史に対する私たちの理解を大きく変えた。",
+    "points": [
+     {
+      "label": "分詞の挿入",
+      "text": "This field, (which is) known as ..., has ... と考える",
+      "chapter": "participle"
+     },
+     {
+      "label": "transform",
+      "text": "「根本から変える」。change より変化が大きい",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Extracting DNA from ancient bones is difficult because it breaks down over time and is easily contaminated by the DNA of the people who handle the bones.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Extracting DNA from ancient bones",
+      "ja": "古い骨から DNA を取り出すことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Extracting",
+        "ja": "抽出すること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "DNA",
+        "ja": "DNA を"
+       },
+       {
+        "role": "M",
+        "en": "from ancient bones",
+        "ja": "古代の骨から"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しい"
+     },
+     {
+      "role": "M",
+      "en": "because it breaks down over time and is easily contaminated by the DNA of the people who handle the bones.",
+      "ja": "DNA は時とともに分解し、骨を扱う人の DNA で簡単に汚染されるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "DNA を指す"
+       },
+       {
+        "role": "V",
+        "en": "breaks down",
+        "ja": "分解する"
+       },
+       {
+        "role": "M",
+        "en": "over time",
+        "ja": "時間とともに"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "is easily contaminated",
+        "ja": "容易に汚染される"
+       },
+       {
+        "role": "M",
+        "en": "by the DNA of the people who handle the bones",
+        "ja": "骨を扱う人々の DNA によって",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the people who handle the bones",
+          "ja": "人々の",
+          "children": [
+           {
+            "role": "M",
+            "en": "who handle the bones",
+            "ja": "骨を扱う",
+            "note": "people を限定する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "because 節の中で it が breaks down と is contaminated の2つの主語。理由は「壊れやすい」と「混ざりやすい」の2つ。",
+    "ja": "DNA は時間とともに分解するうえ、骨を扱う人の DNA が混入しやすいため、古い骨から DNA を取り出すのは難しい。",
+    "points": [
+     {
+      "label": "it の指すもの",
+      "text": "直前の名詞は bones だが複数形なので、単数の it は DNA",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "break down",
+      "text": "自動詞で「分解する、壊れる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Researchers now work in specially cleaned laboratories to avoid this problem.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "現在では"
+     },
+     {
+      "role": "V",
+      "en": "work",
+      "ja": "作業する"
+     },
+     {
+      "role": "M",
+      "en": "in specially cleaned laboratories",
+      "ja": "特別に清浄化された実験室で",
+      "children": [
+       {
+        "role": "M",
+        "en": "specially cleaned",
+        "ja": "特別に清掃された",
+        "note": "laboratories を前から修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to avoid this problem.",
+      "ja": "この問題を避けるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to avoid",
+        "ja": "避けるために"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題を",
+        "note": "汚染のこと"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。to avoid は目的を表す副詞的用法の不定詞。",
+    "ja": "この問題を避けるため、研究者は現在、特別に洗浄した実験室で作業を行っている。",
+    "points": [
+     {
+      "label": "目的の不定詞",
+      "text": "「〜するために」。in order to avoid とも言える",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "副詞 + 過去分詞 + 名詞",
+      "text": "specially cleaned で1つの形容詞のように前から修飾する",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One of the most surprising discoveries is that ancient populations moved and mixed far more than scientists had previously believed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One of the most surprising discoveries",
+      "ja": "最も驚くべき発見の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most surprising discoveries",
+        "ja": "最も意外な発見のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that ancient populations moved and mixed far more than scientists had previously believed.",
+      "ja": "古代の人々は、科学者が以前考えていたよりはるかに多く移動し混ざり合っていた、ということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "ancient populations",
+        "ja": "古代の集団は"
+       },
+       {
+        "role": "V",
+        "en": "moved and mixed",
+        "ja": "移動し、混ざり合った"
+       },
+       {
+        "role": "M",
+        "en": "far more than scientists had previously believed",
+        "ja": "科学者がそれまで信じていたよりはるかに",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "more を強める"
+         },
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜よりも"
+         },
+         {
+          "role": "S",
+          "en": "scientists",
+          "ja": "科学者が"
+         },
+         {
+          "role": "V",
+          "en": "had previously believed",
+          "ja": "以前は信じていた",
+          "note": "過去完了"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は One なので is。補語は that 節で、その中に than 節がある。",
+    "ja": "最も驚くべき発見の1つは、古代の人々が、科学者がそれまで考えていたよりもはるかに広く移動し、混ざり合っていたということだ。",
+    "points": [
+     {
+      "label": "One of the + 最上級 + 複数名詞",
+      "text": "discoveries は複数だが、主語は One なので単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "過去完了 had believed",
+      "text": "発見した時より前まで信じていた内容",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "For example, DNA studies have shown that the people living in Europe today are descended from at least three major groups who arrived at different times: early hunter-gatherers, farmers from the Middle East, and herders from the grasslands of Eastern Europe and Central Asia.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "S",
+      "en": "DNA studies",
+      "ja": "DNA 研究は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that the people living in Europe today are descended from at least three major groups who arrived at different times: early hunter-gatherers, farmers from the Middle East, and herders from the grasslands of Eastern Europe and Central Asia.",
+      "ja": "現在ヨーロッパに住む人々は、異なる時期に到来した少なくとも3つの主要な集団の子孫だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the people living in Europe today",
+        "ja": "今日ヨーロッパに住む人々は",
+        "children": [
+         {
+          "role": "M",
+          "en": "living in Europe today",
+          "ja": "現在ヨーロッパに暮らす",
+          "note": "people を後ろから修飾する現在分詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are descended from",
+        "ja": "〜の子孫である"
+       },
+       {
+        "role": "O",
+        "en": "at least three major groups who arrived at different times",
+        "ja": "少なくとも3つの大きな集団の",
+        "children": [
+         {
+          "role": "M",
+          "en": "who arrived at different times",
+          "ja": "別々の時期にやって来た",
+          "note": "groups を限定する関係代名詞節"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "early hunter-gatherers, farmers from the Middle East, and herders from the grasslands of Eastern Europe and Central Asia",
+        "ja": "初期の狩猟採集民、中東からの農耕民、東欧と中央アジアの草原からの牧畜民",
+        "note": "コロンの後で3集団を列挙",
+        "children": [
+         {
+          "role": "M",
+          "en": "early hunter-gatherers",
+          "ja": "初期の狩猟採集民"
+         },
+         {
+          "role": "M",
+          "en": "farmers from the Middle East",
+          "ja": "中東から来た農耕民"
+         },
+         {
+          "role": "M",
+          "en": "herders from the grasslands of Eastern Europe and Central Asia",
+          "ja": "草原地帯から来た牧畜民"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コロン(:)の後ろは three major groups の中身。2つ目と3つ目には from で出身地が付く。",
+    "ja": "たとえば DNA の研究により、現在ヨーロッパに住む人々は、異なる時期にやって来た少なくとも3つの主な集団、つまり初期の狩猟採集民、中東からの農耕民、東ヨーロッパと中央アジアの草原からの牧畜民の子孫であることが分かった。",
+    "points": [
+     {
+      "label": "be descended from",
+      "text": "「〜の子孫である」。状態を表す決まった形",
+      "chapter": "verb"
+     },
+     {
+      "label": "コロンの列挙",
+      "text": "抽象的な「3つの集団」をコロンの後で具体的に並べる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Before this research, many archaeologists thought that farming spread mainly through the exchange of ideas rather than the movement of people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Before this research,",
+      "ja": "この研究以前は"
+     },
+     {
+      "role": "S",
+      "en": "many archaeologists",
+      "ja": "多くの考古学者は"
+     },
+     {
+      "role": "V",
+      "en": "thought",
+      "ja": "考えていた"
+     },
+     {
+      "role": "O",
+      "en": "that farming spread mainly through the exchange of ideas rather than the movement of people.",
+      "ja": "農耕は主に、人の移動ではなく考えのやり取りによって広まった、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "farming",
+        "ja": "農業は"
+       },
+       {
+        "role": "V",
+        "en": "spread",
+        "ja": "広まった",
+        "note": "spread の過去形は同じ形"
+       },
+       {
+        "role": "M",
+        "en": "mainly",
+        "ja": "主として"
+       },
+       {
+        "role": "M",
+        "en": "through the exchange of ideas",
+        "ja": "考えの交換を通じて"
+       },
+       {
+        "role": "M",
+        "en": "rather than the movement of people",
+        "ja": "人の移動よりも"
+       }
+      ]
+     }
+    ],
+    "structure": "through A rather than (through) B。比べているのは「広まり方」の2つ。",
+    "ja": "この研究が行われる前は、多くの考古学者が、農耕は人の移動よりも主に知識の伝達によって広まったと考えていた。",
+    "points": [
+     {
+      "label": "spread の活用",
+      "text": "spread - spread - spread。三単現の s がないので過去形だと分かる",
+      "chapter": "verb"
+     },
+     {
+      "label": "A rather than B",
+      "text": "B(人の移動)こそが今回の研究で示された見方なので、昔と今の対立を押さえる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "These findings were possible because researchers were able to compare DNA from hundreds of individuals who lived at different times, something that would have been impossible only a few decades ago.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These findings",
+      "ja": "これらの発見は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "possible",
+      "ja": "可能"
+     },
+     {
+      "role": "M",
+      "en": "because researchers were able to compare DNA from hundreds of individuals who lived at different times, something that would have been impossible only a few decades ago.",
+      "ja": "研究者が異なる時代に生きた何百人もの DNA を比較できたからで、それはほんの数十年前には不可能だったはずのことだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "researchers",
+        "ja": "研究者は"
+       },
+       {
+        "role": "V",
+        "en": "were able to compare",
+        "ja": "比較することができた"
+       },
+       {
+        "role": "O",
+        "en": "DNA from hundreds of individuals who lived at different times,",
+        "ja": "何百人もの DNA を",
+        "children": [
+         {
+          "role": "M",
+          "en": "from hundreds of individuals",
+          "ja": "何百人もの個人から得た"
+         },
+         {
+          "role": "M",
+          "en": "who lived at different times",
+          "ja": "異なる時代に生きた",
+          "note": "individuals を限定"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "something that would have been impossible only a few decades ago",
+        "ja": "それはわずか数十年前なら不可能だったであろうこと",
+        "note": "前の内容全体を言い直す",
+        "children": [
+         {
+          "role": "M",
+          "en": "that would have been impossible only a few decades ago",
+          "ja": "〜不可能だっただろう",
+          "note": "something を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "would have been",
+            "ja": "〜だっただろう",
+            "note": "仮定法過去完了"
+           },
+           {
+            "role": "C",
+            "en": "impossible",
+            "ja": "不可能"
+           },
+           {
+            "role": "M",
+            "en": "only a few decades ago",
+            "ja": "ほんの数十年前には"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は短く、長いのは because 節。最後の , something that ... は「多数の個人の DNA を比較できたこと」全体の言い直し。",
+    "ja": "こうしたことが分かったのは、研究者が異なる時代に生きた何百人もの DNA を比較できたからで、ほんの数十年前には不可能だったことである。",
+    "points": [
+     {
+      "label": "something による同格",
+      "text": "前の節の内容を something で受け、that 節で評価を足す。which に近い働き",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "would have been",
+      "text": "ago があるので「数十年前にやろうとしても無理だっただろう」という過去の仮定",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Ancient DNA has also revealed that early modern humans had children with other human species, such as Neanderthals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ancient DNA",
+      "ja": "古代の DNA は"
+     },
+     {
+      "role": "V",
+      "en": "has also revealed",
+      "ja": "また明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that early modern humans had children with other human species, such as Neanderthals.",
+      "ja": "初期の現生人類はネアンデルタール人などほかの人類種との間に子をもうけた、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "early modern humans",
+        "ja": "初期の現生人類は"
+       },
+       {
+        "role": "V",
+        "en": "had",
+        "ja": "持った"
+       },
+       {
+        "role": "O",
+        "en": "children",
+        "ja": "子どもを"
+       },
+       {
+        "role": "M",
+        "en": "with other human species,",
+        "ja": "ほかの人類の種との間に"
+       },
+       {
+        "role": "M",
+        "en": "such as Neanderthals",
+        "ja": "ネアンデルタール人のような"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の主題文。reveal that S V。",
+    "ja": "古代 DNA はまた、初期の現生人類がネアンデルタール人などのほかの人類との間に子どもをもうけていたことも明らかにした。",
+    "points": [
+     {
+      "label": "have children with",
+      "text": "「〜との間に子をもうける」。with は相手",
+      "chapter": "preposition"
+     },
+     {
+      "label": "species の単数・複数",
+      "text": "other が付いて複数の species。形は単数と同じ",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Many people alive today carry a small amount of Neanderthal DNA, and some of these genes may affect the immune system.",
+    "pattern": "第3文型(SVO) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people alive today",
+      "ja": "今日生きている多くの人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "alive today",
+        "ja": "現在生きている",
+        "note": "alive は名詞の後ろから修飾する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "carry",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "a small amount of Neanderthal DNA,",
+      "ja": "少量のネアンデルタール人の DNA を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Neanderthal DNA",
+        "ja": "ネアンデルタール人の DNA の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some of these genes",
+      "ja": "これらの遺伝子のいくつかは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these genes",
+        "ja": "この遺伝子のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may affect",
+      "ja": "影響しているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the immune system.",
+      "ja": "免疫の仕組みに"
+     }
+    ],
+    "structure": "and で2文を結ぶ。前半は確かな事実(carry)、後半は可能性(may)。",
+    "ja": "現代人の多くはネアンデルタール人の DNA をわずかに持っており、その遺伝子の一部は免疫の働きに影響している可能性がある。",
+    "points": [
+     {
+      "label": "alive の位置",
+      "text": "alive は名詞の前に置けないので people alive today の語順になる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "a small amount of",
+      "text": "不可算の DNA には amount。数えられる genes なら number",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "This finding has changed the way scientists think about the relationship between modern humans and other early humans.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This finding",
+      "ja": "この発見は"
+     },
+     {
+      "role": "V",
+      "en": "has changed",
+      "ja": "変えた"
+     },
+     {
+      "role": "O",
+      "en": "the way scientists think about the relationship between modern humans and other early humans.",
+      "ja": "現生人類とほかの初期人類の関係についての科学者の考え方を",
+      "children": [
+       {
+        "role": "M",
+        "en": "scientists think about the relationship between modern humans and other early humans",
+        "ja": "科学者が関係について考える(方法)",
+        "note": "the way の後に関係副詞が省略",
+        "children": [
+         {
+          "role": "S",
+          "en": "scientists",
+          "ja": "科学者が"
+         },
+         {
+          "role": "V",
+          "en": "think",
+          "ja": "考える"
+         },
+         {
+          "role": "M",
+          "en": "about the relationship between modern humans and other early humans",
+          "ja": "両者の関係について",
+          "children": [
+           {
+            "role": "M",
+            "en": "between modern humans and other early humans",
+            "ja": "現生人類と他の初期人類の間の"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the way + S V「S が V するやり方」。how は the way と一緒には使わない。",
+    "ja": "この発見によって、現生人類とほかの古い人類との関係に対する科学者の見方は変わった。",
+    "points": [
+     {
+      "label": "the way S V",
+      "text": "the way how とは言えない。how scientists think と言い換えられる",
+      "chapter": "relative"
+     },
+     {
+      "label": "between A and B",
+      "text": "関係の両端を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have also used ancient DNA to study diseases, identifying the bacteria responsible for historical epidemics such as the plague and tracing how they changed over time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have also used",
+      "ja": "また利用してきた"
+     },
+     {
+      "role": "O",
+      "en": "ancient DNA",
+      "ja": "古代 DNA を"
+     },
+     {
+      "role": "M",
+      "en": "to study diseases,",
+      "ja": "病気を研究するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to study",
+        "ja": "調べるために"
+       },
+       {
+        "role": "O",
+        "en": "diseases",
+        "ja": "病気を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "identifying the bacteria responsible for historical epidemics such as the plague and tracing how they changed over time.",
+      "ja": "疫病など歴史上の流行病の原因菌を特定し、時とともにどう変化したかをたどりながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "identifying",
+        "ja": "特定し"
+       },
+       {
+        "role": "O",
+        "en": "the bacteria responsible for historical epidemics such as the plague",
+        "ja": "ペストなどの原因となった細菌を",
+        "children": [
+         {
+          "role": "M",
+          "en": "responsible for historical epidemics such as the plague",
+          "ja": "歴史上の流行の原因である",
+          "note": "形容詞句が bacteria を後ろから修飾"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "tracing",
+        "ja": "たどる"
+       },
+       {
+        "role": "O",
+        "en": "how they changed over time",
+        "ja": "それらが時とともにどう変化したか",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それら(細菌)が"
+         },
+         {
+          "role": "V",
+          "en": "changed",
+          "ja": "変化した"
+         },
+         {
+          "role": "M",
+          "en": "over time",
+          "ja": "時間とともに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "use A to do の後、コンマ以下の identifying と tracing が研究の中身を2つ具体化する。",
+    "ja": "研究者は古代 DNA を病気の研究にも使い、ペストのような歴史上の流行病を引き起こした細菌を特定したり、その細菌が時代とともにどう変化したかを追跡したりしている。",
+    "points": [
+     {
+      "label": "responsible for",
+      "text": "「〜の原因である」。「責任がある」が元の意味",
+      "chapter": "adjective"
+     },
+     {
+      "label": "分詞構文の並列",
+      "text": "identifying ... and tracing ... は「特定し、たどることによって」と具体的な内容を示す",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite its achievements, ancient DNA research has raised ethical concerns.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite its achievements,",
+      "ja": "その成果にもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "ancient DNA research",
+      "ja": "古代 DNA 研究は"
+     },
+     {
+      "role": "V",
+      "en": "has raised",
+      "ja": "生じさせてきた"
+     },
+     {
+      "role": "O",
+      "en": "ethical concerns.",
+      "ja": "倫理上の懸念を"
+     }
+    ],
+    "structure": "第4段落の主題文。Despite + 名詞で譲歩し、問題点へ移る。",
+    "ja": "古代 DNA 研究は成果を上げる一方で、倫理上の懸念も引き起こしている。",
+    "points": [
+     {
+      "label": "despite",
+      "text": "前置詞なので後ろは名詞。節を続けるなら although を使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "its の先取り",
+      "text": "its は後ろに出る ancient DNA research を指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some of the bones studied belong to the ancestors of living indigenous communities, and these communities have not always been consulted before research was carried out.",
+    "pattern": "第3文型(SVO) + 受動態の第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some of the bones studied",
+      "ja": "研究された骨の一部は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the bones studied",
+        "ja": "調べられた骨のうちの",
+        "children": [
+         {
+          "role": "M",
+          "en": "studied",
+          "ja": "研究対象となった",
+          "note": "bones を後ろから修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "belong to",
+      "ja": "〜のものである"
+     },
+     {
+      "role": "O",
+      "en": "the ancestors of living indigenous communities,",
+      "ja": "現在も続く先住民の共同体の祖先",
+      "children": [
+       {
+        "role": "M",
+        "en": "of living indigenous communities",
+        "ja": "今いる先住民社会の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "these communities",
+      "ja": "これらの共同体は"
+     },
+     {
+      "role": "V",
+      "en": "have not always been consulted",
+      "ja": "必ずしも相談を受けてきたわけではない",
+      "note": "部分否定 + 受動態"
+     },
+     {
+      "role": "M",
+      "en": "before research was carried out.",
+      "ja": "研究が行われる前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "research",
+        "ja": "研究が"
+       },
+       {
+        "role": "V",
+        "en": "was carried out",
+        "ja": "実施された"
+       }
+      ]
+     }
+    ],
+    "structure": "冒頭の studied は述語ではなく、述語は belong to。and の後は問題点(相談がなかったこと)。",
+    "ja": "研究に使われた骨の中には、現在も続く先住民の共同体の祖先のものがあるが、研究の実施前にそうした共同体への相談が必ず行われてきたわけではない。",
+    "points": [
+     {
+      "label": "1語の過去分詞の後置",
+      "text": "the bones studied は「調査された骨」。1語でも「実際にその場で調べられた」という意味では後ろに置く",
+      "chapter": "participle"
+     },
+     {
+      "label": "not always",
+      "text": "「いつも〜とは限らない」。相談があった例もあるという含み",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Critics also warn that the results can be misused to support claims about racial or national superiority.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告している"
+     },
+     {
+      "role": "O",
+      "en": "that the results can be misused to support claims about racial or national superiority.",
+      "ja": "研究結果は、人種や国家の優越を唱える主張を支えるために悪用されうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the results",
+        "ja": "その結果は"
+       },
+       {
+        "role": "V",
+        "en": "can be misused",
+        "ja": "悪用される可能性がある"
+       },
+       {
+        "role": "M",
+        "en": "to support claims about racial or national superiority",
+        "ja": "優越性の主張を支持するために",
+        "children": [
+         {
+          "role": "V",
+          "en": "to support",
+          "ja": "支える"
+         },
+         {
+          "role": "O",
+          "en": "claims about racial or national superiority",
+          "ja": "人種や国民の優位についての主張を",
+          "children": [
+           {
+            "role": "M",
+            "en": "about racial or national superiority",
+            "ja": "人種的・国家的な優越についての"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S warn that S can be p.p. to do。to support は悪用の目的。",
+    "ja": "また批判する人々は、研究結果が人種や国家の優越性を唱える主張の根拠として悪用されるおそれがあると警告している。",
+    "points": [
+     {
+      "label": "mis- の接頭辞",
+      "text": "misuse は「誤って使う、悪用する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "受動態 + 目的の不定詞",
+      "text": "can be misused to support は「支持するために悪用されうる」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Many researchers now emphasize the importance of working closely with local communities and explaining their findings carefully to the public.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many researchers",
+      "ja": "多くの研究者は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "強調している"
+     },
+     {
+      "role": "O",
+      "en": "the importance of working closely with local communities and explaining their findings carefully to the public.",
+      "ja": "地域の共同体と緊密に協力し、発見を一般の人に丁寧に説明することの重要性を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of working closely with local communities and explaining their findings carefully to the public",
+        "ja": "〜することの",
+        "note": "importance の中身",
+        "children": [
+         {
+          "role": "V",
+          "en": "working closely",
+          "ja": "緊密に協力すること"
+         },
+         {
+          "role": "M",
+          "en": "with local communities",
+          "ja": "地元の共同体と"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "explaining",
+          "ja": "説明すること"
+         },
+         {
+          "role": "O",
+          "en": "their findings",
+          "ja": "自分たちの発見を"
+         },
+         {
+          "role": "M",
+          "en": "carefully to the public",
+          "ja": "慎重に一般の人々へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the importance of A and B の A と B がどちらも動名詞(working / explaining)。",
+    "ja": "現在では多くの研究者が、地域の共同体と緊密に協力し、研究成果を一般の人々に丁寧に説明することが重要だと強調している。",
+    "points": [
+     {
+      "label": "of + 動名詞の並列",
+      "text": "and の後の explaining は working と対になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "explain A to B",
+      "text": "「B に A を説明する」。explain the public とは言えない",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some research teams now include members of local communities in their projects, inviting them to help decide which questions should be studied and how the results should be shared.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some research teams",
+      "ja": "いくつかの研究チームは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含めている"
+     },
+     {
+      "role": "O",
+      "en": "members of local communities",
+      "ja": "地域の共同体の人々を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of local communities",
+        "ja": "地元の社会の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in their projects,",
+      "ja": "自分たちの事業に"
+     },
+     {
+      "role": "M",
+      "en": "inviting them to help decide which questions should be studied and how the results should be shared.",
+      "ja": "どの問いを研究すべきか、結果をどう共有すべきかを決めるのに参加してもらいながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "inviting",
+        "ja": "招いて"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "地域の人々に"
+       },
+       {
+        "role": "C",
+        "en": "to help decide which questions should be studied and how the results should be shared",
+        "ja": "決定を手伝うことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to help decide",
+          "ja": "決めるのを手伝う",
+          "note": "help + 原形"
+         },
+         {
+          "role": "O",
+          "en": "which questions should be studied",
+          "ja": "どの問いが研究されるべきか",
+          "note": "間接疑問1",
+          "children": [
+           {
+            "role": "S",
+            "en": "which questions",
+            "ja": "どの問題が"
+           },
+           {
+            "role": "V",
+            "en": "should be studied",
+            "ja": "研究されるべきか"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "O",
+          "en": "how the results should be shared",
+          "ja": "結果がどのように共有されるべきか",
+          "note": "間接疑問2",
+          "children": [
+           {
+            "role": "M",
+            "en": "how",
+            "ja": "どのように"
+           },
+           {
+            "role": "S",
+            "en": "the results",
+            "ja": "結果が"
+           },
+           {
+            "role": "V",
+            "en": "should be shared",
+            "ja": "共有されるべきか"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "include A in B の後、分詞構文 inviting O to do が参加の中身を説明する。decide の目的語が which 節と how 節の2つ。",
+    "ja": "研究チームの中には、今では地域の共同体のメンバーをプロジェクトに加え、どんな問いを研究し、結果をどう共有するかを決める際に協力してもらっているところもある。",
+    "points": [
+     {
+      "label": "invite O to do",
+      "text": "「O に〜してくれるよう頼む」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help decide は「決めるのを手伝う」。help の後は to なしでもよい",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

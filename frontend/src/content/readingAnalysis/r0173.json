@@ -1,0 +1,1763 @@
+{
+ "id": "r0173",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent decades, a type of travel known as volunteer tourism, or \"voluntourism,\" has become increasingly popular.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent decades,",
+      "ja": "ここ数十年で、"
+     },
+     {
+      "role": "S",
+      "en": "a type of travel known as volunteer tourism, or \"voluntourism,\"",
+      "ja": "ボランティア・ツーリズム、つまり「ボランツーリズム」と呼ばれる旅行の一形態は",
+      "children": [
+       {
+        "role": "同格",
+        "en": "a type of travel",
+        "ja": "旅行の一種",
+        "note": "主語の中心"
+       },
+       {
+        "role": "M",
+        "en": "known as volunteer tourism, or \"voluntourism,\"",
+        "ja": "ボランティア観光、別名「ボランツーリズム」として知られる",
+        "note": "過去分詞句が travel の型を説明",
+        "children": [
+         {
+          "role": "M",
+          "en": "or \"voluntourism,\"",
+          "ja": "または「ボランツーリズム」",
+          "note": "or は言い換え"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "increasingly popular.",
+      "ja": "ますます人気に",
+      "children": [
+       {
+        "role": "M",
+        "en": "increasingly",
+        "ja": "ますます",
+        "note": "popular を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は known as の句が付いて長い。コンマの中の or \"voluntourism,\" は言い換えで、その後の has become が述語。",
+    "ja": "ここ数十年で、ボランティア・ツーリズム(ボランツーリズム)と呼ばれる旅の形がますます人気を集めている。",
+    "points": [
+     {
+      "label": "言い換えの or",
+      "text": "「または」ではなく「すなわち」。コンマで挟まれた or は前の語の別名を示すことが多い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "known as の後置修飾",
+      "text": "「〜として知られる」。述語動詞の has become と区別する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Instead of simply visiting tourist attractions, participants spend part of their trip doing volunteer work, such as teaching English, building schools, or helping at wildlife centers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of simply visiting tourist attractions,",
+      "ja": "ただ観光名所を訪れる代わりに、",
+      "children": [
+       {
+        "role": "V",
+        "en": "visiting",
+        "ja": "訪れること",
+        "note": "前置詞 of の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "tourist attractions",
+        "ja": "観光名所を"
+       },
+       {
+        "role": "M",
+        "en": "simply",
+        "ja": "ただ単に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "spend",
+      "ja": "過ごす"
+     },
+     {
+      "role": "O",
+      "en": "part of their trip",
+      "ja": "旅の一部を"
+     },
+     {
+      "role": "M",
+      "en": "doing volunteer work, such as teaching English, building schools, or helping at wildlife centers.",
+      "ja": "ボランティア活動をして(英語を教える、学校を建てる、野生動物保護施設で手伝うなど)",
+      "children": [
+       {
+        "role": "V",
+        "en": "doing",
+        "ja": "して",
+        "note": "spend O doing の形"
+       },
+       {
+        "role": "O",
+        "en": "volunteer work",
+        "ja": "ボランティア活動を"
+       },
+       {
+        "role": "M",
+        "en": "such as teaching English, building schools, or helping at wildlife centers",
+        "ja": "たとえば英語の指導、学校建設、動物保護施設の手伝い",
+        "children": [
+         {
+          "role": "V",
+          "en": "teaching",
+          "ja": "教えること"
+         },
+         {
+          "role": "O",
+          "en": "English",
+          "ja": "英語を"
+         },
+         {
+          "role": "V",
+          "en": "building",
+          "ja": "建てること"
+         },
+         {
+          "role": "O",
+          "en": "schools",
+          "ja": "学校を"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "helping",
+          "ja": "手伝うこと"
+         },
+         {
+          "role": "M",
+          "en": "at wildlife centers",
+          "ja": "野生動物の施設で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "spend + 時間の一部 + doing(〜して過ごす)。such as の後は動名詞3つが並ぶ。",
+    "ja": "参加者は観光地を回るだけでなく、旅の一部を、英語を教える、学校を建てる、野生動物施設を手伝うといったボランティア活動に充てる。",
+    "points": [
+     {
+      "label": "spend O doing",
+      "text": "「Oを〜して過ごす」。doing の前に in を置くこともあるが省略が普通",
+      "chapter": "gerund"
+     },
+     {
+      "label": "instead of",
+      "text": "「〜の代わりに」。of の後は名詞か動名詞で、ここでは従来の観光との対比",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Many of the participants are young people from wealthy countries who want to make a positive difference in the world while experiencing a different culture.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of the participants",
+      "ja": "参加者の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the participants",
+        "ja": "参加者のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "young people from wealthy countries who want to make a positive difference in the world while experiencing a different culture.",
+      "ja": "豊かな国の若者で、異文化を体験しながら世界に良い変化をもたらしたいと思っている人々",
+      "children": [
+       {
+        "role": "M",
+        "en": "from wealthy countries",
+        "ja": "裕福な国出身の",
+        "note": "people を修飾"
+       },
+       {
+        "role": "M",
+        "en": "who want to make a positive difference in the world while experiencing a different culture",
+        "ja": "異文化を体験しつつ世界をよくしたいと望む",
+        "note": "people を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "want",
+          "ja": "望む"
+         },
+         {
+          "role": "O",
+          "en": "to make a positive difference in the world",
+          "ja": "世界によい影響を与えることを"
+         },
+         {
+          "role": "M",
+          "en": "while experiencing a different culture",
+          "ja": "異なる文化を経験しながら",
+          "note": "while+現在分詞",
+          "children": [
+           {
+            "role": "V",
+            "en": "experiencing",
+            "ja": "経験すること"
+           },
+           {
+            "role": "O",
+            "en": "a different culture",
+            "ja": "別の文化を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の young people に、出身(from...)と希望(who...)の2つの修飾が後ろから続く。who の先行詞は直前の countries ではなく people。",
+    "ja": "参加者の多くは裕福な国の若者で、異文化に触れながら世界をよい方向に変えたいと考えている。",
+    "points": [
+     {
+      "label": "離れた先行詞",
+      "text": "who want の先行詞は want という意志を持てる young people。直前の名詞に飛びつかない",
+      "chapter": "relative"
+     },
+     {
+      "label": "make a difference",
+      "text": "「違いを生む・影響を与える」。positive が付くと「役に立つ」の意味になる",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The industry has grown into a large business, with many companies offering trips that combine volunteer work with sightseeing and adventure activities.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The industry",
+      "ja": "この産業は"
+     },
+     {
+      "role": "V",
+      "en": "has grown",
+      "ja": "成長した"
+     },
+     {
+      "role": "M",
+      "en": "into a large business,",
+      "ja": "大きなビジネスへと"
+     },
+     {
+      "role": "M",
+      "en": "with many companies offering trips that combine volunteer work with sightseeing and adventure activities.",
+      "ja": "多くの会社がボランティアと観光・冒険を組み合わせた旅行を提供する形で",
+      "note": "付帯状況の with",
+      "children": [
+       {
+        "role": "接",
+        "en": "with",
+        "ja": "〜という状況で",
+        "note": "with O doing の付帯状況"
+       },
+       {
+        "role": "S",
+        "en": "many companies",
+        "ja": "多くの会社が"
+       },
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供している"
+       },
+       {
+        "role": "O",
+        "en": "trips that combine volunteer work with sightseeing and adventure activities",
+        "ja": "ボランティアと観光などを組み合わせた旅行を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that combine volunteer work with sightseeing and adventure activities",
+          "ja": "ボランティア活動を観光や冒険体験と組み合わせる",
+          "note": "trips を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その旅行は"
+           },
+           {
+            "role": "V",
+            "en": "combine",
+            "ja": "組み合わせる"
+           },
+           {
+            "role": "O",
+            "en": "volunteer work",
+            "ja": "奉仕活動を"
+           },
+           {
+            "role": "M",
+            "en": "with sightseeing and adventure activities",
+            "ja": "観光や冒険的な活動と"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "grow into A(成長してAになる)。コンマ後の with + 名詞 + -ing が、成長した様子を具体化する。",
+    "ja": "この分野は大きな産業へと成長し、多くの企業がボランティア活動に観光やアドベンチャー体験を組み合わせた旅行を販売している。",
+    "points": [
+     {
+      "label": "付帯状況の with",
+      "text": "with + 名詞 + 現在分詞で「名詞が〜している状態で」。文末では「そして〜している」と訳す",
+      "chapter": "participle"
+     },
+     {
+      "label": "grow into",
+      "text": "「成長して〜になる」。変化の到達点を into が示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters argue that volunteer tourism benefits both the travelers and the host communities.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that volunteer tourism benefits both the travelers and the host communities.",
+      "ja": "ボランティア旅行は旅行者と受け入れ地域の両方に利益をもたらす、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "volunteer tourism",
+        "ja": "この種の旅行は"
+       },
+       {
+        "role": "V",
+        "en": "benefits",
+        "ja": "利益を与える",
+        "note": "他動詞"
+       },
+       {
+        "role": "O",
+        "en": "both the travelers and the host communities",
+        "ja": "旅行者と受け入れ側の地域の双方に"
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の主題文。both A and B の A(travelers)と B(communities)が、この後それぞれ説明される。",
+    "ja": "支持者は、ボランティア・ツーリズムは旅行者と受け入れ地域の双方に恩恵をもたらすと主張する。",
+    "points": [
+     {
+      "label": "benefit の他動詞用法",
+      "text": "benefit A は「Aの利益になる」。benefit from A(Aから利益を得る)と方向が逆",
+      "chapter": "verb"
+     },
+     {
+      "label": "both A and B",
+      "text": "A と B を両方含めることを強調する相関接続詞",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Volunteers can gain a better understanding of global issues and develop skills such as communication and teamwork.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Volunteers",
+      "ja": "ボランティアは"
+     },
+     {
+      "role": "V",
+      "en": "can gain",
+      "ja": "得ることができる"
+     },
+     {
+      "role": "O",
+      "en": "a better understanding of global issues",
+      "ja": "世界的な問題への理解の深まりを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of global issues",
+        "ja": "地球規模の課題についての"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "develop",
+      "ja": "伸ばすことができる"
+     },
+     {
+      "role": "O",
+      "en": "skills such as communication and teamwork.",
+      "ja": "コミュニケーションや協調性といった能力を",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as communication and teamwork",
+        "ja": "意思疎通やチームワークなどの",
+        "note": "skills の例"
+       }
+      ]
+     }
+    ],
+    "structure": "can gain A and develop B と、1つの主語に動詞が2つ。前文の「旅行者の利益」を具体化している。",
+    "ja": "ボランティアは世界の諸問題への理解を深め、コミュニケーション力やチームワークなどの力も身につけられる。",
+    "points": [
+     {
+      "label": "a better understanding",
+      "text": "understanding は抽象名詞だが、「より深い理解」と具体的にするとき a が付く",
+      "chapter": "article"
+     },
+     {
+      "label": "develop の意味",
+      "text": "「開発する」ではなく「(能力を)伸ばす・身につける」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Host communities may receive extra help and money, as volunteers often pay fees to the organizations that arrange their trips.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Host communities",
+      "ja": "受け入れ地域は"
+     },
+     {
+      "role": "V",
+      "en": "may receive",
+      "ja": "受け取るかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "extra help and money,",
+      "ja": "追加の手助けとお金を"
+     },
+     {
+      "role": "M",
+      "en": "as volunteers often pay fees to the organizations that arrange their trips.",
+      "ja": "ボランティアは旅行を手配する団体に料金を払うことが多いので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので",
+        "note": "理由"
+       },
+       {
+        "role": "S",
+        "en": "volunteers",
+        "ja": "ボランティアは"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "pay",
+        "ja": "払う"
+       },
+       {
+        "role": "O",
+        "en": "fees",
+        "ja": "料金を"
+       },
+       {
+        "role": "M",
+        "en": "to the organizations that arrange their trips",
+        "ja": "旅を手配する組織に",
+        "children": [
+         {
+          "role": "M",
+          "en": "that arrange their trips",
+          "ja": "彼らの旅行を手配する",
+          "note": "organizations を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "arrange",
+            "ja": "手配する"
+           },
+           {
+            "role": "O",
+            "en": "their trips",
+            "ja": "彼らの旅を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as 節がお金が入る理由。料金の宛先が団体であり、地域に直接渡るわけではない点に注意(may の控えめさもある)。",
+    "ja": "ボランティアは旅を手配する団体に料金を払うことが多いため、受け入れ地域は労力と資金の支援を受けられる可能性がある。",
+    "points": [
+     {
+      "label": "理由の as",
+      "text": "「〜なので」。主節の後に置いて理由を軽く添える",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "may receive",
+      "text": "「受け取ることもある」。必ず届くとは言っていない慎重な表現",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some former volunteers say the experience changed their career plans, leading them to study international development, medicine, or education after returning home.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some former volunteers",
+      "ja": "元ボランティアの中には"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "the experience changed their career plans,",
+      "ja": "その経験で進路の計画が変わった、と",
+      "children": [
+       {
+        "role": "S",
+        "en": "the experience",
+        "ja": "その経験が",
+        "note": "接続詞 that が省略された節の主語"
+       },
+       {
+        "role": "V",
+        "en": "changed",
+        "ja": "変えた"
+       },
+       {
+        "role": "O",
+        "en": "their career plans",
+        "ja": "彼らの将来の職業設計を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leading them to study international development, medicine, or education after returning home.",
+      "ja": "その結果、帰国後に国際開発や医学、教育を学ぶことになった",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "leading",
+        "ja": "導いて"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らを"
+       },
+       {
+        "role": "C",
+        "en": "to study international development, medicine, or education",
+        "ja": "国際開発・医学・教育の勉強へ"
+       },
+       {
+        "role": "M",
+        "en": "after returning home",
+        "ja": "帰国した後に",
+        "children": [
+         {
+          "role": "V",
+          "en": "returning",
+          "ja": "戻ること"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後は that が省かれた節。コンマ+leading は、進路が変わった結果を述べる。",
+    "ja": "元参加者の中には、その経験が進路を変え、帰国後に国際開発、医学、教育を学ぶきっかけになったと言う人もいる。",
+    "points": [
+     {
+      "label": "lead O to do",
+      "text": "「Oに〜させる・〜する方向に向かわせる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": ", leading は前の節の内容全体を受けて「それで〜させた」とつなぐ",
+      "chapter": "participle"
+     },
+     {
+      "label": "that の省略",
+      "text": "say the experience の並びは say [that the experience ...]。say の目的語を the experience と取らない",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some programs also include language lessons and cultural activities, helping volunteers build relationships with local people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some programs",
+      "ja": "一部のプログラムには"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含まれる"
+     },
+     {
+      "role": "O",
+      "en": "language lessons and cultural activities,",
+      "ja": "語学の授業と文化活動が"
+     },
+     {
+      "role": "M",
+      "en": "helping volunteers build relationships with local people.",
+      "ja": "それがボランティアと地元の人の関係づくりを助けている",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "helping",
+        "ja": "助けて"
+       },
+       {
+        "role": "O",
+        "en": "volunteers",
+        "ja": "ボランティアが"
+       },
+       {
+        "role": "C",
+        "en": "build relationships with local people",
+        "ja": "地域の人々と関係を築くのを",
+        "note": "help O + 原形"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+helping が「授業や活動を含むことで、結果どうなるか」を添える。help O do の do は原形。",
+    "ja": "語学レッスンや文化体験を取り入れるプログラムもあり、ボランティアが地元の人々と関係を築く助けになっている。",
+    "points": [
+     {
+      "label": "help + O + 原形",
+      "text": "help volunteers build は「ボランティアが築くのを助ける」。to build も可",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "relationship with",
+      "text": "「〜との関係」。関係の相手は with で示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, voluntourism has been increasingly criticized.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかしながら、"
+     },
+     {
+      "role": "S",
+      "en": "voluntourism",
+      "ja": "ボランツーリズムは"
+     },
+     {
+      "role": "V",
+      "en": "has been increasingly criticized.",
+      "ja": "ますます批判されてきている",
+      "children": [
+       {
+        "role": "M",
+        "en": "increasingly",
+        "ja": "次第に強く",
+        "note": "受動態の間に入る副詞"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の主題文。肯定的だった第2段落から批判へ転換する。",
+    "ja": "しかし、ボランツーリズムへの批判は高まってきている。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "has been criticized で「批判され続けている」。increasingly と合わせて批判が増えている流れを表す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some critics argue that short-term volunteers who lack proper training may do more harm than good.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some critics",
+      "ja": "一部の批判者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that short-term volunteers who lack proper training may do more harm than good.",
+      "ja": "適切な訓練を受けていない短期ボランティアは、益より害をもたらすおそれがある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "short-term volunteers who lack proper training",
+        "ja": "十分な訓練のない短期の参加者は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who lack proper training",
+          "ja": "適切な研修を欠いた",
+          "note": "volunteers を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "lack",
+            "ja": "欠く"
+           },
+           {
+            "role": "O",
+            "en": "proper training",
+            "ja": "適切な訓練を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may do",
+        "ja": "もたらすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "more harm than good",
+        "ja": "利益よりも多くの害を"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語の中に who 節があるので、節の動詞は lack ではなく後の may do。",
+    "ja": "十分な訓練を受けていない短期のボランティアは、役に立つどころかかえって害になりかねないと指摘する人もいる。",
+    "points": [
+     {
+      "label": "do more harm than good",
+      "text": "「益より害が大きい」という定型表現。harm と good は名詞",
+      "chapter": "comparison"
+     },
+     {
+      "label": "lack の語法",
+      "text": "lack は他動詞で of は不要。lack of は名詞の場合",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "For example, volunteers with no teaching experience may stay at a school for only a week or two, which can disrupt children's education.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "volunteers with no teaching experience",
+      "ja": "指導経験のないボランティアは",
+      "children": [
+       {
+        "role": "M",
+        "en": "with no teaching experience",
+        "ja": "教えた経験のない"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may stay",
+      "ja": "滞在するかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "at a school",
+      "ja": "学校に"
+     },
+     {
+      "role": "M",
+      "en": "for only a week or two,",
+      "ja": "ほんの1、2週間"
+     },
+     {
+      "role": "M",
+      "en": "which can disrupt children's education.",
+      "ja": "それは子どもの教育を混乱させかねない",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "先行詞は「短期間だけ滞在すること」"
+       },
+       {
+        "role": "V",
+        "en": "can disrupt",
+        "ja": "乱すおそれがある"
+       },
+       {
+        "role": "O",
+        "en": "children's education",
+        "ja": "子どもの学びを"
+       }
+      ]
+     }
+    ],
+    "structure": "stay は自動詞で、後の at / for はM。コンマ+which が前の内容全体を受けている。",
+    "ja": "たとえば、指導経験のないボランティアが学校に1、2週間だけ滞在することがあり、それが子どもの学習の妨げになりかねない。",
+    "points": [
+     {
+      "label": "文の内容を受ける which",
+      "text": "「そうした滞在の仕方は」と、直前の名詞 week ではなく出来事全体を指す",
+      "chapter": "relative"
+     },
+     {
+      "label": "only a week or two",
+      "text": "「ほんの1、2週間」。only が短さを強調している",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In construction projects, unskilled volunteers may do work that local workers could do better, taking away paid jobs from the community.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In construction projects,",
+      "ja": "建設の事業では、"
+     },
+     {
+      "role": "S",
+      "en": "unskilled volunteers",
+      "ja": "技術のないボランティアが"
+     },
+     {
+      "role": "V",
+      "en": "may do",
+      "ja": "するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "work that local workers could do better,",
+      "ja": "地元の労働者ならもっと上手にできる仕事を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that local workers could do better",
+        "ja": "地元の働き手がより上手にこなせる",
+        "note": "work を修飾",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "目的格の関係代名詞(do の目的語)"
+         },
+         {
+          "role": "S",
+          "en": "local workers",
+          "ja": "地元の労働者が"
+         },
+         {
+          "role": "V",
+          "en": "could do",
+          "ja": "できるだろう"
+         },
+         {
+          "role": "M",
+          "en": "better",
+          "ja": "より上手に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "taking away paid jobs from the community.",
+      "ja": "そうして地域から有給の仕事を奪う",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "taking away",
+        "ja": "奪って"
+       },
+       {
+        "role": "O",
+        "en": "paid jobs",
+        "ja": "賃金の出る仕事を"
+       },
+       {
+        "role": "M",
+        "en": "from the community",
+        "ja": "その地域から"
+       }
+      ]
+     }
+    ],
+    "structure": "work の後の that は目的格で、節内は SV のみで目的語が欠けている。コンマ後の taking away が結果を述べる。",
+    "ja": "建設事業では、未熟なボランティアが地元の労働者ならもっとうまくできる仕事を引き受け、地域の有給の雇用を奪うことがある。",
+    "points": [
+     {
+      "label": "仮定の意味の could",
+      "text": "「(もしやらせれば)できるはずの」。実際にはその仕事を任されていないという含みがある",
+      "chapter": "mood"
+     },
+     {
+      "label": "take away A from B",
+      "text": "「BからAを奪う」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Most seriously, there have been reports of orphanages in some countries that keep children away from their families in order to attract donations from foreign visitors.",
+    "pattern": "第1文型(There is 構文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Most seriously,",
+      "ja": "最も深刻なことに、",
+      "note": "文全体を修飾する副詞"
+     },
+     {
+      "role": "S",
+      "en": "there",
+      "ja": "(存在を表す there)"
+     },
+     {
+      "role": "V",
+      "en": "have been",
+      "ja": "あった"
+     },
+     {
+      "role": "C",
+      "en": "reports of orphanages in some countries that keep children away from their families in order to attract donations from foreign visitors.",
+      "ja": "外国人の訪問者から寄付を集めるために子どもを家族から引き離している孤児院が一部の国にある、という報告が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of orphanages in some countries that keep children away from their families",
+        "ja": "いくつかの国の、子どもを家族から遠ざける孤児院についての",
+        "children": [
+         {
+          "role": "M",
+          "en": "in some countries",
+          "ja": "いくつかの国の"
+         },
+         {
+          "role": "M",
+          "en": "that keep children away from their families",
+          "ja": "子どもを家族と離して置く",
+          "note": "orphanages を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "keep",
+            "ja": "置き続ける"
+           },
+           {
+            "role": "O",
+            "en": "children",
+            "ja": "子どもを"
+           },
+           {
+            "role": "C",
+            "en": "away from their families",
+            "ja": "家族から離れた状態に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "in order to attract donations from foreign visitors",
+        "ja": "外国人の寄付を呼び込むために",
+        "note": "目的",
+        "children": [
+         {
+          "role": "V",
+          "en": "to attract",
+          "ja": "引き寄せる"
+         },
+         {
+          "role": "O",
+          "en": "donations",
+          "ja": "寄付を"
+         },
+         {
+          "role": "M",
+          "en": "from foreign visitors",
+          "ja": "外国からの訪問者から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "There have been + 名詞。実際の主語は reports。that の先行詞は countries ではなく orphanages。",
+    "ja": "最も深刻なのは、外国人訪問者からの寄付を集めるために子どもを家族から引き離している孤児院があるという報告が、一部の国で出ていることだ。",
+    "points": [
+     {
+      "label": "there is 構文の現在完了",
+      "text": "there have been で「これまでに〜があった(今も知られている)」",
+      "chapter": "tense"
+     },
+     {
+      "label": "in order to",
+      "text": "「〜するために」。目的を明示する改まった形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "keep O away from",
+      "text": "「Oを〜から離しておく」。keep + O + C の一種",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Critics also point out that children in schools and orphanages may become emotionally attached to volunteers who leave after a short time, which can be harmful to their development.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that children in schools and orphanages may become emotionally attached to volunteers who leave after a short time, which can be harmful to their development.",
+      "ja": "学校や孤児院の子どもがすぐに去るボランティアに愛着を持ってしまい、それが発達に悪影響を与えうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "children in schools and orphanages",
+        "ja": "学校や孤児院にいる子どもは",
+        "children": [
+         {
+          "role": "M",
+          "en": "in schools and orphanages",
+          "ja": "学校や施設の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may become",
+        "ja": "〜になるかもしれない"
+       },
+       {
+        "role": "C",
+        "en": "emotionally attached to volunteers who leave after a short time",
+        "ja": "短期で去るボランティアに感情的な愛着を持った状態に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who leave after a short time",
+          "ja": "少しの間で立ち去る",
+          "note": "volunteers を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "leave",
+            "ja": "去る"
+           },
+           {
+            "role": "M",
+            "en": "after a short time",
+            "ja": "短い期間の後に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which can be harmful to their development",
+        "ja": "そのことは子どもの成長に害になりうる",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは",
+          "note": "愛着を持ってすぐ別れること全体"
+         },
+         {
+          "role": "V",
+          "en": "can be",
+          "ja": "〜になりうる"
+         },
+         {
+          "role": "C",
+          "en": "harmful to their development",
+          "ja": "彼らの発達に有害"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out の目的語が長い that 節。節内は become attached to の形で、最後の which は節の内容全体を受ける。",
+    "ja": "また、学校や孤児院の子どもが短期間で去るボランティアに愛着を抱いてしまい、それが成長に悪影響を及ぼすおそれがあるとの指摘もある。",
+    "points": [
+     {
+      "label": "become attached to",
+      "text": "「〜に愛着を持つようになる」。to の後は名詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "point out",
+      "text": "「指摘する」。that 節を目的語に取る句動詞",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, some experts recommend that people think carefully before joining such programs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "that people think carefully before joining such programs.",
+      "ja": "こうしたプログラムに参加する前によく考えるように、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "think",
+        "ja": "考える",
+        "note": "recommend の後なので原形"
+       },
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "慎重に"
+       },
+       {
+        "role": "M",
+        "en": "before joining such programs",
+        "ja": "その種の企画に加わる前に",
+        "children": [
+         {
+          "role": "V",
+          "en": "joining",
+          "ja": "参加すること"
+         },
+         {
+          "role": "O",
+          "en": "such programs",
+          "ja": "そのようなプログラムに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第4段落の入り口。recommend that S + 原形の形で、think が原形になっている(主語は複数なので見た目では区別しにくい)。",
+    "ja": "そのため、こうしたプログラムに参加する前に慎重に考えるよう勧める専門家もいる。",
+    "points": [
+     {
+      "label": "提案の動詞 + that + 原形",
+      "text": "recommend that S (should) V。仮定法現在で should は省かれる",
+      "chapter": "mood"
+     },
+     {
+      "label": "before -ing",
+      "text": "「〜する前に」。前置詞の before の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "They suggest choosing organizations that work closely with local communities, that require volunteers to have relevant skills, and that ask volunteers to commit for longer periods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "専門家たちは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案する"
+     },
+     {
+      "role": "O",
+      "en": "choosing organizations that work closely with local communities, that require volunteers to have relevant skills, and that ask volunteers to commit for longer periods.",
+      "ja": "地域と密接に協力し、関連技能を求め、長期の参加を頼む団体を選ぶことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "choosing",
+        "ja": "選ぶこと",
+        "note": "suggest は動名詞を目的語にする"
+       },
+       {
+        "role": "O",
+        "en": "organizations",
+        "ja": "団体を"
+       },
+       {
+        "role": "M",
+        "en": "that work closely with local communities,",
+        "ja": "地域社会と緊密に協力する",
+        "note": "1つ目の関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "work",
+          "ja": "働く"
+         },
+         {
+          "role": "M",
+          "en": "closely with local communities",
+          "ja": "地域と密に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "that require volunteers to have relevant skills,",
+        "ja": "ボランティアに関連する技能を求める",
+        "note": "2つ目",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "require",
+          "ja": "要求する"
+         },
+         {
+          "role": "O",
+          "en": "volunteers",
+          "ja": "ボランティアに"
+         },
+         {
+          "role": "C",
+          "en": "to have relevant skills",
+          "ja": "関連スキルを持つことを"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "that ask volunteers to commit for longer periods",
+        "ja": "ボランティアに長期の参加を依頼する",
+        "note": "3つ目",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "ask",
+          "ja": "頼む"
+         },
+         {
+          "role": "O",
+          "en": "volunteers",
+          "ja": "ボランティアに"
+         },
+         {
+          "role": "C",
+          "en": "to commit for longer periods",
+          "ja": "より長い期間かかわることを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "organizations に that 節が3つ連続してかかる。and の直前まで修飾が続くので、that を数えて並列を確かめる。",
+    "ja": "彼らは、地域社会と密に協力し、参加者に関連する技能を求め、より長期の参加を求める団体を選ぶことを勧めている。",
+    "points": [
+     {
+      "label": "suggest + 動名詞",
+      "text": "suggest to do は不可。「〜することを提案する」は -ing",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係詞節の3連続",
+      "text": "..., that ..., and that ... と that を繰り返して、すべて organizations にかかることを示す",
+      "chapter": "relative"
+     },
+     {
+      "label": "require O to do",
+      "text": "「Oに〜するよう要求する」。ask O to do と同じ型が並んでいる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Others argue that travelers who want to help can sometimes do more good by donating money to reliable local organizations or by spending money at locally owned businesses during their travels.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "別の人々は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that travelers who want to help can sometimes do more good by donating money to reliable local organizations or by spending money at locally owned businesses during their travels.",
+      "ja": "助けたい旅行者は、信頼できる地元団体に寄付するか、旅行中に地元資本の店でお金を使うほうが役に立つこともある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "travelers who want to help",
+        "ja": "手助けしたい旅行者は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who want to help",
+          "ja": "支援を望む",
+          "note": "travelers を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人は"
+           },
+           {
+            "role": "V",
+            "en": "want",
+            "ja": "望む"
+           },
+           {
+            "role": "O",
+            "en": "to help",
+            "ja": "手助けすることを"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can sometimes do",
+        "ja": "時にはできる"
+       },
+       {
+        "role": "O",
+        "en": "more good",
+        "ja": "より多くの善を"
+       },
+       {
+        "role": "M",
+        "en": "by donating money to reliable local organizations",
+        "ja": "信頼できる地元組織に寄付することで",
+        "children": [
+         {
+          "role": "V",
+          "en": "donating",
+          "ja": "寄付すること"
+         },
+         {
+          "role": "O",
+          "en": "money",
+          "ja": "お金を"
+         },
+         {
+          "role": "M",
+          "en": "to reliable local organizations",
+          "ja": "確かな地元団体へ"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "or by spending money at locally owned businesses during their travels",
+        "ja": "あるいは旅行中に地元経営の店でお金を使うことで",
+        "children": [
+         {
+          "role": "V",
+          "en": "spending",
+          "ja": "使うこと"
+         },
+         {
+          "role": "O",
+          "en": "money",
+          "ja": "お金を"
+         },
+         {
+          "role": "M",
+          "en": "at locally owned businesses",
+          "ja": "地元の人が経営する店で"
+         },
+         {
+          "role": "M",
+          "en": "during their travels",
+          "ja": "旅の間に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中で by -ing or by -ing と手段を2つ並べている。more good は「直接ボランティアするより」と比べている。",
+    "ja": "また、支援したい旅行者は、信頼できる地元団体への寄付や、旅先で地元の人が営む店を利用するほうが、時により大きな貢献になると言う人もいる。",
+    "points": [
+     {
+      "label": "do good",
+      "text": "「役に立つ・善を行う」。good は名詞で、more good は「より大きな貢献」",
+      "chapter": "noun"
+     },
+     {
+      "label": "locally owned",
+      "text": "副詞+過去分詞で「地元の人が所有する」。前から businesses を修飾する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some universities and travel companies have also created guidelines to help volunteers choose responsible programs, encouraging them to ask questions about how the projects are managed and who benefits from the fees.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some universities and travel companies",
+      "ja": "いくつかの大学と旅行会社は"
+     },
+     {
+      "role": "V",
+      "en": "have also created",
+      "ja": "また作成した"
+     },
+     {
+      "role": "O",
+      "en": "guidelines to help volunteers choose responsible programs,",
+      "ja": "ボランティアが責任ある事業を選べるようにする指針を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to help volunteers choose responsible programs",
+        "ja": "参加者が良心的な企画を選ぶのを助ける",
+        "note": "guidelines を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to help",
+          "ja": "助ける"
+         },
+         {
+          "role": "O",
+          "en": "volunteers",
+          "ja": "ボランティアが"
+         },
+         {
+          "role": "C",
+          "en": "choose responsible programs",
+          "ja": "責任ある企画を選ぶのを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "encouraging them to ask questions about how the projects are managed and who benefits from the fees.",
+      "ja": "事業の運営方法や料金で誰が利益を得るかを尋ねるよう促している",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "encouraging",
+        "ja": "促して"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らに"
+       },
+       {
+        "role": "C",
+        "en": "to ask questions about how the projects are managed and who benefits from the fees",
+        "ja": "運営の仕方と料金の受益者を質問するように",
+        "children": [
+         {
+          "role": "M",
+          "en": "about how the projects are managed",
+          "ja": "事業がどう運営されているかについて",
+          "children": [
+           {
+            "role": "接",
+            "en": "how",
+            "ja": "どのように",
+            "note": "間接疑問"
+           },
+           {
+            "role": "S",
+            "en": "the projects",
+            "ja": "事業が"
+           },
+           {
+            "role": "V",
+            "en": "are managed",
+            "ja": "運営されている"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "誰が",
+          "note": "疑問詞が主語の間接疑問"
+         },
+         {
+          "role": "V",
+          "en": "benefits",
+          "ja": "利益を得る"
+         },
+         {
+          "role": "M",
+          "en": "from the fees",
+          "ja": "参加料から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ガイドラインの目的(to help)と内容(encouraging)を続けて述べる。about の後は how ... と who ... の2つの間接疑問。",
+    "ja": "責任あるプログラムを選べるように指針を作った大学や旅行会社もあり、事業がどう運営され、料金で誰が利益を得るのかを質問するよう勧めている。",
+    "points": [
+     {
+      "label": "間接疑問の語順",
+      "text": "how the projects are managed は疑問文の語順にならず S V。who が主語なら who V のまま",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "encourage O to do",
+      "text": "「Oに〜するよう勧める」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "現在完了 have created",
+      "text": "すでに作られ、今も使えるという現在へのつながり",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ]
+ ]
+}

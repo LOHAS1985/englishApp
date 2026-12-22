@@ -1,0 +1,1649 @@
+{
+ "id": "r0175",
+ "paragraphs": [
+  [
+   {
+    "en": "Far below the ocean's surface, the seabed in some areas is covered with potato-sized rocks known as nodules.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Far below the ocean's surface,",
+      "ja": "海面のはるか下で、",
+      "children": [
+       {
+        "role": "M",
+        "en": "Far",
+        "ja": "はるかに",
+        "note": "below を強める"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the seabed in some areas",
+      "ja": "一部の海域の海底は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in some areas",
+        "ja": "いくつかの地域の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is covered",
+      "ja": "覆われている"
+     },
+     {
+      "role": "M",
+      "en": "with potato-sized rocks known as nodules.",
+      "ja": "ノジュール(団塊)と呼ばれるジャガイモ大の岩で",
+      "children": [
+       {
+        "role": "M",
+        "en": "potato-sized",
+        "ja": "ジャガイモほどの大きさの",
+        "note": "rocks を前から修飾する複合形容詞"
+       },
+       {
+        "role": "M",
+        "en": "known as nodules",
+        "ja": "ノジュールという名で知られる",
+        "note": "rocks を後ろから修飾する過去分詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "場所の句を文頭に置き、主節は be covered with の形。known as 以下は新しい用語の導入。",
+    "ja": "海面のはるか下、一部の海域の海底は、ノジュール(団塊)と呼ばれるジャガイモほどの大きさの岩で覆われている。",
+    "points": [
+     {
+      "label": "be covered with",
+      "text": "「〜で覆われている」。行為ではなく状態を表し、by ではなく with を使う",
+      "chapter": "voice"
+     },
+     {
+      "label": "数詞でない複合形容詞",
+      "text": "potato-sized のように名詞+-sized で大きさを表せる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "These nodules contain valuable metals such as nickel, cobalt, and manganese, which are used in the batteries of electric vehicles.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These nodules",
+      "ja": "これらの団塊は"
+     },
+     {
+      "role": "V",
+      "en": "contain",
+      "ja": "含んでいる"
+     },
+     {
+      "role": "O",
+      "en": "valuable metals such as nickel, cobalt, and manganese, which are used in the batteries of electric vehicles.",
+      "ja": "ニッケル・コバルト・マンガンなどの貴重な金属を。それらは電気自動車の電池に使われる",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as nickel, cobalt, and manganese",
+        "ja": "ニッケル、コバルト、マンガンのような",
+        "note": "metals の具体例"
+       },
+       {
+        "role": "M",
+        "en": "which are used in the batteries of electric vehicles",
+        "ja": "それらは電気自動車のバッテリーに使われている",
+        "note": "非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらは",
+          "note": "先行詞は metals(3つの金属)"
+         },
+         {
+          "role": "V",
+          "en": "are used",
+          "ja": "使われる"
+         },
+         {
+          "role": "M",
+          "en": "in the batteries of electric vehicles",
+          "ja": "電気自動車の電池の中で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "such as の例示の後にコンマ+which。which は manganese 1つではなく metals 全体を指すので複数の are。",
+    "ja": "これらの団塊には、電気自動車のバッテリーに使われるニッケル、コバルト、マンガンなどの貴重な金属が含まれている。",
+    "points": [
+     {
+      "label": "which の先行詞",
+      "text": "直前の語とは限らない。are の複数形から metals 全体と判断する",
+      "chapter": "relative"
+     },
+     {
+      "label": "contain",
+      "text": "「(中に)含んでいる」という状態動詞で、進行形にしない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "As demand for these batteries grows, several companies and governments have shown interest in mining the deep sea.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As demand for these batteries grows,",
+      "ja": "こうした電池の需要が高まるにつれ、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "demand for these batteries",
+        "ja": "これらの電池への需要が",
+        "children": [
+         {
+          "role": "M",
+          "en": "for these batteries",
+          "ja": "これらの電池に対する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "grows",
+        "ja": "増える"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "several companies and governments",
+      "ja": "いくつかの企業や政府は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "interest in mining the deep sea.",
+      "ja": "深海の採掘への関心を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in mining the deep sea",
+        "ja": "深海を掘ることへの",
+        "note": "interest の対象",
+        "children": [
+         {
+          "role": "V",
+          "en": "mining",
+          "ja": "採掘すること",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "the deep sea",
+          "ja": "深い海を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "As の節が背景(需要の増加)、主節が反応(関心の表明)。interest in の後は動名詞。",
+    "ja": "これらの電池の需要が伸びるにつれ、いくつもの企業や政府が深海採掘に関心を示している。",
+    "points": [
+     {
+      "label": "interest in -ing",
+      "text": "「〜することへの関心」。in の後の mining は名詞ではなく the deep sea を目的語にとる動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "demand for",
+      "text": "「〜への需要」。前置詞は for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The nodules form extremely slowly, growing only a few millimeters every million years, so once they are removed, they will not be replaced for an extremely long time.",
+    "pattern": "SV + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The nodules",
+      "ja": "団塊は"
+     },
+     {
+      "role": "V",
+      "en": "form",
+      "ja": "形成される"
+     },
+     {
+      "role": "M",
+      "en": "extremely slowly,",
+      "ja": "極めてゆっくりと"
+     },
+     {
+      "role": "M",
+      "en": "growing only a few millimeters every million years,",
+      "ja": "100万年にわずか数ミリずつ成長し",
+      "children": [
+       {
+        "role": "V",
+        "en": "growing",
+        "ja": "成長しながら",
+        "note": "分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "only a few millimeters",
+        "ja": "ほんの数ミリだけ"
+       },
+       {
+        "role": "M",
+        "en": "every million years",
+        "ja": "100万年ごとに"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "それで"
+     },
+     {
+      "role": "M",
+      "en": "once they are removed,",
+      "ja": "いったん取り除かれると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "once",
+        "ja": "いったん〜すると"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらが"
+       },
+       {
+        "role": "V",
+        "en": "are removed",
+        "ja": "取り除かれる"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "will not be replaced",
+      "ja": "補充されることはない"
+     },
+     {
+      "role": "M",
+      "en": "for an extremely long time.",
+      "ja": "非常に長い間"
+     }
+    ],
+    "structure": "so の前が原因(成長がとても遅い)、後が結果(取ったら戻らない)。後半は once 節が主節より先に出る。",
+    "ja": "団塊の形成は非常に遅く、100万年で数ミリしか成長しないため、一度取り除けば、気が遠くなるほど長い間再生しない。",
+    "points": [
+     {
+      "label": "once の接続詞用法",
+      "text": "「一度」ではなく「いったん〜すると」という条件と時を兼ねる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "once 節の現在形",
+      "text": "未来のことでも、時や条件を表す節では will を使わず現在形",
+      "chapter": "tense"
+     },
+     {
+      "label": "form の自動詞",
+      "text": "「形成される」という意味を能動態で表す。form O なら「Oを形作る」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters argue that deep-sea mining could reduce the environmental and social problems linked to mining on land.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that deep-sea mining could reduce the environmental and social problems linked to mining on land.",
+      "ja": "深海採掘は陸上の採掘に伴う環境・社会問題を減らせる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "deep-sea mining",
+        "ja": "深海での採掘は"
+       },
+       {
+        "role": "V",
+        "en": "could reduce",
+        "ja": "減らせるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the environmental and social problems linked to mining on land",
+        "ja": "陸での採掘と結びついた環境面と社会面の問題を",
+        "children": [
+         {
+          "role": "M",
+          "en": "linked to mining on land",
+          "ja": "陸上の採掘に関連する",
+          "note": "problems を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の主題文。problems の後の linked は過去形ではなく後置修飾の過去分詞。",
+    "ja": "支持者は、深海採掘は陸上の採掘に伴う環境問題や社会問題を軽減できる可能性があると主張する。",
+    "points": [
+     {
+      "label": "linked の見分け",
+      "text": "節の動詞は could reduce なので、linked は problems を「〜と関連した」と説明する分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "could の控えめさ",
+      "text": "実現すればという仮定を含んだ可能性で、言い切っていない",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Land mines often require cutting down forests, and in some countries, they have been associated with child labor and poor working conditions.",
+    "pattern": "SVO + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Land mines",
+      "ja": "陸の鉱山は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "cutting down forests,",
+      "ja": "森林を伐採することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "cutting down",
+        "ja": "切り倒すこと",
+        "note": "require は動名詞を目的語にとる"
+       },
+       {
+        "role": "O",
+        "en": "forests",
+        "ja": "森を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in some countries,",
+      "ja": "国によっては"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "have been associated",
+      "ja": "関連づけられてきた"
+     },
+     {
+      "role": "M",
+      "en": "with child labor and poor working conditions.",
+      "ja": "児童労働や劣悪な労働環境と"
+     }
+    ],
+    "structure": "and で前半は環境面、後半は社会面の問題を述べる。they は Land mines。land mines はここでは「陸上の鉱山」で、地雷ではない。",
+    "ja": "陸の鉱山は森林伐採を伴うことが多く、国によっては児童労働や劣悪な労働環境との関わりも指摘されてきた。",
+    "points": [
+     {
+      "label": "文脈で決まる mine",
+      "text": "mine は「鉱山」「地雷」の両方の意味があり、ここは陸の鉱山",
+      "chapter": "noun"
+     },
+     {
+      "label": "be associated with",
+      "text": "「〜と結びつけられる」。因果を断定しない言い方",
+      "chapter": "voice"
+     },
+     {
+      "label": "require + -ing",
+      "text": "require O(動名詞)で「〜することを必要とする」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Collecting nodules from the seabed, they say, would require removing far less rock and would not displace local communities.",
+    "pattern": "第3文型(SVO、動詞2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Collecting nodules from the seabed,",
+      "ja": "海底から団塊を集めることは、",
+      "children": [
+       {
+        "role": "V",
+        "en": "Collecting",
+        "ja": "集めること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "nodules",
+        "ja": "団塊を"
+       },
+       {
+        "role": "M",
+        "en": "from the seabed",
+        "ja": "海底から"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they say,",
+      "ja": "彼らによれば",
+      "note": "発言者を示す挿入"
+     },
+     {
+      "role": "V",
+      "en": "would require",
+      "ja": "必要とするだろう"
+     },
+     {
+      "role": "O",
+      "en": "removing far less rock",
+      "ja": "ずっと少ない岩を取り除くことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "removing",
+        "ja": "除くこと"
+       },
+       {
+        "role": "O",
+        "en": "far less rock",
+        "ja": "はるかに少ない量の岩を",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "比較級を強調"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "would not displace",
+      "ja": "立ち退かせないだろう"
+     },
+     {
+      "role": "O",
+      "en": "local communities.",
+      "ja": "地域の住民を"
+     }
+    ],
+    "structure": "they say が主語と動詞の間に挿入されているので、外して「Collecting ... would require」と読む。",
+    "ja": "彼らによれば、海底から団塊を集めるのであれば、取り除く岩ははるかに少なくてすみ、地域住民が移住を迫られることもない。",
+    "points": [
+     {
+      "label": "挿入の they say",
+      "text": "that 節を使わず主張の持ち主を添える形。支持者の意見であり、筆者の断定ではない",
+      "chapter": "sentence"
+     },
+     {
+      "label": "仮定の would",
+      "text": "「もし海底から集めるなら」という条件を主語が含んでいる",
+      "chapter": "mood"
+     },
+     {
+      "label": "far + 比較級",
+      "text": "much と同じく「ずっと」の強調。very は不可",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Several companies have already tested mining equipment on the seabed, using large machines that move along the ocean floor and pump nodules up to ships on the surface through long pipes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several companies",
+      "ja": "いくつかの会社は"
+     },
+     {
+      "role": "V",
+      "en": "have already tested",
+      "ja": "すでに試験した"
+     },
+     {
+      "role": "O",
+      "en": "mining equipment",
+      "ja": "採掘機器を"
+     },
+     {
+      "role": "M",
+      "en": "on the seabed,",
+      "ja": "海底で"
+     },
+     {
+      "role": "M",
+      "en": "using large machines that move along the ocean floor and pump nodules up to ships on the surface through long pipes.",
+      "ja": "海底を移動し、長いパイプを通じて団塊を海上の船へ吸い上げる大型機械を使って",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "large machines that move along the ocean floor and pump nodules up to ships on the surface through long pipes",
+        "ja": "海底を進みながら団塊を船へ送り上げる大型の機械を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that move along the ocean floor and pump nodules up to ships on the surface through long pipes",
+          "ja": "海底を移動して団塊を吸い上げる",
+          "note": "machines を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "move",
+            "ja": "動く"
+           },
+           {
+            "role": "M",
+            "en": "along the ocean floor",
+            "ja": "海の底に沿って"
+           },
+           {
+            "role": "接",
+            "en": "and",
+            "ja": "そして"
+           },
+           {
+            "role": "V",
+            "en": "pump",
+            "ja": "くみ上げる"
+           },
+           {
+            "role": "O",
+            "en": "nodules",
+            "ja": "団塊を"
+           },
+           {
+            "role": "M",
+            "en": "up to ships on the surface",
+            "ja": "海面の船まで"
+           },
+           {
+            "role": "M",
+            "en": "through long pipes",
+            "ja": "長い管を通して"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "using 以下が試験の方法。that の節は move と pump の2つの動詞を持つ。",
+    "ja": "すでにいくつかの企業は、海底を移動しながら長いパイプで団塊を海上の船に吸い上げる大型機械を使い、採掘装置の試験を行っている。",
+    "points": [
+     {
+      "label": "already と現在完了",
+      "text": "「すでに試した」という完了。ここまで話が進んでいることを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "pump A up to B",
+      "text": "「AをBまで吸い上げる」。up は上向きの移動を表す副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some governments with large areas of seabed in their own waters see deep-sea mining as an opportunity for economic growth, particularly small island nations with few other natural resources.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some governments with large areas of seabed in their own waters",
+      "ja": "自国の海域に広い海底を持つ政府の中には",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Some governments",
+        "ja": "いくつかの政府は",
+        "note": "主語の中心"
+       },
+       {
+        "role": "M",
+        "en": "with large areas of seabed in their own waters",
+        "ja": "自国の水域に広大な海底を抱える",
+        "note": "governments を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "of seabed",
+          "ja": "海底の"
+         },
+         {
+          "role": "M",
+          "en": "in their own waters",
+          "ja": "自分たちの海域内に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見ている"
+     },
+     {
+      "role": "O",
+      "en": "deep-sea mining",
+      "ja": "深海採掘を"
+     },
+     {
+      "role": "M",
+      "en": "as an opportunity for economic growth,",
+      "ja": "経済成長の機会として",
+      "children": [
+       {
+        "role": "M",
+        "en": "for economic growth",
+        "ja": "経済を成長させるための"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "particularly small island nations with few other natural resources.",
+      "ja": "とりわけ、ほかに天然資源がほとんどない小さな島国がそうだ",
+      "note": "主語を具体化する追加",
+      "children": [
+       {
+        "role": "M",
+        "en": "with few other natural resources",
+        "ja": "ほかの天然資源に乏しい",
+        "note": "nations を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "see A as B の形。文末の particularly 以下は離れた主語 governments の具体例。",
+    "ja": "自国の海域に広い海底を持つ政府、特にほかに天然資源の乏しい小さな島国の中には、深海採掘を経済成長の好機とみる国もある。",
+    "points": [
+     {
+      "label": "see A as B",
+      "text": "「AをBとみなす」。O の後の as を見つける",
+      "chapter": "preposition"
+     },
+     {
+      "label": "few と a few",
+      "text": "few は「ほとんどない」という否定的な意味。a が付かない点に注意",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They hope that the income could fund schools, hospitals, and infrastructure.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "hope",
+      "ja": "望んでいる"
+     },
+     {
+      "role": "O",
+      "en": "that the income could fund schools, hospitals, and infrastructure.",
+      "ja": "その収入が学校や病院、インフラの資金になることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the income",
+        "ja": "その収入が"
+       },
+       {
+        "role": "V",
+        "en": "could fund",
+        "ja": "資金を出せる"
+       },
+       {
+        "role": "O",
+        "en": "schools, hospitals, and infrastructure",
+        "ja": "学校・病院・社会基盤に"
+       }
+      ]
+     }
+    ],
+    "structure": "They は前文の島国などの政府。hope の後は that 節。",
+    "ja": "そうした国々は、その収入で学校や病院、インフラを整備できることを期待している。",
+    "points": [
+     {
+      "label": "fund の動詞用法",
+      "text": "名詞の「基金」ではなく「〜に資金を出す」",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "hope that S could",
+      "text": "実現の見込みが不確かな願いには could がよく使われる",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists, however, have raised serious concerns.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists,",
+      "ja": "科学者は"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし",
+      "note": "期待に対する反論の合図"
+     },
+     {
+      "role": "V",
+      "en": "have raised",
+      "ja": "提起してきた"
+     },
+     {
+      "role": "O",
+      "en": "serious concerns.",
+      "ja": "深刻な懸念を"
+     }
+    ],
+    "structure": "第3段落の主題文。however を主語の直後に置いて視点の交代を示す。",
+    "ja": "しかし、科学者は深刻な懸念を示している。",
+    "points": [
+     {
+      "label": "raise concerns",
+      "text": "「懸念を示す」。raise(他動詞)と rise(自動詞)を混同しない",
+      "chapter": "verb"
+     },
+     {
+      "label": "主語の直後の however",
+      "text": "この位置だと「科学者のほうは」と主語を対比する響きになる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The deep sea is one of the least explored environments on Earth, and many of the creatures living there have never been studied.",
+    "pattern": "第2文型(SVC) + 受動態の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The deep sea",
+      "ja": "深海は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "one of the least explored environments on Earth,",
+      "ja": "地球で最も調査の進んでいない環境の1つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the least explored environments on Earth",
+        "ja": "地球上の最も未調査の環境のうちの",
+        "children": [
+         {
+          "role": "M",
+          "en": "least explored",
+          "ja": "最も調べられていない",
+          "note": "最上級+過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many of the creatures living there",
+      "ja": "そこにすむ生物の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the creatures living there",
+        "ja": "そこに生きる生物のうちの",
+        "children": [
+         {
+          "role": "M",
+          "en": "living there",
+          "ja": "そこで暮らす",
+          "note": "creatures を修飾する現在分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have never been studied.",
+      "ja": "一度も研究されたことがない"
+     }
+    ],
+    "structure": "and の前後が「未知」という1つの内容を2方向から述べる。living there は直前の creatures にかかる。",
+    "ja": "深海は地球上で最も調査が進んでいない環境の1つであり、そこにすむ生物の多くはこれまで研究されたことがない。",
+    "points": [
+     {
+      "label": "one of the + 最上級 + 複数名詞",
+      "text": "「最も〜なものの1つ」。複数形 environments を忘れない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "have never been studied",
+      "text": "「これまで研究されたことがない」という経験の完了形を受動態にした形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Mining machines would disturb the seabed and create clouds of sediment that could spread for kilometers, possibly harming life far from the mining site.",
+    "pattern": "第3文型(SVO、動詞2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Mining machines",
+      "ja": "採掘機は"
+     },
+     {
+      "role": "V",
+      "en": "would disturb",
+      "ja": "かき乱すだろう"
+     },
+     {
+      "role": "O",
+      "en": "the seabed",
+      "ja": "海底を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "create",
+      "ja": "作り出す"
+     },
+     {
+      "role": "O",
+      "en": "clouds of sediment that could spread for kilometers,",
+      "ja": "何キロにも広がりうる堆積物の雲を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that could spread for kilometers",
+        "ja": "数キロにわたり広がりうる",
+        "note": "clouds を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは",
+          "note": "主格"
+         },
+         {
+          "role": "V",
+          "en": "could spread",
+          "ja": "広がる可能性がある"
+         },
+         {
+          "role": "M",
+          "en": "for kilometers",
+          "ja": "何キロも"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "possibly harming life far from the mining site.",
+      "ja": "その結果、採掘場所から遠い生物にまで害を与える可能性がある",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "M",
+        "en": "possibly",
+        "ja": "ことによると"
+       },
+       {
+        "role": "V",
+        "en": "harming",
+        "ja": "害を与えて"
+       },
+       {
+        "role": "O",
+        "en": "life far from the mining site",
+        "ja": "採掘地点から離れた生き物に",
+        "children": [
+         {
+          "role": "M",
+          "en": "far from the mining site",
+          "ja": "採掘現場から遠くにいる",
+          "note": "life を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "would が disturb と create の両方にかかる。that 節と harming の2段で影響の広がりを述べる。",
+    "ja": "採掘機械は海底をかき乱し、何キロにもわたって広がりうる堆積物の濁りを生み、採掘現場から遠く離れた生物にまで害を及ぼすおそれがある。",
+    "points": [
+     {
+      "label": "clouds の比喩",
+      "text": "水中に舞い上がった泥を「雲」と表現している",
+      "chapter": "noun"
+     },
+     {
+      "label": "for + 距離",
+      "text": "期間だけでなく距離にも使える",
+      "chapter": "preposition"
+     },
+     {
+      "label": "仮定の would",
+      "text": "「もし採掘が行われれば」の意味を含む",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Because deep-sea ecosystems recover extremely slowly, the damage could last for centuries.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because deep-sea ecosystems recover extremely slowly,",
+      "ja": "深海の生態系は回復がきわめて遅いので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "deep-sea ecosystems",
+        "ja": "深海の生態系は"
+       },
+       {
+        "role": "V",
+        "en": "recover",
+        "ja": "回復する"
+       },
+       {
+        "role": "M",
+        "en": "extremely slowly",
+        "ja": "非常にゆっくり"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the damage",
+      "ja": "その損傷は"
+     },
+     {
+      "role": "V",
+      "en": "could last",
+      "ja": "続く可能性がある"
+     },
+     {
+      "role": "M",
+      "en": "for centuries.",
+      "ja": "何世紀も"
+     }
+    ],
+    "structure": "理由の節と短い主節。recover も last も自動詞で目的語をとらない。",
+    "ja": "深海の生態系は回復が極めて遅いため、その被害は何世紀も続くかもしれない。",
+    "points": [
+     {
+      "label": "last の動詞用法",
+      "text": "「最後の」ではなく「続く」",
+      "chapter": "verb"
+     },
+     {
+      "label": "for centuries",
+      "text": "「何百年もの間」。漠然とした長さは複数形で表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some scientists have also discovered that the nodules themselves provide a home for small animals that attach to their surfaces and may not be able to live anywhere else.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some scientists",
+      "ja": "一部の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have also discovered",
+      "ja": "また発見した"
+     },
+     {
+      "role": "O",
+      "en": "that the nodules themselves provide a home for small animals that attach to their surfaces and may not be able to live anywhere else.",
+      "ja": "団塊そのものが、表面に付着して他の場所では生きられないかもしれない小動物のすみかになっている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the nodules themselves",
+        "ja": "団塊そのものが",
+        "children": [
+         {
+          "role": "M",
+          "en": "themselves",
+          "ja": "それ自体が",
+          "note": "強調の再帰代名詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "provide",
+        "ja": "提供する"
+       },
+       {
+        "role": "O",
+        "en": "a home",
+        "ja": "すみかを"
+       },
+       {
+        "role": "M",
+        "en": "for small animals that attach to their surfaces and may not be able to live anywhere else",
+        "ja": "表面に付着する小動物に",
+        "children": [
+         {
+          "role": "M",
+          "en": "that attach to their surfaces and may not be able to live anywhere else",
+          "ja": "表面に付き、よそでは生きられないかもしれない",
+          "note": "animals を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "attach",
+            "ja": "付着する"
+           },
+           {
+            "role": "M",
+            "en": "to their surfaces",
+            "ja": "その表面に"
+           },
+           {
+            "role": "接",
+            "en": "and",
+            "ja": "そして"
+           },
+           {
+            "role": "V",
+            "en": "may not be able to live",
+            "ja": "生きられないかもしれない"
+           },
+           {
+            "role": "M",
+            "en": "anywhere else",
+            "ja": "ほかのどこでも"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中の that は関係代名詞。their surfaces の their は nodules を指し、animals ではない。",
+    "ja": "また、団塊そのものが、表面に付着し、ほかの場所では生きられない可能性のある小動物のすみかになっていることを発見した科学者もいる。",
+    "points": [
+     {
+      "label": "may not be able to",
+      "text": "may と can は重ねられないので be able to を使う",
+      "chapter": "modal"
+     },
+     {
+      "label": "themselves の強調",
+      "text": "団塊の「中身の金属」ではなく団塊という物体自体が大事だと示す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "指示語の確認",
+      "text": "their は意味から nodules と読む",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Much of this life remains completely unknown.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Much of this life",
+      "ja": "こうした生物の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this life",
+        "ja": "この生物のうち",
+        "note": "life は集合的に不可算"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "remains",
+      "ja": "のままである"
+     },
+     {
+      "role": "C",
+      "en": "completely unknown.",
+      "ja": "全く知られていない"
+     }
+    ],
+    "structure": "much は不可算の life を受ける。remain+形容詞で「〜のままだ」。",
+    "ja": "こうした生物の多くは、まったく知られていないままだ。",
+    "points": [
+     {
+      "label": "much of + 不可算名詞",
+      "text": "life を「生物全体」として扱うので many ではなく much。動詞も単数 remains",
+      "chapter": "agreement"
+     },
+     {
+      "label": "remain C",
+      "text": "be よりも「今もなお変わらない」という持続を表す",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "An international organization is currently developing rules for deep-sea mining in international waters, but negotiations have been slow.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "An international organization",
+      "ja": "ある国際機関は"
+     },
+     {
+      "role": "V",
+      "en": "is currently developing",
+      "ja": "現在策定している"
+     },
+     {
+      "role": "O",
+      "en": "rules for deep-sea mining in international waters,",
+      "ja": "公海での深海採掘の規則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for deep-sea mining in international waters",
+        "ja": "公海における深海採掘に関する",
+        "children": [
+         {
+          "role": "M",
+          "en": "in international waters",
+          "ja": "公海で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "negotiations",
+      "ja": "交渉は"
+     },
+     {
+      "role": "V",
+      "en": "have been",
+      "ja": "ずっと〜だった"
+     },
+     {
+      "role": "C",
+      "en": "slow.",
+      "ja": "遅い"
+     }
+    ],
+    "structure": "but で「策定中」と「交渉の遅れ」を対比。前半は進行形、後半は現在完了。",
+    "ja": "現在ある国際機関が公海での深海採掘の規則を作成中だが、交渉の進みは遅い。",
+    "points": [
+     {
+      "label": "進行形と currently",
+      "text": "今まさに進行中で未完成であることを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "international waters",
+      "text": "waters と複数形で「(ある国の)海域・水域」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some countries and companies, including several car manufacturers, have called for a temporary ban until more research has been done.",
+    "pattern": "第3文型(SVO、call for を1語の他動詞とみなす)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries and companies, including several car manufacturers,",
+      "ja": "複数の自動車メーカーを含む一部の国や企業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "including several car manufacturers",
+        "ja": "いくつかの自動車会社を含めて",
+        "note": "companies の例を挿入"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have called for",
+      "ja": "求めてきた"
+     },
+     {
+      "role": "O",
+      "en": "a temporary ban",
+      "ja": "一時的な禁止を"
+     },
+     {
+      "role": "M",
+      "en": "until more research has been done.",
+      "ja": "さらに研究が行われるまで",
+      "children": [
+       {
+        "role": "接",
+        "en": "until",
+        "ja": "〜するまで"
+       },
+       {
+        "role": "S",
+        "en": "more research",
+        "ja": "さらなる研究が"
+       },
+       {
+        "role": "V",
+        "en": "has been done",
+        "ja": "行われる(完了する)"
+       }
+      ]
+     }
+    ],
+    "structure": "including の挿入を飛ばすと S have called for O。until 節は ban の期間。",
+    "ja": "いくつかの自動車メーカーを含む一部の国や企業は、研究がさらに進むまで一時的に禁止するよう求めている。",
+    "points": [
+     {
+      "label": "call for",
+      "text": "「〜を要求する」。電話とは関係ない句動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "until 節の現在完了",
+      "text": "時の節では未来のことも現在形や現在完了で表す。「研究が済むまで」と完了を強調する",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Others argue that improved battery recycling and new battery technologies that do not require these metals could reduce the need for deep-sea mining altogether.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "別の人々は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that improved battery recycling and new battery technologies that do not require these metals could reduce the need for deep-sea mining altogether.",
+      "ja": "改良された電池リサイクルと、これらの金属を必要としない新技術によって、深海採掘の必要性を完全に減らせる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "improved battery recycling and new battery technologies that do not require these metals",
+        "ja": "改善されたリサイクルと、こうした金属が要らない新しい電池技術は",
+        "children": [
+         {
+          "role": "M",
+          "en": "improved",
+          "ja": "改良された",
+          "note": "過去分詞が recycling を前から修飾"
+         },
+         {
+          "role": "M",
+          "en": "that do not require these metals",
+          "ja": "これらの金属を必要としない",
+          "note": "technologies を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "do not require",
+            "ja": "必要としない"
+           },
+           {
+            "role": "O",
+            "en": "these metals",
+            "ja": "これらの金属を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could reduce",
+        "ja": "減らせるだろう"
+       },
+       {
+        "role": "O",
+        "en": "the need for deep-sea mining",
+        "ja": "深海採掘の必要性を"
+       },
+       {
+        "role": "M",
+        "en": "altogether",
+        "ja": "完全に"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語が2つの名詞の並列で、後ろの方に関係詞節が付く。節の動詞は require ではなく could reduce。",
+    "ja": "ほかにも、電池のリサイクルの改善や、これらの金属を使わない新しい電池技術により、深海採掘の必要性そのものをなくせる可能性があるという意見もある。",
+    "points": [
+     {
+      "label": "reduce ... altogether",
+      "text": "altogether は「完全に」。必要性を丸ごとなくすという強い意味になる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "the need for",
+      "text": "「〜の必要性」。名詞の need の後は for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Supporters of mining argue that delaying it could slow the shift to electric vehicles, but scientists respond that the risks of acting without enough knowledge are too great.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of mining",
+      "ja": "採掘の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of mining",
+        "ja": "採掘の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that delaying it could slow the shift to electric vehicles,",
+      "ja": "遅らせれば電気自動車への移行が遅れうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "delaying it",
+        "ja": "それを遅らせることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "delaying",
+          "ja": "遅らせること",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "採掘を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could slow",
+        "ja": "鈍らせるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the shift to electric vehicles",
+        "ja": "電気自動車への切り替えを"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that the risks of acting without enough knowledge are too great.",
+      "ja": "十分な知識なしに行動するリスクは大きすぎる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the risks of acting without enough knowledge",
+        "ja": "知識が不足したまま動くことの危険は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of acting without enough knowledge",
+          "ja": "十分な知識なしに行動することの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "too great",
+        "ja": "大きすぎる"
+       }
+      ]
+     }
+    ],
+    "structure": "but を挟んで支持者と科学者の主張と応答が対になる。slow は動詞「遅らせる」。",
+    "ja": "採掘の支持者は、採掘を遅らせれば電気自動車への移行が鈍りかねないと主張するが、科学者は、知識が不十分なまま進めるリスクはあまりに大きいと反論している。",
+    "points": [
+     {
+      "label": "slow の他動詞",
+      "text": "形容詞ではなく「〜を遅くする」",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "respond that",
+      "text": "「〜と答える・反論する」。but の後で対立する主張を導く",
+      "chapter": "verb"
+     },
+     {
+      "label": "too great",
+      "text": "「大きすぎて受け入れられない」という否定の含み",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

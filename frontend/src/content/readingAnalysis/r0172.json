@@ -1,0 +1,1750 @@
+{
+ "id": "r0172",
+ "paragraphs": [
+  [
+   {
+    "en": "For most of human history, people could look up at night and see thousands of stars.",
+    "pattern": "第1文型 + 第3文型(主語は共通)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For most of human history,",
+      "ja": "人類の歴史の大部分において、"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "could look up",
+      "ja": "見上げることができた"
+     },
+     {
+      "role": "M",
+      "en": "at night",
+      "ja": "夜に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見ることができた",
+      "note": "could を共有"
+     },
+     {
+      "role": "O",
+      "en": "thousands of stars.",
+      "ja": "何千もの星を"
+     }
+    ],
+    "structure": "could が look up と see の両方にかかる。For most of human history が「過去の長い期間」を示し、次の文の Today と対比される。",
+    "ja": "人類の歴史のほとんどの期間、人々は夜空を見上げれば何千もの星を見ることができた。",
+    "points": [
+     {
+      "label": "過去の能力の could",
+      "text": "「いつでも〜できた」という当時の状態。see のような知覚動詞と相性がよい",
+      "chapter": "modal"
+     },
+     {
+      "label": "most of + 限定された名詞",
+      "text": "most of human history は「人類史の大部分」。human history は特定の範囲なので of の後にそのまま置ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Today, however, more than 80 percent of the world's population lives under skies that are polluted by artificial light.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today, however,",
+      "ja": "しかし今日では、"
+     },
+     {
+      "role": "S",
+      "en": "more than 80 percent of the world's population",
+      "ja": "世界人口の80%超は"
+     },
+     {
+      "role": "V",
+      "en": "lives",
+      "ja": "暮らしている"
+     },
+     {
+      "role": "M",
+      "en": "under skies that are polluted by artificial light.",
+      "ja": "人工の光で汚された空の下で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are polluted by artificial light",
+        "ja": "人工光に汚染されている",
+        "note": "skies を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(空)は",
+          "note": "主格。先行詞が複数なので are"
+         },
+         {
+          "role": "V",
+          "en": "are polluted",
+          "ja": "汚されている",
+          "note": "受動態"
+         },
+         {
+          "role": "M",
+          "en": "by artificial light",
+          "ja": "人工の光によって"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "however で前文と対比。「人口」を1つの集団とみて動詞は lives になっている。",
+    "ja": "しかし今日では、世界人口の8割以上が、人工の光に汚染された空の下で暮らしている。",
+    "points": [
+     {
+      "label": "割合表現と動詞の一致",
+      "text": "percent of の後の名詞で数が決まる。population は集合を1つと見ているので単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "比喩の pollute",
+      "text": "光を「汚染物質」に見立てる表現で、後の light pollution という用語につながる",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Streetlights, illuminated advertisements, and lights from buildings create a glow that hides the stars.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Streetlights, illuminated advertisements, and lights from buildings",
+      "ja": "街灯、照明広告、建物の明かりは",
+      "children": [
+       {
+        "role": "M",
+        "en": "illuminated",
+        "ja": "照らされた",
+        "note": "過去分詞が advertisements を前から修飾"
+       },
+       {
+        "role": "M",
+        "en": "from buildings",
+        "ja": "建物から出る",
+        "note": "lights を限定"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "create",
+      "ja": "作り出す"
+     },
+     {
+      "role": "O",
+      "en": "a glow that hides the stars.",
+      "ja": "星を隠してしまうぼんやりした明るさを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that hides the stars",
+        "ja": "星々を覆い隠す",
+        "note": "glow を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "hides",
+          "ja": "隠す"
+         },
+         {
+          "role": "O",
+          "en": "the stars",
+          "ja": "星を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は3つの名詞の並列で複数。何が、何を作るのかをつかめば、後ろは glow の説明。",
+    "ja": "街灯や照明広告、建物の明かりが夜空をぼんやりと明るくし、星を見えなくしている。",
+    "points": [
+     {
+      "label": "glow という名詞",
+      "text": "「ほのかに広がる光」。ここでは空全体が白っぽく光る状態を指す",
+      "chapter": "noun"
+     },
+     {
+      "label": "A, B, and C の主語",
+      "text": "lights from buildings の from buildings は3つ目だけにかかる。まとめて複数主語になる",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "In many large cities, people can see only a few of the brightest stars, and some children have never seen the Milky Way.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many large cities,",
+      "ja": "多くの大都市では、"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "can see",
+      "ja": "見ることができる"
+     },
+     {
+      "role": "O",
+      "en": "only a few of the brightest stars,",
+      "ja": "最も明るい星のうちほんのいくつかだけを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the brightest stars",
+        "ja": "ひときわ明るい星の中の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some children",
+      "ja": "中には子どもたちが"
+     },
+     {
+      "role": "V",
+      "en": "have never seen",
+      "ja": "一度も見たことがない"
+     },
+     {
+      "role": "O",
+      "en": "the Milky Way.",
+      "ja": "天の川を"
+     }
+    ],
+    "structure": "and の前は都市の人一般、後は子どもの経験。後半で現在完了の否定を使い、深刻さを強めている。",
+    "ja": "多くの大都市では、ごく明るい星がわずかに見えるだけで、天の川を一度も見たことがない子どももいる。",
+    "points": [
+     {
+      "label": "a few と only",
+      "text": "a few は「少しはある」だが、only が付くと「ほんの少ししかない」という否定的な響きになる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "have never seen",
+      "text": "生まれてから今までの経験がないことを表す現在完了の経験用法",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Astronomers were among the first to raise concerns about the problem, since the glow from cities can make it difficult to observe faint objects in space, and many observatories have been built in remote mountains to escape it.",
+    "pattern": "第2文型 + 受動態の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Astronomers",
+      "ja": "天文学者は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "among the first to raise concerns about the problem,",
+      "ja": "この問題に最初に懸念を示した人々の一員",
+      "children": [
+       {
+        "role": "M",
+        "en": "to raise concerns about the problem",
+        "ja": "その問題を心配して声を上げた",
+        "note": "the first を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to raise",
+          "ja": "提起する"
+         },
+         {
+          "role": "O",
+          "en": "concerns",
+          "ja": "懸念を"
+         },
+         {
+          "role": "M",
+          "en": "about the problem",
+          "ja": "その問題について"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since the glow from cities can make it difficult to observe faint objects in space,",
+      "ja": "というのも都市の光は、宇宙の暗い天体の観測を難しくしうるからで、",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由を表す接続詞"
+       },
+       {
+        "role": "S",
+        "en": "the glow from cities",
+        "ja": "都市から出る光は"
+       },
+       {
+        "role": "V",
+        "en": "can make",
+        "ja": "する可能性がある"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(そのことを)",
+        "note": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しく"
+       },
+       {
+        "role": "真O",
+        "en": "to observe faint objects in space",
+        "ja": "宇宙のかすかな天体を観測することを",
+        "note": "it の中身"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many observatories",
+      "ja": "多くの天文台が"
+     },
+     {
+      "role": "V",
+      "en": "have been built",
+      "ja": "建てられてきた"
+     },
+     {
+      "role": "M",
+      "en": "in remote mountains",
+      "ja": "人里離れた山の中に"
+     },
+     {
+      "role": "M",
+      "en": "to escape it.",
+      "ja": "それを避けるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to escape",
+        "ja": "逃れるために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "= the glow from cities"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は SVC+理由の since 節、後半の and は主節どうしをつなぎ、観測しにくいという事情の結果を述べる。後ろの it は glow を指す。",
+    "ja": "天文学者はこの問題をいち早く懸念した人々だった。都市の光は宇宙の暗い天体の観測を妨げるため、多くの天文台がそれを避けて僻地の山に建てられてきた。",
+    "points": [
+     {
+      "label": "make it C to do",
+      "text": "it は後ろの to 不定詞を先取りする形式目的語。it difficult を見たら to を探す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "the first to do",
+      "text": "「最初に〜した人」。among を付けると「最初期の人々の中にいた」と断定を和らげる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "理由の since",
+      "text": "since 以下が「懸念した理由」。後に過去の時点や完了形がないので「〜以来」ではない",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Light pollution affects more than our view of the night sky.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Light pollution",
+      "ja": "光害は"
+     },
+     {
+      "role": "V",
+      "en": "affects",
+      "ja": "影響する"
+     },
+     {
+      "role": "O",
+      "en": "more than our view of the night sky.",
+      "ja": "私たちの夜空の眺め以上のものに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the night sky",
+        "ja": "夜空の",
+        "note": "view の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "more than A が目的語全体で「Aだけではないもの」。段落の主題文で、次から動物への影響が挙がる。",
+    "ja": "光害の影響は、私たちの夜空の見え方にとどまらない。",
+    "points": [
+     {
+      "label": "more than + 名詞",
+      "text": "「〜以上のもの」つまり「〜だけではない」。直訳せず「にとどまらない」と読むと要点がつかめる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "一般論の現在形",
+      "text": "affects は常に当てはまる事実を述べる現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Many animals rely on natural patterns of light and darkness.",
+    "pattern": "第3文型(SVO、rely on を1つの他動詞とみなす)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many animals",
+      "ja": "多くの動物は"
+     },
+     {
+      "role": "V",
+      "en": "rely on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "natural patterns of light and darkness.",
+      "ja": "自然な明暗のリズムに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of light and darkness",
+        "ja": "光と闇の",
+        "note": "patterns の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "短い単文。次の文以降で、この「頼り方」の具体例が示される。",
+    "ja": "多くの動物は、光と闇の自然な周期を頼りに生きている。",
+    "points": [
+     {
+      "label": "rely on",
+      "text": "「〜を当てにする・〜に依存する」。on の後が依存先",
+      "chapter": "preposition"
+     },
+     {
+      "label": "pattern の意味",
+      "text": "「模様」ではなく「繰り返される型・周期」。昼夜の交替を指している",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Sea turtles, for example, lay their eggs on beaches, and when the young turtles hatch at night, they find their way to the sea by moving toward the brightest horizon, which is normally the moonlit ocean.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sea turtles,",
+      "ja": "ウミガメは"
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "たとえば",
+      "note": "前文の具体例だと示す"
+     },
+     {
+      "role": "V",
+      "en": "lay",
+      "ja": "産む"
+     },
+     {
+      "role": "O",
+      "en": "their eggs",
+      "ja": "卵を"
+     },
+     {
+      "role": "M",
+      "en": "on beaches,",
+      "ja": "砂浜に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "when the young turtles hatch at night,",
+      "ja": "子ガメが夜にかえると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "the young turtles",
+        "ja": "子ガメが"
+       },
+       {
+        "role": "V",
+        "en": "hatch",
+        "ja": "孵化する"
+       },
+       {
+        "role": "M",
+        "en": "at night",
+        "ja": "夜に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "見つける"
+     },
+     {
+      "role": "O",
+      "en": "their way",
+      "ja": "自分の道を"
+     },
+     {
+      "role": "M",
+      "en": "to the sea",
+      "ja": "海への"
+     },
+     {
+      "role": "M",
+      "en": "by moving toward the brightest horizon, which is normally the moonlit ocean.",
+      "ja": "一番明るい水平線のほうへ進むことで(ふつうそれは月に照らされた海である)",
+      "children": [
+       {
+        "role": "V",
+        "en": "by moving",
+        "ja": "移動することによって",
+        "note": "by+動名詞で手段"
+       },
+       {
+        "role": "M",
+        "en": "toward the brightest horizon",
+        "ja": "最も明るい地平線に向かって"
+       },
+       {
+        "role": "M",
+        "en": "which is normally the moonlit ocean",
+        "ja": "それは通常、月明かりの海だ",
+        "note": "horizon を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "M",
+          "en": "normally",
+          "ja": "ふつうは"
+         },
+         {
+          "role": "C",
+          "en": "the moonlit ocean",
+          "ja": "月に照らされた海"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の後は when 節が先に出て、主節は they find their way。by 以下が方法を示し、which が「なぜ明るい方向が正しいのか」を説明する。",
+    "ja": "たとえばウミガメは砂浜に産卵し、子ガメは夜にかえると、ふつうは月に照らされた海である、いちばん明るい水平線のほうへ向かうことで海にたどり着く。",
+    "points": [
+     {
+      "label": "find one's way",
+      "text": "「道を見つけて進む・たどり着く」という決まった言い方",
+      "chapter": "verb"
+     },
+     {
+      "label": "by -ing",
+      "text": "「〜することによって」。どうやって海に着くかという手段を表す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "コンマ + which",
+      "text": "本来の自然条件を付け加える。次の文の人工光との対比の土台になる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Bright lights from nearby buildings can lead them in the wrong direction, toward roads where they may be killed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Bright lights from nearby buildings",
+      "ja": "近くの建物の明るい光は",
+      "children": [
+       {
+        "role": "M",
+        "en": "from nearby buildings",
+        "ja": "近隣の建物からの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can lead",
+      "ja": "導くことがある"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "彼ら(子ガメ)を"
+     },
+     {
+      "role": "M",
+      "en": "in the wrong direction,",
+      "ja": "間違った方向へ"
+     },
+     {
+      "role": "M",
+      "en": "toward roads where they may be killed.",
+      "ja": "殺されるかもしれない道路のほうへ",
+      "note": "方向の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "where they may be killed",
+        "ja": "そこで命を落とすおそれがある",
+        "note": "roads を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "may be killed",
+          "ja": "殺されるかもしれない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "in the wrong direction を toward roads ... がより具体的に言い直している。where の節は road の説明。",
+    "ja": "近くの建物の強い光は、子ガメを誤った方向、すなわち車にひかれかねない道路のほうへ誘い込むことがある。",
+    "points": [
+     {
+      "label": "lead O in ... direction",
+      "text": "「Oを〜の方向へ導く」。lead は「原因で〜に向かわせる」の意味にもなる",
+      "chapter": "verb"
+     },
+     {
+      "label": "may be killed",
+      "text": "推量の may と受動態の組み合わせ。誰に殺されるか(車など)は重要でないので示さない",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Artificial light also attracts insects, many of which die from exhaustion as they circle around lamps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Artificial light",
+      "ja": "人工の光は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "attracts",
+      "ja": "引き寄せる"
+     },
+     {
+      "role": "O",
+      "en": "insects,",
+      "ja": "昆虫を"
+     },
+     {
+      "role": "M",
+      "en": "many of which die from exhaustion as they circle around lamps.",
+      "ja": "その多くは明かりの周りを回り続けて疲れ果てて死ぬ",
+      "children": [
+       {
+        "role": "S",
+        "en": "many of which",
+        "ja": "そのうちの多くは",
+        "note": "数量+of which の形(which=insects)"
+       },
+       {
+        "role": "V",
+        "en": "die",
+        "ja": "死ぬ"
+       },
+       {
+        "role": "M",
+        "en": "from exhaustion",
+        "ja": "疲労が原因で"
+       },
+       {
+        "role": "M",
+        "en": "as they circle around lamps",
+        "ja": "ランプの周りを飛び回るうちに",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜しながら"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "circle",
+          "ja": "回る"
+         },
+         {
+          "role": "M",
+          "en": "around lamps",
+          "ja": "明かりの周りを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の many of which が、前の insects を受けて新しい節を作る。節内の as 節は die の状況。",
+    "ja": "人工の光は昆虫も引き寄せ、その多くは照明の周りを飛び回るうちに力尽きて死んでしまう。",
+    "points": [
+     {
+      "label": "many of which",
+      "text": "and many of them と同じ内容を関係代名詞で1文にしたもの。them にすると接続詞が必要",
+      "chapter": "relative"
+     },
+     {
+      "label": "die from",
+      "text": "過労や衰弱など間接的な原因には from がよく使われる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Birds that migrate at night can also be affected.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Birds that migrate at night",
+      "ja": "夜に渡りをする鳥は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that migrate at night",
+        "ja": "夜間に移動する",
+        "note": "Birds を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(鳥)は"
+         },
+         {
+          "role": "V",
+          "en": "migrate",
+          "ja": "渡る"
+         },
+         {
+          "role": "M",
+          "en": "at night",
+          "ja": "夜に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also be affected.",
+      "ja": "やはり影響を受けうる"
+     }
+    ],
+    "structure": "短い文だが主語に関係詞節が付く。also は昆虫やウミガメに加えて鳥も、の意味。",
+    "ja": "夜に渡る鳥も影響を受けることがある。",
+    "points": [
+     {
+      "label": "制限用法の that",
+      "text": "鳥全般ではなく「夜に渡る鳥」に絞る。先行詞と述語の間に入るので、区切りを意識する",
+      "chapter": "relative"
+     },
+     {
+      "label": "can be affected",
+      "text": "影響を受ける可能性があるという控えめな断定。by artificial light は文脈で分かるので省略",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Many use the stars to navigate, and bright city lights can confuse them, causing them to circle buildings until they are exhausted or to collide with windows.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many",
+      "ja": "その多くは",
+      "note": "= many birds that migrate at night"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "利用する"
+     },
+     {
+      "role": "O",
+      "en": "the stars",
+      "ja": "星を"
+     },
+     {
+      "role": "M",
+      "en": "to navigate,",
+      "ja": "方角を知るために",
+      "note": "目的の不定詞"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "bright city lights",
+      "ja": "明るい街の光は"
+     },
+     {
+      "role": "V",
+      "en": "can confuse",
+      "ja": "混乱させることがある"
+     },
+     {
+      "role": "O",
+      "en": "them,",
+      "ja": "鳥たちを"
+     },
+     {
+      "role": "M",
+      "en": "causing them to circle buildings until they are exhausted or to collide with windows.",
+      "ja": "その結果、鳥は力尽きるまで建物の周りを回ったり、窓に衝突したりする",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "causing",
+        "ja": "引き起こして"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "鳥たちに"
+       },
+       {
+        "role": "C",
+        "en": "to circle buildings until they are exhausted",
+        "ja": "疲れ果てるまで建物を旋回するように",
+        "children": [
+         {
+          "role": "M",
+          "en": "until they are exhausted",
+          "ja": "消耗しきるまで",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "鳥が"
+           },
+           {
+            "role": "V",
+            "en": "are exhausted",
+            "ja": "疲れきる"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "C",
+        "en": "to collide with windows",
+        "ja": "窓にぶつかるように",
+        "note": "to circle と並ぶ2つ目の不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "cause O to A or to B の形。or の後の to が目印で、to collide は until の節の中ではなく cause them につながる。",
+    "ja": "その多くは星を頼りに方角を定めるため、街の明るい光に惑わされ、力尽きるまでビルの周りを飛び続けたり、窓に衝突したりすることがある。",
+    "points": [
+     {
+      "label": "cause O to do",
+      "text": "「Oに〜させる(原因になる)」。好ましくない結果に使われることが多い",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "単独の代名詞 many",
+      "text": "前の文の birds を受けて「(その)多く」。名詞が省かれている",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "or の後の to",
+      "text": "to A or to B と to を繰り返すことで、並列の範囲がはっきりする",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Human health may also be affected.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Human health",
+      "ja": "人間の健康も"
+     },
+     {
+      "role": "V",
+      "en": "may also be affected.",
+      "ja": "影響を受けるかもしれない"
+     }
+    ],
+    "structure": "第3段落の主題文。also で動物への影響の話を人間へ広げる。",
+    "ja": "人間の健康にも影響があるかもしれない。",
+    "points": [
+     {
+      "label": "may の控えめさ",
+      "text": "断定を避ける推量。後の「証拠はまだ必要」という内容と調子が一致している",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Exposure to bright light at night can disrupt the body's internal clock and reduce the production of melatonin, a hormone that helps regulate sleep.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Exposure to bright light at night",
+      "ja": "夜間に強い光を浴びることは",
+      "children": [
+       {
+        "role": "M",
+        "en": "to bright light",
+        "ja": "明るい光への",
+        "note": "expose A to B の名詞化"
+       },
+       {
+        "role": "M",
+        "en": "at night",
+        "ja": "夜の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can disrupt",
+      "ja": "乱す可能性がある"
+     },
+     {
+      "role": "O",
+      "en": "the body's internal clock",
+      "ja": "体内時計を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "reduce",
+      "ja": "減らす"
+     },
+     {
+      "role": "O",
+      "en": "the production of melatonin,",
+      "ja": "メラトニンの生成を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of melatonin",
+        "ja": "メラトニンの"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a hormone that helps regulate sleep.",
+      "ja": "すなわち睡眠の調整を助けるホルモン",
+      "note": "melatonin の説明",
+      "children": [
+       {
+        "role": "M",
+        "en": "that helps regulate sleep",
+        "ja": "睡眠を整えるのに役立つ",
+        "note": "hormone を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "helps regulate",
+          "ja": "調節を助ける"
+         },
+         {
+          "role": "O",
+          "en": "sleep",
+          "ja": "睡眠を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "1つの主語に disrupt と reduce の2つの動詞。コンマ後は melatonin の同格説明。",
+    "ja": "夜に強い光を浴びると、体内時計が乱れ、睡眠の調整に役立つホルモンであるメラトニンの分泌が減るおそれがある。",
+    "points": [
+     {
+      "label": "名詞主語を「〜すると」と訳す",
+      "text": "Exposure to ... can disrupt は「光を浴びると乱れうる」と条件のように訳すと自然",
+      "chapter": "noun"
+     },
+     {
+      "label": "help + 原形",
+      "text": "helps regulate は「調節するのを助ける」。to は省略可能",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have linked long-term exposure to light at night with health problems, although researchers say more evidence is needed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have linked",
+      "ja": "結びつけている"
+     },
+     {
+      "role": "O",
+      "en": "long-term exposure to light at night",
+      "ja": "夜に長期間光を浴びることを",
+      "children": [
+       {
+        "role": "M",
+        "en": "to light at night",
+        "ja": "夜の光への"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "with health problems,",
+      "ja": "健康問題と"
+     },
+     {
+      "role": "M",
+      "en": "although researchers say more evidence is needed.",
+      "ja": "もっとも研究者は、さらに証拠が必要だと言っている",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども",
+        "note": "譲歩"
+       },
+       {
+        "role": "S",
+        "en": "researchers",
+        "ja": "研究者は"
+       },
+       {
+        "role": "V",
+        "en": "say",
+        "ja": "述べる"
+       },
+       {
+        "role": "O",
+        "en": "more evidence is needed",
+        "ja": "より多くの証拠が必要だ",
+        "note": "接続詞 that が省略された節",
+        "children": [
+         {
+          "role": "S",
+          "en": "more evidence",
+          "ja": "さらなる証拠が"
+         },
+         {
+          "role": "V",
+          "en": "is needed",
+          "ja": "必要とされる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "link A with B の A が長いので with の位置を探す。although 以下は結論を保留する但し書き。",
+    "ja": "夜間の光への長期的な曝露と健康問題との関連を示した研究もあるが、研究者はさらなる証拠が必要だとしている。",
+    "points": [
+     {
+      "label": "link A with B",
+      "text": "「AをBと関連づける」。因果関係が証明されたという意味ではない点が読み取りの要",
+      "chapter": "verb"
+     },
+     {
+      "label": "say の後の that 省略",
+      "text": "say more evidence is needed は say の直後に節の主語が来ている",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The type of light also matters.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The type of light",
+      "ja": "光の種類も",
+      "children": [
+       {
+        "role": "M",
+        "en": "of light",
+        "ja": "光の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "also matters.",
+      "ja": "重要である",
+      "note": "matter は自動詞"
+     }
+    ],
+    "structure": "浴びる量だけでなく種類も、という話題の追加。次の文で青い光の説明が続く。",
+    "ja": "どんな光かという点も重要だ。",
+    "points": [
+     {
+      "label": "動詞の matter",
+      "text": "「問題」という名詞ではなく「重要である」という自動詞。It doesn't matter. と同じ用法",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many modern LED lights produce a large amount of blue light, which appears to have a particularly strong effect on the body's internal clock.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many modern LED lights",
+      "ja": "現代の多くのLED照明は"
+     },
+     {
+      "role": "V",
+      "en": "produce",
+      "ja": "出す"
+     },
+     {
+      "role": "O",
+      "en": "a large amount of blue light,",
+      "ja": "大量の青い光を"
+     },
+     {
+      "role": "M",
+      "en": "which appears to have a particularly strong effect on the body's internal clock.",
+      "ja": "その青い光は、体内時計に特に強く影響するようだ",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそれは",
+        "note": "先行詞は blue light"
+       },
+       {
+        "role": "V",
+        "en": "appears to have",
+        "ja": "持つように見える",
+        "note": "appear to do"
+       },
+       {
+        "role": "O",
+        "en": "a particularly strong effect",
+        "ja": "ことのほか強い影響を",
+        "children": [
+         {
+          "role": "M",
+          "en": "particularly",
+          "ja": "とりわけ",
+          "note": "strong を強める"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "on the body's internal clock",
+        "ja": "体内時計に対して"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which が直前の blue light を受ける。light が不可算なので動詞は appears。",
+    "ja": "現代のLED照明の多くは青色光を大量に発するが、この光は体内時計にとりわけ強く作用するとみられている。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜するように思われる」。seem to と同様に、確定ではない知見を述べる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "have an effect on",
+      "text": "「〜に影響を与える」。effect(名詞)と affect(動詞)を区別して覚える",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Unlike many other forms of pollution, light pollution can be reduced relatively easily.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Unlike many other forms of pollution,",
+      "ja": "ほかの多くの汚染と違って、",
+      "children": [
+       {
+        "role": "M",
+        "en": "of pollution",
+        "ja": "汚染の",
+        "note": "forms の中身"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "light pollution",
+      "ja": "光害は"
+     },
+     {
+      "role": "V",
+      "en": "can be reduced",
+      "ja": "減らすことができる"
+     },
+     {
+      "role": "M",
+      "en": "relatively easily.",
+      "ja": "比較的たやすく",
+      "children": [
+       {
+        "role": "M",
+        "en": "relatively",
+        "ja": "比較的",
+        "note": "副詞 easily を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "Unlike の句が対比を先に示し、主節で光害の特徴を述べる。第4段落は対策の話へ移る。",
+    "ja": "ほかの多くの汚染とは異なり、光害は比較的容易に減らすことができる。",
+    "points": [
+     {
+      "label": "前置詞 unlike",
+      "text": "「〜とは違って」。後ろは名詞で、主語の light pollution と比べる対象になる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "can be + 過去分詞",
+      "text": "「減らされうる」→「減らせる」と能動的に訳すと自然",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Using lights that point downward, choosing warmer colors, and switching off lights when they are not needed can greatly reduce the amount of light that escapes into the sky.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Using lights that point downward, choosing warmer colors, and switching off lights when they are not needed",
+      "ja": "下向きの照明を使い、暖かい色を選び、不要なときは消すことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Using",
+        "ja": "使うこと",
+        "note": "1つ目の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "lights that point downward",
+        "ja": "下を向いた照明を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that point downward",
+          "ja": "下向きに照らす",
+          "note": "lights を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "choosing",
+        "ja": "選ぶこと",
+        "note": "2つ目"
+       },
+       {
+        "role": "O",
+        "en": "warmer colors",
+        "ja": "より暖色の光を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "switching off",
+        "ja": "消すこと",
+        "note": "3つ目"
+       },
+       {
+        "role": "O",
+        "en": "lights",
+        "ja": "明かりを"
+       },
+       {
+        "role": "M",
+        "en": "when they are not needed",
+        "ja": "必要のないときに",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらが"
+         },
+         {
+          "role": "V",
+          "en": "are not needed",
+          "ja": "必要とされない"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can greatly reduce",
+      "ja": "大きく減らせる"
+     },
+     {
+      "role": "O",
+      "en": "the amount of light that escapes into the sky.",
+      "ja": "空へ漏れ出る光の量を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that escapes into the sky",
+        "ja": "空に逃げていく",
+        "note": "light を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "escapes",
+          "ja": "漏れ出る"
+         },
+         {
+          "role": "M",
+          "en": "into the sky",
+          "ja": "空へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞3つ(Using, choosing, switching off)が並ぶ長い主語。本当の V は can greatly reduce。",
+    "ja": "下向きに照らす照明を使い、暖色系の光を選び、不要なときに消灯すれば、空に漏れる光を大きく減らせる。",
+    "points": [
+     {
+      "label": "長い動名詞主語",
+      "text": "-ing が文頭に並んだら、どこで述語が始まるかを探す。ここは助動詞 can が目印",
+      "chapter": "gerund"
+     },
+     {
+      "label": "主節と節内の be needed",
+      "text": "when they are not needed は「必要がないとき」。they は lights を指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some towns have been recognized as \"dark sky\" communities after changing their street lighting, and they now attract tourists who come to observe the stars.",
+    "pattern": "受動態 + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some towns",
+      "ja": "いくつかの町は"
+     },
+     {
+      "role": "V",
+      "en": "have been recognized",
+      "ja": "認定されてきた"
+     },
+     {
+      "role": "M",
+      "en": "as \"dark sky\" communities",
+      "ja": "「ダークスカイ」地域として"
+     },
+     {
+      "role": "M",
+      "en": "after changing their street lighting,",
+      "ja": "街の照明を変えた後で",
+      "children": [
+       {
+        "role": "V",
+        "en": "after changing",
+        "ja": "変更した後に",
+        "note": "after+動名詞(意味上の主語は towns)"
+       },
+       {
+        "role": "O",
+        "en": "their street lighting",
+        "ja": "自分たちの街灯を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらの町は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "attract",
+      "ja": "引き寄せている"
+     },
+     {
+      "role": "O",
+      "en": "tourists who come to observe the stars.",
+      "ja": "星を観察しに来る観光客を",
+      "children": [
+       {
+        "role": "M",
+        "en": "who come to observe the stars",
+        "ja": "星を見に訪れる",
+        "note": "tourists を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "come",
+          "ja": "来る"
+         },
+         {
+          "role": "M",
+          "en": "to observe the stars",
+          "ja": "星を観測するために",
+          "note": "目的の不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は認定の話、後はその効果。who の節が、どんな観光客かを限定する。",
+    "ja": "街の照明を改めて「星空保護地区」に認定された町もあり、今では星を見に来る観光客を集めている。",
+    "points": [
+     {
+      "label": "recognize A as B",
+      "text": "「AをBと認める」の受動態で、as が残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "after -ing",
+      "text": "接続詞の節の代わりに動名詞を置き、簡潔に前後関係を示す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Supporters say that such measures can also save energy and money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that such measures can also save energy and money.",
+      "ja": "こうした対策はエネルギーやお金の節約にもなる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such measures",
+        "ja": "そうした方策は"
+       },
+       {
+        "role": "V",
+        "en": "can also save",
+        "ja": "また節約できる"
+       },
+       {
+        "role": "O",
+        "en": "energy and money",
+        "ja": "エネルギーと費用を"
+       }
+      ]
+     }
+    ],
+    "structure": "say の目的語が that 節。such は前文までの照明対策を受ける。",
+    "ja": "支持者は、こうした対策は省エネや節約にもつながると言う。",
+    "points": [
+     {
+      "label": "such + 複数名詞",
+      "text": "「そのような〜」と直前の内容をまとめて指し、文のつながりを作る",
+      "chapter": "adjective"
+     },
+     {
+      "label": "measure の意味",
+      "text": "「測る」ではなく名詞の「対策・措置」。複数形で使うことが多い",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have also introduced rules requiring shops to turn off illuminated signs late at night, and these measures have helped reduce energy costs at the same time.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also introduced",
+      "ja": "また導入した"
+     },
+     {
+      "role": "O",
+      "en": "rules requiring shops to turn off illuminated signs late at night,",
+      "ja": "店に深夜の電飾看板の消灯を義務づける規則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "requiring shops to turn off illuminated signs late at night",
+        "ja": "店に深夜は看板を消すよう求める",
+        "note": "rules を後ろから修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "requiring",
+          "ja": "義務づける"
+         },
+         {
+          "role": "O",
+          "en": "shops",
+          "ja": "店に"
+         },
+         {
+          "role": "C",
+          "en": "to turn off illuminated signs",
+          "ja": "光る看板を消すことを"
+         },
+         {
+          "role": "M",
+          "en": "late at night",
+          "ja": "夜遅くに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "these measures",
+      "ja": "これらの対策は"
+     },
+     {
+      "role": "V",
+      "en": "have helped reduce",
+      "ja": "削減に役立ってきた"
+     },
+     {
+      "role": "O",
+      "en": "energy costs",
+      "ja": "エネルギー費用を"
+     },
+     {
+      "role": "M",
+      "en": "at the same time.",
+      "ja": "同時に"
+     }
+    ],
+    "structure": "rules の後の requiring が長い修飾で、require O to do の形を含む。and の後は別の主語で効果を述べる。",
+    "ja": "深夜には店の電飾看板を消すよう義務づける規則を設けた都市もあり、この措置は同時に電気代の削減にも役立っている。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "rules requiring ... は rules that require ... と同じ。requiring を進行形と取らない",
+      "chapter": "participle"
+     },
+     {
+      "label": "require O to do",
+      "text": "「Oに〜することを義務づける」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "help + 原形",
+      "text": "have helped reduce は「削減の助けになってきた」という成果を表す現在完了",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1953 @@
+{
+ "id": "r0244",
+ "paragraphs": [
+  [
+   {
+    "en": "In most elections around the world, voters choose a single candidate, and whoever receives the most votes wins.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In most elections around the world,",
+      "ja": "世界のほとんどの選挙では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界中の",
+        "note": "elections を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "voters",
+      "ja": "有権者は"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "a single candidate,",
+      "ja": "たった1人の候補者を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "whoever receives the most votes",
+      "ja": "最も多くの票を得た人が誰であれ",
+      "children": [
+       {
+        "role": "S",
+        "en": "whoever",
+        "ja": "〜する人は誰でも",
+        "note": "先行詞を含む複合関係代名詞(節内の主語)"
+       },
+       {
+        "role": "V",
+        "en": "receives",
+        "ja": "得る"
+       },
+       {
+        "role": "O",
+        "en": "the most votes",
+        "ja": "最も多くの票を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "wins.",
+      "ja": "勝つ"
+     }
+    ],
+    "structure": "and の後の主語は whoever 節全体で、単数扱いなので wins。",
+    "ja": "世界のほとんどの選挙では、有権者は候補者を1人だけ選び、最も多く票を得た人が当選する。",
+    "points": [
+     {
+      "label": "複合関係代名詞 whoever",
+      "text": "anyone who と同じ。節が主語になるので、動詞は receives と wins の2つが現れる",
+      "chapter": "relative"
+     },
+     {
+      "label": "the most + 複数名詞",
+      "text": "many の最上級。「最も多くの票」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Although this system is simple, critics say it has serious drawbacks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although this system is simple,",
+      "ja": "この制度は単純だが、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "this system",
+        "ja": "この制度は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "simple",
+        "ja": "単純"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "it has serious drawbacks.",
+      "ja": "それには重大な欠点がある、と",
+      "children": [
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その制度には",
+        "note": "接続詞 that の省略"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "ある"
+       },
+       {
+        "role": "O",
+        "en": "serious drawbacks",
+        "ja": "深刻な欠点が"
+       }
+      ]
+     }
+    ],
+    "structure": "譲歩の Although 節で長所を認め、主節で批判を紹介する。第1段落の問題提起。",
+    "ja": "この制度は単純だが、重大な欠点があると批判する人もいる。",
+    "points": [
+     {
+      "label": "譲歩から本題へ",
+      "text": "Although の後の主節に筆者の言いたいことがくる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "that の省略",
+      "text": "say it has は say (that) it has。口語・説明文でよく省く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "When three or more candidates compete, the winner may be supported by only a minority of voters.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When three or more candidates compete,",
+      "ja": "3人以上の候補が争うとき、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "three or more candidates",
+        "ja": "3人以上の候補者が"
+       },
+       {
+        "role": "V",
+        "en": "compete",
+        "ja": "競う"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the winner",
+      "ja": "当選者は"
+     },
+     {
+      "role": "V",
+      "en": "may be supported",
+      "ja": "支持されるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "by only a minority of voters.",
+      "ja": "有権者の少数派だけに",
+      "children": [
+       {
+        "role": "M",
+        "en": "only",
+        "ja": "ほんの",
+        "note": "minority の小ささを強調"
+       },
+       {
+        "role": "M",
+        "en": "of voters",
+        "ja": "有権者の"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節が条件を与え、主節は受動態。by 以下が支持する側。",
+    "ja": "候補者が3人以上いると、当選者が有権者の少数派にしか支持されていないこともありうる。",
+    "points": [
+     {
+      "label": "three or more",
+      "text": "「3以上」。more than three は「4以上」になるので区別する",
+      "chapter": "comparison"
+     },
+     {
+      "label": "a minority of",
+      "text": "「〜の少数」。反対は a majority of",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In addition, voters who prefer a less popular candidate often feel forced to vote for someone else, fearing that their first choice has no chance and that their vote will be \"wasted.\"",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "voters who prefer a less popular candidate",
+      "ja": "人気の低い候補を好む有権者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who prefer a less popular candidate",
+        "ja": "あまり人気のない候補を支持する",
+        "note": "voters を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "prefer",
+          "ja": "好む"
+         },
+         {
+          "role": "O",
+          "en": "a less popular candidate",
+          "ja": "人気の劣る候補を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "C",
+      "en": "forced to vote for someone else,",
+      "ja": "ほかの人に投票せざるを得ないと",
+      "children": [
+       {
+        "role": "M",
+        "en": "to vote for someone else",
+        "ja": "別の人に投票することを",
+        "note": "force O to do の受動形",
+        "children": [
+         {
+          "role": "V",
+          "en": "to vote for",
+          "ja": "票を入れる"
+         },
+         {
+          "role": "O",
+          "en": "someone else",
+          "ja": "別の誰かに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "fearing that their first choice has no chance and that their vote will be \"wasted.\"",
+      "ja": "第一希望には勝ち目がなく、自分の票が「死票」になることを恐れて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "fearing",
+        "ja": "恐れて"
+       },
+       {
+        "role": "O",
+        "en": "that their first choice has no chance",
+        "ja": "第一希望にはまるで望みがないこと",
+        "children": [
+         {
+          "role": "S",
+          "en": "their first choice",
+          "ja": "本当に選びたい候補には"
+         },
+         {
+          "role": "V",
+          "en": "has",
+          "ja": "ある"
+         },
+         {
+          "role": "O",
+          "en": "no chance",
+          "ja": "勝ち目がない"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "that their vote will be \"wasted.\"",
+        "ja": "自分の票が「無駄」になること",
+        "children": [
+         {
+          "role": "S",
+          "en": "their vote",
+          "ja": "自分の一票が"
+         },
+         {
+          "role": "V",
+          "en": "will be \"wasted.\"",
+          "ja": "「無駄に」されるだろう"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "feel forced は「強いられたと感じる」。fearing の後に that 節が2つ並び、両方が恐れの内容。",
+    "ja": "さらに、人気の低い候補を支持する有権者は、第一希望には勝ち目がなく自分の票が「死票」になると恐れ、別の候補に投票せざるを得ないと感じることが多い。",
+    "points": [
+     {
+      "label": "feel + 過去分詞",
+      "text": "「〜させられたように感じる」。forced が C",
+      "chapter": "sentence"
+     },
+     {
+      "label": "理由の分詞構文",
+      "text": "fearing は because they fear と読む。意味上の主語は voters",
+      "chapter": "participle"
+     },
+     {
+      "label": "that A and that B",
+      "text": "2つ目の that があることで、恐れの内容が2つと分かる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Political scientists call this strategic voting, and they argue that it discourages new parties and independent candidates from entering politics.",
+    "pattern": "SVOC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Political scientists",
+      "ja": "政治学者は"
+     },
+     {
+      "role": "V",
+      "en": "call",
+      "ja": "呼ぶ"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを"
+     },
+     {
+      "role": "C",
+      "en": "strategic voting,",
+      "ja": "戦略的投票と"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that it discourages new parties and independent candidates from entering politics.",
+      "ja": "それが新党や無所属候補の政界参入を妨げる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(戦略的投票)は"
+       },
+       {
+        "role": "V",
+        "en": "discourages",
+        "ja": "思いとどまらせる"
+       },
+       {
+        "role": "O",
+        "en": "new parties and independent candidates",
+        "ja": "新しい政党と無所属の候補を"
+       },
+       {
+        "role": "M",
+        "en": "from entering politics",
+        "ja": "政治に参入することから",
+        "children": [
+         {
+          "role": "V",
+          "en": "entering",
+          "ja": "参入すること"
+         },
+         {
+          "role": "O",
+          "en": "politics",
+          "ja": "政界に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "call O C の形。this は前文の行動(別の人に投票すること)を指す。後半の discourage O from doing は prevent と同じ型。",
+    "ja": "政治学者はこれを戦略的投票と呼び、新党や無所属の候補が政界に参入する意欲をくじくと主張している。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "「OをCと呼ぶ」。as は入れない",
+      "chapter": "sentence"
+     },
+     {
+      "label": "discourage O from -ing",
+      "text": "「Oに〜する気をなくさせる」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "strategic voting",
+      "text": "本当の好みと違う投票をする行動を指す専門語",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Ranked-choice voting is designed to solve these problems.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ranked-choice voting",
+      "ja": "順位づけ投票は"
+     },
+     {
+      "role": "V",
+      "en": "is designed",
+      "ja": "設計されている"
+     },
+     {
+      "role": "M",
+      "en": "to solve these problems.",
+      "ja": "こうした問題を解決するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to solve",
+        "ja": "解決する"
+       },
+       {
+        "role": "O",
+        "en": "these problems",
+        "ja": "これらの問題を"
+       }
+      ]
+     }
+    ],
+    "structure": "be designed to do は「〜することを目的に作られている」。第2段落の主題文。",
+    "ja": "順位選択投票は、こうした問題を解決するために考案されたものだ。",
+    "points": [
+     {
+      "label": "ハイフンの複合語",
+      "text": "ranked-choice は「順位をつけて選ぶ」という1つの形容詞で voting を修飾する",
+      "chapter": "adjective"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "to solve は設計の狙いを示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Instead of selecting one candidate, voters rank the candidates in order of preference.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of selecting one candidate,",
+      "ja": "1人の候補を選ぶ代わりに、",
+      "children": [
+       {
+        "role": "V",
+        "en": "selecting",
+        "ja": "選ぶこと",
+        "note": "of の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "one candidate",
+        "ja": "候補1人を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "voters",
+      "ja": "有権者は"
+     },
+     {
+      "role": "V",
+      "en": "rank",
+      "ja": "順位をつける"
+     },
+     {
+      "role": "O",
+      "en": "the candidates",
+      "ja": "候補者たちに"
+     },
+     {
+      "role": "M",
+      "en": "in order of preference.",
+      "ja": "好みの順に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of preference",
+        "ja": "好みの",
+        "note": "order の基準"
+       }
+      ]
+     }
+    ],
+    "structure": "従来の方式との対比を Instead of で先に示し、主節で新方式の手順を述べる。",
+    "ja": "有権者は候補を1人選ぶのではなく、好ましい順に候補者に順位をつける。",
+    "points": [
+     {
+      "label": "rank の動詞用法",
+      "text": "名詞の「順位」ではなく「順位をつける」",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "in order of",
+      "text": "「〜の順に」。in order to(〜するために)とは別",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "If no candidate receives more than half of the first-choice votes, the candidate with the fewest votes is eliminated, and the ballots of that candidate's supporters are transferred to their second choices.",
+    "pattern": "SV(受動態)+ SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If no candidate receives more than half of the first-choice votes,",
+      "ja": "第一希望票の過半数を得る候補がいない場合、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "no candidate",
+        "ja": "どの候補も〜ない"
+       },
+       {
+        "role": "V",
+        "en": "receives",
+        "ja": "獲得する"
+       },
+       {
+        "role": "O",
+        "en": "more than half of the first-choice votes",
+        "ja": "第1位票の半分を超える票を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the first-choice votes",
+          "ja": "第一希望の票のうち"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the candidate with the fewest votes",
+      "ja": "得票が最も少ない候補が",
+      "children": [
+       {
+        "role": "M",
+        "en": "with the fewest votes",
+        "ja": "票が最少の",
+        "note": "candidate を限定"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is eliminated,",
+      "ja": "脱落し"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the ballots of that candidate's supporters",
+      "ja": "その候補の支持者の票は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of that candidate's supporters",
+        "ja": "その候補を推す人々の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are transferred",
+      "ja": "移される"
+     },
+     {
+      "role": "M",
+      "en": "to their second choices.",
+      "ja": "彼らの第二希望へ"
+     }
+    ],
+    "structure": "条件の If 節の後、2つの受動態が「脱落 → 票の移動」という手順の順に並ぶ。",
+    "ja": "第一希望票の過半数を得た候補がいなければ、最下位の候補が脱落し、その候補の支持者の票は第二希望の候補へ移される。",
+    "points": [
+     {
+      "label": "手順を述べる現在形の受動態",
+      "text": "制度の仕組みは常に成り立つ決まりなので現在形。行為者(選挙管理者)は示さない",
+      "chapter": "voice"
+     },
+     {
+      "label": "the fewest",
+      "text": "few の最上級。votes は数えられるので least は使わない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "more than half",
+      "text": "「半分より多い」=過半数。ちょうど半分は含まない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "This process continues until one candidate has a majority.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This process",
+      "ja": "この手順は"
+     },
+     {
+      "role": "V",
+      "en": "continues",
+      "ja": "続く"
+     },
+     {
+      "role": "M",
+      "en": "until one candidate has a majority.",
+      "ja": "1人の候補が過半数を得るまで",
+      "children": [
+       {
+        "role": "接",
+        "en": "until",
+        "ja": "〜するまで"
+       },
+       {
+        "role": "S",
+        "en": "one candidate",
+        "ja": "ある1人の候補が"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "a majority",
+        "ja": "過半数を"
+       }
+      ]
+     }
+    ],
+    "structure": "前文の手順の繰り返しを短くまとめる文。until の節が終了条件。",
+    "ja": "誰かが過半数を獲得するまで、この作業が繰り返される。",
+    "points": [
+     {
+      "label": "until と by",
+      "text": "until は「〜までずっと続く」、by は「〜までに(期限)」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "a majority",
+      "text": "「過半数」。数の上の多数を指し、a が付く",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Because voters know that their ballot will still count if their favorite is eliminated, they can express their true preferences without fear.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because voters know that their ballot will still count if their favorite is eliminated,",
+      "ja": "有権者は、本命が落ちても自分の票が生きると知っているので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "voters",
+        "ja": "有権者は"
+       },
+       {
+        "role": "V",
+        "en": "know",
+        "ja": "知っている"
+       },
+       {
+        "role": "O",
+        "en": "that their ballot will still count if their favorite is eliminated",
+        "ja": "本命が脱落しても票はなお有効だと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "their ballot",
+          "ja": "自分の投票用紙が"
+         },
+         {
+          "role": "V",
+          "en": "will still count",
+          "ja": "それでも有効になる"
+         },
+         {
+          "role": "M",
+          "en": "if their favorite is eliminated",
+          "ja": "一番の候補が脱落しても",
+          "children": [
+           {
+            "role": "S",
+            "en": "their favorite",
+            "ja": "お気に入りの候補が"
+           },
+           {
+            "role": "V",
+            "en": "is eliminated",
+            "ja": "落とされる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "can express",
+      "ja": "表せる"
+     },
+     {
+      "role": "O",
+      "en": "their true preferences",
+      "ja": "本当の好みを"
+     },
+     {
+      "role": "M",
+      "en": "without fear.",
+      "ja": "恐れることなく"
+     }
+    ],
+    "structure": "Because 節の中に that 節、さらにその中に if 節と3層になっている。主節は they can express から。",
+    "ja": "有権者は、本命が脱落しても自分の票は無駄にならないと分かっているため、安心して本当の好みを表明できる。",
+    "points": [
+     {
+      "label": "自動詞の count",
+      "text": "「数える」ではなく「数に入る・意味をもつ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "if節の現在形",
+      "text": "未来の条件でも if 節は現在形(is eliminated)",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters claim that the system also changes the way candidates behave.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "claim",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the system also changes the way candidates behave.",
+      "ja": "この制度は候補者の振る舞い方も変える、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the system",
+        "ja": "その制度は"
+       },
+       {
+        "role": "V",
+        "en": "changes",
+        "ja": "変える"
+       },
+       {
+        "role": "O",
+        "en": "the way candidates behave",
+        "ja": "候補者のふるまい方を",
+        "children": [
+         {
+          "role": "M",
+          "en": "candidates behave",
+          "ja": "候補者が行動する",
+          "note": "the way の後の SV(関係副詞 how の代わり)",
+          "children": [
+           {
+            "role": "S",
+            "en": "candidates",
+            "ja": "候補者が"
+           },
+           {
+            "role": "V",
+            "en": "behave",
+            "ja": "ふるまう"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the way S V で「SがVする仕方」。also で有権者だけでなく候補者にも影響があると話を広げる。",
+    "ja": "この制度は候補者の振る舞いも変える、と支持者は主張する。",
+    "points": [
+     {
+      "label": "the way + SV",
+      "text": "the way how とは言わず、どちらか一方を使う",
+      "chapter": "relative"
+     },
+     {
+      "label": "claim",
+      "text": "「主張する」。事実かは未確定という中立のニュアンス",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Since winning may depend on being the second choice of other candidates' supporters, politicians have an incentive to appeal to a broad range of voters rather than attacking their opponents.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Since winning may depend on being the second choice of other candidates' supporters,",
+      "ja": "勝つためには他候補の支持者の第二希望になることが重要かもしれないので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "winning",
+        "ja": "当選することは"
+       },
+       {
+        "role": "V",
+        "en": "may depend on",
+        "ja": "左右されるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "being the second choice of other candidates' supporters",
+        "ja": "ほかの候補の支持者の2番目の選択になることに",
+        "children": [
+         {
+          "role": "V",
+          "en": "being",
+          "ja": "〜であること",
+          "note": "動名詞"
+         },
+         {
+          "role": "C",
+          "en": "the second choice of other candidates' supporters",
+          "ja": "他候補支持者の第二希望"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "politicians",
+      "ja": "政治家には"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "an incentive to appeal to a broad range of voters rather than attacking their opponents.",
+      "ja": "対立候補を攻撃するより幅広い有権者に訴える動機が",
+      "children": [
+       {
+        "role": "M",
+        "en": "to appeal to a broad range of voters",
+        "ja": "幅広い層の有権者に訴えるという",
+        "note": "incentive の内容",
+        "children": [
+         {
+          "role": "V",
+          "en": "to appeal to",
+          "ja": "訴える"
+         },
+         {
+          "role": "O",
+          "en": "a broad range of voters",
+          "ja": "多様な有権者に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than attacking their opponents",
+        "ja": "相手を攻撃するのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "attacking",
+          "ja": "攻撃すること"
+         },
+         {
+          "role": "O",
+          "en": "their opponents",
+          "ja": "対立候補を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Since 節が理由。incentive to A rather than B の B は attacking と -ing 形になっている。",
+    "ja": "他候補の支持者から第二希望に選ばれることが勝敗を分ける可能性があるので、政治家には対立候補を攻撃するより幅広い有権者に訴える動機が生まれる。",
+    "points": [
+     {
+      "label": "incentive to do",
+      "text": "「〜する動機・誘因」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "理由の since",
+      "text": "文頭の Since は時の「以来」ではなく、ここは理由。後ろに完了形の主節がないことも手がかり",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "rather than -ing",
+      "text": "to appeal と対比される動名詞",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Some studies of local elections in the United States have found that campaigns under ranked-choice voting were described by voters as less negative.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies of local elections in the United States",
+      "ja": "米国の地方選挙に関するいくつかの研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of local elections in the United States",
+        "ja": "アメリカの地方選挙についての",
+        "children": [
+         {
+          "role": "M",
+          "en": "in the United States",
+          "ja": "米国の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that campaigns under ranked-choice voting were described by voters as less negative.",
+      "ja": "順位選択投票下の選挙運動は、有権者から中傷が少ないと表現されたことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "campaigns under ranked-choice voting",
+        "ja": "この制度のもとでの選挙運動は",
+        "children": [
+         {
+          "role": "M",
+          "en": "under ranked-choice voting",
+          "ja": "順位選択投票のもとでの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "were described",
+        "ja": "表現された"
+       },
+       {
+        "role": "M",
+        "en": "by voters",
+        "ja": "有権者によって"
+       },
+       {
+        "role": "C",
+        "en": "as less negative",
+        "ja": "より中傷的でないと"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節は describe A as B の受動態。by voters が挟まるので as の位置を見逃さない。",
+    "ja": "アメリカの地方選挙を調べたいくつかの研究では、順位選択投票の下での選挙運動は、有権者から中傷が少ないと評されたことが分かっている。",
+    "points": [
+     {
+      "label": "describe A as B の受動態",
+      "text": "A is described as B。as の後は評価の内容",
+      "chapter": "voice"
+     },
+     {
+      "label": "less + 形容詞",
+      "text": "「より〜でない」。従来の方式との比較",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Australia, which has used a version of the system for national elections for about a century, is often cited as evidence that it can work on a large scale.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Australia, which has used a version of the system for national elections for about a century,",
+      "ja": "約100年にわたり国政選挙でこの制度の一種を使ってきたオーストラリアは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Australia",
+        "ja": "オーストラリア",
+        "note": "主語の中心"
+       },
+       {
+        "role": "M",
+        "en": "which has used a version of the system for national elections for about a century",
+        "ja": "その国は約1世紀、全国選挙で制度の一形態を使ってきた",
+        "note": "非制限用法の関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "has used",
+          "ja": "使ってきた"
+         },
+         {
+          "role": "O",
+          "en": "a version of the system",
+          "ja": "その制度の一種を"
+         },
+         {
+          "role": "M",
+          "en": "for national elections",
+          "ja": "国政選挙で"
+         },
+         {
+          "role": "M",
+          "en": "for about a century",
+          "ja": "約1世紀の間"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is often cited",
+      "ja": "しばしば引き合いに出される"
+     },
+     {
+      "role": "M",
+      "en": "as evidence that it can work on a large scale.",
+      "ja": "それが大規模でも機能する証拠として",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that it can work on a large scale",
+        "ja": "大規模でも使えるという",
+        "note": "evidence の内容(同格の that)",
+        "children": [
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "can work",
+          "ja": "機能しうる"
+         },
+         {
+          "role": "M",
+          "en": "on a large scale",
+          "ja": "大きな規模で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い which 節を飛ばすと Australia is often cited as evidence。2つの for は「用途」と「期間」で役割が違う。",
+    "ja": "約1世紀にわたり国政選挙でこの方式の一種を採用しているオーストラリアは、大規模でも機能する証拠としてよく挙げられる。",
+    "points": [
+     {
+      "label": "for の2用法",
+      "text": "for national elections は用途、for about a century は期間",
+      "chapter": "preposition"
+     },
+     {
+      "label": "同格の that",
+      "text": "evidence that ... の節は完全な文で、証拠の中身を示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "cite A as B",
+      "text": "「AをBとして引き合いに出す」の受動態",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Not everyone is convinced, however.",
+    "pattern": "受動態(SV)、部分否定",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Not everyone",
+      "ja": "全員が〜というわけではない"
+     },
+     {
+      "role": "V",
+      "en": "is convinced,",
+      "ja": "納得している"
+     },
+     {
+      "role": "挿入",
+      "en": "however.",
+      "ja": "しかし"
+     }
+    ],
+    "structure": "文末の however が前段落の支持意見への反論を予告する。",
+    "ja": "ただし、誰もが納得しているわけではない。",
+    "points": [
+     {
+      "label": "not everyone の部分否定",
+      "text": "「全員が〜ではない」。「誰も〜ない」(no one)とは意味が違う",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "文末の however",
+      "text": "コンマの後に置くと、文全体に軽く「しかし」を添える",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Opponents argue that ranking many candidates can be confusing, especially for elderly voters or those with limited education, and that this may lead to more ballots being filled out incorrectly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Opponents",
+      "ja": "反対派は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that ranking many candidates can be confusing, especially for elderly voters or those with limited education, and that this may lead to more ballots being filled out incorrectly.",
+      "ja": "多くの候補に順位をつけるのは特に高齢者や教育の機会が限られた人には分かりにくく、記入ミスの票が増えるかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "1つ目"
+       },
+       {
+        "role": "S",
+        "en": "ranking many candidates",
+        "ja": "多数の候補に順位をつけることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "ranking",
+          "ja": "順位づけすること",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "many candidates",
+          "ja": "多くの候補に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜になりうる"
+       },
+       {
+        "role": "C",
+        "en": "confusing",
+        "ja": "紛らわしい"
+       },
+       {
+        "role": "M",
+        "en": "especially for elderly voters or those with limited education",
+        "ja": "特に高齢の有権者や教育が限られた人にとって",
+        "children": [
+         {
+          "role": "M",
+          "en": "with limited education",
+          "ja": "限られた教育しか受けていない",
+          "note": "those を修飾"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and that",
+        "ja": "そして〜ということ",
+        "note": "2つ目"
+       },
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "このことは"
+       },
+       {
+        "role": "V",
+        "en": "may lead to",
+        "ja": "つながるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "more ballots being filled out incorrectly",
+        "ja": "より多くの票が誤って記入されることに",
+        "children": [
+         {
+          "role": "S",
+          "en": "more ballots",
+          "ja": "より多くの投票用紙が",
+          "note": "being の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "being filled out",
+          "ja": "記入されること",
+          "note": "動名詞の受動態"
+         },
+         {
+          "role": "M",
+          "en": "incorrectly",
+          "ja": "不正確に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue の後に that 節が2つ。this は1つ目の分かりにくさを指す。lead to の後は「名詞+being過去分詞」。",
+    "ja": "反対派は、多くの候補に順位をつけるのは、特に高齢者や十分な教育を受けていない人には混乱を招きやすく、記入ミスのある票が増えるおそれがあると主張する。",
+    "points": [
+     {
+      "label": "lead to + 意味上の主語 + being done",
+      "text": "「Aが〜されることにつながる」。to は前置詞なので後ろは動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "those with ~",
+      "text": "those は voters の代わり。「〜を持つ人々」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "and that の役割",
+      "text": "2つ目の主張が始まる合図で、1つ目の節の範囲がここで終わる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "They also point out that counting votes takes longer, which can delay results and reduce public confidence.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that counting votes takes longer, which can delay results and reduce public confidence.",
+      "ja": "開票には時間がかかり、それが結果の発表を遅らせ、国民の信頼を下げうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "counting votes",
+        "ja": "票を数えることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "counting",
+          "ja": "数えること"
+         },
+         {
+          "role": "O",
+          "en": "votes",
+          "ja": "票を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "takes",
+        "ja": "かかる"
+       },
+       {
+        "role": "M",
+        "en": "longer",
+        "ja": "より長く"
+       },
+       {
+        "role": "M",
+        "en": "which can delay results and reduce public confidence",
+        "ja": "そのことは結果を遅らせ、信頼を下げうる",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは",
+          "note": "時間がかかること全体"
+         },
+         {
+          "role": "V",
+          "en": "can delay",
+          "ja": "遅らせうる"
+         },
+         {
+          "role": "O",
+          "en": "results",
+          "ja": "結果を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "reduce",
+          "ja": "下げる"
+         },
+         {
+          "role": "O",
+          "en": "public confidence",
+          "ja": "国民の信頼を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節内の主語は動名詞 counting votes で単数(takes)。which は節の内容を受け、delay と reduce の2つの動詞をとる。",
+    "ja": "また、開票に時間がかかるため、結果の発表が遅れ、国民の信頼が損なわれかねないとも指摘する。",
+    "points": [
+     {
+      "label": "take longer",
+      "text": "「より時間がかかる」。比べる相手(従来方式)は省略",
+      "chapter": "comparison"
+     },
+     {
+      "label": "文の内容を受ける which",
+      "text": "「時間がかかることが」と訳し下ろす",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "In a few cities that adopted ranked-choice voting, residents later voted to return to the traditional system, complaining that the process was too complicated.",
+    "pattern": "第3文型(SVO、vote to do)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a few cities that adopted ranked-choice voting,",
+      "ja": "順位選択投票を導入したいくつかの都市では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "that adopted ranked-choice voting",
+        "ja": "この制度を採用した",
+        "note": "cities を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その都市は"
+         },
+         {
+          "role": "V",
+          "en": "adopted",
+          "ja": "採用した"
+         },
+         {
+          "role": "O",
+          "en": "ranked-choice voting",
+          "ja": "順位選択投票を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "residents",
+      "ja": "住民は"
+     },
+     {
+      "role": "M",
+      "en": "later",
+      "ja": "後に"
+     },
+     {
+      "role": "V",
+      "en": "voted",
+      "ja": "投票で決めた"
+     },
+     {
+      "role": "O",
+      "en": "to return to the traditional system,",
+      "ja": "従来の制度に戻ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to return",
+        "ja": "戻る"
+       },
+       {
+        "role": "M",
+        "en": "to the traditional system",
+        "ja": "もとの方式へ"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "complaining that the process was too complicated.",
+      "ja": "手続きが複雑すぎると不満を訴えて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "complaining",
+        "ja": "不満を述べて"
+       },
+       {
+        "role": "O",
+        "en": "that the process was too complicated",
+        "ja": "手順がややこしすぎる、と",
+        "children": [
+         {
+          "role": "S",
+          "en": "the process",
+          "ja": "その手順が"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "だった"
+         },
+         {
+          "role": "C",
+          "en": "too complicated",
+          "ja": "複雑すぎる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "In で始まる長い場所の句の後が主節。complaining が投票の理由を添える。",
+    "ja": "順位選択投票を導入したいくつかの都市では、手続きが複雑すぎるという不満から、住民がのちに投票で従来の方式に戻すことを決めた。",
+    "points": [
+     {
+      "label": "vote to do",
+      "text": "「〜することを投票で決める」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "a few と few",
+      "text": "a few cities は「いくつかの都市」と肯定的に数を示す",
+      "chapter": "adjective"
+     },
+     {
+      "label": "理由を添える分詞構文",
+      "text": "residents が不満を言いながら・言って",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers say that the success of the system depends heavily on how it is introduced.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the success of the system depends heavily on how it is introduced.",
+      "ja": "この制度の成否は導入の仕方に大きく左右される、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the success of the system",
+        "ja": "この方式の成功は"
+       },
+       {
+        "role": "V",
+        "en": "depends heavily on",
+        "ja": "大きく依存する"
+       },
+       {
+        "role": "O",
+        "en": "how it is introduced",
+        "ja": "それがどう導入されるかに",
+        "children": [
+         {
+          "role": "接",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "is introduced",
+          "ja": "導入される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "depend on の目的語が間接疑問の how 節。第5段落の主題文。",
+    "ja": "研究者は、この制度がうまくいくかどうかは、どのように導入するかに大きく左右されると言う。",
+    "points": [
+     {
+      "label": "on + 疑問詞節",
+      "text": "前置詞の後に how S V を置ける。疑問文の語順にしない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "introduce の意味",
+      "text": "「紹介する」ではなく「(制度を)導入する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In places where officials ran clear education campaigns before the first election, errors were rare and most voters reported that they understood the process.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In places where officials ran clear education campaigns before the first election,",
+      "ja": "当局が最初の選挙の前に分かりやすい啓発活動を行った地域では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "where officials ran clear education campaigns before the first election",
+        "ja": "当局が事前に丁寧な周知をした",
+        "note": "places を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "officials",
+          "ja": "役人が"
+         },
+         {
+          "role": "V",
+          "en": "ran",
+          "ja": "実施した"
+         },
+         {
+          "role": "O",
+          "en": "clear education campaigns",
+          "ja": "明快な啓発活動を"
+         },
+         {
+          "role": "M",
+          "en": "before the first election",
+          "ja": "第1回選挙の前に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "errors",
+      "ja": "誤りは"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "rare",
+      "ja": "まれ"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "most voters",
+      "ja": "大半の有権者は"
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "答えた"
+     },
+     {
+      "role": "O",
+      "en": "that they understood the process.",
+      "ja": "手順を理解していた、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分たちは"
+       },
+       {
+        "role": "V",
+        "en": "understood",
+        "ja": "理解していた"
+       },
+       {
+        "role": "O",
+        "en": "the process",
+        "ja": "その手順を"
+       }
+      ]
+     }
+    ],
+    "structure": "where 節が「どんな場所か」を限定し、主節は結果が2つ(誤りがまれ、理解されていた)。",
+    "ja": "当局が最初の選挙の前に分かりやすい啓発活動を行った地域では、記入ミスはまれで、大半の有権者が仕組みを理解していたと答えた。",
+    "points": [
+     {
+      "label": "run a campaign",
+      "text": "「運動を実施する」。run は「走る」ではなく「運営する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "時制の一致",
+      "text": "reported に合わせて understood と過去形になる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Ultimately, whether ranked-choice voting spreads further may depend less on its theoretical advantages than on whether ordinary voters come to trust it.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Ultimately,",
+      "ja": "結局のところ、"
+     },
+     {
+      "role": "S",
+      "en": "whether ranked-choice voting spreads further",
+      "ja": "この制度がさらに広まるかどうかは",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "ranked-choice voting",
+        "ja": "順位選択投票が"
+       },
+       {
+        "role": "V",
+        "en": "spreads",
+        "ja": "広がる"
+       },
+       {
+        "role": "M",
+        "en": "further",
+        "ja": "さらに"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may depend",
+      "ja": "左右されるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "less on its theoretical advantages than on whether ordinary voters come to trust it.",
+      "ja": "理論上の利点よりも、一般の有権者が信頼するようになるかどうかに",
+      "children": [
+       {
+        "role": "M",
+        "en": "less on its theoretical advantages",
+        "ja": "理論上の長所にはそれほどでなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "less",
+          "ja": "より少なく",
+          "note": "than と対"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "than on whether ordinary voters come to trust it",
+        "ja": "むしろ普通の有権者が信じるようになるかに",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "ordinary voters",
+          "ja": "一般の有権者が"
+         },
+         {
+          "role": "V",
+          "en": "come to trust",
+          "ja": "信頼するようになる"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "whether 節が主語。depend less on A than on B は「AよりもBに左右される」で、B が筆者の結論。",
+    "ja": "結局、順位選択投票がさらに広まるかどうかは、理論上の長所よりも、一般の有権者がそれを信頼するようになるかどうかにかかっているのかもしれない。",
+    "points": [
+     {
+      "label": "less A than B",
+      "text": "「AというよりB」。than の後の on を繰り返して比較の形をそろえている",
+      "chapter": "comparison"
+     },
+     {
+      "label": "come to do",
+      "text": "「〜するようになる」という変化",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "whether 節が主語",
+      "text": "文頭の Whether のかたまりは単数扱いで、動詞は後ろにある",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

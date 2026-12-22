@@ -1,0 +1,1752 @@
+{
+ "id": "r0142",
+ "paragraphs": [
+  [
+   {
+    "en": "Wildfires have become larger and more frequent in many parts of the world, including the western United States, Australia, and southern Europe.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wildfires",
+      "ja": "山火事は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた",
+      "note": "現在完了形"
+     },
+     {
+      "role": "C",
+      "en": "larger and more frequent",
+      "ja": "より大規模に、より頻繁に"
+     },
+     {
+      "role": "M",
+      "en": "in many parts of the world,",
+      "ja": "世界の多くの地域で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the world",
+        "ja": "世界の",
+        "note": "parts を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "including the western United States, Australia, and southern Europe.",
+      "ja": "アメリカ西部、オーストラリア、南ヨーロッパを含めて",
+      "note": "many parts of the world の具体例を示す"
+     }
+    ],
+    "structure": "S + have become + C の単文。C は larger と more frequent の2つの比較級が and で並ぶ。文末の including 以下は「多くの地域」の中身を例示する付け足し。",
+    "ja": "山火事は、アメリカ西部、オーストラリア、南ヨーロッパなど世界の多くの地域で、より大規模に、より頻繁になってきている。",
+    "points": [
+     {
+      "label": "become + 比較級",
+      "text": "「以前より〜になった」という変化。比較の相手(than before)は文脈から明らかなので省かれている",
+      "chapter": "comparison"
+     },
+     {
+      "label": "including(前置詞)",
+      "text": "「〜を含めて」。分詞から生まれた前置詞で、直前の名詞の例を挙げる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Rising temperatures and longer dry seasons have made forests more vulnerable, and fires that once occurred every few decades now return within a few years.",
+    "pattern": "SVOC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rising temperatures and longer dry seasons",
+      "ja": "上昇する気温と長くなる乾季が",
+      "children": [
+       {
+        "role": "M",
+        "en": "Rising",
+        "ja": "上昇しつつある",
+        "note": "temperatures を前から修飾する現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "〜にしてきた"
+     },
+     {
+      "role": "O",
+      "en": "forests",
+      "ja": "森林を"
+     },
+     {
+      "role": "C",
+      "en": "more vulnerable,",
+      "ja": "より燃えやすい(被害を受けやすい)状態に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "fires that once occurred every few decades",
+      "ja": "かつては数十年ごとに起きていた火事が",
+      "children": [
+       {
+        "role": "M",
+        "en": "that once occurred every few decades",
+        "ja": "かつて数十年に一度起きていた",
+        "note": "fires を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(火事)は",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつては"
+         },
+         {
+          "role": "V",
+          "en": "occurred",
+          "ja": "起きていた"
+         },
+         {
+          "role": "M",
+          "en": "every few decades",
+          "ja": "数十年ごとに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "return",
+      "ja": "再び起こる"
+     },
+     {
+      "role": "M",
+      "en": "within a few years.",
+      "ja": "数年以内に"
+     }
+    ],
+    "structure": "and の前は make O C(O を C にする)の文、後は fires を主語にした文。後半の主語は that 節が decades まで続き、述語動詞は return。occurred を文の動詞と取り違えないこと。",
+    "ja": "気温の上昇と乾季の長期化で森林はより被害を受けやすくなり、かつては数十年に一度だった火事が、今では数年のうちにまた起こる。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "無生物の S が原因を表すので「S のせいで O が C になる」と訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "once と now の対比",
+      "text": "過去形 occurred と現在形 return で、昔と今の習慣の違いをはっきり対比している",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "After a major fire, governments often face pressure to replant trees as quickly as possible.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After a major fire,",
+      "ja": "大きな火事の後、"
+     },
+     {
+      "role": "S",
+      "en": "governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面する"
+     },
+     {
+      "role": "O",
+      "en": "pressure to replant trees as quickly as possible.",
+      "ja": "できるだけ早く木を植え直せという圧力に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to replant trees as quickly as possible",
+        "ja": "できるだけ早く植林し直すようにという",
+        "note": "pressure の内容を説明する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to replant",
+          "ja": "植え直すこと"
+         },
+         {
+          "role": "O",
+          "en": "trees",
+          "ja": "木を"
+         },
+         {
+          "role": "M",
+          "en": "as quickly as possible",
+          "ja": "できるだけ早く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "M(時)+ S + V + O の単文。O の pressure に to 不定詞がかかり、「何をせよという圧力か」を示す。",
+    "ja": "大規模な火事の後、政府はできるだけ早く植林するよう迫られることが多い。",
+    "points": [
+     {
+      "label": "pressure to do",
+      "text": "「〜せよという圧力」。不定詞が名詞の中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "as … as possible",
+      "text": "「できるだけ〜」。as quickly as they can とも言い換えられる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "The economic costs can be enormous.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The economic costs",
+      "ja": "経済的な損失は"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "enormous.",
+      "ja": "莫大に"
+     }
+    ],
+    "structure": "短い単文。次の文の In addition to … と合わせて、早く植え直したくなる理由(経済面と健康面の被害)を述べる。",
+    "ja": "経済的な損失は莫大になりうる。",
+    "points": [
+     {
+      "label": "可能性の can",
+      "text": "「〜することもある」。いつもではないが、そうなる場合があることを表す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In addition to the loss of homes and timber, smoke from large fires can affect air quality hundreds of kilometers away and cause health problems for millions of people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition to the loss of homes and timber,",
+      "ja": "住宅や木材の損失に加えて、",
+      "children": [
+       {
+        "role": "M",
+        "en": "of homes and timber",
+        "ja": "家や木材の",
+        "note": "loss の対象"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "smoke from large fires",
+      "ja": "大火事の煙は",
+      "children": [
+       {
+        "role": "M",
+        "en": "from large fires",
+        "ja": "大規模な火事から出る",
+        "note": "smoke を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can affect",
+      "ja": "影響を与えうる"
+     },
+     {
+      "role": "O",
+      "en": "air quality",
+      "ja": "大気の質に"
+     },
+     {
+      "role": "M",
+      "en": "hundreds of kilometers away",
+      "ja": "何百キロも離れた場所の"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "cause",
+      "ja": "引き起こしうる"
+     },
+     {
+      "role": "O",
+      "en": "health problems",
+      "ja": "健康被害を"
+     },
+     {
+      "role": "M",
+      "en": "for millions of people.",
+      "ja": "何百万もの人々に"
+     }
+    ],
+    "structure": "主語 smoke from large fires に、(can) affect … と (can) cause … の2つの動詞が and で並ぶ。away は「離れた所で」の意味で、影響が及ぶ範囲を示す。",
+    "ja": "住宅や木材が失われるだけでなく、大火事の煙は何百キロも離れた場所の大気の質に影響し、何百万人もの健康を害することもある。",
+    "points": [
+     {
+      "label": "in addition to + 名詞",
+      "text": "「〜に加えて」。この to は前置詞なので、後ろは名詞か動名詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "助動詞の共有",
+      "text": "and cause の前に can が省かれているので、cause も原形",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, some ecologists warn that replanting is not always the best approach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "some ecologists",
+      "ja": "一部の生態学者は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告する"
+     },
+     {
+      "role": "O",
+      "en": "that replanting is not always the best approach.",
+      "ja": "植え直しが常に最善の方法とは限らないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "replanting",
+        "ja": "植え直すことは",
+        "note": "動名詞"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "M",
+        "en": "always",
+        "ja": "常に(〜とは限らない)"
+       },
+       {
+        "role": "C",
+        "en": "the best approach",
+        "ja": "最善の方法"
+       }
+      ]
+     }
+    ],
+    "structure": "S warn [that S is not always C]。前段落の「早く植え直せ」という流れに、However で反論が始まる。",
+    "ja": "しかし、植え直しが常に最善の方法とは限らないと警告する生態学者もいる。",
+    "points": [
+     {
+      "label": "部分否定 not always",
+      "text": "「いつも〜とは限らない」。植林を全面的に否定しているわけではない点が読解で重要",
+      "chapter": "adverb"
+     },
+     {
+      "label": "some + 複数名詞",
+      "text": "「〜の中には…する人もいる」と訳すと自然",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Many forests have evolved alongside fire and can recover naturally.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many forests",
+      "ja": "多くの森林は"
+     },
+     {
+      "role": "V",
+      "en": "have evolved",
+      "ja": "進化してきた"
+     },
+     {
+      "role": "M",
+      "en": "alongside fire",
+      "ja": "火とともに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "can recover",
+      "ja": "回復できる"
+     },
+     {
+      "role": "M",
+      "en": "naturally.",
+      "ja": "自然に"
+     }
+    ],
+    "structure": "Many forests に have evolved と can recover の2つの動詞が並ぶ。前半が理由、後半が結果という関係で読める。",
+    "ja": "多くの森林は火と共存しながら進化してきたので、自然に回復できる。",
+    "points": [
+     {
+      "label": "現在完了(継続的な過程)",
+      "text": "長い年月をかけて進化し、その性質が今もあることを表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "alongside",
+      "text": "「〜と並んで、〜とともに」。火が身近にある環境だったという意味",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some tree species even depend on fire: certain pine trees have cones that open only when exposed to high temperatures, releasing seeds onto the newly cleared ground.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some tree species",
+      "ja": "一部の樹種は"
+     },
+     {
+      "role": "M",
+      "en": "even",
+      "ja": "〜さえする"
+     },
+     {
+      "role": "V",
+      "en": "depend on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "fire:",
+      "ja": "火に"
+     },
+     {
+      "role": "挿入",
+      "en": "certain pine trees have cones that open only when exposed to high temperatures, releasing seeds onto the newly cleared ground.",
+      "ja": "つまり、ある種のマツは高温にさらされた時にだけ開く球果を持ち、焼けて開けたばかりの地面に種を放つ",
+      "note": "コロン以下が前の内容の具体的な説明",
+      "children": [
+       {
+        "role": "S",
+        "en": "certain pine trees",
+        "ja": "ある種のマツの木は"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持っている"
+       },
+       {
+        "role": "O",
+        "en": "cones that open only when exposed to high temperatures",
+        "ja": "高温にさらされた時だけ開く松かさを",
+        "children": [
+         {
+          "role": "S",
+          "en": "cones",
+          "ja": "松かさ"
+         },
+         {
+          "role": "M",
+          "en": "that open only when exposed to high temperatures",
+          "ja": "高温にさらされて初めて開く",
+          "note": "cones を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "open",
+            "ja": "開く"
+           },
+           {
+            "role": "M",
+            "en": "only when exposed to high temperatures",
+            "ja": "高温にさらされた時にだけ",
+            "note": "when (they are) exposed の省略"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "releasing seeds onto the newly cleared ground",
+        "ja": "そして開けたばかりの地面に種を放つ",
+        "note": "結果を表す分詞構文",
+        "children": [
+         {
+          "role": "V",
+          "en": "releasing",
+          "ja": "放出する"
+         },
+         {
+          "role": "O",
+          "en": "seeds",
+          "ja": "種を"
+         },
+         {
+          "role": "M",
+          "en": "onto the newly cleared ground",
+          "ja": "新しく更地になった地面の上へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Some tree species even depend on fire で主張し、コロンの後でマツを例に説明する。when exposed は「主語+be」が省かれた形、releasing 以下は「開いて、種を放つ」という流れを足す分詞構文。",
+    "ja": "火を必要としている樹種さえある。たとえば、ある種のマツの球果は高温にさらされて初めて開き、焼け跡の開けた地面に種を落とす。",
+    "points": [
+     {
+      "label": "when + 過去分詞",
+      "text": "when they are exposed の they are が省かれた形。主節側の cones と同じ主語なので省ける",
+      "chapter": "participle"
+     },
+     {
+      "label": "分詞構文 releasing",
+      "text": "「そして〜する」と前の動作の結果を続けて述べる",
+      "chapter": "participle"
+     },
+     {
+      "label": "コロンの働き",
+      "text": "直前の内容を具体例や詳しい説明で補う記号"
+     }
+    ]
+   },
+   {
+    "en": "In such forests, planting trees by hand may be unnecessary and can even interfere with natural recovery.",
+    "pattern": "SVC + SVO(1つの主語に動詞2つ)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In such forests,",
+      "ja": "そのような森では、"
+     },
+     {
+      "role": "S",
+      "en": "planting trees by hand",
+      "ja": "人の手で木を植えることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "planting",
+        "ja": "植えること",
+        "note": "主語になる動名詞"
+       },
+       {
+        "role": "O",
+        "en": "trees",
+        "ja": "木を"
+       },
+       {
+        "role": "M",
+        "en": "by hand",
+        "ja": "手作業で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "unnecessary",
+      "ja": "不要で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "それどころか"
+     },
+     {
+      "role": "V",
+      "en": "can even interfere with",
+      "ja": "妨げにさえなりうる"
+     },
+     {
+      "role": "O",
+      "en": "natural recovery.",
+      "ja": "自然の回復を"
+     }
+    ],
+    "structure": "動名詞句 planting trees by hand が主語。may be unnecessary と can even interfere with natural recovery の2つの述語が and で並ぶ。",
+    "ja": "そのような森では、人が植樹する必要はないかもしれず、自然の回復をかえって妨げることさえある。",
+    "points": [
+     {
+      "label": "interfere with",
+      "text": "「〜の邪魔をする」。2語で1つの他動詞のように扱う",
+      "chapter": "verb"
+     },
+     {
+      "label": "may と can even",
+      "text": "控えめな推量で断定を避けつつ、even で「不要どころか有害」と一段強める",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some plants also sprout quickly from roots that survive underground, and the ash left by fire can enrich the soil.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some plants",
+      "ja": "一部の植物は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "sprout",
+      "ja": "芽を出す"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "すばやく"
+     },
+     {
+      "role": "M",
+      "en": "from roots that survive underground,",
+      "ja": "地下で生き残る根から",
+      "children": [
+       {
+        "role": "M",
+        "en": "that survive underground",
+        "ja": "地中で生き延びる",
+        "note": "roots を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(根)は"
+         },
+         {
+          "role": "V",
+          "en": "survive",
+          "ja": "生き残る"
+         },
+         {
+          "role": "M",
+          "en": "underground",
+          "ja": "地下で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the ash left by fire",
+      "ja": "火事で残された灰は",
+      "children": [
+       {
+        "role": "M",
+        "en": "left by fire",
+        "ja": "火が残した",
+        "note": "過去分詞が ash を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can enrich",
+      "ja": "豊かにすることがある"
+     },
+     {
+      "role": "O",
+      "en": "the soil.",
+      "ja": "土壌を"
+     }
+    ],
+    "structure": "and で「植物の再生」と「灰の肥料効果」という2つの自然回復の仕組みを並べる。",
+    "ja": "また、地下で生き残った根からすぐに芽を出す植物もあり、火事で残った灰は土を肥やすことがある。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾 left",
+      "text": "the ash (that is) left by fire。left は leave(残す)の過去分詞で、過去形ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "en-rich",
+      "text": "rich に en- がついて「豊かにする」という他動詞になる",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "Within a few years, these areas may be covered with young plants without any human help.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Within a few years,",
+      "ja": "数年のうちに、"
+     },
+     {
+      "role": "S",
+      "en": "these areas",
+      "ja": "こうした地域は"
+     },
+     {
+      "role": "V",
+      "en": "may be covered",
+      "ja": "覆われるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "with young plants",
+      "ja": "若い植物で"
+     },
+     {
+      "role": "M",
+      "en": "without any human help.",
+      "ja": "人の助けがまったくなくても"
+     }
+    ],
+    "structure": "助動詞 may + be + 過去分詞の受動態の単文。前の文の芽吹きと肥えた土の結果を述べる。",
+    "ja": "数年もすれば、こうした場所は人の手を借りずに若い植物に覆われることもある。",
+    "points": [
+     {
+      "label": "be covered with",
+      "text": "「〜で覆われている」。受動態だが by ではなく with を使う",
+      "chapter": "voice"
+     },
+     {
+      "label": "without any",
+      "text": "any が否定の意味の without と一緒に使われ「まったく〜なしに」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some birds and insects also arrive soon after a fire to take advantage of the new conditions.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some birds and insects",
+      "ja": "一部の鳥や昆虫も"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "arrive",
+      "ja": "やって来る"
+     },
+     {
+      "role": "M",
+      "en": "soon after a fire",
+      "ja": "火事のすぐ後に"
+     },
+     {
+      "role": "M",
+      "en": "to take advantage of the new conditions.",
+      "ja": "新しい環境を利用するために",
+      "note": "目的を表す副詞的用法の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to take advantage of",
+        "ja": "利用するために"
+       },
+       {
+        "role": "O",
+        "en": "the new conditions",
+        "ja": "新しい状況を"
+       }
+      ]
+     }
+    ],
+    "structure": "植物に続き、動物も自然回復の一部であることを also で加えている。",
+    "ja": "鳥や昆虫の中にも、新しくできた環境を利用しようと、火事の直後にやって来るものがいる。",
+    "points": [
+     {
+      "label": "take advantage of",
+      "text": "「〜をうまく利用する」というまとまりの表現",
+      "chapter": "verb"
+     },
+     {
+      "label": "目的の to 不定詞",
+      "text": "arrive の理由を「〜するために」と説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In other cases, however, natural recovery may not be possible.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In other cases,",
+      "ja": "しかし別の場合には、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "natural recovery",
+      "ja": "自然回復は"
+     },
+     {
+      "role": "V",
+      "en": "may not be",
+      "ja": "ではないかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "possible.",
+      "ja": "可能"
+     }
+    ],
+    "structure": "段落の冒頭。however が文中に挟まれ、ここから「自然に任せられない場合」に話が切り替わる。",
+    "ja": "しかし、自然の回復が見込めない場合もある。",
+    "points": [
+     {
+      "label": "may not",
+      "text": "「〜ではないかもしれない」。可能性の否定であって禁止ではない",
+      "chapter": "modal"
+     },
+     {
+      "label": "文中の however",
+      "text": "コンマで挟んで文中に置ける接続副詞。直前の In other cases が対比の焦点になる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "When fires are extremely intense, they can destroy all the seeds in the soil and kill the trees that would normally provide new seeds.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When fires are extremely intense,",
+      "ja": "火事がきわめて激しいと、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜の時"
+       },
+       {
+        "role": "S",
+        "en": "fires",
+        "ja": "火事が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "extremely intense",
+        "ja": "極端に激しい"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "can destroy",
+      "ja": "破壊することがある"
+     },
+     {
+      "role": "O",
+      "en": "all the seeds in the soil",
+      "ja": "土の中の種をすべて",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the soil",
+        "ja": "土中の",
+        "note": "seeds を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "kill",
+      "ja": "枯らすことがある"
+     },
+     {
+      "role": "O",
+      "en": "the trees that would normally provide new seeds.",
+      "ja": "ふだんなら新しい種を供給してくれる木を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that would normally provide new seeds",
+        "ja": "通常は新しい種をもたらすはずの",
+        "note": "trees を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "would normally provide",
+          "ja": "通常なら供給するだろう"
+         },
+         {
+          "role": "O",
+          "en": "new seeds",
+          "ja": "新しい種を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節(S can destroy O and kill O)。2つ目の目的語には関係詞節が付き、「失われる木が本来は種の供給源だった」と分かる。",
+    "ja": "火の勢いが極端に強いと、土の中の種がすべて死に、本来なら新しい種を落とすはずの木まで枯れることがある。",
+    "points": [
+     {
+      "label": "would の仮定の含み",
+      "text": "「(火事で死ななければ)供給するはずの」という気持ちを表し、実際には供給できないことを示す",
+      "chapter": "mood"
+     },
+     {
+      "label": "when の「場合」の意味",
+      "text": "特定の1回ではなく、そうなる場合はいつも、という一般論",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "If fires return before young trees have grown large enough to produce seeds, forests may be replaced by grasslands or shrubs.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If fires return before young trees have grown large enough to produce seeds,",
+      "ja": "若木が種を作れるほど大きく育つ前に火事がまた起きると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "fires",
+        "ja": "火事が"
+       },
+       {
+        "role": "V",
+        "en": "return",
+        "ja": "再び起こる"
+       },
+       {
+        "role": "M",
+        "en": "before young trees have grown large enough to produce seeds",
+        "ja": "若木が種を作れる大きさになる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "young trees",
+          "ja": "若い木が"
+         },
+         {
+          "role": "V",
+          "en": "have grown",
+          "ja": "育ってしまう",
+          "note": "完了を表す現在完了"
+         },
+         {
+          "role": "C",
+          "en": "large enough to produce seeds",
+          "ja": "種を作れるほど大きく",
+          "children": [
+           {
+            "role": "M",
+            "en": "enough to produce seeds",
+            "ja": "種を作るのに十分なほど"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "forests",
+      "ja": "森林は"
+     },
+     {
+      "role": "V",
+      "en": "may be replaced",
+      "ja": "取って代わられるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "by grasslands or shrubs.",
+      "ja": "草原や低木の茂みに"
+     }
+    ],
+    "structure": "If 節の中に before 節が入った二重構造。主節は forests may be replaced。grow large は「大きく育つ」(grow + 形容詞)。",
+    "ja": "若い木が種をつけられる大きさに育つ前に再び火事が起きると、森は草原や低木地に変わってしまうかもしれない。",
+    "points": [
+     {
+      "label": "形容詞 + enough to do",
+      "text": "「〜できるほど…」。enough は形容詞の後ろに置く",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "時の節の現在完了",
+      "text": "before 節では未来のことも現在形や現在完了で表す。have grown は「育ちきる」完了の意味",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In these situations, scientists say that careful replanting can play an important role.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In these situations,",
+      "ja": "こうした状況では、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べる"
+     },
+     {
+      "role": "O",
+      "en": "that careful replanting can play an important role.",
+      "ja": "慎重な植林が重要な役割を果たしうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "careful replanting",
+        "ja": "注意深い植え直しは"
+       },
+       {
+        "role": "V",
+        "en": "can play",
+        "ja": "果たすことができる"
+       },
+       {
+        "role": "O",
+        "en": "an important role",
+        "ja": "重要な役割を"
+       }
+      ]
+     }
+    ],
+    "structure": "S say [that S can play an important role]。In these situations は前の2文の状況(激しい火事や頻発)を受ける。",
+    "ja": "こうした場合には、よく考えて植林することが大切な役割を果たせると科学者は述べている。",
+    "points": [
+     {
+      "label": "play a role",
+      "text": "「役割を果たす」という決まった結びつき",
+      "chapter": "verb"
+     },
+     {
+      "label": "these の指す内容",
+      "text": "前の文をまとめて指すので、指示内容を押さえると段落の論理が見える",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Climate change can make this problem worse.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Climate change",
+      "ja": "気候変動は"
+     },
+     {
+      "role": "V",
+      "en": "can make",
+      "ja": "〜にしうる"
+     },
+     {
+      "role": "O",
+      "en": "this problem",
+      "ja": "この問題を"
+     },
+     {
+      "role": "C",
+      "en": "worse.",
+      "ja": "より悪く"
+     }
+    ],
+    "structure": "make O C の単文。this problem は自然回復できないという問題を指し、次の文がその理由を説明する。",
+    "ja": "気候変動は、この問題をさらに深刻にする可能性がある。",
+    "points": [
+     {
+      "label": "worse",
+      "text": "bad の比較級。make O worse で「悪化させる」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In hotter and drier conditions, young trees that grow from seeds may die before they become established, even if no further fires occur.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In hotter and drier conditions,",
+      "ja": "より暑く乾燥した条件では、"
+     },
+     {
+      "role": "S",
+      "en": "young trees that grow from seeds",
+      "ja": "種から育つ若木は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that grow from seeds",
+        "ja": "種から育つ",
+        "note": "trees を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(若木)は"
+         },
+         {
+          "role": "V",
+          "en": "grow",
+          "ja": "育つ"
+         },
+         {
+          "role": "M",
+          "en": "from seeds",
+          "ja": "種から"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may die",
+      "ja": "枯れるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "before they become established,",
+      "ja": "根付く前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(若木)が"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "established",
+        "ja": "定着した状態に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even if no further fires occur.",
+      "ja": "たとえ火事がそれ以上起きなくても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even if",
+        "ja": "たとえ〜でも"
+       },
+       {
+        "role": "S",
+        "en": "no further fires",
+        "ja": "さらなる火事は(起きない)",
+        "note": "no が主語を否定"
+       },
+       {
+        "role": "V",
+        "en": "occur",
+        "ja": "起こる"
+       }
+      ]
+     }
+    ],
+    "structure": "M + S(関係詞節付き)+ may die に、before 節と even if 節が続く。even if 節の no further fires は「これ以上の火事がまったく〜ない」。",
+    "ja": "暑さと乾燥が進むと、たとえそれ以上火事がなくても、種から育った若木が根付く前に枯れてしまうかもしれない。",
+    "points": [
+     {
+      "label": "even if",
+      "text": "「たとえ〜でも」。火事以外の原因で失敗しうることを強調する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "become established",
+      "text": "established は「根付いた、定着した」という状態を表す形容詞的な過去分詞",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers are also rethinking which trees to plant.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "are also rethinking",
+      "ja": "また考え直している",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "which trees to plant.",
+      "ja": "どの木を植えるべきかを",
+      "children": [
+       {
+        "role": "O",
+        "en": "which trees",
+        "ja": "どの木を",
+        "note": "plant の目的語"
+       },
+       {
+        "role": "V",
+        "en": "to plant",
+        "ja": "植えるべきか"
+       }
+      ]
+     }
+    ],
+    "structure": "rethink の目的語が「疑問詞+名詞+to 不定詞」のかたまり。段落の話題が「植えるかどうか」から「何を植えるか」に移る。",
+    "ja": "研究者は、どの樹木を植えるべきかについても考え直している。",
+    "points": [
+     {
+      "label": "which + 名詞 + to do",
+      "text": "「どの〜を…すべきか」。名詞節の代わりになる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "進行中の見直し",
+      "text": "are rethinking は今まさに進んでいる変化を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In the past, foresters often replanted large areas with a single species that grew quickly and had commercial value.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the past,",
+      "ja": "かつて、"
+     },
+     {
+      "role": "S",
+      "en": "foresters",
+      "ja": "林業家は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "replanted",
+      "ja": "植え直した"
+     },
+     {
+      "role": "O",
+      "en": "large areas",
+      "ja": "広い土地を"
+     },
+     {
+      "role": "M",
+      "en": "with a single species that grew quickly and had commercial value.",
+      "ja": "成長が速く商業的価値のある1種類の木で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that grew quickly and had commercial value",
+        "ja": "速く育ち市場価値のある",
+        "note": "species を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "grew",
+          "ja": "育った"
+         },
+         {
+          "role": "M",
+          "en": "quickly",
+          "ja": "速く"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "had",
+          "ja": "持っていた"
+         },
+         {
+          "role": "O",
+          "en": "commercial value",
+          "ja": "商業的な価値を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "replant A with B(A に B を植え直す)の形。B に当たる a single species に関係詞節がかかり、that は grew と had の両方の主語。",
+    "ja": "以前は、林業の担当者は、成長が速く商品価値のある単一の樹種を広い範囲に植えることが多かった。",
+    "points": [
+     {
+      "label": "species の単数",
+      "text": "a single species は単数。species は単数形と複数形が同じ",
+      "chapter": "noun"
+     },
+     {
+      "label": "replant A with B",
+      "text": "with は「何を使って植えるか」を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such forests, however, can be especially vulnerable to fire and disease.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such forests,",
+      "ja": "そのような森は、"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "なりうる"
+     },
+     {
+      "role": "C",
+      "en": "especially vulnerable to fire and disease.",
+      "ja": "特に火事や病気に弱く",
+      "children": [
+       {
+        "role": "M",
+        "en": "to fire and disease",
+        "ja": "火事と病気に",
+        "note": "vulnerable の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "however が主語の直後に挟まれた単文。Such forests は前の文の単一樹種の森を指す。",
+    "ja": "しかし、そうした森は火事や病気に特に弱いことがある。",
+    "points": [
+     {
+      "label": "be vulnerable to",
+      "text": "「〜に弱い」。to は前置詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "such + 複数名詞",
+      "text": "前の説明をまとめて指し「そうした〜」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Many experts now recommend planting a mix of native species that are better suited to future climate conditions, and spacing trees more widely so that fires are less likely to spread rapidly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many experts",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "planting a mix of native species that are better suited to future climate conditions,",
+      "ja": "将来の気候により適した在来種を混ぜて植えることを",
+      "note": "1つ目の目的語(動名詞)",
+      "children": [
+       {
+        "role": "V",
+        "en": "planting",
+        "ja": "植えること"
+       },
+       {
+        "role": "O",
+        "en": "a mix of native species",
+        "ja": "在来種の組み合わせを"
+       },
+       {
+        "role": "M",
+        "en": "that are better suited to future climate conditions",
+        "ja": "将来の気候条件にもっと適した",
+        "note": "species を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "better suited to future climate conditions",
+          "ja": "将来の気候により適した"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "spacing trees more widely so that fires are less likely to spread rapidly.",
+      "ja": "火が急に広がりにくいように木の間隔を広げることを",
+      "note": "2つ目の目的語(動名詞)",
+      "children": [
+       {
+        "role": "V",
+        "en": "spacing",
+        "ja": "間隔を空けること"
+       },
+       {
+        "role": "O",
+        "en": "trees",
+        "ja": "木の"
+       },
+       {
+        "role": "M",
+        "en": "more widely",
+        "ja": "より広く"
+       },
+       {
+        "role": "M",
+        "en": "so that fires are less likely to spread rapidly",
+        "ja": "火が急速に広がりにくくなるように",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "〜するように"
+         },
+         {
+          "role": "S",
+          "en": "fires",
+          "ja": "火が"
+         },
+         {
+          "role": "V",
+          "en": "are less likely to spread",
+          "ja": "広がる可能性が低くなる"
+         },
+         {
+          "role": "M",
+          "en": "rapidly",
+          "ja": "急速に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend の目的語が planting … と spacing … の2つの動名詞句。planting の中の that 節は species を説明し、spacing の後の so that 節は目的を表す。",
+    "ja": "現在では多くの専門家が、将来の気候により適した複数の在来種を混ぜて植え、また火が急速に広がりにくいように木の間隔を広くとることを勧めている。",
+    "points": [
+     {
+      "label": "recommend + 動名詞",
+      "text": "recommend は to 不定詞ではなく doing を目的語にとる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "so that S V",
+      "text": "「S が〜するように」と目的を表す節",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be less likely to do",
+      "text": "「〜する可能性が低い」。be likely to の劣等比較",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Some programs also involve local communities and Indigenous groups, whose traditional knowledge of controlled burning can help reduce the amount of dry vegetation that fuels large fires.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some programs",
+      "ja": "一部の計画は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "involve",
+      "ja": "参加させる"
+     },
+     {
+      "role": "O",
+      "en": "local communities and Indigenous groups,",
+      "ja": "地域社会や先住民の集団を",
+      "children": [
+       {
+        "role": "M",
+        "en": "Indigenous",
+        "ja": "先住の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "whose traditional knowledge of controlled burning can help reduce the amount of dry vegetation that fuels large fires.",
+      "ja": "その人々の管理された野焼きの伝統知識は、大火事の燃料となる乾いた植物の量を減らすのに役立つ",
+      "note": "groups などを補足する非制限用法の関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "whose traditional knowledge of controlled burning",
+        "ja": "その人々の野焼きの伝統的知識は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of controlled burning",
+          "ja": "管理された焼き払いの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can help reduce",
+        "ja": "減らすのに役立つ"
+       },
+       {
+        "role": "O",
+        "en": "the amount of dry vegetation that fuels large fires",
+        "ja": "大火事の燃料になる枯れ草などの量を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that fuels large fires",
+          "ja": "大きな火事をあおる",
+          "note": "dry vegetation を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "fuels",
+            "ja": "燃料になる"
+           },
+           {
+            "role": "O",
+            "en": "large fires",
+            "ja": "大火事の"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S involve O の後に「, whose …」が続く。whose は「地域社会と先住民の人々の」知識という意味で、節全体は前の名詞への補足説明。that fuels は vegetation にかかる。",
+    "ja": "地域住民や先住民と協力する計画もある。彼らが受け継いできた管理された野焼きの知恵は、大火事の燃料となる乾燥した植物を減らすのに役立つ。",
+    "points": [
+     {
+      "label": "所有格の関係代名詞 whose",
+      "text": "whose + 名詞で「その人の〜」。コンマがあるので情報の付け足し",
+      "chapter": "relative"
+     },
+     {
+      "label": "help + 原形不定詞",
+      "text": "help reduce は help to reduce と同じ「減らすのに役立つ」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "fuel の動詞用法",
+      "text": "「燃料を与える→勢いづける」という動詞として使われている",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1750 @@
+{
+ "id": "r0134",
+ "paragraphs": [
+  [
+   {
+    "en": "In many countries, an increasing number of schools teach students in two languages.",
+    "pattern": "第3文型(SVO)+ M",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many countries,",
+      "ja": "多くの国で、"
+     },
+     {
+      "role": "S",
+      "en": "an increasing number of schools",
+      "ja": "ますます多くの学校が",
+      "children": [
+       {
+        "role": "M",
+        "en": "an increasing number of",
+        "ja": "増えつつある数の",
+        "note": "全体で schools を限定する表現"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "teach",
+      "ja": "教えている"
+     },
+     {
+      "role": "O",
+      "en": "students",
+      "ja": "生徒を"
+     },
+     {
+      "role": "M",
+      "en": "in two languages.",
+      "ja": "二つの言語で",
+      "note": "教える際の手段(どの言語を使うか)を表す"
+     }
+    ],
+    "structure": "In many countries(場所)+ S + V + O の単文。teach students の後の in two languages は「どの言語で教えるか」を表す副詞句で、教える科目は述べられていない。",
+    "ja": "多くの国で、二つの言語で生徒を教える学校がますます増えている。",
+    "points": [
+     {
+      "label": "an increasing number of",
+      "text": "「ますます多くの〜」。中心は複数名詞 schools なので動詞は teach(複数扱い)になる。the increasing number of(増えつつある数そのもの)とは単数扱いで区別する",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "In some programs, half of the lessons are given in the students' native language and half in a second language.",
+    "pattern": "第1文型(SV)+ 第1文型(SV)(重文・後半は省略あり)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some programs,",
+      "ja": "ある課程では、"
+     },
+     {
+      "role": "S",
+      "en": "half of the lessons",
+      "ja": "授業の半分は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the lessons",
+        "ja": "授業のうちの",
+        "note": "half が指す全体を示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are given",
+      "ja": "行われる"
+     },
+     {
+      "role": "M",
+      "en": "in the students' native language",
+      "ja": "生徒の母語で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "half",
+      "ja": "(残りの)半分は",
+      "note": "後ろに of the lessons が省かれている"
+     },
+     {
+      "role": "M",
+      "en": "in a second language.",
+      "ja": "第二言語で",
+      "note": "前に are given が省かれている"
+     }
+    ],
+    "structure": "and の後ろは half (of the lessons) (are given) in a second language。前半と同じ語をくり返さないため、動詞ごと省いて「半分は第二言語で」とつないでいる。",
+    "ja": "ある課程では、授業の半分が生徒の母語で、残り半分が第二言語で行われる。",
+    "points": [
+     {
+      "label": "並列での省略",
+      "text": "A are given in X and B in Y の形は、後半に動詞がないことに気づいて前半から補う",
+      "chapter": "sentence"
+     },
+     {
+      "label": "half of + 名詞の一致",
+      "text": "half of the lessons は複数名詞に合わせて are になる",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Parents often choose these schools because they believe that speaking two languages will give their children an advantage in the global job market.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents",
+      "ja": "親は"
+     },
+     {
+      "role": "V",
+      "en": "often choose",
+      "ja": "よく選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "these schools",
+      "ja": "こうした学校を"
+     },
+     {
+      "role": "M",
+      "en": "because they believe that speaking two languages will give their children an advantage in the global job market.",
+      "ja": "二言語を話せることが、世界の就職市場で子どもに有利になると信じているから",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので",
+        "note": "理由を表す従属接続詞"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "親は"
+       },
+       {
+        "role": "V",
+        "en": "believe",
+        "ja": "信じている"
+       },
+       {
+        "role": "O",
+        "en": "that speaking two languages will give their children an advantage in the global job market",
+        "ja": "二言語を話すことが子どもに有利さを与えると",
+        "note": "believe の目的語の名詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜と"
+         },
+         {
+          "role": "S",
+          "en": "speaking two languages",
+          "ja": "二つの言語を話すことは",
+          "note": "動名詞が主語",
+          "children": [
+           {
+            "role": "V",
+            "en": "speaking",
+            "ja": "話すこと"
+           },
+           {
+            "role": "O",
+            "en": "two languages",
+            "ja": "二言語を"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "will give",
+          "ja": "与えるだろう"
+         },
+         {
+          "role": "O1",
+          "en": "their children",
+          "ja": "子どもに"
+         },
+         {
+          "role": "O2",
+          "en": "an advantage",
+          "ja": "有利な点を"
+         },
+         {
+          "role": "M",
+          "en": "in the global job market",
+          "ja": "世界規模の就職市場での",
+          "note": "advantage がどこで効くかを示す"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は Parents often choose these schools だけで、because 以下が理由。because 節の中にさらに believe の目的語の that 節があり、その主語は動名詞のかたまり(speaking two languages)。",
+    "ja": "親がこうした学校を選ぶことが多いのは、二言語を話せれば、世界の就職市場で子どもが有利になると考えているからだ。",
+    "points": [
+     {
+      "label": "give + 人 + もの",
+      "text": "give their children an advantage は第4文型。「子どもに強みをもたらす」と訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "動名詞の主語",
+      "text": "speaking two languages はひとまとまりで単数扱い。will があるので形には出ないが、現在形なら gives になる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Interest in bilingual education has also grown as families move between countries more often for work, and as governments recognize the economic value of a workforce that can communicate with international partners.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Interest in bilingual education",
+      "ja": "バイリンガル教育への関心は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in bilingual education",
+        "ja": "バイリンガル教育に対する",
+        "note": "interest の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has also grown",
+      "ja": "同じく高まってきた"
+     },
+     {
+      "role": "M",
+      "en": "as families move between countries more often for work,",
+      "ja": "仕事のために家族が国をまたいで移ることが増えるにつれ",
+      "note": "時・理由の as 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "families",
+        "ja": "家族が"
+       },
+       {
+        "role": "V",
+        "en": "move",
+        "ja": "移り住む"
+       },
+       {
+        "role": "M",
+        "en": "between countries",
+        "ja": "国と国の間を"
+       },
+       {
+        "role": "M",
+        "en": "more often",
+        "ja": "より頻繁に"
+       },
+       {
+        "role": "M",
+        "en": "for work",
+        "ja": "仕事のために"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "M",
+      "en": "as governments recognize the economic value of a workforce that can communicate with international partners.",
+      "ja": "国外の取引相手と意思疎通できる人材の経済的価値を政府が認めるにつれ",
+      "note": "2つ目の as 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "governments",
+        "ja": "政府が"
+       },
+       {
+        "role": "V",
+        "en": "recognize",
+        "ja": "認識する"
+       },
+       {
+        "role": "O",
+        "en": "the economic value of a workforce that can communicate with international partners",
+        "ja": "国際的な相手とやり取りできる労働力の経済的価値を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a workforce that can communicate with international partners",
+          "ja": "〜できる労働力がもつ",
+          "note": "value が何の価値かを示す",
+          "children": [
+           {
+            "role": "M",
+            "en": "that can communicate with international partners",
+            "ja": "国外の相手と意思疎通できる",
+            "note": "主格の関係代名詞節。a workforce を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "骨格は Interest has also grown。その後ろに as 節が2つ、and で並ぶ。as ... and as ... と as がくり返されるので、2つの理由が対等だとわかる。workforce の後の that は関係代名詞で、節の中の主語。",
+    "ja": "仕事の都合で家族が国を移ることが増え、また政府が国外の相手と意思疎通できる人材の経済的価値を認めるにつれて、バイリンガル教育への関心も高まってきた。",
+    "points": [
+     {
+      "label": "比例・推移の as",
+      "text": "「〜するにつれて」。grow のような変化を表す動詞と組むと、この意味になりやすい",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "現在完了(変化の継続)",
+      "text": "has grown は過去から今まで関心が伸びてきたこと。also は前の文の「親の希望」に加えて、という意味",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research suggests that the benefits of bilingual education may go beyond language skills.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that the benefits of bilingual education may go beyond language skills.",
+      "ja": "バイリンガル教育の利点は言語能力にとどまらないかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節"
+       },
+       {
+        "role": "S",
+        "en": "the benefits of bilingual education",
+        "ja": "バイリンガル教育の利点は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of bilingual education",
+          "ja": "バイリンガル教育の",
+          "note": "benefits を限定"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may go beyond",
+        "ja": "超えるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "language skills",
+        "ja": "言語の技能を"
+       }
+      ]
+     }
+    ],
+    "structure": "Research suggests + that 節。that 節の中で go beyond は「〜を超える」という1つの動詞として働く。",
+    "ja": "バイリンガル教育の利点は、言語能力を超えた範囲に及ぶ可能性があると研究は示している。",
+    "points": [
+     {
+      "label": "research は不可算名詞",
+      "text": "冠詞も複数の s も付けず、動詞は単数の suggests",
+      "chapter": "noun"
+     },
+     {
+      "label": "断定を弱める言い方",
+      "text": "suggests と may の二重の控えめ表現で、まだ確定していないことを示す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have found that bilingual children perform better on tasks that require them to switch attention between different activities or ignore irrelevant information.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見いだしている"
+     },
+     {
+      "role": "O",
+      "en": "that bilingual children perform better on tasks that require them to switch attention between different activities or ignore irrelevant information.",
+      "ja": "二言語の子どもは、注意の切り替えや無関係な情報の無視が必要な課題で成績がよいと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "bilingual children",
+        "ja": "二言語を使う子どもは"
+       },
+       {
+        "role": "V",
+        "en": "perform",
+        "ja": "成果を出す"
+       },
+       {
+        "role": "M",
+        "en": "better",
+        "ja": "よりうまく"
+       },
+       {
+        "role": "M",
+        "en": "on tasks that require them to switch attention between different activities or ignore irrelevant information",
+        "ja": "〜を要する課題において",
+        "children": [
+         {
+          "role": "M",
+          "en": "that require them to switch attention between different activities or ignore irrelevant information",
+          "ja": "子どもに〜させる必要のある",
+          "note": "主格の関係代名詞節。tasks を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その課題は",
+            "note": "関係代名詞が節の主語"
+           },
+           {
+            "role": "V",
+            "en": "require",
+            "ja": "要求する"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "子どもに"
+           },
+           {
+            "role": "C",
+            "en": "to switch attention between different activities or ignore irrelevant information",
+            "ja": "活動間で注意を切り替えること、または無関係な情報を無視すること",
+            "note": "or の後は (to) ignore"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中心は children perform better。tasks を that 以下が説明し、require them to do A or (to) do B の形で2つの作業が並ぶ。ignore の前の to は省かれている。",
+    "ja": "いくつかの研究では、二言語を使う子どもは、活動の間で注意を切り替えたり、無関係な情報を無視したりする必要のある課題で、より良い成績を示すことがわかっている。",
+    "points": [
+     {
+      "label": "require O to do",
+      "text": "「O に〜することを要求する」。require の目的語の後は不定詞",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比較の相手の省略",
+      "text": "better の後の than monolingual children(一言語の子どもより)は文脈から明らかなので書かれていない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Researchers believe that constantly managing two languages may strengthen the brain's ability to control attention.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that constantly managing two languages may strengthen the brain's ability to control attention.",
+      "ja": "二言語を絶えず使い分けることが、脳の注意を制御する力を強めるのかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "constantly managing two languages",
+        "ja": "二言語を常に操ることは",
+        "note": "動名詞句が主語",
+        "children": [
+         {
+          "role": "M",
+          "en": "constantly",
+          "ja": "絶えず",
+          "note": "動名詞 managing を修飾する副詞"
+         },
+         {
+          "role": "V",
+          "en": "managing",
+          "ja": "扱うこと"
+         },
+         {
+          "role": "O",
+          "en": "two languages",
+          "ja": "二つの言語を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may strengthen",
+        "ja": "強めるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the brain's ability to control attention",
+        "ja": "注意を制御する脳の能力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to control attention",
+          "ja": "注意をコントロールする",
+          "note": "ability を説明する不定詞(形容詞的用法)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語が長い動名詞句(constantly managing two languages)。managing を述語動詞と読まず、may strengthen が本当の述語だと見抜く。",
+    "ja": "研究者は、二つの言語を絶えず使い分けることが、脳の注意を制御する力を鍛えるのではないかと考えている。",
+    "points": [
+     {
+      "label": "ability to do",
+      "text": "「〜する能力」。ability の中身を不定詞が表す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "副詞は動名詞を修飾できる",
+      "text": "constantly は形容詞ではなく副詞の形。動名詞は動詞の性質を保つ",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "However, other studies have failed to find such advantages, and scientists continue to debate how significant these effects are.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、",
+      "note": "前の研究結果に対する反対の合図"
+     },
+     {
+      "role": "S",
+      "en": "other studies",
+      "ja": "ほかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have failed to find",
+      "ja": "見つけられていない"
+     },
+     {
+      "role": "O",
+      "en": "such advantages,",
+      "ja": "そうした利点を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "continue to debate",
+      "ja": "議論を続けている"
+     },
+     {
+      "role": "O",
+      "en": "how significant these effects are.",
+      "ja": "こうした効果がどれほど大きいのかを",
+      "note": "間接疑問の名詞節",
+      "children": [
+       {
+        "role": "C",
+        "en": "how significant",
+        "ja": "どれほど重要・大きいか",
+        "note": "本来は are の後ろに来る補語"
+       },
+       {
+        "role": "S",
+        "en": "these effects",
+        "ja": "これらの効果が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの文をつなぐ。後半の目的語は疑問詞節で、how+形容詞がまとまって節の頭に出て、主語・動詞は肯定文の語順(these effects are)になる。",
+    "ja": "しかし、こうした利点を確認できなかった研究もあり、これらの効果がどの程度重要なのかをめぐって科学者の議論は続いている。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜できない、〜しそこなう」。ここでは「調べたが見つからなかった」という意味",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "how significant are these effects? が文中に入ると how significant these effects are になる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers have also suggested that lifelong bilingualism may delay the onset of memory problems in old age by several years, although this claim, too, remains controversial.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have also suggested",
+      "ja": "また示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that lifelong bilingualism may delay the onset of memory problems in old age by several years,",
+      "ja": "生涯にわたる二言語使用が、老年期の記憶障害の発症を数年遅らせる可能性があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "lifelong bilingualism",
+        "ja": "生涯続くバイリンガル状態は"
+       },
+       {
+        "role": "V",
+        "en": "may delay",
+        "ja": "遅らせるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the onset of memory problems in old age",
+        "ja": "老年期の記憶障害の始まりを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of memory problems",
+          "ja": "記憶の問題の",
+          "note": "onset の中身"
+         },
+         {
+          "role": "M",
+          "en": "in old age",
+          "ja": "高齢期の",
+          "note": "memory problems がいつのものかを示す"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "by several years",
+        "ja": "数年分",
+        "note": "差の大きさを表す by"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although this claim, too, remains controversial.",
+      "ja": "もっとも、この主張もまた議論が分かれているのだが",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども",
+        "note": "譲歩の接続詞"
+       },
+       {
+        "role": "S",
+        "en": "this claim",
+        "ja": "この主張は"
+       },
+       {
+        "role": "挿入",
+        "en": "too",
+        "ja": "〜もまた",
+        "note": "前の文の効果と同じく、この説も、という意味"
+       },
+       {
+        "role": "V",
+        "en": "remains",
+        "ja": "〜のままである"
+       },
+       {
+        "role": "C",
+        "en": "controversial",
+        "ja": "論争の的の"
+       }
+      ]
+     }
+    ],
+    "structure": "S have suggested that ... の後に、although 節が付いて主張を控えめにする。too はコンマで挟まれた挿入で、主語 this claim を強調している。",
+    "ja": "また、生涯にわたる二言語使用が、高齢期の記憶障害の発症を数年遅らせる可能性を指摘する研究者もいるが、この説もやはり議論が分かれている。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "delay ... by several years は「数年分遅らせる」。by は差の量を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "remain C",
+      "text": "「依然として C のままである」。第2文型をとる動詞",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Researchers also note that the results may depend on how early children begin learning a second language and how often they use it outside school.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "also note",
+      "ja": "同様に指摘している"
+     },
+     {
+      "role": "O",
+      "en": "that the results may depend on how early children begin learning a second language and how often they use it outside school.",
+      "ja": "結果は、子どもがどれだけ早く第二言語を学び始め、学校外でどれだけ頻繁に使うかに左右されるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the results",
+        "ja": "結果は"
+       },
+       {
+        "role": "V",
+        "en": "may depend on",
+        "ja": "〜次第かもしれない"
+       },
+       {
+        "role": "O",
+        "en": "how early children begin learning a second language and how often they use it outside school",
+        "ja": "どれだけ早く学び始めるか、どれだけよく使うか",
+        "note": "depend on の目的語の間接疑問2つ",
+        "children": [
+         {
+          "role": "M",
+          "en": "how early",
+          "ja": "どれだけ早く",
+          "note": "疑問詞+副詞"
+         },
+         {
+          "role": "S",
+          "en": "children",
+          "ja": "子どもが"
+         },
+         {
+          "role": "V",
+          "en": "begin learning",
+          "ja": "学び始める"
+         },
+         {
+          "role": "O",
+          "en": "a second language",
+          "ja": "第二言語を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "M",
+          "en": "how often",
+          "ja": "どれだけ頻繁に"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "子どもが"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それ(第二言語)を"
+         },
+         {
+          "role": "M",
+          "en": "outside school",
+          "ja": "学校の外で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "depend on の後ろに、how early ... と how often ... の2つの間接疑問が and で並ぶ。どちらも肯定文の語順。it は a second language を指す。",
+    "ja": "研究者はまた、第二言語を学び始める年齢がどれほど早いか、学校の外でどれほどよく使うかによって、結果が変わる可能性があるとも指摘している。",
+    "points": [
+     {
+      "label": "前置詞の後の疑問詞節",
+      "text": "on のような前置詞は、how+副詞で始まる節をそのまま目的語にできる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "begin doing",
+      "text": "begin の後は動名詞でも不定詞でもよい",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Bilingual education can also help children from immigrant families.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Bilingual education",
+      "ja": "バイリンガル教育は"
+     },
+     {
+      "role": "V",
+      "en": "can also help",
+      "ja": "また助けになりうる"
+     },
+     {
+      "role": "O",
+      "en": "children from immigrant families.",
+      "ja": "移民の家庭出身の子どもたちを",
+      "children": [
+       {
+        "role": "M",
+        "en": "from immigrant families",
+        "ja": "移民の家庭の出の",
+        "note": "children を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。also は、ここまで述べた利点に加えて別の対象にも役立つことを示す。",
+    "ja": "バイリンガル教育は、移民家庭の子どもたちの助けにもなりうる。",
+    "points": [
+     {
+      "label": "can の可能性",
+      "text": "「〜できる」より「〜することがありうる・役立つことがある」という意味",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In the past, many schools discouraged these children from using their home language, believing that this would help them learn the majority language faster.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the past,",
+      "ja": "かつては、"
+     },
+     {
+      "role": "S",
+      "en": "many schools",
+      "ja": "多くの学校が"
+     },
+     {
+      "role": "V",
+      "en": "discouraged",
+      "ja": "やめさせようとした"
+     },
+     {
+      "role": "O",
+      "en": "these children",
+      "ja": "この子どもたちに"
+     },
+     {
+      "role": "M",
+      "en": "from using their home language,",
+      "ja": "家庭の言語を使うことを",
+      "note": "discourage O from doing",
+      "children": [
+       {
+        "role": "M",
+        "en": "using their home language",
+        "ja": "母語を使うこと",
+        "note": "前置詞 from の目的語の動名詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "believing that this would help them learn the majority language faster.",
+      "ja": "そうすれば多数派の言語をより早く覚えられると考えて",
+      "note": "分詞構文(理由)",
+      "children": [
+       {
+        "role": "V",
+        "en": "believing",
+        "ja": "考えて"
+       },
+       {
+        "role": "O",
+        "en": "that this would help them learn the majority language faster",
+        "ja": "そうすることが学習を早めると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "this",
+          "ja": "こうすること(母語を使わせないこと)が"
+         },
+         {
+          "role": "V",
+          "en": "would help",
+          "ja": "助けるだろう"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "子どもが"
+         },
+         {
+          "role": "C",
+          "en": "learn the majority language faster",
+          "ja": "主流の言語をより早く身につけるのを",
+          "note": "help O (to) do の原形不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は schools discouraged these children from using ...。コンマの後の believing は「そして〜と考えていた」という理由を添える分詞構文で、意味上の主語は many schools。",
+    "ja": "かつて多くの学校は、そのほうが主流の言語を早く覚えられると考えて、こうした子どもが母語を使わないようにさせていた。",
+    "points": [
+     {
+      "label": "discourage O from doing",
+      "text": "「O に〜するのを思いとどまらせる」。prevent と同じ型",
+      "chapter": "gerund"
+     },
+     {
+      "label": "時制の一致の would",
+      "text": "believing の時点(過去)から見た「〜だろう」なので、will ではなく would",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Today, many educators believe the opposite.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "many educators",
+      "ja": "多くの教育者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "the opposite.",
+      "ja": "逆のことを"
+     }
+    ],
+    "structure": "短い単文。the opposite は前の文の考え方(母語を使わせないほうがよい)の正反対を指す。",
+    "ja": "現在では、多くの教育者はその正反対の考えをもっている。",
+    "points": [
+     {
+      "label": "the+形容詞の名詞用法",
+      "text": "the opposite は「反対のもの・こと」という名詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Children who continue to develop their first language often find it easier to learn a second one, and they maintain closer relationships with their families and cultural communities.",
+    "pattern": "SVOC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Children who continue to develop their first language",
+      "ja": "第一言語を伸ばし続ける子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who continue to develop their first language",
+        "ja": "母語を発達させ続ける",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "continue to develop",
+          "ja": "伸ばし続ける"
+         },
+         {
+          "role": "O",
+          "en": "their first language",
+          "ja": "自分の第一言語を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "often find",
+      "ja": "しばしば気づく(感じる)"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "それを",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "easier",
+      "ja": "より易しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to learn a second one,",
+      "ja": "第二の言語を学ぶことが",
+      "children": [
+       {
+        "role": "O",
+        "en": "a second one",
+        "ja": "2つ目の言語を",
+        "note": "one は language の代わり"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "maintain",
+      "ja": "保つ"
+     },
+     {
+      "role": "O",
+      "en": "closer relationships with their families and cultural communities.",
+      "ja": "家族や文化的な共同体とのより親密な関係を",
+      "children": [
+       {
+        "role": "M",
+        "en": "with their families and cultural communities",
+        "ja": "家族・文化共同体との",
+        "note": "relationships の相手"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Children who ... language までと長い。find it easier to learn の it は、後ろの to 不定詞を指す形式目的語。and の後の they は children。",
+    "ja": "第一言語を伸ばし続ける子どもは、第二言語を学ぶのが楽だと感じることが多く、家族や自分の文化的な共同体とのつながりもより密に保つ。",
+    "points": [
+     {
+      "label": "find it + 形容詞 + to do",
+      "text": "「〜することが…だと感じる」。it は訳さず、to 以下を「こと」として読む",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "代名詞 one",
+      "text": "a second one の one は language を指し、同じ語のくり返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Bilingual programs can also benefit children who speak only the majority language.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Bilingual programs",
+      "ja": "バイリンガル課程は"
+     },
+     {
+      "role": "V",
+      "en": "can also benefit",
+      "ja": "また利益をもたらしうる"
+     },
+     {
+      "role": "O",
+      "en": "children who speak only the majority language.",
+      "ja": "主流の言語しか話さない子どもに",
+      "children": [
+       {
+        "role": "M",
+        "en": "who speak only the majority language",
+        "ja": "多数派言語だけを話す",
+        "note": "主格の関係代名詞節。children を限定",
+        "children": [
+         {
+          "role": "V",
+          "en": "speak",
+          "ja": "話す"
+         },
+         {
+          "role": "O",
+          "en": "only the majority language",
+          "ja": "主流の言語だけを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "benefit は「〜のためになる」という他動詞で、直後が目的語。移民の子どもに続いて、反対側の子どもにも話を広げる文。",
+    "ja": "バイリンガル課程は、主流の言語しか話さない子どもにも役立つことがある。",
+    "points": [
+     {
+      "label": "benefit の他動詞用法",
+      "text": "benefit A(A の利益になる)と benefit from A(A の恩恵を受ける)を区別する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When students from different language backgrounds learn together, each group helps the other, and children often develop a greater appreciation of other cultures.",
+    "pattern": "SVO + SVO(重文。When 節が前に付く)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When students from different language backgrounds learn together,",
+      "ja": "異なる言語的背景の生徒が一緒に学ぶと",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "students from different language backgrounds",
+        "ja": "さまざまな言語背景の生徒が",
+        "children": [
+         {
+          "role": "M",
+          "en": "from different language backgrounds",
+          "ja": "異なる言語の背景をもつ",
+          "note": "students を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "学ぶ"
+       },
+       {
+        "role": "M",
+        "en": "together",
+        "ja": "一緒に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "each group",
+      "ja": "それぞれの集団が"
+     },
+     {
+      "role": "V",
+      "en": "helps",
+      "ja": "助ける"
+     },
+     {
+      "role": "O",
+      "en": "the other,",
+      "ja": "もう一方を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "children",
+      "ja": "子どもたちは"
+     },
+     {
+      "role": "V",
+      "en": "often develop",
+      "ja": "しばしば育む"
+     },
+     {
+      "role": "O",
+      "en": "a greater appreciation of other cultures.",
+      "ja": "他の文化へのより深い理解を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of other cultures",
+        "ja": "他の文化に対する",
+        "note": "appreciation の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節(条件に近い「〜すると」)の後に、2つの文が and で並ぶ。the other は、2つの集団のうち「もう片方」。",
+    "ja": "異なる言語的背景をもつ生徒が一緒に学ぶと、互いに相手の集団を助け合い、子どもたちは他の文化をより深く尊重するようになることが多い。",
+    "points": [
+     {
+      "label": "each と the other",
+      "text": "集団が2つあるので、残り1つは the other。3つ以上なら the others",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "appreciation の意味",
+      "text": "ここは「感謝」ではなく「価値を理解すること」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these benefits, running bilingual programs can be challenging.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these benefits,",
+      "ja": "こうした利点があるにもかかわらず、",
+      "note": "譲歩を表す前置詞句"
+     },
+     {
+      "role": "S",
+      "en": "running bilingual programs",
+      "ja": "バイリンガル課程を運営することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "running",
+        "ja": "運営すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "bilingual programs",
+        "ja": "二言語の課程を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "challenging.",
+      "ja": "困難な"
+     }
+    ],
+    "structure": "Despite は前置詞なので後ろは名詞(these benefits)。主語は動名詞句 running bilingual programs で、running は「走る」ではなく「運営する」。",
+    "ja": "こうした利点がある一方で、バイリンガル課程の運営は難しいこともある。",
+    "points": [
+     {
+      "label": "despite と although",
+      "text": "despite は名詞・動名詞を、although は S+V を後ろに置く",
+      "chapter": "preposition"
+     },
+     {
+      "label": "challenging は形容詞",
+      "text": "「やりがいがある・難しい」という意味で、進行形ではない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Schools need teachers who are fluent in both languages, and such teachers are often in short supply.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Schools",
+      "ja": "学校は"
+     },
+     {
+      "role": "V",
+      "en": "need",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "teachers who are fluent in both languages,",
+      "ja": "両方の言語を流暢に使える教師を",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are fluent in both languages",
+        "ja": "二言語に堪能な",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "fluent in both languages",
+          "ja": "両言語に堪能な"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "such teachers",
+      "ja": "そのような教師は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "in short supply.",
+      "ja": "供給が不足している",
+      "note": "前置詞句が補語の働き"
+     }
+    ],
+    "structure": "and でつながる。後半の such teachers は前半の「両言語に堪能な教師」を受ける。in short supply はまとまって「不足している」という状態を表す。",
+    "ja": "学校には両方の言語に堪能な教師が必要だが、そうした教師は不足していることが多い。",
+    "points": [
+     {
+      "label": "be in short supply",
+      "text": "「供給が足りない」。be の後の前置詞句が補語になる例",
+      "chapter": "preposition"
+     },
+     {
+      "label": "such の働き",
+      "text": "such teachers は「前に述べたような教師」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Developing teaching materials in two languages also requires time and money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Developing teaching materials in two languages",
+      "ja": "二言語の教材を作ることも",
+      "children": [
+       {
+        "role": "V",
+        "en": "Developing",
+        "ja": "開発すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "teaching materials in two languages",
+        "ja": "二言語の教材を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in two languages",
+          "ja": "二つの言語による",
+          "note": "materials を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "time and money.",
+      "ja": "時間とお金を"
+     }
+    ],
+    "structure": "文頭の Developing 以下が長い主語。teaching materials は「教材」という1つの名詞のまとまりで、teaching は「教えること」の意味。動名詞の主語は単数扱いなので requires。",
+    "ja": "二つの言語の教材を作るのにも、時間と費用がかかる。",
+    "points": [
+     {
+      "label": "動名詞主語の一致",
+      "text": "目的語が複数(materials)でも、主語の中心は developing なので三人称単数の requires",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "As a result, high-quality bilingual programs are not available in many areas, and some experts worry that they may become an advantage mainly for wealthy families.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "high-quality bilingual programs",
+      "ja": "質の高いバイリンガル課程は"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "〜ない"
+     },
+     {
+      "role": "C",
+      "en": "available",
+      "ja": "利用できる"
+     },
+     {
+      "role": "M",
+      "en": "in many areas,",
+      "ja": "多くの地域で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "懸念している"
+     },
+     {
+      "role": "O",
+      "en": "that they may become an advantage mainly for wealthy families.",
+      "ja": "それらが主に裕福な家庭の特権になるのではないかと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "そうした課程は"
+       },
+       {
+        "role": "V",
+        "en": "may become",
+        "ja": "〜になるかもしれない"
+       },
+       {
+        "role": "C",
+        "en": "an advantage mainly for wealthy families",
+        "ja": "主として富裕層にとっての強みに",
+        "children": [
+         {
+          "role": "M",
+          "en": "mainly for wealthy families",
+          "ja": "おもに裕福な家庭向けの",
+          "note": "advantage が誰のためかを示す"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "As a result は教師と費用の不足を受ける。後半は worry that 節(〜ではないかと心配する)。they は high-quality bilingual programs を指す。",
+    "ja": "その結果、質の高いバイリンガル課程が利用できない地域は多く、こうした課程が主に裕福な家庭だけの利点になりかねないと心配する専門家もいる。",
+    "points": [
+     {
+      "label": "worry that",
+      "text": "「〜ということを心配する」。that 節が目的語になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "部分否定と全否定の見分け",
+      "text": "not available in many areas は「多くの地域で利用できない」の意味",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some governments have responded by offering scholarships to students who train to become bilingual teachers and by supporting programs in public schools so that they are open to children from all income levels.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some governments",
+      "ja": "一部の政府は"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by offering scholarships to students who train to become bilingual teachers",
+      "ja": "バイリンガル教師になる訓練を受ける学生に奨学金を出すことで",
+      "note": "手段の by",
+      "children": [
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供すること"
+       },
+       {
+        "role": "O",
+        "en": "scholarships",
+        "ja": "奨学金を"
+       },
+       {
+        "role": "M",
+        "en": "to students who train to become bilingual teachers",
+        "ja": "〜する学生に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who train to become bilingual teachers",
+          "ja": "二言語の教師を目指して訓練する",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "train",
+            "ja": "訓練を受ける"
+           },
+           {
+            "role": "M",
+            "en": "to become bilingual teachers",
+            "ja": "バイリンガル教師になるために",
+            "note": "目的の不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "M",
+      "en": "by supporting programs in public schools so that they are open to children from all income levels.",
+      "ja": "あらゆる所得層の子どもに開かれるよう、公立校の課程を支援することで",
+      "note": "2つ目の by",
+      "children": [
+       {
+        "role": "V",
+        "en": "supporting",
+        "ja": "支援すること"
+       },
+       {
+        "role": "O",
+        "en": "programs in public schools",
+        "ja": "公立学校の課程を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in public schools",
+          "ja": "公立学校の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "so that they are open to children from all income levels",
+        "ja": "それらが全所得層の子どもに開かれるように",
+        "note": "目的を表す so that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "〜するように"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その課程が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "open to children from all income levels",
+          "ja": "どの所得層の子どもにも開かれた"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "respond by A and by B(A と B によって対応する)。by が2回あるので、and がつないでいるのは2つの手段だとわかる。so that は2つ目の by の中の目的。",
+    "ja": "一部の政府は、バイリンガル教師を目指して学ぶ学生に奨学金を出したり、あらゆる所得層の子どもが通えるように公立校の課程を支援したりすることで対応している。",
+    "points": [
+     {
+      "label": "so that S V",
+      "text": "「S が V するように」。目的を表す。can や will を伴うことが多いが、ここでは現在形 are",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "by doing の並列",
+      "text": "方法を2つ並べるときは by を繰り返すと区切りが明確になる",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

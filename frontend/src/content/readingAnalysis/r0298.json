@@ -1,0 +1,2015 @@
+{
+ "id": "r0298",
+ "paragraphs": [
+  [
+   {
+    "en": "For decades, many manufacturers followed the principle of just in time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For decades,",
+      "ja": "何十年もの間"
+     },
+     {
+      "role": "S",
+      "en": "many manufacturers",
+      "ja": "多くの製造業者は"
+     },
+     {
+      "role": "V",
+      "en": "followed",
+      "ja": "従っていた"
+     },
+     {
+      "role": "O",
+      "en": "the principle of just in time.",
+      "ja": "「ジャスト・イン・タイム」の原則に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of just in time",
+        "ja": "「必要な時にちょうど」という",
+        "note": "principle の内容を示す同格の of"
+       }
+      ]
+     }
+    ],
+    "structure": "For + 期間 + 過去形。「以前はそうだった」と述べ、後の段落の変化につなげる。",
+    "ja": "何十年もの間、多くのメーカーは「ジャスト・イン・タイム」の原則に従ってきた。",
+    "points": [
+     {
+      "label": "過去形と for",
+      "text": "現在完了ではなく過去形なので、続いた期間は過去の話として区切られる",
+      "chapter": "tense"
+     },
+     {
+      "label": "just in time",
+      "text": "「ちょうど間に合って」という句が方式の名前になっている",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Parts arrived at the factory only when they were needed, which kept warehouses small and costs low.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parts",
+      "ja": "部品は"
+     },
+     {
+      "role": "V",
+      "en": "arrived",
+      "ja": "届いた"
+     },
+     {
+      "role": "M",
+      "en": "at the factory",
+      "ja": "工場に"
+     },
+     {
+      "role": "M",
+      "en": "only when they were needed,",
+      "ja": "必要になった時にだけ",
+      "children": [
+       {
+        "role": "接",
+        "en": "only when",
+        "ja": "〜する時にだけ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "部品が"
+       },
+       {
+        "role": "V",
+        "en": "were needed",
+        "ja": "必要とされた"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which kept warehouses small and costs low.",
+      "ja": "そのことで倉庫は小さく、費用は低く抑えられた",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "直前の内容全体"
+       },
+       {
+        "role": "V",
+        "en": "kept",
+        "ja": "保った"
+       },
+       {
+        "role": "O",
+        "en": "warehouses",
+        "ja": "倉庫を"
+       },
+       {
+        "role": "C",
+        "en": "small",
+        "ja": "小さく"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "costs",
+        "ja": "費用を"
+       },
+       {
+        "role": "C",
+        "en": "low",
+        "ja": "低く"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + 「, which」。which は「必要な時だけ届く」という内容全体を受け、keep O C を2組並べる。",
+    "ja": "部品は必要な時にだけ工場に届けられ、そのおかげで倉庫は小さく、コストは低く抑えられた。",
+    "points": [
+     {
+      "label": "keep O C",
+      "text": "「O を C に保つ」。2組目は kept が省かれている",
+      "chapter": "sentence"
+     },
+     {
+      "label": "前文を受ける which",
+      "text": "「そしてそれによって」と訳し下ろす",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "The approach worked well in a stable world in which shipping was cheap and reliable.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The approach",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "worked",
+      "ja": "うまく機能した"
+     },
+     {
+      "role": "M",
+      "en": "well",
+      "ja": "よく"
+     },
+     {
+      "role": "M",
+      "en": "in a stable world in which shipping was cheap and reliable.",
+      "ja": "輸送が安く確実な安定した世界では",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which shipping was cheap and reliable",
+        "ja": "運送が安価で当てになった",
+        "note": "world を限定する関係詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "in which",
+          "ja": "その中で",
+          "note": "= where"
+         },
+         {
+          "role": "S",
+          "en": "shipping",
+          "ja": "輸送が"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "だった"
+         },
+         {
+          "role": "C",
+          "en": "cheap and reliable",
+          "ja": "安くて確実"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "work well は「うまくいく」。world の後の in which 節がどんな世界かを限定し、次の文の「混乱」を予告する。",
+    "ja": "このやり方は、輸送が安価で確実な安定した世界ではうまく機能した。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "in which は where で言い換えられる",
+      "chapter": "relative"
+     },
+     {
+      "label": "shipping",
+      "text": "ここは「船」に限らず「輸送」全般",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "However, a series of disruptions, from natural disasters to a global health crisis, revealed a hidden weakness.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "a series of disruptions, from natural disasters to a global health crisis,",
+      "ja": "自然災害から世界的な健康危機までの一連の混乱が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of disruptions",
+        "ja": "混乱の"
+       },
+       {
+        "role": "M",
+        "en": "from natural disasters to a global health crisis",
+        "ja": "天災から世界規模の保健危機に至る",
+        "note": "挿入された具体例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "revealed",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "a hidden weakness.",
+      "ja": "隠れていた弱点を"
+     }
+    ],
+    "structure": "主語の後にコンマで範囲の例が挟まる。無生物主語で「混乱が弱点を明らかにした」。",
+    "ja": "しかし、自然災害から世界的な健康危機に至る一連の混乱によって、隠れていた弱点が露呈した。",
+    "points": [
+     {
+      "label": "a series of",
+      "text": "「一連の」。series は単複同形",
+      "chapter": "noun"
+     },
+     {
+      "label": "無生物主語",
+      "text": "日本語では「混乱によって弱点が分かった」と訳すと自然",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "When a single supplier stopped, an entire production line could come to a halt within days.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a single supplier stopped,",
+      "ja": "たった1社の供給元が止まると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "a single supplier",
+        "ja": "1つの供給業者が"
+       },
+       {
+        "role": "V",
+        "en": "stopped",
+        "ja": "停止した"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "an entire production line",
+      "ja": "生産ライン全体が"
+     },
+     {
+      "role": "V",
+      "en": "could come to",
+      "ja": "至ることがありえた"
+     },
+     {
+      "role": "O",
+      "en": "a halt",
+      "ja": "停止に"
+     },
+     {
+      "role": "M",
+      "en": "within days.",
+      "ja": "数日のうちに"
+     }
+    ],
+    "structure": "come to a halt で「停止する」という熟語。single と entire が「1社」と「全体」で対比されている。",
+    "ja": "たった1社の供給業者が止まるだけで、生産ライン全体が数日のうちに停止しかねなかった。",
+    "points": [
+     {
+      "label": "過去の可能性の could",
+      "text": "「〜することがありえた」",
+      "chapter": "modal"
+     },
+     {
+      "label": "within days",
+      "text": "「数日以内に」。a few がなくても複数形で数日",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, some companies have begun to adopt a different principle, sometimes called just in case.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対応して"
+     },
+     {
+      "role": "S",
+      "en": "some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to adopt a different principle, sometimes called just in case.",
+      "ja": "「万一に備えて」と呼ばれることもある別の原則を採用することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to adopt",
+        "ja": "採用すること"
+       },
+       {
+        "role": "O",
+        "en": "a different principle",
+        "ja": "別の原則を"
+       },
+       {
+        "role": "M",
+        "en": "sometimes called just in case",
+        "ja": "時に「念のため」方式と呼ばれる",
+        "note": "principle を補足する過去分詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "begin to do の形。コンマの後の called は principle の別名を示す。just in time と just in case が対になっている。",
+    "ja": "これを受けて、「ジャスト・イン・ケース(万一に備えて)」と呼ばれることもある別の原則を採用し始めた企業もある。",
+    "points": [
+     {
+      "label": "just in case",
+      "text": "「念のため」。just in time をもじった表現",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "過去分詞の補足",
+      "text": "(which is) sometimes called と補える",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Instead of relying on the thinnest possible inventory, they keep larger stocks of key components and work with multiple suppliers in different regions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of relying on the thinnest possible inventory,",
+      "ja": "可能な限り少ない在庫に頼る代わりに",
+      "children": [
+       {
+        "role": "V",
+        "en": "relying on",
+        "ja": "頼ること",
+        "note": "of の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "the thinnest possible inventory",
+        "ja": "できるだけ薄い在庫に",
+        "children": [
+         {
+          "role": "M",
+          "en": "possible",
+          "ja": "可能な限りの",
+          "note": "最上級 thinnest を強める"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "その企業は"
+     },
+     {
+      "role": "V",
+      "en": "keep",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "larger stocks of key components",
+      "ja": "主要部品のより多くの蓄えを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of key components",
+        "ja": "重要な部品の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "work with",
+      "ja": "取引する"
+     },
+     {
+      "role": "O",
+      "en": "multiple suppliers in different regions.",
+      "ja": "別々の地域の複数の供給業者と",
+      "children": [
+       {
+        "role": "M",
+        "en": "in different regions",
+        "ja": "異なる地域にある"
+       }
+      ]
+     }
+    ],
+    "structure": "Instead of doing + 主節。主節は keep と work with の2つの述語。",
+    "ja": "在庫をぎりぎりまで絞ることに頼るのではなく、主要部品の在庫を多めに持ち、異なる地域の複数の供給業者と取引するのである。",
+    "points": [
+     {
+      "label": "最上級 + possible",
+      "text": "「できる限り〜な」。the best possible と同じ型",
+      "chapter": "comparison"
+     },
+     {
+      "label": "instead of doing",
+      "text": "「〜する代わりに」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "This approach is more expensive in the short term, since storing goods ties up money and space.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This approach",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "more expensive",
+      "ja": "より費用がかかる"
+     },
+     {
+      "role": "M",
+      "en": "in the short term,",
+      "ja": "短期的には"
+     },
+     {
+      "role": "M",
+      "en": "since storing goods ties up money and space.",
+      "ja": "品物を保管すると資金と場所が固定されるからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由の since"
+       },
+       {
+        "role": "S",
+        "en": "storing goods",
+        "ja": "品物を蓄えることは",
+        "note": "動名詞句が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "storing",
+          "ja": "保管すること"
+         },
+         {
+          "role": "O",
+          "en": "goods",
+          "ja": "品物を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "ties up",
+        "ja": "縛りつける"
+       },
+       {
+        "role": "O",
+        "en": "money and space",
+        "ja": "お金と空間を"
+       }
+      ]
+     }
+    ],
+    "structure": "比較級の相手は just in time。since 節の中は動名詞が主語で、tie up は「他に使えなくする」。",
+    "ja": "品物を保管すると資金とスペースが寝てしまうため、この方式は短期的にはより費用がかさむ。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "「〜以来」ではなく「〜だから」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "tie up",
+      "text": "「(資金を)固定する、寝かせる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Yet supporters argue that the cost of a sudden shutdown can be far greater, both in lost sales and in damaged relationships with customers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the cost of a sudden shutdown can be far greater, both in lost sales and in damaged relationships with customers.",
+      "ja": "突然の操業停止の損失は、失った売上の面でも傷ついた顧客関係の面でも、はるかに大きくなりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the cost of a sudden shutdown",
+        "ja": "突然の停止による損失は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a sudden shutdown",
+          "ja": "急な操業停止の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "なりうる"
+       },
+       {
+        "role": "C",
+        "en": "far greater",
+        "ja": "はるかに大きい"
+       },
+       {
+        "role": "M",
+        "en": "both in lost sales",
+        "ja": "失われた売上の面でも",
+        "note": "both A and B の A"
+       },
+       {
+        "role": "M",
+        "en": "and in damaged relationships with customers",
+        "ja": "そして顧客との関係悪化の面でも",
+        "note": "B",
+        "children": [
+         {
+          "role": "M",
+          "en": "with customers",
+          "ja": "顧客との"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that の中で far greater(比較の相手は保管の費用)。both in A and in B で損失の内訳を示す。",
+    "ja": "しかし支持者は、突然の操業停止の代償は、売上の損失という点でも顧客との関係悪化という点でも、それよりはるかに大きくなりうると主張する。",
+    "points": [
+     {
+      "label": "far + 比較級",
+      "text": "「はるかに〜」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "both A and B",
+      "text": "A, B がどちらも in で始まる形にそろっている",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The shift is not simply a matter of stocking more.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The shift",
+      "ja": "この転換は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "単に"
+     },
+     {
+      "role": "C",
+      "en": "a matter of stocking more.",
+      "ja": "在庫を増やすだけの問題",
+      "children": [
+       {
+        "role": "M",
+        "en": "of stocking more",
+        "ja": "より多く蓄えるという",
+        "note": "matter の中身",
+        "children": [
+         {
+          "role": "V",
+          "en": "stocking",
+          "ja": "蓄えること"
+         },
+         {
+          "role": "O",
+          "en": "more",
+          "ja": "より多くを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not simply で「〜だけではない」。次の文で「生産地の見直し」という別の面が示される。",
+    "ja": "この転換は、単に在庫を増やすというだけの話ではない。",
+    "points": [
+     {
+      "label": "a matter of doing",
+      "text": "「〜するという問題」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "not simply",
+      "text": "「単に〜ではない」。部分的な否定",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Many firms are also rethinking where they produce.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many firms",
+      "ja": "多くの企業は"
+     },
+     {
+      "role": "V",
+      "en": "are also rethinking",
+      "ja": "また考え直している"
+     },
+     {
+      "role": "O",
+      "en": "where they produce.",
+      "ja": "どこで生産するかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "どこで",
+        "note": "間接疑問"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自社が"
+       },
+       {
+        "role": "V",
+        "en": "produce",
+        "ja": "生産する"
+       }
+      ]
+     }
+    ],
+    "structure": "rethink の目的語が疑問詞 where の節。produce は目的語なしで「生産活動をする」。",
+    "ja": "多くの企業は、どこで生産するかも見直している。",
+    "points": [
+     {
+      "label": "間接疑問",
+      "text": "where + S + V の語順",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "現在進行形",
+      "text": "今進行中の見直し",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some have moved part of their manufacturing closer to their home markets, a practice often called nearshoring.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の企業は",
+      "note": "some firms"
+     },
+     {
+      "role": "V",
+      "en": "have moved",
+      "ja": "移した"
+     },
+     {
+      "role": "O",
+      "en": "part of their manufacturing",
+      "ja": "製造の一部を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of their manufacturing",
+        "ja": "自社の製造の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "closer to their home markets,",
+      "ja": "自国の市場により近い場所へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "to their home markets",
+        "ja": "本国の市場に",
+        "note": "closer の基準"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a practice often called nearshoring.",
+      "ja": "「ニアショアリング」とよく呼ばれるやり方",
+      "note": "前の行為全体の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "often called nearshoring",
+        "ja": "しばしば「近隣移転」と呼ばれる",
+        "note": "practice を修飾する過去分詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "move O closer to ~。コンマ後の a practice は名詞1語ではなく「市場の近くへ移すこと」全体の言い換え。",
+    "ja": "生産の一部を自国市場の近くに移した企業もあり、これはよく「ニアショアリング」と呼ばれる手法である。",
+    "points": [
+     {
+      "label": "文の内容と同格の名詞",
+      "text": ", a practice で前の行為をまとめて名前を付ける",
+      "chapter": "sentence"
+     },
+     {
+      "label": "closer to",
+      "text": "「〜により近く」。移動の結果の位置",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Others have chosen to spread production across several countries, so that a problem in one place does not stop everything.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの企業は"
+     },
+     {
+      "role": "V",
+      "en": "have chosen",
+      "ja": "選んだ"
+     },
+     {
+      "role": "O",
+      "en": "to spread production across several countries,",
+      "ja": "いくつもの国に生産を分散させることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to spread",
+        "ja": "分散させること"
+       },
+       {
+        "role": "O",
+        "en": "production",
+        "ja": "生産を"
+       },
+       {
+        "role": "M",
+        "en": "across several countries",
+        "ja": "複数の国にまたがって"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that a problem in one place does not stop everything.",
+      "ja": "1か所の問題ですべてが止まらないように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的"
+       },
+       {
+        "role": "S",
+        "en": "a problem in one place",
+        "ja": "1つの場所の問題が"
+       },
+       {
+        "role": "V",
+        "en": "does not stop",
+        "ja": "止めない"
+       },
+       {
+        "role": "O",
+        "en": "everything",
+        "ja": "すべてを"
+       }
+      ]
+     }
+    ],
+    "structure": "choose to do + so that 節(目的)。前の文の Some と対で Others。",
+    "ja": "また、1か所で起きた問題がすべてを止めてしまわないように、生産を複数の国に分散させることを選んだ企業もある。",
+    "points": [
+     {
+      "label": "so that + 否定",
+      "text": "「〜しないように」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "choose to do",
+      "text": "「〜することを選ぶ」。目的語は不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Such decisions can reduce risk, but they may also raise labor costs and make it harder to take advantage of the lowest-cost producers.",
+    "pattern": "SVO + SVO / SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such decisions",
+      "ja": "そうした決定は"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "減らせる"
+     },
+     {
+      "role": "O",
+      "en": "risk,",
+      "ja": "リスクを"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "may also raise",
+      "ja": "引き上げることもある"
+     },
+     {
+      "role": "O",
+      "en": "labor costs",
+      "ja": "人件費を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "make",
+      "ja": "する"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "形式目的語",
+      "note": "to take 以下を指す"
+     },
+     {
+      "role": "C",
+      "en": "harder",
+      "ja": "より難しく"
+     },
+     {
+      "role": "真O",
+      "en": "to take advantage of the lowest-cost producers.",
+      "ja": "最も安く作れる生産者を活用すること",
+      "children": [
+       {
+        "role": "V",
+        "en": "to take advantage of",
+        "ja": "利用すること"
+       },
+       {
+        "role": "O",
+        "en": "the lowest-cost producers",
+        "ja": "最低コストの生産者を"
+       }
+      ]
+     }
+    ],
+    "structure": "but の後は may raise と (may) make の2つ。make it harder to do の it は後ろの不定詞を指す。",
+    "ja": "こうした決定はリスクを減らせるが、人件費を押し上げ、最も低コストの生産者を活用しにくくする可能性もある。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "make it + 形容詞 + to do で「〜するのを…にする」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "take advantage of",
+      "text": "「〜を利用する」。ひとまとまりの熟語",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Technology is playing a growing role in this change.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "is playing",
+      "ja": "果たしている",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "a growing role",
+      "ja": "ますます大きな役割を"
+     },
+     {
+      "role": "M",
+      "en": "in this change.",
+      "ja": "この変化において"
+     }
+    ],
+    "structure": "play a role in(〜で役割を果たす)に growing が入った形。段落の話題を示す。",
+    "ja": "この変化の中で、技術の果たす役割は大きくなりつつある。",
+    "points": [
+     {
+      "label": "play a role in",
+      "text": "「〜で役割を担う」",
+      "chapter": "verb"
+     },
+     {
+      "label": "growing",
+      "text": "現在分詞で「増大しつつある」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Software that tracks shipments and forecasts demand can show managers where bottlenecks are likely to appear, and some firms use this information to adjust orders before a shortage arrives.",
+    "pattern": "SVOO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Software that tracks shipments and forecasts demand",
+      "ja": "出荷を追跡し需要を予測するソフトは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that tracks shipments and forecasts demand",
+        "ja": "出荷状況を追い需要を見通す",
+        "note": "Software を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "そのソフトは"
+         },
+         {
+          "role": "V",
+          "en": "tracks",
+          "ja": "追跡する"
+         },
+         {
+          "role": "O",
+          "en": "shipments",
+          "ja": "出荷を"
+         },
+         {
+          "role": "V",
+          "en": "forecasts",
+          "ja": "予測する"
+         },
+         {
+          "role": "O",
+          "en": "demand",
+          "ja": "需要を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can show",
+      "ja": "示せる"
+     },
+     {
+      "role": "O1",
+      "en": "managers",
+      "ja": "管理者に"
+     },
+     {
+      "role": "O2",
+      "en": "where bottlenecks are likely to appear,",
+      "ja": "どこで滞りが起こりそうかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "どこで",
+        "note": "間接疑問"
+       },
+       {
+        "role": "S",
+        "en": "bottlenecks",
+        "ja": "滞りの原因が"
+       },
+       {
+        "role": "V",
+        "en": "are likely to appear",
+        "ja": "現れそうか"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some firms",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "this information",
+      "ja": "この情報を"
+     },
+     {
+      "role": "M",
+      "en": "to adjust orders before a shortage arrives.",
+      "ja": "不足が起きる前に注文を調整するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to adjust",
+        "ja": "調整するために"
+       },
+       {
+        "role": "O",
+        "en": "orders",
+        "ja": "注文を"
+       },
+       {
+        "role": "M",
+        "en": "before a shortage arrives",
+        "ja": "欠品が起こる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "a shortage",
+          "ja": "不足が"
+         },
+         {
+          "role": "V",
+          "en": "arrives",
+          "ja": "来る"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は show + 人 + 疑問詞節。後半は use O to do。",
+    "ja": "出荷を追跡し需要を予測するソフトウェアは、どこで滞りが起こりそうかを管理者に示すことができ、この情報を使って不足が起きる前に発注を調整する企業もある。",
+    "points": [
+     {
+      "label": "show 人 + 疑問詞節",
+      "text": "where 節が直接目的語",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "before 節の現在形",
+      "text": "未来のことでも時の副詞節では現在形 arrives",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "However, technology cannot replace judgment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "cannot replace",
+      "ja": "取って代われない"
+     },
+     {
+      "role": "O",
+      "en": "judgment.",
+      "ja": "判断に"
+     }
+    ],
+    "structure": "短い文で限界を断言し、次の文で理由を述べる。",
+    "ja": "しかし、技術は人の判断の代わりにはならない。",
+    "points": [
+     {
+      "label": "replace",
+      "text": "「〜に取って代わる」。前置詞なしの他動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "無冠詞の judgment",
+      "text": "「判断力」という抽象的な意味では数えない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "A forecast built on past data may miss a new kind of disruption, and a system that depends on a few digital platforms may create a new point of failure.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A forecast built on past data",
+      "ja": "過去のデータに基づく予測は",
+      "children": [
+       {
+        "role": "M",
+        "en": "built on past data",
+        "ja": "過去の情報をもとに作られた",
+        "note": "forecast を修飾する過去分詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may miss",
+      "ja": "見逃すかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a new kind of disruption,",
+      "ja": "新しい種類の混乱を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a system that depends on a few digital platforms",
+      "ja": "少数のデジタル基盤に依存する仕組みは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that depends on a few digital platforms",
+        "ja": "いくつかの限られた基盤に頼る",
+        "note": "system を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その仕組みは"
+         },
+         {
+          "role": "V",
+          "en": "depends on",
+          "ja": "依存する"
+         },
+         {
+          "role": "O",
+          "en": "a few digital platforms",
+          "ja": "少数のデジタル基盤に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may create",
+      "ja": "生み出すかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a new point of failure.",
+      "ja": "新たな故障の起点を"
+     }
+    ],
+    "structure": "and の前後が同じ「主語 + 修飾 + may V O」の形。built は過去分詞で、述語は may miss。",
+    "ja": "過去のデータをもとにした予測は新しい種類の混乱を見落とすかもしれないし、少数のデジタル・プラットフォームに頼る仕組みは、新たな弱点を生むかもしれない。",
+    "points": [
+     {
+      "label": "built の見分け",
+      "text": "後ろに本当の述語 may miss があるので「作られた」という後置修飾",
+      "chapter": "participle"
+     },
+     {
+      "label": "point of failure",
+      "text": "「そこが壊れると全体が止まる箇所」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics warn that the pursuit of resilience can be overdone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告する"
+     },
+     {
+      "role": "O",
+      "en": "that the pursuit of resilience can be overdone.",
+      "ja": "回復力の追求は行き過ぎることがあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the pursuit of resilience",
+        "ja": "立ち直る力を追い求めることは",
+        "children": [
+         {
+          "role": "M",
+          "en": "of resilience",
+          "ja": "回復力の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be overdone",
+        "ja": "やり過ぎになりうる",
+        "note": "受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "warn that の節。段落の話題が反対意見に移る。",
+    "ja": "批判的な人々は、回復力の追求は行き過ぎになりうると警告している。",
+    "points": [
+     {
+      "label": "overdo の受動態",
+      "text": "over(過度に)+ do で「やり過ぎる」。done は過去分詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "pursuit of",
+      "text": "pursue(追求する)の名詞形。of の後が目的語の関係",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Holding extra inventory and duplicating suppliers can be wasteful if disruptions turn out to be rare.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Holding extra inventory and duplicating suppliers",
+      "ja": "余分な在庫を持ち供給元を重複させることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Holding",
+        "ja": "持つこと"
+       },
+       {
+        "role": "O",
+        "en": "extra inventory",
+        "ja": "余分な在庫を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "duplicating",
+        "ja": "二重にすること"
+       },
+       {
+        "role": "O",
+        "en": "suppliers",
+        "ja": "供給業者を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "なりうる"
+     },
+     {
+      "role": "C",
+      "en": "wasteful",
+      "ja": "無駄"
+     },
+     {
+      "role": "M",
+      "en": "if disruptions turn out to be rare.",
+      "ja": "混乱がまれだと分かれば",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "disruptions",
+        "ja": "混乱が"
+       },
+       {
+        "role": "V",
+        "en": "turn out to be",
+        "ja": "結局〜だと分かる"
+       },
+       {
+        "role": "C",
+        "en": "rare",
+        "ja": "まれ"
+       }
+      ]
+     }
+    ],
+    "structure": "2つの動名詞を and で結んだ主語 + can be C + if 節。",
+    "ja": "混乱が実はめったに起こらないと分かれば、余分な在庫を抱えたり供給業者を二重に確保したりすることは無駄になりかねない。",
+    "points": [
+     {
+      "label": "turn out to be",
+      "text": "「(結果として)〜だと判明する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "条件節の現在形",
+      "text": "将来の話でも if 節では turn と現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, consumers do not always want to pay higher prices for stability they cannot see.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "consumers",
+      "ja": "消費者は"
+     },
+     {
+      "role": "V",
+      "en": "do not always want",
+      "ja": "いつも望むわけではない"
+     },
+     {
+      "role": "O",
+      "en": "to pay higher prices for stability they cannot see.",
+      "ja": "目に見えない安定のためにより高い値段を払うことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to pay",
+        "ja": "払うこと"
+       },
+       {
+        "role": "O",
+        "en": "higher prices",
+        "ja": "より高い価格を"
+       },
+       {
+        "role": "M",
+        "en": "for stability they cannot see",
+        "ja": "見えない安定に対して",
+        "children": [
+         {
+          "role": "M",
+          "en": "they cannot see",
+          "ja": "自分には見えない",
+          "note": "stability を限定する節(目的格の関係代名詞の省略)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not always の部分否定。stability の直後に they が来るので、間に関係代名詞が省かれていると分かる。",
+    "ja": "そのうえ消費者は、目に見えない安定のために高い値段を払いたいと思うとは限らない。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "stability (that) they cannot see",
+      "chapter": "relative"
+     },
+     {
+      "label": "pay A for B",
+      "text": "「B に A を払う」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Companies must therefore balance the cost of protection against the risk they are trying to avoid.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "must therefore balance",
+      "ja": "それゆえ釣り合いを取らなければならない"
+     },
+     {
+      "role": "O",
+      "en": "the cost of protection",
+      "ja": "防護の費用を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of protection",
+        "ja": "備えの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "against the risk they are trying to avoid.",
+      "ja": "避けようとしているリスクと照らして",
+      "children": [
+       {
+        "role": "M",
+        "en": "they are trying to avoid",
+        "ja": "回避しようとしている",
+        "note": "risk を限定する節(関係代名詞の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "企業が"
+         },
+         {
+          "role": "V",
+          "en": "are trying to avoid",
+          "ja": "避けようとしている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "balance A against B(A と B を比べて釣り合わせる)。risk の後の they 以下は省略された関係代名詞節。",
+    "ja": "したがって企業は、備えにかかる費用と、避けようとしているリスクとのバランスを取らなければならない。",
+    "points": [
+     {
+      "label": "balance A against B",
+      "text": "「A と B をはかりにかける」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "try to do",
+      "text": "「〜しようとする」。avoid の目的語は risk(省略された関係代名詞)",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In many cases, the right answer is not to abandon efficiency entirely, but to identify the few components whose loss would be most damaging.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cases,",
+      "ja": "多くの場合"
+     },
+     {
+      "role": "S",
+      "en": "the right answer",
+      "ja": "正しい答えは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not to abandon efficiency entirely, but to identify the few components whose loss would be most damaging.",
+      "ja": "効率を完全に捨てることではなく、失うと最も痛手になる少数の部品を特定することだ",
+      "children": [
+       {
+        "role": "C",
+        "en": "not to abandon efficiency entirely,",
+        "ja": "効率をすっかり手放すことではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "not to abandon",
+          "ja": "捨てないこと"
+         },
+         {
+          "role": "O",
+          "en": "efficiency",
+          "ja": "効率を"
+         },
+         {
+          "role": "M",
+          "en": "entirely",
+          "ja": "完全に"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "but to identify the few components whose loss would be most damaging",
+        "ja": "失えば最も打撃となる少数の部品を見極めること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to identify",
+          "ja": "特定すること"
+         },
+         {
+          "role": "O",
+          "en": "the few components whose loss would be most damaging",
+          "ja": "その少数の部品を",
+          "children": [
+           {
+            "role": "M",
+            "en": "whose loss would be most damaging",
+            "ja": "それを失うことが最も打撃になる",
+            "note": "components を限定する所有格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "補語が not to A but to B。B の components に whose 節が付く。whose loss は「その部品の喪失」。",
+    "ja": "多くの場合、正しい答えは効率を完全に捨てることではなく、失うと最も大きな打撃となる少数の部品を見極めることである。",
+    "points": [
+     {
+      "label": "所有格の whose",
+      "text": "whose loss = the loss of the components。物にも使える",
+      "chapter": "relative"
+     },
+     {
+      "label": "would の仮定",
+      "text": "「もし失えば」という条件が loss に含まれる",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Ultimately, the debate reflects a deeper question about what a company owes its customers and its future.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Ultimately,",
+      "ja": "突き詰めれば"
+     },
+     {
+      "role": "S",
+      "en": "the debate",
+      "ja": "この議論は"
+     },
+     {
+      "role": "V",
+      "en": "reflects",
+      "ja": "映し出している"
+     },
+     {
+      "role": "O",
+      "en": "a deeper question about what a company owes its customers and its future.",
+      "ja": "企業は顧客と自社の将来に何を負っているのかという、より深い問いを",
+      "children": [
+       {
+        "role": "M",
+        "en": "about what a company owes its customers and its future",
+        "ja": "会社が顧客と未来に対して負うものについての",
+        "note": "question の内容",
+        "children": [
+         {
+          "role": "O2",
+          "en": "what",
+          "ja": "何を"
+         },
+         {
+          "role": "S",
+          "en": "a company",
+          "ja": "企業は"
+         },
+         {
+          "role": "V",
+          "en": "owes",
+          "ja": "負っている"
+         },
+         {
+          "role": "O1",
+          "en": "its customers and its future",
+          "ja": "顧客と自社の未来に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "about の後の what 節は owe O1 O2 の O2 が what になって前に出た形。",
+    "ja": "結局のところ、この議論は、企業は顧客と自らの将来に対して何を負っているのかという、より根本的な問いを映し出している。",
+    "points": [
+     {
+      "label": "owe 人 物",
+      "text": "「人に〜を負っている」の第4文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "間接疑問",
+      "text": "前置詞 about の後に what + S + V",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Efficiency rewards the firm that squeezes out the last unnecessary cost.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Efficiency",
+      "ja": "効率は"
+     },
+     {
+      "role": "V",
+      "en": "rewards",
+      "ja": "報いる"
+     },
+     {
+      "role": "O",
+      "en": "the firm that squeezes out the last unnecessary cost.",
+      "ja": "最後の無駄な費用まで絞り出す会社に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that squeezes out the last unnecessary cost",
+        "ja": "残る無駄なコストを最後まで削る",
+        "note": "firm を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その会社は"
+         },
+         {
+          "role": "V",
+          "en": "squeezes out",
+          "ja": "絞り出す"
+         },
+         {
+          "role": "O",
+          "en": "the last unnecessary cost",
+          "ja": "最後の不要な費用を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "次の文と Efficiency rewards / Resilience rewards の形をそろえた対句。",
+    "ja": "効率性は、無駄なコストを最後の一滴まで削り取る企業に報いる。",
+    "points": [
+     {
+      "label": "the last の意味",
+      "text": "「最後に残る〜まで」と徹底ぶりを表す",
+      "chapter": "adjective"
+     },
+     {
+      "label": "squeeze out",
+      "text": "「絞り出す、削り取る」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Resilience rewards the firm that can keep promises when the world becomes unpredictable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Resilience",
+      "ja": "回復力は"
+     },
+     {
+      "role": "V",
+      "en": "rewards",
+      "ja": "報いる"
+     },
+     {
+      "role": "O",
+      "en": "the firm that can keep promises when the world becomes unpredictable.",
+      "ja": "世界が予測不能になっても約束を守れる会社に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can keep promises when the world becomes unpredictable",
+        "ja": "先の読めない状況でも約束を果たせる",
+        "note": "firm を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その会社は"
+         },
+         {
+          "role": "V",
+          "en": "can keep",
+          "ja": "守れる"
+         },
+         {
+          "role": "O",
+          "en": "promises",
+          "ja": "約束を"
+         },
+         {
+          "role": "M",
+          "en": "when the world becomes unpredictable",
+          "ja": "世界が予測できなくなるとき",
+          "children": [
+           {
+            "role": "接",
+            "en": "when",
+            "ja": "〜するとき"
+           },
+           {
+            "role": "S",
+            "en": "the world",
+            "ja": "世の中が"
+           },
+           {
+            "role": "V",
+            "en": "becomes",
+            "ja": "なる"
+           },
+           {
+            "role": "C",
+            "en": "unpredictable",
+            "ja": "予測不能に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前の文と同じ形で、関係代名詞節の中にさらに when 節が入っている。",
+    "ja": "回復力は、世の中が予測できなくなった時にも約束を守れる企業に報いる。",
+    "points": [
+     {
+      "label": "対句(parallelism)",
+      "text": "2文を同じ構文にして効率と回復力を対比している",
+      "chapter": "sentence"
+     },
+     {
+      "label": "keep a promise",
+      "text": "「約束を守る」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The most successful businesses may be those that learn to combine both, treating a little spare capacity not as waste but as insurance.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most successful businesses",
+      "ja": "最も成功する企業は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "those that learn to combine both,",
+      "ja": "両方を組み合わせることを身につける企業",
+      "children": [
+       {
+        "role": "M",
+        "en": "that learn to combine both",
+        "ja": "2つを両立させるすべを学ぶ",
+        "note": "those を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その企業は"
+         },
+         {
+          "role": "V",
+          "en": "learn to combine",
+          "ja": "組み合わせられるようになる"
+         },
+         {
+          "role": "O",
+          "en": "both",
+          "ja": "両方を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "treating a little spare capacity not as waste but as insurance.",
+      "ja": "わずかな余力を無駄ではなく保険とみなしながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "treating",
+        "ja": "扱って"
+       },
+       {
+        "role": "O",
+        "en": "a little spare capacity",
+        "ja": "少しの予備の能力を"
+       },
+       {
+        "role": "M",
+        "en": "not as waste but as insurance",
+        "ja": "無駄としてではなく保険として"
+       }
+      ]
+     }
+    ],
+    "structure": "those は businesses の繰り返し。コンマ + treating は「どのように両立させるか」を説明し、treat A as B が not ... but で対比されている。",
+    "ja": "最も成功する企業とは、少しの余力を無駄ではなく保険と考えて、その両方を組み合わせるすべを身につけた企業なのかもしれない。",
+    "points": [
+     {
+      "label": "learn to do",
+      "text": "「〜できるようになる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "treat A not as B but as C",
+      "text": "「A を B ではなく C として扱う」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

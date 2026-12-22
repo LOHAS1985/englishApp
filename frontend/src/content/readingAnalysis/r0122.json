@@ -1,0 +1,724 @@
+{
+ "id": "r0122",
+ "paragraphs": [
+  [
+   {
+    "en": "Fast fashion refers to clothing that is designed, produced, and sold quickly and cheaply to follow the latest trends.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Fast fashion",
+      "ja": "ファストファッションとは"
+     },
+     {
+      "role": "V",
+      "en": "refers to",
+      "ja": "〜を指す",
+      "note": "自動詞+前置詞で1つの他動詞のように働く"
+     },
+     {
+      "role": "O",
+      "en": "clothing that is designed, produced, and sold quickly and cheaply to follow the latest trends.",
+      "ja": "最新の流行を追うために、素早く安く企画・生産・販売される衣料を",
+      "children": [
+       {
+        "role": "O",
+        "en": "clothing",
+        "ja": "衣料を"
+       },
+       {
+        "role": "M",
+        "en": "that is designed, produced, and sold quickly and cheaply to follow the latest trends",
+        "ja": "素早く安く作られ売られる",
+        "note": "clothing を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その衣料は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "is designed, produced, and sold",
+          "ja": "企画され、生産され、販売される",
+          "note": "is が3つの過去分詞に共通"
+         },
+         {
+          "role": "M",
+          "en": "quickly and cheaply",
+          "ja": "素早く安価に"
+         },
+         {
+          "role": "M",
+          "en": "to follow the latest trends",
+          "ja": "最新の流行に合わせるために",
+          "note": "目的の不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "用語の定義文。refers to の後の clothing に長い関係詞節が付く。is は designed, produced, sold の3つをまとめる。",
+    "ja": "ファストファッションとは、最新の流行に合わせるために、短期間かつ低コストで企画・製造・販売される衣料品のことである。",
+    "points": [
+     {
+      "label": "受動態の並列",
+      "text": "is A, B, and C の形で be 動詞は1回だけ。どれも「〜される」と読む",
+      "chapter": "voice"
+     },
+     {
+      "label": "refer to",
+      "text": "「〜を指す・意味する」。定義を述べる定番の表現",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "While it has made fashionable clothes accessible to more people, it has also created serious environmental problems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "While it has made fashionable clothes accessible to more people,",
+      "ja": "それは流行の服をより多くの人の手に届くものにした一方で、",
+      "note": "譲歩・対比の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "While",
+        "ja": "〜する一方で",
+        "note": "ここは「〜の間」ではなく譲歩"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "fast fashion"
+       },
+       {
+        "role": "V",
+        "en": "has made",
+        "ja": "〜にした"
+       },
+       {
+        "role": "O",
+        "en": "fashionable clothes",
+        "ja": "おしゃれな服を"
+       },
+       {
+        "role": "C",
+        "en": "accessible",
+        "ja": "手に入る状態に"
+       },
+       {
+        "role": "M",
+        "en": "to more people",
+        "ja": "より多くの人にとって",
+        "note": "accessible の相手"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "has also created",
+      "ja": "生み出してもいる",
+      "children": [
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "また"
+       }
+      ]
+     },
+     {
+      "role": "O",
+      "en": "serious environmental problems.",
+      "ja": "深刻な環境問題を"
+     }
+    ],
+    "structure": "While 節(良い面)+ 主節(悪い面)。while 節の中は make O C、主節は S V O。コンマの後の it が主節の主語で、also が「良いことだけでなく」を示す。",
+    "ja": "ファストファッションは流行の服をより多くの人に身近にした一方で、深刻な環境問題も生み出してきた。",
+    "points": [
+     {
+      "label": "譲歩の while",
+      "text": "「〜ではあるが」。前半を認めたうえで、後半に言いたいことを置く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "make O C",
+      "text": "made clothes accessible は「服を入手しやすくした」。accessible が O の状態を説明する",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "The textile industry uses enormous amounts of water and is responsible for a significant share of global carbon emissions.",
+    "pattern": "SVO + SVC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The textile industry",
+      "ja": "繊維産業は"
+     },
+     {
+      "role": "V",
+      "en": "uses",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "enormous amounts of water",
+      "ja": "膨大な量の水を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of water",
+        "ja": "水の",
+        "note": "amounts の中身"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "responsible for a significant share of global carbon emissions.",
+      "ja": "世界の炭素排出のかなりの割合の原因で",
+      "children": [
+       {
+        "role": "M",
+        "en": "for a significant share of global carbon emissions",
+        "ja": "世界の炭素排出量のかなりの部分に対して",
+        "note": "responsible for(〜の原因で)",
+        "children": [
+         {
+          "role": "M",
+          "en": "of global carbon emissions",
+          "ja": "世界の炭素排出の",
+          "note": "share の全体を示す"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 The textile industry が、uses と is の2つの述語を共有する。and の後に主語が無いのはそのため。",
+    "ja": "繊維産業は大量の水を使い、世界の炭素排出量のかなりの部分を占める原因にもなっている。",
+    "points": [
+     {
+      "label": "be responsible for",
+      "text": "「〜に責任がある」のほか「〜の原因である・〜を占める」の意味。ここは後者",
+      "chapter": "adjective"
+     },
+     {
+      "label": "amounts of",
+      "text": "数えられない water の量は amount で表す",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Another problem is waste.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another problem",
+      "ja": "もう1つの問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "waste.",
+      "ja": "廃棄物(むだ)である"
+     }
+    ],
+    "structure": "段落の見出しになる短い文。Another が「前の段落の水や排出の問題に続いてもう1つ」を示す。",
+    "ja": "もう1つの問題は廃棄である。",
+    "points": [
+     {
+      "label": "another",
+      "text": "「an + other」。複数ある問題のうちの別の1つで、後ろは単数名詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "waste(不可算名詞)",
+      "text": "ここは「廃棄・ごみ」の意味で冠詞を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Because cheap clothes are often worn only a few times, millions of tons of clothing are thrown away every year.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because cheap clothes are often worn only a few times,",
+      "ja": "安い服はしばしば数回しか着られないので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "cheap clothes",
+        "ja": "安い服は"
+       },
+       {
+        "role": "V",
+        "en": "are often worn",
+        "ja": "しばしば着られる",
+        "note": "wear の受動態"
+       },
+       {
+        "role": "M",
+        "en": "only a few times",
+        "ja": "ほんの数回だけ"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "millions of tons of clothing",
+      "ja": "何百万トンもの衣類が",
+      "children": [
+       {
+        "role": "M",
+        "en": "millions of tons of",
+        "ja": "何百万トンもの",
+        "note": "clothing の量"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are thrown away",
+      "ja": "捨てられる",
+      "note": "句動詞 throw away の受動態"
+     },
+     {
+      "role": "M",
+      "en": "every year.",
+      "ja": "毎年"
+     }
+    ],
+    "structure": "Because 節 + 主節。どちらも受動態で、「誰が」着る・捨てるかは一般の人なので省かれる。",
+    "ja": "安価な服は数回しか着られないことが多いため、毎年何百万トンもの衣類が捨てられている。",
+    "points": [
+     {
+      "label": "句動詞の受動態",
+      "text": "throw away は受動態でも away を残して are thrown away とする",
+      "chapter": "voice"
+     },
+     {
+      "label": "only a few times",
+      "text": "only が「少なさ」を強調する。a few は「少しはある」だが only が付くと否定的になる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "What is more, only a small percentage of discarded clothing is recycled into new garments, as many fabrics are made from blends of materials that are difficult to separate.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "What is more,",
+      "ja": "その上、",
+      "note": "「さらに重要なことに」と付け加える慣用表現"
+     },
+     {
+      "role": "S",
+      "en": "only a small percentage of discarded clothing",
+      "ja": "捨てられた衣類のうちほんの少しの割合しか",
+      "children": [
+       {
+        "role": "M",
+        "en": "of discarded clothing",
+        "ja": "廃棄された衣類の",
+        "note": "discarded は過去分詞で clothing を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is recycled",
+      "ja": "再生されない"
+     },
+     {
+      "role": "M",
+      "en": "into new garments,",
+      "ja": "新しい衣服には、"
+     },
+     {
+      "role": "M",
+      "en": "as many fabrics are made from blends of materials that are difficult to separate.",
+      "ja": "多くの布が、分けるのが難しい素材の混ぜ合わせで作られているからである",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "many fabrics",
+        "ja": "多くの布地は"
+       },
+       {
+        "role": "V",
+        "en": "are made",
+        "ja": "作られている"
+       },
+       {
+        "role": "M",
+        "en": "from blends of materials that are difficult to separate",
+        "ja": "分離しにくい素材の混紡から",
+        "children": [
+         {
+          "role": "M",
+          "en": "of materials that are difficult to separate",
+          "ja": "分けにくい素材の",
+          "children": [
+           {
+            "role": "M",
+            "en": "that are difficult to separate",
+            "ja": "分離が難しい",
+            "note": "materials を修飾する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後に理由の as 節。that are difficult to separate の先行詞は materials。difficult to separate は「素材を分けるのが難しい」で、materials が separate の目的語の関係にある。",
+    "ja": "さらに、多くの布地は分離しにくい素材を混ぜて作られているため、廃棄された衣類のうち新しい服に再生されるのはごくわずかである。",
+    "points": [
+     {
+      "label": "理由の as",
+      "text": "because と近い意味で、後ろから理由を添える",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "形容詞 + to do",
+      "text": "difficult to separate は「分けにくい」。先行詞が separate される側になる",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some brands have responded by offering repair services or collecting used clothes in their stores.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some brands",
+      "ja": "いくつかのブランドは"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by offering repair services or collecting used clothes in their stores.",
+      "ja": "修理サービスを提供したり、店舗で古着を回収したりすることで",
+      "children": [
+       {
+        "role": "M",
+        "en": "by offering repair services",
+        "ja": "修理サービスを提供することによって",
+        "children": [
+         {
+          "role": "V",
+          "en": "offering",
+          "ja": "提供すること",
+          "note": "by の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "repair services",
+          "ja": "修理サービスを"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "M",
+        "en": "collecting used clothes in their stores",
+        "ja": "店で古着を集めること",
+        "note": "by は共通",
+        "children": [
+         {
+          "role": "V",
+          "en": "collecting",
+          "ja": "回収すること"
+         },
+         {
+          "role": "O",
+          "en": "used clothes",
+          "ja": "使用済みの服を"
+         },
+         {
+          "role": "M",
+          "en": "in their stores",
+          "ja": "自分たちの店舗で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "respond by doing(〜することで対応する)。or の後の collecting も by につながる動名詞。",
+    "ja": "修理サービスを提供したり、店頭で古着を回収したりして対応するブランドもある。",
+    "points": [
+     {
+      "label": "by + 動名詞",
+      "text": "手段を表し「〜することによって」。or で2つの手段を並べる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "used clothes",
+      "text": "used は「中古の・着古した」の過去分詞形容詞",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Critics argue, however, that these efforts will have little impact unless companies reduce the amount of clothing they produce.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "V",
+      "en": "argue,",
+      "ja": "主張する、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "O",
+      "en": "that these efforts will have little impact unless companies reduce the amount of clothing they produce.",
+      "ja": "企業が生産する衣類の量を減らさない限り、こうした取り組みはほとんど効果がないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these efforts",
+        "ja": "こうした努力は"
+       },
+       {
+        "role": "V",
+        "en": "will have",
+        "ja": "持つだろう"
+       },
+       {
+        "role": "O",
+        "en": "little impact",
+        "ja": "ほとんどない影響を",
+        "note": "little は否定的な「ほとんど〜ない」"
+       },
+       {
+        "role": "M",
+        "en": "unless companies reduce the amount of clothing they produce",
+        "ja": "企業が生産量を減らさない限り",
+        "note": "条件の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "unless",
+          "ja": "〜しない限り"
+         },
+         {
+          "role": "S",
+          "en": "companies",
+          "ja": "企業が"
+         },
+         {
+          "role": "V",
+          "en": "reduce",
+          "ja": "減らす",
+          "note": "未来の内容でも現在形"
+         },
+         {
+          "role": "O",
+          "en": "the amount of clothing they produce",
+          "ja": "自社が生産する衣類の量を",
+          "children": [
+           {
+            "role": "M",
+            "en": "they produce",
+            "ja": "企業が作る",
+            "note": "関係代名詞が省略され clothing を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue と that 節の間に however がはさまる。unless 節の中の目的語は the amount of clothing で、その後ろに (that) they produce が付く。",
+    "ja": "しかし批判派は、企業が衣類の生産量を減らさない限り、こうした取り組みの効果はほとんどないと主張している。",
+    "points": [
+     {
+      "label": "unless",
+      "text": "「〜しない限り」= if ... not。unless の節に not は入れない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "条件節の現在形",
+      "text": "主節は will でも、条件を表す副詞節では現在形 reduce を使う",
+      "chapter": "tense"
+     },
+     {
+      "label": "little",
+      "text": "a を付けない little は「ほとんどない」という否定的な意味",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They believe the real solution is for consumers to buy fewer, higher-quality items and keep them for longer.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "Critics"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "the real solution is for consumers to buy fewer, higher-quality items and keep them for longer.",
+      "ja": "本当の解決策は、消費者がより少なくて質の高い品を買い、それを長く持ち続けることだと",
+      "note": "that の省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "the real solution",
+        "ja": "本当の解決策は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "for consumers to buy fewer, higher-quality items and keep them for longer",
+        "ja": "消費者が少数の高品質な品を買って長く使うこと",
+        "note": "意味上の主語付きの不定詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "for consumers",
+          "ja": "消費者が",
+          "note": "to buy の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to buy",
+          "ja": "買うこと"
+         },
+         {
+          "role": "O",
+          "en": "fewer, higher-quality items",
+          "ja": "より少なく、より質の高い品物を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "keep",
+          "ja": "持ち続ける",
+          "note": "to は省略されている"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらを"
+         },
+         {
+          "role": "M",
+          "en": "for longer",
+          "ja": "より長い期間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe (that) S is C。C は for A to do の不定詞句で、buy と keep の2つが and で並ぶ。for は「〜のため」ではなく不定詞の動作主を示す。",
+    "ja": "彼らは、真の解決策は、消費者がより質の良いものを少しだけ買い、長く使い続けることだと考えている。",
+    "points": [
+     {
+      "label": "for A to do",
+      "text": "「A が〜すること」。不定詞の意味上の主語を for で示す名詞的用法",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比較級の並列",
+      "text": "fewer(数がより少ない)と higher-quality(より高品質)をコンマで並べる。比べる相手は今の買い方",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

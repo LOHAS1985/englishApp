@@ -1,0 +1,1737 @@
+{
+ "id": "r0149",
+ "paragraphs": [
+  [
+   {
+    "en": "Many structures built by the ancient Romans, such as harbors, bridges, and the dome of the Pantheon in Rome, are still standing nearly 2,000 years later.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many structures built by the ancient Romans, such as harbors, bridges, and the dome of the Pantheon in Rome,",
+      "ja": "港や橋、ローマのパンテオンのドームなど、古代ローマ人が建てた多くの建造物は",
+      "children": [
+       {
+        "role": "M",
+        "en": "built by the ancient Romans",
+        "ja": "古代ローマ人によって建てられた",
+        "note": "structures を修飾する過去分詞"
+       },
+       {
+        "role": "M",
+        "en": "such as harbors, bridges, and the dome of the Pantheon in Rome",
+        "ja": "港、橋、パンテオンのドームなどの",
+        "note": "structures の例",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the Pantheon in Rome",
+          "ja": "ローマのパンテオンの",
+          "note": "dome を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are still standing",
+      "ja": "今なお立っている"
+     },
+     {
+      "role": "M",
+      "en": "nearly 2,000 years later.",
+      "ja": "2000年近くたった今も",
+      "children": [
+       {
+        "role": "M",
+        "en": "nearly",
+        "ja": "ほぼ",
+        "note": "2,000 years にかかる"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Rome までの長いかたまり。built は過去分詞で、述語は are still standing。",
+    "ja": "港や橋、ローマのパンテオンのドームなど、古代ローマ人が造った建造物の多くは、2000年近くたった今も残っている。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "structures (which were) built by …。built を文の動詞と読まない",
+      "chapter": "participle"
+     },
+     {
+      "label": "still + 進行形",
+      "text": "「今もなお〜している」。状態が続いていることを強調する",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In contrast, modern concrete structures often begin to crack and decay within a few decades.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In contrast,",
+      "ja": "これに対して、"
+     },
+     {
+      "role": "S",
+      "en": "modern concrete structures",
+      "ja": "現代のコンクリート建造物は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "begin to crack and decay",
+      "ja": "ひび割れて劣化し始める",
+      "children": [
+       {
+        "role": "V",
+        "en": "begin",
+        "ja": "始める"
+       },
+       {
+        "role": "O",
+        "en": "to crack and decay",
+        "ja": "ひびが入り朽ちることを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "within a few decades.",
+      "ja": "数十年のうちに"
+     }
+    ],
+    "structure": "In contrast で前の文のローマ建築と対比する。to は crack と decay の両方にかかる。",
+    "ja": "それとは対照的に、現代のコンクリート建造物は、数十年でひび割れや劣化が始まることが多い。",
+    "points": [
+     {
+      "label": "in contrast",
+      "text": "「対照的に」。2つを比べる合図",
+      "chapter": "preposition"
+     },
+     {
+      "label": "within",
+      "text": "「〜以内に」。in と違い、期間の内側であることを示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "For many years, scientists have tried to understand why Roman concrete has lasted so long.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many years,",
+      "ja": "長年にわたり、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have tried to understand",
+      "ja": "理解しようとしてきた"
+     },
+     {
+      "role": "O",
+      "en": "why Roman concrete has lasted so long.",
+      "ja": "ローマのコンクリートがなぜこれほど長持ちしたのかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "Roman concrete",
+        "ja": "ローマのコンクリートは"
+       },
+       {
+        "role": "V",
+        "en": "has lasted",
+        "ja": "もってきた"
+       },
+       {
+        "role": "M",
+        "en": "so long",
+        "ja": "これほど長く"
+       }
+      ]
+     }
+    ],
+    "structure": "tried to understand の目的語が why で始まる間接疑問。2つの現在完了が使われている。",
+    "ja": "科学者は長年、ローマ時代のコンクリートがなぜこれほど長持ちするのかを解明しようとしてきた。",
+    "points": [
+     {
+      "label": "現在完了(継続)",
+      "text": "For many years とともに、昔から今までの努力を表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "why S V",
+      "text": "間接疑問は「なぜ S が V なのか」。why does … の語順にしない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Roman engineers wrote detailed descriptions of their building methods, but some important details were either lost over the centuries or were never recorded, leaving modern scientists to rediscover them through careful analysis.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Roman engineers",
+      "ja": "ローマの技術者は"
+     },
+     {
+      "role": "V",
+      "en": "wrote",
+      "ja": "書いた"
+     },
+     {
+      "role": "O",
+      "en": "detailed descriptions of their building methods,",
+      "ja": "建築方法の詳しい記述を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of their building methods",
+        "ja": "自分たちの工法の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "some important details",
+      "ja": "いくつかの重要な細部は"
+     },
+     {
+      "role": "V",
+      "en": "were either lost over the centuries or were never recorded,",
+      "ja": "何世紀もの間に失われたか、そもそも記録されなかった",
+      "children": [
+       {
+        "role": "V",
+        "en": "were either lost",
+        "ja": "失われたか"
+       },
+       {
+        "role": "M",
+        "en": "over the centuries",
+        "ja": "数世紀の間に"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "were never recorded",
+        "ja": "一度も記録されなかった"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leaving modern scientists to rediscover them through careful analysis.",
+      "ja": "そのため現代の科学者は丹念な分析で再発見することになった",
+      "children": [
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "任せることになって"
+       },
+       {
+        "role": "O",
+        "en": "modern scientists",
+        "ja": "現代の科学者が"
+       },
+       {
+        "role": "C",
+        "en": "to rediscover them through careful analysis",
+        "ja": "それらを注意深い分析で再び見つけるように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to rediscover",
+          "ja": "再発見する"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "失われた細部を"
+         },
+         {
+          "role": "M",
+          "en": "through careful analysis",
+          "ja": "入念な分析を通じて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but の後は either A or B の形で2つの受動態が並ぶ。leaving O to do は「O が〜せざるをえない状態にする」という結果の分詞構文。",
+    "ja": "ローマの技術者は工法を詳しく書き残したが、重要な点の一部は長い年月の間に失われたか、もともと記録されなかったため、現代の科学者が綿密な分析によって改めて突き止めるしかなかった。",
+    "points": [
+     {
+      "label": "either A or B",
+      "text": "「A か B のどちらか」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "leave O to do",
+      "text": "「O に〜させる結果になる」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Roman concrete was made from a mixture of lime, volcanic ash, and rocks.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Roman concrete",
+      "ja": "ローマのコンクリートは"
+     },
+     {
+      "role": "V",
+      "en": "was made",
+      "ja": "作られた"
+     },
+     {
+      "role": "M",
+      "en": "from a mixture of lime, volcanic ash, and rocks.",
+      "ja": "石灰、火山灰、岩石の混合物から",
+      "children": [
+       {
+        "role": "M",
+        "en": "of lime, volcanic ash, and rocks",
+        "ja": "石灰と火山灰と石の",
+        "note": "mixture の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "単純な受動態。第2段落の説明の出発点になる文。",
+    "ja": "ローマン・コンクリートは、石灰、火山灰、岩石を混ぜたものから作られていた。",
+    "points": [
+     {
+      "label": "be made from",
+      "text": "材料が形を変えている場合は from を使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "受動態で作り手を省く",
+      "text": "誰が作ったかは明らかなので by がない",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "One important difference from modern concrete is the use of volcanic ash, which reacts with lime and water to form strong minerals.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One important difference from modern concrete",
+      "ja": "現代のコンクリートとの重要な違いの1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "from modern concrete",
+        "ja": "現代のコンクリートと異なる点",
+        "note": "difference を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the use of volcanic ash,",
+      "ja": "火山灰の使用",
+      "children": [
+       {
+        "role": "M",
+        "en": "of volcanic ash",
+        "ja": "火山灰の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which reacts with lime and water to form strong minerals.",
+      "ja": "火山灰は石灰や水と反応して強い鉱物を作る",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その火山灰は"
+       },
+       {
+        "role": "V",
+        "en": "reacts with",
+        "ja": "反応する"
+       },
+       {
+        "role": "O",
+        "en": "lime and water",
+        "ja": "石灰と水に"
+       },
+       {
+        "role": "M",
+        "en": "to form strong minerals",
+        "ja": "そして強固な鉱物を作る",
+        "note": "結果・目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to form",
+          "ja": "形成する"
+         },
+         {
+          "role": "O",
+          "en": "strong minerals",
+          "ja": "強い鉱物を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は difference。コンマ+which の先行詞は volcanic ash で、その性質を付け足す。",
+    "ja": "現代のコンクリートと大きく違う点の1つは火山灰を使っていることで、火山灰は石灰や水と反応して硬い鉱物を生み出す。",
+    "points": [
+     {
+      "label": "非制限用法の which",
+      "text": "「そしてそれは」と性質を説明する",
+      "chapter": "relative"
+     },
+     {
+      "label": "react with",
+      "text": "「〜と化学反応する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Researchers studying Roman harbor walls discovered that seawater, which damages modern concrete, actually helped strengthen Roman concrete over time by encouraging the growth of rare crystals that filled cracks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers studying Roman harbor walls",
+      "ja": "ローマの港の壁を調べている研究者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "studying Roman harbor walls",
+        "ja": "ローマの港の壁を研究する",
+        "note": "Researchers を修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "studying",
+          "ja": "調査する"
+         },
+         {
+          "role": "O",
+          "en": "Roman harbor walls",
+          "ja": "ローマの港の岸壁を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "discovered",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that seawater, which damages modern concrete, actually helped strengthen Roman concrete over time by encouraging the growth of rare crystals that filled cracks.",
+      "ja": "現代のコンクリートを傷める海水が、ひびを埋める珍しい結晶の成長を促して、ローマのコンクリートを次第に強くしていたことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "seawater",
+        "ja": "海水が"
+       },
+       {
+        "role": "M",
+        "en": "which damages modern concrete",
+        "ja": "現代のコンクリートには有害な",
+        "note": "seawater を補足",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "その海水は"
+         },
+         {
+          "role": "V",
+          "en": "damages",
+          "ja": "傷める"
+         },
+         {
+          "role": "O",
+          "en": "modern concrete",
+          "ja": "現代のコンクリートを"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "actually",
+        "ja": "実は"
+       },
+       {
+        "role": "V",
+        "en": "helped strengthen",
+        "ja": "強くするのに役立った"
+       },
+       {
+        "role": "O",
+        "en": "Roman concrete",
+        "ja": "ローマのコンクリートを"
+       },
+       {
+        "role": "M",
+        "en": "over time",
+        "ja": "時とともに"
+       },
+       {
+        "role": "M",
+        "en": "by encouraging the growth of rare crystals that filled cracks",
+        "ja": "ひびを埋める希少な結晶の成長を促すことで",
+        "children": [
+         {
+          "role": "V",
+          "en": "encouraging",
+          "ja": "促すこと"
+         },
+         {
+          "role": "O",
+          "en": "the growth of rare crystals",
+          "ja": "珍しい結晶の成長を"
+         },
+         {
+          "role": "M",
+          "en": "that filled cracks",
+          "ja": "割れ目をふさいだ",
+          "note": "crystals を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "discovered [that seawater … helped strengthen …]。that 節の主語と述語の間にコンマで挟まれた which 節がある。by 以下が強くした仕組み。",
+    "ja": "ローマの港の岸壁を調査した研究者は、現代のコンクリートを傷める海水が、ローマのコンクリートでは、ひびを埋める珍しい結晶の成長を促し、時とともにむしろ強度を高めていたことを発見した。",
+    "points": [
+     {
+      "label": "挿入された非制限用法",
+      "text": "which 節を飛ばすと seawater actually helped … と骨格が見える",
+      "chapter": "relative"
+     },
+     {
+      "label": "help + 原形",
+      "text": "helped strengthen",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "by doing",
+      "text": "手段を表す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Modern concrete, by contrast, is usually reinforced with steel bars, which make it stronger in the short term but can rust when water enters cracks.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Modern concrete,",
+      "ja": "現代のコンクリートは、"
+     },
+     {
+      "role": "挿入",
+      "en": "by contrast,",
+      "ja": "これとは対照的に"
+     },
+     {
+      "role": "V",
+      "en": "is usually reinforced",
+      "ja": "ふつう補強されている"
+     },
+     {
+      "role": "M",
+      "en": "with steel bars,",
+      "ja": "鉄筋で"
+     },
+     {
+      "role": "M",
+      "en": "which make it stronger in the short term but can rust when water enters cracks.",
+      "ja": "鉄筋は短期的には強度を増すが、ひびに水が入るとさびることがある",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その鉄筋は"
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "〜にする"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "コンクリートを"
+       },
+       {
+        "role": "C",
+        "en": "stronger",
+        "ja": "より強く"
+       },
+       {
+        "role": "M",
+        "en": "in the short term",
+        "ja": "短期間では"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "V",
+        "en": "can rust",
+        "ja": "さびることがある"
+       },
+       {
+        "role": "M",
+        "en": "when water enters cracks",
+        "ja": "水が割れ目に入ると",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜すると"
+         },
+         {
+          "role": "S",
+          "en": "water",
+          "ja": "水が"
+         },
+         {
+          "role": "V",
+          "en": "enters",
+          "ja": "入る"
+         },
+         {
+          "role": "O",
+          "en": "cracks",
+          "ja": "ひびに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "which の先行詞は steel bars(動詞が複数の make)。which 節の中で make it stronger と can rust が but で対比される。",
+    "ja": "一方、現代のコンクリートはふつう鉄筋で補強されており、鉄筋は短い期間では強度を高めるが、ひびから水が入るとさびることがある。",
+    "points": [
+     {
+      "label": "by contrast",
+      "text": "対比を示すつなぎの言葉",
+      "chapter": "preposition"
+     },
+     {
+      "label": "make O C",
+      "text": "鉄筋が「コンクリートをより強くする」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "As the steel rusts, it expands and causes the concrete around it to break apart.",
+    "pattern": "第1文型と第5文型(SV + SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As the steel rusts,",
+      "ja": "鉄がさびるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "the steel",
+        "ja": "鋼鉄が"
+       },
+       {
+        "role": "V",
+        "en": "rusts",
+        "ja": "さびる"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "expands",
+      "ja": "膨張する"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "causes",
+      "ja": "引き起こす"
+     },
+     {
+      "role": "O",
+      "en": "the concrete around it",
+      "ja": "その周りのコンクリートが",
+      "children": [
+       {
+        "role": "M",
+        "en": "around it",
+        "ja": "その周囲の",
+        "note": "concrete を修飾"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "to break apart.",
+      "ja": "ばらばらに割れることを"
+     }
+    ],
+    "structure": "it は the steel。expands と causes が並び、cause O to do の形で破壊の過程を述べる。",
+    "ja": "鉄はさびると膨らみ、周囲のコンクリートを割ってしまう。",
+    "points": [
+     {
+      "label": "cause O to do",
+      "text": "「O が〜する原因となる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比例の as",
+      "text": "さびの進行と同時に膨張が進む",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A study published in 2023 found another surprising feature.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A study published in 2023",
+      "ja": "2023年に発表された研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "published in 2023",
+        "ja": "2023年に公表された",
+        "note": "A study を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "見つけた"
+     },
+     {
+      "role": "O",
+      "en": "another surprising feature.",
+      "ja": "もう1つの驚くべき特徴を"
+     }
+    ],
+    "structure": "published は過去分詞で、述語は found。第3段落の導入の文。",
+    "ja": "2023年に発表されたある研究は、さらに意外な特徴を突き止めた。",
+    "points": [
+     {
+      "label": "分詞と過去形の区別",
+      "text": "published は「発表された」、found が述語",
+      "chapter": "participle"
+     },
+     {
+      "label": "another",
+      "text": "前に述べた特徴に加えて「もう1つの」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Roman concrete contains small white lumps of lime that had long been thought to be the result of poor mixing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Roman concrete",
+      "ja": "ローマのコンクリートは"
+     },
+     {
+      "role": "V",
+      "en": "contains",
+      "ja": "含んでいる"
+     },
+     {
+      "role": "O",
+      "en": "small white lumps of lime that had long been thought to be the result of poor mixing.",
+      "ja": "長い間、混ぜ方が不十分な結果だと考えられてきた小さな白い石灰の塊を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of lime",
+        "ja": "石灰の",
+        "note": "lumps の材質"
+       },
+       {
+        "role": "M",
+        "en": "that had long been thought to be the result of poor mixing",
+        "ja": "長く混合不良の産物とされていた",
+        "note": "lumps を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "had long been thought",
+          "ja": "長い間考えられていた"
+         },
+         {
+          "role": "C",
+          "en": "to be the result of poor mixing",
+          "ja": "下手な混ぜ方の結果であると"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "目的語の lumps に of lime と that 節がかかる。that 節は think O to be C の受動態。",
+    "ja": "ローマのコンクリートには小さな白い石灰の塊が含まれているが、これは長らく、混ぜ方が雑だったためだと考えられていた。",
+    "points": [
+     {
+      "label": "be thought to be",
+      "text": "「〜だと考えられている」",
+      "chapter": "voice"
+     },
+     {
+      "label": "過去完了の受動態",
+      "text": "今回の研究より前までずっとそう思われていた",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "However, researchers concluded that these lumps were created deliberately by mixing lime at high temperatures.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "concluded",
+      "ja": "結論づけた"
+     },
+     {
+      "role": "O",
+      "en": "that these lumps were created deliberately by mixing lime at high temperatures.",
+      "ja": "これらの塊は高温で石灰を混ぜることで意図的に作られたと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these lumps",
+        "ja": "この塊は"
+       },
+       {
+        "role": "V",
+        "en": "were created",
+        "ja": "作られた"
+       },
+       {
+        "role": "M",
+        "en": "deliberately",
+        "ja": "わざと"
+       },
+       {
+        "role": "M",
+        "en": "by mixing lime at high temperatures",
+        "ja": "石灰を高温で混ぜることによって",
+        "children": [
+         {
+          "role": "V",
+          "en": "mixing",
+          "ja": "混ぜること"
+         },
+         {
+          "role": "O",
+          "en": "lime",
+          "ja": "石灰を"
+         },
+         {
+          "role": "M",
+          "en": "at high temperatures",
+          "ja": "高温で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "However で従来の考え(混ぜ方の失敗)を否定し、that 節で新しい結論を示す。",
+    "ja": "ところが研究者は、この塊は石灰を高温で混ぜることで意図的に作られたものだと結論づけた。",
+    "points": [
+     {
+      "label": "deliberately",
+      "text": "「意図的に」。前の poor mixing(偶然の失敗)との対比の鍵",
+      "chapter": "adverb"
+     },
+     {
+      "label": "at + 温度",
+      "text": "温度は at で示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When cracks form and water enters, the lime in these lumps dissolves and then forms new minerals that seal the cracks.",
+    "pattern": "SV + SVO(1つの主語に動詞2つ)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When cracks form and water enters,",
+      "ja": "ひびができて水が入ると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "cracks",
+        "ja": "ひびが"
+       },
+       {
+        "role": "V",
+        "en": "form",
+        "ja": "できる",
+        "note": "自動詞"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "water",
+        "ja": "水が"
+       },
+       {
+        "role": "V",
+        "en": "enters",
+        "ja": "入る"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the lime in these lumps",
+      "ja": "この塊の中の石灰が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in these lumps",
+        "ja": "塊に含まれる",
+        "note": "lime を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "dissolves",
+      "ja": "溶ける"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "その後"
+     },
+     {
+      "role": "V",
+      "en": "forms",
+      "ja": "作る"
+     },
+     {
+      "role": "O",
+      "en": "new minerals that seal the cracks.",
+      "ja": "ひびをふさぐ新しい鉱物を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that seal the cracks",
+        "ja": "割れ目を密封する",
+        "note": "minerals を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "seal",
+          "ja": "ふさぐ"
+         },
+         {
+          "role": "O",
+          "en": "the cracks",
+          "ja": "ひびを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の中は S V and S V。主節は the lime に dissolves と forms の2つの述語が続き、修復の順序を示す。",
+    "ja": "ひびが生じて水が入り込むと、塊の中の石灰が溶け、ひびをふさぐ新しい鉱物ができる。",
+    "points": [
+     {
+      "label": "自動詞の form",
+      "text": "cracks form は「ひびができる」、後の forms minerals は他動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "仕組みを述べる現在形",
+      "text": "いつでも起こる性質なので現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In other words, the concrete could repair itself.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In other words,",
+      "ja": "つまり、"
+     },
+     {
+      "role": "S",
+      "en": "the concrete",
+      "ja": "そのコンクリートは"
+     },
+     {
+      "role": "V",
+      "en": "could repair",
+      "ja": "修復できた"
+     },
+     {
+      "role": "O",
+      "en": "itself.",
+      "ja": "自分自身を"
+     }
+    ],
+    "structure": "In other words は前の文の仕組みを一言で言い換える。could は「〜することができた」。",
+    "ja": "つまり、このコンクリートは自己修復できたのである。",
+    "points": [
+     {
+      "label": "再帰代名詞 itself",
+      "text": "主語と目的語が同じ物なので itself",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "in other words",
+      "text": "言い換えの合図。要点がここにまとまる"
+     }
+    ]
+   },
+   {
+    "en": "To test this idea, the researchers made concrete using the Roman method, deliberately cracked it, and allowed water to flow through.",
+    "pattern": "SVO + SVO + SVOC(1つの主語に動詞3つ)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To test this idea,",
+      "ja": "この考えを検証するために、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To test",
+        "ja": "確かめるために"
+       },
+       {
+        "role": "O",
+        "en": "this idea",
+        "ja": "この仮説を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "made",
+      "ja": "作り"
+     },
+     {
+      "role": "O",
+      "en": "concrete",
+      "ja": "コンクリートを"
+     },
+     {
+      "role": "M",
+      "en": "using the Roman method,",
+      "ja": "ローマの方法を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "用いて"
+       },
+       {
+        "role": "O",
+        "en": "the Roman method",
+        "ja": "ローマ式の製法を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "deliberately cracked",
+      "ja": "わざとひびを入れ"
+     },
+     {
+      "role": "O",
+      "en": "it,",
+      "ja": "それに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "allowed",
+      "ja": "させた"
+     },
+     {
+      "role": "O",
+      "en": "water",
+      "ja": "水が"
+     },
+     {
+      "role": "C",
+      "en": "to flow through.",
+      "ja": "通り抜けるのを"
+     }
+    ],
+    "structure": "A, B, and C の形で made, cracked, allowed の3つの過去形が実験の手順を順に示す。allow O to do の through は「そのひびを通って」。",
+    "ja": "この考えを確かめるため、研究者はローマの製法でコンクリートを作り、わざとひびを入れて、そこに水を流した。",
+    "points": [
+     {
+      "label": "3つの動詞の並列",
+      "text": "出来事を起こった順に並べる",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "allow O to do",
+      "text": "ここは「水が流れるままにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Within about two weeks, the cracks had sealed completely, while a sample made without the lime lumps continued to let water through.",
+    "pattern": "SV, SVOC(while による対比)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Within about two weeks,",
+      "ja": "約2週間以内に、"
+     },
+     {
+      "role": "S",
+      "en": "the cracks",
+      "ja": "ひびは"
+     },
+     {
+      "role": "V",
+      "en": "had sealed",
+      "ja": "ふさがってしまった"
+     },
+     {
+      "role": "M",
+      "en": "completely,",
+      "ja": "完全に"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方、"
+     },
+     {
+      "role": "S",
+      "en": "a sample made without the lime lumps",
+      "ja": "石灰の塊なしで作った試料は",
+      "children": [
+       {
+        "role": "M",
+        "en": "made without the lime lumps",
+        "ja": "石灰の塊を入れずに作られた",
+        "note": "sample を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "continued to let",
+      "ja": "通し続けた"
+     },
+     {
+      "role": "O",
+      "en": "water",
+      "ja": "水を"
+     },
+     {
+      "role": "C",
+      "en": "through.",
+      "ja": "通過させて"
+     }
+    ],
+    "structure": "while の前後で、塊ありの結果と塊なしの比較実験を対比する。made は過去分詞で、述語は continued。let water through は「水を通す」。",
+    "ja": "約2週間のうちにひびは完全にふさがったが、石灰の塊を含まずに作った試料は水を通し続けた。",
+    "points": [
+     {
+      "label": "自動詞の seal",
+      "text": "ここの sealed は「(ひびが)ふさがる」。過去完了で、その期間内に完了したことを表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "let O through",
+      "text": "「O を通す」",
+      "chapter": "verb"
+     },
+     {
+      "label": "過去分詞 made",
+      "text": "a sample (which was) made …",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "These discoveries have attracted interest from engineers who are looking for ways to make modern concrete more durable and environmentally friendly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These discoveries",
+      "ja": "これらの発見は"
+     },
+     {
+      "role": "V",
+      "en": "have attracted",
+      "ja": "引きつけている"
+     },
+     {
+      "role": "O",
+      "en": "interest",
+      "ja": "関心を"
+     },
+     {
+      "role": "M",
+      "en": "from engineers who are looking for ways to make modern concrete more durable and environmentally friendly.",
+      "ja": "現代のコンクリートをより長持ちし環境にやさしくする方法を探す技術者から",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are looking for ways to make modern concrete more durable and environmentally friendly",
+        "ja": "改良法を探している",
+        "note": "engineers を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その技術者は"
+         },
+         {
+          "role": "V",
+          "en": "are looking for",
+          "ja": "探している"
+         },
+         {
+          "role": "O",
+          "en": "ways to make modern concrete more durable and environmentally friendly",
+          "ja": "現代のコンクリートを耐久性が高く環境に配慮したものにする方法を",
+          "children": [
+           {
+            "role": "M",
+            "en": "to make modern concrete more durable and environmentally friendly",
+            "ja": "より丈夫で環境によくするための",
+            "note": "ways を修飾する不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "interest from A(A からの関心)の A に長い関係詞節が付く。make O C の C は more durable と environmentally friendly。",
+    "ja": "これらの発見は、現代のコンクリートをより耐久性が高く環境にやさしいものにする方法を模索する技術者の関心を集めている。",
+    "points": [
+     {
+      "label": "ways to do",
+      "text": "「〜する方法」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "make O C",
+      "text": "O = modern concrete、C = 形容詞2つ",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "The production of cement, a key ingredient in modern concrete, is responsible for around eight percent of global carbon dioxide emissions.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The production of cement, a key ingredient in modern concrete,",
+      "ja": "現代のコンクリートの主要な材料であるセメントの生産は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of cement",
+        "ja": "セメントの"
+       },
+       {
+        "role": "同格",
+        "en": "a key ingredient in modern concrete",
+        "ja": "現代コンクリートの重要な成分である",
+        "note": "cement の言い換え"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "responsible for around eight percent of global carbon dioxide emissions.",
+      "ja": "世界の二酸化炭素排出量の約8%の原因",
+      "children": [
+       {
+        "role": "M",
+        "en": "for around eight percent of global carbon dioxide emissions",
+        "ja": "世界の CO2 排出の約8%について"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は The production(単数)で、コンマに挟まれた同格が cement を説明する。",
+    "ja": "現代のコンクリートの主原料であるセメントの製造は、世界の二酸化炭素排出量の約8%を占めている。",
+    "points": [
+     {
+      "label": "be responsible for",
+      "text": "「〜の原因となっている」。割合を言うときは「占める」と訳せる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "同格",
+      "text": "名詞をコンマの後で別の名詞により説明する",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "If buildings lasted longer, less concrete would need to be produced.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If buildings lasted longer,",
+      "ja": "建物がもっと長持ちすれば、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "buildings",
+        "ja": "建物が"
+       },
+       {
+        "role": "V",
+        "en": "lasted",
+        "ja": "もつ",
+        "note": "仮定法過去"
+       },
+       {
+        "role": "M",
+        "en": "longer",
+        "ja": "より長く"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "less concrete",
+      "ja": "より少ないコンクリートが"
+     },
+     {
+      "role": "V",
+      "en": "would need to be produced.",
+      "ja": "生産されれば済むだろう"
+     }
+    ],
+    "structure": "仮定法過去。現実には建物の寿命は短いが、もし長ければ、と想定している。would need to be produced は「作られる必要がある」の受動。",
+    "ja": "建物がもっと長持ちすれば、作らなければならないコンクリートの量は減るだろう。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "If S 過去形, S would 原形。形は過去でも現在の話",
+      "chapter": "mood"
+     },
+     {
+      "label": "less + 不可算名詞",
+      "text": "concrete は数えないので fewer ではなく less",
+      "chapter": "comparison"
+     },
+     {
+      "label": "need to be done",
+      "text": "「〜される必要がある」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some companies are now experimenting with materials inspired by Roman techniques, although adapting ancient methods to modern construction standards remains a challenge.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "M",
+      "en": "are now experimenting with materials inspired by Roman techniques,",
+      "ja": "今ではローマの技術に着想を得た材料を実験している",
+      "children": [
+       {
+        "role": "V",
+        "en": "are now experimenting with",
+        "ja": "現在試している"
+       },
+       {
+        "role": "O",
+        "en": "materials inspired by Roman techniques",
+        "ja": "ローマの技法に触発された素材を",
+        "children": [
+         {
+          "role": "M",
+          "en": "inspired by Roman techniques",
+          "ja": "ローマの技術にヒントを得た",
+          "note": "materials を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although adapting ancient methods to modern construction standards remains a challenge.",
+      "ja": "もっとも、古代の方法を現代の建築基準に合わせることは依然課題だ",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "adapting ancient methods to modern construction standards",
+        "ja": "古代の工法を現代の建設基準に適合させることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "adapting",
+          "ja": "合わせること"
+         },
+         {
+          "role": "O",
+          "en": "ancient methods",
+          "ja": "昔の方法を"
+         },
+         {
+          "role": "M",
+          "en": "to modern construction standards",
+          "ja": "今の建築の基準に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "remains",
+        "ja": "依然として〜である"
+       },
+       {
+        "role": "C",
+        "en": "a challenge",
+        "ja": "難題"
+       }
+      ]
+     }
+    ],
+    "structure": "although 節の主語は standards までの長い動名詞句で、述語は remains。",
+    "ja": "古代の手法を現代の建築基準に合わせるのはまだ難しいものの、ローマの技術にヒントを得た材料を試している企業もある。",
+    "points": [
+     {
+      "label": "adapt A to B",
+      "text": "「A を B に適合させる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "remain + 名詞",
+      "text": "「依然として〜のままだ」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Roman concrete was also weaker than modern concrete when first made, so it may not be suitable for tall buildings.",
+    "pattern": "SVC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Roman concrete",
+      "ja": "ローマのコンクリートは"
+     },
+     {
+      "role": "M",
+      "en": "was also weaker than modern concrete when first made,",
+      "ja": "作った直後は現代のものより弱くもあった",
+      "children": [
+       {
+        "role": "V",
+        "en": "was also",
+        "ja": "また〜だった"
+       },
+       {
+        "role": "C",
+        "en": "weaker than modern concrete",
+        "ja": "現代のコンクリートより弱い"
+       },
+       {
+        "role": "M",
+        "en": "when first made",
+        "ja": "作られた当初は",
+        "note": "when (it was) first made の省略",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜の時"
+         },
+         {
+          "role": "V",
+          "en": "made",
+          "ja": "作られた"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "may not be",
+      "ja": "ないかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "suitable for tall buildings.",
+      "ja": "高層建築に適して"
+     }
+    ],
+    "structure": "also は前の文の「課題」にもう1つの弱点を足す。when first made は主語と be 動詞の省略。",
+    "ja": "また、ローマのコンクリートは打設した当初の強度が現代のものより低かったため、高層の建物には向かないかもしれない。",
+    "points": [
+     {
+      "label": "when + 過去分詞",
+      "text": "when it was first made の it was を省いた形",
+      "chapter": "participle"
+     },
+     {
+      "label": "結果の so",
+      "text": "「だから」と帰結を導く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Engineers are therefore exploring ways to combine Roman ideas with modern materials rather than simply copying ancient recipes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "M",
+      "en": "are therefore exploring ways to combine Roman ideas with modern materials rather than simply copying ancient recipes.",
+      "ja": "そのため、古代の配合をそのまま真似るのではなく、ローマの発想と現代の材料を組み合わせる方法を探っている",
+      "children": [
+       {
+        "role": "V",
+        "en": "are therefore exploring",
+        "ja": "したがって探っている"
+       },
+       {
+        "role": "O",
+        "en": "ways to combine Roman ideas with modern materials",
+        "ja": "ローマの考え方を現代の素材と合わせる方法を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to combine Roman ideas with modern materials",
+          "ja": "古代の知恵と今の材料を結びつける",
+          "note": "ways を修飾する不定詞"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than simply copying ancient recipes",
+        "ja": "単に昔の配合を模倣するのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "copying",
+          "ja": "まねること"
+         },
+         {
+          "role": "O",
+          "en": "ancient recipes",
+          "ja": "古代の調合法を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "therefore は前の2文(基準への適合と強度の問題)を理由とする。combine A with B と rather than doing の組み合わせ。",
+    "ja": "そのため技術者たちは、古代の製法をただ模倣するのではなく、ローマの知恵を現代の材料に生かす方法を探っている。",
+    "points": [
+     {
+      "label": "rather than + 動名詞",
+      "text": "「〜するのではなく」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "therefore",
+      "text": "「したがって」。文中に置かれる接続副詞",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

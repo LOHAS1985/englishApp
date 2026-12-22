@@ -1,0 +1,751 @@
+{
+ "id": "r0124",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent years, some people have chosen to live in \"tiny houses,\" homes that are usually smaller than 40 square meters.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年、"
+     },
+     {
+      "role": "S",
+      "en": "some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "have chosen",
+      "ja": "選ぶようになった"
+     },
+     {
+      "role": "O",
+      "en": "to live in \"tiny houses,\"",
+      "ja": "「タイニーハウス」に住むことを",
+      "note": "不定詞の名詞的用法",
+      "children": [
+       {
+        "role": "V",
+        "en": "to live",
+        "ja": "住むこと"
+       },
+       {
+        "role": "M",
+        "en": "in \"tiny houses,\"",
+        "ja": "小さな家に"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "homes that are usually smaller than 40 square meters.",
+      "ja": "つまり通常40平方メートル未満の住宅に",
+      "note": "tiny houses を言い換えて定義する",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are usually smaller than 40 square meters",
+        "ja": "ふつう40平方メートルより小さい",
+        "note": "homes を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その家は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "usually smaller than 40 square meters",
+          "ja": "たいてい40平方メートルより小さい"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have chosen to do。\"tiny houses,\" の後の homes ... は同格で、用語の意味をその場で説明している。",
+    "ja": "近年、「タイニーハウス」、つまりふつう40平方メートル未満の小さな家に住むことを選ぶ人が出てきている。",
+    "points": [
+     {
+      "label": "同格の言い換え",
+      "text": "コンマの後の名詞が、前の用語の定義になる。「すなわち」と読む",
+      "chapter": "sentence"
+     },
+     {
+      "label": "choose to do",
+      "text": "「〜することにする」。目的語は不定詞で、動名詞は使わない",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "For many owners, the main reason is cost.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many owners,",
+      "ja": "多くの所有者にとって、"
+     },
+     {
+      "role": "S",
+      "en": "the main reason",
+      "ja": "主な理由は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "cost.",
+      "ja": "費用"
+     }
+    ],
+    "structure": "the main reason の後に「小さな家を選ぶ理由」を補って読む。cost は冠詞なしで「費用の面」。",
+    "ja": "多くの持ち主にとって、一番の理由は費用である。",
+    "points": [
+     {
+      "label": "理由の省略",
+      "text": "reason (for choosing tiny houses) のように、前の文から分かる内容は省かれる",
+      "chapter": "sentence"
+     },
+     {
+      "label": "無冠詞の cost",
+      "text": "抽象的に「費用(の問題)」を指すときは冠詞を付けない",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Tiny houses are much cheaper to build than regular homes, allowing owners to avoid large mortgages and spend more money on travel or hobbies.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tiny houses",
+      "ja": "タイニーハウスは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "much cheaper to build than regular homes,",
+      "ja": "普通の家より建てるのがずっと安く、",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "ずっと",
+        "note": "比較級の強調"
+       },
+       {
+        "role": "M",
+        "en": "to build",
+        "ja": "建てるのに",
+        "note": "不定詞が cheaper を限定する(Tiny houses が build の目的語の関係)"
+       },
+       {
+        "role": "M",
+        "en": "than regular homes",
+        "ja": "通常の住宅より",
+        "note": "比較の相手"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "allowing owners to avoid large mortgages and spend more money on travel or hobbies.",
+      "ja": "そのため所有者は多額の住宅ローンを避け、旅行や趣味により多くのお金を使える",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "可能にして"
+       },
+       {
+        "role": "O",
+        "en": "owners",
+        "ja": "持ち主が"
+       },
+       {
+        "role": "C",
+        "en": "to avoid large mortgages and spend more money on travel or hobbies",
+        "ja": "大きな住宅ローンを避けて、旅行や趣味にもっと使うことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to avoid",
+          "ja": "避けること"
+         },
+         {
+          "role": "O",
+          "en": "large mortgages",
+          "ja": "多額の住宅ローンを"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "spend",
+          "ja": "使うこと",
+          "note": "to は省略"
+         },
+         {
+          "role": "O",
+          "en": "more money",
+          "ja": "より多くのお金を"
+         },
+         {
+          "role": "M",
+          "en": "on travel or hobbies",
+          "ja": "旅行や趣味に",
+          "note": "spend A on B"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S are cheaper to build than ..., allowing ...。コンマ+allowing は前の「安い」という内容を受けて、その結果を述べる。",
+    "ja": "タイニーハウスは通常の住宅よりはるかに安く建てられるため、持ち主は多額のローンを抱えずに済み、旅行や趣味により多くのお金を使える。",
+    "points": [
+     {
+      "label": "形容詞 + to do",
+      "text": "cheap to build は「建てるのが安い」。主語が build される側",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": ", allowing ... は which allows ... に近く、「それで〜できる」と読み下す",
+      "chapter": "participle"
+     },
+     {
+      "label": "spend A on B",
+      "text": "「B に A を使う」。前置詞は on",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Others are attracted by the idea of a simpler lifestyle.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "他の人々は",
+      "note": "= other people。For many owners の「費用」派との対比"
+     },
+     {
+      "role": "V",
+      "en": "are attracted",
+      "ja": "引きつけられる",
+      "note": "受動態"
+     },
+     {
+      "role": "M",
+      "en": "by the idea of a simpler lifestyle.",
+      "ja": "より簡素な暮らしという考えに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a simpler lifestyle",
+        "ja": "もっとシンプルな生活という",
+        "note": "idea の内容を示す同格の of"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。by 以下が引きつけるもの。能動態にすれば The idea attracts others.",
+    "ja": "より簡素な暮らしという考え方に魅力を感じる人もいる。",
+    "points": [
+     {
+      "label": "be attracted by",
+      "text": "「〜に魅力を感じる」。感情は受動態で表すことが多い",
+      "chapter": "voice"
+     },
+     {
+      "label": "others",
+      "text": "前の many owners に対して「別の人たちは」。the others(残り全員)ではない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Living in a small space forces people to own fewer possessions, which many say reduces stress.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Living in a small space",
+      "ja": "狭い空間で暮らすことは",
+      "note": "動名詞句が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Living",
+        "ja": "暮らすこと"
+       },
+       {
+        "role": "M",
+        "en": "in a small space",
+        "ja": "狭い場所で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "forces",
+      "ja": "〜させる"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人に"
+     },
+     {
+      "role": "C",
+      "en": "to own fewer possessions,",
+      "ja": "より少ない持ち物を持つことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to own",
+        "ja": "所有すること"
+       },
+       {
+        "role": "O",
+        "en": "fewer possessions",
+        "ja": "より少ない所有物を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which many say reduces stress.",
+      "ja": "多くの人が言うには、そのことがストレスを減らす",
+      "note": "前の内容を受ける非制限の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "reduces の主語。先行詞は「持ち物が少なくなること」"
+       },
+       {
+        "role": "挿入",
+        "en": "many say",
+        "ja": "多くの人が言うには",
+        "note": "which と reduces の間にはさまる(連鎖関係詞)"
+       },
+       {
+        "role": "V",
+        "en": "reduces",
+        "ja": "減らす",
+        "note": "主語 which は単数扱い"
+       },
+       {
+        "role": "O",
+        "en": "stress",
+        "ja": "ストレスを"
+       }
+      ]
+     }
+    ],
+    "structure": "force O to do(O に〜せざるをえなくする)の後に , which。which many say reduces は「which reduces stress」に many say が割り込んだ形で、reduces の主語は many ではなく which。",
+    "ja": "狭い空間で暮らすと持ち物を減らさざるをえなくなるが、多くの人はそれがストレスの軽減になると言う。",
+    "points": [
+     {
+      "label": "連鎖関係詞節",
+      "text": "which + S say + V の形では say の主語をいったん外すと構造が見える。reduces に -s があるのは which が単数扱いだから",
+      "chapter": "relative"
+     },
+     {
+      "label": "force O to do",
+      "text": "「O に無理に〜させる」。ここは「〜せざるをえなくなる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Tiny houses also use less energy for heating and cooling.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tiny houses",
+      "ja": "タイニーハウスは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "less energy",
+      "ja": "より少ないエネルギーを"
+     },
+     {
+      "role": "M",
+      "en": "for heating and cooling.",
+      "ja": "暖房と冷房に",
+      "children": [
+       {
+        "role": "M",
+        "en": "heating and cooling",
+        "ja": "暖めることと冷やすこと",
+        "note": "for の後の動名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "also で利点を追加する単文。less の比較相手(普通の家)は前の文脈から省略。",
+    "ja": "タイニーハウスは冷暖房に使うエネルギーも少なくて済む。",
+    "points": [
+     {
+      "label": "less + 不可算名詞",
+      "text": "energy は数えられないので fewer ではなく less",
+      "chapter": "comparison"
+     },
+     {
+      "label": "for + 動名詞",
+      "text": "用途を表し「暖房や冷房のために」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "However, some people find that living in such a small space is more difficult than they expected, especially for families with children.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "〜と分かる・感じる"
+     },
+     {
+      "role": "O",
+      "en": "that living in such a small space is more difficult than they expected,",
+      "ja": "こんな狭い空間で暮らすのは予想以上に大変だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "living in such a small space",
+        "ja": "これほど狭い場所で暮らすことは",
+        "note": "動名詞句"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more difficult than they expected",
+        "ja": "思っていたより難しい",
+        "children": [
+         {
+          "role": "M",
+          "en": "than they expected",
+          "ja": "彼らが予想したより",
+          "note": "expected の後の「難しさ」は省略"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "especially for families with children.",
+      "ja": "特に子どものいる家族にとっては",
+      "children": [
+       {
+        "role": "M",
+        "en": "with children",
+        "ja": "子どもを持つ",
+        "note": "families を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "find that S is C の that 節で、主語は living ... space。especially 以下は、大変さが特に当てはまる対象を付け足す。",
+    "ja": "しかし、これほど狭い家での暮らしは思っていたより大変で、特に子どものいる家庭ではそうだと感じる人もいる。",
+    "points": [
+     {
+      "label": "such a + 形容詞 + 名詞",
+      "text": "such a small space の語順。so small a space とも言える",
+      "chapter": "adjective"
+     },
+     {
+      "label": "than they expected",
+      "text": "「予想したより」。than の後に S+V を置く比較",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Another challenge is finding a place to build.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another challenge",
+      "ja": "もう1つの難題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "finding a place to build.",
+      "ja": "建てる場所を見つけること",
+      "note": "動名詞が補語",
+      "children": [
+       {
+        "role": "V",
+        "en": "finding",
+        "ja": "見つけること"
+       },
+       {
+        "role": "O",
+        "en": "a place to build",
+        "ja": "建てるための場所を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to build",
+          "ja": "建てる",
+          "note": "place を修飾する不定詞の形容詞的用法"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is doing の形だが、進行形ではなく「S = 〜すること」。a place to build は「(家を)建てる場所」。",
+    "ja": "もう1つの問題は、建てる場所を見つけることである。",
+    "points": [
+     {
+      "label": "補語の動名詞",
+      "text": "is finding は「見つけているところ」ではなく「見つけることだ」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "名詞 + to do",
+      "text": "a place to build は「建てるための場所」。build の目的語 house は省略",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In many areas, local regulations set minimum sizes for houses, making it illegal to live in a tiny house permanently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many areas,",
+      "ja": "多くの地域では、"
+     },
+     {
+      "role": "S",
+      "en": "local regulations",
+      "ja": "地元の規制が"
+     },
+     {
+      "role": "V",
+      "en": "set",
+      "ja": "定めている"
+     },
+     {
+      "role": "O",
+      "en": "minimum sizes for houses,",
+      "ja": "住宅の最小面積を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for houses",
+        "ja": "住宅の",
+        "note": "sizes を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "making it illegal to live in a tiny house permanently.",
+      "ja": "その結果、タイニーハウスに定住することは違法になる",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "〜にして"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(後ろの不定詞を受ける)"
+       },
+       {
+        "role": "C",
+        "en": "illegal",
+        "ja": "違法に"
+       },
+       {
+        "role": "真O",
+        "en": "to live in a tiny house permanently",
+        "ja": "タイニーハウスに恒久的に住むことを"
+       }
+      ]
+     }
+    ],
+    "structure": "S set O, making it C to do。making の後は「仮目的語 it + 補語 + 真の目的語 to do」。",
+    "ja": "多くの地域では条例で住宅の最小面積が定められており、そのためタイニーハウスに定住することは違法になる。",
+    "points": [
+     {
+      "label": "make it C to do",
+      "text": "it は形式目的語で、to 以下が中身。「〜することを C にする」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": "making の意味上の主語は前の内容全体(規制があること)",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have begun to relax their rules, hoping that tiny houses can help address the shortage of affordable housing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to relax their rules,",
+      "ja": "規則を緩和することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to relax",
+        "ja": "緩めること"
+       },
+       {
+        "role": "O",
+        "en": "their rules",
+        "ja": "自分たちの規則を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "hoping that tiny houses can help address the shortage of affordable housing.",
+      "ja": "タイニーハウスが手頃な住宅の不足を解消する助けになることを期待して",
+      "note": "分詞構文(付帯状況・理由)",
+      "children": [
+       {
+        "role": "V",
+        "en": "hoping",
+        "ja": "期待しながら"
+       },
+       {
+        "role": "O",
+        "en": "that tiny houses can help address the shortage of affordable housing",
+        "ja": "タイニーハウスが住宅不足への対処に役立つと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "tiny houses",
+          "ja": "小さな家が"
+         },
+         {
+          "role": "V",
+          "en": "can help address",
+          "ja": "対処するのを助けうる",
+          "note": "help + 原形"
+         },
+         {
+          "role": "O",
+          "en": "the shortage of affordable housing",
+          "ja": "手の届く住宅の不足に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have begun to do, hoping that ...。hoping の主語は Some cities で、規則を緩和する理由を述べる。",
+    "ja": "タイニーハウスが手頃な住宅の不足を和らげる一助になることを期待して、規制を緩め始めた都市もある。",
+    "points": [
+     {
+      "label": "hoping that",
+      "text": "「〜を期待して」。分詞構文で動機を添える",
+      "chapter": "participle"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help (to) address は「対処するのに役立つ」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

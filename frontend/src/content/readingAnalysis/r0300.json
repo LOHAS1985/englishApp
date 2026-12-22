@@ -1,0 +1,2166 @@
+{
+ "id": "r0300",
+ "paragraphs": [
+  [
+   {
+    "en": "Taxes on sugary drinks have spread quickly in recent years.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Taxes on sugary drinks",
+      "ja": "甘い飲料にかける税は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on sugary drinks",
+        "ja": "砂糖の多い飲み物に対する",
+        "note": "Taxes の対象を示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have spread",
+      "ja": "広がってきた"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "急速に",
+      "note": "spread の様子"
+     },
+     {
+      "role": "M",
+      "en": "in recent years.",
+      "ja": "ここ数年で"
+     }
+    ],
+    "structure": "単文。主語は Taxes(複数)で、drinks ではない。spread はここでは自動詞で、過去分詞も同じ形。",
+    "ja": "近年、加糖飲料への課税は急速に広がっている。",
+    "points": [
+     {
+      "label": "spread の活用",
+      "text": "spread - spread - spread と変化しない。have があるので過去分詞だと分かる",
+      "chapter": "verb"
+     },
+     {
+      "label": "現在完了と in recent years",
+      "text": "数年前から今までの広がりの推移を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Governments that introduce them argue that a small charge on sweetened beverages can discourage consumption and raise funds for health programs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments that introduce them",
+      "ja": "それを導入する政府は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that introduce them",
+        "ja": "それらを導入する",
+        "note": "Governments を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その政府は"
+         },
+         {
+          "role": "V",
+          "en": "introduce",
+          "ja": "導入する"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらの税を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a small charge on sweetened beverages can discourage consumption and raise funds for health programs.",
+      "ja": "加糖飲料への少額の負担が消費を抑え、健康事業の資金も集められると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a small charge on sweetened beverages",
+        "ja": "甘味を加えた飲料へのわずかな課金は",
+        "children": [
+         {
+          "role": "M",
+          "en": "on sweetened beverages",
+          "ja": "甘くした飲み物にかかる",
+          "note": "charge を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can discourage",
+        "ja": "抑えることができる"
+       },
+       {
+        "role": "O",
+        "en": "consumption",
+        "ja": "消費を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "raise",
+        "ja": "集める",
+        "note": "can が共通してかかるので原形"
+       },
+       {
+        "role": "O",
+        "en": "funds for health programs.",
+        "ja": "保健事業のための資金を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for health programs.",
+          "ja": "健康に関する施策向けの",
+          "note": "funds の使い道"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語(Governments + 関係詞節)の後、argue の目的語が that 節。節の中は can discourage A and (can) raise B の並列。",
+    "ja": "これらの税を導入する政府は、加糖飲料にわずかな負担金を課すことで消費を抑え、保健事業の財源も得られると主張している。",
+    "points": [
+     {
+      "label": "discourage の働き",
+      "text": "「〜する気をそぐ」から「抑制する」。discourage A from doing の形もある",
+      "chapter": "verb"
+     },
+     {
+      "label": "助動詞の共有",
+      "text": "can は discourage と raise の両方にかかる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "The idea draws on a simple logic: when something becomes more expensive, people buy less of it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "draws on",
+      "ja": "依拠している"
+     },
+     {
+      "role": "O",
+      "en": "a simple logic:",
+      "ja": "単純な理屈に"
+     },
+     {
+      "role": "同格",
+      "en": "when something becomes more expensive, people buy less of it.",
+      "ja": "つまり、何かが値上がりすると人はそれを買う量を減らすという",
+      "note": "コロンの後で logic の中身を述べる",
+      "children": [
+       {
+        "role": "M",
+        "en": "when something becomes more expensive,",
+        "ja": "何かがより高くなると",
+        "note": "時・条件の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜すると"
+         },
+         {
+          "role": "S",
+          "en": "something",
+          "ja": "あるものが"
+         },
+         {
+          "role": "V",
+          "en": "becomes",
+          "ja": "なる"
+         },
+         {
+          "role": "C",
+          "en": "more expensive,",
+          "ja": "より高価に"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々は"
+       },
+       {
+        "role": "V",
+        "en": "buy",
+        "ja": "買う"
+       },
+       {
+        "role": "O",
+        "en": "less of it.",
+        "ja": "それをより少ない量だけ",
+        "note": "less は「より少ない量」という代名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後、コロン以下が O の具体的な内容。コロンの後は when 節 + 主節という完全な文。",
+    "ja": "この考えは単純な理屈に基づいている。物が高くなれば、人はそれを買う量を減らすというものだ。",
+    "points": [
+     {
+      "label": "draw on",
+      "text": "「〜を頼りにする、〜を利用する」。根拠や経験を引き出すイメージ",
+      "chapter": "verb"
+     },
+     {
+      "label": "less of it",
+      "text": "less は little の比較級。of it で「そのもののうちの少ない量」となる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Early supporters expected that a tax would produce clear health benefits within a few years, and the policy was presented as a relatively painless way to fight rising rates of obesity.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early supporters",
+      "ja": "当初の支持者は"
+     },
+     {
+      "role": "V",
+      "en": "expected",
+      "ja": "期待していた"
+     },
+     {
+      "role": "O",
+      "en": "that a tax would produce clear health benefits within a few years,",
+      "ja": "税が数年以内に明確な健康効果を生むだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a tax",
+        "ja": "税は"
+       },
+       {
+        "role": "V",
+        "en": "would produce",
+        "ja": "もたらすだろう",
+        "note": "過去から見た未来の would"
+       },
+       {
+        "role": "O",
+        "en": "clear health benefits",
+        "ja": "はっきりした健康上の利益を"
+       },
+       {
+        "role": "M",
+        "en": "within a few years,",
+        "ja": "数年のうちに"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the policy",
+      "ja": "この政策は"
+     },
+     {
+      "role": "V",
+      "en": "was presented",
+      "ja": "紹介された"
+     },
+     {
+      "role": "M",
+      "en": "as a relatively painless way to fight rising rates of obesity.",
+      "ja": "増える肥満率に対抗する比較的痛みの少ない方法として",
+      "children": [
+       {
+        "role": "M",
+        "en": "relatively",
+        "ja": "比較的",
+        "note": "painless を修飾"
+       },
+       {
+        "role": "M",
+        "en": "to fight rising rates of obesity.",
+        "ja": "上昇する肥満の割合と闘うための",
+        "note": "way を修飾する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to fight",
+          "ja": "闘うための"
+         },
+         {
+          "role": "O",
+          "en": "rising rates of obesity.",
+          "ja": "高まる肥満率と",
+          "note": "rising は現在分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文。前半は expect that、後半は受動態 be presented as A(A として提示される)。",
+    "ja": "当初の支持者は、課税すれば数年で目に見える健康効果が出ると期待しており、この政策は、増え続ける肥満に対処する比較的負担の少ない方法として打ち出された。",
+    "points": [
+     {
+      "label": "would(過去における未来)",
+      "text": "主節が expected と過去なので、will が would になる(時制の一致)",
+      "chapter": "tense"
+     },
+     {
+      "label": "way to do",
+      "text": "「〜する方法」。to 不定詞が way の中身を説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Such early claims have since been revised.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such early claims",
+      "ja": "こうした初期の主張は"
+     },
+     {
+      "role": "V",
+      "en": "have since been revised.",
+      "ja": "その後、改められてきた"
+     }
+    ],
+    "structure": "have been + 過去分詞の間に since が入っている。since はここでは副詞で「それ以来」。",
+    "ja": "こうした当初の主張は、その後修正されてきた。",
+    "points": [
+     {
+      "label": "副詞の since",
+      "text": "後ろに語句がなく「それ以後」という意味。前置詞や接続詞の since と区別する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "修正がその後の期間に行われ、今の理解になっていることを示す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Researchers studying the first wave of these taxes found that the effects on purchases were real but often smaller than predicted, and that the changes in body weight were harder to measure.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers studying the first wave of these taxes",
+      "ja": "こうした税の第1波を調べた研究者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "studying the first wave of these taxes",
+        "ja": "最初に導入された一群の税を研究している",
+        "note": "現在分詞句が Researchers を後ろから修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "studying",
+          "ja": "研究している"
+         },
+         {
+          "role": "O",
+          "en": "the first wave of these taxes",
+          "ja": "これらの税の第1陣を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "突き止めた"
+     },
+     {
+      "role": "O",
+      "en": "that the effects on purchases were real but often smaller than predicted,",
+      "ja": "購入への効果は確かにあるが、予測より小さいことが多いと",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the effects on purchases",
+        "ja": "購買への影響は",
+        "children": [
+         {
+          "role": "M",
+          "en": "on purchases",
+          "ja": "買い物に対する",
+          "note": "effects の対象"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "real but often smaller than predicted,",
+        "ja": "実際にあるがしばしば予想より小さい",
+        "children": [
+         {
+          "role": "M",
+          "en": "than predicted,",
+          "ja": "予測されたより",
+          "note": "(it was) predicted の省略"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that the changes in body weight were harder to measure.",
+      "ja": "体重の変化はより測りにくいと",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the changes in body weight",
+        "ja": "体重の変化は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in body weight",
+          "ja": "体重の",
+          "note": "changes の中身"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "harder to measure.",
+        "ja": "測定するのがより難しい",
+        "children": [
+         {
+          "role": "M",
+          "en": "to measure.",
+          "ja": "測るには",
+          "note": "harder を限定する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S found [that ...], and [that ...]。found の目的語が2つの that 節。主語の studying は分詞で、本当の述語は found。",
+    "ja": "これらの税の第1波を調べた研究者は、購入量への効果は実在するものの予測より小さいことが多く、体重の変化はさらに測定が難しいことを明らかにした。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "Researchers (who were) studying … の形。studying を述語と取り違えない",
+      "chapter": "participle"
+     },
+     {
+      "label": "than predicted",
+      "text": "比較の than の後では「主語 + be」がよく省かれる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "形容詞 + to 不定詞",
+      "text": "hard to measure は「測るのが難しい」。主語 changes は measure の意味上の目的語",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some of the reduction in sugar intake came from manufacturers who changed their recipes to avoid the tax, rather than from consumers who stopped buying the drinks altogether.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some of the reduction in sugar intake",
+      "ja": "砂糖摂取量の減少の一部は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in sugar intake",
+        "ja": "糖分の摂取における",
+        "note": "reduction の中身"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "came from",
+      "ja": "生じた"
+     },
+     {
+      "role": "O",
+      "en": "manufacturers who changed their recipes to avoid the tax,",
+      "ja": "税を避けるために製法を変えたメーカーから",
+      "children": [
+       {
+        "role": "M",
+        "en": "who changed their recipes to avoid the tax,",
+        "ja": "課税を逃れようと配合を変えた",
+        "note": "manufacturers を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "そのメーカーは"
+         },
+         {
+          "role": "V",
+          "en": "changed",
+          "ja": "変えた"
+         },
+         {
+          "role": "O",
+          "en": "their recipes",
+          "ja": "自社の配合を"
+         },
+         {
+          "role": "M",
+          "en": "to avoid the tax,",
+          "ja": "税を回避するために",
+          "note": "目的の不定詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "rather than from consumers who stopped buying the drinks altogether.",
+      "ja": "その飲料をまったく買わなくなった消費者からではなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "rather than",
+        "ja": "〜ではなく"
+       },
+       {
+        "role": "M",
+        "en": "from consumers who stopped buying the drinks altogether.",
+        "ja": "飲み物をすっかり買うのをやめた消費者から",
+        "children": [
+         {
+          "role": "M",
+          "en": "who stopped buying the drinks altogether.",
+          "ja": "完全に購入をやめた",
+          "note": "consumers を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その消費者は"
+           },
+           {
+            "role": "V",
+            "en": "stopped",
+            "ja": "やめた"
+           },
+           {
+            "role": "O",
+            "en": "buying the drinks",
+            "ja": "その飲み物を買うことを",
+            "note": "動名詞"
+           },
+           {
+            "role": "M",
+            "en": "altogether.",
+            "ja": "すっかり"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "came from A rather than from B の対比。A と B の両方に who 節が付き、「誰が減少を起こしたか」を比べている。主語の核は Some で、of 句が中身を示す。",
+    "ja": "砂糖摂取の減少の一部は、飲料を一切買わなくなった消費者ではなく、課税を避けるために製法を変えた製造会社によるものだった。",
+    "points": [
+     {
+      "label": "stop doing と stop to do",
+      "text": "stop buying は「買うのをやめる」。stop to buy だと「買うために立ち止まる」になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "some of the + 不可算名詞",
+      "text": "reduction に合わせて単数扱い。ここは過去形なので形は変わらない",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The debate has also centered on fairness.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "この議論は"
+     },
+     {
+      "role": "V",
+      "en": "has also centered",
+      "ja": "中心に据えてもきた"
+     },
+     {
+      "role": "M",
+      "en": "on fairness.",
+      "ja": "公平性を"
+     }
+    ],
+    "structure": "center on で「〜を中心にする」。also により、効果の話に加えて公平性という新しい論点に移る。",
+    "ja": "この議論は、公平性をめぐっても交わされてきた。",
+    "points": [
+     {
+      "label": "center on",
+      "text": "「〜に集中する」。on が焦点を示し、自動詞として使われる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "also の位置",
+      "text": "has と過去分詞の間に入る",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Critics point out that low-income households tend to spend a larger share of their food budgets on cheap sweetened drinks, so a tax may fall most heavily on the people least able to pay.",
+    "pattern": "SVO(that 節内に so による2つ目の節)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that low-income households tend to spend a larger share of their food budgets on cheap sweetened drinks,",
+      "ja": "低所得世帯は食費のより大きな割合を安い甘味飲料に使う傾向があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "low-income households",
+        "ja": "収入の少ない家庭は"
+       },
+       {
+        "role": "V",
+        "en": "tend to spend",
+        "ja": "使う傾向がある"
+       },
+       {
+        "role": "O",
+        "en": "a larger share of their food budgets",
+        "ja": "食費予算のより大きな部分を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their food budgets",
+          "ja": "食費の",
+          "note": "share の元になる全体"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "on cheap sweetened drinks,",
+        "ja": "安価な甘い飲み物に",
+        "note": "spend A on B の B"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから",
+      "note": "節と節を結ぶ結果の接続詞"
+     },
+     {
+      "role": "S",
+      "en": "a tax",
+      "ja": "税は"
+     },
+     {
+      "role": "V",
+      "en": "may fall",
+      "ja": "のしかかるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "most heavily",
+      "ja": "最も重く"
+     },
+     {
+      "role": "M",
+      "en": "on the people least able to pay.",
+      "ja": "支払う力が最も乏しい人々に",
+      "children": [
+       {
+        "role": "M",
+        "en": "least able to pay.",
+        "ja": "最も支払い能力の低い",
+        "note": "形容詞句が people を後ろから修飾",
+        "children": [
+         {
+          "role": "C",
+          "en": "least able",
+          "ja": "最も〜できない"
+         },
+         {
+          "role": "M",
+          "en": "to pay.",
+          "ja": "支払うことが"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out の後の that 節が「A, so B」となっていて、so 以下も批判者の主張に含まれる。最後の least able to pay は people を後ろから説明する。",
+    "ja": "批判する人々は、低所得世帯は食費のうち安い加糖飲料に使う割合が高い傾向があるため、税の負担が支払い能力の最も低い人々に最も重くのしかかる可能性があると指摘する。",
+    "points": [
+     {
+      "label": "spend A on B",
+      "text": "「A を B に費やす」。A は金額や割合",
+      "chapter": "preposition"
+     },
+     {
+      "label": "劣等比較の最上級",
+      "text": "least able で「最も能力がない」。able to do の否定方向の最上級",
+      "chapter": "comparison"
+     },
+     {
+      "label": "後置の形容詞句",
+      "text": "形容詞が to 不定詞などを伴って長くなると名詞の後ろに置かれる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Supporters reply that the revenue can be spent on programs that benefit poorer communities, such as school meals or free water fountains.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "reply",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that the revenue can be spent on programs that benefit poorer communities, such as school meals or free water fountains.",
+      "ja": "税収は、学校給食や無料の給水器のような、貧しい地域に役立つ事業に使えると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the revenue",
+        "ja": "その税収は"
+       },
+       {
+        "role": "V",
+        "en": "can be spent",
+        "ja": "使うことができる"
+       },
+       {
+        "role": "M",
+        "en": "on programs that benefit poorer communities,",
+        "ja": "より貧しい地域を助ける事業に",
+        "children": [
+         {
+          "role": "M",
+          "en": "that benefit poorer communities,",
+          "ja": "恵まれない地域に利益をもたらす",
+          "note": "programs を修飾する主格の関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その事業は"
+           },
+           {
+            "role": "V",
+            "en": "benefit",
+            "ja": "利益を与える",
+            "note": "先行詞が複数なので s は付かない"
+           },
+           {
+            "role": "O",
+            "en": "poorer communities,",
+            "ja": "経済的に苦しい地域に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as school meals or free water fountains.",
+        "ja": "学校給食や無料給水所などの",
+        "note": "programs の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "reply that の形。such as 以下は直前の communities ではなく、programs の例である点に注意する。",
+    "ja": "支持者は、税収は学校給食や無料の給水設備のような、貧しい地域に恩恵のある事業に使えると反論する。",
+    "points": [
+     {
+      "label": "such as の指す先",
+      "text": "意味から判断して、離れた programs の例だと読む",
+      "chapter": "preposition"
+     },
+     {
+      "label": "比較級 poorer",
+      "text": "「比較的貧しい」という、他と対比して言う控えめな表現",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Whether the overall effect is progressive depends on how the money is used, which is a political decision rather than a purely economic one.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether the overall effect is progressive",
+      "ja": "全体の影響が累進的かどうかは",
+      "note": "名詞節が主語",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "the overall effect",
+        "ja": "総合的な効果は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "progressive",
+        "ja": "累進的(低所得層ほど有利)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "左右される"
+     },
+     {
+      "role": "O",
+      "en": "how the money is used,",
+      "ja": "そのお金がどう使われるかに",
+      "note": "疑問詞節が前置詞の目的語",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "the money",
+        "ja": "そのお金が"
+       },
+       {
+        "role": "V",
+        "en": "is used,",
+        "ja": "使われる"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which is a political decision rather than a purely economic one.",
+      "ja": "それは純粋に経済的というより政治的な判断である",
+      "note": "前の内容(使い方)を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜だ"
+       },
+       {
+        "role": "C",
+        "en": "a political decision",
+        "ja": "政治上の決定"
+       },
+       {
+        "role": "M",
+        "en": "rather than a purely economic one.",
+        "ja": "純粋に経済的な決定ではなく",
+        "note": "one は decision の代わり"
+       }
+      ]
+     }
+    ],
+    "structure": "[Whether 節] + depends on + [how 節], which ...。主語も目的語も節なので、真ん中の depends が主節の動詞だと見抜く。",
+    "ja": "全体として低所得層に有利になるかどうかは、そのお金の使い道次第であり、それは純粋に経済的な判断というより政治的な判断である。",
+    "points": [
+     {
+      "label": "主語になる whether 節",
+      "text": "節全体で単数扱いなので depends に s が付く。文頭では if は使えない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "代用の one",
+      "text": "a purely economic one の one は decision の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Designers have also learned that exceptions matter.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Designers",
+      "ja": "制度を設計する人は"
+     },
+     {
+      "role": "V",
+      "en": "have also learned",
+      "ja": "学んでもきた"
+     },
+     {
+      "role": "O",
+      "en": "that exceptions matter.",
+      "ja": "例外が重要だということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "exceptions",
+        "ja": "例外が"
+       },
+       {
+        "role": "V",
+        "en": "matter.",
+        "ja": "重要である",
+        "note": "matter は動詞"
+       }
+      ]
+     }
+    ],
+    "structure": "短い文で段落の主題を示す。that 節は exceptions(S)matter(V)だけ。",
+    "ja": "制度の設計者は、例外の扱いが重要であることも学んできた。",
+    "points": [
+     {
+      "label": "動詞の matter",
+      "text": "「大事である、影響がある」という自動詞。名詞の「事柄」と区別する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many systems exempt drinks made mainly of milk, and some exclude pure fruit juice, on the ground that these products contain nutrients.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many systems",
+      "ja": "多くの制度は"
+     },
+     {
+      "role": "V",
+      "en": "exempt",
+      "ja": "対象外にする"
+     },
+     {
+      "role": "O",
+      "en": "drinks made mainly of milk,",
+      "ja": "主に牛乳でできた飲料を",
+      "children": [
+       {
+        "role": "M",
+        "en": "made mainly of milk,",
+        "ja": "おもに牛乳から作られた",
+        "note": "過去分詞句が drinks を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "made mainly of",
+          "ja": "主として〜でできた"
+         },
+         {
+          "role": "O",
+          "en": "milk,",
+          "ja": "牛乳"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部の制度は",
+      "note": "some systems の省略"
+     },
+     {
+      "role": "V",
+      "en": "exclude",
+      "ja": "除外する"
+     },
+     {
+      "role": "O",
+      "en": "pure fruit juice,",
+      "ja": "純粋な果汁を"
+     },
+     {
+      "role": "M",
+      "en": "on the ground that these products contain nutrients.",
+      "ja": "これらの製品が栄養素を含むという理由で",
+      "children": [
+       {
+        "role": "接",
+        "en": "on the ground that",
+        "ja": "〜という理由で",
+        "note": "that は ground の中身を示す同格"
+       },
+       {
+        "role": "S",
+        "en": "these products",
+        "ja": "これらの製品は"
+       },
+       {
+        "role": "V",
+        "en": "contain",
+        "ja": "含んでいる"
+       },
+       {
+        "role": "O",
+        "en": "nutrients.",
+        "ja": "栄養分を"
+       }
+      ]
+     }
+    ],
+    "structure": "Many ~, and some ~ の並列。文末の on the ground that 以下は、対象から外す理由を述べる。",
+    "ja": "多くの制度は主に牛乳でできた飲料を課税対象から外し、一部の制度は、栄養素が含まれるという理由で100%果汁も除いている。",
+    "points": [
+     {
+      "label": "on the ground that",
+      "text": "「〜を根拠に」。on the grounds that と複数形にすることも多い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "made of の分詞修飾",
+      "text": "drinks (which are) made of milk と補うと構造が見える",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Yet the boundary is not always clear.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし",
+      "note": "前の「例外」の話に問題点を加える"
+     },
+     {
+      "role": "S",
+      "en": "the boundary",
+      "ja": "その境界線は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜とは限らない"
+     },
+     {
+      "role": "M",
+      "en": "always",
+      "ja": "いつも",
+      "note": "not always で部分否定"
+     },
+     {
+      "role": "C",
+      "en": "clear.",
+      "ja": "はっきりしている"
+     }
+    ],
+    "structure": "単文。境界とは、課税する飲料としない飲料の線引きのこと。",
+    "ja": "しかし、その線引きはいつも明確だとは限らない。",
+    "points": [
+     {
+      "label": "not always の部分否定",
+      "text": "「常に明確というわけではない」で、全く不明確という意味ではない",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "A drink that is sold as a healthy option may contain as much sugar as a soda, and unless the law specifies its contents carefully, manufacturers can design products to fall just outside the tax.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A drink that is sold as a healthy option",
+      "ja": "健康的な選択肢として売られる飲料は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that is sold as a healthy option",
+        "ja": "体に良い商品として販売される",
+        "note": "drink を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is sold",
+          "ja": "売られている"
+         },
+         {
+          "role": "M",
+          "en": "as a healthy option",
+          "ja": "健康志向の選択肢として"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may contain",
+      "ja": "含んでいることもある"
+     },
+     {
+      "role": "O",
+      "en": "as much sugar as a soda,",
+      "ja": "炭酸飲料と同じだけの砂糖を",
+      "children": [
+       {
+        "role": "M",
+        "en": "as much sugar",
+        "ja": "同じ量の砂糖",
+        "note": "as ... as の前半"
+       },
+       {
+        "role": "M",
+        "en": "as a soda,",
+        "ja": "炭酸飲料と同じくらい"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "unless the law specifies its contents carefully,",
+      "ja": "法律が中身を注意深く定めないかぎり",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "unless",
+        "ja": "〜しないかぎり"
+       },
+       {
+        "role": "S",
+        "en": "the law",
+        "ja": "法律が"
+       },
+       {
+        "role": "V",
+        "en": "specifies",
+        "ja": "明記する"
+       },
+       {
+        "role": "O",
+        "en": "its contents",
+        "ja": "その成分を"
+       },
+       {
+        "role": "M",
+        "en": "carefully,",
+        "ja": "慎重に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "manufacturers",
+      "ja": "メーカーは"
+     },
+     {
+      "role": "V",
+      "en": "can design",
+      "ja": "設計できる"
+     },
+     {
+      "role": "O",
+      "en": "products",
+      "ja": "製品を"
+     },
+     {
+      "role": "M",
+      "en": "to fall just outside the tax.",
+      "ja": "課税対象からぎりぎり外れるように",
+      "note": "目的・結果の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to fall",
+        "ja": "当たるように"
+       },
+       {
+        "role": "M",
+        "en": "just outside the tax.",
+        "ja": "税の範囲のすぐ外側に"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は長い主語 + may contain。後半は unless 節が先に来て、主節は manufacturers can design。文末の to fall の意味上の主語は products。",
+    "ja": "健康的な選択肢として売られる飲料が炭酸飲料と同じほどの砂糖を含むこともあり、法律が成分を細かく定めておかなければ、メーカーは課税対象をわずかに外れる製品を作ることができる。",
+    "points": [
+     {
+      "label": "as much A as B",
+      "text": "「B と同じ量の A」。不可算名詞の sugar なので much",
+      "chapter": "comparison"
+     },
+     {
+      "label": "unless",
+      "text": "if ... not の意味で、節の中にさらに not は入れない",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some governments have responded by taxing based on sugar content instead of volume, which is more precise but harder to administer.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some governments",
+      "ja": "一部の政府は"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by taxing based on sugar content instead of volume,",
+      "ja": "量ではなく糖分量に基づいて課税することで",
+      "children": [
+       {
+        "role": "接",
+        "en": "by",
+        "ja": "〜することによって"
+       },
+       {
+        "role": "V",
+        "en": "taxing",
+        "ja": "課税する",
+        "note": "動名詞"
+       },
+       {
+        "role": "M",
+        "en": "based on sugar content",
+        "ja": "砂糖の含有量を基準に"
+       },
+       {
+        "role": "M",
+        "en": "instead of volume,",
+        "ja": "容量の代わりに"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which is more precise but harder to administer.",
+      "ja": "それはより正確だが、運用はより難しい",
+      "note": "前の課税方法を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その方法は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more precise but harder to administer.",
+        "ja": "精密だが管理がより大変",
+        "children": [
+         {
+          "role": "M",
+          "en": "to administer.",
+          "ja": "運用するのが",
+          "note": "harder を限定する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "respond by doing(〜することで対応する)。コンマ + which は volume ではなく「糖分量で課税すること」全体を指す。",
+    "ja": "これに対し、容量ではなく糖分の量に応じて課税する政府もあり、この方法はより正確だが、運用は難しくなる。",
+    "points": [
+     {
+      "label": "which の先行詞",
+      "text": "直前の名詞 volume ではなく、taxing 以下の行為を受ける。意味で判断する",
+      "chapter": "relative"
+     },
+     {
+      "label": "by doing",
+      "text": "手段を表す。前置詞の後なので動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A further complication is that the health benefits are not the same for every product.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A further complication",
+      "ja": "さらに厄介な点は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that the health benefits are not the same for every product.",
+      "ja": "健康への効果がすべての製品で同じではないこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the health benefits",
+        "ja": "健康上の効果は"
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "the same",
+        "ja": "同じ"
+       },
+       {
+        "role": "M",
+        "en": "for every product.",
+        "ja": "どの製品についても",
+        "note": "not と合わせて部分否定"
+       }
+      ]
+     }
+    ],
+    "structure": "A further complication is that ... の形で、新しい問題点を導入する。",
+    "ja": "さらに話を複雑にするのは、健康上の効果がどの製品でも同じとは限らないことである。",
+    "points": [
+     {
+      "label": "not ... every の部分否定",
+      "text": "「すべてが同じというわけではない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "補語の that 節",
+      "text": "is の後の that 節が complication の内容を述べる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "A tax on soft drinks may have little effect on sugar consumed through sweetened yogurt or breakfast cereal, unless it covers those products too.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A tax on soft drinks",
+      "ja": "清涼飲料への税は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on soft drinks",
+        "ja": "清涼飲料にかける",
+        "note": "tax の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may have",
+      "ja": "持つかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "little effect on sugar consumed through sweetened yogurt or breakfast cereal,",
+      "ja": "加糖ヨーグルトや朝食用シリアルから摂る砂糖にはほとんど効果を",
+      "children": [
+       {
+        "role": "M",
+        "en": "little",
+        "ja": "ほとんどない",
+        "note": "否定の意味を持つ"
+       },
+       {
+        "role": "M",
+        "en": "on sugar consumed through sweetened yogurt or breakfast cereal,",
+        "ja": "甘いヨーグルトやシリアルを通じて摂る糖分への",
+        "children": [
+         {
+          "role": "M",
+          "en": "consumed through sweetened yogurt or breakfast cereal,",
+          "ja": "それらを通して摂取される",
+          "note": "過去分詞句が sugar を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "unless it covers those products too.",
+      "ja": "その税がそれらの製品も対象にしないかぎり",
+      "children": [
+       {
+        "role": "接",
+        "en": "unless",
+        "ja": "〜でないかぎり"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その税が"
+       },
+       {
+        "role": "V",
+        "en": "covers",
+        "ja": "対象に含む"
+       },
+       {
+        "role": "O",
+        "en": "those products",
+        "ja": "それらの製品を"
+       },
+       {
+        "role": "M",
+        "en": "too.",
+        "ja": "同様に"
+       }
+      ]
+     }
+    ],
+    "structure": "have little effect on A(A にほとんど影響がない)+ unless 節。consumed は sugar にかかる分詞で、述語は may have。",
+    "ja": "清涼飲料に税をかけても、対象にそれらの製品も含めないかぎり、加糖ヨーグルトや朝食用シリアルから摂る砂糖にはほとんど影響がないかもしれない。",
+    "points": [
+     {
+      "label": "little と a little",
+      "text": "little は「ほとんどない」という否定寄り、a little は「少しある」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "分詞の後置修飾",
+      "text": "sugar (that is) consumed ... 「摂取される砂糖」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some experts have argued that a tax should be seen as one part of a larger strategy, including labeling and limits on advertising to children.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "こうした理由から、"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "have argued",
+      "ja": "主張してきた"
+     },
+     {
+      "role": "O",
+      "en": "that a tax should be seen as one part of a larger strategy, including labeling and limits on advertising to children.",
+      "ja": "税は表示や子ども向け広告の制限を含むより大きな戦略の一部と見るべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a tax",
+        "ja": "税は"
+       },
+       {
+        "role": "V",
+        "en": "should be seen",
+        "ja": "見なされるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "as one part of a larger strategy,",
+        "ja": "より大きな方策の一部として",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a larger strategy,",
+          "ja": "もっと広い戦略の",
+          "note": "part の元になる全体"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "including labeling and limits on advertising to children.",
+        "ja": "表示や子ども向け広告の制限などを含む",
+        "note": "strategy の中身を挙げる",
+        "children": [
+         {
+          "role": "V",
+          "en": "including",
+          "ja": "〜を含めて",
+          "note": "前置詞的に使う"
+         },
+         {
+          "role": "O",
+          "en": "labeling and limits on advertising to children.",
+          "ja": "成分表示と、子ども向け宣伝の規制を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that の節が受動態(should be seen as)。including 以下は strategy の構成要素で、labeling と limits が並列。",
+    "ja": "このため、税は、表示義務や子ども向け広告の制限なども含むより大きな戦略の一部と位置づけるべきだと主張する専門家もいる。",
+    "points": [
+     {
+      "label": "see A as B の受動態",
+      "text": "A should be seen as B で「A は B と見なされるべき」",
+      "chapter": "voice"
+     },
+     {
+      "label": "including",
+      "text": "「〜を含む」。分詞由来だが前置詞のように名詞を導く",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A tax alone is unlikely to change eating habits, unless it is accompanied by other measures that make healthy choices easier.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A tax alone",
+      "ja": "税だけでは",
+      "children": [
+       {
+        "role": "M",
+        "en": "alone",
+        "ja": "それだけで",
+        "note": "名詞の後に置いて「〜だけ」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is unlikely to change",
+      "ja": "変えそうにない"
+     },
+     {
+      "role": "O",
+      "en": "eating habits,",
+      "ja": "食習慣を"
+     },
+     {
+      "role": "M",
+      "en": "unless it is accompanied by other measures that make healthy choices easier.",
+      "ja": "健康的な選択を容易にする他の対策が伴わないかぎり",
+      "children": [
+       {
+        "role": "接",
+        "en": "unless",
+        "ja": "〜しないかぎり"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが"
+       },
+       {
+        "role": "V",
+        "en": "is accompanied",
+        "ja": "伴われる"
+       },
+       {
+        "role": "M",
+        "en": "by other measures that make healthy choices easier.",
+        "ja": "ほかの施策によって",
+        "children": [
+         {
+          "role": "M",
+          "en": "that make healthy choices easier.",
+          "ja": "体に良い選択をしやすくする",
+          "note": "measures を修飾する主格の関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その施策は"
+           },
+           {
+            "role": "V",
+            "en": "make",
+            "ja": "〜にする"
+           },
+           {
+            "role": "O",
+            "en": "healthy choices",
+            "ja": "健康的な選択を"
+           },
+           {
+            "role": "C",
+            "en": "easier.",
+            "ja": "より容易に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be unlikely to do(〜しそうにない)をひとまとまりの述語として読む。unless の中は受動態で、その by 句の名詞に that 節(SVOC)が付く。",
+    "ja": "健康的な選択をしやすくする他の対策が併せて取られなければ、税だけで食習慣が変わる可能性は低い。",
+    "points": [
+     {
+      "label": "be unlikely to do",
+      "text": "「〜する見込みは低い」。likely の否定形で、主語を人以外にもできる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "make O C",
+      "text": "make healthy choices easier の第5文型",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The sugar tax debate thus shows how a policy that looks simple on paper can become complicated in practice.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The sugar tax debate",
+      "ja": "砂糖税の議論は"
+     },
+     {
+      "role": "M",
+      "en": "thus",
+      "ja": "このように",
+      "note": "前の段落全体をまとめる"
+     },
+     {
+      "role": "V",
+      "en": "shows",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "how a policy that looks simple on paper can become complicated in practice.",
+      "ja": "紙の上では単純に見える政策が、実際にはどう複雑になりうるかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "a policy that looks simple on paper",
+        "ja": "書類上は単純に見える政策が",
+        "children": [
+         {
+          "role": "M",
+          "en": "that looks simple on paper",
+          "ja": "机上では簡単そうに見える",
+          "note": "policy を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その政策は"
+           },
+           {
+            "role": "V",
+            "en": "looks",
+            "ja": "見える"
+           },
+           {
+            "role": "C",
+            "en": "simple",
+            "ja": "単純に"
+           },
+           {
+            "role": "M",
+            "en": "on paper",
+            "ja": "理屈の上では"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can become",
+        "ja": "なりうる"
+       },
+       {
+        "role": "C",
+        "en": "complicated",
+        "ja": "込み入ったものに"
+       },
+       {
+        "role": "M",
+        "en": "in practice.",
+        "ja": "実際の運用では"
+       }
+      ]
+     }
+    ],
+    "structure": "shows の目的語が how 節。節の主語に関係詞節が付き、looks と can become の2つの動詞を取り違えないようにする。",
+    "ja": "このように砂糖税をめぐる議論は、机上では単純に見える政策が、実行段階ではいかに複雑になりうるかを示している。",
+    "points": [
+     {
+      "label": "how の間接疑問",
+      "text": "how S V の語順で「どのように〜するか」。疑問文の語順にしない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "on paper と in practice",
+      "text": "「理論上は」と「実際には」の対になる表現",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A tax can raise money and send a signal, but its effects depend on design, exemptions, and what people do next.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A tax",
+      "ja": "税は"
+     },
+     {
+      "role": "V",
+      "en": "can raise",
+      "ja": "集めることができる"
+     },
+     {
+      "role": "O",
+      "en": "money",
+      "ja": "お金を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "発する"
+     },
+     {
+      "role": "O",
+      "en": "a signal,",
+      "ja": "合図を",
+      "note": "社会へのメッセージ"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "its effects",
+      "ja": "その効果は"
+     },
+     {
+      "role": "V",
+      "en": "depend on",
+      "ja": "左右される"
+     },
+     {
+      "role": "O",
+      "en": "design, exemptions, and what people do next.",
+      "ja": "制度設計、例外、そして人々が次にどうするかに",
+      "children": [
+       {
+        "role": "O",
+        "en": "what people do next.",
+        "ja": "人々がその後に何をするか",
+        "note": "what 節は on の目的語の3つ目",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を",
+          "note": "do の目的語"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "do",
+          "ja": "する"
+         },
+         {
+          "role": "M",
+          "en": "next.",
+          "ja": "次に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は can raise ~ and send ~、but 以下の depend on は名詞2つと what 節1つを並列にする。",
+    "ja": "税は財源を生み、社会にメッセージを送ることはできるが、その効果は、制度の設計、例外の設け方、そして人々がその後どう行動するかにかかっている。",
+    "points": [
+     {
+      "label": "名詞と節の並列",
+      "text": "A, B, and C の C が名詞節になっても同じ働きをする",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "関係代名詞的な what",
+      "text": "what people do は「人々のすること」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Those who support the policy must therefore accept that it is a tool rather than a cure, while those who oppose it should recognize that the question is not whether sugar matters, but which mix of measures will work.",
+    "pattern": "SVO + SVO(主節が while で2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who support the policy",
+      "ja": "この政策を支持する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who support the policy",
+        "ja": "政策を支持する",
+        "note": "Those を限定する関係代名詞節"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "must therefore accept",
+      "ja": "それゆえ受け入れなければならない"
+     },
+     {
+      "role": "O",
+      "en": "that it is a tool rather than a cure,",
+      "ja": "それは治療法というより手段だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その政策は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "a tool rather than a cure,",
+        "ja": "万能薬ではなく道具"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で",
+      "note": "対比の接続詞"
+     },
+     {
+      "role": "S",
+      "en": "those who oppose it",
+      "ja": "それに反対する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who oppose it",
+        "ja": "反対の立場の",
+        "note": "those を限定"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "should recognize",
+      "ja": "認識すべきだ"
+     },
+     {
+      "role": "O",
+      "en": "that the question is not whether sugar matters, but which mix of measures will work.",
+      "ja": "問題は砂糖が重要かではなく、どの対策の組み合わせが効くかだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the question",
+        "ja": "問われているのは"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "〜ではなく"
+       },
+       {
+        "role": "C",
+        "en": "whether sugar matters,",
+        "ja": "砂糖が問題かどうか",
+        "note": "not A but B の A",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "sugar",
+          "ja": "砂糖が"
+         },
+         {
+          "role": "V",
+          "en": "matters,",
+          "ja": "重要である"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "〜である",
+        "note": "not と呼応する"
+       },
+       {
+        "role": "C",
+        "en": "which mix of measures will work.",
+        "ja": "どの施策の組み合わせがうまくいくか",
+        "note": "not A but B の B",
+        "children": [
+         {
+          "role": "S",
+          "en": "which mix of measures",
+          "ja": "どの対策の組み合わせが"
+         },
+         {
+          "role": "V",
+          "en": "will work.",
+          "ja": "効果を上げるか"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Those who ... must accept that ..., while those who ... should recognize that ...。賛成派と反対派を対にした結論。最後の that 節の中に not A but B があり、A も B も疑問詞の節。",
+    "ja": "したがって政策の支持者は、これが特効薬ではなく一つの道具であることを認めなければならず、反対する人は、問われているのは砂糖が重要かどうかではなく、どの対策の組み合わせが効くのかだという点を理解すべきである。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」。those が先行詞なので関係詞節の動詞は複数形",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "not A but B",
+      "text": "A を打ち消して B を示す。A と B は同じ種類の節でそろう",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "義務の強さ",
+      "text": "must は強く「〜せねばならない」、should は「〜すべきだ」と使い分けている",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1614 @@
+{
+ "id": "r0146",
+ "paragraphs": [
+  [
+   {
+    "en": "Most languages describe the location of objects relative to the speaker's body, using words such as \"left,\" \"right,\" \"in front of,\" and \"behind.\"",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most languages",
+      "ja": "ほとんどの言語は"
+     },
+     {
+      "role": "V",
+      "en": "describe",
+      "ja": "言い表す"
+     },
+     {
+      "role": "O",
+      "en": "the location of objects",
+      "ja": "物の位置を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of objects",
+        "ja": "物の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "relative to the speaker's body,",
+      "ja": "話し手の体を基準にして"
+     },
+     {
+      "role": "M",
+      "en": "using words such as \"left,\" \"right,\" \"in front of,\" and \"behind.\"",
+      "ja": "「左」「右」「前」「後ろ」といった語を使って",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "words such as \"left,\" \"right,\" \"in front of,\" and \"behind.\"",
+        "ja": "左右前後のような言葉を",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as \"left,\" \"right,\" \"in front of,\" and \"behind.\"",
+          "ja": "〜のような",
+          "note": "words の例"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後に relative to(〜に対して)と using(〜を使って)が続く。relative to は describe の仕方、つまり基準点を示す。",
+    "ja": "たいていの言語は、「右」「左」「前」「後ろ」などの語を使い、話し手の体を基準にして物の位置を表す。",
+    "points": [
+     {
+      "label": "relative to",
+      "text": "「〜を基準にして、〜と比べて」というまとまりの前置詞表現",
+      "chapter": "preposition"
+     },
+     {
+      "label": "Most + 複数名詞",
+      "text": "「大部分の〜」。the を付けない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "However, some languages work very differently.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "some languages",
+      "ja": "ある言語は"
+     },
+     {
+      "role": "V",
+      "en": "work",
+      "ja": "機能する(仕組みになっている)"
+     },
+     {
+      "role": "M",
+      "en": "very differently.",
+      "ja": "まったく違ったふうに"
+     }
+    ],
+    "structure": "前の文の一般的な仕組みに対し、例外を持ち出す短い主題文。",
+    "ja": "しかし、まったく異なる仕組みの言語もある。",
+    "points": [
+     {
+      "label": "自動詞の work",
+      "text": "「働く」ではなく「(言語が)成り立っている、機能する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "very differently",
+      "text": "differently は work を修飾する副詞。very がさらにそれを強める",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Speakers of Guugu Yimithirr, an Aboriginal language in Australia, describe locations using compass directions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Speakers of Guugu Yimithirr, an Aboriginal language in Australia,",
+      "ja": "オーストラリアの先住民の言語グーグ・イミディル語の話者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Guugu Yimithirr",
+        "ja": "グーグ・イミディル語の",
+        "note": "Speakers を修飾"
+       },
+       {
+        "role": "同格",
+        "en": "an Aboriginal language in Australia",
+        "ja": "オーストラリアの先住民言語である",
+        "note": "Guugu Yimithirr の言い換え"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "describe",
+      "ja": "表す"
+     },
+     {
+      "role": "O",
+      "en": "locations",
+      "ja": "位置を"
+     },
+     {
+      "role": "M",
+      "en": "using compass directions.",
+      "ja": "方角を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "compass directions",
+        "ja": "東西南北の方向を"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中にコンマで挟まれた同格があり、述語 describe まで離れている。主語の中心は Speakers(複数)。",
+    "ja": "オーストラリア先住民の言語であるグーグ・イミディル語を話す人々は、方角を使って位置を表現する。",
+    "points": [
+     {
+      "label": "コンマの同格",
+      "text": "固有名詞の直後に「それが何か」を名詞で説明する",
+      "chapter": "noun"
+     },
+     {
+      "label": "compass directions",
+      "text": "「コンパスの示す方向=方位」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Instead of saying \"the cup is to your left,\" they would say something like \"the cup is to the north of you.\"",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of saying \"the cup is to your left,\"",
+      "ja": "「カップはあなたの左にある」と言う代わりに、",
+      "children": [
+       {
+        "role": "V",
+        "en": "saying",
+        "ja": "言うこと",
+        "note": "前置詞の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "\"the cup is to your left,\"",
+        "ja": "「カップはあなたの左だ」と",
+        "children": [
+         {
+          "role": "S",
+          "en": "the cup",
+          "ja": "カップは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "ある"
+         },
+         {
+          "role": "M",
+          "en": "to your left",
+          "ja": "あなたの左の方に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "would say",
+      "ja": "言うだろう"
+     },
+     {
+      "role": "O",
+      "en": "something like \"the cup is to the north of you.\"",
+      "ja": "「カップはあなたの北にある」のようなことを",
+      "children": [
+       {
+        "role": "M",
+        "en": "like \"the cup is to the north of you.\"",
+        "ja": "「カップはあなたの北だ」のような",
+        "note": "something を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "the cup",
+          "ja": "カップは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "ある"
+         },
+         {
+          "role": "M",
+          "en": "to the north of you",
+          "ja": "あなたの北の方に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Instead of doing で「しない方の言い方」を示し、主節で実際の言い方を示す。something like … は「〜のようなこと」。",
+    "ja": "彼らは「カップはあなたの左にある」とは言わず、「カップはあなたの北にある」といった言い方をする。",
+    "points": [
+     {
+      "label": "instead of + 動名詞",
+      "text": "「〜する代わりに」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "would の推量・習慣",
+      "text": "「(そういう場面なら)こう言うだろう」",
+      "chapter": "modal"
+     },
+     {
+      "label": "to の方向",
+      "text": "to your left、to the north of you は「〜の方向に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Similar systems are found in a number of other languages around the world, including some spoken in Mexico, Indonesia, and the Himalayas, although each one has its own particular rules.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Similar systems",
+      "ja": "似た仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "are found",
+      "ja": "見られる"
+     },
+     {
+      "role": "M",
+      "en": "in a number of other languages around the world,",
+      "ja": "世界のほかの多くの言語に",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界各地の",
+        "note": "languages を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "including some spoken in Mexico, Indonesia, and the Himalayas,",
+      "ja": "メキシコ、インドネシア、ヒマラヤで話されるいくつかの言語を含めて",
+      "children": [
+       {
+        "role": "O",
+        "en": "some spoken in Mexico, Indonesia, and the Himalayas",
+        "ja": "それらの地域で話されるいくつかを",
+        "children": [
+         {
+          "role": "M",
+          "en": "spoken in Mexico, Indonesia, and the Himalayas",
+          "ja": "〜で話されている",
+          "note": "some を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although each one has its own particular rules.",
+      "ja": "もっとも、それぞれに独自の規則があるが",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "each one",
+        "ja": "1つ1つの言語は"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持っている"
+       },
+       {
+        "role": "O",
+        "en": "its own particular rules",
+        "ja": "独自の固有の規則を"
+       }
+      ]
+     }
+    ],
+    "structure": "a number of は「いくつもの」。some は some languages で、spoken がそれを後ろから修飾する。although 節が最後に但し書きを加える。",
+    "ja": "同じような仕組みは、メキシコ、インドネシア、ヒマラヤで話される言語など、世界のほかの多くの言語にも見られる。ただし、規則は言語ごとに異なる。",
+    "points": [
+     {
+      "label": "a number of",
+      "text": "「いくつかの、かなりの数の」。the number of(〜の数)と区別",
+      "chapter": "noun"
+     },
+     {
+      "label": "some + 過去分詞",
+      "text": "some (that are) spoken … の形",
+      "chapter": "participle"
+     },
+     {
+      "label": "each one",
+      "text": "単数扱いなので has、its",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This may sound difficult, but speakers of such languages develop a remarkable sense of direction.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "may sound",
+      "ja": "聞こえるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "difficult,",
+      "ja": "難しそうに"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "speakers of such languages",
+      "ja": "そうした言語の話者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such languages",
+        "ja": "そのような言語の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "develop",
+      "ja": "発達させる"
+     },
+     {
+      "role": "O",
+      "en": "a remarkable sense of direction.",
+      "ja": "驚くべき方向感覚を"
+     }
+    ],
+    "structure": "may … but … は「〜かもしれないが、実は…」という譲歩の流れ。",
+    "ja": "これは難しそうに思えるかもしれないが、こうした言語を話す人は優れた方向感覚を身につける。",
+    "points": [
+     {
+      "label": "sound + 形容詞",
+      "text": "「〜に聞こえる・思える」。第2文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "may … but",
+      "text": "読み手の予想をいったん認めてから打ち消す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have found that they are always aware of which way they are facing, even inside buildings or in unfamiliar places.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that they are always aware of which way they are facing, even inside buildings or in unfamiliar places.",
+      "ja": "彼らは建物の中や知らない場所でも、自分がどちらを向いているか常に分かっていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "話者は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "M",
+        "en": "always",
+        "ja": "常に"
+       },
+       {
+        "role": "C",
+        "en": "aware of which way they are facing",
+        "ja": "どちらを向いているかを分かって",
+        "children": [
+         {
+          "role": "M",
+          "en": "of which way they are facing",
+          "ja": "どの方向を向いているかについて",
+          "children": [
+           {
+            "role": "M",
+            "en": "which way",
+            "ja": "どちらの方向を"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "自分が"
+           },
+           {
+            "role": "V",
+            "en": "are facing",
+            "ja": "向いている"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even inside buildings or in unfamiliar places",
+        "ja": "建物内や不慣れな場所にいてさえ"
+       }
+      ]
+     }
+    ],
+    "structure": "found [that they are aware of …]。of の後に which way で始まる間接疑問が続く。",
+    "ja": "研究者によれば、彼らは建物の中や初めての場所にいても、自分がどの方角を向いているかを常に把握している。",
+    "points": [
+     {
+      "label": "be aware of + 間接疑問",
+      "text": "前置詞の目的語に which way S V を置ける",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "even + 場所",
+      "text": "「〜でさえ」。分かりにくそうな場面を強調する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In one study, speakers of Guugu Yimithirr were taken to locations many kilometers away and asked to point toward their homes.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one study,",
+      "ja": "ある研究では、"
+     },
+     {
+      "role": "S",
+      "en": "speakers of Guugu Yimithirr",
+      "ja": "グーグ・イミディル語の話者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Guugu Yimithirr",
+        "ja": "グーグ・イミディル語の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were taken",
+      "ja": "連れて行かれた"
+     },
+     {
+      "role": "M",
+      "en": "to locations many kilometers away",
+      "ja": "何キロも離れた場所へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "many kilometers away",
+        "ja": "何キロも離れた",
+        "note": "locations を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "asked",
+      "ja": "求められた",
+      "note": "(were) asked"
+     },
+     {
+      "role": "M",
+      "en": "to point toward their homes.",
+      "ja": "自分の家の方向を指すように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to point",
+        "ja": "指さすこと"
+       },
+       {
+        "role": "M",
+        "en": "toward their homes",
+        "ja": "家の方へ"
+       }
+      ]
+     }
+    ],
+    "structure": "were taken と (were) asked の2つの受動態が並ぶ。asked は過去形ではなく過去分詞。",
+    "ja": "ある研究では、グーグ・イミディル語の話者を何キロも離れた場所へ連れて行き、自宅の方角を指さすよう頼んだ。",
+    "points": [
+     {
+      "label": "be asked to do",
+      "text": "ask O to do の受動態。「〜するよう頼まれる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "be 動詞の共有",
+      "text": "and asked の前に were を補って読む",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "They did so with great accuracy, performing much better than speakers of English or Dutch.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "did",
+      "ja": "そうした"
+     },
+     {
+      "role": "O",
+      "en": "so",
+      "ja": "そのように",
+      "note": "did so で前の動作の代用"
+     },
+     {
+      "role": "M",
+      "en": "with great accuracy,",
+      "ja": "非常に正確に"
+     },
+     {
+      "role": "M",
+      "en": "performing much better than speakers of English or Dutch.",
+      "ja": "英語やオランダ語の話者よりはるかに良い成績で",
+      "children": [
+       {
+        "role": "V",
+        "en": "performing",
+        "ja": "成績を示して"
+       },
+       {
+        "role": "M",
+        "en": "much better",
+        "ja": "ずっと良く"
+       },
+       {
+        "role": "M",
+        "en": "than speakers of English or Dutch",
+        "ja": "英語やオランダ語を話す人より"
+       }
+      ]
+     }
+    ],
+    "structure": "did so は「家の方向を指した」こと。performing 以下は結果を言い足す分詞構文。",
+    "ja": "彼らは非常に正確にそれをやってのけ、英語やオランダ語の話者よりもずっと良い結果を出した。",
+    "points": [
+     {
+      "label": "do so",
+      "text": "前に出た動作をまとめて受ける表現",
+      "chapter": "verb"
+     },
+     {
+      "label": "much + 比較級",
+      "text": "比較級の強調は very ではなく much",
+      "chapter": "comparison"
+     },
+     {
+      "label": "with + 抽象名詞",
+      "text": "with great accuracy = very accurately",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Children who grow up speaking these languages begin to use compass directions correctly at a young age, and by the time they are about seven or eight, they can usually do so as accurately as adults.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Children who grow up speaking these languages",
+      "ja": "これらの言語を話して育つ子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who grow up speaking these languages",
+        "ja": "こうした言語を話しながら成長する",
+        "note": "Children を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その子どもは"
+         },
+         {
+          "role": "V",
+          "en": "grow up",
+          "ja": "成長する"
+         },
+         {
+          "role": "M",
+          "en": "speaking these languages",
+          "ja": "これらの言語を話しながら"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "begin to use",
+      "ja": "使い始める"
+     },
+     {
+      "role": "O",
+      "en": "compass directions",
+      "ja": "方角を"
+     },
+     {
+      "role": "M",
+      "en": "correctly",
+      "ja": "正しく"
+     },
+     {
+      "role": "M",
+      "en": "at a young age,",
+      "ja": "幼い年齢で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "by the time they are about seven or eight,",
+      "ja": "7、8歳になる頃には",
+      "children": [
+       {
+        "role": "接",
+        "en": "by the time",
+        "ja": "〜する頃までには"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "子どもたちが"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "になる"
+       },
+       {
+        "role": "C",
+        "en": "about seven or eight",
+        "ja": "約7、8歳"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "can usually do",
+      "ja": "たいていできる"
+     },
+     {
+      "role": "O",
+      "en": "so",
+      "ja": "そのように"
+     },
+     {
+      "role": "M",
+      "en": "as accurately as adults.",
+      "ja": "大人と同じくらい正確に"
+     }
+    ],
+    "structure": "and の後は by the time 節が先に来て、主節 they can usually do so が続く。do so は「方角を使う」こと。",
+    "ja": "こうした言語を話して育つ子どもは幼いうちから方角を正しく使い始め、7、8歳になる頃には、たいてい大人と同じくらい正確に使えるようになる。",
+    "points": [
+     {
+      "label": "by the time S V",
+      "text": "「〜するまでには」。節の中は未来の内容でも現在形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "as 副詞 as",
+      "text": "accurately は do を修飾するので副詞",
+      "chapter": "comparison"
+     },
+     {
+      "label": "grow up doing",
+      "text": "「〜しながら育つ」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "These findings have contributed to a long-running debate about whether the language we speak influences the way we think.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These findings",
+      "ja": "これらの発見は"
+     },
+     {
+      "role": "V",
+      "en": "have contributed to",
+      "ja": "一役買ってきた"
+     },
+     {
+      "role": "O",
+      "en": "a long-running debate about whether the language we speak influences the way we think.",
+      "ja": "話す言語が考え方に影響するかという長年の論争に",
+      "children": [
+       {
+        "role": "M",
+        "en": "about whether the language we speak influences the way we think",
+        "ja": "言語が思考に影響するかどうかについての",
+        "note": "debate を修飾",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "the language we speak",
+          "ja": "私たちの話す言語が",
+          "children": [
+           {
+            "role": "M",
+            "en": "we speak",
+            "ja": "私たちが話す",
+            "note": "language を修飾"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "influences",
+          "ja": "影響する"
+         },
+         {
+          "role": "O",
+          "en": "the way we think",
+          "ja": "私たちの考え方に",
+          "children": [
+           {
+            "role": "M",
+            "en": "we think",
+            "ja": "私たちが考える",
+            "note": "the way を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "debate about の後に whether 節。節の中の主語は the language we speak、動詞は influences。we speak と we think はそれぞれ直前の名詞を修飾する。",
+    "ja": "こうした研究結果は、話す言語が考え方を左右するのかという、長く続く議論の材料になってきた。",
+    "points": [
+     {
+      "label": "about + whether 節",
+      "text": "前置詞の目的語には if 節は使えず whether を使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "関係代名詞の省略と the way",
+      "text": "the language (that) we speak、the way S V(考え方)",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers argue that the need to use compass directions constantly trains speakers' attention, so that keeping track of direction becomes automatic.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the need to use compass directions constantly trains speakers' attention, so that keeping track of direction becomes automatic.",
+      "ja": "常に方角を使う必要が注意力を鍛え、方向の把握が自動的になると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the need to use compass directions constantly",
+        "ja": "絶えず方角を使う必要が",
+        "children": [
+         {
+          "role": "M",
+          "en": "to use compass directions constantly",
+          "ja": "常に方位を使うという",
+          "note": "need を修飾する不定詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "trains",
+        "ja": "鍛える"
+       },
+       {
+        "role": "O",
+        "en": "speakers' attention",
+        "ja": "話者の注意力を"
+       },
+       {
+        "role": "M",
+        "en": "so that keeping track of direction becomes automatic",
+        "ja": "その結果、方向の把握が無意識にできるようになる",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "その結果"
+         },
+         {
+          "role": "S",
+          "en": "keeping track of direction",
+          "ja": "方向を追い続けることが"
+         },
+         {
+          "role": "V",
+          "en": "becomes",
+          "ja": "なる"
+         },
+         {
+          "role": "C",
+          "en": "automatic",
+          "ja": "自動的に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は the need to … constantly で、trains が述語。コンマ+so that は目的ではなく結果を表す。",
+    "ja": "方角を常に使わなければならないことで話者の注意力が鍛えられ、向きの把握が無意識にできるようになる、と主張する研究者もいる。",
+    "points": [
+     {
+      "label": "結果の so that",
+      "text": "コンマの後の so that は「そのため〜」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "keep track of",
+      "text": "「〜を常に把握する」。動名詞にして主語にしている",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Others point out that people who live in open landscapes may simply have greater need for a strong sense of direction, which could influence both their language and their abilities.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの研究者は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that people who live in open landscapes may simply have greater need for a strong sense of direction, which could influence both their language and their abilities.",
+      "ja": "開けた土地に住む人は単に強い方向感覚の必要性が高く、それが言語と能力の両方に影響しうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who live in open landscapes",
+        "ja": "開けた地形に住む人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who live in open landscapes",
+          "ja": "見通しのよい土地で暮らす",
+          "note": "people を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may simply have",
+        "ja": "単に持っているのかもしれない",
+        "note": "simply は「ただそれだけ」"
+       },
+       {
+        "role": "O",
+        "en": "greater need for a strong sense of direction",
+        "ja": "確かな方向感覚をより強く必要とする事情を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for a strong sense of direction",
+          "ja": "方向感覚への",
+          "note": "need の対象"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which could influence both their language and their abilities",
+        "ja": "そしてそれが言語と能力の双方に影響した可能性がある",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "その必要性は"
+         },
+         {
+          "role": "V",
+          "en": "could influence",
+          "ja": "影響しうる"
+         },
+         {
+          "role": "O",
+          "en": "both their language and their abilities",
+          "ja": "彼らの言語と能力の両方に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out [that S may have O, which …]。which は need を受ける。「言語が能力を生んだ」とは限らず、環境が両方の原因かもしれないという反論。",
+    "ja": "一方で、開けた土地に住む人々は単に強い方向感覚をより必要としているだけかもしれず、その必要性が言語と能力の両方に影響した可能性がある、と指摘する研究者もいる。",
+    "points": [
+     {
+      "label": "Some … Others …",
+      "text": "前の文の Some researchers と対になる別の意見",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "前の need に「影響」という情報を足し、因果関係の別解を示す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Experiments with memory have added further evidence.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experiments with memory",
+      "ja": "記憶を使った実験が",
+      "children": [
+       {
+        "role": "M",
+        "en": "with memory",
+        "ja": "記憶に関する",
+        "note": "Experiments を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have added",
+      "ja": "加えた"
+     },
+     {
+      "role": "O",
+      "en": "further evidence.",
+      "ja": "さらなる証拠を"
+     }
+    ],
+    "structure": "次の文で実験の内容を述べる前置きの文。further は「さらに追加の」。",
+    "ja": "記憶に関する実験からも、さらに証拠が得られている。",
+    "points": [
+     {
+      "label": "further",
+      "text": "far の比較級で、距離ではなく「追加の」の意味",
+      "chapter": "adjective"
+     },
+     {
+      "label": "evidence は不可算",
+      "text": "an evidence や evidences とは言わない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "When asked to remember the arrangement of objects on a table and recreate it after turning around, speakers of compass-based languages tended to preserve the compass directions, while English speakers preserved the arrangement relative to their own bodies.",
+    "pattern": "SVO, SVO(while による対比)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When asked to remember the arrangement of objects on a table and recreate it after turning around,",
+      "ja": "机の上の物の配置を覚え、後ろを向いた後で再現するよう求められると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "V",
+        "en": "asked",
+        "ja": "求められて",
+        "note": "When (they were) asked の省略"
+       },
+       {
+        "role": "M",
+        "en": "to remember the arrangement of objects on a table and recreate it after turning around",
+        "ja": "配置を覚えて、向きを変えた後で作り直すように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remember",
+          "ja": "覚えること"
+         },
+         {
+          "role": "O",
+          "en": "the arrangement of objects on a table",
+          "ja": "テーブル上の物の並びを"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "recreate",
+          "ja": "再現する"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "その配置を"
+         },
+         {
+          "role": "M",
+          "en": "after turning around",
+          "ja": "体の向きを反対にした後で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "speakers of compass-based languages",
+      "ja": "方角に基づく言語の話者は"
+     },
+     {
+      "role": "V",
+      "en": "tended to preserve",
+      "ja": "保つ傾向があった"
+     },
+     {
+      "role": "O",
+      "en": "the compass directions,",
+      "ja": "方角の関係を"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方"
+     },
+     {
+      "role": "S",
+      "en": "English speakers",
+      "ja": "英語話者は"
+     },
+     {
+      "role": "V",
+      "en": "preserved",
+      "ja": "保った"
+     },
+     {
+      "role": "O",
+      "en": "the arrangement relative to their own bodies.",
+      "ja": "自分の体を基準にした配置を",
+      "children": [
+       {
+        "role": "M",
+        "en": "relative to their own bodies",
+        "ja": "自分の体に対する",
+        "note": "arrangement を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "When asked は「主語+be 動詞」の省略で、省かれた主語は speakers。(本来は両グループとも実験を受けたと読む)while の前後で2グループの並べ方を対比する。",
+    "ja": "テーブルの上の物の配置を覚えて、後ろ向きになった後で再現するように言われると、方角を使う言語の話者は東西南北の向きを保つ傾向があったのに対し、英語話者は自分の体から見た配置を保った。",
+    "points": [
+     {
+      "label": "when + 過去分詞",
+      "text": "when they were asked の they were が省かれた受け身の形",
+      "chapter": "participle"
+     },
+     {
+      "label": "tend to do",
+      "text": "「〜する傾向がある」の過去形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "対比の while",
+      "text": "2つの結果を並べて比べる",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Whatever the explanation, studies of such languages show that the categories we take for granted are not universal.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Whatever the explanation,",
+      "ja": "説明がどうであれ、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whatever",
+        "ja": "何であろうと"
+       },
+       {
+        "role": "S",
+        "en": "the explanation",
+        "ja": "その理由が",
+        "note": "be 動詞(may be)の省略"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "studies of such languages",
+      "ja": "そうした言語の研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such languages",
+        "ja": "そのような言語についての"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "show",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the categories we take for granted are not universal.",
+      "ja": "私たちが当然と思う区分は普遍的ではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the categories we take for granted",
+        "ja": "当たり前だと思っている分類は",
+        "children": [
+         {
+          "role": "M",
+          "en": "we take for granted",
+          "ja": "私たちが当然視する",
+          "note": "categories を修飾(関係代名詞の省略)"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "ではない"
+       },
+       {
+        "role": "C",
+        "en": "universal",
+        "ja": "普遍的"
+       }
+      ]
+     }
+    ],
+    "structure": "Whatever the explanation (may be) は譲歩。that 節の主語は the categories we take for granted で、take for granted の目的語が categories。",
+    "ja": "理由がどうであれ、こうした言語の研究は、私たちが当たり前と思っている区分が世界共通ではないことを示している。",
+    "points": [
+     {
+      "label": "Whatever + 名詞",
+      "text": "「〜が何であれ」。be 動詞が省かれる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "take A for granted",
+      "text": "「A を当然と思う」。A が先行詞になっている",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Many linguists worry that such insights could be lost, as small languages disappear and younger generations switch to more widely spoken languages.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many linguists",
+      "ja": "多くの言語学者は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "O",
+      "en": "that such insights could be lost,",
+      "ja": "そうした洞察が失われるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such insights",
+        "ja": "そのような知見が"
+       },
+       {
+        "role": "V",
+        "en": "could be lost",
+        "ja": "失われる恐れがある"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as small languages disappear and younger generations switch to more widely spoken languages.",
+      "ja": "少数言語が消え、若い世代がより広く話される言語に乗り換えるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "small languages",
+        "ja": "話者の少ない言語が"
+       },
+       {
+        "role": "V",
+        "en": "disappear",
+        "ja": "消える"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "younger generations",
+        "ja": "若い世代が"
+       },
+       {
+        "role": "V",
+        "en": "switch to",
+        "ja": "切り替える"
+       },
+       {
+        "role": "O",
+        "en": "more widely spoken languages",
+        "ja": "より広く使われる言語へ",
+        "children": [
+         {
+          "role": "M",
+          "en": "more widely spoken",
+          "ja": "より広範に話される",
+          "note": "languages を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry [that …] の後に as 節が続き、失われる原因となる状況を述べる。as 節の中は S V and S V。",
+    "ja": "少数言語が消滅し、若い世代がより通用範囲の広い言語に移っていくにつれ、こうした知見が失われるのではないかと多くの言語学者は懸念している。",
+    "points": [
+     {
+      "label": "worry that",
+      "text": "「〜ではないかと心配する」。that 節に could が使われる",
+      "chapter": "verb"
+     },
+     {
+      "label": "more widely spoken",
+      "text": "副詞+過去分詞が名詞を前から修飾",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "They argue that documenting endangered languages is important not only for the communities that speak them but also for our understanding of the human mind.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼ら(言語学者)は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that documenting endangered languages is important not only for the communities that speak them but also for our understanding of the human mind.",
+      "ja": "消滅の危機にある言語を記録することは、話者の共同体だけでなく人間の心の理解にとっても重要だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "documenting endangered languages",
+        "ja": "危機言語を記録することは",
+        "children": [
+         {
+          "role": "V",
+          "en": "documenting",
+          "ja": "記録すること"
+         },
+         {
+          "role": "O",
+          "en": "endangered languages",
+          "ja": "絶滅の恐れがある言語を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "important",
+        "ja": "重要"
+       },
+       {
+        "role": "M",
+        "en": "not only for the communities that speak them",
+        "ja": "その言語を話す共同体にとってだけでなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "that speak them",
+          "ja": "それを話す",
+          "note": "communities を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "but also for our understanding of the human mind",
+        "ja": "人の心を私たちが理解するうえでも"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は動名詞句。not only for A but also for B で2つの対象を並べる。them は endangered languages。",
+    "ja": "危機に瀕した言語を記録することは、その言語を話す人々だけでなく、人間の心を理解するうえでも重要だと彼らは主張する。",
+    "points": [
+     {
+      "label": "not only A but also B",
+      "text": "「A だけでなく B も」。重点は B にある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "動名詞の主語",
+      "text": "documenting … は単数扱いで is",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Linguists estimate that around half of the world's languages may no longer be spoken by the end of this century, and many have never been recorded in writing.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Linguists",
+      "ja": "言語学者は"
+     },
+     {
+      "role": "V",
+      "en": "estimate",
+      "ja": "推定している"
+     },
+     {
+      "role": "O",
+      "en": "that around half of the world's languages may no longer be spoken by the end of this century,",
+      "ja": "世界の言語の約半数が今世紀末には話されなくなるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "around half of the world's languages",
+        "ja": "世界の言語のおよそ半分が"
+       },
+       {
+        "role": "V",
+        "en": "may no longer be spoken",
+        "ja": "もう話されなくなっているかもしれない"
+       },
+       {
+        "role": "M",
+        "en": "by the end of this century",
+        "ja": "今世紀の終わりまでに"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many",
+      "ja": "多くの言語は"
+     },
+     {
+      "role": "V",
+      "en": "have never been recorded",
+      "ja": "一度も記録されたことがない"
+     },
+     {
+      "role": "M",
+      "en": "in writing.",
+      "ja": "文字では"
+     }
+    ],
+    "structure": "and の後の many は many languages で、言語学者の推定(that 節)とは別の事実として述べられる。",
+    "ja": "言語学者の推定では、世界の言語の約半数は今世紀末までに話されなくなる可能性があり、その多くは一度も文字で記録されたことがない。",
+    "points": [
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "現在完了の受動態と never",
+      "text": "今まで一度も記録されていないという経験の否定",
+      "chapter": "tense"
+     },
+     {
+      "label": "half of + 複数名詞",
+      "text": "of の後の名詞に合わせて複数扱い",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ]
+ ]
+}

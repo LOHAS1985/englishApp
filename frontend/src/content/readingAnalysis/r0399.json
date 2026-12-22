@@ -1,0 +1,1844 @@
+{
+ "id": "r0399",
+ "paragraphs": [
+  [
+   {
+    "en": "Airlines regularly sell more tickets for a flight than there are seats on the plane, a practice known as overbooking.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Airlines",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "M",
+      "en": "regularly",
+      "ja": "いつも"
+     },
+     {
+      "role": "V",
+      "en": "sell",
+      "ja": "販売する"
+     },
+     {
+      "role": "O",
+      "en": "more tickets for a flight than there are seats on the plane,",
+      "ja": "機内の座席数よりも多くの便の航空券を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for a flight",
+        "ja": "1便あたりの",
+        "note": "tickets を修飾"
+       },
+       {
+        "role": "M",
+        "en": "than there are seats on the plane",
+        "ja": "飛行機にある座席数より",
+        "note": "more の比較の対象",
+        "children": [
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜より",
+          "note": "ここでは数量の比較を導く"
+         },
+         {
+          "role": "V",
+          "en": "there are",
+          "ja": "ある"
+         },
+         {
+          "role": "S",
+          "en": "seats",
+          "ja": "座席が"
+         },
+         {
+          "role": "M",
+          "en": "on the plane",
+          "ja": "機内に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a practice known as overbooking.",
+      "ja": "これはオーバーブッキングと呼ばれる慣行である",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as overbooking",
+        "ja": "過剰予約として知られる",
+        "note": "practice を修飾する過去分詞"
+       }
+      ]
+     }
+    ],
+    "structure": "more ... than there are ~ は「~より多い…」という比較の形。コンマの後の a practice は文全体の内容を言い換える同格。",
+    "ja": "航空会社は日常的に、1便の座席数よりも多くの航空券を販売しており、これはオーバーブッキングと呼ばれる慣行である。",
+    "points": [
+     {
+      "label": "more + 名詞 + than there are",
+      "text": "than の後に there 構文が来て、「実際にある座席数より多く」となる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "文全体の同格",
+      "text": "コンマ後の名詞が前の内容を1語でまとめ直す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "To many passengers it seems unfair, but it follows a clear business logic.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To many passengers",
+      "ja": "多くの乗客には"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "過剰予約の慣行"
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "思われる"
+     },
+     {
+      "role": "C",
+      "en": "unfair,",
+      "ja": "不公平に"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "follows",
+      "ja": "従っている"
+     },
+     {
+      "role": "O",
+      "en": "a clear business logic.",
+      "ja": "はっきりした商売上の理屈に"
+     }
+    ],
+    "structure": "To 句が「誰にとってか」を示し、but の後で視点が変わる。",
+    "ja": "多くの乗客には不公平に思えるが、これには明確な商売上の理屈がある。",
+    "points": [
+     {
+      "label": "seem to 人の形",
+      "text": "To many passengers it seems unfair は「多くの乗客には不公平に見える」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "follow の意味",
+      "text": "ここは「後をついて行く」ではなく「理屈に基づく」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "On almost every flight, some ticket holders fail to appear, and an empty seat on a departing plane is income that can never be recovered, because it cannot be sold again.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On almost every flight,",
+      "ja": "ほぼすべての便で"
+     },
+     {
+      "role": "S",
+      "en": "some ticket holders",
+      "ja": "一部の航空券の持ち主は"
+     },
+     {
+      "role": "V",
+      "en": "fail to appear,",
+      "ja": "現れない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "an empty seat on a departing plane",
+      "ja": "出発する飛行機の空席は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on a departing plane",
+        "ja": "出発便の",
+        "note": "seat を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "departing",
+          "ja": "出発する",
+          "note": "現在分詞が plane を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "income that can never be recovered,",
+      "ja": "決して取り戻せない収入",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can never be recovered",
+        "ja": "二度と回収できない",
+        "note": "income を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "can never be recovered",
+          "ja": "決して取り戻されえない"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because it cannot be sold again.",
+      "ja": "もう二度と売れないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その席は"
+       },
+       {
+        "role": "V",
+        "en": "cannot be sold",
+        "ja": "売れない"
+       },
+       {
+        "role": "M",
+        "en": "again",
+        "ja": "再び"
+       }
+      ]
+     }
+    ],
+    "structure": "fail to do は「〜しない」。and の後は空席を「取り戻せない収入」と言い換え、because 節が理由を述べる。",
+    "ja": "ほぼどの便でも航空券を持ちながら現れない人がおり、出発する飛行機の空席は二度と売れないので、取り戻すことのできない収入の損失になる。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜し損なう・しない」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係代名詞節の受動態",
+      "text": "can never be recovered で「回収不可能な」という意味をなす",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Airlines have followed this practice for decades, and it is not limited to flights; hotels and restaurants also accept more reservations than they can seat, for the same reason.",
+    "pattern": "SVO + SV + SVO",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Airlines",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "have followed",
+      "ja": "守ってきた"
+     },
+     {
+      "role": "O",
+      "en": "this practice",
+      "ja": "この慣行を"
+     },
+     {
+      "role": "M",
+      "en": "for decades,",
+      "ja": "何十年も"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "is not limited",
+      "ja": "限られない"
+     },
+     {
+      "role": "M",
+      "en": "to flights;",
+      "ja": "航空便に"
+     },
+     {
+      "role": "S",
+      "en": "hotels and restaurants",
+      "ja": "ホテルやレストランは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "accept",
+      "ja": "受け付ける"
+     },
+     {
+      "role": "O",
+      "en": "more reservations than they can seat,",
+      "ja": "座らせきれないほど多くの予約を",
+      "children": [
+       {
+        "role": "M",
+        "en": "than they can seat",
+        "ja": "座らせられる数より",
+        "note": "more の比較対象",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "can seat",
+          "ja": "着席させられる"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for the same reason.",
+      "ja": "同じ理由で"
+     }
+    ],
+    "structure": "for decades の現在完了の後、and で「航空に限らない」と述べ、セミコロンの後で実例を出す。seat は動詞「座らせる」。",
+    "ja": "航空会社は何十年もこの慣行を続けてきた。また、これは航空便に限ったことではなく、ホテルやレストランも同じ理由で、収容できる以上の予約を受けている。",
+    "points": [
+     {
+      "label": "継続の現在完了",
+      "text": "have followed ... for decades は過去から今まで続いていること",
+      "chapter": "tense"
+     },
+     {
+      "label": "動詞の seat",
+      "text": "「(人を)座らせる・収容する」。名詞「席」と区別する",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To manage the risk, airlines study data from past flights and estimate how many passengers on each route are likely to miss the plane.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To manage the risk,",
+      "ja": "リスクを管理するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "manage",
+        "ja": "管理する"
+       },
+       {
+        "role": "O",
+        "en": "the risk",
+        "ja": "危険を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "airlines",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "study",
+      "ja": "調べる"
+     },
+     {
+      "role": "O",
+      "en": "data from past flights",
+      "ja": "過去の便のデータを",
+      "children": [
+       {
+        "role": "M",
+        "en": "from past flights",
+        "ja": "過去の便から得た",
+        "note": "data を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "estimate",
+      "ja": "見積もる"
+     },
+     {
+      "role": "O",
+      "en": "how many passengers on each route are likely to miss the plane.",
+      "ja": "各路線で何人の乗客が乗り遅れそうかを",
+      "children": [
+       {
+        "role": "S",
+        "en": "how many passengers on each route",
+        "ja": "各路線の乗客の何人が",
+        "children": [
+         {
+          "role": "M",
+          "en": "on each route",
+          "ja": "各路線の",
+          "note": "passengers を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are likely to miss",
+        "ja": "乗り損ねそうである"
+       },
+       {
+        "role": "O",
+        "en": "the plane",
+        "ja": "飛行機に"
+       }
+      ]
+     }
+    ],
+    "structure": "目的の不定詞 + 主語 airlines が study と estimate の2つの動詞をとる。estimate の目的語は how many で始まる間接疑問。",
+    "ja": "このリスクに対処するため、航空会社は過去の便のデータを調べ、路線ごとに何人の乗客が乗り遅れそうかを見積もる。",
+    "points": [
+     {
+      "label": "文頭の目的の不定詞",
+      "text": "To manage は「〜するために」で主節全体にかかる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "how many + 名詞が主語",
+      "text": "how many passengers 自体が節の主語なので語順は S V のまま",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "They then overbook only by a small margin.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "それから"
+     },
+     {
+      "role": "V",
+      "en": "overbook",
+      "ja": "多めに予約を取る"
+     },
+     {
+      "role": "M",
+      "en": "only by a small margin.",
+      "ja": "わずかな幅だけ",
+      "children": [
+       {
+        "role": "M",
+        "en": "only",
+        "ja": "ただ",
+        "note": "by 句を限定"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。by は差の大きさ(どれくらい)を示す。",
+    "ja": "そのうえで、余分な予約はわずかな数にとどめる。",
+    "points": [
+     {
+      "label": "by の差を示す用法",
+      "text": "by a small margin で「わずかの差で」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "only の位置",
+      "text": "by 句の直前に置き、幅が小さいことを強調する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In most cases the estimate is accurate, and nobody is affected.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In most cases",
+      "ja": "たいていの場合は"
+     },
+     {
+      "role": "S",
+      "en": "the estimate",
+      "ja": "見積もりは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "accurate,",
+      "ja": "正確な"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "nobody",
+      "ja": "誰も〜ない"
+     },
+     {
+      "role": "V",
+      "en": "is affected.",
+      "ja": "影響を受けない"
+     }
+    ],
+    "structure": "nobody が主語の否定文。and の後は結果を述べる。",
+    "ja": "ほとんどの場合、見積もりは正確で、誰にも影響は出ない。",
+    "points": [
+     {
+      "label": "nobody の否定",
+      "text": "主語が否定語なので動詞は肯定形で、意味は「誰も〜されない」。単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "in most cases",
+      "text": "「たいていの場合」。most が the を取らない形",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Occasionally, however, more passengers arrive than expected, and the airline must find seats for everyone.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Occasionally,",
+      "ja": "まれに"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "more passengers",
+      "ja": "より多くの乗客が"
+     },
+     {
+      "role": "V",
+      "en": "arrive",
+      "ja": "到着する"
+     },
+     {
+      "role": "M",
+      "en": "than expected,",
+      "ja": "予想より",
+      "children": [
+       {
+        "role": "接",
+        "en": "than",
+        "ja": "〜より"
+       },
+       {
+        "role": "V",
+        "en": "expected",
+        "ja": "予想されていた",
+        "note": "(than was expected の省略)"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the airline",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "must find",
+      "ja": "見つけなければならない"
+     },
+     {
+      "role": "O",
+      "en": "seats",
+      "ja": "席を"
+     },
+     {
+      "role": "M",
+      "en": "for everyone.",
+      "ja": "全員のために"
+     }
+    ],
+    "structure": "than expected は than (it was) expected の省略。however で前文の通常時と対比する。",
+    "ja": "しかし時には、予想以上の乗客が現れ、航空会社は全員の席を確保しなければならなくなる。",
+    "points": [
+     {
+      "label": "than expected",
+      "text": "「予想より」。比較の節の主語と be が省かれた決まった形",
+      "chapter": "comparison"
+     },
+     {
+      "label": "must の必要",
+      "text": "義務や避けられない必要性を表す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "At the gate, staff first ask for volunteers who are willing to take a later flight in exchange for compensation, such as a travel voucher or cash.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At the gate,",
+      "ja": "搭乗口で"
+     },
+     {
+      "role": "S",
+      "en": "staff",
+      "ja": "職員は"
+     },
+     {
+      "role": "M",
+      "en": "first",
+      "ja": "まず"
+     },
+     {
+      "role": "V",
+      "en": "ask for",
+      "ja": "募る"
+     },
+     {
+      "role": "O",
+      "en": "volunteers who are willing to take a later flight in exchange for compensation,",
+      "ja": "補償と引き換えに後の便に乗ってもよい志願者を",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are willing to take a later flight",
+        "ja": "後の便に乗る気がある",
+        "note": "volunteers を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人が"
+         },
+         {
+          "role": "V",
+          "en": "are willing to take",
+          "ja": "喜んで乗る"
+         },
+         {
+          "role": "O",
+          "en": "a later flight",
+          "ja": "後の便に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "in exchange for compensation",
+        "ja": "補償と引き換えに",
+        "note": "take にかかる"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "such as a travel voucher or cash.",
+      "ja": "たとえば旅行券や現金",
+      "children": [
+       {
+        "role": "M",
+        "en": "a travel voucher or cash",
+        "ja": "旅行クーポンか現金",
+        "note": "compensation の例"
+       }
+      ]
+     }
+    ],
+    "structure": "ask for の目的語 volunteers に who の節が付き、in exchange for は「〜と引き換えに」。such as は compensation の具体例。",
+    "ja": "搭乗口では、職員がまず、旅行券や現金などの補償と引き換えに後の便に変更してもよいという人を募る。",
+    "points": [
+     {
+      "label": "be willing to do",
+      "text": "「〜してもよいと思う」。積極的な希望ではなく、受け入れる意思",
+      "chapter": "adjective"
+     },
+     {
+      "label": "ask for",
+      "text": "「〜を求める」。ask 人 to do とは形が違う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The calculations differ for each route and season, since business travelers are more likely to change plans than families on vacation.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The calculations",
+      "ja": "その計算は"
+     },
+     {
+      "role": "V",
+      "en": "differ",
+      "ja": "異なる"
+     },
+     {
+      "role": "M",
+      "en": "for each route and season,",
+      "ja": "路線や季節ごとに"
+     },
+     {
+      "role": "M",
+      "en": "since business travelers are more likely to change plans than families on vacation.",
+      "ja": "出張客は休暇中の家族よりも予定を変えやすいので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "business travelers",
+        "ja": "出張客は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more likely to change plans",
+        "ja": "予定を変える可能性がより高い"
+       },
+       {
+        "role": "M",
+        "en": "than families on vacation",
+        "ja": "休暇中の家族より",
+        "children": [
+         {
+          "role": "M",
+          "en": "on vacation",
+          "ja": "休暇中の",
+          "note": "families を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "differ for each は「〜ごとに違う」。since 節は路線や季節で乗客層が違うという理由を述べる。",
+    "ja": "出張客は休暇中の家族よりも予定を変える可能性が高いため、その計算は路線や季節ごとに異なる。",
+    "points": [
+     {
+      "label": "be more likely to do ... than",
+      "text": "2つのグループの起こりやすさを比べる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "理由の since",
+      "text": "読み手がわかりそうな理由を添える言い方。because より控えめ",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "If too few passengers volunteer, the airline raises the offer until enough people accept.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If too few passengers volunteer,",
+      "ja": "志願者が少なすぎる場合",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "too few passengers",
+        "ja": "少なすぎる乗客が",
+        "children": [
+         {
+          "role": "M",
+          "en": "too few",
+          "ja": "少なすぎる",
+          "note": "passengers を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "volunteer",
+        "ja": "名乗り出る"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the airline",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "raises",
+      "ja": "引き上げる"
+     },
+     {
+      "role": "O",
+      "en": "the offer",
+      "ja": "提示額を"
+     },
+     {
+      "role": "M",
+      "en": "until enough people accept.",
+      "ja": "十分な人が受け入れるまで",
+      "children": [
+       {
+        "role": "接",
+        "en": "until",
+        "ja": "〜するまで"
+       },
+       {
+        "role": "S",
+        "en": "enough people",
+        "ja": "十分な人数が"
+       },
+       {
+        "role": "V",
+        "en": "accept",
+        "ja": "承諾する"
+       }
+      ]
+     }
+    ],
+    "structure": "If 節 + SVO + until 節。too few は「少なすぎる」の否定の意味を持つ。volunteer はここでは動詞。",
+    "ja": "名乗り出る乗客が少なすぎる場合、航空会社は、応じる人が十分に集まるまで提示額を引き上げる。",
+    "points": [
+     {
+      "label": "動詞の volunteer",
+      "text": "「進んで申し出る」。前の文の名詞と同じ形",
+      "chapter": "verb"
+     },
+     {
+      "label": "until 節の現在形",
+      "text": "時を表す節では未来でも現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Only when this fails may it deny boarding to passengers against their wishes, and in many countries the law then requires a fixed payment to those passengers.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Only when this fails",
+      "ja": "これが失敗して初めて",
+      "children": [
+       {
+        "role": "M",
+        "en": "Only",
+        "ja": "〜して初めて",
+        "note": "when 節を限定し、倒置を起こす"
+       },
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "この方法が"
+       },
+       {
+        "role": "V",
+        "en": "fails",
+        "ja": "うまくいかない"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may",
+      "ja": "〜してもよい"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "航空会社は"
+     },
+     {
+      "role": "V",
+      "en": "deny",
+      "ja": "拒む"
+     },
+     {
+      "role": "O",
+      "en": "boarding",
+      "ja": "搭乗を"
+     },
+     {
+      "role": "M",
+      "en": "to passengers against their wishes,",
+      "ja": "希望に反して乗客に",
+      "children": [
+       {
+        "role": "M",
+        "en": "against their wishes",
+        "ja": "本人の意向に反して"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in many countries",
+      "ja": "多くの国では"
+     },
+     {
+      "role": "S",
+      "en": "the law",
+      "ja": "法律は"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "その場合"
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "要求する"
+     },
+     {
+      "role": "O",
+      "en": "a fixed payment to those passengers.",
+      "ja": "その乗客への定額の支払いを",
+      "children": [
+       {
+        "role": "M",
+        "en": "to those passengers",
+        "ja": "その乗客に対する",
+        "note": "payment を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "Only + 副詞節が文頭に出たので may it deny と倒置。this は前文の金額の引き上げ。後半は通常の語順。",
+    "ja": "それでもうまくいかないときに限って、航空会社は本人の意に反して搭乗を断ることができ、多くの国ではその場合、法律でその乗客に定額の支払いが義務づけられている。",
+    "points": [
+     {
+      "label": "Only + 時の節 + 倒置",
+      "text": "「〜して初めて」。助動詞 may が主語 it の前に出る",
+      "chapter": "inversion"
+     },
+     {
+      "label": "deny A to B",
+      "text": "「B に A を与えない」。deny boarding to passengers",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Critics argue that overbooking treats customers as numbers and causes stress and inconvenience, even when compensation is paid.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that overbooking treats customers as numbers and causes stress and inconvenience,",
+      "ja": "過剰予約は客を数字として扱い、ストレスや不便を引き起こすと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "overbooking",
+        "ja": "過剰予約は"
+       },
+       {
+        "role": "V",
+        "en": "treats",
+        "ja": "扱う"
+       },
+       {
+        "role": "O",
+        "en": "customers",
+        "ja": "客を"
+       },
+       {
+        "role": "C",
+        "en": "as numbers",
+        "ja": "数として"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "causes",
+        "ja": "引き起こす"
+       },
+       {
+        "role": "O",
+        "en": "stress and inconvenience",
+        "ja": "ストレスと不便を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even when compensation is paid.",
+      "ja": "補償が支払われる場合でも",
+      "children": [
+       {
+        "role": "接",
+        "en": "even when",
+        "ja": "たとえ〜の場合でも"
+       },
+       {
+        "role": "S",
+        "en": "compensation",
+        "ja": "補償が"
+       },
+       {
+        "role": "V",
+        "en": "is paid",
+        "ja": "支払われる"
+       }
+      ]
+     }
+    ],
+    "structure": "argue that の節の中で treats と causes の2つの動詞が並ぶ。treat A as B で「A を B として扱う」。even when 節が譲歩を加える。",
+    "ja": "批判する人々は、オーバーブッキングは客を単なる数字として扱い、補償が支払われたとしてもストレスや不便を与えると主張する。",
+    "points": [
+     {
+      "label": "treat A as B",
+      "text": "「A を B とみなして扱う」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "even when",
+      "text": "when の「〜のとき」に even で「そういうときでさえ」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Supporters answer that without the practice, airlines would have to cover the cost of empty seats, which would raise fares for all passengers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "answer",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that without the practice, airlines would have to cover the cost of empty seats,",
+      "ja": "この慣行がなければ航空会社は空席の費用を負担せねばならないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "without the practice",
+        "ja": "この慣行がなければ",
+        "note": "仮定の条件"
+       },
+       {
+        "role": "S",
+        "en": "airlines",
+        "ja": "航空会社は"
+       },
+       {
+        "role": "V",
+        "en": "would have to cover",
+        "ja": "負担しなければならないだろう"
+       },
+       {
+        "role": "O",
+        "en": "the cost of empty seats",
+        "ja": "空席の費用を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of empty seats",
+          "ja": "空席の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which would raise fares for all passengers.",
+      "ja": "そしてそれは全乗客の運賃を上げることになる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "費用負担を指す"
+       },
+       {
+        "role": "V",
+        "en": "would raise",
+        "ja": "上げるだろう"
+       },
+       {
+        "role": "O",
+        "en": "fares",
+        "ja": "運賃を"
+       },
+       {
+        "role": "M",
+        "en": "for all passengers",
+        "ja": "すべての乗客の"
+       }
+      ]
+     }
+    ],
+    "structure": "answer that の節の中は without(もし〜がなければ)を条件にした仮定法過去。コンマ + which は前の内容を受けて結果を加える。",
+    "ja": "これに対して支持者は、この慣行がなければ航空会社は空席分の費用を負うことになり、それがすべての乗客の運賃値上げにつながると反論する。",
+    "points": [
+     {
+      "label": "without の仮定",
+      "text": "if 節の代わりに without で「もし〜がなければ」。主節は would",
+      "chapter": "mood"
+     },
+     {
+      "label": "would have to",
+      "text": "仮定の中の「〜しなければならないだろう」",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Regulators have responded in different ways.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Regulators",
+      "ja": "規制当局は"
+     },
+     {
+      "role": "V",
+      "en": "have responded",
+      "ja": "対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "in different ways.",
+      "ja": "さまざまな方法で"
+     }
+    ],
+    "structure": "単文。次の文で2通りの対応が述べられる。",
+    "ja": "規制当局の対応はさまざまである。",
+    "points": [
+     {
+      "label": "in ... way",
+      "text": "「〜なやり方で」。前置詞は in",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在完了(これまでの経緯)",
+      "text": "過去から今までに行ってきた対応をまとめる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some countries limit how far airlines may overbook, while others simply require clear rules on compensation.",
+    "pattern": "SVO + SVO(while で対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "ある国々は"
+     },
+     {
+      "role": "V",
+      "en": "limit",
+      "ja": "制限する"
+     },
+     {
+      "role": "O",
+      "en": "how far airlines may overbook,",
+      "ja": "航空会社がどこまで過剰予約してよいかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "how far",
+        "ja": "どの程度まで"
+       },
+       {
+        "role": "S",
+        "en": "airlines",
+        "ja": "航空会社が"
+       },
+       {
+        "role": "V",
+        "en": "may overbook",
+        "ja": "超過予約してよい"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "他の国は"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "ただ"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "義務づけるだけ"
+     },
+     {
+      "role": "O",
+      "en": "clear rules on compensation.",
+      "ja": "補償に関する明確な規則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "on compensation",
+        "ja": "補償についての",
+        "note": "rules を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "limit の目的語は how far の節。while 以下で、数を制限しない国の方針を対比する。",
+    "ja": "超過予約の上限を定める国もあれば、補償に関する明確な規則を求めるだけの国もある。",
+    "points": [
+     {
+      "label": "how far S may V",
+      "text": "「どこまで〜してよいか」という程度の間接疑問",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "some ... others",
+      "text": "「〜する国もあれば、〜する国もある」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Passengers can reduce the chance of being affected by checking in early, since those who arrive last are generally the first to be asked to give up their seats.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Passengers",
+      "ja": "乗客は"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "減らせる"
+     },
+     {
+      "role": "O",
+      "en": "the chance of being affected",
+      "ja": "影響を受ける可能性を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of being affected",
+        "ja": "影響を被る",
+        "note": "chance の内容(受動態の動名詞)"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by checking in early,",
+      "ja": "早めに搭乗手続きをすることで",
+      "children": [
+       {
+        "role": "M",
+        "en": "by checking in early",
+        "ja": "早くチェックインすることによって"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since those who arrive last are generally the first to be asked to give up their seats.",
+      "ja": "最後に来た人がたいてい最初に席を譲るよう頼まれるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "those who arrive last",
+        "ja": "最後に到着した人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who arrive last",
+          "ja": "最後に来る",
+          "note": "those を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "M",
+        "en": "generally",
+        "ja": "ふつう"
+       },
+       {
+        "role": "C",
+        "en": "the first to be asked to give up their seats",
+        "ja": "最初に席を譲るよう頼まれる人",
+        "children": [
+         {
+          "role": "M",
+          "en": "to be asked to give up their seats",
+          "ja": "席を手放すよう頼まれる",
+          "note": "the first を修飾する受動の不定詞",
+          "children": [
+           {
+            "role": "V",
+            "en": "to be asked",
+            "ja": "頼まれる"
+           },
+           {
+            "role": "C",
+            "en": "to give up their seats",
+            "ja": "自分の席を譲るように"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by -ing で手段を示し、since 節が理由。the first to do で「最初に〜する人」、不定詞が受け身になっている。",
+    "ja": "早めにチェックインすれば影響を受ける可能性を減らせる。最後に到着した人が、ふつう最初に席を譲るよう求められるからだ。",
+    "points": [
+     {
+      "label": "the first to do",
+      "text": "「最初に〜する(される)人」。to 不定詞が first を限定する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "受動態の動名詞",
+      "text": "being affected で「影響を受けること」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some airlines also allow passengers to choose their seats in advance, which makes it easier to estimate who intends to travel.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some airlines",
+      "ja": "一部の航空会社は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "認めている"
+     },
+     {
+      "role": "O",
+      "en": "passengers",
+      "ja": "乗客が"
+     },
+     {
+      "role": "C",
+      "en": "to choose their seats in advance,",
+      "ja": "事前に席を選ぶことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to choose",
+        "ja": "選ぶ"
+       },
+       {
+        "role": "O",
+        "en": "their seats",
+        "ja": "自分の席を"
+       },
+       {
+        "role": "M",
+        "en": "in advance",
+        "ja": "前もって"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which makes it easier to estimate who intends to travel.",
+      "ja": "それにより、誰が実際に乗るつもりかを見積もりやすくなる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "する"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "それを",
+        "note": "後ろの to 以下"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       },
+       {
+        "role": "真O",
+        "en": "to estimate who intends to travel",
+        "ja": "誰が搭乗するつもりかを推定することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "estimate",
+          "ja": "見積もる"
+         },
+         {
+          "role": "O",
+          "en": "who intends to travel",
+          "ja": "誰が旅行するつもりか"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do の後に、コンマ + which が内容全体を受ける。which の節の中は make it C to do の形式目的語。",
+    "ja": "一部の航空会社では乗客が事前に座席を選べるようになっており、そのおかげで誰が実際に搭乗するつもりかを予測しやすくなる。",
+    "points": [
+     {
+      "label": "make it easier to do",
+      "text": "it は後ろの不定詞を指す。「〜するのをより簡単にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「O が〜するのを許す・できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The practice therefore works best when airlines act fairly toward those who lose their seats.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The practice",
+      "ja": "この慣行は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "したがって"
+     },
+     {
+      "role": "V",
+      "en": "works",
+      "ja": "うまくいく"
+     },
+     {
+      "role": "M",
+      "en": "best",
+      "ja": "最もよく"
+     },
+     {
+      "role": "M",
+      "en": "when airlines act fairly toward those who lose their seats.",
+      "ja": "航空会社が席を失う人に公正に対応するとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するとき"
+       },
+       {
+        "role": "S",
+        "en": "airlines",
+        "ja": "航空会社が"
+       },
+       {
+        "role": "V",
+        "en": "act",
+        "ja": "振る舞う"
+       },
+       {
+        "role": "M",
+        "en": "fairly",
+        "ja": "公正に"
+       },
+       {
+        "role": "M",
+        "en": "toward those who lose their seats",
+        "ja": "席を失う人々に対して",
+        "children": [
+         {
+          "role": "O",
+          "en": "those who lose their seats",
+          "ja": "席を失う人々",
+          "children": [
+           {
+            "role": "M",
+            "en": "who lose their seats",
+            "ja": "自分の席を失う",
+            "note": "those を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "work はここでは「機能する」という自動詞。when 節に those who の節が入る。",
+    "ja": "したがってこの慣行が最もうまくいくのは、航空会社が席を失う人に公正に対応するときである。",
+    "points": [
+     {
+      "label": "自動詞の work",
+      "text": "「働く」から「うまくいく」の意味",
+      "chapter": "verb"
+     },
+     {
+      "label": "fairly の意味",
+      "text": "ここは「かなり」ではなく「公正に」。toward の相手への態度を表す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Clear compensation and honest communication, rather than a ban, may be what makes overbooking acceptable to the traveling public.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Clear compensation and honest communication,",
+      "ja": "明確な補償と誠実な説明こそが"
+     },
+     {
+      "role": "挿入",
+      "en": "rather than a ban,",
+      "ja": "禁止よりも"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "what makes overbooking acceptable to the traveling public.",
+      "ja": "過剰予約を旅行者に受け入れられるものにするもの",
+      "children": [
+       {
+        "role": "S",
+        "en": "what",
+        "ja": "もの",
+        "note": "関係代名詞で主語"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "する"
+       },
+       {
+        "role": "O",
+        "en": "overbooking",
+        "ja": "過剰予約を"
+       },
+       {
+        "role": "C",
+        "en": "acceptable to the traveling public",
+        "ja": "利用する人々に受け入れられるように",
+        "children": [
+         {
+          "role": "M",
+          "en": "to the traveling public",
+          "ja": "旅をする一般の人々に",
+          "note": "acceptable の相手",
+          "children": [
+           {
+            "role": "M",
+            "en": "traveling",
+            "ja": "旅をする",
+            "note": "現在分詞が public を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は2つの名詞の並列で、rather than a ban が挿入。C の what 節は make O C の第5文型になっている。",
+    "ja": "禁止するよりも、明確な補償と誠実な情報提供こそが、旅行者にオーバーブッキングを受け入れてもらうものなのかもしれない。",
+    "points": [
+     {
+      "label": "what makes O C",
+      "text": "「O を C にするもの」。名詞節が補語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "the public",
+      "text": "「一般の人々」。the を付けて集合的に使う",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Passengers who read the conditions of their ticket before traveling are usually better prepared if a problem arises.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Passengers who read the conditions of their ticket before traveling",
+      "ja": "旅行前に航空券の条件を読む乗客は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who read the conditions of their ticket before traveling",
+        "ja": "出発前に条件を確認する",
+        "note": "Passengers を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人が"
+         },
+         {
+          "role": "V",
+          "en": "read",
+          "ja": "読む"
+         },
+         {
+          "role": "O",
+          "en": "the conditions of their ticket",
+          "ja": "切符の条件を",
+          "children": [
+           {
+            "role": "M",
+            "en": "of their ticket",
+            "ja": "航空券の"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "before traveling",
+          "ja": "旅行する前に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "usually",
+      "ja": "たいてい"
+     },
+     {
+      "role": "C",
+      "en": "better prepared",
+      "ja": "より準備ができている"
+     },
+     {
+      "role": "M",
+      "en": "if a problem arises.",
+      "ja": "問題が起きた場合",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "a problem",
+        "ja": "問題が"
+       },
+       {
+        "role": "V",
+        "en": "arises",
+        "ja": "発生する"
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語の中心は Passengers。are usually better prepared が述語で、if 節が条件を足す。",
+    "ja": "旅行前に航空券の条件を読んでおく乗客は、問題が起きたときにより適切に備えられていることが多い。",
+    "points": [
+     {
+      "label": "before + 動名詞",
+      "text": "before traveling で「旅行する前に」。主語は乗客と同じ",
+      "chapter": "gerund"
+     },
+     {
+      "label": "arise と rise",
+      "text": "arise は「(問題が)生じる」、rise は「上がる」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

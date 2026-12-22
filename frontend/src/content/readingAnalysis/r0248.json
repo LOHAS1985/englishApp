@@ -1,0 +1,1895 @@
+{
+ "id": "r0248",
+ "paragraphs": [
+  [
+   {
+    "en": "Most students are familiar with the experience of studying intensively the night before an exam.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most students",
+      "ja": "たいていの学生は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "familiar with the experience of studying intensively the night before an exam.",
+      "ja": "試験前夜に集中して勉強するという経験になじみがある",
+      "children": [
+       {
+        "role": "M",
+        "en": "with the experience of studying intensively the night before an exam",
+        "ja": "試験前夜に詰め込んで勉強した経験を",
+        "note": "familiar にかかる",
+        "children": [
+         {
+          "role": "M",
+          "en": "of studying intensively the night before an exam",
+          "ja": "前夜に集中して勉強するという",
+          "note": "experience の中身を説明する(同格の of)",
+          "children": [
+           {
+            "role": "V",
+            "en": "studying",
+            "ja": "勉強すること",
+            "note": "動名詞"
+           },
+           {
+            "role": "M",
+            "en": "intensively",
+            "ja": "集中的に"
+           },
+           {
+            "role": "M",
+            "en": "the night before an exam",
+            "ja": "試験の前の晩に",
+            "note": "前置詞なしで副詞の働きをする名詞句"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S are familiar with ~ の単文。with 以下が長いが、the experience of doing(〜するという経験)というまとまりで読む。",
+    "ja": "ほとんどの学生は、試験の前の晩に集中して勉強した経験に覚えがあるだろう。",
+    "points": [
+     {
+      "label": "be familiar with",
+      "text": "「人 + be familiar with + 物」で「よく知っている」。物が主語なら be familiar to + 人",
+      "chapter": "adjective"
+     },
+     {
+      "label": "the night before",
+      "text": "「〜の前夜」は at や on を付けずに副詞として使える",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "This approach, often called cramming, can help people remember information for a short time, and students who use it sometimes perform reasonably well on the next day's test.",
+    "pattern": "SVOC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This approach, often called cramming,",
+      "ja": "この方法は、しばしば「詰め込み」と呼ばれるが",
+      "children": [
+       {
+        "role": "M",
+        "en": "often called cramming",
+        "ja": "よく詰め込み勉強と呼ばれる",
+        "note": "過去分詞句を挿入して言い換えを示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can help",
+      "ja": "役立つことがある"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人が"
+     },
+     {
+      "role": "C",
+      "en": "remember information for a short time,",
+      "ja": "短い間は情報を覚えておくのに",
+      "note": "原形不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "remember",
+        "ja": "覚える"
+       },
+       {
+        "role": "O",
+        "en": "information",
+        "ja": "情報を"
+       },
+       {
+        "role": "M",
+        "en": "for a short time",
+        "ja": "短期間"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "students who use it",
+      "ja": "それを使う学生は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who use it",
+        "ja": "それを利用する",
+        "note": "students を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その学生は"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを",
+          "note": "= this approach"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "sometimes perform",
+      "ja": "時には成績を収める"
+     },
+     {
+      "role": "M",
+      "en": "reasonably well",
+      "ja": "まずまず良く"
+     },
+     {
+      "role": "M",
+      "en": "on the next day's test.",
+      "ja": "翌日の試験で"
+     }
+    ],
+    "structure": "前半は help O do(O が〜するのを助ける)。and の後は students who use it が主語で、perform は自動詞「できばえを示す」。",
+    "ja": "この方法はよく「詰め込み勉強」と呼ばれ、短期間なら情報を覚えておくのに役立つことがあり、実際それで翌日の試験をそこそこうまくこなす学生もいる。",
+    "points": [
+     {
+      "label": "help O 原形",
+      "text": "help は目的語の後に原形も to 不定詞も置ける",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "perform well",
+      "text": "perform は「演じる」だけでなく「成績・性能を出す」という自動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "コンマで挟まれた分詞句",
+      "text": "This approach, (which is) often called cramming, と補って読む",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "However, a large body of research shows that information learned in this way tends to be forgotten quickly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし",
+      "note": "短期的な利点を打ち消す"
+     },
+     {
+      "role": "S",
+      "en": "a large body of research",
+      "ja": "多くの研究が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of research",
+        "ja": "研究の",
+        "note": "a large body of は「大量の」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "shows",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that information learned in this way tends to be forgotten quickly.",
+      "ja": "このように覚えた情報はすぐ忘れられやすいと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "information learned in this way",
+        "ja": "このやり方で学んだ情報は",
+        "children": [
+         {
+          "role": "M",
+          "en": "learned in this way",
+          "ja": "このようにして覚えた",
+          "note": "information を後ろから修飾する過去分詞句"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "tends to be forgotten",
+        "ja": "忘れられる傾向がある",
+        "note": "to 不定詞の受動態"
+       },
+       {
+        "role": "M",
+        "en": "quickly",
+        "ja": "すぐに"
+       }
+      ]
+     }
+    ],
+    "structure": "shows の後の that 節の中で、主語 information に learned 句が付くので、述語は tends。learned を述語と取らない。",
+    "ja": "しかし、数多くの研究から、こうして学んだ情報はすぐに忘れられがちであることが分かっている。",
+    "points": [
+     {
+      "label": "to be + 過去分詞",
+      "text": "tend to be forgotten は「忘れられる傾向にある」",
+      "chapter": "voice"
+     },
+     {
+      "label": "a body of",
+      "text": "「ひとまとまりの〜」。research は数えられない名詞なので many researches とは言わない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In contrast, spreading study sessions out over days or weeks leads to much stronger long-term memory.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In contrast,",
+      "ja": "それとは対照的に"
+     },
+     {
+      "role": "S",
+      "en": "spreading study sessions out over days or weeks",
+      "ja": "勉強の機会を何日も何週間もに分散させることは",
+      "note": "動名詞句が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "spreading",
+        "ja": "分散させること",
+        "note": "spread out は「間隔をあけて広げる」"
+       },
+       {
+        "role": "O",
+        "en": "study sessions",
+        "ja": "学習の時間を"
+       },
+       {
+        "role": "M",
+        "en": "over days or weeks",
+        "ja": "数日や数週間にわたって"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "leads to",
+      "ja": "もたらす"
+     },
+     {
+      "role": "O",
+      "en": "much stronger long-term memory.",
+      "ja": "はるかにしっかりした長期記憶を",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "ずっと",
+        "note": "比較級 stronger を強める"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞の長い主語 + leads to + 結果。主語は1つの行為なので動詞は単数の leads。",
+    "ja": "それとは対照的に、勉強を何日、何週間にも分けて行うと、長期記憶がはるかに強固になる。",
+    "points": [
+     {
+      "label": "動名詞句が主語",
+      "text": "「〜することは」。weeks が直前にあっても動詞は leads と単数",
+      "chapter": "gerund"
+     },
+     {
+      "label": "目的語を挟んで out を置く",
+      "text": "spread A out の形。ここでは spreading と out の間に study sessions が入っている",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists call this phenomenon the spacing effect.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "call",
+      "ja": "呼んでいる"
+     },
+     {
+      "role": "O",
+      "en": "this phenomenon",
+      "ja": "この現象を"
+     },
+     {
+      "role": "C",
+      "en": "the spacing effect.",
+      "ja": "「分散効果」と"
+     }
+    ],
+    "structure": "call O C(O を C と呼ぶ)の単文。this phenomenon は直前の文の「分散して学ぶと記憶が強くなること」。",
+    "ja": "心理学者はこの現象を「分散効果」と呼んでいる。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "O = C の関係が成り立つ。C には the の付いた術語が来ている",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The spacing effect was first described in the 1880s by the German psychologist Hermann Ebbinghaus, who tested his own memory by learning lists of meaningless syllables.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The spacing effect",
+      "ja": "分散効果は"
+     },
+     {
+      "role": "V",
+      "en": "was first described",
+      "ja": "初めて記述された",
+      "note": "受動態"
+     },
+     {
+      "role": "M",
+      "en": "in the 1880s",
+      "ja": "1880年代に"
+     },
+     {
+      "role": "M",
+      "en": "by the German psychologist Hermann Ebbinghaus, who tested his own memory by learning lists of meaningless syllables.",
+      "ja": "ドイツの心理学者ヘルマン・エビングハウスによって(彼は無意味な音節の一覧を覚えて自分の記憶を試した)",
+      "children": [
+       {
+        "role": "同格",
+        "en": "Hermann Ebbinghaus",
+        "ja": "ヘルマン・エビングハウス",
+        "note": "the German psychologist の名前"
+       },
+       {
+        "role": "M",
+        "en": "who tested his own memory by learning lists of meaningless syllables",
+        "ja": "彼は意味のない音節の表を覚えて自分の記憶力を調べた",
+        "note": "非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "tested",
+          "ja": "試した"
+         },
+         {
+          "role": "O",
+          "en": "his own memory",
+          "ja": "自分自身の記憶を"
+         },
+         {
+          "role": "M",
+          "en": "by learning lists of meaningless syllables",
+          "ja": "無意味な音節の一覧を覚えることで",
+          "note": "手段"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の主節に by ~ が続き、人名の後の「, who」でその人物の研究方法を付け足している。",
+    "ja": "分散効果は、1880年代にドイツの心理学者ヘルマン・エビングハウスによって初めて記述された。彼は意味のない音節の一覧を覚えることで、自分自身の記憶を調べた人物である。",
+    "points": [
+     {
+      "label": "受動態 + by",
+      "text": "焦点が「分散効果」なので受動態にし、発見者を by で後ろに置いている",
+      "chapter": "voice"
+     },
+     {
+      "label": "固有名詞を補足する who",
+      "text": "名前だけで人物が決まるので、コンマ付きの非制限用法になる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "He found that he needed far fewer total repetitions to remember a list when the repetitions were spread over several days.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "He",
+      "ja": "彼は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "that he needed far fewer total repetitions to remember a list when the repetitions were spread over several days.",
+      "ja": "反復を数日に分けると、一覧を覚えるのに必要な合計回数がずっと少なくてすむと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "he",
+        "ja": "彼は"
+       },
+       {
+        "role": "V",
+        "en": "needed",
+        "ja": "必要とした"
+       },
+       {
+        "role": "O",
+        "en": "far fewer total repetitions",
+        "ja": "ずっと少ない合計の反復回数を",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "比較級 fewer を強める"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "to remember a list",
+        "ja": "一覧を覚えるために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "M",
+        "en": "when the repetitions were spread over several days",
+        "ja": "反復が数日にわたって分けられたときには",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜するとき"
+         },
+         {
+          "role": "S",
+          "en": "the repetitions",
+          "ja": "その反復が"
+         },
+         {
+          "role": "V",
+          "en": "were spread",
+          "ja": "分散された",
+          "note": "受動態"
+         },
+         {
+          "role": "M",
+          "en": "over several days",
+          "ja": "数日にわたって"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "found that の中が「S needed O to do + when 節」。比較の相手(まとめて覚える場合)は書かれていないので、自分で補って読む。",
+    "ja": "彼は、反復を数日に分けて行った場合、一覧を覚えるのに必要な反復の総回数がはるかに少なくて済むことを発見した。",
+    "points": [
+     {
+      "label": "far fewer",
+      "text": "数えられる複数名詞には fewer。比較級の強調は very ではなく far や much",
+      "chapter": "comparison"
+     },
+     {
+      "label": "時制の一致",
+      "text": "found に合わせて needed, were spread と過去形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Since then, the effect has been confirmed in hundreds of studies involving people of all ages and many kinds of material, from vocabulary and historical facts to medical procedures and musical skills.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Since then,",
+      "ja": "それ以来",
+      "note": "現在完了と呼応する"
+     },
+     {
+      "role": "S",
+      "en": "the effect",
+      "ja": "その効果は"
+     },
+     {
+      "role": "V",
+      "en": "has been confirmed",
+      "ja": "確かめられてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "in hundreds of studies involving people of all ages and many kinds of material,",
+      "ja": "あらゆる年齢の人とさまざまな教材を対象とした何百もの研究で",
+      "children": [
+       {
+        "role": "M",
+        "en": "involving people of all ages and many kinds of material",
+        "ja": "あらゆる年代の人と多くの種類の素材を含む",
+        "note": "studies を後ろから修飾する現在分詞句",
+        "children": [
+         {
+          "role": "V",
+          "en": "involving",
+          "ja": "対象にした"
+         },
+         {
+          "role": "O",
+          "en": "people of all ages and many kinds of material",
+          "ja": "全年齢の人々と多様な教材を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "from vocabulary and historical facts to medical procedures and musical skills.",
+      "ja": "語彙や歴史的事実から、医療の手順や演奏の技能まで",
+      "note": "material の範囲の具体例"
+     }
+    ],
+    "structure": "has been confirmed の後は「どこで」(何百もの研究)の説明。involving の目的語は people と many kinds の2つで、最後の from A to B は教材の幅を示す。",
+    "ja": "それ以来この効果は、幅広い年齢の人々と、語彙や歴史の知識から医療手技や楽器演奏の技能まで多種多様な教材を対象にした何百もの研究で確認されてきた。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "have been + 過去分詞。過去から今まで繰り返し確認されてきた積み重ね",
+      "chapter": "tense"
+     },
+     {
+      "label": "from A to B",
+      "text": "「A から B まで」。A も B も and で2つずつ並べて幅の広さを出している",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Why does spacing work so well?",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Why",
+      "ja": "なぜ",
+      "note": "理由を尋ねる疑問副詞"
+     },
+     {
+      "role": "V",
+      "en": "does",
+      "ja": "(疑問文を作る助動詞)"
+     },
+     {
+      "role": "S",
+      "en": "spacing",
+      "ja": "分散学習は"
+     },
+     {
+      "role": "V",
+      "en": "work",
+      "ja": "効果を発揮する"
+     },
+     {
+      "role": "M",
+      "en": "so well?",
+      "ja": "それほどうまく"
+     }
+    ],
+    "structure": "Why + does + S + 原形 の疑問文。段落の最初に問いを立て、次の文から答える構成。",
+    "ja": "なぜ分散学習はそれほど効果的なのだろうか。",
+    "points": [
+     {
+      "label": "work の「効く」",
+      "text": "work は「働く」のほかに「うまくいく、効果がある」の自動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "話題を示す疑問文",
+      "text": "筆者が自分で答える問い。次に One explanation is ... と受ける",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "One explanation is that memories become weaker over time, and the effort required to recall something that has been partly forgotten actually strengthens it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One explanation",
+      "ja": "1つの説明は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that memories become weaker over time, and the effort required to recall something that has been partly forgotten actually strengthens it.",
+      "ja": "記憶は時とともに弱まり、忘れかけたものを思い出そうとする努力が、かえってそれを強くする、ということだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "memories",
+        "ja": "記憶は"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "weaker",
+        "ja": "より弱く"
+       },
+       {
+        "role": "M",
+        "en": "over time",
+        "ja": "時間がたつにつれ"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "that 節の中で2つの文をつなぐ"
+       },
+       {
+        "role": "S",
+        "en": "the effort required to recall something that has been partly forgotten",
+        "ja": "一部忘れたことを思い出すのに必要な努力が",
+        "children": [
+         {
+          "role": "M",
+          "en": "required to recall something that has been partly forgotten",
+          "ja": "何かを思い出すのに要る",
+          "note": "effort を修飾する過去分詞句",
+          "children": [
+           {
+            "role": "M",
+            "en": "that has been partly forgotten",
+            "ja": "部分的に忘れられた",
+            "note": "something を限定する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "actually",
+        "ja": "実は"
+       },
+       {
+        "role": "V",
+        "en": "strengthens",
+        "ja": "強化する"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "= memory(記憶)"
+       }
+      ]
+     }
+    ],
+    "structure": "C の that 節は「A, and B」の2文構成。後半の主語は the effort から forgotten までと非常に長く、本当の動詞は strengthens。",
+    "ja": "1つの説明は、記憶は時間とともに薄れるが、忘れかけたことを思い出そうとする努力そのものが、実はその記憶を強めるのだ、というものである。",
+    "points": [
+     {
+      "label": "長い主語の見つけ方",
+      "text": "required と has been forgotten は修飾部分の語。actually strengthens まで読んで述語が決まる",
+      "chapter": "participle"
+     },
+     {
+      "label": "something + that 節",
+      "text": "something を後ろから限定する。「半分忘れかけた何か」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "When people review information immediately, it still feels familiar, so the brain does little work.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When people review information immediately,",
+      "ja": "人が情報をすぐに復習すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "review",
+        "ja": "復習する"
+       },
+       {
+        "role": "O",
+        "en": "information",
+        "ja": "情報を"
+       },
+       {
+        "role": "M",
+        "en": "immediately",
+        "ja": "直後に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "= information"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "まだ"
+     },
+     {
+      "role": "V",
+      "en": "feels",
+      "ja": "感じられる"
+     },
+     {
+      "role": "C",
+      "en": "familiar,",
+      "ja": "なじみがあるように"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "the brain",
+      "ja": "脳は"
+     },
+     {
+      "role": "V",
+      "en": "does",
+      "ja": "する"
+     },
+     {
+      "role": "O",
+      "en": "little work.",
+      "ja": "ほとんど働きを(しない)",
+      "note": "little は「ほとんど〜ない」"
+     }
+    ],
+    "structure": "When 節 + it feels C, so S does little work。so の後が結果。",
+    "ja": "覚えてすぐに復習すると、情報はまだ身近に感じられるため、脳はほとんど労力を使わない。",
+    "points": [
+     {
+      "label": "feel C",
+      "text": "「物が〜の感じがする」。it feels familiar は「覚えがある感じがする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "little と a little",
+      "text": "冠詞のない little work は否定的な「ほとんど仕事をしない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "After a delay, however, retrieving the information is more difficult, and this difficulty signals the brain that the memory is worth keeping.",
+    "pattern": "SVC + SVOO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After a delay,",
+      "ja": "時間を置いた後では"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "retrieving the information",
+      "ja": "その情報を引き出すことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "retrieving",
+        "ja": "取り出すこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "the information",
+        "ja": "その情報を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "more difficult,",
+      "ja": "より難しい"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "this difficulty",
+      "ja": "この難しさが"
+     },
+     {
+      "role": "V",
+      "en": "signals",
+      "ja": "合図を送る"
+     },
+     {
+      "role": "O1",
+      "en": "the brain",
+      "ja": "脳に"
+     },
+     {
+      "role": "O2",
+      "en": "that the memory is worth keeping.",
+      "ja": "その記憶は残しておく価値があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the memory",
+        "ja": "その記憶は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "worth keeping",
+        "ja": "保持するに値する"
+       }
+      ]
+     }
+    ],
+    "structure": "however で前の文(すぐ復習する場合)と対比。signal O that は tell O that と同じ形で「O に〜と知らせる」。",
+    "ja": "しかし時間を置くと、その情報を思い出すのはより難しくなり、この難しさが「この記憶は取っておく価値がある」と脳に知らせる。",
+    "points": [
+     {
+      "label": "be worth doing",
+      "text": "「〜する価値がある」。keeping の意味上の目的語は主語の the memory",
+      "chapter": "gerund"
+     },
+     {
+      "label": "signal + 人 + that 節",
+      "text": "signal は動詞で「合図する、伝える」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Researchers sometimes describe this as a \"desirable difficulty\": a challenge that feels unpleasant at the time but improves learning in the long run.",
+    "pattern": "第3文型(SVO + as C)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときに"
+     },
+     {
+      "role": "V",
+      "en": "describe",
+      "ja": "表現する"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを"
+     },
+     {
+      "role": "C",
+      "en": "as a \"desirable difficulty\":",
+      "ja": "「望ましい困難」と"
+     },
+     {
+      "role": "同格",
+      "en": "a challenge that feels unpleasant at the time but improves learning in the long run.",
+      "ja": "その時は不快に感じるが、長い目で見れば学習を高める課題(だと)",
+      "note": "コロンで術語を言い換える",
+      "children": [
+       {
+        "role": "M",
+        "en": "that feels unpleasant at the time but improves learning in the long run",
+        "ja": "その場ではつらいが長期的には学びを伸ばす",
+        "note": "a challenge を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その課題は"
+         },
+         {
+          "role": "V",
+          "en": "feels",
+          "ja": "感じられる"
+         },
+         {
+          "role": "C",
+          "en": "unpleasant",
+          "ja": "不快に"
+         },
+         {
+          "role": "M",
+          "en": "at the time",
+          "ja": "その時点では"
+         },
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "しかし"
+         },
+         {
+          "role": "V",
+          "en": "improves",
+          "ja": "向上させる"
+         },
+         {
+          "role": "O",
+          "en": "learning",
+          "ja": "学習を"
+         },
+         {
+          "role": "M",
+          "en": "in the long run",
+          "ja": "長い目で見れば"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "describe A as B(A を B と表現する)の後にコロンがあり、B の定義を that 節付きの名詞句で示す。that の後は feels と improves の2つの動詞。",
+    "ja": "研究者はこれを「望ましい困難」と呼ぶことがある。つまり、その時は嫌に感じられても、長い目で見れば学習を高めてくれる負荷のことである。",
+    "points": [
+     {
+      "label": "コロンの働き",
+      "text": "直前の語句を具体的に説明する。「すなわち」と読む",
+      "chapter": "agreement"
+     },
+     {
+      "label": "at the time / in the long run",
+      "text": "「その時は」と「長期的には」が対になっている",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite the strong evidence, many students continue to cram.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite the strong evidence,",
+      "ja": "強力な証拠があるにもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "many students",
+      "ja": "多くの学生は"
+     },
+     {
+      "role": "V",
+      "en": "continue",
+      "ja": "続けている"
+     },
+     {
+      "role": "O",
+      "en": "to cram.",
+      "ja": "詰め込み勉強をすることを"
+     }
+    ],
+    "structure": "Despite + 名詞(譲歩)の後に短い主節。despite は前置詞なので節は置けない。",
+    "ja": "強い証拠があるにもかかわらず、多くの学生は詰め込み勉強を続けている。",
+    "points": [
+     {
+      "label": "despite",
+      "text": "= in spite of。「〜にもかかわらず」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "continue to do",
+      "text": "continue doing とも言える。cram は自動詞「詰め込む」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Part of the reason is that cramming feels effective.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Part of the reason",
+      "ja": "理由の一部は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that cramming feels effective.",
+      "ja": "詰め込み勉強が効果的に感じられるということだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cramming",
+        "ja": "詰め込みは"
+       },
+       {
+        "role": "V",
+        "en": "feels",
+        "ja": "感じられる"
+       },
+       {
+        "role": "C",
+        "en": "effective",
+        "ja": "有効だと"
+       }
+      ]
+     }
+    ],
+    "structure": "The reason is that ... の型。Part of が付いて「理由の1つは」。",
+    "ja": "その理由の1つは、詰め込み勉強が効いているように感じられることである。",
+    "points": [
+     {
+      "label": "the reason is that",
+      "text": "理由を述べるときは because より that 節が標準的",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "feels と is の違い",
+      "text": "「効果的である」ではなく「効果的に感じる」。実際は違うという含みがある",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Repeating material many times in a short period creates a sense of fluency, and students mistake this feeling for real understanding.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Repeating material many times in a short period",
+      "ja": "短期間に教材を何度も繰り返すことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Repeating",
+        "ja": "繰り返すこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "material",
+        "ja": "教材を"
+       },
+       {
+        "role": "M",
+        "en": "many times in a short period",
+        "ja": "短い期間に何度も"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "creates",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "a sense of fluency,",
+      "ja": "すらすら出てくるという感覚を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of fluency",
+        "ja": "流暢さの",
+        "note": "sense の中身"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "students",
+      "ja": "学生は"
+     },
+     {
+      "role": "V",
+      "en": "mistake",
+      "ja": "取り違える"
+     },
+     {
+      "role": "O",
+      "en": "this feeling",
+      "ja": "この感覚を"
+     },
+     {
+      "role": "M",
+      "en": "for real understanding.",
+      "ja": "本当の理解だと",
+      "note": "mistake A for B の B"
+     }
+    ],
+    "structure": "前半は動名詞句が主語の無生物主語。後半は mistake A for B(A を B と間違える)。",
+    "ja": "短期間に何度も教材を繰り返すと、すらすら分かるような感覚が生まれ、学生はその感覚を本当の理解と勘違いしてしまう。",
+    "points": [
+     {
+      "label": "mistake A for B",
+      "text": "A が実物、B が思い込んだもの",
+      "chapter": "preposition"
+     },
+     {
+      "label": "単数の creates",
+      "text": "主語は Repeating という1つの行為",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "In surveys, learners often predict that cramming will produce better results than spacing, even after they have personally experienced the opposite.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In surveys,",
+      "ja": "調査では"
+     },
+     {
+      "role": "S",
+      "en": "learners",
+      "ja": "学習者は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "predict",
+      "ja": "予想する"
+     },
+     {
+      "role": "O",
+      "en": "that cramming will produce better results than spacing,",
+      "ja": "詰め込みのほうが分散より良い結果を出すと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cramming",
+        "ja": "詰め込みが"
+       },
+       {
+        "role": "V",
+        "en": "will produce",
+        "ja": "生むだろう"
+       },
+       {
+        "role": "O",
+        "en": "better results",
+        "ja": "より良い結果を"
+       },
+       {
+        "role": "M",
+        "en": "than spacing",
+        "ja": "分散学習よりも"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even after they have personally experienced the opposite.",
+      "ja": "自分自身でその逆を経験した後でさえ",
+      "children": [
+       {
+        "role": "接",
+        "en": "even after",
+        "ja": "〜した後でさえ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "have personally experienced",
+        "ja": "身をもって経験した",
+        "note": "現在完了で「経験済み」"
+       },
+       {
+        "role": "O",
+        "en": "the opposite",
+        "ja": "反対の結果を"
+       }
+      ]
+     }
+    ],
+    "structure": "predict that 節の後に even after の副詞節。the opposite は「分散のほうが良かった」という結果。",
+    "ja": "調査を行うと、学習者は実際にはその逆を身をもって経験した後でも、詰め込みのほうが分散学習より良い成果が出ると予想することが多い。",
+    "points": [
+     {
+      "label": "after 節の現在完了",
+      "text": "「経験し終えた後で」という完了を強調する",
+      "chapter": "tense"
+     },
+     {
+      "label": "the opposite",
+      "text": "the + opposite で「その逆のこと」という名詞",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Schools may also unintentionally encourage cramming by testing each topic only once and then moving on.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Schools",
+      "ja": "学校も"
+     },
+     {
+      "role": "M",
+      "en": "may also unintentionally",
+      "ja": "また意図せずに…かもしれない"
+     },
+     {
+      "role": "V",
+      "en": "encourage",
+      "ja": "助長する"
+     },
+     {
+      "role": "O",
+      "en": "cramming",
+      "ja": "詰め込みを"
+     },
+     {
+      "role": "M",
+      "en": "by testing each topic only once and then moving on.",
+      "ja": "各単元を一度だけ試験して、次へ進むことによって",
+      "children": [
+       {
+        "role": "V",
+        "en": "testing",
+        "ja": "試験すること",
+        "note": "by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "each topic",
+        "ja": "それぞれの単元を"
+       },
+       {
+        "role": "M",
+        "en": "only once",
+        "ja": "一度だけ"
+       },
+       {
+        "role": "接",
+        "en": "and then",
+        "ja": "そしてそれから"
+       },
+       {
+        "role": "V",
+        "en": "moving on",
+        "ja": "次に進むこと",
+        "note": "testing と並ぶ動名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "may encourage の間に also unintentionally が入る。by の目的語は testing と moving on の2つ。",
+    "ja": "学校も、各単元を一度試験しただけで次へ進むことによって、意図せず詰め込み勉強を後押ししているのかもしれない。",
+    "points": [
+     {
+      "label": "by doing and doing",
+      "text": "2つ目の動名詞にも by がかかる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "may also",
+      "text": "「また〜かもしれない」。学生側の原因に続けて学校側の原因を控えめに挙げる",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Technology now offers tools that make spaced study easier.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今や"
+     },
+     {
+      "role": "V",
+      "en": "offers",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "tools that make spaced study easier.",
+      "ja": "分散学習をしやすくする道具を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that make spaced study easier",
+        "ja": "間隔をあけた学習をより簡単にする",
+        "note": "tools を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その道具は"
+         },
+         {
+          "role": "V",
+          "en": "make",
+          "ja": "する"
+         },
+         {
+          "role": "O",
+          "en": "spaced study",
+          "ja": "分散学習を"
+         },
+         {
+          "role": "C",
+          "en": "easier",
+          "ja": "より楽に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は短く、tools の後の that 節が第5文型(make O C)になっている。",
+    "ja": "今では、分散学習をより手軽にする道具が技術によって提供されている。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「O を C の状態にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "spaced study",
+      "text": "spaced は過去分詞で「間隔を置かれた」学習",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Flashcard applications, for example, use algorithms to schedule reviews just before a learner is likely to forget an item, showing difficult items more often and easy ones less often.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Flashcard applications,",
+      "ja": "単語カードのアプリは"
+     },
+     {
+      "role": "M",
+      "en": "for example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使っている"
+     },
+     {
+      "role": "O",
+      "en": "algorithms",
+      "ja": "アルゴリズムを"
+     },
+     {
+      "role": "M",
+      "en": "to schedule reviews just before a learner is likely to forget an item,",
+      "ja": "学習者が項目を忘れそうになる直前に復習を組み込むために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to schedule",
+        "ja": "予定を組むために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "reviews",
+        "ja": "復習を"
+       },
+       {
+        "role": "M",
+        "en": "just before a learner is likely to forget an item",
+        "ja": "忘れそうになる少し前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "just before",
+          "ja": "〜する直前に"
+         },
+         {
+          "role": "S",
+          "en": "a learner",
+          "ja": "学習者が"
+         },
+         {
+          "role": "V",
+          "en": "is likely to forget",
+          "ja": "忘れそうである"
+         },
+         {
+          "role": "O",
+          "en": "an item",
+          "ja": "ある項目を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "showing difficult items more often and easy ones less often.",
+      "ja": "難しい項目は多く、易しい項目は少なく表示しながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "showing",
+        "ja": "表示して"
+       },
+       {
+        "role": "O",
+        "en": "difficult items",
+        "ja": "難しい項目を"
+       },
+       {
+        "role": "M",
+        "en": "more often",
+        "ja": "より頻繁に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "easy ones",
+        "ja": "易しい項目を",
+        "note": "ones = items"
+       },
+       {
+        "role": "M",
+        "en": "less often",
+        "ja": "より少ない回数で"
+       }
+      ]
+     }
+    ],
+    "structure": "S use O to do の後に、コンマ + showing で具体的な動き方を足している。and の後は showing が省かれている。",
+    "ja": "たとえば単語カードアプリは、学習者がある項目を忘れそうになる直前に復習を設定するアルゴリズムを使い、難しい項目は多めに、易しい項目は少なめに表示する。",
+    "points": [
+     {
+      "label": "分詞構文(様子の補足)",
+      "text": "showing の意味上の主語はアプリ。「そして〜を表示する」",
+      "chapter": "participle"
+     },
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうである」。before 節の中なので未来のことでも現在形 is",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some educators are also redesigning courses so that earlier topics reappear in later tests.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some educators",
+      "ja": "一部の教育者は"
+     },
+     {
+      "role": "V",
+      "en": "are also redesigning",
+      "ja": "また作り直している",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "courses",
+      "ja": "授業の構成を"
+     },
+     {
+      "role": "M",
+      "en": "so that earlier topics reappear in later tests.",
+      "ja": "前に学んだ内容が後の試験にまた出るように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "earlier topics",
+        "ja": "以前の単元が"
+       },
+       {
+        "role": "V",
+        "en": "reappear",
+        "ja": "再び現れる"
+       },
+       {
+        "role": "M",
+        "en": "in later tests",
+        "ja": "後の試験に"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + so that S V(目的)。so that の後は、ここでは can や will を使わず現在形。",
+    "ja": "以前に扱った内容がその後の試験にも出るように、授業を組み直している教育者もいる。",
+    "points": [
+     {
+      "label": "so that の目的節",
+      "text": "「S が V するように」。結果の「だから」の so と区別する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "現在進行形",
+      "text": "今まさに進みつつある取り組み",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Experts note, though, that such tools are only effective if students use them regularly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "note,",
+      "ja": "指摘する"
+     },
+     {
+      "role": "挿入",
+      "en": "though,",
+      "ja": "ただし",
+      "note": "文中に置く副詞の though"
+     },
+     {
+      "role": "O",
+      "en": "that such tools are only effective if students use them regularly.",
+      "ja": "そうした道具は、学生が定期的に使わなければ効果がないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such tools",
+        "ja": "そのような道具は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "only effective",
+        "ja": "〜の場合にのみ有効"
+       },
+       {
+        "role": "M",
+        "en": "if students use them regularly",
+        "ja": "学生が定期的に使えば",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら",
+          "note": "only と組んで「〜してはじめて」"
+         },
+         {
+          "role": "S",
+          "en": "students",
+          "ja": "学生が"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらを"
+         },
+         {
+          "role": "M",
+          "en": "regularly",
+          "ja": "定期的に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "note の後に though が挿入されてから that 節。only ... if で条件を限定している。",
+    "ja": "ただし専門家は、そうした道具は学生が定期的に使ってはじめて効果があると指摘している。",
+    "points": [
+     {
+      "label": "副詞の though",
+      "text": "文中や文末で「もっとも、でも」。接続詞の though と違い節を従えない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "only ... if",
+      "text": "「〜しない限り効果がない」と裏返して読むと分かりやすい",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In the end, the spacing effect requires something that no application can provide: the patience to study a little at a time over a long period.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the end,",
+      "ja": "結局のところ"
+     },
+     {
+      "role": "S",
+      "en": "the spacing effect",
+      "ja": "分散効果は"
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "something that no application can provide:",
+      "ja": "どのアプリも与えられないものを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that no application can provide",
+        "ja": "どんなアプリも提供できない",
+        "note": "something を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "provide の目的語"
+         },
+         {
+          "role": "S",
+          "en": "no application",
+          "ja": "どのアプリも〜ない"
+         },
+         {
+          "role": "V",
+          "en": "can provide",
+          "ja": "提供できる"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "the patience to study a little at a time over a long period.",
+      "ja": "長い期間にわたって少しずつ勉強する忍耐",
+      "note": "コロンで something の中身を明かす",
+      "children": [
+       {
+        "role": "M",
+        "en": "to study a little at a time over a long period",
+        "ja": "長期間にわたり少しずつ学ぶという",
+        "note": "patience の内容を示す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to study",
+          "ja": "勉強する"
+         },
+         {
+          "role": "M",
+          "en": "a little at a time",
+          "ja": "一度に少しずつ"
+         },
+         {
+          "role": "M",
+          "en": "over a long period",
+          "ja": "長い期間をかけて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "something that ... でまず「何か」を予告し、コロンの後で the patience と種明かしをする。",
+    "ja": "結局、分散効果を生かすには、どんなアプリも与えてくれないもの、すなわち長い期間をかけて少しずつ勉強する根気が必要なのである。",
+    "points": [
+     {
+      "label": "否定語が主語",
+      "text": "no application can provide は「どのアプリも提供できない」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "the patience to do",
+      "text": "不定詞が名詞の中身を説明する形容詞的用法",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

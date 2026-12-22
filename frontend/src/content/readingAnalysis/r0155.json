@@ -1,0 +1,790 @@
+{
+ "id": "r0155",
+ "paragraphs": [
+  [
+   {
+    "en": "Many food products already carry labels showing their calories, fat, and salt content.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many food products",
+      "ja": "多くの食品には"
+     },
+     {
+      "role": "M",
+      "en": "already",
+      "ja": "すでに"
+     },
+     {
+      "role": "V",
+      "en": "carry",
+      "ja": "付いている",
+      "note": "「(表示を)載せている」"
+     },
+     {
+      "role": "O",
+      "en": "labels showing their calories, fat, and salt content.",
+      "ja": "カロリー、脂質、塩分量を示すラベルが",
+      "children": [
+       {
+        "role": "O",
+        "en": "labels",
+        "ja": "表示ラベルを"
+       },
+       {
+        "role": "M",
+        "en": "showing their calories, fat, and salt content",
+        "ja": "カロリー・脂質・塩分を示す",
+        "note": "現在分詞句が labels を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "showing",
+          "ja": "示している"
+         },
+         {
+          "role": "O",
+          "en": "their calories, fat, and salt content",
+          "ja": "食品のカロリー、脂肪、塩分量を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後に showing が付く。content は fat と salt の「含有量」。",
+    "ja": "多くの食品には、すでにカロリーや脂質、塩分量を示すラベルが付いている。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "labels (which are) showing。ラベルが「示す」側なので -ing",
+      "chapter": "participle"
+     },
+     {
+      "label": "carry",
+      "text": "ここは「運ぶ」ではなく「(情報を)掲載している」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Now, some companies have begun adding another type of information: the amount of greenhouse gases produced in making the product.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Now,",
+      "ja": "今では、"
+     },
+     {
+      "role": "S",
+      "en": "some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "adding another type of information:",
+      "ja": "別の種類の情報を加えることを:",
+      "note": "動名詞が目的語",
+      "children": [
+       {
+        "role": "V",
+        "en": "adding",
+        "ja": "追加すること"
+       },
+       {
+        "role": "O",
+        "en": "another type of information",
+        "ja": "もう1種類の情報を"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "the amount of greenhouse gases produced in making the product.",
+      "ja": "すなわち、製品を作る際に出る温室効果ガスの量",
+      "note": "コロンの後が information の中身",
+      "children": [
+       {
+        "role": "M",
+        "en": "of greenhouse gases",
+        "ja": "温室効果ガスの"
+       },
+       {
+        "role": "M",
+        "en": "produced in making the product",
+        "ja": "製造の際に排出される",
+        "note": "過去分詞句が gases を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "produced",
+          "ja": "排出される"
+         },
+         {
+          "role": "M",
+          "en": "in making the product",
+          "ja": "その製品を作るときに",
+          "note": "in doing は「〜するときに」"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "begin doing の文。コロンは「具体的には」で、後ろの名詞句が another type of information の言い換え。",
+    "ja": "そして今、製品の製造で排出される温室効果ガスの量という、新たな情報を載せ始めた企業がある。",
+    "points": [
+     {
+      "label": "begin doing",
+      "text": "begin は動名詞も不定詞もとれる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "コロンの同格",
+      "text": "前で予告した内容を後ろで具体的に示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "in doing",
+      "text": "「〜する際に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Supporters believe that these carbon labels will help consumers make greener choices.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "信じている"
+     },
+     {
+      "role": "O",
+      "en": "that these carbon labels will help consumers make greener choices.",
+      "ja": "こうした炭素ラベルは、消費者がより環境に優しい選択をするのに役立つと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these carbon labels",
+        "ja": "これらの炭素表示は"
+       },
+       {
+        "role": "V",
+        "en": "will help",
+        "ja": "助けるだろう"
+       },
+       {
+        "role": "O",
+        "en": "consumers",
+        "ja": "消費者が"
+       },
+       {
+        "role": "C",
+        "en": "make greener choices",
+        "ja": "より環境に配慮した選択をするのを",
+        "note": "help O + 原形",
+        "children": [
+         {
+          "role": "V",
+          "en": "make",
+          "ja": "する"
+         },
+         {
+          "role": "O",
+          "en": "greener choices",
+          "ja": "より環境に良い選択を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中は help O do の第5文型。greener は「緑色」ではなく「環境に優しい」。",
+    "ja": "支持者は、こうした炭素ラベルによって、消費者がより環境に優しい選び方をするようになると考えている。",
+    "points": [
+     {
+      "label": "help O do",
+      "text": "「O が〜するのに役立つ」。make は原形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比喩の比較級 greener",
+      "text": "「より環境に配慮した」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "For example, a shopper might choose a plant-based burger after seeing that it produces far fewer emissions than a beef burger.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "a shopper",
+      "ja": "買い物客は"
+     },
+     {
+      "role": "V",
+      "en": "might choose",
+      "ja": "選ぶかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a plant-based burger",
+      "ja": "植物由来のバーガーを"
+     },
+     {
+      "role": "M",
+      "en": "after seeing that it produces far fewer emissions than a beef burger.",
+      "ja": "それが牛肉のバーガーより排出がはるかに少ないのを見た後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜の後で",
+        "note": "前置詞+動名詞"
+       },
+       {
+        "role": "V",
+        "en": "seeing",
+        "ja": "知ること"
+       },
+       {
+        "role": "O",
+        "en": "that it produces far fewer emissions than a beef burger",
+        "ja": "それの排出量がずっと少ないということを",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "植物由来バーガー"
+         },
+         {
+          "role": "V",
+          "en": "produces",
+          "ja": "出す"
+         },
+         {
+          "role": "O",
+          "en": "far fewer emissions",
+          "ja": "はるかに少ない排出を"
+         },
+         {
+          "role": "M",
+          "en": "than a beef burger",
+          "ja": "牛肉バーガーより"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S might choose O after seeing that ...。after seeing の意味上の主語は a shopper。far は比較級 fewer の強調。",
+    "ja": "たとえば、植物由来のバーガーは牛肉のバーガーより排出量がずっと少ないと知って、そちらを選ぶ客がいるかもしれない。",
+    "points": [
+     {
+      "label": "far + 比較級",
+      "text": "「はるかに〜」。much と同じ働き",
+      "chapter": "comparison"
+     },
+     {
+      "label": "might",
+      "text": "仮の例を挙げるときの控えめな推量",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Early studies suggest that the labels can influence behavior.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early studies",
+      "ja": "初期の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that the labels can influence behavior.",
+      "ja": "そのラベルが行動に影響しうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the labels",
+        "ja": "そのラベルは"
+       },
+       {
+        "role": "V",
+        "en": "can influence",
+        "ja": "影響を与えうる"
+       },
+       {
+        "role": "O",
+        "en": "behavior",
+        "ja": "行動に"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の要点を示す文。Early は「(まだ)初期段階の」で、結論が確定していない含み。",
+    "ja": "初期の研究からは、こうしたラベルが人の行動に影響を与えうることがうかがえる。",
+    "points": [
+     {
+      "label": "influence(他動詞)",
+      "text": "前置詞なしで目的語をとる。名詞なら influence on",
+      "chapter": "verb"
+     },
+     {
+      "label": "suggest の控えめさ",
+      "text": "「証明する」ではなく「示唆する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In one experiment at a university cafeteria, sales of meals with low carbon scores increased after labels were introduced.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment at a university cafeteria,",
+      "ja": "ある大学の食堂での実験では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "at a university cafeteria",
+        "ja": "大学の食堂での",
+        "note": "experiment を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "sales of meals with low carbon scores",
+      "ja": "炭素スコアの低い食事の売り上げが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of meals with low carbon scores",
+        "ja": "低炭素の食事の",
+        "children": [
+         {
+          "role": "M",
+          "en": "with low carbon scores",
+          "ja": "炭素の点数が低い",
+          "note": "meals を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "increased",
+      "ja": "増えた"
+     },
+     {
+      "role": "M",
+      "en": "after labels were introduced.",
+      "ja": "ラベルが導入された後に",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜の後で"
+       },
+       {
+        "role": "S",
+        "en": "labels",
+        "ja": "ラベルが"
+       },
+       {
+        "role": "V",
+        "en": "were introduced",
+        "ja": "導入された",
+        "note": "受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中心は sales。with low carbon scores は meals にかかり、sales にはかからない。after 節は過去の受動態。",
+    "ja": "ある大学の食堂で行われた実験では、ラベルの導入後、炭素スコアの低いメニューの売り上げが伸びた。",
+    "points": [
+     {
+      "label": "sales",
+      "text": "「売り上げ」の意味では複数形を使う",
+      "chapter": "noun"
+     },
+     {
+      "label": "after 節の受動態",
+      "text": "導入した人は述べず、ラベルを主語にする",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "However, calculating the carbon footprint of a product is extremely complicated.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "calculating the carbon footprint of a product",
+      "ja": "製品のカーボンフットプリントを計算することは",
+      "note": "動名詞句が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "calculating",
+        "ja": "算出すること"
+       },
+       {
+        "role": "O",
+        "en": "the carbon footprint of a product",
+        "ja": "製品の炭素排出量を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a product",
+          "ja": "製品の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "extremely complicated.",
+      "ja": "非常に複雑で"
+     }
+    ],
+    "structure": "長い動名詞の主語 + is + C。a product が単数でも複数でも、主語は「計算すること」なので is。",
+    "ja": "しかし、ある製品のカーボンフットプリントを算出するのは極めて複雑である。",
+    "points": [
+     {
+      "label": "動名詞句の主語",
+      "text": "どこまでが主語かは、次に現れる動詞 is で判断する",
+      "chapter": "gerund"
+     },
+     {
+      "label": "carbon footprint",
+      "text": "「製品などが生み出す温室効果ガスの総量」を表す用語",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "It depends on how the ingredients were grown, transported, and packaged, and different companies may use different methods.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは",
+      "note": "炭素排出量の計算結果"
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "〜によって決まる"
+     },
+     {
+      "role": "O",
+      "en": "how the ingredients were grown, transported, and packaged,",
+      "ja": "原料がどう栽培され、運ばれ、包装されたかに",
+      "note": "間接疑問",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "the ingredients",
+        "ja": "原材料が"
+       },
+       {
+        "role": "V",
+        "en": "were grown, transported, and packaged",
+        "ja": "栽培され、輸送され、包装されたか",
+        "note": "were が3つの過去分詞に共通"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "different companies",
+      "ja": "企業ごとに"
+     },
+     {
+      "role": "V",
+      "en": "may use",
+      "ja": "使うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "different methods.",
+      "ja": "異なる計算方法を"
+     }
+    ],
+    "structure": "depend on の目的語が how の節。and の後は別の文で、主語は different companies。",
+    "ja": "それは原料の栽培・輸送・包装の仕方に左右されるうえ、企業によって使う計算方法が違う場合もある。",
+    "points": [
+     {
+      "label": "depend on + 疑問詞節",
+      "text": "「どう〜かによる」",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "受動態の並列",
+      "text": "were A, B, and C。原料はどれも「〜される」側",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For this reason, some experts argue that carbon labels will only be useful if a common standard is established.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that carbon labels will only be useful if a common standard is established.",
+      "ja": "共通の基準が定められて初めて炭素ラベルは役立つと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "carbon labels",
+        "ja": "炭素ラベルは"
+       },
+       {
+        "role": "V",
+        "en": "will only be",
+        "ja": "〜でしかないだろう"
+       },
+       {
+        "role": "C",
+        "en": "useful",
+        "ja": "役立つ"
+       },
+       {
+        "role": "M",
+        "en": "if a common standard is established",
+        "ja": "共通基準が確立された場合に",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら",
+          "note": "only と呼応して「〜の場合にのみ」"
+         },
+         {
+          "role": "S",
+          "en": "a common standard",
+          "ja": "共通の基準が"
+         },
+         {
+          "role": "V",
+          "en": "is established",
+          "ja": "定められる",
+          "note": "受動態・現在形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "will only be C if ... は「〜の場合に限って C になる」。only は位置としては be の前だが、意味は if 節にかかる。",
+    "ja": "こうした理由から、共通の基準が整わなければ炭素ラベルは役に立たないと主張する専門家もいる。",
+    "points": [
+     {
+      "label": "only ... if",
+      "text": "「〜して初めて…」。「基準がなければ役立たない」と否定で訳すと分かりやすい",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "条件節の現在形",
+      "text": "主節が will でも if 節は is established",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Without common rules, they warn, companies might choose methods that make their own products look better than they really are.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Without common rules,",
+      "ja": "共通のルールがなければ、",
+      "note": "条件を表す前置詞句"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは",
+      "note": "専門家"
+     },
+     {
+      "role": "V",
+      "en": "warn,",
+      "ja": "警告する、",
+      "note": "文中に挿入された「S + V」"
+     },
+     {
+      "role": "O",
+      "en": "companies might choose methods that make their own products look better than they really are.",
+      "ja": "企業は自社の製品を実際よりよく見せる方法を選ぶかもしれないと",
+      "children": [
+       {
+        "role": "S",
+        "en": "companies",
+        "ja": "企業は"
+       },
+       {
+        "role": "V",
+        "en": "might choose",
+        "ja": "選ぶかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "methods that make their own products look better than they really are",
+        "ja": "自社製品を実態よりよく見せる方法を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that make their own products look better than they really are",
+          "ja": "製品を実際以上によく見せる",
+          "note": "methods を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その方法は)",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "make",
+            "ja": "〜させる",
+            "note": "使役動詞"
+           },
+           {
+            "role": "O",
+            "en": "their own products",
+            "ja": "自社の製品を"
+           },
+           {
+            "role": "C",
+            "en": "look better than they really are",
+            "ja": "実際よりよく見えるように",
+            "note": "原形不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "they warn は挿入で、本来は They warn (that) without common rules, companies might ...。関係詞節は make O + 原形、その後ろの than they really are の they は製品を指す。",
+    "ja": "共通のルールがなければ、企業は自社製品を実態以上によく見せる方法を選びかねないと、彼らは警告する。",
+    "points": [
+     {
+      "label": "使役の make + O + 原形",
+      "text": "「O に〜させる」。look は to なし",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "仮定を含む without",
+      "text": "「もし〜がなければ」。might がそれに呼応する",
+      "chapter": "mood"
+     },
+     {
+      "label": "than they really are",
+      "text": "「実際の姿よりも」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

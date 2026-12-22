@@ -1,0 +1,1851 @@
+{
+ "id": "r0401",
+ "paragraphs": [
+  [
+   {
+    "en": "Cities around the world proudly announce their recycling rates, and these numbers have become a common way to judge how green a city is.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Cities around the world",
+      "ja": "世界中の都市は",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界中の",
+        "note": "Cities を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "proudly",
+      "ja": "誇らしげに"
+     },
+     {
+      "role": "V",
+      "en": "announce",
+      "ja": "発表する"
+     },
+     {
+      "role": "O",
+      "en": "their recycling rates,",
+      "ja": "自分たちのリサイクル率を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "these numbers",
+      "ja": "これらの数字は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "a common way to judge how green a city is.",
+      "ja": "都市の環境配慮を判断する一般的な手段に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to judge how green a city is",
+        "ja": "都市がどれほど環境にやさしいかを判断するための",
+        "note": "way を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "judge",
+          "ja": "判断する"
+         },
+         {
+          "role": "O",
+          "en": "how green a city is",
+          "ja": "都市の環境配慮の度合いを",
+          "children": [
+           {
+            "role": "C",
+            "en": "how green",
+            "ja": "どれほど環境にやさしいか"
+           },
+           {
+            "role": "S",
+            "en": "a city",
+            "ja": "都市が"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の後の way to do は「〜する方法」。how green ... is は judge の目的語になる間接疑問。",
+    "ja": "世界中の都市がリサイクル率を誇らしげに発表しており、その数字は、都市がどれほど環境に配慮しているかを測る一般的な目安になっている。",
+    "points": [
+     {
+      "label": "green の意味",
+      "text": "ここは色ではなく「環境にやさしい」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "how + 形容詞の間接疑問",
+      "text": "how green a city is の語順。how と形容詞を一緒に前に出す",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "But a closer look at how the figures are produced shows that they can be misleading, as the case of the fictional city of Marlowe, described in a report by an environmental research group, illustrates.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "But",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "a closer look at how the figures are produced",
+      "ja": "その数字がどう作られるかをよく見ると",
+      "children": [
+       {
+        "role": "M",
+        "en": "closer",
+        "ja": "より注意深い",
+        "note": "look を修飾"
+       },
+       {
+        "role": "M",
+        "en": "at how the figures are produced",
+        "ja": "数字がどのように作られるかを",
+        "note": "look の対象",
+        "children": [
+         {
+          "role": "O",
+          "en": "how the figures are produced",
+          "ja": "数字の作られ方",
+          "children": [
+           {
+            "role": "接",
+            "en": "how",
+            "ja": "どのように"
+           },
+           {
+            "role": "S",
+            "en": "the figures",
+            "ja": "その数字が"
+           },
+           {
+            "role": "V",
+            "en": "are produced",
+            "ja": "生み出される"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "shows",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that they can be misleading,",
+      "ja": "数字は誤解を招くことがあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その数字は"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜でありうる"
+       },
+       {
+        "role": "C",
+        "en": "misleading",
+        "ja": "誤解を招く"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as the case of the fictional city of Marlowe, described in a report by an environmental research group, illustrates.",
+      "ja": "環境調査団体の報告書に記された架空の都市マーローの事例が示すように",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "the case of the fictional city of Marlowe",
+        "ja": "架空のマーロー市の事例が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the fictional city of Marlowe",
+          "ja": "架空の都市マーローの"
+         }
+        ]
+       },
+       {
+        "role": "挿入",
+        "en": "described in a report by an environmental research group",
+        "ja": "環境研究団体の報告書で説明された",
+        "note": "city を修飾する過去分詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "in a report",
+          "ja": "報告書の中で"
+         },
+         {
+          "role": "M",
+          "en": "by an environmental research group",
+          "ja": "環境研究団体による"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "illustrates",
+        "ja": "例示する"
+       }
+      ]
+     }
+    ],
+    "structure": "無生物主語 a closer look が「〜を見ると」の意味。文末の as 節は主語が長く、動詞 illustrates が最後に来る。described は city の説明で、述語ではない。",
+    "ja": "しかし、その数字の出し方をよく調べると、誤解を招くことがあるとわかる。それは、ある環境調査団体の報告書に記された架空の都市マーローの事例が示すとおりである。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "a closer look shows は「よく見るとわかる」と訳す",
+      "chapter": "noun"
+     },
+     {
+      "label": "様態の as",
+      "text": "as 節は「〜が示すように」。節の最後の illustrates に注意",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In 2015 the Marlowe city council announced that sixty percent of the city's household waste was being recycled.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In 2015",
+      "ja": "2015年に"
+     },
+     {
+      "role": "S",
+      "en": "the Marlowe city council",
+      "ja": "マーロー市議会は"
+     },
+     {
+      "role": "V",
+      "en": "announced",
+      "ja": "発表した"
+     },
+     {
+      "role": "O",
+      "en": "that sixty percent of the city's household waste was being recycled.",
+      "ja": "市の家庭ごみの60%がリサイクルされていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "sixty percent of the city's household waste",
+        "ja": "市の家庭ごみの60%が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the city's household waste",
+          "ja": "市の家庭から出るごみの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "was being recycled",
+        "ja": "リサイクルされつつあった",
+        "note": "過去進行形の受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "announce that 節。節の中は was being p.p. の進行形の受動態。",
+    "ja": "2015年、マーロー市議会は、市の家庭ごみの60%がリサイクルされていると発表した。",
+    "points": [
+     {
+      "label": "進行形の受動態",
+      "text": "was being recycled は「リサイクルされている最中だった」。主節に合わせた過去",
+      "chapter": "voice"
+     },
+     {
+      "label": "percent of の一致",
+      "text": "主語の数は of の後の名詞で決まる。waste は不可算なので was",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "The announcement was widely praised, and other cities sent officials to learn from Marlowe.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The announcement",
+      "ja": "その発表は"
+     },
+     {
+      "role": "V",
+      "en": "was widely praised,",
+      "ja": "広く称賛された"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "other cities",
+      "ja": "他の都市は"
+     },
+     {
+      "role": "V",
+      "en": "sent",
+      "ja": "送った"
+     },
+     {
+      "role": "O",
+      "en": "officials",
+      "ja": "職員を"
+     },
+     {
+      "role": "M",
+      "en": "to learn from Marlowe.",
+      "ja": "マーローから学ぶために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to learn from",
+        "ja": "〜から学ぶために"
+       },
+       {
+        "role": "O",
+        "en": "Marlowe",
+        "ja": "マーローから"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は受動態、後半は send O to do(O を〜するために送る)。",
+    "ja": "この発表は広く称賛され、他の都市はマーローに学ぼうと職員を派遣した。",
+    "points": [
+     {
+      "label": "目的の不定詞",
+      "text": "to learn は「学ぶために」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "send 人 to do",
+      "text": "「人を〜させに送る」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "An independent audit carried out three years later, however, found that the figure counted everything that residents placed in their blue recycling bins and that the trucks collected.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "An independent audit carried out three years later,",
+      "ja": "3年後に行われた独立監査は",
+      "children": [
+       {
+        "role": "M",
+        "en": "independent",
+        "ja": "独立した",
+        "note": "audit を修飾"
+       },
+       {
+        "role": "M",
+        "en": "carried out three years later",
+        "ja": "3年後に実施された",
+        "note": "audit を後ろから修飾する過去分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "carried out",
+          "ja": "実施された"
+         },
+         {
+          "role": "M",
+          "en": "three years later",
+          "ja": "3年後に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that the figure counted everything that residents placed in their blue recycling bins and that the trucks collected.",
+      "ja": "その数字は住民が青い回収箱に入れトラックが集めたもの全部を数えていたと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the figure",
+        "ja": "その数字は"
+       },
+       {
+        "role": "V",
+        "en": "counted",
+        "ja": "数えていた"
+       },
+       {
+        "role": "O",
+        "en": "everything that residents placed in their blue recycling bins and that the trucks collected",
+        "ja": "住民が入れトラックが集めたすべてを",
+        "children": [
+         {
+          "role": "M",
+          "en": "that residents placed in their blue recycling bins",
+          "ja": "住民が青い回収箱に入れた",
+          "note": "everything を修飾",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格の関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "residents",
+            "ja": "住民が"
+           },
+           {
+            "role": "V",
+            "en": "placed",
+            "ja": "置いた"
+           },
+           {
+            "role": "M",
+            "en": "in their blue recycling bins",
+            "ja": "自分の青い回収箱に"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "M",
+          "en": "that the trucks collected",
+          "ja": "トラックが回収した",
+          "note": "everything を修飾するもう1つの節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを"
+           },
+           {
+            "role": "S",
+            "en": "the trucks",
+            "ja": "トラックが"
+           },
+           {
+            "role": "V",
+            "en": "collected",
+            "ja": "回収した"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の後の carried out は修飾で、述語は found。found の that 節の中で、everything に that 節が2つ and でつながる。2つ目の that は接続詞ではなく関係代名詞。",
+    "ja": "しかし3年後に行われた独立監査により、その数字は、住民が青いリサイクル箱に入れてトラックが回収したものをすべて数えていたことがわかった。",
+    "points": [
+     {
+      "label": "carry out の受動の分詞",
+      "text": "audit (which was) carried out。「実施された監査」",
+      "chapter": "participle"
+     },
+     {
+      "label": "everything that ... and that ...",
+      "text": "同じ先行詞に関係代名詞節が2つ並ぶ",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "It did not measure how much of that material was actually turned into new products.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "その数字は"
+     },
+     {
+      "role": "V",
+      "en": "did not measure",
+      "ja": "測っていなかった"
+     },
+     {
+      "role": "O",
+      "en": "how much of that material was actually turned into new products.",
+      "ja": "その素材のうちどれだけが実際に新しい製品になったかを",
+      "children": [
+       {
+        "role": "S",
+        "en": "how much of that material",
+        "ja": "その素材のどれだけが",
+        "children": [
+         {
+          "role": "M",
+          "en": "of that material",
+          "ja": "その素材のうち"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "was actually turned into",
+        "ja": "実際に〜に変えられた",
+        "note": "actually が受動態の間に入る"
+       },
+       {
+        "role": "O",
+        "en": "new products",
+        "ja": "新製品に"
+       }
+      ]
+     }
+    ],
+    "structure": "否定の SVO。目的語は how much of で始まる間接疑問で、how much of that material 全体が節の主語。",
+    "ja": "そのうちどれだけが実際に新しい製品に生まれ変わったかは、測っていなかった。",
+    "points": [
+     {
+      "label": "turn A into B の受動態",
+      "text": "A is turned into B で「A が B に変わる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "how much of",
+      "text": "不可算名詞の量を尋ねる形",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "When the auditors followed the trucks to the sorting plant, they discovered that nearly one third of the material was too dirty or too mixed to be recycled and was sent to a landfill.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When the auditors followed the trucks to the sorting plant,",
+      "ja": "監査人が選別工場までトラックを追跡すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜したとき"
+       },
+       {
+        "role": "S",
+        "en": "the auditors",
+        "ja": "監査人が"
+       },
+       {
+        "role": "V",
+        "en": "followed",
+        "ja": "追った"
+       },
+       {
+        "role": "O",
+        "en": "the trucks",
+        "ja": "トラックを"
+       },
+       {
+        "role": "M",
+        "en": "to the sorting plant",
+        "ja": "選別工場まで"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "discovered",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that nearly one third of the material was too dirty or too mixed to be recycled and was sent to a landfill.",
+      "ja": "素材の3分の1近くは汚れすぎか混ざりすぎで再生できず、埋立地へ送られていたと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "nearly one third of the material",
+        "ja": "素材のほぼ3分の1が",
+        "children": [
+         {
+          "role": "M",
+          "en": "nearly",
+          "ja": "ほぼ"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "was",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "too dirty or too mixed to be recycled",
+        "ja": "汚すぎるか混ざりすぎて再生できない",
+        "children": [
+         {
+          "role": "M",
+          "en": "to be recycled",
+          "ja": "再生されるには",
+          "note": "too ... to の不定詞"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "was sent",
+        "ja": "送られた"
+       },
+       {
+        "role": "M",
+        "en": "to a landfill",
+        "ja": "埋立地へ"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節。that 節は was と was sent の2つの述語を持つ。too ... to 不定詞は「〜すぎて…できない」。",
+    "ja": "監査人がトラックを追って選別工場に行くと、素材の3分の1近くが汚れすぎか混ざりすぎで再生できず、埋立地に送られていることがわかった。",
+    "points": [
+     {
+      "label": "too A to do",
+      "text": "「A すぎて do できない」。不定詞が受動形 to be recycled",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "分数の表現",
+      "text": "one third of は「3分の1の」。of の後の名詞に一致",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "The corrected rate was only forty percent.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The corrected rate",
+      "ja": "訂正後の率は",
+      "children": [
+       {
+        "role": "M",
+        "en": "corrected",
+        "ja": "修正された",
+        "note": "rate を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "only forty percent.",
+      "ja": "わずか40%"
+     }
+    ],
+    "structure": "短い単文で結果を強調している。only が「少なさ」を際立たせる。",
+    "ja": "訂正後の率はわずか40%だった。",
+    "points": [
+     {
+      "label": "過去分詞の前置修飾",
+      "text": "1語の分詞は名詞の前に置く",
+      "chapter": "participle"
+     },
+     {
+      "label": "only の含み",
+      "text": "当初の60%と比べて低いことを示す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The council had not intended to mislead anyone; it had simply used the easiest figure to calculate.",
+    "pattern": "SVO + SVO(セミコロン)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The council",
+      "ja": "市議会は"
+     },
+     {
+      "role": "V",
+      "en": "had not intended to mislead",
+      "ja": "誤解させるつもりはなかった"
+     },
+     {
+      "role": "O",
+      "en": "anyone;",
+      "ja": "誰も"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "市議会は"
+     },
+     {
+      "role": "V",
+      "en": "had simply used",
+      "ja": "単に使っただけだった"
+     },
+     {
+      "role": "O",
+      "en": "the easiest figure to calculate.",
+      "ja": "最も計算しやすい数字を",
+      "children": [
+       {
+        "role": "M",
+        "en": "easiest",
+        "ja": "最も簡単な"
+       },
+       {
+        "role": "M",
+        "en": "to calculate",
+        "ja": "計算するのに",
+        "note": "easiest と組んで「算出が一番楽な」"
+       }
+      ]
+     }
+    ],
+    "structure": "intend to do の否定(過去完了)の後、セミコロンで実際の事情を述べる。",
+    "ja": "市議会は誰かを欺くつもりはなく、単に一番計算しやすい数字を使っただけだった。",
+    "points": [
+     {
+      "label": "過去完了の否定",
+      "text": "監査より前の時点での意図なので had not intended",
+      "chapter": "tense"
+     },
+     {
+      "label": "the easiest ... to calculate",
+      "text": "最上級の後の不定詞が「何をするのに」を示す",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The report explained why this had happened.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The report",
+      "ja": "報告書は"
+     },
+     {
+      "role": "V",
+      "en": "explained",
+      "ja": "説明した"
+     },
+     {
+      "role": "O",
+      "en": "why this had happened.",
+      "ja": "なぜこうなったのかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "このことが"
+       },
+       {
+        "role": "V",
+        "en": "had happened",
+        "ja": "起きた"
+       }
+      ]
+     }
+    ],
+    "structure": "explain の目的語が why 節。過去完了は報告書を書く前の出来事を示す。",
+    "ja": "報告書は、こうなった理由を説明している。",
+    "points": [
+     {
+      "label": "why の間接疑問",
+      "text": "「なぜ〜か」。語順は S V",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "大過去",
+      "text": "explained より前の出来事なので had happened",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Residents, eager to do the right thing, often put items into the bins that cannot be recycled, such as greasy pizza boxes or certain kinds of plastic.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Residents,",
+      "ja": "住民は"
+     },
+     {
+      "role": "M",
+      "en": "eager to do the right thing,",
+      "ja": "正しいことをしたいと熱心に思うあまり",
+      "children": [
+       {
+        "role": "C",
+        "en": "eager to do the right thing",
+        "ja": "正しいことをしようと熱心な",
+        "children": [
+         {
+          "role": "M",
+          "en": "to do the right thing",
+          "ja": "正しいことをすることを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "put",
+      "ja": "入れる"
+     },
+     {
+      "role": "O",
+      "en": "items into the bins that cannot be recycled,",
+      "ja": "再生できない物を回収箱に",
+      "children": [
+       {
+        "role": "O",
+        "en": "items",
+        "ja": "物を"
+       },
+       {
+        "role": "M",
+        "en": "into the bins",
+        "ja": "回収箱に"
+       },
+       {
+        "role": "M",
+        "en": "that cannot be recycled",
+        "ja": "リサイクルできない",
+        "note": "items を修飾(bins ではない)",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "cannot be recycled",
+          "ja": "再生されえない"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "such as greasy pizza boxes or certain kinds of plastic.",
+      "ja": "油まみれのピザ箱やある種のプラスチックなど",
+      "children": [
+       {
+        "role": "M",
+        "en": "greasy",
+        "ja": "油で汚れた"
+       },
+       {
+        "role": "M",
+        "en": "certain kinds of plastic",
+        "ja": "特定の種類のプラスチック"
+       }
+      ]
+     }
+    ],
+    "structure": "S の後に eager to do の形容詞句が挟まる。that cannot be recycled は直前の bins ではなく、離れた items を修飾する点に注意。",
+    "ja": "住民は正しいことをしようとするあまり、油で汚れたピザの箱や特定のプラスチックなど、再生できない物まで回収箱に入れがちである。",
+    "points": [
+     {
+      "label": "離れた先行詞",
+      "text": "that 節が意味から items にかかる。直前の名詞とは限らない",
+      "chapter": "relative"
+     },
+     {
+      "label": "挿入された形容詞句",
+      "text": "(being) eager と考える分詞構文に近い形",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Because a single dirty item can spoil a whole load of paper, plants must reject entire batches.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because a single dirty item can spoil a whole load of paper,",
+      "ja": "汚れた物が1つあるだけで紙の荷全体が台無しになりうるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a single dirty item",
+        "ja": "たった1つの汚れた物が"
+       },
+       {
+        "role": "V",
+        "en": "can spoil",
+        "ja": "台無しにしうる"
+       },
+       {
+        "role": "O",
+        "en": "a whole load of paper",
+        "ja": "紙の積み荷まるごとを",
+        "children": [
+         {
+          "role": "M",
+          "en": "whole",
+          "ja": "全体の"
+         },
+         {
+          "role": "M",
+          "en": "of paper",
+          "ja": "紙の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "plants",
+      "ja": "工場は"
+     },
+     {
+      "role": "V",
+      "en": "must reject",
+      "ja": "拒否しなければならない"
+     },
+     {
+      "role": "O",
+      "en": "entire batches.",
+      "ja": "まとまった分全部を"
+     }
+    ],
+    "structure": "Because 節 + 主節。plant はここでは「工場(処理施設)」。a single と whole が対比になる。",
+    "ja": "汚れた物がたった1つあるだけで紙の一荷全体が台無しになることがあるため、工場はまとまった分をまるごと受け入れ拒否せざるを得ない。",
+    "points": [
+     {
+      "label": "plant の意味",
+      "text": "「植物」ではなく「工場・施設」",
+      "chapter": "noun"
+     },
+     {
+      "label": "a single",
+      "text": "「たった1つの」を強める",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Glass and metal cans, in contrast, were recycled at high rates, and the report noted that these materials were an exception to the problem.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Glass and metal cans,",
+      "ja": "ガラスと金属の缶は"
+     },
+     {
+      "role": "M",
+      "en": "in contrast,",
+      "ja": "対照的に"
+     },
+     {
+      "role": "V",
+      "en": "were recycled",
+      "ja": "リサイクルされた"
+     },
+     {
+      "role": "M",
+      "en": "at high rates,",
+      "ja": "高い割合で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the report",
+      "ja": "報告書は"
+     },
+     {
+      "role": "V",
+      "en": "noted",
+      "ja": "指摘した"
+     },
+     {
+      "role": "O",
+      "en": "that these materials were an exception to the problem.",
+      "ja": "これらの素材はその問題の例外だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these materials",
+        "ja": "これらの素材は"
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "an exception to the problem",
+        "ja": "その問題の例外",
+        "children": [
+         {
+          "role": "M",
+          "en": "to the problem",
+          "ja": "問題に対する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "in contrast が前文(紙やプラスチック)との対比。後半は note that 節。",
+    "ja": "これに対し、ガラスと金属の缶は高い割合でリサイクルされており、報告書はこの2つは問題の例外だと指摘している。",
+    "points": [
+     {
+      "label": "at a ... rate",
+      "text": "「〜の割合で」。割合には at",
+      "chapter": "preposition"
+     },
+     {
+      "label": "an exception to",
+      "text": "「〜の例外」。前置詞は to",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Plastics were the worst case, and some of the plastic that Marlowe exported for recycling was later found to have been burned or dumped by the buyers.",
+    "pattern": "SVC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Plastics",
+      "ja": "プラスチックは"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "the worst case,",
+      "ja": "最悪の例"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some of the plastic that Marlowe exported for recycling",
+      "ja": "マーローが再生用に輸出したプラスチックの一部は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the plastic that Marlowe exported for recycling",
+        "ja": "マーローが輸出したプラスチックのうちの",
+        "children": [
+         {
+          "role": "M",
+          "en": "that Marlowe exported for recycling",
+          "ja": "マーローが再生目的で輸出した",
+          "note": "plastic を修飾",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを"
+           },
+           {
+            "role": "S",
+            "en": "Marlowe",
+            "ja": "マーローが"
+           },
+           {
+            "role": "V",
+            "en": "exported",
+            "ja": "輸出した"
+           },
+           {
+            "role": "M",
+            "en": "for recycling",
+            "ja": "リサイクル用に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was later found",
+      "ja": "後でわかった"
+     },
+     {
+      "role": "C",
+      "en": "to have been burned or dumped by the buyers.",
+      "ja": "買い手に燃やされたか投棄されたと",
+      "children": [
+       {
+        "role": "V",
+        "en": "to have been burned or dumped",
+        "ja": "燃やされるか捨てられていた",
+        "note": "完了形の受動不定詞"
+       },
+       {
+        "role": "M",
+        "en": "by the buyers",
+        "ja": "買い手によって"
+       }
+      ]
+     }
+    ],
+    "structure": "be found to have p.p. は「〜していたことがわかる」。長い主語は plastic に関係代名詞節が付く。",
+    "ja": "最も深刻だったのはプラスチックで、マーローがリサイクル用に輸出した一部は、後に買い手に焼却されたり投棄されたりしていたことが判明した。",
+    "points": [
+     {
+      "label": "完了不定詞の受動",
+      "text": "to have been burned は「わかった」時点より前の出来事",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "some of + 不可算名詞",
+      "text": "plastic は不可算なので was",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "After the audit, the city changed its approach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the audit,",
+      "ja": "監査の後"
+     },
+     {
+      "role": "S",
+      "en": "the city",
+      "ja": "市は"
+     },
+     {
+      "role": "V",
+      "en": "changed",
+      "ja": "変えた"
+     },
+     {
+      "role": "O",
+      "en": "its approach.",
+      "ja": "取り組み方を"
+     }
+    ],
+    "structure": "次の段落への導入。after + 名詞で時を示す。",
+    "ja": "監査を受けて、市は取り組み方を改めた。",
+    "points": [
+     {
+      "label": "approach(名詞)",
+      "text": "「取り組み方」。動詞の「近づく」と区別",
+      "chapter": "noun"
+     },
+     {
+      "label": "its",
+      "text": "the city を指す所有格。it's と区別する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "It began to publish two numbers, the amount collected and the amount actually recycled, and it launched a campaign explaining which items belong in the bins.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "市は"
+     },
+     {
+      "role": "V",
+      "en": "began to publish",
+      "ja": "公表し始めた"
+     },
+     {
+      "role": "O",
+      "en": "two numbers, the amount collected and the amount actually recycled,",
+      "ja": "2つの数字、つまり回収量と実際の再生量を",
+      "children": [
+       {
+        "role": "同格",
+        "en": "the amount collected",
+        "ja": "回収された量",
+        "note": "two numbers の内訳の1つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "collected",
+          "ja": "回収された",
+          "note": "amount を後ろから修飾"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "同格",
+        "en": "the amount actually recycled",
+        "ja": "実際に再生された量",
+        "children": [
+         {
+          "role": "M",
+          "en": "actually recycled",
+          "ja": "実際に再生された",
+          "note": "amount を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "市は"
+     },
+     {
+      "role": "V",
+      "en": "launched",
+      "ja": "開始した"
+     },
+     {
+      "role": "O",
+      "en": "a campaign explaining which items belong in the bins.",
+      "ja": "どの品物を回収箱に入れるべきか説明する活動を",
+      "children": [
+       {
+        "role": "M",
+        "en": "explaining which items belong in the bins",
+        "ja": "回収箱に入れる物を説明する",
+        "note": "campaign を修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "explaining",
+          "ja": "説明する"
+         },
+         {
+          "role": "O",
+          "en": "which items belong in the bins",
+          "ja": "どの物が箱に入るべきかを",
+          "children": [
+           {
+            "role": "S",
+            "en": "which items",
+            "ja": "どの物が"
+           },
+           {
+            "role": "V",
+            "en": "belong",
+            "ja": "入るべきだ"
+           },
+           {
+            "role": "M",
+            "en": "in the bins",
+            "ja": "回収箱の中に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "1つ目の O の two numbers の後にコンマで内訳が並ぶ同格。2つ目の campaign には explaining 以下が後ろから付く。",
+    "ja": "市は回収量と実際の再生量という2つの数字を公表するようになり、回収箱に何を入れるべきかを説明する啓発活動も始めた。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "amount collected は「集められた量」",
+      "chapter": "participle"
+     },
+     {
+      "label": "belong in",
+      "text": "「〜に入るべきだ・ふさわしい」。belong to(所属する)と違う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "It also reduced the types of plastic it accepted, so that the remaining material could be sorted more reliably.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "市は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "reduced",
+      "ja": "減らした"
+     },
+     {
+      "role": "O",
+      "en": "the types of plastic it accepted,",
+      "ja": "受け入れるプラスチックの種類を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of plastic",
+        "ja": "プラスチックの"
+       },
+       {
+        "role": "M",
+        "en": "it accepted",
+        "ja": "市が受け付ける",
+        "note": "types を修飾(関係代名詞の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "市が"
+         },
+         {
+          "role": "V",
+          "en": "accepted",
+          "ja": "受け入れた"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the remaining material could be sorted more reliably.",
+      "ja": "残りの素材がより確実に選別できるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように",
+        "note": "目的"
+       },
+       {
+        "role": "S",
+        "en": "the remaining material",
+        "ja": "残る素材が",
+        "children": [
+         {
+          "role": "M",
+          "en": "remaining",
+          "ja": "残っている",
+          "note": "material を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could be sorted",
+        "ja": "選別できる"
+       },
+       {
+        "role": "M",
+        "en": "more reliably",
+        "ja": "より確実に"
+       }
+      ]
+     }
+    ],
+    "structure": "SVO + so that S could V(目的)。types の後の it accepted は省略された関係詞節。",
+    "ja": "また、残りの素材をより確実に選別できるように、受け付けるプラスチックの種類も絞った。",
+    "points": [
+     {
+      "label": "so that S can/could",
+      "text": "目的を表し「〜できるように」。主節が過去なので could",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "the types (that) it accepted",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Within two years the amount of unusable material fell by half, and the true recycling rate rose to forty-eight percent.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Within two years",
+      "ja": "2年以内に"
+     },
+     {
+      "role": "S",
+      "en": "the amount of unusable material",
+      "ja": "使えない素材の量は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of unusable material",
+        "ja": "使えない素材の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "fell",
+      "ja": "減った"
+     },
+     {
+      "role": "M",
+      "en": "by half,",
+      "ja": "半分"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the true recycling rate",
+      "ja": "本当のリサイクル率は"
+     },
+     {
+      "role": "V",
+      "en": "rose",
+      "ja": "上がった"
+     },
+     {
+      "role": "M",
+      "en": "to forty-eight percent.",
+      "ja": "48%まで"
+     }
+    ],
+    "structure": "fall by(減った幅)と rise to(到達した値)で前置詞が違う。",
+    "ja": "2年のうちに使えない素材の量は半分に減り、本当のリサイクル率は48%に上がった。",
+    "points": [
+     {
+      "label": "by と to",
+      "text": "by half は「半分だけ減る」、to 48% は「48%になるまで」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "rise / raise",
+      "text": "rise は自動詞「上がる」、raise は他動詞「上げる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Other cities have since begun to follow its example.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other cities",
+      "ja": "他の都市は"
+     },
+     {
+      "role": "V",
+      "en": "have since begun",
+      "ja": "その後始めた"
+     },
+     {
+      "role": "O",
+      "en": "to follow its example.",
+      "ja": "その例にならうことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to follow",
+        "ja": "従うこと"
+       },
+       {
+        "role": "O",
+        "en": "its example",
+        "ja": "その手本に"
+       }
+      ]
+     }
+    ],
+    "structure": "since は副詞で「それ以来」。have と begun の間に入る。",
+    "ja": "その後、他の都市もその例にならい始めている。",
+    "points": [
+     {
+      "label": "副詞の since",
+      "text": "目的語がなければ「それ以来」で、現在完了と一緒に使う",
+      "chapter": "adverb"
+     },
+     {
+      "label": "follow one's example",
+      "text": "「〜を手本にする」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The Marlowe case does not mean that recycling is pointless.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The Marlowe case",
+      "ja": "マーローの事例は"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that recycling is pointless.",
+      "ja": "リサイクルは無意味だとは",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "recycling",
+        "ja": "リサイクルは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "pointless",
+        "ja": "無意味な"
+       }
+      ]
+     }
+    ],
+    "structure": "not mean that の否定で、誤解を先に打ち消してから次の文で本当の意味を述べる。",
+    "ja": "マーローの事例は、リサイクルが無意味だという意味ではない。",
+    "points": [
+     {
+      "label": "pointless",
+      "text": "point(意味・目的)+ less で「意味のない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "recycling の扱い",
+      "text": "「再生利用」という活動を表す名詞で単数扱い",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "It suggests, rather, that a high number can hide poor results, and that the useful question is not how much people put in the bin, but how much comes out the other end as something new.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは",
+      "note": "the Marlowe case"
+     },
+     {
+      "role": "V",
+      "en": "suggests,",
+      "ja": "示唆している"
+     },
+     {
+      "role": "M",
+      "en": "rather,",
+      "ja": "むしろ"
+     },
+     {
+      "role": "O",
+      "en": "that a high number can hide poor results,",
+      "ja": "高い数字が乏しい成果を隠すことがあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a high number",
+        "ja": "高い数字は"
+       },
+       {
+        "role": "V",
+        "en": "can hide",
+        "ja": "隠しうる"
+       },
+       {
+        "role": "O",
+        "en": "poor results",
+        "ja": "不十分な結果を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that the useful question is not how much people put in the bin, but how much comes out the other end as something new.",
+      "ja": "役に立つ問いは人がどれだけ箱に入れるかではなく、どれだけが新しい物として出てくるかだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the useful question",
+        "ja": "意味のある問いは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not how much people put in the bin, but how much comes out the other end as something new",
+        "ja": "投入量ではなく、新しい物になって出る量",
+        "children": [
+         {
+          "role": "C",
+          "en": "how much people put in the bin",
+          "ja": "人々がどれだけ箱に入れるか",
+          "children": [
+           {
+            "role": "O",
+            "en": "how much",
+            "ja": "どれだけを"
+           },
+           {
+            "role": "S",
+            "en": "people",
+            "ja": "人々が"
+           },
+           {
+            "role": "V",
+            "en": "put",
+            "ja": "入れる"
+           },
+           {
+            "role": "M",
+            "en": "in the bin",
+            "ja": "箱に"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "むしろ"
+         },
+         {
+          "role": "C",
+          "en": "how much comes out the other end as something new",
+          "ja": "どれだけが新しい物として出てくるか",
+          "children": [
+           {
+            "role": "S",
+            "en": "how much",
+            "ja": "どれだけが"
+           },
+           {
+            "role": "V",
+            "en": "comes out",
+            "ja": "出てくる"
+           },
+           {
+            "role": "M",
+            "en": "the other end",
+            "ja": "もう一方の端から"
+           },
+           {
+            "role": "M",
+            "en": "as something new",
+            "ja": "新しい何かとして"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggests の目的語に that 節が2つ。2つ目の節の補語は not A but B で、A も B も how much で始まる間接疑問。",
+    "ja": "むしろこの事例が示すのは、高い数字が不十分な成果を覆い隠すことがあるということ、そして意味のある問いは、人々がどれだけ回収箱に入れるかではなく、どれだけが新しい物になって出てくるかだということである。",
+    "points": [
+     {
+      "label": "not A but B の疑問詞節",
+      "text": "2つの how much 節を対比する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "how much の役割の違い",
+      "text": "前の how much は put の目的語、後の how much は comes の主語",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

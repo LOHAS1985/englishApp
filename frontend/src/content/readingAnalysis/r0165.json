@@ -1,0 +1,1773 @@
+{
+ "id": "r0165",
+ "paragraphs": [
+  [
+   {
+    "en": "When patients in a medical trial are given a pill that contains no active ingredient, many of them report that their symptoms improve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When patients in a medical trial are given a pill that contains no active ingredient,",
+      "ja": "臨床試験の患者が有効成分を含まない錠剤を与えられると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "patients in a medical trial",
+        "ja": "医学的な試験の患者は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in a medical trial",
+          "ja": "臨床試験に参加している",
+          "note": "patients を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are given",
+        "ja": "与えられる",
+        "note": "give の受動態"
+       },
+       {
+        "role": "O",
+        "en": "a pill that contains no active ingredient",
+        "ja": "有効成分を何も含まない錠剤を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that contains no active ingredient",
+          "ja": "有効成分を含まない",
+          "note": "pill を限定する関係詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "contains",
+            "ja": "含む"
+           },
+           {
+            "role": "O",
+            "en": "no active ingredient",
+            "ja": "何の有効成分も(含まない)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many of them",
+      "ja": "その多くが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of them",
+        "ja": "患者たちのうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告する"
+     },
+     {
+      "role": "O",
+      "en": "that their symptoms improve.",
+      "ja": "自分の症状がよくなったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "their symptoms",
+        "ja": "自分たちの症状が"
+       },
+       {
+        "role": "V",
+        "en": "improve",
+        "ja": "よくなる",
+        "note": "自動詞"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節が文の半分以上を占める。When 節の中に受動態 are given と、pill を説明する関係詞節が入っている。コンマの後の many of them が主節の主語。",
+    "ja": "臨床試験の患者に有効成分の入っていない錠剤を与えると、多くの人が症状がよくなったと報告する。",
+    "points": [
+     {
+      "label": "目的語を残す受動態",
+      "text": "give + 人 + 物 の「人」を主語にすると、patients are given a pill と「物」が後ろに残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "no + 名詞",
+      "text": "contains no ingredient は does not contain any ingredient と同じ。名詞を否定して「まったく含まない」と強く言う",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "This phenomenon, known as the placebo effect, has long been considered a problem for researchers, who must design experiments carefully to separate the real effects of a drug from patients' expectations.",
+    "pattern": "第5文型の受動態(consider O (to be) C → O is considered C)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This phenomenon,",
+      "ja": "この現象は",
+      "note": "1文目の内容を名詞で言い直す"
+     },
+     {
+      "role": "挿入",
+      "en": "known as the placebo effect,",
+      "ja": "プラセボ効果として知られ"
+     },
+     {
+      "role": "V",
+      "en": "has long been considered",
+      "ja": "長い間〜と考えられてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "C",
+      "en": "a problem for researchers,",
+      "ja": "研究者にとっての問題だと",
+      "children": [
+       {
+        "role": "M",
+        "en": "for researchers",
+        "ja": "研究者にとっての"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "who must design experiments carefully to separate the real effects of a drug from patients' expectations.",
+      "ja": "研究者は薬の本当の効果を患者の期待から切り分けるために、注意して実験を設計しなければならない",
+      "note": "researchers を補足する非制限用法の関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その研究者たちは"
+       },
+       {
+        "role": "V",
+        "en": "must design",
+        "ja": "設計しなければならない"
+       },
+       {
+        "role": "O",
+        "en": "experiments",
+        "ja": "実験を"
+       },
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "注意深く"
+       },
+       {
+        "role": "M",
+        "en": "to separate the real effects of a drug from patients' expectations",
+        "ja": "薬の実際の効果を患者の期待と区別するために",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to separate",
+          "ja": "分けるために",
+          "note": "separate A from B"
+         },
+         {
+          "role": "O",
+          "en": "the real effects of a drug",
+          "ja": "薬の本当の効果を"
+         },
+         {
+          "role": "M",
+          "en": "from patients' expectations",
+          "ja": "患者の期待から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語と動詞の間に known as ... が挿入されている。後半の , who 以下は「なぜ問題なのか」を researchers の説明として足している。",
+    "ja": "プラセボ効果と呼ばれるこの現象は、長い間、研究者にとって厄介な問題だと考えられてきた。研究者は、薬の本当の効果と患者の思い込みとを区別するために、実験を慎重に組み立てなければならないからだ。",
+    "points": [
+     {
+      "label": "非制限用法の who",
+      "text": "コンマ付きの who は「どの研究者か」を絞るのではなく情報を足す。ここでは理由のように読める",
+      "chapter": "relative"
+     },
+     {
+      "label": "separate A from B",
+      "text": "「A を B と切り離す」。A が long でも from を探せば組が見える",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, however, scientists have begun to study the placebo effect as a subject of interest in its own right.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years, however,",
+      "ja": "しかし近年は"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めている"
+     },
+     {
+      "role": "O",
+      "en": "to study the placebo effect as a subject of interest in its own right.",
+      "ja": "プラセボ効果を、それ自体が興味深い研究対象として調べることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to study",
+        "ja": "研究すること"
+       },
+       {
+        "role": "O",
+        "en": "the placebo effect",
+        "ja": "プラセボ効果を"
+       },
+       {
+        "role": "M",
+        "en": "as a subject of interest in its own right",
+        "ja": "それ自体で関心を向けるべきテーマとして",
+        "children": [
+         {
+          "role": "M",
+          "en": "of interest",
+          "ja": "興味のある",
+          "note": "subject を修飾"
+         },
+         {
+          "role": "M",
+          "en": "in its own right",
+          "ja": "それ自体として",
+          "note": "熟語"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前の文の「邪魔な問題」という見方から、however で「研究する価値のある対象」という見方に変わる。",
+    "ja": "しかし近年、科学者はプラセボ効果を、それ自体が研究に値するテーマとして調べ始めている。",
+    "points": [
+     {
+      "label": "in one's own right",
+      "text": "「(ほかのものの付属ではなく)それ自体として」。薬の研究の邪魔者としてだけではない、という対比",
+      "chapter": "preposition"
+     },
+     {
+      "label": "as の「〜として」",
+      "text": "study A as B は「A を B として研究する」。as は前置詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The word placebo comes from Latin and means \"I shall please.\"",
+    "pattern": "第1文型(SV + 前置詞句) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The word placebo",
+      "ja": "placebo という語は",
+      "children": [
+       {
+        "role": "同格",
+        "en": "placebo",
+        "ja": "プラセボ",
+        "note": "The word の中身"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "comes from",
+      "ja": "〜に由来する"
+     },
+     {
+      "role": "O",
+      "en": "Latin",
+      "ja": "ラテン語に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "\"I shall please.\"",
+      "ja": "「私は喜ばせるでしょう」を",
+      "children": [
+       {
+        "role": "S",
+        "en": "I",
+        "ja": "私は"
+       },
+       {
+        "role": "V",
+        "en": "shall please",
+        "ja": "喜ばせよう",
+        "note": "意志・約束の shall"
+       }
+      ]
+     }
+    ],
+    "structure": "1つの主語に comes と means の2つの動詞がつく。come from を句動詞とみなせば SVO のように読める。",
+    "ja": "プラセボという語はラテン語に由来し、「私は喜ばせましょう」という意味である。",
+    "points": [
+     {
+      "label": "由来の現在形",
+      "text": "comes from は「〜が語源である」という変わらない事実なので現在形",
+      "chapter": "tense"
+     },
+     {
+      "label": "shall",
+      "text": "「私は〜しよう」という改まった言い方。現代の会話では will が普通",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "For centuries, doctors sometimes gave patients harmless substances simply to comfort them when no effective treatment was available.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For centuries,",
+      "ja": "何世紀もの間"
+     },
+     {
+      "role": "S",
+      "en": "doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときどき"
+     },
+     {
+      "role": "V",
+      "en": "gave",
+      "ja": "与えていた"
+     },
+     {
+      "role": "O1",
+      "en": "patients",
+      "ja": "患者に"
+     },
+     {
+      "role": "O2",
+      "en": "harmless substances",
+      "ja": "害のない物質を"
+     },
+     {
+      "role": "M",
+      "en": "simply to comfort them when no effective treatment was available.",
+      "ja": "有効な治療法がないときに、ただ安心させるために",
+      "children": [
+       {
+        "role": "M",
+        "en": "simply",
+        "ja": "ただ単に"
+       },
+       {
+        "role": "V",
+        "en": "to comfort",
+        "ja": "安心させるために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "患者を"
+       },
+       {
+        "role": "M",
+        "en": "when no effective treatment was available",
+        "ja": "効果的な治療が受けられなかったとき",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜とき"
+         },
+         {
+          "role": "S",
+          "en": "no effective treatment",
+          "ja": "有効な治療法が(何も〜ない)"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "〜だった"
+         },
+         {
+          "role": "C",
+          "en": "available",
+          "ja": "利用できる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "gave O1 O2 の後に、目的(to comfort)と、そうする状況(when 節)が続く。",
+    "ja": "何世紀もの間、医師は有効な治療法がないときに、ただ患者を安心させるために害のない物を与えることがあった。",
+    "points": [
+     {
+      "label": "第4文型の give",
+      "text": "give 人 物。give harmless substances to patients と言い換えられる",
+      "chapter": "sentence"
+     },
+     {
+      "label": "For centuries と過去形",
+      "text": "期間を表す for があっても、今は終わった昔の習慣なので過去形 gave",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research has shown that the effect is not simply imaginary.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "has shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that the effect is not simply imaginary.",
+      "ja": "その効果が単なる気のせいではないことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the effect",
+        "ja": "その効果は"
+       },
+       {
+        "role": "V",
+        "en": "is not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "simply imaginary",
+        "ja": "単に想像上の"
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の主題文。この後、脳の画像、錠剤の見た目、医師との関係という根拠が続く。",
+    "ja": "研究によって、この効果は単なる思い込みではないことが分かっている。",
+    "points": [
+     {
+      "label": "not simply",
+      "text": "「単に〜というだけではない」。想像の面もあるが、それだけではないという含み",
+      "chapter": "adverb"
+     },
+     {
+      "label": "imaginary と imaginative",
+      "text": "imaginary は「想像上の、実在しない」。imaginative は「想像力に富む」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Brain scans indicate that when patients expect pain relief, their brains release natural painkilling chemicals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Brain scans",
+      "ja": "脳の画像検査は"
+     },
+     {
+      "role": "V",
+      "en": "indicate",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that when patients expect pain relief, their brains release natural painkilling chemicals.",
+      "ja": "患者が痛みの軽減を期待すると、脳が天然の鎮痛物質を放出することを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "when patients expect pain relief",
+        "ja": "患者が痛みが和らぐと期待するとき",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜するとき"
+         },
+         {
+          "role": "S",
+          "en": "patients",
+          "ja": "患者が"
+         },
+         {
+          "role": "V",
+          "en": "expect",
+          "ja": "期待する"
+         },
+         {
+          "role": "O",
+          "en": "pain relief",
+          "ja": "痛みの緩和を"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "their brains",
+        "ja": "患者の脳は"
+       },
+       {
+        "role": "V",
+        "en": "release",
+        "ja": "放出する"
+       },
+       {
+        "role": "O",
+        "en": "natural painkilling chemicals",
+        "ja": "体内でできる痛み止めの物質を",
+        "children": [
+         {
+          "role": "M",
+          "en": "painkilling",
+          "ja": "痛みを抑える",
+          "note": "pain + kill の現在分詞からできた複合形容詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "indicate that の中が「when 節 + 主節」になっている。when 節は that 節の一部なので、主節の動詞は release。",
+    "ja": "脳の画像を調べると、患者が痛みが和らぐと期待したとき、脳が天然の鎮痛物質を出すことが分かる。",
+    "points": [
+     {
+      "label": "複合形容詞 painkilling",
+      "text": "「名詞+現在分詞」で「〜を…する」。painkiller(鎮痛剤)の仲間",
+      "chapter": "participle"
+     },
+     {
+      "label": "relief",
+      "text": "「(苦痛の)軽減、安心」。動詞は relieve",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The appearance of a treatment can also matter.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The appearance of a treatment",
+      "ja": "治療の見た目",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a treatment",
+        "ja": "治療の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also matter.",
+      "ja": "も影響することがある"
+     }
+    ],
+    "structure": "短い主題文。appearance は「見た目」。次の文が具体例。",
+    "ja": "治療の見た目も影響することがある。",
+    "points": [
+     {
+      "label": "matter は動詞",
+      "text": "「重要である、効き目を左右する」。目的語を取らない",
+      "chapter": "verb"
+     },
+     {
+      "label": "can の可能性",
+      "text": "「〜することがある」。いつもではなく、起こりうるという意味",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In some studies, patients reported greater benefits from two pills than from one, and from injections than from pills, even when none of them contained any medicine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some studies,",
+      "ja": "いくつかの研究では"
+     },
+     {
+      "role": "S",
+      "en": "patients",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "greater benefits",
+      "ja": "より大きな効果を"
+     },
+     {
+      "role": "M",
+      "en": "from two pills than from one,",
+      "ja": "1錠より2錠からのほうが",
+      "children": [
+       {
+        "role": "M",
+        "en": "from two pills",
+        "ja": "2錠の薬から"
+       },
+       {
+        "role": "M",
+        "en": "than from one",
+        "ja": "1錠からよりも",
+        "note": "one = one pill"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "M",
+      "en": "from injections than from pills,",
+      "ja": "錠剤より注射からのほうが",
+      "children": [
+       {
+        "role": "M",
+        "en": "from injections",
+        "ja": "注射から"
+       },
+       {
+        "role": "M",
+        "en": "than from pills",
+        "ja": "錠剤からよりも"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even when none of them contained any medicine.",
+      "ja": "そのどれにも薬が含まれていなくても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even when",
+        "ja": "たとえ〜のときでも"
+       },
+       {
+        "role": "S",
+        "en": "none of them",
+        "ja": "そのどれも〜ない",
+        "note": "2錠も1錠も注射も"
+       },
+       {
+        "role": "V",
+        "en": "contained",
+        "ja": "含んでいた"
+       },
+       {
+        "role": "O",
+        "en": "any medicine",
+        "ja": "どんな薬も"
+       }
+      ]
+     }
+    ],
+    "structure": "reported greater benefits の後に「from A than from B」が2組並ぶ。2組目では reported greater benefits がそのまま共通。最後の even when は2組の両方にかかる。",
+    "ja": "いくつかの研究では、どれにも薬の成分が入っていなくても、患者は1錠より2錠、錠剤より注射のほうが効果が大きいと答えた。",
+    "points": [
+     {
+      "label": "前置詞をそろえた比較",
+      "text": "than の後にも from を繰り返すので、比べているのが「2錠から」と「1錠から」だと分かる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "none ... any",
+      "text": "none は「どれも〜ない」。否定を含むので、後ろは some ではなく any",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "The relationship between doctor and patient may also play a role.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The relationship between doctor and patient",
+      "ja": "医師と患者の関係",
+      "children": [
+       {
+        "role": "M",
+        "en": "between doctor and patient",
+        "ja": "医師と患者の間の",
+        "note": "対で使うので無冠詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may also play",
+      "ja": "果たしているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a role.",
+      "ja": "役割を"
+     }
+    ],
+    "structure": "主題文。play a role で「役割を果たす、関係する」。",
+    "ja": "医師と患者の関係も影響している可能性がある。",
+    "points": [
+     {
+      "label": "between A and B の無冠詞",
+      "text": "doctor and patient のように対になる2語は冠詞を省くことがある",
+      "chapter": "article"
+     },
+     {
+      "label": "play a role",
+      "text": "「ひと役買う」。後ろに in ... を付けると何に関わるかを示せる",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Patients who were treated by a warm and attentive doctor reported greater improvement than those who received the same placebo from a doctor who was cold and brief.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients who were treated by a warm and attentive doctor",
+      "ja": "温かく親身な医師に診てもらった患者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were treated by a warm and attentive doctor",
+        "ja": "診療を受けた",
+        "note": "Patients を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その患者たちは)"
+         },
+         {
+          "role": "V",
+          "en": "were treated",
+          "ja": "治療された"
+         },
+         {
+          "role": "M",
+          "en": "by a warm and attentive doctor",
+          "ja": "温かく気配りのある医師に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "greater improvement",
+      "ja": "より大きな改善を"
+     },
+     {
+      "role": "M",
+      "en": "than those who received the same placebo from a doctor who was cold and brief.",
+      "ja": "冷たくそっけない医師から同じプラセボを受けた患者よりも",
+      "children": [
+       {
+        "role": "接",
+        "en": "than",
+        "ja": "〜よりも"
+       },
+       {
+        "role": "S",
+        "en": "those who received the same placebo from a doctor who was cold and brief",
+        "ja": "同じプラセボを受け取った患者",
+        "note": "those = patients",
+        "children": [
+         {
+          "role": "M",
+          "en": "who received the same placebo from a doctor who was cold and brief",
+          "ja": "受け取った",
+          "note": "those を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "received",
+            "ja": "受け取った"
+           },
+           {
+            "role": "O",
+            "en": "the same placebo",
+            "ja": "同じ偽薬を"
+           },
+           {
+            "role": "M",
+            "en": "from a doctor who was cold and brief",
+            "ja": "冷淡で手短な医師から(who was ... は doctor を限定)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Patients ... doctor(関係詞節付き)→ reported が主節の動詞。than の後は those who ...(〜した人々)で、その中の doctor にさらに who 節が付く二重の構造。",
+    "ja": "温かく丁寧な医師に診てもらった患者は、同じプラセボを冷たくそっけない医師から受け取った患者よりも、症状の改善が大きいと答えた。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "those は patients の繰り返しを避ける代名詞。比べる相手を同じ「患者」にそろえている",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "brief の意味",
+      "text": "人の態度について brief と言えば「口数が少なく、手短に済ませる」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Perhaps most surprisingly, some studies suggest that placebos can work even when patients know they are taking them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Perhaps most surprisingly,",
+      "ja": "おそらく最も驚くべきことに",
+      "note": "文全体への評価"
+     },
+     {
+      "role": "S",
+      "en": "some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that placebos can work even when patients know they are taking them.",
+      "ja": "患者が自分の飲んでいるのが偽薬だと知っていても、プラセボは効きうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "placebos",
+        "ja": "プラセボは"
+       },
+       {
+        "role": "V",
+        "en": "can work",
+        "ja": "効くことがある"
+       },
+       {
+        "role": "M",
+        "en": "even when patients know they are taking them",
+        "ja": "患者が飲んでいると知っているときでさえ",
+        "children": [
+         {
+          "role": "接",
+          "en": "even when",
+          "ja": "〜のときでさえ"
+         },
+         {
+          "role": "S",
+          "en": "patients",
+          "ja": "患者が"
+         },
+         {
+          "role": "V",
+          "en": "know",
+          "ja": "知っている"
+         },
+         {
+          "role": "O",
+          "en": "they are taking them",
+          "ja": "自分たちがそれを飲んでいると",
+          "note": "that が省かれた名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "自分たちが",
+            "note": "patients"
+           },
+           {
+            "role": "V",
+            "en": "are taking",
+            "ja": "飲んでいる"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "それを",
+            "note": "placebos"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that の節の中に even when 節、さらにその中に know (that) S V がある三段構造。they は患者、them はプラセボ。",
+    "ja": "おそらく最も意外なのは、患者がプラセボだと知って飲んでいても効果がありうると示す研究があることだ。",
+    "points": [
+     {
+      "label": "文修飾の副詞",
+      "text": "Perhaps most surprisingly は「驚くべきことに」と書き手の感想を文頭で示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "代名詞の指すもの",
+      "text": "they と them が同じ節にある。飲むのは人(they)、飲まれるのは物(them)と判断する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "In one experiment, patients with a common digestive disorder were openly given sugar pills and told that placebos could sometimes trigger the body's own healing processes.",
+    "pattern": "第4文型の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment,",
+      "ja": "ある実験では"
+     },
+     {
+      "role": "S",
+      "en": "patients with a common digestive disorder",
+      "ja": "よくある消化器の不調を抱える患者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with a common digestive disorder",
+        "ja": "よくある消化器疾患をもつ"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were openly given",
+      "ja": "隠さずに与えられた",
+      "note": "受動態"
+     },
+     {
+      "role": "O",
+      "en": "sugar pills",
+      "ja": "砂糖の錠剤を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "told",
+      "ja": "伝えられた",
+      "note": "(were) told。were が共通"
+     },
+     {
+      "role": "O",
+      "en": "that placebos could sometimes trigger the body's own healing processes.",
+      "ja": "プラセボは体自身の治る働きを引き起こすことがある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "placebos",
+        "ja": "プラセボは"
+       },
+       {
+        "role": "V",
+        "en": "could sometimes trigger",
+        "ja": "時に引き起こすことがある",
+        "note": "時制の一致で could"
+       },
+       {
+        "role": "O",
+        "en": "the body's own healing processes",
+        "ja": "体が本来持つ回復の過程を"
+       }
+      ]
+     }
+    ],
+    "structure": "patients were given sugar pills and (were) told that ...。given と told の2つの過去分詞が were を共有する。",
+    "ja": "ある実験では、よくある消化器の不調を抱える患者に、砂糖の錠剤であることを明かしたうえで渡し、プラセボは体がもともと持つ治癒の働きを引き出すことがあると伝えた。",
+    "points": [
+     {
+      "label": "were を共有する受動態",
+      "text": "and told の前に were が省かれている。「患者が伝えた」ではなく「伝えられた」",
+      "chapter": "voice"
+     },
+     {
+      "label": "openly",
+      "text": "「公然と、隠さずに」。この実験の特徴(患者は偽薬だと知っている)を表す重要な副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Many of these patients reported improvements compared with a group that received no treatment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of these patients",
+      "ja": "これらの患者の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these patients",
+        "ja": "この患者たちのうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "improvements",
+      "ja": "改善を"
+     },
+     {
+      "role": "M",
+      "en": "compared with a group that received no treatment.",
+      "ja": "何の治療も受けなかったグループと比べて",
+      "children": [
+       {
+        "role": "M",
+        "en": "compared with a group",
+        "ja": "ある集団と比べると"
+       },
+       {
+        "role": "M",
+        "en": "that received no treatment",
+        "ja": "治療を受けなかった",
+        "note": "group を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その集団は"
+         },
+         {
+          "role": "V",
+          "en": "received",
+          "ja": "受けた"
+         },
+         {
+          "role": "O",
+          "en": "no treatment",
+          "ja": "何の治療も(受けなかった)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "compared with ... は「〜と比べて」という分詞由来の句で、文末から全体にかかる。",
+    "ja": "これらの患者の多くは、何も治療を受けなかったグループと比べて、症状がよくなったと報告した。",
+    "points": [
+     {
+      "label": "compared with",
+      "text": "過去分詞で始まる比較の句。「比べられると」の意味で、熟語のように使う",
+      "chapter": "participle"
+     },
+     {
+      "label": "対照群",
+      "text": "a group that received no treatment は実験の比較用のグループ。no treatment は「治療なし」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Researchers believe that the ritual of taking a pill regularly, along with the patient's hope of feeling better, may be enough to produce some benefits, even when the patient knows the pill contains no medicine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that the ritual of taking a pill regularly, along with the patient's hope of feeling better, may be enough to produce some benefits, even when the patient knows the pill contains no medicine.",
+      "ja": "定期的に錠剤を飲むという儀式的な行為は、よくなりたいという患者の希望と合わさって、薬が入っていないと知っていてもいくらかの効果を生むのに十分かもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the ritual of taking a pill regularly,",
+        "ja": "定期的に薬を飲むという習慣的な行為は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of taking a pill regularly",
+          "ja": "規則的に錠剤を飲むという",
+          "note": "of は同格(ritual の中身)"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "along with the patient's hope of feeling better,",
+        "ja": "快くなりたいという患者の願いと共に",
+        "children": [
+         {
+          "role": "M",
+          "en": "of feeling better",
+          "ja": "よくなることへの",
+          "note": "hope の中身"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may be",
+        "ja": "〜かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "enough to produce some benefits,",
+        "ja": "いくらかの効果を生むのに十分な",
+        "children": [
+         {
+          "role": "M",
+          "en": "to produce some benefits",
+          "ja": "効果を生み出すのに",
+          "note": "enough to do"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even when the patient knows the pill contains no medicine",
+        "ja": "患者が薬が入っていないと知っていても",
+        "children": [
+         {
+          "role": "接",
+          "en": "even when",
+          "ja": "たとえ〜でも"
+         },
+         {
+          "role": "S",
+          "en": "the patient",
+          "ja": "患者が"
+         },
+         {
+          "role": "V",
+          "en": "knows",
+          "ja": "知っている"
+         },
+         {
+          "role": "O",
+          "en": "the pill contains no medicine",
+          "ja": "その錠剤に薬は入っていないと"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は the ritual。along with ... はコンマで挟まれた付け足しなので、動詞 may be は ritual を受ける。",
+    "ja": "研究者は、定期的に錠剤を飲むという行為が、よくなりたいという患者の期待と相まって、薬が入っていないと本人が知っていても、ある程度の効果を生むのに十分なのかもしれないと考えている。",
+    "points": [
+     {
+      "label": "along with は主語に含めない",
+      "text": "A, along with B, の中心の主語は A。数の一致は A に合わせる",
+      "chapter": "agreement"
+     },
+     {
+      "label": "enough to do",
+      "text": "「〜するのに十分」。enough は形容詞の「十分な」で補語になっている",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "These findings raise difficult questions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These findings",
+      "ja": "これらの発見は"
+     },
+     {
+      "role": "V",
+      "en": "raise",
+      "ja": "生じさせる"
+     },
+     {
+      "role": "O",
+      "en": "difficult questions.",
+      "ja": "難しい問いを"
+     }
+    ],
+    "structure": "第4段落の主題文。findings は第3段落の結果を指す。",
+    "ja": "こうした発見は、難しい問題を投げかけている。",
+    "points": [
+     {
+      "label": "raise と rise",
+      "text": "raise は「〜を上げる、(問題を)提起する」の他動詞。rise は「上がる」の自動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "these + 言い換え名詞",
+      "text": "findings は前の研究結果をまとめ直す語。指示語 these で段落がつながる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some doctors believe that placebos could be used to reduce patients' reliance on drugs that have serious side effects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some doctors",
+      "ja": "一部の医師は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that placebos could be used to reduce patients' reliance on drugs that have serious side effects.",
+      "ja": "プラセボは、重い副作用のある薬への患者の依存を減らすのに使えるかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "placebos",
+        "ja": "プラセボは"
+       },
+       {
+        "role": "V",
+        "en": "could be used",
+        "ja": "使えるかもしれない"
+       },
+       {
+        "role": "M",
+        "en": "to reduce patients' reliance on drugs that have serious side effects",
+        "ja": "患者の薬への依存を減らすために",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to reduce",
+          "ja": "減らす"
+         },
+         {
+          "role": "O",
+          "en": "patients' reliance on drugs that have serious side effects",
+          "ja": "患者が薬に頼ることを",
+          "children": [
+           {
+            "role": "M",
+            "en": "that have serious side effects",
+            "ja": "深刻な副作用を持つ",
+            "note": "drugs を限定する関係詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "could be used to do は「〜するために使える」。used to(よく〜した)とは別物。on の後の drugs に関係詞節が付く。",
+    "ja": "重い副作用のある薬に患者が頼る度合いを減らすために、プラセボを使えるのではないかと考える医師もいる。",
+    "points": [
+     {
+      "label": "be used to do",
+      "text": "「〜するために使われる」。to 不定詞は目的。be used to doing(慣れている)と区別する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "reliance on",
+      "text": "rely on の名詞形。前置詞 on を引き継ぐ",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Others warn that giving patients treatments with no active ingredient, even with their knowledge, could damage trust between doctors and patients.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの人は",
+      "note": "Other doctors の意味"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告している"
+     },
+     {
+      "role": "O",
+      "en": "that giving patients treatments with no active ingredient, even with their knowledge, could damage trust between doctors and patients.",
+      "ja": "有効成分のない治療を患者に与えることは、たとえ本人が承知していても、医師と患者の信頼を損なうおそれがある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "giving patients treatments with no active ingredient,",
+        "ja": "有効成分のない治療を患者に施すことは",
+        "children": [
+         {
+          "role": "V",
+          "en": "giving",
+          "ja": "与えること",
+          "note": "動名詞"
+         },
+         {
+          "role": "O1",
+          "en": "patients",
+          "ja": "患者に"
+         },
+         {
+          "role": "O2",
+          "en": "treatments with no active ingredient",
+          "ja": "有効成分のない治療を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even with their knowledge",
+        "ja": "たとえ患者が知っていても"
+       },
+       {
+        "role": "V",
+        "en": "could damage",
+        "ja": "損なうかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "trust between doctors and patients",
+        "ja": "医師と患者の信頼関係を"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は動名詞 giving から ingredient まで。even with their knowledge が挿入された後、動詞 could damage が来る。",
+    "ja": "一方、有効成分のない治療を行うことは、たとえ患者が承知のうえでも、医師と患者の信頼関係を損なうおそれがあると警告する人もいる。",
+    "points": [
+     {
+      "label": "with their knowledge",
+      "text": "「彼らが知ったうえで」。without their knowledge(知らないうちに)の反対",
+      "chapter": "preposition"
+     },
+     {
+      "label": "動名詞の中の第4文型",
+      "text": "giving のかたまりの中でも give 人 物 の順が保たれる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Most researchers agree that the placebo effect works best for symptoms such as pain and fatigue, and that it cannot cure serious diseases such as cancer.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most researchers",
+      "ja": "ほとんどの研究者は"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "同意している"
+     },
+     {
+      "role": "O",
+      "en": "that the placebo effect works best for symptoms such as pain and fatigue, and that it cannot cure serious diseases such as cancer.",
+      "ja": "プラセボ効果は痛みや疲労などの症状に最もよく効き、がんのような重い病気を治すことはできない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "1つ目の節"
+       },
+       {
+        "role": "S",
+        "en": "the placebo effect",
+        "ja": "プラセボ効果は"
+       },
+       {
+        "role": "V",
+        "en": "works",
+        "ja": "効く"
+       },
+       {
+        "role": "M",
+        "en": "best",
+        "ja": "最もよく",
+        "note": "well の最上級"
+       },
+       {
+        "role": "M",
+        "en": "for symptoms such as pain and fatigue",
+        "ja": "痛みや疲れといった症状に対して"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "2つ目の節"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "the placebo effect"
+       },
+       {
+        "role": "V",
+        "en": "cannot cure",
+        "ja": "治せない"
+       },
+       {
+        "role": "O",
+        "en": "serious diseases such as cancer",
+        "ja": "がんなどの重病を"
+       }
+      ]
+     }
+    ],
+    "structure": "agree [that ...], and [that ...]。前半は「できること」、後半は「できないこと」。",
+    "ja": "ほとんどの研究者は、プラセボ効果は痛みや疲労といった症状に最もよく現れるが、がんのような重い病気を治すことはできないという点で一致している。",
+    "points": [
+     {
+      "label": "symptoms と diseases",
+      "text": "症状(痛み・疲れ)と病気(がん)の区別が本文の要点。such as がそれぞれの例を示す",
+      "chapter": "noun"
+     },
+     {
+      "label": "that の繰り返し",
+      "text": "and that があるので、後半も「研究者が同意している内容」だと確定する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "There is also a negative side to the effect, known as the nocebo effect.",
+    "pattern": "There is + S(第1文型)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "There is",
+      "ja": "〜がある",
+      "note": "存在を表す構文"
+     },
+     {
+      "role": "S",
+      "en": "also a negative side to the effect,",
+      "ja": "この効果にはマイナスの面も",
+      "children": [
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "また"
+       },
+       {
+        "role": "M",
+        "en": "to the effect",
+        "ja": "その効果の",
+        "note": "side の後は to"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "known as the nocebo effect.",
+      "ja": "ノセボ効果として知られる(面が)",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as the nocebo effect",
+        "ja": "ノセボ効果と呼ばれる",
+        "note": "過去分詞の句"
+       }
+      ]
+     }
+    ],
+    "structure": "There is S. の形で新しい話題を導入する。最後の known as ... は a negative side を言い換える。",
+    "ja": "この効果には、ノセボ効果と呼ばれるマイナスの面もある。",
+    "points": [
+     {
+      "label": "There is 構文",
+      "text": "本当の主語は is の後ろの a negative side。初めて話に出すものに使う",
+      "chapter": "sentence"
+     },
+     {
+      "label": "a side to",
+      "text": "「〜の一面」。of ではなく to を使うと「〜に備わる面」の感じになる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When patients expect a treatment to cause side effects, they are more likely to experience them, even if the treatment contains no active ingredient.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When patients expect a treatment to cause side effects,",
+      "ja": "患者が治療で副作用が出ると予想していると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "patients",
+        "ja": "患者が"
+       },
+       {
+        "role": "V",
+        "en": "expect",
+        "ja": "予期する"
+       },
+       {
+        "role": "O",
+        "en": "a treatment",
+        "ja": "治療が"
+       },
+       {
+        "role": "C",
+        "en": "to cause side effects",
+        "ja": "副作用を起こすことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to cause",
+          "ja": "引き起こす"
+         },
+         {
+          "role": "O",
+          "en": "side effects",
+          "ja": "副作用を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "more likely to experience them,",
+      "ja": "それを経験しやすい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to experience them",
+        "ja": "副作用を経験する",
+        "note": "be likely to do",
+        "children": [
+         {
+          "role": "V",
+          "en": "to experience",
+          "ja": "経験する"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "副作用を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even if the treatment contains no active ingredient.",
+      "ja": "たとえその治療に有効成分がなくても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even if",
+        "ja": "たとえ〜でも"
+       },
+       {
+        "role": "S",
+        "en": "the treatment",
+        "ja": "その治療が"
+       },
+       {
+        "role": "V",
+        "en": "contains",
+        "ja": "含む"
+       },
+       {
+        "role": "O",
+        "en": "no active ingredient",
+        "ja": "有効成分を何も(含まない)"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節(expect O to do)+ 主節(be more likely to do)+ even if 節。them は side effects を指す。",
+    "ja": "患者が治療で副作用が出ると思っていると、その治療に有効成分がまったく入っていなくても、実際に副作用が出やすくなる。",
+    "points": [
+     {
+      "label": "even if と even when",
+      "text": "even if は「仮に〜でも」、even when は「実際に〜する時でも」。ここは仮定の条件を含めている",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be more likely to do",
+      "text": "「〜する可能性がより高い」。比べる相手は「予想していない場合」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

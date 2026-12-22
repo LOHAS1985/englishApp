@@ -1,0 +1,2078 @@
+{
+ "id": "r0348",
+ "paragraphs": [
+  [
+   {
+    "en": "Term limits restrict how many times a politician can be elected to the same office.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Term limits",
+      "ja": "任期制限は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Term",
+        "ja": "任期の",
+        "note": "名詞 term が limits を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "restrict",
+      "ja": "制限する"
+     },
+     {
+      "role": "O",
+      "en": "how many times a politician can be elected to the same office.",
+      "ja": "政治家が同じ公職に何回選ばれうるかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "how many times",
+        "ja": "何回〜か",
+        "note": "間接疑問を導く"
+       },
+       {
+        "role": "S",
+        "en": "a politician",
+        "ja": "政治家が"
+       },
+       {
+        "role": "V",
+        "en": "can be elected",
+        "ja": "選ばれうる"
+       },
+       {
+        "role": "M",
+        "en": "to the same office",
+        "ja": "同じ公職に",
+        "note": "elect 人 to 職 の受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "restrict の目的語が how many times で始まる節。節の中は疑問文の語順にせず S V のまま。",
+    "ja": "任期制限とは、政治家が同じ公職に当選できる回数を制限するものである。",
+    "points": [
+     {
+      "label": "間接疑問",
+      "text": "how many times a politician can be で、can a politician とはならない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "be elected to office",
+      "text": "office は「事務所」ではなく「公職」。冠詞なしや the same で使う",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Supporters argue that they keep government fresh, prevent the rise of career politicians, and give ordinary citizens a chance to serve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that they keep government fresh, prevent the rise of career politicians, and give ordinary citizens a chance to serve.",
+      "ja": "任期制限は政府を新鮮に保ち、職業政治家の台頭を防ぎ、一般市民に務める機会を与えると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらは",
+        "note": "Term limits を指す"
+       },
+       {
+        "role": "V",
+        "en": "keep",
+        "ja": "保つ",
+        "note": "3つの動詞の1つ目"
+       },
+       {
+        "role": "O",
+        "en": "government",
+        "ja": "政府を"
+       },
+       {
+        "role": "C",
+        "en": "fresh",
+        "ja": "新鮮に"
+       },
+       {
+        "role": "V",
+        "en": "prevent",
+        "ja": "防ぐ",
+        "note": "2つ目"
+       },
+       {
+        "role": "O",
+        "en": "the rise of career politicians",
+        "ja": "職業政治家の台頭を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of career politicians",
+          "ja": "職業政治家の",
+          "note": "rise の主体"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "give",
+        "ja": "与える",
+        "note": "3つ目"
+       },
+       {
+        "role": "O1",
+        "en": "ordinary citizens",
+        "ja": "一般市民に"
+       },
+       {
+        "role": "O2",
+        "en": "a chance to serve",
+        "ja": "公職に就く機会を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to serve",
+          "ja": "務める",
+          "note": "chance を修飾する形容詞的用法の不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語 they に対して keep(SVOC)、prevent(SVO)、give(SVOO)の3つの動詞が並列。文型がそれぞれ違うので区切りに注意。",
+    "ja": "支持者は、任期制限によって政府が新鮮に保たれ、職業政治家の増加が防がれ、一般市民にも公職に就く機会が与えられると主張する。",
+    "points": [
+     {
+      "label": "keep O C",
+      "text": "「O を C の状態に保つ」。fresh は government の状態を説明する",
+      "chapter": "sentence"
+     },
+     {
+      "label": "chance to do",
+      "text": "不定詞が直前の名詞 chance の内容を説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Opponents reply that experience is valuable, and that voters, not laws, should decide who represents them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Opponents",
+      "ja": "反対派は"
+     },
+     {
+      "role": "V",
+      "en": "reply",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that experience is valuable,",
+      "ja": "経験は貴重だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "experience",
+        "ja": "経験は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "valuable",
+        "ja": "価値がある"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that voters, not laws, should decide who represents them.",
+      "ja": "法律ではなく有権者が、誰が自分たちを代表するかを決めるべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "reply の2つ目の目的語"
+       },
+       {
+        "role": "S",
+        "en": "voters",
+        "ja": "有権者が"
+       },
+       {
+        "role": "挿入",
+        "en": "not laws",
+        "ja": "法律ではなく",
+        "note": "主語を対比する"
+       },
+       {
+        "role": "V",
+        "en": "should decide",
+        "ja": "決めるべきだ"
+       },
+       {
+        "role": "O",
+        "en": "who represents them",
+        "ja": "誰が自分たちを代表するか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "誰が",
+          "note": "疑問詞が主語"
+         },
+         {
+          "role": "V",
+          "en": "represents",
+          "ja": "代表する"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "有権者を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "reply の目的語に that 節が2つ、and で並ぶ。2つ目の節では voters の後の not laws が挿入で、その先の should decide が述語。",
+    "ja": "反対派は、経験は大切であり、誰を代表にするかは法律ではなく有権者が決めるべきだと反論する。",
+    "points": [
+     {
+      "label": "A, not B",
+      "text": "「B ではなく A」。コンマで挟んで主語を対比する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "疑問詞が主語の間接疑問",
+      "text": "who が主語なので who represents の語順。三人称単数扱い",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "The debate has grown more heated as legislatures have become more professional, with members who spend their entire working lives in the capital and rarely return to their communities.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "この議論は"
+     },
+     {
+      "role": "V",
+      "en": "has grown",
+      "ja": "になってきた"
+     },
+     {
+      "role": "C",
+      "en": "more heated",
+      "ja": "より白熱した"
+     },
+     {
+      "role": "M",
+      "en": "as legislatures have become more professional, with members who spend their entire working lives in the capital and rarely return to their communities.",
+      "ja": "議会が職業化し、議員が首都で現役生活を送り地元にほとんど戻らなくなるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて",
+        "note": "比較級と一緒に変化の比例を表す"
+       },
+       {
+        "role": "S",
+        "en": "legislatures",
+        "ja": "議会が"
+       },
+       {
+        "role": "V",
+        "en": "have become",
+        "ja": "なってきた"
+       },
+       {
+        "role": "C",
+        "en": "more professional",
+        "ja": "より職業的に"
+       },
+       {
+        "role": "M",
+        "en": "with members who spend their entire working lives in the capital and rarely return to their communities",
+        "ja": "〜する議員を抱えて",
+        "note": "professional の具体的な中身",
+        "children": [
+         {
+          "role": "M",
+          "en": "who spend their entire working lives in the capital and rarely return to their communities",
+          "ja": "首都で働く人生のすべてを過ごし、地元にめったに戻らない",
+          "note": "members を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その議員たちは"
+           },
+           {
+            "role": "V",
+            "en": "spend",
+            "ja": "過ごす"
+           },
+           {
+            "role": "O",
+            "en": "their entire working lives",
+            "ja": "現役生活のすべてを"
+           },
+           {
+            "role": "M",
+            "en": "in the capital",
+            "ja": "首都で"
+           },
+           {
+            "role": "接",
+            "en": "and",
+            "ja": "そして"
+           },
+           {
+            "role": "M",
+            "en": "rarely",
+            "ja": "めったに〜ない"
+           },
+           {
+            "role": "V",
+            "en": "return",
+            "ja": "戻る"
+           },
+           {
+            "role": "M",
+            "en": "to their communities",
+            "ja": "地元の地域へ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The debate has grown more heated が主節。as 節が理由と変化を述べ、with members 以下が付帯状況。who は members にかかり、spend と (rarely) return の2つの動詞をとる。",
+    "ja": "議会の職業化が進み、議員が働く人生をずっと首都で過ごして地元にほとんど帰らなくなるにつれて、この議論は熱を帯びてきた。",
+    "points": [
+     {
+      "label": "grow + 比較級",
+      "text": "grow は become と同じ「〜になる」。more heated で程度が増すこと",
+      "chapter": "comparison"
+     },
+     {
+      "label": "準否定語 rarely",
+      "text": "それだけで「めったに〜ない」の否定になる。not を重ねない",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "For many of those members, politics is no longer a short period of public service.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many of those members,",
+      "ja": "そうした議員の多くにとって"
+     },
+     {
+      "role": "S",
+      "en": "politics",
+      "ja": "政治は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "no longer",
+      "ja": "もはや〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a short period of public service.",
+      "ja": "短期間の公務",
+      "children": [
+       {
+        "role": "M",
+        "en": "of public service",
+        "ja": "公への奉仕の",
+        "note": "period の内容"
+       }
+      ]
+     }
+    ],
+    "structure": "For A, S is no longer C の単文。no longer は is の後に置かれ、C を否定する。",
+    "ja": "そうした議員の多くにとって、政治はもはや短期間の公的な奉仕ではない。",
+    "points": [
+     {
+      "label": "no longer",
+      "text": "「以前はそうだったが今は違う」。not ... any longer と同じ",
+      "chapter": "adverb"
+     },
+     {
+      "label": "politics の扱い",
+      "text": "-s で終わるが「政治」の意味では単数扱いで is",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The strongest argument for limits concerns the balance of power.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The strongest argument for limits",
+      "ja": "制限を支持する最も強い論拠は",
+      "children": [
+       {
+        "role": "M",
+        "en": "strongest",
+        "ja": "最も強い",
+        "note": "argument を修飾する最上級"
+       },
+       {
+        "role": "M",
+        "en": "for limits",
+        "ja": "制限に賛成する",
+        "note": "for は「賛成」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "concerns",
+      "ja": "関係している"
+     },
+     {
+      "role": "O",
+      "en": "the balance of power.",
+      "ja": "力の均衡に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of power",
+        "ja": "権力の"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。concern は動詞で「〜に関するものである」。この文が段落のトピックを示す。",
+    "ja": "任期制限を支持する最大の論拠は、権力の均衡にかかわるものである。",
+    "points": [
+     {
+      "label": "動詞の concern",
+      "text": "名詞なら「懸念」、動詞なら「〜に関係する・関する」。about を付けない",
+      "chapter": "verb"
+     },
+     {
+      "label": "argument for / against",
+      "text": "for は賛成の論拠、against は反対の論拠",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When legislators stay in office for decades, they accumulate knowledge of procedures and connections with lobbyists that newcomers cannot match.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When legislators stay in office for decades,",
+      "ja": "議員が何十年も職にとどまると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "legislators",
+        "ja": "議員が"
+       },
+       {
+        "role": "V",
+        "en": "stay",
+        "ja": "とどまる"
+       },
+       {
+        "role": "M",
+        "en": "in office",
+        "ja": "公職に"
+       },
+       {
+        "role": "M",
+        "en": "for decades",
+        "ja": "数十年間"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "accumulate",
+      "ja": "蓄積する"
+     },
+     {
+      "role": "O",
+      "en": "knowledge of procedures and connections with lobbyists that newcomers cannot match.",
+      "ja": "新人には及ばない手続きの知識とロビイストとの人脈を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of procedures",
+        "ja": "手続きについての",
+        "note": "knowledge の対象"
+       },
+       {
+        "role": "M",
+        "en": "with lobbyists",
+        "ja": "ロビイストとの",
+        "note": "connections の相手"
+       },
+       {
+        "role": "M",
+        "en": "that newcomers cannot match",
+        "ja": "新人には太刀打ちできない",
+        "note": "knowledge と connections を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "目的格の関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "newcomers",
+          "ja": "新人は"
+         },
+         {
+          "role": "V",
+          "en": "cannot match",
+          "ja": "匹敵できない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節。accumulate の目的語は knowledge of procedures と connections with lobbyists の2つで、that 節はその両方にかかると読める。",
+    "ja": "議員が何十年も職にとどまると、手続きの知識やロビイストとの人脈を蓄え、新人はそれに太刀打ちできない。",
+    "points": [
+     {
+      "label": "match(動詞)",
+      "text": "「匹敵する・対等になる」。cannot match の目的語が関係代名詞 that",
+      "chapter": "relative"
+     },
+     {
+      "label": "時や条件の現在形",
+      "text": "When 節は一般的な事実を述べる現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "This advantage can reduce the influence of ordinary voters.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This advantage",
+      "ja": "この優位は"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "弱めうる"
+     },
+     {
+      "role": "O",
+      "en": "the influence of ordinary voters.",
+      "ja": "一般の有権者の影響力を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of ordinary voters",
+        "ja": "一般有権者の",
+        "note": "influence を持つ人"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。This advantage は前文の知識と人脈の差を指す。無生物を主語にしている。",
+    "ja": "この優位は、一般の有権者の影響力を弱める可能性がある。",
+    "points": [
+     {
+      "label": "可能性の can",
+      "text": "「〜することがある・しうる」。能力ではなく起こりうる事態を表す",
+      "chapter": "modal"
+     },
+     {
+      "label": "指示語で前文を受ける",
+      "text": "This + 名詞は、前の内容を1語にまとめて次の話につなぐ",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Long-serving members are also more likely to vote with party leaders, since they depend on those leaders for committee assignments and funds.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Long-serving members",
+      "ja": "長く務める議員は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Long-serving",
+        "ja": "長年在職する",
+        "note": "現在分詞を使った複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "more likely to vote with party leaders,",
+      "ja": "党の指導部に従って投票しやすい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to vote with party leaders",
+        "ja": "党幹部と同じように投票すること",
+        "note": "likely の内容を示す不定詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "with party leaders",
+          "ja": "党指導部と歩調を合わせて"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since they depend on those leaders for committee assignments and funds.",
+      "ja": "委員会の配属や資金をその指導部に頼っているので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "depend on",
+        "ja": "頼る"
+       },
+       {
+        "role": "O",
+        "en": "those leaders",
+        "ja": "その指導者たちに"
+       },
+       {
+        "role": "M",
+        "en": "for committee assignments and funds",
+        "ja": "委員会の割り当てと資金を得るために",
+        "note": "depend on A for B の B"
+       }
+      ]
+     }
+    ],
+    "structure": "be more likely to do(より〜しやすい)の主節に、理由の since 節が続く。比較の相手は文脈上「新人」。",
+    "ja": "また、長く務める議員は、委員会の配属や資金を党の指導部に頼っているため、指導部に同調して投票しやすい。",
+    "points": [
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」。more を付けると他と比べて可能性が高いこと",
+      "chapter": "comparison"
+     },
+     {
+      "label": "depend on A for B",
+      "text": "A が頼る相手、B がもらいたいもの",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such loyalty may weaken the checks that a legislature is supposed to provide, because members hesitate to challenge the people who control their careers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such loyalty",
+      "ja": "そうした忠誠は"
+     },
+     {
+      "role": "V",
+      "en": "may weaken",
+      "ja": "弱めるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the checks that a legislature is supposed to provide,",
+      "ja": "議会が果たすはずの抑制機能を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that a legislature is supposed to provide",
+        "ja": "議会が提供することになっている",
+        "note": "checks を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "目的格の関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "a legislature",
+          "ja": "議会が"
+         },
+         {
+          "role": "V",
+          "en": "is supposed to provide",
+          "ja": "果たすことを期待されている"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because members hesitate to challenge the people who control their careers.",
+      "ja": "議員は自分の経歴を左右する人々に異を唱えるのをためらうので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "members",
+        "ja": "議員は"
+       },
+       {
+        "role": "V",
+        "en": "hesitate to challenge",
+        "ja": "異を唱えることをためらう"
+       },
+       {
+        "role": "O",
+        "en": "the people who control their careers",
+        "ja": "経歴を握る人々に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who control their careers",
+          "ja": "自分たちの出世を左右する",
+          "note": "people を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人々は"
+           },
+           {
+            "role": "V",
+            "en": "control",
+            "ja": "支配する"
+           },
+           {
+            "role": "O",
+            "en": "their careers",
+            "ja": "議員の経歴を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の目的語 the checks に関係代名詞節が付き、続く because 節の中にも who の節がある。2段の修飾を順に外すと読みやすい。",
+    "ja": "こうした忠誠は、議会が果たすべきチェック機能を弱めるおそれがある。議員は自分の経歴を左右する人々に異議を唱えることをためらうからだ。",
+    "points": [
+     {
+      "label": "check(名詞)",
+      "text": "ここは「抑制・歯止め」の意味で、checks and balances(抑制と均衡)の checks",
+      "chapter": "noun"
+     },
+     {
+      "label": "be supposed to do",
+      "text": "「〜することになっている・するはずだ」。本来の役割を表す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Newcomers, by contrast, often arrive with little leverage and must learn the rules from those who have served longer.",
+    "pattern": "SV + SVO(主語を共有する並列)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Newcomers,",
+      "ja": "新人は"
+     },
+     {
+      "role": "M",
+      "en": "by contrast,",
+      "ja": "対照的に"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "arrive",
+      "ja": "やって来る"
+     },
+     {
+      "role": "M",
+      "en": "with little leverage",
+      "ja": "ほとんど影響力を持たずに",
+      "children": [
+       {
+        "role": "M",
+        "en": "little",
+        "ja": "ほとんどない",
+        "note": "不可算名詞 leverage を否定的に修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "must learn",
+      "ja": "学ばなければならない"
+     },
+     {
+      "role": "O",
+      "en": "the rules",
+      "ja": "規則を"
+     },
+     {
+      "role": "M",
+      "en": "from those who have served longer.",
+      "ja": "より長く務めた人々から",
+      "children": [
+       {
+        "role": "O",
+        "en": "those",
+        "ja": "人々",
+        "note": "前置詞 from の目的語"
+       },
+       {
+        "role": "M",
+        "en": "who have served longer",
+        "ja": "より長く在職してきた",
+        "note": "those を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "have served",
+          "ja": "務めてきた"
+         },
+         {
+          "role": "M",
+          "en": "longer",
+          "ja": "より長く",
+          "note": "比較級の副詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by contrast が長年の議員との対比を示す。arrive と must learn の2つの動詞が and で並ぶ。those who は「〜する人々」。",
+    "ja": "これに対して新人は、ほとんど影響力を持たずに議会に来ることが多く、先輩議員からルールを学ばなければならない。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」。those を先行詞にする決まった言い方",
+      "chapter": "relative"
+     },
+     {
+      "label": "little と a little",
+      "text": "little は「ほとんどない」と否定的、a little は「少しはある」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics respond that term limits bring their own problems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that term limits bring their own problems.",
+      "ja": "任期制限はそれ特有の問題をもたらすと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "term limits",
+        "ja": "任期制限は"
+       },
+       {
+        "role": "V",
+        "en": "bring",
+        "ja": "もたらす"
+       },
+       {
+        "role": "O",
+        "en": "their own problems",
+        "ja": "それ自身の問題を"
+       }
+      ]
+     }
+    ],
+    "structure": "respond that S V(〜と応じる)。前の段落の賛成論に対する反論の入口。",
+    "ja": "これに対して批判する側は、任期制限にはそれなりの問題があると反論する。",
+    "points": [
+     {
+      "label": "their own",
+      "text": "「それ自身の」。制限を設けること自体が生む問題という意味",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "respond that",
+      "text": "respond は that 節を目的語にして「〜と答える・反論する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because members must leave after a fixed number of terms, they may focus on their next job rather than on long-term policy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because members must leave after a fixed number of terms,",
+      "ja": "議員は決まった回数の任期の後に辞めなければならないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "members",
+        "ja": "議員は"
+       },
+       {
+        "role": "V",
+        "en": "must leave",
+        "ja": "去らねばならない"
+       },
+       {
+        "role": "M",
+        "en": "after a fixed number of terms",
+        "ja": "定められた任期数の後に",
+        "children": [
+         {
+          "role": "M",
+          "en": "fixed",
+          "ja": "定められた",
+          "note": "number を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "may focus on",
+      "ja": "に集中するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "their next job",
+      "ja": "次の仕事に"
+     },
+     {
+      "role": "M",
+      "en": "rather than on long-term policy.",
+      "ja": "長期的な政策よりも",
+      "children": [
+       {
+        "role": "M",
+        "en": "long-term",
+        "ja": "長期の"
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の Because 節 + 主節。focus on A rather than on B の形で、on が繰り返されて対比が明確になる。",
+    "ja": "議員は一定の任期を務めると辞めなければならないので、長期的な政策より次の仕事に気を取られるかもしれない。",
+    "points": [
+     {
+      "label": "rather than on",
+      "text": "B の前に on を繰り返し、A と B がともに focus on の対象だと示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a number of と区別",
+      "text": "ここは a fixed number of「決まった数の」で、「多くの」の意味ではない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Newly elected members also depend heavily on staff and lobbyists, who keep the institutional memory when the politicians themselves cannot.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Newly elected members",
+      "ja": "新しく当選した議員は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Newly elected",
+        "ja": "新たに選ばれた",
+        "note": "副詞 + 過去分詞が members を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "depend",
+      "ja": "頼る"
+     },
+     {
+      "role": "M",
+      "en": "heavily",
+      "ja": "大きく"
+     },
+     {
+      "role": "M",
+      "en": "on staff and lobbyists, who keep the institutional memory when the politicians themselves cannot.",
+      "ja": "政治家自身にできないとき、組織の記憶を保つ職員やロビイストに",
+      "children": [
+       {
+        "role": "接",
+        "en": "on",
+        "ja": "〜に",
+        "note": "depend on の on"
+       },
+       {
+        "role": "O",
+        "en": "staff and lobbyists",
+        "ja": "職員とロビイスト"
+       },
+       {
+        "role": "M",
+        "en": "who keep the institutional memory when the politicians themselves cannot",
+        "ja": "組織の記憶を担う",
+        "note": "staff and lobbyists を補足する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "keep",
+          "ja": "保つ"
+         },
+         {
+          "role": "O",
+          "en": "the institutional memory",
+          "ja": "組織に蓄積された知識を"
+         },
+         {
+          "role": "M",
+          "en": "when the politicians themselves cannot",
+          "ja": "政治家自身にはそれができないときに",
+          "children": [
+           {
+            "role": "接",
+            "en": "when",
+            "ja": "〜するとき"
+           },
+           {
+            "role": "S",
+            "en": "the politicians themselves",
+            "ja": "政治家本人が"
+           },
+           {
+            "role": "V",
+            "en": "cannot",
+            "ja": "できない",
+            "note": "後ろの keep it が省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "depend (heavily) on A が骨格。コンマの後の who は A を補足し、cannot の後には keep the institutional memory を補う。",
+    "ja": "また、当選したての議員は職員やロビイストに大きく頼る。政治家自身には保てない組織の記憶を、彼らが引き継ぐのである。",
+    "points": [
+     {
+      "label": "動詞の省略",
+      "text": "cannot の後の keep the institutional memory は直前と同じなので省かれる",
+      "chapter": "verb"
+     },
+     {
+      "label": "再帰代名詞の強調",
+      "text": "the politicians themselves の themselves は「政治家本人」を強める",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some observers argue that limits transfer power from elected representatives to unelected officials, who are not accountable to voters at all.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some observers",
+      "ja": "一部の観察者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that limits transfer power from elected representatives to unelected officials, who are not accountable to voters at all.",
+      "ja": "制限は権力を選挙で選ばれた代表から、有権者にまったく責任を負わない非公選の役人へ移すと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "limits",
+        "ja": "制限は"
+       },
+       {
+        "role": "V",
+        "en": "transfer",
+        "ja": "移す"
+       },
+       {
+        "role": "O",
+        "en": "power",
+        "ja": "権力を"
+       },
+       {
+        "role": "M",
+        "en": "from elected representatives",
+        "ja": "選挙で選ばれた代表から"
+       },
+       {
+        "role": "M",
+        "en": "to unelected officials",
+        "ja": "選ばれていない役人へ"
+       },
+       {
+        "role": "M",
+        "en": "who are not accountable to voters at all",
+        "ja": "その役人は有権者にまったく説明責任がない",
+        "note": "officials を補足する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その役人たちは"
+         },
+         {
+          "role": "V",
+          "en": "are not",
+          "ja": "ではない"
+         },
+         {
+          "role": "C",
+          "en": "accountable to voters",
+          "ja": "有権者に説明責任がある"
+         },
+         {
+          "role": "M",
+          "en": "at all",
+          "ja": "まったく",
+          "note": "not を強める"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "transfer A from B to C の形。C の後の , who 節は officials だけを説明する。",
+    "ja": "任期制限は、権力を選挙で選ばれた代表から、有権者にまったく責任を負わない非公選の官僚らへ移してしまう、と指摘する人もいる。",
+    "points": [
+     {
+      "label": "elected と unelected",
+      "text": "過去分詞が形容詞になり「選挙で選ばれた/選ばれていない」",
+      "chapter": "participle"
+     },
+     {
+      "label": "not ... at all",
+      "text": "「まったく〜ない」と否定を強調する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Thus the cure may create a different form of unaccountability, one that is harder for the public to see.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Thus",
+      "ja": "したがって"
+     },
+     {
+      "role": "S",
+      "en": "the cure",
+      "ja": "その解決策は"
+     },
+     {
+      "role": "V",
+      "en": "may create",
+      "ja": "生むかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a different form of unaccountability,",
+      "ja": "別の形の説明責任の欠如を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of unaccountability",
+        "ja": "説明責任がないことの"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "one that is harder for the public to see.",
+      "ja": "つまり国民にとって見えにくいもの",
+      "note": "直前の a different form を言い換える",
+      "children": [
+       {
+        "role": "S",
+        "en": "one",
+        "ja": "もの",
+        "note": "form の代わり"
+       },
+       {
+        "role": "M",
+        "en": "that is harder for the public to see",
+        "ja": "国民には見えにくい",
+        "note": "one を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "harder for the public to see",
+          "ja": "国民が目にするのがより難しい",
+          "children": [
+           {
+            "role": "M",
+            "en": "for the public",
+            "ja": "国民にとって",
+            "note": "to see の意味上の主語"
+           },
+           {
+            "role": "M",
+            "en": "to see",
+            "ja": "見るのが",
+            "note": "harder の内容"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S may create O, one that ... 。コンマ後の one は O の同格で、詳しい説明を加える。the cure は任期制限そのものを「治療薬」にたとえた表現。",
+    "ja": "このように、その対策は別の形の無責任を生むかもしれない。それは国民の目にさらに見えにくいものだ。",
+    "points": [
+     {
+      "label": "同格の one",
+      "text": "名詞の繰り返しを避け、「しかもそれは」と条件を追加する",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "形容詞 + for A to do",
+      "text": "A が do するのが〜。see の目的語は主語の that(形)",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Limits also mean that a skilled member may be forced out just when they have become most effective.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Limits",
+      "ja": "制限は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "mean",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "that a skilled member may be forced out just when they have become most effective.",
+      "ja": "腕のある議員が、最も力を発揮するようになったまさにその時に追い出されうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a skilled member",
+        "ja": "熟練した議員は"
+       },
+       {
+        "role": "V",
+        "en": "may be forced out",
+        "ja": "追い出されるかもしれない"
+       },
+       {
+        "role": "M",
+        "en": "just when they have become most effective",
+        "ja": "ちょうど最も有能になった時に",
+        "children": [
+         {
+          "role": "M",
+          "en": "just",
+          "ja": "ちょうど",
+          "note": "when を強める"
+         },
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜する時に"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その議員が",
+          "note": "性別を問わない単数の they"
+         },
+         {
+          "role": "V",
+          "en": "have become",
+          "ja": "なった"
+         },
+         {
+          "role": "C",
+          "en": "most effective",
+          "ja": "最も有能に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "mean that 節(〜ということになる)。that 節は受動態で、just when 節は時を示し、現在完了で「なったまさにそのとき」を表す。",
+    "ja": "また、任期制限があると、腕利きの議員が最も力を発揮できるようになったまさにそのときに辞めさせられることにもなる。",
+    "points": [
+     {
+      "label": "単数の they",
+      "text": "a member を受けて、he や she を避ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "the を伴わない most",
+      "text": "他人と比べるのではなく同じ人の中で「最も有能な状態」なので the が付かない",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Evidence from places that have tried term limits is mixed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Evidence from places that have tried term limits",
+      "ja": "任期制限を試みた地域からの証拠は",
+      "children": [
+       {
+        "role": "M",
+        "en": "from places that have tried term limits",
+        "ja": "制限を試した地域から得られる",
+        "note": "evidence を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "that have tried term limits",
+          "ja": "任期制限を試した",
+          "note": "places を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その地域が"
+           },
+           {
+            "role": "V",
+            "en": "have tried",
+            "ja": "試した"
+           },
+           {
+            "role": "O",
+            "en": "term limits",
+            "ja": "任期制限を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "mixed.",
+      "ja": "まちまちである"
+     }
+    ],
+    "structure": "主語が長く、Evidence が中心。is mixed の is は単数の Evidence に一致する(直前の limits に引かれない)。",
+    "ja": "任期制限を実施した地域から得られる証拠は、はっきりしない。",
+    "points": [
+     {
+      "label": "mixed の意味",
+      "text": "「賛否両方あって一定しない」。良い面も悪い面もあるという評価",
+      "chapter": "adjective"
+     },
+     {
+      "label": "不可算の evidence",
+      "text": "evidence は数えられないので複数形にせず、単数扱い",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Some studies compare states with and without limits, but the samples are small and the results vary.",
+    "pattern": "SVO + SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "compare",
+      "ja": "比較する"
+     },
+     {
+      "role": "O",
+      "en": "states with and without limits,",
+      "ja": "制限のある州とない州を",
+      "children": [
+       {
+        "role": "M",
+        "en": "with and without limits",
+        "ja": "制限がある・ない",
+        "note": "states を修飾。with と without が limits を共有"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the samples",
+      "ja": "標本は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "small",
+      "ja": "小さい"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the results",
+      "ja": "結果は"
+     },
+     {
+      "role": "V",
+      "en": "vary.",
+      "ja": "ばらつく"
+     }
+    ],
+    "structure": "compare の目的語 states に with and without limits が付く。but の後は「標本が少ない」「結果がばらばら」の2文が and で並ぶ。",
+    "ja": "制限のある州とない州を比較した研究もあるが、標本は少なく、結果もさまざまである。",
+    "points": [
+     {
+      "label": "with and without",
+      "text": "2つの前置詞が後ろの limits を共通の目的語にする",
+      "chapter": "preposition"
+     },
+     {
+      "label": "vary(自動詞)",
+      "text": "「異なる・ばらつく」。目的語なしで使う",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In some state legislatures in the United States, turnover increased sharply after limits were introduced, yet the new members did not always differ in ability or conduct.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some state legislatures in the United States,",
+      "ja": "アメリカの一部の州議会では",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the United States",
+        "ja": "アメリカの",
+        "note": "legislatures を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "turnover",
+      "ja": "議員の入れ替わりは"
+     },
+     {
+      "role": "V",
+      "en": "increased",
+      "ja": "増えた"
+     },
+     {
+      "role": "M",
+      "en": "sharply",
+      "ja": "急激に"
+     },
+     {
+      "role": "M",
+      "en": "after limits were introduced,",
+      "ja": "制限が導入された後で",
+      "children": [
+       {
+        "role": "接",
+        "en": "after",
+        "ja": "〜した後で"
+       },
+       {
+        "role": "S",
+        "en": "limits",
+        "ja": "制限が"
+       },
+       {
+        "role": "V",
+        "en": "were introduced",
+        "ja": "導入された"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the new members",
+      "ja": "新しい議員は"
+     },
+     {
+      "role": "V",
+      "en": "did not always differ",
+      "ja": "必ずしも違っていなかった"
+     },
+     {
+      "role": "M",
+      "en": "in ability or conduct.",
+      "ja": "能力や振る舞いの点で"
+     }
+    ],
+    "structure": "yet が逆接で2つの文を結ぶ。後半の not always は部分否定。in は「〜の点で」。",
+    "ja": "アメリカの一部の州議会では、制限の導入後に議員の入れ替わりが急増したが、新しい議員の能力や行動が必ずしも異なっていたわけではなかった。",
+    "points": [
+     {
+      "label": "部分否定 not always",
+      "text": "「いつも〜とは限らない」。全部を否定してはいない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "turnover",
+      "text": "ここは「売上高」ではなく「人の入れ替わり」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "A more practical question may be how elections are run.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A more practical question",
+      "ja": "より実際的な問いは",
+      "children": [
+       {
+        "role": "M",
+        "en": "more practical",
+        "ja": "より現実的な",
+        "note": "question を修飾する比較級"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "how elections are run.",
+      "ja": "選挙がどう運営されるかということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "how",
+        "ja": "どのように〜か",
+        "note": "名詞節を導く"
+       },
+       {
+        "role": "S",
+        "en": "elections",
+        "ja": "選挙が"
+       },
+       {
+        "role": "V",
+        "en": "are run",
+        "ja": "運営される"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 + may be + how 節(補語)。how 節は「選挙の実施の仕方」という名詞のかたまり。",
+    "ja": "より実際的な問いは、選挙がどのように行われるかということかもしれない。",
+    "points": [
+     {
+      "label": "run の他動詞用法",
+      "text": "run an election で「選挙を実施する」。受動態で主語が elections",
+      "chapter": "voice"
+     },
+     {
+      "label": "how 節が補語",
+      "text": "疑問詞節が名詞の働きをして be の後に置かれる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "If candidates face real competition and voters have clear information, long service may be earned rather than inherited.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If candidates face real competition and voters have clear information,",
+      "ja": "候補者が本当の競争にさらされ、有権者がはっきりした情報を持つなら",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "candidates",
+        "ja": "候補者が"
+       },
+       {
+        "role": "V",
+        "en": "face",
+        "ja": "直面する"
+       },
+       {
+        "role": "O",
+        "en": "real competition",
+        "ja": "本物の競争に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "voters",
+        "ja": "有権者が"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "clear information",
+        "ja": "明確な情報を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "long service",
+      "ja": "長い在職は"
+     },
+     {
+      "role": "V",
+      "en": "may be earned",
+      "ja": "勝ち取ったものかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "rather than inherited.",
+      "ja": "受け継いだものではなく",
+      "children": [
+       {
+        "role": "C",
+        "en": "inherited",
+        "ja": "引き継いだもの",
+        "note": "rather than の後で be earned と並ぶ過去分詞(may be が省略)"
+       }
+      ]
+     }
+    ],
+    "structure": "If 節の中に2つの文が and で並ぶ。主節は受動態 may be earned rather than (be) inherited。earned と inherited が対比される。",
+    "ja": "候補者が実質的な競争にさらされ、有権者が明確な情報を持っていれば、長く務めることは、ただ引き継がれた地位ではなく実力で勝ち取ったものになりうる。",
+    "points": [
+     {
+      "label": "直説法の if",
+      "text": "実際に起こりうる条件なので現在形と may を使う。仮定法ではない",
+      "chapter": "mood"
+     },
+     {
+      "label": "earn と inherit",
+      "text": "earn は努力で「得る」、inherit は自然に「受け継ぐ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "For that reason, many reformers now argue for stronger campaign rules and open primaries instead of fixed limits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For that reason,",
+      "ja": "そうした理由で"
+     },
+     {
+      "role": "S",
+      "en": "many reformers",
+      "ja": "多くの改革者は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "argue for",
+      "ja": "〜を主張する"
+     },
+     {
+      "role": "O",
+      "en": "stronger campaign rules and open primaries",
+      "ja": "より強い選挙運動の規則と開かれた予備選挙を",
+      "children": [
+       {
+        "role": "M",
+        "en": "stronger",
+        "ja": "より厳格な",
+        "note": "campaign rules を修飾"
+       },
+       {
+        "role": "M",
+        "en": "open",
+        "ja": "誰でも参加できる",
+        "note": "primaries を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "instead of fixed limits.",
+      "ja": "固定した任期制限の代わりに",
+      "children": [
+       {
+        "role": "M",
+        "en": "fixed",
+        "ja": "固定の"
+       }
+      ]
+     }
+    ],
+    "structure": "argue for A instead of B(B ではなく A を支持する)の単文。for は賛成の対象を示す。",
+    "ja": "そのため、多くの改革者は今では、一律の任期制限ではなく、より厳しい選挙運動の規則と開放型の予備選挙を求めている。",
+    "points": [
+     {
+      "label": "argue for",
+      "text": "「〜を支持する・求める」。argue that は「〜と主張する」で形が違う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "primaries",
+      "text": "primary(予備選挙)の複数形。形容詞の primary(主要な)と区別する",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "These results take years to show, and researchers still disagree about how to measure them.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These results",
+      "ja": "こうした成果は"
+     },
+     {
+      "role": "V",
+      "en": "take",
+      "ja": "要する"
+     },
+     {
+      "role": "O",
+      "en": "years",
+      "ja": "何年もの歳月を"
+     },
+     {
+      "role": "M",
+      "en": "to show,",
+      "ja": "表れるのに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to show",
+        "ja": "表れるのに",
+        "note": "自動詞の show「見えてくる」"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "いまだに"
+     },
+     {
+      "role": "V",
+      "en": "disagree",
+      "ja": "意見が分かれている"
+     },
+     {
+      "role": "M",
+      "en": "about how to measure them.",
+      "ja": "それらをどう測るかについて",
+      "children": [
+       {
+        "role": "接",
+        "en": "how to measure",
+        "ja": "どう測るか",
+        "note": "疑問詞 + to 不定詞"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "These results を指す"
+       }
+      ]
+     }
+    ],
+    "structure": "take + 時間 + to do(〜するのに時間がかかる)の文と、disagree about の文が and で並ぶ。",
+    "ja": "こうした効果が現れるには何年もかかり、研究者の間ではその測り方についてもまだ意見が一致していない。",
+    "points": [
+     {
+      "label": "it takes と同じ take",
+      "text": "S take 時間 to do で「S が〜するのに時間がかかる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "how to do",
+      "text": "「どうやって〜するか」。前置詞 about の後に置ける名詞のかたまり",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

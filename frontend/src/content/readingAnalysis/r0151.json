@@ -1,0 +1,778 @@
+{
+ "id": "r0151",
+ "paragraphs": [
+  [
+   {
+    "en": "As more people complain about poor sleep, a new type of travel known as sleep tourism has emerged.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As more people complain about poor sleep,",
+      "ja": "睡眠の悪さを訴える人が増えるにつれ、",
+      "note": "比例・理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて",
+        "note": "more と一緒に使い、変化の連動を表す"
+       },
+       {
+        "role": "S",
+        "en": "more people",
+        "ja": "より多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "complain about",
+        "ja": "不満を言う"
+       },
+       {
+        "role": "O",
+        "en": "poor sleep",
+        "ja": "質の悪い睡眠について"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a new type of travel known as sleep tourism",
+      "ja": "スリープツーリズムと呼ばれる新しい旅行の形が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of travel",
+        "ja": "旅行の",
+        "note": "type の中身"
+       },
+       {
+        "role": "M",
+        "en": "known as sleep tourism",
+        "ja": "睡眠ツーリズムとして知られる",
+        "note": "過去分詞句が a new type of travel を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has emerged.",
+      "ja": "現れた"
+     }
+    ],
+    "structure": "As 節 + 主語(長い)+ has emerged。known は述語ではなく過去分詞の修飾で、本動詞は has emerged。",
+    "ja": "眠りの悩みを抱える人が増えるにつれて、「スリープツーリズム」と呼ばれる新しい旅行の形が登場している。",
+    "points": [
+     {
+      "label": "known as の後置修飾",
+      "text": "「〜として知られる」。be 動詞が無いので述語ではないと分かる",
+      "chapter": "participle"
+     },
+     {
+      "label": "比例の as",
+      "text": "「〜するにつれて」。比較級を含むことが多い",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Hotels around the world now offer special packages designed to help guests rest better.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hotels around the world",
+      "ja": "世界中のホテルが",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界各地の",
+        "note": "Hotels を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今や"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "special packages designed to help guests rest better.",
+      "ja": "客がよりよく休めるように考えられた特別プランを",
+      "children": [
+       {
+        "role": "O",
+        "en": "special packages",
+        "ja": "特別な宿泊プランを"
+       },
+       {
+        "role": "M",
+        "en": "designed to help guests rest better",
+        "ja": "客の休息を助けるように作られた",
+        "note": "過去分詞句が packages を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "designed",
+          "ja": "設計された"
+         },
+         {
+          "role": "M",
+          "en": "to help guests rest better",
+          "ja": "客がよく眠れるようにするために",
+          "children": [
+           {
+            "role": "V",
+            "en": "to help",
+            "ja": "助けるために"
+           },
+           {
+            "role": "O",
+            "en": "guests",
+            "ja": "客が"
+           },
+           {
+            "role": "C",
+            "en": "rest better",
+            "ja": "よりよく休むのを",
+            "note": "help O + 原形"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後に designed ... が付く。designed は過去形ではなく過去分詞(本動詞は offer)。",
+    "ja": "今では世界中のホテルが、宿泊客の安眠を助けることを目的とした特別プランを提供している。",
+    "points": [
+     {
+      "label": "過去分詞と過去形の区別",
+      "text": "1つの節に本動詞 offer がすでにあるので、designed は修飾の過去分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "help O do",
+      "text": "「O が〜するのを手伝う」。rest は to なしの原形",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "These may include rooms with soundproof walls, pillows chosen to match each guest's sleeping position, and evening sessions with sleep coaches.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These",
+      "ja": "こうしたプランには",
+      "note": "special packages"
+     },
+     {
+      "role": "V",
+      "en": "may include",
+      "ja": "含まれることがある"
+     },
+     {
+      "role": "O",
+      "en": "rooms with soundproof walls, pillows chosen to match each guest's sleeping position, and evening sessions with sleep coaches.",
+      "ja": "防音壁の部屋、各客の寝姿勢に合わせて選ぶ枕、睡眠指導者との夜の講習が",
+      "children": [
+       {
+        "role": "O",
+        "en": "rooms with soundproof walls",
+        "ja": "防音の壁を備えた部屋",
+        "children": [
+         {
+          "role": "M",
+          "en": "with soundproof walls",
+          "ja": "防音壁の付いた"
+         }
+        ]
+       },
+       {
+        "role": "O",
+        "en": "pillows chosen to match each guest's sleeping position",
+        "ja": "客ごとの寝る姿勢に合うよう選ばれた枕",
+        "children": [
+         {
+          "role": "M",
+          "en": "chosen to match each guest's sleeping position",
+          "ja": "各人の寝姿に合わせて選ばれた",
+          "note": "過去分詞が pillows を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "to match each guest's sleeping position",
+            "ja": "それぞれの客の寝姿勢に合うように"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "evening sessions with sleep coaches",
+        "ja": "睡眠コーチとの夜のセッション",
+        "children": [
+         {
+          "role": "M",
+          "en": "with sleep coaches",
+          "ja": "睡眠の専門指導者との"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "include の目的語は A, B, and C の3項目。それぞれに後ろから修飾が付くので、コンマと and を手がかりに区切る。",
+    "ja": "そのプランには、防音壁の部屋、宿泊客それぞれの寝姿勢に合わせて選んだ枕、睡眠コーチによる夜の講習などが含まれることがある。",
+    "points": [
+     {
+      "label": "may の「場合がある」",
+      "text": "すべてのホテルではなく、そういう内容もあるという意味",
+      "chapter": "modal"
+     },
+     {
+      "label": "chosen の後置修飾",
+      "text": "choose の過去分詞。「選ばれた枕」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some hotels even use devices to monitor guests' sleep, adjusting the lighting and temperature automatically throughout the night.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some hotels",
+      "ja": "一部のホテルは"
+     },
+     {
+      "role": "M",
+      "en": "even",
+      "ja": "さらには",
+      "note": "驚くべき例を示す"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "devices",
+      "ja": "機器を"
+     },
+     {
+      "role": "M",
+      "en": "to monitor guests' sleep,",
+      "ja": "客の睡眠を監視するために、",
+      "children": [
+       {
+        "role": "V",
+        "en": "to monitor",
+        "ja": "記録・監視するために"
+       },
+       {
+        "role": "O",
+        "en": "guests' sleep",
+        "ja": "宿泊客の眠りを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "adjusting the lighting and temperature automatically throughout the night.",
+      "ja": "夜通し照明と温度を自動で調整しながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "adjusting",
+        "ja": "調整して"
+       },
+       {
+        "role": "O",
+        "en": "the lighting and temperature",
+        "ja": "照明と温度を"
+       },
+       {
+        "role": "M",
+        "en": "automatically",
+        "ja": "自動で"
+       },
+       {
+        "role": "M",
+        "en": "throughout the night",
+        "ja": "一晩中"
+       }
+      ]
+     }
+    ],
+    "structure": "S V O + 目的の不定詞 + 分詞構文。adjusting の意味上の主語はホテル(が使う機器)で、監視に合わせて行う動作を付け加える。",
+    "ja": "中には、客の睡眠を測定する機器を使い、夜通し照明や室温を自動調整するホテルさえある。",
+    "points": [
+     {
+      "label": "付帯状況の分詞構文",
+      "text": ", adjusting は「そして調整する」と後ろへ読み下す",
+      "chapter": "participle"
+     },
+     {
+      "label": "throughout",
+      "text": "「〜の間ずっと」。during より「始めから終わりまで」が強い",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The industry has grown quickly, and some analysts predict that it will be worth billions of dollars within a few years.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The industry",
+      "ja": "この業界は"
+     },
+     {
+      "role": "V",
+      "en": "has grown",
+      "ja": "成長した"
+     },
+     {
+      "role": "M",
+      "en": "quickly,",
+      "ja": "急速に、"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some analysts",
+      "ja": "一部のアナリストは"
+     },
+     {
+      "role": "V",
+      "en": "predict",
+      "ja": "予測する"
+     },
+     {
+      "role": "O",
+      "en": "that it will be worth billions of dollars within a few years.",
+      "ja": "数年以内に何十億ドル規模になると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "The industry"
+       },
+       {
+        "role": "V",
+        "en": "will be",
+        "ja": "〜になるだろう"
+       },
+       {
+        "role": "C",
+        "en": "worth billions of dollars",
+        "ja": "数十億ドルの価値で"
+       },
+       {
+        "role": "M",
+        "en": "within a few years",
+        "ja": "数年以内に"
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は現在までの成長、後は将来の予測。worth は後ろに金額(名詞)をとる形容詞。",
+    "ja": "この業界は急成長しており、数年以内に数十億ドル規模になると予測するアナリストもいる。",
+    "points": [
+     {
+      "label": "worth + 金額",
+      "text": "「〜の価値がある」。前置詞なしで名詞が続く",
+      "chapter": "adjective"
+     },
+     {
+      "label": "within",
+      "text": "「〜以内に」。in(〜後に)との違いに注意",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "As a result, many hotels that once focused on nightlife and entertainment are now advertising quiet floors and early bedtimes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "many hotels that once focused on nightlife and entertainment",
+      "ja": "かつて夜遊びや娯楽を売りにしていた多くのホテルが",
+      "children": [
+       {
+        "role": "M",
+        "en": "that once focused on nightlife and entertainment",
+        "ja": "以前は夜の娯楽に力を入れていた",
+        "note": "hotels を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(そのホテルは)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつて"
+         },
+         {
+          "role": "V",
+          "en": "focused on",
+          "ja": "重点を置いていた"
+         },
+         {
+          "role": "O",
+          "en": "nightlife and entertainment",
+          "ja": "夜の楽しみと娯楽に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are now advertising",
+      "ja": "今では宣伝している",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "quiet floors and early bedtimes.",
+      "ja": "静かな階と早い就寝を"
+     }
+    ],
+    "structure": "主語は many hotels から entertainment まで。本動詞は are advertising で、once(過去)と now(現在)が対比される。",
+    "ja": "その結果、かつてはナイトライフや娯楽を重視していた多くのホテルが、今では静かなフロアや早寝を売り文句にしている。",
+    "points": [
+     {
+      "label": "once ... now",
+      "text": "「かつては…今は」。方針の変化を示す対比",
+      "chapter": "adverb"
+     },
+     {
+      "label": "進行形 are advertising",
+      "text": "最近の動き・一時的な傾向として「宣伝し始めている」",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Sleep experts, however, are cautious.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sleep experts,",
+      "ja": "睡眠の専門家は、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "cautious.",
+      "ja": "慎重で"
+     }
+    ],
+    "structure": "短い文で段落の向きを変える。however は主語の後に割り込む。",
+    "ja": "しかし、睡眠の専門家は慎重な見方をしている。",
+    "points": [
+     {
+      "label": "however の割り込み",
+      "text": "S, however, V の形。前の段落の盛り上がりに水を差す合図",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "cautious",
+      "text": "「(手放しで賛成せず)慎重な」。名詞は caution",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They say that a few nights of good sleep in a hotel will not solve long-term problems if guests go back to their old habits when they return home.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that a few nights of good sleep in a hotel will not solve long-term problems if guests go back to their old habits when they return home.",
+      "ja": "帰宅して元の習慣に戻れば、ホテルで数晩よく眠っても長年の問題は解決しないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a few nights of good sleep in a hotel",
+        "ja": "ホテルでの数晩の快眠は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of good sleep",
+          "ja": "よい睡眠の"
+         },
+         {
+          "role": "M",
+          "en": "in a hotel",
+          "ja": "ホテルでの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "will not solve",
+        "ja": "解決しないだろう"
+       },
+       {
+        "role": "O",
+        "en": "long-term problems",
+        "ja": "長期的な問題を"
+       },
+       {
+        "role": "M",
+        "en": "if guests go back to their old habits when they return home",
+        "ja": "帰宅後に客が昔の習慣へ戻るなら",
+        "note": "条件の副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "guests",
+          "ja": "客が"
+         },
+         {
+          "role": "V",
+          "en": "go back to",
+          "ja": "戻る",
+          "note": "条件節なので現在形"
+         },
+         {
+          "role": "O",
+          "en": "their old habits",
+          "ja": "以前の習慣に"
+         },
+         {
+          "role": "M",
+          "en": "when they return home",
+          "ja": "家に帰ったときに",
+          "children": [
+           {
+            "role": "接",
+            "en": "when",
+            "ja": "〜のとき"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "彼らが"
+           },
+           {
+            "role": "V",
+            "en": "return",
+            "ja": "帰る"
+           },
+           {
+            "role": "M",
+            "en": "home",
+            "ja": "家へ",
+            "note": "副詞なので to は不要"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that S will not V O [if S V [when S V]]。that 節の中に条件節、その中にさらに時の節がある3段の入れ子。",
+    "ja": "彼らは、帰宅後に元の生活習慣に戻ってしまえば、ホテルで数晩ぐっすり眠っても長年の悩みは解決しないと言う。",
+    "points": [
+     {
+      "label": "条件・時の節の現在形",
+      "text": "未来の話でも if 節や when 節の中は go, return と現在形",
+      "chapter": "tense"
+     },
+     {
+      "label": "return home",
+      "text": "home は副詞「家へ」なので前置詞を付けない",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "Instead, they argue that the most effective approach is to change daily routines, such as reducing screen time before bed and going to sleep at the same time every night.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "そうではなく、",
+      "note": "短期の滞在ではなく別の方法を示す"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the most effective approach is to change daily routines, such as reducing screen time before bed and going to sleep at the same time every night.",
+      "ja": "最も効果的な方法は、寝る前の画面を見る時間を減らし、毎晩同じ時刻に寝るなど、日々の習慣を変えることだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the most effective approach",
+        "ja": "最も効果的な方法は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "to change daily routines",
+        "ja": "日々の習慣を変えること",
+        "note": "不定詞の名詞的用法",
+        "children": [
+         {
+          "role": "V",
+          "en": "to change",
+          "ja": "変えること"
+         },
+         {
+          "role": "O",
+          "en": "daily routines",
+          "ja": "毎日の習慣を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as reducing screen time before bed and going to sleep at the same time every night",
+        "ja": "寝る前の画面の時間を減らすことや毎晩同じ時刻に寝ることなど",
+        "note": "routines を変える具体例",
+        "children": [
+         {
+          "role": "V",
+          "en": "reducing",
+          "ja": "減らすこと"
+         },
+         {
+          "role": "O",
+          "en": "screen time before bed",
+          "ja": "就寝前の画面を見る時間を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "going to sleep",
+          "ja": "眠りにつくこと"
+         },
+         {
+          "role": "M",
+          "en": "at the same time every night",
+          "ja": "毎晩同じ時刻に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that S is to do, such as doing and doing。such as の後の2つの動名詞が、習慣を変える例。",
+    "ja": "それよりも、寝る前の画面の時間を減らしたり、毎晩同じ時刻に就寝したりといった日常の習慣を変えることが、最も効果的な方法だと彼らは主張する。",
+    "points": [
+     {
+      "label": "補語の to 不定詞",
+      "text": "S is to do は「S は〜することだ」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "最上級 the most effective",
+      "text": "長い形容詞の最上級は the most を付ける",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

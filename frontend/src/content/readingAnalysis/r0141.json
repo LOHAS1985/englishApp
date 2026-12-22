@@ -1,0 +1,1694 @@
+{
+ "id": "r0141",
+ "paragraphs": [
+  [
+   {
+    "en": "Before buying a product, booking a hotel, or choosing a restaurant, many people now read online reviews.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Before buying a product, booking a hotel, or choosing a restaurant,",
+      "ja": "商品を買う、ホテルを予約する、店を選ぶ前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "Before",
+        "ja": "〜する前に",
+        "note": "前置詞。後ろは動名詞3つ"
+       },
+       {
+        "role": "V",
+        "en": "buying",
+        "ja": "買うこと"
+       },
+       {
+        "role": "O",
+        "en": "a product",
+        "ja": "製品を"
+       },
+       {
+        "role": "V",
+        "en": "booking",
+        "ja": "予約すること"
+       },
+       {
+        "role": "O",
+        "en": "a hotel",
+        "ja": "ホテルを"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "choosing",
+        "ja": "選ぶこと"
+       },
+       {
+        "role": "O",
+        "en": "a restaurant",
+        "ja": "飲食店を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "read",
+      "ja": "読む"
+     },
+     {
+      "role": "O",
+      "en": "online reviews.",
+      "ja": "ネットの口コミを"
+     }
+    ],
+    "structure": "Before の後に buying, booking, choosing の3つの動名詞が A, B, or C の形で並ぶ。",
+    "ja": "商品を買ったり、ホテルを予約したり、飲食店を選んだりする前に、今では多くの人がネットの口コミを読む。",
+    "points": [
+     {
+      "label": "before + 動名詞",
+      "text": "before は前置詞なので後ろは -ing",
+      "chapter": "gerund"
+     },
+     {
+      "label": "book の動詞",
+      "text": "「予約する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Surveys suggest that most consumers trust these reviews almost as much as personal recommendations from friends.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Surveys",
+      "ja": "調査は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that most consumers trust these reviews almost as much as personal recommendations from friends.",
+      "ja": "消費者の多くがこれらの口コミを友人の個人的な勧めとほぼ同じくらい信頼すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "most consumers",
+        "ja": "ほとんどの消費者は"
+       },
+       {
+        "role": "V",
+        "en": "trust",
+        "ja": "信頼する"
+       },
+       {
+        "role": "O",
+        "en": "these reviews",
+        "ja": "これらの口コミを"
+       },
+       {
+        "role": "M",
+        "en": "almost as much as personal recommendations from friends",
+        "ja": "友人の勧めとほぼ同じくらい",
+        "children": [
+         {
+          "role": "M",
+          "en": "almost",
+          "ja": "ほぼ"
+         },
+         {
+          "role": "M",
+          "en": "as much as personal recommendations from friends",
+          "ja": "友人からの個人的な勧めと同じほど",
+          "note": "as ... as の比較",
+          "children": [
+           {
+            "role": "M",
+            "en": "from friends",
+            "ja": "友人からの"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as much as は「〜と同じくらい多く」。比べているのは trust の程度。",
+    "ja": "調査によれば、消費者の大半はこうした口コミを、友人からの直接のおすすめとほぼ同じくらい信頼している。",
+    "points": [
+     {
+      "label": "almost as much as",
+      "text": "「〜とほぼ同程度に」。almost は as ... as を修飾",
+      "chapter": "comparison"
+     },
+     {
+      "label": "most + 名詞",
+      "text": "「大部分の」。the most of とは違う",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "However, research shows that online reviews do not always give an accurate picture of quality.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "shows",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that online reviews do not always give an accurate picture of quality.",
+      "ja": "ネットの口コミは必ずしも品質の正確な像を与えないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "online reviews",
+        "ja": "ネット上の評価は"
+       },
+       {
+        "role": "V",
+        "en": "do not always give",
+        "ja": "常に与えるわけではない"
+       },
+       {
+        "role": "O",
+        "en": "an accurate picture of quality",
+        "ja": "品質の正確な姿を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of quality",
+          "ja": "品質の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not always は「必ずしも〜でない」の部分否定。",
+    "ja": "しかし研究によると、ネットの口コミは必ずしも品質を正確に表しているとは限らない。",
+    "points": [
+     {
+      "label": "部分否定",
+      "text": "not always は「いつも〜というわけではない」。完全な否定ではない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "research は不可算",
+      "text": "shows と単数",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For businesses, the stakes are high.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For businesses,",
+      "ja": "企業にとって"
+     },
+     {
+      "role": "S",
+      "en": "the stakes",
+      "ja": "賭かっているもの(利害)は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "high.",
+      "ja": "大きい"
+     }
+    ],
+    "structure": "the stakes are high は「失敗すると影響が大きい」という決まった言い方。",
+    "ja": "企業にとって、これは非常に重要な問題である。",
+    "points": [
+     {
+      "label": "stake の慣用表現",
+      "text": "the stakes are high は「勝ち負けの影響が大きい」",
+      "chapter": "noun"
+     },
+     {
+      "label": "for + 人",
+      "text": "「〜にとって」という立場を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Studies have found that even a small increase in a restaurant's average rating can lead to a noticeable rise in the number of customers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "突き止めた"
+     },
+     {
+      "role": "O",
+      "en": "that even a small increase in a restaurant's average rating can lead to a noticeable rise in the number of customers.",
+      "ja": "飲食店の平均評価がわずかに上がるだけでも、客数の目立つ増加につながりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "even a small increase in a restaurant's average rating",
+        "ja": "平均点の少しの上昇でさえ",
+        "children": [
+         {
+          "role": "M",
+          "en": "even",
+          "ja": "〜でさえ"
+         },
+         {
+          "role": "M",
+          "en": "in a restaurant's average rating",
+          "ja": "店の平均評価の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can lead to",
+        "ja": "つながりうる"
+       },
+       {
+        "role": "O",
+        "en": "a noticeable rise in the number of customers",
+        "ja": "客数の目に見える増加に",
+        "children": [
+         {
+          "role": "M",
+          "en": "in the number of customers",
+          "ja": "客の数の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "increase in と rise in は「〜の増加」。in は何が増えたかを示す。",
+    "ja": "飲食店の平均評価がほんの少し上がるだけでも、客数が目に見えて増える可能性があることが、研究で分かっている。",
+    "points": [
+     {
+      "label": "increase in と rise in",
+      "text": "in は増えた項目。by は差の量",
+      "chapter": "preposition"
+     },
+     {
+      "label": "even の位置",
+      "text": "a small increase の前で「小さな上昇でも」を強調",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason is that the people who write reviews are not typical customers.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason",
+      "ja": "理由の一つは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that the people who write reviews are not typical customers.",
+      "ja": "口コミを書く人は典型的な客ではないこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the people who write reviews",
+        "ja": "口コミを書く人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who write reviews",
+          "ja": "口コミを書く",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "write",
+            "ja": "書く"
+           },
+           {
+            "role": "O",
+            "en": "reviews",
+            "ja": "評価を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "typical customers",
+        "ja": "典型的な顧客"
+       }
+      ]
+     }
+    ],
+    "structure": "One reason is that ... の形。that 節の主語に who 節が付く。",
+    "ja": "その理由の一つは、口コミを書く人が典型的な客ではないということだ。",
+    "points": [
+     {
+      "label": "補語の that 節",
+      "text": "「理由は〜ということ」。because より that が正式",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "people who",
+      "text": "主格の who。節の中の動詞は people に合わせて write",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Those who have very positive or very negative experiences are much more likely to leave a review than those whose experience was average.",
+    "pattern": "第3文型(SVO)(are likely to leave を1つの述語とみる)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who have very positive or very negative experiences",
+      "ja": "非常に良い、または非常に悪い経験をした人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who have very positive or very negative experiences",
+        "ja": "〜という経験をした",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "very positive or very negative experiences",
+          "ja": "非常に良いか悪い経験を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are much more likely to leave",
+      "ja": "残す可能性がずっと高い"
+     },
+     {
+      "role": "O",
+      "en": "a review",
+      "ja": "口コミを"
+     },
+     {
+      "role": "M",
+      "en": "than those whose experience was average.",
+      "ja": "平均的な経験の人よりも",
+      "children": [
+       {
+        "role": "M",
+        "en": "whose experience was average",
+        "ja": "経験が普通だった",
+        "note": "所有格の関係代名詞節。those を説明",
+        "children": [
+         {
+          "role": "S",
+          "en": "whose experience",
+          "ja": "その人の経験が"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "〜だった"
+         },
+         {
+          "role": "C",
+          "en": "average",
+          "ja": "平均的"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Those who ... と those whose ... を比べる。much は more likely を強調する。",
+    "ja": "非常に良い、あるいは非常に悪い経験をした人は、ごく普通の経験をした人よりも、口コミを投稿する可能性がはるかに高い。",
+    "points": [
+     {
+      "label": "those who / those whose",
+      "text": "those は「人々」。whose は「その人の」",
+      "chapter": "relative"
+     },
+     {
+      "label": "much + 比較級",
+      "text": "「ずっと」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "As a result, ratings for many products tend to cluster at the extremes, with large numbers of five-star and one-star reviews and relatively few in between.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "ratings for many products",
+      "ja": "多くの製品の評価は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for many products",
+        "ja": "多くの製品に対する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tend to cluster",
+      "ja": "集まりやすい"
+     },
+     {
+      "role": "M",
+      "en": "at the extremes,",
+      "ja": "両極端に"
+     },
+     {
+      "role": "M",
+      "en": "with large numbers of five-star and one-star reviews and relatively few in between.",
+      "ja": "星5と星1が多く、中間は比較的少ない",
+      "note": "付帯状況の with",
+      "children": [
+       {
+        "role": "O",
+        "en": "large numbers of five-star and one-star reviews",
+        "ja": "多数の星5と星1の口コミ"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "relatively few in between",
+        "ja": "その間は比較的わずか",
+        "note": "few の後の reviews が省略"
+       }
+      ]
+     }
+    ],
+    "structure": "tend to do の文。with は「〜という状態で」を表し、多い部分と少ない部分を並べる。",
+    "ja": "その結果、多くの商品の評価は両極端に集まりやすく、星5と星1の口コミが大量にある一方で、中間は比較的少なくなる。",
+    "points": [
+     {
+      "label": "with の付帯状況",
+      "text": "主節に状況の説明を加える",
+      "chapter": "preposition"
+     },
+     {
+      "label": "few の代名詞用法",
+      "text": "few (reviews) と名詞を省略",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "This pattern is sometimes called a J-shaped distribution, because a graph of the ratings looks like the letter J. It means that an average score may hide a wide variety of experiences.",
+    "pattern": "第5文型(SVOC)の受動態 + 第3文型(SVO)(2つの文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This pattern",
+      "ja": "この型は"
+     },
+     {
+      "role": "V",
+      "en": "is sometimes called",
+      "ja": "時に呼ばれる"
+     },
+     {
+      "role": "C",
+      "en": "a J-shaped distribution,",
+      "ja": "J字型分布と"
+     },
+     {
+      "role": "M",
+      "en": "because a graph of the ratings looks like the letter J.",
+      "ja": "評価のグラフがJの文字に似ているから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a graph of the ratings",
+        "ja": "評価のグラフは",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the ratings",
+          "ja": "評価の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "looks like",
+        "ja": "〜に似ている"
+       },
+       {
+        "role": "C",
+        "en": "the letter J",
+        "ja": "文字の J"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "that an average score may hide a wide variety of experiences.",
+      "ja": "平均点が多様な経験を覆い隠すかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "an average score",
+        "ja": "平均点は"
+       },
+       {
+        "role": "V",
+        "en": "may hide",
+        "ja": "隠すかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "a wide variety of experiences",
+        "ja": "多種多様な経験を"
+       }
+      ]
+     }
+    ],
+    "structure": "この区切りは2文。最初は call O C の受動態で、次の It は前の型のこと。looks like の後は名詞。",
+    "ja": "このような分布は、評価のグラフがアルファベットの J の形に似ていることから、「J字型分布」と呼ばれることがある。これは、平均点が、実にさまざまな経験を隠してしまう可能性があるということだ。",
+    "points": [
+     {
+      "label": "be called C",
+      "text": "「C と呼ばれる」。C は補語",
+      "chapter": "voice"
+     },
+     {
+      "label": "It の指すもの",
+      "text": "この It は前の内容(極端に分かれた分布)を指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Customers who were simply satisfied often see no reason to write anything at all.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Customers who were simply satisfied",
+      "ja": "ただ満足しただけの客は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were simply satisfied",
+        "ja": "単に満足した",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "〜だった"
+         },
+         {
+          "role": "C",
+          "en": "simply satisfied",
+          "ja": "単に満足して"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見いだす"
+     },
+     {
+      "role": "O",
+      "en": "no reason to write anything at all.",
+      "ja": "何かを書く理由をまったく",
+      "children": [
+       {
+        "role": "M",
+        "en": "to write anything",
+        "ja": "何かを書くという",
+        "note": "reason の中身"
+       },
+       {
+        "role": "M",
+        "en": "at all",
+        "ja": "まったく",
+        "note": "no を強調"
+       }
+      ]
+     }
+    ],
+    "structure": "see no reason to do で「〜する理由がないと思う」。at all は否定の強調。",
+    "ja": "ただ満足しただけの客は、何かを書き込む理由をまったく感じないことが多い。",
+    "points": [
+     {
+      "label": "no ... at all",
+      "text": "「少しも〜ない」。anything の any と一緒に否定を強める",
+      "chapter": "adverb"
+     },
+     {
+      "label": "reason to do",
+      "text": "「〜する理由」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Another problem is the influence of earlier reviews.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another problem",
+      "ja": "もう一つの問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "the influence of earlier reviews.",
+      "ja": "以前の口コミの影響",
+      "children": [
+       {
+        "role": "M",
+        "en": "of earlier reviews",
+        "ja": "先の口コミの"
+       }
+      ]
+     }
+    ],
+    "structure": "話題文。次の文で実験が示される。",
+    "ja": "もう一つの問題は、先に投稿された口コミの影響である。",
+    "points": [
+     {
+      "label": "another",
+      "text": "「別のもう一つ」。前の One reason を受ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "earlier の比較級",
+      "text": "「より前の」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In one experiment, researchers randomly gave some comments on a website an extra positive vote.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment,",
+      "ja": "ある実験で"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "randomly",
+      "ja": "無作為に"
+     },
+     {
+      "role": "V",
+      "en": "gave",
+      "ja": "与えた"
+     },
+     {
+      "role": "O1",
+      "en": "some comments on a website",
+      "ja": "サイト上の一部のコメントに",
+      "children": [
+       {
+        "role": "M",
+        "en": "on a website",
+        "ja": "ウェブサイトの"
+       }
+      ]
+     },
+     {
+      "role": "O2",
+      "en": "an extra positive vote.",
+      "ja": "追加の肯定票を"
+     }
+    ],
+    "structure": "give O1 O2 で「O1 に O2 を与える」。randomly は実験の条件。",
+    "ja": "ある実験で研究者は、ウェブサイト上の一部のコメントに、無作為に好意的な評価を1票追加した。",
+    "points": [
+     {
+      "label": "give の第4文型",
+      "text": "人以外(コメント)も間接目的語になる",
+      "chapter": "sentence"
+     },
+     {
+      "label": "randomly の意味",
+      "text": "「無作為に」。偶然性を持たせる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Later visitors were significantly more likely to give these comments positive votes too, creating a lasting effect.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Later visitors",
+      "ja": "後の訪問者は"
+     },
+     {
+      "role": "V",
+      "en": "were significantly more likely to give",
+      "ja": "与える可能性が著しく高かった"
+     },
+     {
+      "role": "O1",
+      "en": "these comments",
+      "ja": "これらのコメントに"
+     },
+     {
+      "role": "O2",
+      "en": "positive votes too,",
+      "ja": "やはり肯定票を"
+     },
+     {
+      "role": "M",
+      "en": "creating a lasting effect.",
+      "ja": "持続的な影響を生み出して",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "creating",
+        "ja": "生み出して"
+       },
+       {
+        "role": "O",
+        "en": "a lasting effect",
+        "ja": "長く続く効果を"
+       }
+      ]
+     }
+    ],
+    "structure": "be likely to give の形。too は「同様に」。creating は「その結果」。",
+    "ja": "後から訪れた人は、これらのコメントにも好意的な票を入れる傾向が明らかに高く、影響が持続的に残った。",
+    "points": [
+     {
+      "label": "be likely to",
+      "text": "「〜しそうだ」。more が付くと「より〜しやすい」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "lasting",
+      "text": "last(続く)の分詞が形容詞化した語",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "This suggests that early reviews can shape how later customers evaluate a product, regardless of its actual quality.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that early reviews can shape how later customers evaluate a product, regardless of its actual quality.",
+      "ja": "初期の口コミは、実際の品質に関係なく、後の客が商品を評価する仕方を形づくりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "early reviews",
+        "ja": "初期の口コミは"
+       },
+       {
+        "role": "V",
+        "en": "can shape",
+        "ja": "形づくりうる"
+       },
+       {
+        "role": "O",
+        "en": "how later customers evaluate a product",
+        "ja": "後の客が商品をどう評価するか",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "later customers",
+          "ja": "後の客が"
+         },
+         {
+          "role": "V",
+          "en": "evaluate",
+          "ja": "評価する"
+         },
+         {
+          "role": "O",
+          "en": "a product",
+          "ja": "製品を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "regardless of its actual quality",
+        "ja": "実際の品質と無関係に"
+       }
+      ]
+     }
+    ],
+    "structure": "shape の目的語が how 節。regardless of は節全体にかかる。",
+    "ja": "これは、初期の口コミが、商品の実際の品質とは関係なく、後の客がその商品をどう評価するかを左右しうることを示唆している。",
+    "points": [
+     {
+      "label": "shape の動詞",
+      "text": "「形を与える、方向づける」",
+      "chapter": "verb"
+     },
+     {
+      "label": "how 節が目的語",
+      "text": "「どのように〜するか」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "In addition, some businesses have been caught paying for fake positive reviews or posting negative reviews of their competitors.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "some businesses",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "have been caught",
+      "ja": "見つかっている"
+     },
+     {
+      "role": "M",
+      "en": "paying for fake positive reviews or posting negative reviews of their competitors.",
+      "ja": "偽の好評に金を払ったり、競合の悪評を投稿したりしているところを",
+      "children": [
+       {
+        "role": "V",
+        "en": "paying for",
+        "ja": "代金を払っている"
+       },
+       {
+        "role": "O",
+        "en": "fake positive reviews",
+        "ja": "偽の好意的な口コミに"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "posting",
+        "ja": "投稿している"
+       },
+       {
+        "role": "O",
+        "en": "negative reviews of their competitors",
+        "ja": "競合他社の否定的な口コミを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their competitors",
+          "ja": "競争相手の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be caught doing は「〜しているところを見つかる」。paying と posting が or で並ぶ。",
+    "ja": "さらに、偽の高評価に金を払ったり、競合他社の悪い評価を投稿したりしていたことが発覚した企業もある。",
+    "points": [
+     {
+      "label": "catch O doing",
+      "text": "「O が〜しているのを捕らえる」の受動態",
+      "chapter": "participle"
+     },
+     {
+      "label": "have been + 過去分詞",
+      "text": "経験的に「〜されたことがある」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some platforms now use computer programs to detect suspicious patterns, such as large numbers of reviews posted from the same location in a short time, and remove reviews that appear to be fake.",
+    "pattern": "第3文型(SVO)(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some platforms",
+      "ja": "一部のサービスは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "computer programs",
+      "ja": "コンピュータープログラムを"
+     },
+     {
+      "role": "M",
+      "en": "to detect suspicious patterns, such as large numbers of reviews posted from the same location in a short time,",
+      "ja": "同じ場所から短時間に大量投稿されるなど不審な型を検出するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to detect",
+        "ja": "検出するために"
+       },
+       {
+        "role": "O",
+        "en": "suspicious patterns",
+        "ja": "怪しいパターンを"
+       },
+       {
+        "role": "M",
+        "en": "such as large numbers of reviews posted from the same location in a short time",
+        "ja": "〜のような",
+        "note": "patterns の例",
+        "children": [
+         {
+          "role": "O",
+          "en": "large numbers of reviews posted from the same location in a short time",
+          "ja": "短時間に同じ場所から投稿された大量の口コミ",
+          "children": [
+           {
+            "role": "M",
+            "en": "posted from the same location in a short time",
+            "ja": "投稿された",
+            "note": "過去分詞の後置修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "remove",
+      "ja": "削除する"
+     },
+     {
+      "role": "O",
+      "en": "reviews that appear to be fake.",
+      "ja": "偽物と思われる口コミを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that appear to be fake",
+        "ja": "偽物に見える",
+        "note": "主格の関係代名詞節"
+       }
+      ]
+     }
+    ],
+    "structure": "use ... to detect の後、and remove は use と並ぶ述語(主語は Some platforms)。",
+    "ja": "現在では、コンピュータープログラムを使って、短時間に同じ場所から大量の口コミが投稿されるといった不審なパターンを検出し、偽物と思われる口コミを削除するサービスもある。",
+    "points": [
+     {
+      "label": "appear to be",
+      "text": "「〜であるように見える」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "such as",
+      "text": "直前の名詞の例を示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Experts recommend several strategies for using reviews wisely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "several strategies for using reviews wisely.",
+      "ja": "口コミを賢く使ういくつかの方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for using reviews wisely",
+        "ja": "賢く利用するための",
+        "children": [
+         {
+          "role": "V",
+          "en": "using",
+          "ja": "使うこと"
+         },
+         {
+          "role": "O",
+          "en": "reviews",
+          "ja": "口コミを"
+         },
+         {
+          "role": "M",
+          "en": "wisely",
+          "ja": "賢く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "段落の話題文。以下で strategies が具体的に並ぶ。",
+    "ja": "専門家は、口コミを賢く活用するためのいくつかの方法を勧めている。",
+    "points": [
+     {
+      "label": "strategy for doing",
+      "text": "「〜するための方策」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "several の後は複数形",
+      "text": "strategies",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Rather than focusing on the average rating, readers should look at the content of detailed reviews and pay attention to problems that are mentioned repeatedly.",
+    "pattern": "第3文型(SVO)(述語が2つ)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than focusing on the average rating,",
+      "ja": "平均点に注目するのではなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "Rather than",
+        "ja": "〜ではなく"
+       },
+       {
+        "role": "V",
+        "en": "focusing on",
+        "ja": "集中する"
+       },
+       {
+        "role": "O",
+        "en": "the average rating",
+        "ja": "平均評価に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "readers",
+      "ja": "読み手は"
+     },
+     {
+      "role": "V",
+      "en": "should look at",
+      "ja": "見るべきだ"
+     },
+     {
+      "role": "O",
+      "en": "the content of detailed reviews",
+      "ja": "詳しい口コミの内容を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of detailed reviews",
+        "ja": "詳細な口コミの"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "pay attention to",
+      "ja": "注意を払う",
+      "note": "should を共有"
+     },
+     {
+      "role": "O",
+      "en": "problems that are mentioned repeatedly.",
+      "ja": "繰り返し言及される問題に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are mentioned repeatedly",
+        "ja": "何度も出てくる",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "are mentioned",
+          "ja": "言及される"
+         },
+         {
+          "role": "M",
+          "en": "repeatedly",
+          "ja": "繰り返し"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rather than の後は動名詞。should look at and (should) pay attention to の2つが並ぶ。",
+    "ja": "平均点に注目するのではなく、詳しい口コミの内容を読み、何度も指摘されている問題に注意を払うべきだ。",
+    "points": [
+     {
+      "label": "rather than doing",
+      "text": "「〜する代わりに」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "pay attention to",
+      "text": "to は前置詞なので後ろは名詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Reviews that describe specific experiences are generally more reliable than short ones that simply praise or criticize.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Reviews that describe specific experiences",
+      "ja": "具体的な体験を述べた口コミは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that describe specific experiences",
+        "ja": "具体的な経験を書いた",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "describe",
+          "ja": "述べる"
+         },
+         {
+          "role": "O",
+          "en": "specific experiences",
+          "ja": "具体的な体験を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "generally",
+      "ja": "一般に"
+     },
+     {
+      "role": "C",
+      "en": "more reliable than short ones that simply praise or criticize.",
+      "ja": "単に褒めたりけなしたりする短いものより信頼できる",
+      "children": [
+       {
+        "role": "M",
+        "en": "than short ones that simply praise or criticize",
+        "ja": "短いものより",
+        "children": [
+         {
+          "role": "M",
+          "en": "that simply praise or criticize",
+          "ja": "ただ褒めるかけなすだけの",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "praise or criticize",
+            "ja": "褒めるか批判する"
+           },
+           {
+            "role": "M",
+            "en": "simply",
+            "ja": "ただ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ones は reviews の代わり。praise, criticize は目的語を省いた自動詞的な使い方。",
+    "ja": "具体的な体験を述べた口コミは、ただ褒めたり批判したりするだけの短いものよりも、一般に信頼できる。",
+    "points": [
+     {
+      "label": "代名詞 ones",
+      "text": "複数の reviews を指す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "more reliable than",
+      "text": "長い形容詞は more で比較級",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Finally, readers should be cautious about products with a small number of reviews, since a few opinions can easily give a misleading impression.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Finally,",
+      "ja": "最後に"
+     },
+     {
+      "role": "S",
+      "en": "readers",
+      "ja": "読み手は"
+     },
+     {
+      "role": "V",
+      "en": "should be",
+      "ja": "〜でいるべきだ"
+     },
+     {
+      "role": "C",
+      "en": "cautious about products with a small number of reviews,",
+      "ja": "口コミの少ない商品に慎重に",
+      "children": [
+       {
+        "role": "M",
+        "en": "about products with a small number of reviews",
+        "ja": "口コミが少数の商品に対して",
+        "children": [
+         {
+          "role": "M",
+          "en": "with a small number of reviews",
+          "ja": "少ない数の口コミがある"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since a few opinions can easily give a misleading impression.",
+      "ja": "少数の意見は誤解を招きやすいから",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a few opinions",
+        "ja": "数件の意見は"
+       },
+       {
+        "role": "V",
+        "en": "can easily give",
+        "ja": "簡単に与えうる"
+       },
+       {
+        "role": "O",
+        "en": "a misleading impression",
+        "ja": "誤った印象を"
+       }
+      ]
+     }
+    ],
+    "structure": "since は理由の接続詞。a few は「少しの」で数は少ないが存在する。",
+    "ja": "最後に、口コミが少ない商品には注意すべきだ。少数の意見は簡単に誤った印象を与えかねないからだ。",
+    "points": [
+     {
+      "label": "since の理由",
+      "text": "「〜以来」ではなく「〜なので」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a few",
+      "text": "「いくつかの」。few(ほとんどない)と区別",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some experts also suggest reading the most recent reviews first, since a business may have changed its management or improved its service since older reviews were written.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "reading the most recent reviews first,",
+      "ja": "最新の口コミを先に読むことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "reading",
+        "ja": "読むこと"
+       },
+       {
+        "role": "O",
+        "en": "the most recent reviews",
+        "ja": "一番新しい口コミを"
+       },
+       {
+        "role": "M",
+        "en": "first",
+        "ja": "先に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since a business may have changed its management or improved its service since older reviews were written.",
+      "ja": "古い口コミ以降に経営やサービスが変わった可能性があるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由の since"
+       },
+       {
+        "role": "S",
+        "en": "a business",
+        "ja": "事業者は"
+       },
+       {
+        "role": "V",
+        "en": "may have changed",
+        "ja": "変えたかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "its management",
+        "ja": "経営を"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "improved",
+        "ja": "改善したかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "its service",
+        "ja": "サービスを"
+       },
+       {
+        "role": "M",
+        "en": "since older reviews were written",
+        "ja": "古い口コミが書かれて以降",
+        "note": "時の since",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜以来"
+         },
+         {
+          "role": "S",
+          "en": "older reviews",
+          "ja": "より古い口コミが"
+         },
+         {
+          "role": "V",
+          "en": "were written",
+          "ja": "書かれた"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "since が2回出る。1つ目は理由、2つ目は時(〜以来)。suggest の目的語は動名詞。",
+    "ja": "まず最新の口コミから読むことを勧める専門家もいる。古い口コミが書かれてから、経営が変わったりサービスが改善されたりしているかもしれないからだ。",
+    "points": [
+     {
+      "label": "2つの since",
+      "text": "理由と「〜以来」を文脈で区別。後者は過去形の節が続く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "suggest doing",
+      "text": "不定詞は取らず動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Comparing reviews across several websites can also help.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Comparing reviews across several websites",
+      "ja": "いくつかのサイトの口コミを比べることも",
+      "children": [
+       {
+        "role": "V",
+        "en": "Comparing",
+        "ja": "比べること"
+       },
+       {
+        "role": "O",
+        "en": "reviews",
+        "ja": "口コミを"
+       },
+       {
+        "role": "M",
+        "en": "across several websites",
+        "ja": "複数のサイトにわたって"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also help.",
+      "ja": "役に立ちうる"
+     }
+    ],
+    "structure": "主語は動名詞句。help は目的語なしで「役立つ」。",
+    "ja": "複数のサイトの口コミを比較することも役立つ。",
+    "points": [
+     {
+      "label": "help の自動詞",
+      "text": "「役に立つ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "across の意味",
+      "text": "「複数のものにまたがって」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

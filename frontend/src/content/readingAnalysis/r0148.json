@@ -1,0 +1,1627 @@
+{
+ "id": "r0148",
+ "paragraphs": [
+  [
+   {
+    "en": "Foods such as blueberries, kale, and chia seeds are often described as \"superfoods,\" suggesting that they have exceptional health benefits.",
+    "pattern": "第5文型の受動態(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Foods such as blueberries, kale, and chia seeds",
+      "ja": "ブルーベリー、ケール、チアシードといった食品は",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as blueberries, kale, and chia seeds",
+        "ja": "〜のような",
+        "note": "Foods の例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are often described",
+      "ja": "よく言い表される"
+     },
+     {
+      "role": "C",
+      "en": "as \"superfoods,\"",
+      "ja": "「スーパーフード」と"
+     },
+     {
+      "role": "M",
+      "en": "suggesting that they have exceptional health benefits.",
+      "ja": "それらに並外れた健康効果があるとほのめかして",
+      "children": [
+       {
+        "role": "V",
+        "en": "suggesting",
+        "ja": "示唆して",
+        "note": "分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "that they have exceptional health benefits",
+        "ja": "それらに特別な健康上の利点があると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらの食品は"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持っている"
+         },
+         {
+          "role": "O",
+          "en": "exceptional health benefits",
+          "ja": "格別の健康効果を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "describe A as B の受動態。コンマ以下の suggesting は「そう呼ぶことが〜を示唆する」という付け足し。",
+    "ja": "ブルーベリーやケール、チアシードなどの食品はしばしば「スーパーフード」と呼ばれ、特別な健康効果があるかのような印象を与える。",
+    "points": [
+     {
+      "label": "be described as",
+      "text": "「〜と表現される」",
+      "chapter": "voice"
+     },
+     {
+      "label": "前の内容を受ける分詞構文",
+      "text": "suggesting の意味上の主語は「そう呼ぶこと」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The term has become a powerful marketing tool, and products labeled as superfoods can often be sold at higher prices.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The term",
+      "ja": "この用語は"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "a powerful marketing tool,",
+      "ja": "強力な販売戦略の道具に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "products labeled as superfoods",
+      "ja": "スーパーフードと表示された商品は",
+      "children": [
+       {
+        "role": "M",
+        "en": "labeled as superfoods",
+        "ja": "スーパーフードとラベルを付けられた",
+        "note": "products を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can often be sold",
+      "ja": "しばしば売ることができる"
+     },
+     {
+      "role": "M",
+      "en": "at higher prices.",
+      "ja": "より高い値段で"
+     }
+    ],
+    "structure": "and の後の主語は superfoods までで、labeled は過去分詞。述語は can often be sold。",
+    "ja": "この言葉は強力な宣伝手段となっており、スーパーフードとうたった商品は高値で売れることが多い。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "products (which are) labeled as …。述語動詞ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "at a price",
+      "text": "価格は at で表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "However, many nutrition scientists are critical of the concept.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "many nutrition scientists",
+      "ja": "多くの栄養学者は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "critical of the concept.",
+      "ja": "この考え方に批判的",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the concept",
+        "ja": "その概念に対して",
+        "note": "critical の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "However で、宣伝の話から科学者の批判へ移る。the concept は「スーパーフード」という考え方。",
+    "ja": "しかし、多くの栄養学者はこの考え方に批判的である。",
+    "points": [
+     {
+      "label": "be critical of",
+      "text": "「〜に批判的だ」。of を伴う形容詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "the の指示",
+      "text": "the concept は前に出た話題を受ける",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Social media has helped spread the popularity of these foods, with influencers sharing colorful photos of smoothie bowls and salads that feature them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Social media",
+      "ja": "SNS は"
+     },
+     {
+      "role": "V",
+      "en": "has helped spread",
+      "ja": "広めるのを後押ししてきた"
+     },
+     {
+      "role": "O",
+      "en": "the popularity of these foods,",
+      "ja": "こうした食品の人気を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these foods",
+        "ja": "これらの食べ物の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "with influencers sharing colorful photos of smoothie bowls and salads that feature them.",
+      "ja": "インフルエンサーがそれらを使ったスムージーボウルやサラダの色鮮やかな写真を共有することで",
+      "note": "with + O + 分詞の付帯状況",
+      "children": [
+       {
+        "role": "接",
+        "en": "with",
+        "ja": "〜しながら"
+       },
+       {
+        "role": "S",
+        "en": "influencers",
+        "ja": "影響力のある発信者が"
+       },
+       {
+        "role": "V",
+        "en": "sharing",
+        "ja": "共有して"
+       },
+       {
+        "role": "O",
+        "en": "colorful photos of smoothie bowls and salads",
+        "ja": "スムージーボウルやサラダの華やかな写真を"
+       },
+       {
+        "role": "M",
+        "en": "that feature them",
+        "ja": "それらを主役にした",
+        "note": "smoothie bowls and salads を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "feature",
+          "ja": "目玉にする"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらの食品を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "help spread は help + 原形。with 以下は「influencers が sharing している状態で」という付帯状況。that 節は料理(bowls and salads)にかかる。",
+    "ja": "SNS はこうした食品の人気拡大を後押ししてきた。インフルエンサーは、それらをふんだんに使ったスムージーボウルやサラダの色とりどりの写真を投稿している。",
+    "points": [
+     {
+      "label": "with + O + doing",
+      "text": "「O が〜していて」。主節を補足する付帯状況",
+      "chapter": "participle"
+     },
+     {
+      "label": "feature",
+      "text": "「〜を目玉にする、主な材料にする」という動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help (to) spread",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some superfoods are also imported from distant countries, which raises their price.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some superfoods",
+      "ja": "一部のスーパーフードは"
+     },
+     {
+      "role": "V",
+      "en": "are also imported",
+      "ja": "また輸入されている"
+     },
+     {
+      "role": "M",
+      "en": "from distant countries,",
+      "ja": "遠い国から"
+     },
+     {
+      "role": "M",
+      "en": "which raises their price.",
+      "ja": "そのことが値段を上げる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのこと",
+        "note": "前の節全体を受ける"
+       },
+       {
+        "role": "V",
+        "en": "raises",
+        "ja": "引き上げる"
+       },
+       {
+        "role": "O",
+        "en": "their price",
+        "ja": "それらの価格を"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は distant countries ではなく「輸入していること」を受けるので、動詞は単数の raises。",
+    "ja": "また、スーパーフードのなかには遠い国から輸入されるものもあり、その分値段が高くなる。",
+    "points": [
+     {
+      "label": "節全体を受ける which",
+      "text": "「そしてそのことが」。動詞は三単現",
+      "chapter": "relative"
+     },
+     {
+      "label": "raise と rise",
+      "text": "raise は「〜を上げる」という他動詞",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One problem is that the term has no scientific definition.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One problem",
+      "ja": "1つの問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that the term has no scientific definition.",
+      "ja": "この用語に科学的な定義がないこと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "the term",
+        "ja": "その用語は"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "no scientific definition",
+        "ja": "科学的な定義を全く(持たない)"
+       }
+      ]
+     }
+    ],
+    "structure": "One problem is that … は「問題の1つは〜ということだ」。以下の文で問題を順に挙げる。",
+    "ja": "問題の1つは、この言葉に科学的な定義がないことである。",
+    "points": [
+     {
+      "label": "補語の that 節",
+      "text": "be 動詞の後で「〜ということ」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "no + 名詞",
+      "text": "not … any より強く「まったくない」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Foods are usually called superfoods because they contain high levels of nutrients such as vitamins or antioxidants.",
+    "pattern": "第5文型の受動態(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Foods",
+      "ja": "食品は"
+     },
+     {
+      "role": "V",
+      "en": "are usually called",
+      "ja": "ふつう呼ばれる"
+     },
+     {
+      "role": "C",
+      "en": "superfoods",
+      "ja": "スーパーフードと"
+     },
+     {
+      "role": "M",
+      "en": "because they contain high levels of nutrients such as vitamins or antioxidants.",
+      "ja": "ビタミンや抗酸化物質などの栄養素を多く含むからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらは"
+       },
+       {
+        "role": "V",
+        "en": "contain",
+        "ja": "含む"
+       },
+       {
+        "role": "O",
+        "en": "high levels of nutrients such as vitamins or antioxidants",
+        "ja": "ビタミンや抗酸化物質といった栄養素を高い水準で",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as vitamins or antioxidants",
+          "ja": "〜のような",
+          "note": "nutrients の例"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "call O C の受動態。C の superfoods が受け身の後に残る。",
+    "ja": "食品がスーパーフードと呼ばれるのは、たいていビタミンや抗酸化物質などの栄養素を豊富に含むためである。",
+    "points": [
+     {
+      "label": "be called + 名詞",
+      "text": "「〜と呼ばれる」。as は不要",
+      "chapter": "voice"
+     },
+     {
+      "label": "high levels of",
+      "text": "「高濃度の、多量の」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "While these nutrients are important, studies showing dramatic health benefits have often been conducted in laboratories using concentrated extracts, not the amounts people would normally eat.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "While these nutrients are important,",
+      "ja": "これらの栄養素は重要だが、",
+      "children": [
+       {
+        "role": "接",
+        "en": "While",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "these nutrients",
+        "ja": "これらの栄養は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "important",
+        "ja": "重要"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "studies showing dramatic health benefits",
+      "ja": "劇的な健康効果を示す研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "showing dramatic health benefits",
+        "ja": "目覚ましい効果を示している",
+        "note": "studies を修飾する現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have often been conducted",
+      "ja": "しばしば行われてきた"
+     },
+     {
+      "role": "M",
+      "en": "in laboratories",
+      "ja": "実験室で"
+     },
+     {
+      "role": "M",
+      "en": "using concentrated extracts, not the amounts people would normally eat.",
+      "ja": "人がふだん食べる量ではなく濃縮した抽出物を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って"
+       },
+       {
+        "role": "O",
+        "en": "concentrated extracts",
+        "ja": "濃縮エキスを"
+       },
+       {
+        "role": "M",
+        "en": "not the amounts people would normally eat",
+        "ja": "通常食べる量ではなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "people would normally eat",
+          "ja": "人がふつう口にする",
+          "note": "amounts を修飾(関係代名詞の省略)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "While は譲歩。主節の主語は studies showing … benefits で、述語は have been conducted。not 以下は extracts と対比される「使わなかったもの」。",
+    "ja": "こうした栄養素は確かに大切だが、劇的な健康効果を示した研究は、多くの場合、人が普段食べる量ではなく、濃縮した抽出物を使って実験室で行われたものである。",
+    "points": [
+     {
+      "label": "譲歩の while",
+      "text": "「〜ではあるが」。文頭に多い意味",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "A, not B",
+      "text": "「B ではなく A」。not の後が否定される側",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "分詞の2つの使い方",
+      "text": "showing は studies を修飾、using は方法を表す",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "A person would have to eat unrealistic quantities of some superfoods to obtain the effects observed in such experiments.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A person",
+      "ja": "人は"
+     },
+     {
+      "role": "V",
+      "en": "would have to eat",
+      "ja": "食べなければならないだろう"
+     },
+     {
+      "role": "O",
+      "en": "unrealistic quantities of some superfoods",
+      "ja": "一部のスーパーフードを非現実的な量",
+      "children": [
+       {
+        "role": "M",
+        "en": "of some superfoods",
+        "ja": "いくつかのスーパーフードの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to obtain the effects observed in such experiments.",
+      "ja": "そうした実験で観察された効果を得るには",
+      "children": [
+       {
+        "role": "V",
+        "en": "to obtain",
+        "ja": "得るために"
+       },
+       {
+        "role": "O",
+        "en": "the effects observed in such experiments",
+        "ja": "実験で見られた効果を",
+        "children": [
+         {
+          "role": "M",
+          "en": "observed in such experiments",
+          "ja": "そうした実験で観察された",
+          "note": "effects を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "would は「もし効果を得ようとするなら」という仮定の気持ち。to obtain が条件にあたる。",
+    "ja": "そうした実験で確認されたような効果を得るには、一部のスーパーフードを現実的でないほど大量に食べなければならないだろう。",
+    "points": [
+     {
+      "label": "仮定法の would have to",
+      "text": "不定詞が条件を表し「〜するとしたら…する必要があろう」",
+      "chapter": "mood"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "the effects (that were) observed。observed は過去形ではない",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the way food is prepared can affect its nutritional value.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "the way food is prepared",
+      "ja": "食品の調理のされ方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "food is prepared",
+        "ja": "食べ物が調理される",
+        "note": "the way を修飾する節",
+        "children": [
+         {
+          "role": "S",
+          "en": "food",
+          "ja": "食品が"
+         },
+         {
+          "role": "V",
+          "en": "is prepared",
+          "ja": "調理される"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can affect",
+      "ja": "影響することがある"
+     },
+     {
+      "role": "O",
+      "en": "its nutritional value.",
+      "ja": "その栄養価に"
+     }
+    ],
+    "structure": "the way S V が主語のかたまりで、述語は can affect。its は food の。",
+    "ja": "さらに、調理の仕方も栄養価を左右することがある。",
+    "points": [
+     {
+      "label": "the way S V",
+      "text": "「S が V するやり方」",
+      "chapter": "relative"
+     },
+     {
+      "label": "affect と effect",
+      "text": "affect は「影響する」という動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some vitamins are lost when vegetables are boiled for a long time, while certain nutrients in tomatoes are actually absorbed better when they are cooked.",
+    "pattern": "SV, SV(while による対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some vitamins",
+      "ja": "一部のビタミンは"
+     },
+     {
+      "role": "V",
+      "en": "are lost",
+      "ja": "失われる"
+     },
+     {
+      "role": "M",
+      "en": "when vegetables are boiled for a long time,",
+      "ja": "野菜を長時間ゆでると",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "vegetables",
+        "ja": "野菜が"
+       },
+       {
+        "role": "V",
+        "en": "are boiled",
+        "ja": "ゆでられる"
+       },
+       {
+        "role": "M",
+        "en": "for a long time",
+        "ja": "長い間"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "certain nutrients in tomatoes",
+      "ja": "トマトに含まれるある種の栄養素は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in tomatoes",
+        "ja": "トマトの中の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are actually absorbed",
+      "ja": "実際には吸収される"
+     },
+     {
+      "role": "M",
+      "en": "better",
+      "ja": "より良く"
+     },
+     {
+      "role": "M",
+      "en": "when they are cooked.",
+      "ja": "加熱調理された時に",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜の時"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "トマトが"
+       },
+       {
+        "role": "V",
+        "en": "are cooked",
+        "ja": "調理される"
+       }
+      ]
+     }
+    ],
+    "structure": "while の前後で、加熱が「損になる例」と「得になる例」を対比する。actually は意外さを表す。",
+    "ja": "野菜を長くゆでるとビタミンの一部は失われるが、一方、トマトの栄養素のなかには、加熱したほうがかえって吸収がよくなるものもある。",
+    "points": [
+     {
+      "label": "対比の while",
+      "text": "「〜だが他方」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "受動態の連続",
+      "text": "are lost, are boiled, are absorbed は、する人より起こることに注目する表現",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Another concern is that focusing on a few special foods can distract people from the importance of their overall diet.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another concern",
+      "ja": "もう1つの懸念は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that focusing on a few special foods can distract people from the importance of their overall diet.",
+      "ja": "少数の特別な食品に注目すると、食事全体の大切さから目がそれうること",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "focusing on a few special foods",
+        "ja": "限られた特別な食品に集中することは",
+        "children": [
+         {
+          "role": "M",
+          "en": "on a few special foods",
+          "ja": "いくつかの特別な食べ物に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can distract",
+        "ja": "そらすことがある"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々の注意を"
+       },
+       {
+        "role": "M",
+        "en": "from the importance of their overall diet",
+        "ja": "食生活全体の重要性から",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their overall diet",
+          "ja": "食事全体の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is that … の that 節の主語は動名詞句 focusing …。distract A from B(A の注意を B からそらす)の形。",
+    "ja": "もう1つの懸念は、一部の特別な食品にばかり注目すると、食生活全体の重要さから目がそれかねないことである。",
+    "points": [
+     {
+      "label": "distract A from B",
+      "text": "「A の関心を B から引き離す」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "a few",
+      "text": "「少数の」。a がないと「ほとんどない」になる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Nutrition experts emphasize that health depends on eating a wide variety of fruits, vegetables, whole grains, and other foods over a long period, rather than on any single ingredient.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Nutrition experts",
+      "ja": "栄養の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that health depends on eating a wide variety of fruits, vegetables, whole grains, and other foods over a long period, rather than on any single ingredient.",
+      "ja": "健康は単一の食材ではなく、多様な食品を長期間食べることにかかっていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "health",
+        "ja": "健康は"
+       },
+       {
+        "role": "V",
+        "en": "depends on",
+        "ja": "左右される"
+       },
+       {
+        "role": "O",
+        "en": "eating a wide variety of fruits, vegetables, whole grains, and other foods over a long period",
+        "ja": "果物、野菜、全粒穀物などを長期にわたり幅広く食べること",
+        "children": [
+         {
+          "role": "V",
+          "en": "eating",
+          "ja": "食べること"
+         },
+         {
+          "role": "O",
+          "en": "a wide variety of fruits, vegetables, whole grains, and other foods",
+          "ja": "多種多様な果物・野菜・全粒の穀物などを"
+         },
+         {
+          "role": "M",
+          "en": "over a long period",
+          "ja": "長い期間にわたって"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than on any single ingredient",
+        "ja": "どれか1つの食材ではなく"
+       }
+      ]
+     }
+    ],
+    "structure": "depend on A rather than on B の形。on が繰り返されるので、eating … と any single ingredient が対比だと分かる。",
+    "ja": "栄養の専門家は、健康を左右するのは何か1つの食材ではなく、果物、野菜、全粒穀物などさまざまな食品を長期にわたって食べることだと強調する。",
+    "points": [
+     {
+      "label": "depend on + 動名詞",
+      "text": "on の後なので eating",
+      "chapter": "gerund"
+     },
+     {
+      "label": "any single",
+      "text": "「どれか1つの〜(ではない)」と否定の文脈で強調する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Ordinary and inexpensive foods such as carrots, cabbage, and beans can be just as nutritious as more expensive superfoods.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ordinary and inexpensive foods such as carrots, cabbage, and beans",
+      "ja": "ニンジン、キャベツ、豆のような身近で安い食品は",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as carrots, cabbage, and beans",
+        "ja": "〜といった",
+        "note": "foods の例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "でありうる"
+     },
+     {
+      "role": "C",
+      "en": "just as nutritious as more expensive superfoods.",
+      "ja": "高価なスーパーフードとまったく同じくらい栄養豊か",
+      "children": [
+       {
+        "role": "M",
+        "en": "just",
+        "ja": "まさに",
+        "note": "as … as を強調"
+       },
+       {
+        "role": "M",
+        "en": "as more expensive superfoods",
+        "ja": "より高いスーパーフードと",
+        "note": "比較の相手"
+       }
+      ]
+     }
+    ],
+    "structure": "just as + 形容詞 + as の同等比較。主語が長いので can be を見つける。",
+    "ja": "ニンジン、キャベツ、豆といった身近で安価な食品も、高価なスーパーフードに劣らず栄養が豊富な場合がある。",
+    "points": [
+     {
+      "label": "just as … as",
+      "text": "「まったく同じくらい〜」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "can の可能性",
+      "text": "「〜な場合もある」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Some experts also worry that expensive superfoods may give the impression that healthy eating is only for wealthy people, discouraging families with limited budgets from trying to improve their diets.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "O",
+      "en": "that expensive superfoods may give the impression that healthy eating is only for wealthy people,",
+      "ja": "高価なスーパーフードが、健康的な食事は裕福な人だけのものという印象を与えるかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "expensive superfoods",
+        "ja": "値の張るスーパーフードが"
+       },
+       {
+        "role": "V",
+        "en": "may give",
+        "ja": "与えるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the impression that healthy eating is only for wealthy people",
+        "ja": "健康的な食事は金持ちだけのものだという印象を",
+        "children": [
+         {
+          "role": "同格",
+          "en": "that healthy eating is only for wealthy people",
+          "ja": "体に良い食事は富裕層向けにすぎないという",
+          "note": "impression の中身",
+          "children": [
+           {
+            "role": "S",
+            "en": "healthy eating",
+            "ja": "健康的な食事は"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "only for wealthy people",
+            "ja": "裕福な人だけのもの"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "discouraging families with limited budgets from trying to improve their diets.",
+      "ja": "予算の限られた家庭が食生活を改善しようとする意欲をそいで",
+      "children": [
+       {
+        "role": "V",
+        "en": "discouraging",
+        "ja": "やる気を失わせて"
+       },
+       {
+        "role": "O",
+        "en": "families with limited budgets",
+        "ja": "家計に余裕のない家族を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with limited budgets",
+          "ja": "予算が限られた"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "from trying to improve their diets",
+        "ja": "食事を良くしようとすることから",
+        "children": [
+         {
+          "role": "V",
+          "en": "trying",
+          "ja": "試みること"
+         },
+         {
+          "role": "O",
+          "en": "to improve their diets",
+          "ja": "食生活の改善を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry [that …] の中に、the impression that … の同格節がある。discouraging 以下は印象を与えた結果を表す分詞構文。",
+    "ja": "また、高価なスーパーフードのせいで健康的な食事は裕福な人だけのものという印象が生まれ、家計の厳しい家庭が食生活を改善する意欲を失うのではないか、と懸念する専門家もいる。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the impression that S V。that の後は欠けのない文",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "discourage A from doing",
+      "text": "「A が〜する気をなくさせる」",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The popularity of certain superfoods has also had unexpected effects in the places where they are grown.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The popularity of certain superfoods",
+      "ja": "特定のスーパーフードの人気は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of certain superfoods",
+        "ja": "ある種のスーパーフードの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has also had",
+      "ja": "また及ぼしてきた"
+     },
+     {
+      "role": "O",
+      "en": "unexpected effects",
+      "ja": "予想外の影響を"
+     },
+     {
+      "role": "M",
+      "en": "in the places where they are grown.",
+      "ja": "それらが栽培される土地で",
+      "children": [
+       {
+        "role": "M",
+        "en": "where they are grown",
+        "ja": "それらが育てられている",
+        "note": "places を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらの作物は"
+         },
+         {
+          "role": "V",
+          "en": "are grown",
+          "ja": "栽培される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "段落の主題文。where 節は places を限定し、「生産地」を意味する。",
+    "ja": "一部のスーパーフードの人気は、生産地にも思いがけない影響を及ぼしてきた。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "the places where S V「S が V する場所」",
+      "chapter": "relative"
+     },
+     {
+      "label": "have an effect",
+      "text": "「影響を及ぼす」。ここは複数形 effects",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When demand for quinoa rose sharply in Western countries, its price increased, and some observers worried that people in Bolivia and Peru, where quinoa had long been an important part of the local diet, could no longer afford it.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When demand for quinoa rose sharply in Western countries,",
+      "ja": "欧米でキヌアの需要が急に高まると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜した時"
+       },
+       {
+        "role": "S",
+        "en": "demand for quinoa",
+        "ja": "キヌアへの需要が",
+        "children": [
+         {
+          "role": "M",
+          "en": "for quinoa",
+          "ja": "キヌアに対する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "rose",
+        "ja": "上がった",
+        "note": "rise の過去形"
+       },
+       {
+        "role": "M",
+        "en": "sharply in Western countries",
+        "ja": "欧米諸国で急激に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "its price",
+      "ja": "その価格は"
+     },
+     {
+      "role": "V",
+      "en": "increased,",
+      "ja": "上昇した"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some observers",
+      "ja": "一部の識者は"
+     },
+     {
+      "role": "V",
+      "en": "worried",
+      "ja": "心配した"
+     },
+     {
+      "role": "O",
+      "en": "that people in Bolivia and Peru, where quinoa had long been an important part of the local diet, could no longer afford it.",
+      "ja": "キヌアが長く地元の食事の大事な一部だったボリビアやペルーの人々が、もう買えなくなるのではと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people in Bolivia and Peru",
+        "ja": "ボリビアとペルーの人々が",
+        "children": [
+         {
+          "role": "M",
+          "en": "in Bolivia and Peru",
+          "ja": "ボリビアやペルーの"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "where quinoa had long been an important part of the local diet",
+        "ja": "そこではキヌアが昔から地元の食事の重要な一部だった",
+        "note": "国を補足する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "quinoa",
+          "ja": "キヌアは"
+         },
+         {
+          "role": "V",
+          "en": "had long been",
+          "ja": "長い間〜だった"
+         },
+         {
+          "role": "C",
+          "en": "an important part of the local diet",
+          "ja": "地元の食生活の大切な一部"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could no longer afford",
+        "ja": "もはや買う余裕がない"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "キヌアを"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の後、its price increased と some observers worried の2文が and で並ぶ。that 節の主語 people … と述語 could の間に where 節が挟まっている。",
+    "ja": "欧米でキヌアの需要が急増すると価格が上がり、キヌアが古くから食生活の重要な一部であるボリビアやペルーの人々は、もう手が届かなくなるのではないかと心配する声もあった。",
+    "points": [
+     {
+      "label": "挟まれた関係詞節",
+      "text": "where 節をいったん外すと people could no longer afford it と読める",
+      "chapter": "relative"
+     },
+     {
+      "label": "過去完了の継続",
+      "text": "had long been は価格上昇の前からずっとそうだったことを表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "cannot afford",
+      "text": "「〜を買う余裕がない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Later research suggested that the effects were more complex, as many farmers also benefited from higher incomes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Later research",
+      "ja": "その後の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggested",
+      "ja": "示した"
+     },
+     {
+      "role": "O",
+      "en": "that the effects were more complex, as many farmers also benefited from higher incomes.",
+      "ja": "多くの農家は収入増の恩恵も受けたので、影響はもっと複雑だったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the effects",
+        "ja": "影響は"
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "more complex",
+        "ja": "より複雑で"
+       },
+       {
+        "role": "M",
+        "en": "as many farmers also benefited from higher incomes",
+        "ja": "多くの農家が収入の増加という利益も得たので",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "many farmers",
+          "ja": "多くの農家が"
+         },
+         {
+          "role": "V",
+          "en": "benefited from",
+          "ja": "恩恵を受けた"
+         },
+         {
+          "role": "O",
+          "en": "higher incomes",
+          "ja": "より高い収入から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggested [that S were more complex, as …]。more complex は「当初の心配ほど単純ではない」という比較。",
+    "ja": "しかし後の研究では、多くの農家が収入増の恩恵も受けており、影響はそれほど単純ではないことが示された。",
+    "points": [
+     {
+      "label": "benefit from",
+      "text": "「〜から利益を得る」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "more + 形容詞",
+      "text": "比較の相手は前の文の単純な見方",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the case shows how global food trends can affect communities far away.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでもやはり、"
+     },
+     {
+      "role": "S",
+      "en": "the case",
+      "ja": "この事例は"
+     },
+     {
+      "role": "V",
+      "en": "shows",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "how global food trends can affect communities far away.",
+      "ja": "世界的な食の流行が遠くの地域社会にどう影響しうるかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "global food trends",
+        "ja": "世界規模の食の流行が"
+       },
+       {
+        "role": "V",
+        "en": "can affect",
+        "ja": "影響しうる"
+       },
+       {
+        "role": "O",
+        "en": "communities far away",
+        "ja": "遠く離れた地域の人々に",
+        "children": [
+         {
+          "role": "M",
+          "en": "far away",
+          "ja": "遠くの",
+          "note": "communities を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "show の目的語が how で始まる間接疑問。Nevertheless は「影響は複雑だったが、それでも」とつなぐ。",
+    "ja": "それでもこの事例は、世界的な食の流行が、遠く離れた地域社会にまで影響を与えうることを示している。",
+    "points": [
+     {
+      "label": "nevertheless",
+      "text": "「それにもかかわらず」。前の内容を認めつつ結論を述べる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "how S can V",
+      "text": "「S がいかに V しうるか」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Growing demand for avocados has raised similar questions in parts of Mexico, where expanding farms have been linked to forest loss and increased pressure on local water supplies.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Growing demand for avocados",
+      "ja": "アボカドの需要の高まりは",
+      "children": [
+       {
+        "role": "M",
+        "en": "Growing",
+        "ja": "増え続ける",
+        "note": "demand を修飾する現在分詞"
+       },
+       {
+        "role": "M",
+        "en": "for avocados",
+        "ja": "アボカドへの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has raised",
+      "ja": "生じさせた"
+     },
+     {
+      "role": "O",
+      "en": "similar questions",
+      "ja": "同様の疑問を"
+     },
+     {
+      "role": "M",
+      "en": "in parts of Mexico,",
+      "ja": "メキシコの一部で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Mexico",
+        "ja": "メキシコの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "where expanding farms have been linked to forest loss and increased pressure on local water supplies.",
+      "ja": "そこでは拡大する農園が森林の消失や地元の水源への負担増と関連づけられている",
+      "children": [
+       {
+        "role": "S",
+        "en": "expanding farms",
+        "ja": "広がる農園が"
+       },
+       {
+        "role": "V",
+        "en": "have been linked",
+        "ja": "結びつけられてきた"
+       },
+       {
+        "role": "M",
+        "en": "to forest loss and increased pressure on local water supplies",
+        "ja": "森林破壊と水資源への圧力の増大に",
+        "children": [
+         {
+          "role": "M",
+          "en": "increased",
+          "ja": "増大した",
+          "note": "pressure を修飾する過去分詞"
+         },
+         {
+          "role": "M",
+          "en": "on local water supplies",
+          "ja": "地域の水の供給への"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "非制限用法の where が parts of Mexico を補足する。to の後は forest loss と increased pressure の2つの名詞句で、increased は述語ではなく pressure の修飾語。",
+    "ja": "アボカドの需要増も、メキシコの一部で同じような問題を投げかけている。そこでは農園の拡大が、森林の減少や地域の水資源への負担増と結びつけて指摘されている。",
+    "points": [
+     {
+      "label": "be linked to",
+      "text": "「〜と関連づけられる」。to は前置詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "increased の見分け",
+      "text": "and の後の increased は過去分詞で pressure にかかる",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1834 @@
+{
+ "id": "r0402",
+ "paragraphs": [
+  [
+   {
+    "en": "In some places, voters have the power to end an elected official's term before it is over by holding a special vote known as a recall election.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some places,",
+      "ja": "一部の地域では"
+     },
+     {
+      "role": "S",
+      "en": "voters",
+      "ja": "有権者は"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "the power to end an elected official's term before it is over by holding a special vote known as a recall election.",
+      "ja": "リコール選挙と呼ばれる特別投票を行い、任期満了前に公職者の任期を終わらせる権限を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to end an elected official's term before it is over by holding a special vote known as a recall election",
+        "ja": "任期を終了させる",
+        "note": "power の内容",
+        "children": [
+         {
+          "role": "V",
+          "en": "to end",
+          "ja": "終わらせる"
+         },
+         {
+          "role": "O",
+          "en": "an elected official's term",
+          "ja": "選ばれた公職者の任期を",
+          "children": [
+           {
+            "role": "M",
+            "en": "elected",
+            "ja": "選挙で選ばれた",
+            "note": "official を修飾"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "before it is over",
+          "ja": "任期が終わる前に",
+          "children": [
+           {
+            "role": "接",
+            "en": "before",
+            "ja": "〜する前に"
+           },
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "任期が"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "over",
+            "ja": "終了して"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "by holding a special vote known as a recall election",
+          "ja": "特別な投票を行うことで",
+          "children": [
+           {
+            "role": "V",
+            "en": "holding",
+            "ja": "実施すること"
+           },
+           {
+            "role": "O",
+            "en": "a special vote",
+            "ja": "特別投票を"
+           },
+           {
+            "role": "M",
+            "en": "known as a recall election",
+            "ja": "リコール選挙として知られる",
+            "note": "vote を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the power to do(〜する権限)の中身が長く、before 節と by -ing が順に続く。it は term を指す。",
+    "ja": "一部の地域では、有権者はリコール選挙と呼ばれる特別な投票を行うことで、選ばれた公職者の任期を満了前に打ち切る権限を持っている。",
+    "points": [
+     {
+      "label": "power to do",
+      "text": "「〜する権限」。不定詞が名詞の中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "by + 動名詞",
+      "text": "手段「〜することによって」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Supporters regard the recall as a necessary safeguard, while critics see it as a weapon that can be misused.",
+    "pattern": "SVOC + SVOC(while で対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "regard",
+      "ja": "見なす"
+     },
+     {
+      "role": "O",
+      "en": "the recall",
+      "ja": "リコールを"
+     },
+     {
+      "role": "C",
+      "en": "as a necessary safeguard,",
+      "ja": "必要な安全装置と"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見る"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "C",
+      "en": "as a weapon that can be misused.",
+      "ja": "悪用されうる武器と",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can be misused",
+        "ja": "悪用される可能性のある",
+        "note": "weapon を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "can be misused",
+          "ja": "誤用されうる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "regard A as B と see A as B が while で対になる。it は the recall を指す。",
+    "ja": "支持者はリコールを必要な安全装置と見なすが、批判する側は悪用されうる武器だと見ている。",
+    "points": [
+     {
+      "label": "regard / see A as B",
+      "text": "「A を B と見なす」。as の後が A の説明",
+      "chapter": "sentence"
+     },
+     {
+      "label": "対比の while",
+      "text": "「一方で」。2つの立場を並べる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The rules differ widely: many American states allow the recall of state officials, a number of cities have their own versions, and in many other countries the idea is almost unknown.",
+    "pattern": "SV + SVO + SVO + SVC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The rules",
+      "ja": "その規則は"
+     },
+     {
+      "role": "V",
+      "en": "differ",
+      "ja": "異なる"
+     },
+     {
+      "role": "M",
+      "en": "widely:",
+      "ja": "大きく"
+     },
+     {
+      "role": "S",
+      "en": "many American states",
+      "ja": "アメリカの多くの州は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "認めている"
+     },
+     {
+      "role": "O",
+      "en": "the recall of state officials,",
+      "ja": "州の公職者のリコールを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of state officials",
+        "ja": "州の役人の"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a number of cities",
+      "ja": "いくつもの都市は",
+      "children": [
+       {
+        "role": "M",
+        "en": "a number of",
+        "ja": "多くの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "their own versions,",
+      "ja": "独自の制度を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in many other countries",
+      "ja": "他の多くの国では"
+     },
+     {
+      "role": "S",
+      "en": "the idea",
+      "ja": "その考えは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "almost unknown.",
+      "ja": "ほとんど知られていない"
+     }
+    ],
+    "structure": "コロンの後に違いの具体例が3つ並ぶ。a number of は複数扱いなので have。",
+    "ja": "規則は大きく異なる。アメリカの多くの州は州の公職者のリコールを認めており、独自の制度を持つ都市もいくつもあるが、他の多くの国ではこの考え方はほとんど知られていない。",
+    "points": [
+     {
+      "label": "a number of",
+      "text": "「いくつもの」で複数扱い。the number of(数)は単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "コロンの役割",
+      "text": "前の「大きく異なる」を具体例で示す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Supporters sometimes point to the recall as part of a long tradition of direct democracy, in which citizens vote on laws as well as on people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "時に"
+     },
+     {
+      "role": "V",
+      "en": "point to",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "the recall",
+      "ja": "リコールを"
+     },
+     {
+      "role": "M",
+      "en": "as part of a long tradition of direct democracy,",
+      "ja": "直接民主制の長い伝統の一部として",
+      "children": [
+       {
+        "role": "M",
+        "en": "of direct democracy",
+        "ja": "直接民主主義の",
+        "note": "tradition の内容"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in which citizens vote on laws as well as on people.",
+      "ja": "そこでは市民が人だけでなく法律にも投票する",
+      "children": [
+       {
+        "role": "接",
+        "en": "in which",
+        "ja": "その中では",
+        "note": "tradition of direct democracy を補足"
+       },
+       {
+        "role": "S",
+        "en": "citizens",
+        "ja": "市民が"
+       },
+       {
+        "role": "V",
+        "en": "vote",
+        "ja": "投票する"
+       },
+       {
+        "role": "M",
+        "en": "on laws",
+        "ja": "法律について"
+       },
+       {
+        "role": "M",
+        "en": "as well as on people",
+        "ja": "人についてだけでなく"
+       }
+      ]
+     }
+    ],
+    "structure": "point to A as B で「A を B として挙げる」。コンマ + in which は直接民主制の説明で、on が2回使われて対比を示す。",
+    "ja": "支持者は時に、リコールを直接民主制の長い伝統の一部として挙げる。そこでは市民が人だけでなく法律についても投票する。",
+    "points": [
+     {
+      "label": "in which",
+      "text": "in that tradition と同じ。前置詞 + 関係代名詞",
+      "chapter": "relative"
+     },
+     {
+      "label": "A as well as B",
+      "text": "「B だけでなく A も」。ここは laws が強調点",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The main argument in favor of recall is accountability.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The main argument in favor of recall",
+      "ja": "リコール賛成の主な論拠は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in favor of recall",
+        "ja": "リコールに賛成する",
+        "note": "argument を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "accountability.",
+      "ja": "説明責任"
+     }
+    ],
+    "structure": "短い文で段落のトピックを示す。in favor of は「〜に賛成の」。",
+    "ja": "リコール賛成の最大の論拠は、説明責任である。",
+    "points": [
+     {
+      "label": "in favor of",
+      "text": "「〜を支持して」という3語の前置詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "accountability",
+      "text": "account(説明する)+ ability で「説明責任」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Voters normally have to wait until the next regular election to remove an official, even one who has committed serious misconduct.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Voters",
+      "ja": "有権者は"
+     },
+     {
+      "role": "M",
+      "en": "normally",
+      "ja": "通常は"
+     },
+     {
+      "role": "V",
+      "en": "have to wait",
+      "ja": "待たねばならない"
+     },
+     {
+      "role": "M",
+      "en": "until the next regular election",
+      "ja": "次の定期選挙まで"
+     },
+     {
+      "role": "M",
+      "en": "to remove an official,",
+      "ja": "公職者を辞めさせるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to remove",
+        "ja": "解任するために"
+       },
+       {
+        "role": "O",
+        "en": "an official",
+        "ja": "公職者を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even one who has committed serious misconduct.",
+      "ja": "重大な不正を犯した者であっても",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "〜でさえ"
+       },
+       {
+        "role": "同格",
+        "en": "one",
+        "ja": "者",
+        "note": "official の代わり"
+       },
+       {
+        "role": "M",
+        "en": "who has committed serious misconduct",
+        "ja": "重大な不正を犯した",
+        "note": "one を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人が"
+         },
+         {
+          "role": "V",
+          "en": "has committed",
+          "ja": "犯した"
+         },
+         {
+          "role": "O",
+          "en": "serious misconduct",
+          "ja": "深刻な違法行為を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have to wait until ... to do は「〜するには…まで待たねばならない」。コンマの後の even one は an official を言い直して強調する。",
+    "ja": "有権者は通常、公職者を辞めさせるには次の定期選挙まで待たなければならない。たとえ重大な不正を犯した人物であってもである。",
+    "points": [
+     {
+      "label": "until と by",
+      "text": "until は「〜までずっと」で wait と合う。by は期限",
+      "chapter": "preposition"
+     },
+     {
+      "label": "代名詞 one",
+      "text": "数えられる名詞 official の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "A recall, supporters say, gives citizens a way to act in the meantime.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A recall,",
+      "ja": "リコールは"
+     },
+     {
+      "role": "挿入",
+      "en": "supporters say,",
+      "ja": "支持者が言うには"
+     },
+     {
+      "role": "V",
+      "en": "gives",
+      "ja": "与える"
+     },
+     {
+      "role": "O1",
+      "en": "citizens",
+      "ja": "市民に"
+     },
+     {
+      "role": "O2",
+      "en": "a way to act in the meantime.",
+      "ja": "その間に行動する手段を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to act in the meantime",
+        "ja": "次の選挙までの間に行動する",
+        "note": "way を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "in the meantime",
+          "ja": "その間に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "supporters say が主語と動詞の間に挿入されている。意味は「支持者いわく」。",
+    "ja": "支持者いわく、リコールは市民に、次の選挙を待たずに行動する手段を与える。",
+    "points": [
+     {
+      "label": "挿入の S say",
+      "text": "意見の持ち主を示しつつ文の流れを保つ。that は使わない",
+      "chapter": "sentence"
+     },
+     {
+      "label": "in the meantime",
+      "text": "「その間に」。前の文の待ち時間を指す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Most systems therefore require a petition signed by a certain percentage of the voters before the special vote can be held, so that the power cannot be used lightly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most systems",
+      "ja": "たいていの制度は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "そのため"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "求める"
+     },
+     {
+      "role": "O",
+      "en": "a petition signed by a certain percentage of the voters",
+      "ja": "有権者の一定割合が署名した請願を",
+      "children": [
+       {
+        "role": "M",
+        "en": "signed by a certain percentage of the voters",
+        "ja": "一定の割合の有権者が署名した",
+        "note": "petition を修飾する過去分詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "by a certain percentage of the voters",
+          "ja": "有権者の一定割合によって"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "before the special vote can be held,",
+      "ja": "特別投票を行う前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "the special vote",
+        "ja": "特別投票が"
+       },
+       {
+        "role": "V",
+        "en": "can be held",
+        "ja": "実施できる"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the power cannot be used lightly.",
+      "ja": "その権限が軽々しく使われないように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜ないように"
+       },
+       {
+        "role": "S",
+        "en": "the power",
+        "ja": "その権限が"
+       },
+       {
+        "role": "V",
+        "en": "cannot be used",
+        "ja": "使われえない"
+       },
+       {
+        "role": "M",
+        "en": "lightly",
+        "ja": "軽々しく"
+       }
+      ]
+     }
+    ],
+    "structure": "require A before S V で「〜の前に A を必要とする」。so that ... cannot は「〜できないように」の目的。",
+    "ja": "そのためたいていの制度では、特別投票の前に有権者の一定割合が署名した請願が必要で、この権限が安易に使われないようになっている。",
+    "points": [
+     {
+      "label": "so that S cannot",
+      "text": "目的の否定「〜されないように」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "lightly",
+      "text": "ここは「軽く」ではなく「軽率に」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In practice, the number of signatures required is usually set by law and varies with the size of the place.",
+    "pattern": "SV + SV(主語を共有)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In practice,",
+      "ja": "実際には"
+     },
+     {
+      "role": "S",
+      "en": "the number of signatures required",
+      "ja": "必要な署名の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of signatures required",
+        "ja": "必要とされる署名の",
+        "children": [
+         {
+          "role": "M",
+          "en": "required",
+          "ja": "必要とされる",
+          "note": "signatures を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is usually set",
+      "ja": "通常定められる"
+     },
+     {
+      "role": "M",
+      "en": "by law",
+      "ja": "法律で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "varies",
+      "ja": "変わる"
+     },
+     {
+      "role": "M",
+      "en": "with the size of the place.",
+      "ja": "地域の規模に応じて",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the place",
+        "ja": "地域の"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は the number なので is と varies は単数の形。required は過去分詞で述語ではない。",
+    "ja": "実際には、必要な署名数はたいてい法律で定められており、地域の規模によって異なる。",
+    "points": [
+     {
+      "label": "the number of の一致",
+      "text": "中心が number なので is / varies",
+      "chapter": "agreement"
+     },
+     {
+      "label": "vary with",
+      "text": "「〜に応じて変化する」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics point out several dangers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "several dangers.",
+      "ja": "いくつかの危険を"
+     }
+    ],
+    "structure": "反対論の段落の導入。point out は「指摘する」で、point to(挙げる)と近い。",
+    "ja": "批判する人々はいくつかの危険を指摘する。",
+    "points": [
+     {
+      "label": "句動詞 point out",
+      "text": "目的語が代名詞なら point it out と間に入る",
+      "chapter": "verb"
+     },
+     {
+      "label": "several",
+      "text": "後で複数の危険が挙がることを予告する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A determined group, perhaps with substantial funding, could use a recall to punish an official for decisions that are unpopular but entirely lawful.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A determined group,",
+      "ja": "決意の固い集団が",
+      "children": [
+       {
+        "role": "M",
+        "en": "determined",
+        "ja": "固く決意した",
+        "note": "過去分詞由来の形容詞"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "perhaps with substantial funding,",
+      "ja": "おそらく多額の資金を持って",
+      "children": [
+       {
+        "role": "M",
+        "en": "substantial",
+        "ja": "かなりの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could use",
+      "ja": "使いうる"
+     },
+     {
+      "role": "O",
+      "en": "a recall",
+      "ja": "リコールを"
+     },
+     {
+      "role": "M",
+      "en": "to punish an official for decisions that are unpopular but entirely lawful.",
+      "ja": "不人気だが完全に合法な決定のことで公職者を罰するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to punish",
+        "ja": "罰するために"
+       },
+       {
+        "role": "O",
+        "en": "an official",
+        "ja": "公職者を"
+       },
+       {
+        "role": "M",
+        "en": "for decisions that are unpopular but entirely lawful",
+        "ja": "〜な決定を理由に",
+        "note": "punish A for B",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are unpopular but entirely lawful",
+          "ja": "不評だがまったく合法な",
+          "note": "decisions を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "unpopular but entirely lawful",
+            "ja": "不人気だが完全に合法"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "could は仮定的な可能性。挿入句の後に could use A to do(A を使って〜する)が来る。",
+    "ja": "固い決意を持つ集団が、おそらくは潤沢な資金を背景に、不人気ではあるが完全に合法な決定を理由に公職者を罰する手段としてリコールを使う恐れがある。",
+    "points": [
+     {
+      "label": "punish A for B",
+      "text": "B は罰の理由",
+      "chapter": "preposition"
+     },
+     {
+      "label": "可能性の could",
+      "text": "「起こりうる」危険を控えめに述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Special elections are expensive and can keep a government in a state of constant campaigning.",
+    "pattern": "SVC + SVOC(主語を共有)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Special elections",
+      "ja": "特別選挙は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "expensive",
+      "ja": "費用がかかる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "can keep",
+      "ja": "保ちうる"
+     },
+     {
+      "role": "O",
+      "en": "a government",
+      "ja": "政府を"
+     },
+     {
+      "role": "C",
+      "en": "in a state of constant campaigning.",
+      "ja": "絶えず選挙運動をしている状態に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of constant campaigning",
+        "ja": "常時の選挙運動の",
+        "note": "state の内容"
+       }
+      ]
+     }
+    ],
+    "structure": "are と can keep の2つの述語が and で並ぶ。keep O C の C は前置詞句。",
+    "ja": "特別選挙は費用がかかるうえ、政府がいつも選挙運動に追われる状態になりかねない。",
+    "points": [
+     {
+      "label": "keep O in a state of",
+      "text": "「O を〜の状態にし続ける」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "campaigning",
+      "text": "動名詞で「選挙運動をすること」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The rules also matter greatly.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The rules",
+      "ja": "規則も"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "matter",
+      "ja": "重要である"
+     },
+     {
+      "role": "M",
+      "en": "greatly.",
+      "ja": "大いに"
+     }
+    ],
+    "structure": "matter は自動詞「重要である」。次の文で理由を示す。",
+    "ja": "規則の中身もまた非常に重要である。",
+    "points": [
+     {
+      "label": "動詞の matter",
+      "text": "「問題になる・大事である」。進行形にしない",
+      "chapter": "verb"
+     },
+     {
+      "label": "greatly",
+      "text": "「非常に」。動詞を強める硬めの副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some places allow a recall only for misconduct, while others permit it for any reason at all, and the second kind is far easier to abuse.",
+    "pattern": "SVO + SVO + SVC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some places",
+      "ja": "一部の地域は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "認める"
+     },
+     {
+      "role": "O",
+      "en": "a recall",
+      "ja": "リコールを"
+     },
+     {
+      "role": "M",
+      "en": "only for misconduct,",
+      "ja": "不正行為の場合にのみ"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "他の地域は"
+     },
+     {
+      "role": "V",
+      "en": "permit",
+      "ja": "許す"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "for any reason at all,",
+      "ja": "どんな理由であっても",
+      "children": [
+       {
+        "role": "M",
+        "en": "at all",
+        "ja": "まったく",
+        "note": "any を強める"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the second kind",
+      "ja": "2番目の種類は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "far easier to abuse.",
+      "ja": "はるかに悪用しやすい",
+      "children": [
+       {
+        "role": "M",
+        "en": "far",
+        "ja": "はるかに",
+        "note": "easier を強調"
+       },
+       {
+        "role": "M",
+        "en": "to abuse",
+        "ja": "悪用するのが",
+        "note": "the second kind が abuse の目的語にあたる"
+       }
+      ]
+     }
+    ],
+    "structure": "while で2種類の制度を対比し、and で後者の欠点を述べる。easy to do の構文で主語が目的語を兼ねる。",
+    "ja": "不正行為があった場合にのみリコールを認める地域もあれば、どんな理由でも認める地域もあり、後者のほうがはるかに悪用されやすい。",
+    "points": [
+     {
+      "label": "far + 比較級",
+      "text": "「はるかに〜」。very は使えない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "A is easy to do",
+      "text": "「A は do しやすい」。It is easy to abuse A と同じ",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Early supporters of the idea expected that recalls would be rare.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early supporters of the idea",
+      "ja": "この考えの初期の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the idea",
+        "ja": "その考えの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "expected",
+      "ja": "予想した"
+     },
+     {
+      "role": "O",
+      "en": "that recalls would be rare.",
+      "ja": "リコールはまれだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "recalls",
+        "ja": "リコールは"
+       },
+       {
+        "role": "V",
+        "en": "would be",
+        "ja": "〜だろう",
+        "note": "will の過去形"
+       },
+       {
+        "role": "C",
+        "en": "rare",
+        "ja": "まれな"
+       }
+      ]
+     }
+    ],
+    "structure": "expect that 節。時制の一致で will が would になる。次の文の In fact と対比される。",
+    "ja": "この制度の初期の支持者は、リコールはめったに起こらないだろうと考えていた。",
+    "points": [
+     {
+      "label": "時制の一致の would",
+      "text": "過去から見た未来",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "expect の意味",
+      "text": "ここは「期待」よりも「予想」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In fact, attempts are fairly common, although most of them fail to collect enough signatures to reach the ballot, and few succeed in removing the official.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In fact,",
+      "ja": "実際には"
+     },
+     {
+      "role": "S",
+      "en": "attempts",
+      "ja": "試みは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "fairly common,",
+      "ja": "かなりよくある"
+     },
+     {
+      "role": "M",
+      "en": "although most of them fail to collect enough signatures to reach the ballot,",
+      "ja": "ただしその大半は投票に持ち込むのに十分な署名を集められない",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だが"
+       },
+       {
+        "role": "S",
+        "en": "most of them",
+        "ja": "その大部分は"
+       },
+       {
+        "role": "V",
+        "en": "fail to collect",
+        "ja": "集められない"
+       },
+       {
+        "role": "O",
+        "en": "enough signatures to reach the ballot",
+        "ja": "投票に至るのに必要な署名を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to reach the ballot",
+          "ja": "投票にかけられるために",
+          "note": "enough と組む不定詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "few",
+      "ja": "〜するものはほとんどない"
+     },
+     {
+      "role": "V",
+      "en": "succeed in removing",
+      "ja": "解任に成功する"
+     },
+     {
+      "role": "O",
+      "en": "the official.",
+      "ja": "その公職者を"
+     }
+    ],
+    "structure": "本来の主節は attempts are fairly common。although 節の中で譲歩し、and の後の few は few (attempts) の意味で、解任成功はほぼないと述べる。",
+    "ja": "実際には、リコールの試みはかなり頻繁にある。もっとも、大半は投票に持ち込めるだけの署名を集められず、公職者の解任に成功するものはほとんどない。",
+    "points": [
+     {
+      "label": "代名詞の few",
+      "text": "名詞を省いた「ほとんど〜ない」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "succeed in -ing",
+      "text": "「〜することに成功する」。to 不定詞は使わない",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Several compromises have been proposed.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several compromises",
+      "ja": "いくつかの妥協案が"
+     },
+     {
+      "role": "V",
+      "en": "have been proposed.",
+      "ja": "提案されてきた"
+     }
+    ],
+    "structure": "現在完了の受動態。次の文で具体案が挙がる。",
+    "ja": "いくつかの折衷案が提案されている。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "have been + 過去分詞。今も案がある状態",
+      "chapter": "voice"
+     },
+     {
+      "label": "compromise",
+      "text": "「妥協(案)」。数えられる名詞として使える",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "A place might forbid recalls during the first months of an official's term, raise the number of signatures required, or require that the petition state a specific cause.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A place",
+      "ja": "ある地域は"
+     },
+     {
+      "role": "V",
+      "en": "might forbid",
+      "ja": "禁じるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "recalls during the first months of an official's term,",
+      "ja": "任期の最初の数か月のリコールを",
+      "children": [
+       {
+        "role": "M",
+        "en": "during the first months of an official's term",
+        "ja": "任期の初めの数か月間の",
+        "children": [
+         {
+          "role": "M",
+          "en": "of an official's term",
+          "ja": "公職者の任期の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "raise",
+      "ja": "引き上げる",
+      "note": "might が共有される"
+     },
+     {
+      "role": "O",
+      "en": "the number of signatures required,",
+      "ja": "必要な署名数を",
+      "children": [
+       {
+        "role": "M",
+        "en": "required",
+        "ja": "必要とされる"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "義務づける",
+      "note": "might が共有される"
+     },
+     {
+      "role": "O",
+      "en": "that the petition state a specific cause.",
+      "ja": "請願に具体的な理由を記すことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the petition",
+        "ja": "請願書は"
+       },
+       {
+        "role": "V",
+        "en": "state",
+        "ja": "明記する",
+        "note": "仮定法現在(原形)"
+       },
+       {
+        "role": "O",
+        "en": "a specific cause",
+        "ja": "具体的な理由を"
+       }
+      ]
+     }
+    ],
+    "structure": "might が forbid, raise, require の3つにかかる。require that の後の state は原形で、-s が付かない。",
+    "ja": "地域によっては、任期の最初の数か月はリコールを禁じたり、必要な署名数を引き上げたり、請願に具体的な理由を明記するよう求めたりすることが考えられる。",
+    "points": [
+     {
+      "label": "仮定法現在",
+      "text": "require that S + 原形。要求を表す動詞の後で主語が3人称でも state",
+      "chapter": "mood"
+     },
+     {
+      "label": "助動詞の共有",
+      "text": "might forbid ..., raise ..., or require と might は1回",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Judges are often excluded, because their rulings may be unpopular for good reasons and should be decided on the law, not on the mood of the public.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Judges",
+      "ja": "裁判官は"
+     },
+     {
+      "role": "V",
+      "en": "are often excluded,",
+      "ja": "しばしば対象外とされる"
+     },
+     {
+      "role": "M",
+      "en": "because their rulings may be unpopular for good reasons and should be decided on the law, not on the mood of the public.",
+      "ja": "その判決は正当な理由で不人気なことがあり、世論の気分ではなく法律に基づいて下されるべきだから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "their rulings",
+        "ja": "裁判官の判決は"
+       },
+       {
+        "role": "V",
+        "en": "may be",
+        "ja": "かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "unpopular for good reasons",
+        "ja": "もっともな理由で不人気"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "should be decided",
+        "ja": "下されるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "on the law",
+        "ja": "法律に基づいて"
+       },
+       {
+        "role": "M",
+        "en": "not on the mood of the public",
+        "ja": "世間の空気ではなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the public",
+          "ja": "世間の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の主節 + because 節。節の主語 their rulings は may be と should be decided の2つを持つ。on A, not on B の対比。",
+    "ja": "裁判官は対象から外されることが多い。判決は正当な理由があっても不評になりうるし、世間の気分ではなく法に基づいて下されるべきだからである。",
+    "points": [
+     {
+      "label": "on A, not on B",
+      "text": "on を繰り返して根拠を対比する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "should be p.p.",
+      "text": "「〜されるべきだ」",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The debate thus turns less on whether citizens should hold officials accountable than on how this should be done.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "論争は"
+     },
+     {
+      "role": "M",
+      "en": "thus",
+      "ja": "したがって"
+     },
+     {
+      "role": "V",
+      "en": "turns",
+      "ja": "かかっている"
+     },
+     {
+      "role": "M",
+      "en": "less on whether citizens should hold officials accountable than on how this should be done.",
+      "ja": "市民が責任を問うべきかより、どう問うべきかに",
+      "children": [
+       {
+        "role": "M",
+        "en": "less on whether citizens should hold officials accountable",
+        "ja": "市民が責任を追及すべきかどうかというより",
+        "children": [
+         {
+          "role": "O",
+          "en": "whether citizens should hold officials accountable",
+          "ja": "公職者の責任を問うべきか",
+          "children": [
+           {
+            "role": "S",
+            "en": "citizens",
+            "ja": "市民が"
+           },
+           {
+            "role": "V",
+            "en": "should hold",
+            "ja": "保つべき"
+           },
+           {
+            "role": "O",
+            "en": "officials",
+            "ja": "公職者を"
+           },
+           {
+            "role": "C",
+            "en": "accountable",
+            "ja": "責任ある状態に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "than on how this should be done",
+        "ja": "それをどう行うべきかに",
+        "children": [
+         {
+          "role": "O",
+          "en": "how this should be done",
+          "ja": "どのようにすべきか",
+          "children": [
+           {
+            "role": "S",
+            "en": "this",
+            "ja": "このことが"
+           },
+           {
+            "role": "V",
+            "en": "should be done",
+            "ja": "行われるべき"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "turn on は「〜しだいである・〜が争点になる」。less on A than on B は「A よりむしろ B に」。",
+    "ja": "したがって論争の焦点は、市民が公職者の責任を問うべきかどうかよりも、どのように問うべきかにある。",
+    "points": [
+     {
+      "label": "less A than B",
+      "text": "「A というより B」。重点は B",
+      "chapter": "comparison"
+     },
+     {
+      "label": "hold O accountable",
+      "text": "「O に責任を取らせる」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "A recall that is hard to start protects officials from abuse, but one that is too hard to start may leave voters waiting for the next election.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A recall that is hard to start",
+      "ja": "始めにくいリコールは",
+      "children": [
+       {
+        "role": "M",
+        "en": "that is hard to start",
+        "ja": "開始するのが難しい",
+        "note": "recall を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "hard to start",
+          "ja": "始めにくい"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "protects",
+      "ja": "守る"
+     },
+     {
+      "role": "O",
+      "en": "officials",
+      "ja": "公職者を"
+     },
+     {
+      "role": "M",
+      "en": "from abuse,",
+      "ja": "濫用から"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "one that is too hard to start",
+      "ja": "始めるのが難しすぎるものは",
+      "children": [
+       {
+        "role": "S",
+        "en": "one",
+        "ja": "もの",
+        "note": "recall の代わり"
+       },
+       {
+        "role": "M",
+        "en": "that is too hard to start",
+        "ja": "難しすぎて始められない",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "too hard to start",
+          "ja": "始めるのが難しすぎる"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may leave",
+      "ja": "放置するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "voters",
+      "ja": "有権者を"
+     },
+     {
+      "role": "C",
+      "en": "waiting for the next election.",
+      "ja": "次の選挙を待つ状態に",
+      "children": [
+       {
+        "role": "V",
+        "en": "waiting for",
+        "ja": "待っている"
+       },
+       {
+        "role": "O",
+        "en": "the next election",
+        "ja": "次の選挙を"
+       }
+      ]
+     }
+    ],
+    "structure": "but で「難しい」と「難しすぎる」の結果を対比する。leave O doing は「O を〜したままにする」。",
+    "ja": "始めるのが難しいリコール制度は公職者を濫用から守るが、難しすぎれば、有権者は次の選挙を待つしかなくなるかもしれない。",
+    "points": [
+     {
+      "label": "leave O -ing",
+      "text": "「O が〜している状態のままにする」",
+      "chapter": "participle"
+     },
+     {
+      "label": "hard と too hard",
+      "text": "too を付けると「度を越している」という否定的な意味になる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Whatever the design, the rules must be clear enough that voters can understand them.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Whatever the design,",
+      "ja": "制度の形がどうであれ",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whatever",
+        "ja": "何であろうと",
+        "note": "後ろに may be が省略された譲歩"
+       },
+       {
+        "role": "S",
+        "en": "the design",
+        "ja": "設計が"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the rules",
+      "ja": "規則は"
+     },
+     {
+      "role": "V",
+      "en": "must be",
+      "ja": "でなければならない"
+     },
+     {
+      "role": "C",
+      "en": "clear enough that voters can understand them.",
+      "ja": "有権者が理解できるほど明確",
+      "children": [
+       {
+        "role": "M",
+        "en": "enough",
+        "ja": "十分に"
+       },
+       {
+        "role": "M",
+        "en": "that voters can understand them",
+        "ja": "有権者が理解できるほど",
+        "note": "enough の程度を示す",
+        "children": [
+         {
+          "role": "S",
+          "en": "voters",
+          "ja": "有権者が"
+         },
+         {
+          "role": "V",
+          "en": "can understand",
+          "ja": "理解できる"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらを",
+          "note": "the rules"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Whatever the design (may be) が譲歩。clear enough that S can は「〜できるほど明快」で、enough to do の that 節版。",
+    "ja": "どのような仕組みであっても、規則は有権者が理解できるくらい明確でなければならない。",
+    "points": [
+     {
+      "label": "whatever + 名詞の譲歩",
+      "text": "be 動詞を省いて「〜がどうであれ」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "形容詞 + enough that",
+      "text": "「とても〜なので…できる」。enough for voters to understand と同じ",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

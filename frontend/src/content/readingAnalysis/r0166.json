@@ -1,0 +1,1758 @@
+{
+ "id": "r0166",
+ "paragraphs": [
+  [
+   {
+    "en": "In many wealthy countries, it may seem that fresh food is available everywhere.",
+    "pattern": "It seems that 節(第1文型の形)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many wealthy countries,",
+      "ja": "多くの豊かな国では"
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(後ろの that 節を指す)",
+      "note": "it seems that の it"
+     },
+     {
+      "role": "V",
+      "en": "may seem",
+      "ja": "思われるかもしれない"
+     },
+     {
+      "role": "真S",
+      "en": "that fresh food is available everywhere.",
+      "ja": "新鮮な食料はどこでも手に入る、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "fresh food",
+        "ja": "新鮮な食品は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "available",
+        "ja": "手に入る"
+       },
+       {
+        "role": "M",
+        "en": "everywhere",
+        "ja": "どこでも"
+       }
+      ]
+     }
+    ],
+    "structure": "it may seem that S V「S は V のように思えるかもしれない」。次の文の However で「実はそうではない」とひっくり返す前置き。",
+    "ja": "多くの豊かな国では、新鮮な食べ物はどこでも手に入るように思えるかもしれない。",
+    "points": [
+     {
+      "label": "It seems that",
+      "text": "主語の it は訳さない。Fresh food may seem to be available everywhere. と言い換えられる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "譲歩の may",
+      "text": "「〜と思えるかもしれない(が、しかし)」と、後ろの反論を予告する使い方",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "However, researchers have identified areas known as food deserts, where residents have difficulty buying affordable, healthy food.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have identified",
+      "ja": "突き止めてきた"
+     },
+     {
+      "role": "O",
+      "en": "areas known as food deserts, where residents have difficulty buying affordable, healthy food.",
+      "ja": "住民が手ごろで健康的な食料を買うのに苦労する、フードデザートと呼ばれる地域を",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as food deserts",
+        "ja": "フードデザートとして知られる",
+        "note": "areas を後ろから修飾する過去分詞"
+       },
+       {
+        "role": "M",
+        "en": "where residents have difficulty buying affordable, healthy food",
+        "ja": "そこでは住民が買うのに苦労する",
+        "note": "地域を説明する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "residents",
+          "ja": "住民は"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "difficulty",
+          "ja": "苦労を"
+         },
+         {
+          "role": "M",
+          "en": "buying affordable, healthy food",
+          "ja": "手ごろで体によい食品を買うのに",
+          "note": "have difficulty (in) doing"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "目的語 areas に「known as ...」と「, where ...」の2つの説明が続く。food deserts が本文の中心語なので定義が where 節にある。",
+    "ja": "しかし研究者は、住民が手ごろな値段の健康的な食品を買うのに苦労する「フードデザート(食の砂漠)」と呼ばれる地域があることを明らかにしてきた。",
+    "points": [
+     {
+      "label": "have difficulty doing",
+      "text": "「〜するのに苦労する」。doing の前の in はふつう省く。to do は使わない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "コンマで並ぶ形容詞",
+      "text": "affordable, healthy はどちらも food を同じ重みで修飾し、「安くて、しかも健康的な」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "These areas are often found in low-income urban neighborhoods and in rural regions where the nearest supermarket may be many kilometers away.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These areas",
+      "ja": "これらの地域は"
+     },
+     {
+      "role": "V",
+      "en": "are often found",
+      "ja": "しばしば見られる"
+     },
+     {
+      "role": "M",
+      "en": "in low-income urban neighborhoods and in rural regions where the nearest supermarket may be many kilometers away.",
+      "ja": "低所得の都市部の地区や、最寄りのスーパーが何キロも離れているかもしれない農村地域に",
+      "children": [
+       {
+        "role": "M",
+        "en": "in low-income urban neighborhoods",
+        "ja": "低所得の都市部の地区に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "in rural regions",
+        "ja": "地方の地域に"
+       },
+       {
+        "role": "M",
+        "en": "where the nearest supermarket may be many kilometers away",
+        "ja": "そこでは一番近いスーパーが何キロも先かもしれない",
+        "note": "rural regions を限定する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "the nearest supermarket",
+          "ja": "一番近いスーパーが"
+         },
+         {
+          "role": "V",
+          "en": "may be",
+          "ja": "あるかもしれない"
+         },
+         {
+          "role": "M",
+          "en": "many kilometers away",
+          "ja": "何キロも離れた所に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "in A and in B の並列。in が繰り返されているので2か所だと分かる。where 節がかかるのは rural regions だけ。",
+    "ja": "こうした地域は、都市の低所得者層が住む地区や、最寄りのスーパーが何キロも先ということもある農村部によく見られる。",
+    "points": [
+     {
+      "label": "制限用法の where",
+      "text": "コンマなしの where 節は「どんな農村地域か」を絞り込む",
+      "chapter": "relative"
+     },
+     {
+      "label": "距離 + away",
+      "text": "many kilometers away は「何キロも離れて」。距離を away の前に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "People living in food deserts often rely on convenience stores and fast-food restaurants, which mostly sell processed food that is high in sugar, salt, and fat.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People living in food deserts",
+      "ja": "フードデザートに住む人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "living in food deserts",
+        "ja": "食の砂漠に暮らしている",
+        "note": "People を後ろから修飾する現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "often rely on",
+      "ja": "しばしば頼る",
+      "note": "rely on で1つの動詞の働き"
+     },
+     {
+      "role": "O",
+      "en": "convenience stores and fast-food restaurants, which mostly sell processed food that is high in sugar, salt, and fat.",
+      "ja": "コンビニやファストフード店に(そうした店は主に糖分・塩分・脂肪の多い加工食品を売る)",
+      "children": [
+       {
+        "role": "M",
+        "en": "which mostly sell processed food that is high in sugar, salt, and fat",
+        "ja": "それらの店は主に〜を売っている",
+        "note": "非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらは",
+          "note": "先行詞は stores and restaurants"
+         },
+         {
+          "role": "V",
+          "en": "mostly sell",
+          "ja": "主に売る"
+         },
+         {
+          "role": "O",
+          "en": "processed food that is high in sugar, salt, and fat",
+          "ja": "糖分・塩分・脂肪の多い加工食品を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that is high in sugar, salt, and fat",
+            "ja": "〜を多く含む(that が S、is が V、high が C)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は People living in food deserts まで。living は述語ではない。目的語の後に which 節、その中にさらに that 節がある入れ子。",
+    "ja": "フードデザートに住む人々は、コンビニやファストフード店に頼ることが多いが、そうした店で売られているのは主に糖分・塩分・脂肪の多い加工食品だ。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "people living = people who live。分詞のかたまりが長いので名詞の後ろに置く",
+      "chapter": "participle"
+     },
+     {
+      "label": "be high in",
+      "text": "「〜を多く含む」。反対は be low in",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Researchers often measure food access by calculating how far residents live from the nearest large grocery store and whether they have access to a car.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "measure",
+      "ja": "測る"
+     },
+     {
+      "role": "O",
+      "en": "food access",
+      "ja": "食料の手に入りやすさを"
+     },
+     {
+      "role": "M",
+      "en": "by calculating how far residents live from the nearest large grocery store and whether they have access to a car.",
+      "ja": "住民が最寄りの大型食料品店からどれだけ離れて住み、車を使えるかを算出することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "by calculating",
+        "ja": "計算することによって"
+       },
+       {
+        "role": "O",
+        "en": "how far residents live from the nearest large grocery store",
+        "ja": "住民がどのくらい遠くに住んでいるか",
+        "note": "間接疑問の1つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "how far",
+          "ja": "どれほど遠くに"
+         },
+         {
+          "role": "S",
+          "en": "residents",
+          "ja": "住民が"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "住む"
+         },
+         {
+          "role": "M",
+          "en": "from the nearest large grocery store",
+          "ja": "最寄りの大型食料品店から"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "whether they have access to a car",
+        "ja": "車を利用できるかどうか",
+        "note": "calculating の2つ目の目的語",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "住民が"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "access to a car",
+          "ja": "車を使える状況を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by calculating の目的語が2つ。how far ...(どれだけ遠いか)と whether ...(車があるか)。どちらも疑問の意味を持つ名詞節。",
+    "ja": "研究者は、住民が最寄りの大型食料品店からどれくらい離れた所に住んでいるか、また車を使えるかどうかを調べて、食料の手に入りやすさを測ることが多い。",
+    "points": [
+     {
+      "label": "how far の名詞節",
+      "text": "how far はひとまとまりで節の先頭に置き、後ろは S V の順",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "whether の名詞節",
+      "text": "「〜かどうか」。if でも言えるが、and で並べる目的語では whether が明確",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Several factors contribute to the creation of food deserts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several factors",
+      "ja": "いくつかの要因が"
+     },
+     {
+      "role": "V",
+      "en": "contribute to",
+      "ja": "一因となる",
+      "note": "contribute to で「〜の原因の一部になる」"
+     },
+     {
+      "role": "O",
+      "en": "the creation of food deserts.",
+      "ja": "フードデザートの形成に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of food deserts",
+        "ja": "フードデザートの",
+        "note": "creation の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の主題文。以下、店の出店方針、地方の小売店の閉店などの要因が並ぶ。",
+    "ja": "フードデザートが生まれる背景には、いくつかの要因がある。",
+    "points": [
+     {
+      "label": "contribute to",
+      "text": "「貢献する」だけでなく、悪い結果の「一因になる」にも使う。to は前置詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "名詞構文",
+      "text": "the creation of food deserts は「フードデザートが作り出されること」と文のように読む",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Large supermarket chains tend to open stores in areas where they expect high profits, and they may avoid poorer neighborhoods.",
+    "pattern": "第3文型(SVO) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Large supermarket chains",
+      "ja": "大手スーパーチェーンは"
+     },
+     {
+      "role": "V",
+      "en": "tend to open",
+      "ja": "開く傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "stores",
+      "ja": "店を"
+     },
+     {
+      "role": "M",
+      "en": "in areas where they expect high profits,",
+      "ja": "高い利益が見込める地域に",
+      "children": [
+       {
+        "role": "M",
+        "en": "where they expect high profits",
+        "ja": "そこで高い利益を期待する",
+        "note": "areas を限定する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "チェーンは"
+         },
+         {
+          "role": "V",
+          "en": "expect",
+          "ja": "見込む"
+         },
+         {
+          "role": "O",
+          "en": "high profits",
+          "ja": "大きな利益を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "may avoid",
+      "ja": "避けることがある"
+     },
+     {
+      "role": "O",
+      "en": "poorer neighborhoods.",
+      "ja": "より貧しい地区を"
+     }
+    ],
+    "structure": "and で2つの節を結ぶ重文。「儲かる所には出す」と「貧しい所は避ける」が表裏の関係。",
+    "ja": "大手スーパーチェーンは、大きな利益が見込める地域に出店する傾向があり、貧しい地区を避けることがある。",
+    "points": [
+     {
+      "label": "tend to do",
+      "text": "「〜しがちだ」。一般的な傾向を述べる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比較級 poorer",
+      "text": "相手を示さない比較級は「比較的〜な」。poor と直接言うのを和らげる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In rural areas, small local shops have closed as more people drive to large stores in nearby towns.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In rural areas,",
+      "ja": "農村部では"
+     },
+     {
+      "role": "S",
+      "en": "small local shops",
+      "ja": "地元の小さな店は"
+     },
+     {
+      "role": "V",
+      "en": "have closed",
+      "ja": "閉店してきた",
+      "note": "自動詞の close"
+     },
+     {
+      "role": "M",
+      "en": "as more people drive to large stores in nearby towns.",
+      "ja": "より多くの人が近くの町の大型店へ車で行くにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて/〜ので"
+       },
+       {
+        "role": "S",
+        "en": "more people",
+        "ja": "より多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "drive",
+        "ja": "車で行く"
+       },
+       {
+        "role": "M",
+        "en": "to large stores in nearby towns",
+        "ja": "近くの町の大型店まで",
+        "children": [
+         {
+          "role": "M",
+          "en": "in nearby towns",
+          "ja": "近くの町にある",
+          "note": "stores を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は shops have closed。as 節が閉店の背景を述べる。",
+    "ja": "農村部では、近くの町の大型店へ車で出かける人が増えるにつれ、地元の小さな商店が閉店してきた。",
+    "points": [
+     {
+      "label": "as の意味",
+      "text": "more を含む as 節は「〜が増えるにつれて」と変化の並行を表すことが多い。理由の意味も重なる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "自動詞の close",
+      "text": "「(店が)閉まる」。目的語がないので受動態にしなくてよい",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "This leaves elderly residents and those without cars in a difficult position.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは",
+      "note": "前の文の「店の閉店」"
+     },
+     {
+      "role": "V",
+      "en": "leaves",
+      "ja": "〜の状態に置く"
+     },
+     {
+      "role": "O",
+      "en": "elderly residents and those without cars",
+      "ja": "高齢の住民と車のない人々を",
+      "children": [
+       {
+        "role": "M",
+        "en": "without cars",
+        "ja": "車を持たない",
+        "note": "those を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "in a difficult position.",
+      "ja": "難しい立場に"
+     }
+    ],
+    "structure": "leave O in a ... position「O を〜な状況に置く」。前置詞句が補語の働きをする。This が無生物主語。",
+    "ja": "そのため、高齢の住民や車を持たない人は困った状況に置かれる。",
+    "points": [
+     {
+      "label": "leave の第5文型",
+      "text": "「O を C のままにする」。結果としてその状態になる、という意味",
+      "chapter": "sentence"
+     },
+     {
+      "label": "those without cars",
+      "text": "those は people の意味。without cars = who do not have cars",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Public transportation, if it exists at all, may not run frequently enough to make shopping trips practical.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Public transportation,",
+      "ja": "公共交通は"
+     },
+     {
+      "role": "挿入",
+      "en": "if it exists at all,",
+      "ja": "そもそもあったとしても",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "〜としても",
+        "note": "even if に近い"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが"
+       },
+       {
+        "role": "V",
+        "en": "exists",
+        "ja": "存在する"
+       },
+       {
+        "role": "M",
+        "en": "at all",
+        "ja": "そもそも"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may not run",
+      "ja": "運行していないかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "frequently enough",
+      "ja": "十分に頻繁には"
+     },
+     {
+      "role": "M",
+      "en": "to make shopping trips practical.",
+      "ja": "買い物の行き来を現実的にするほど",
+      "children": [
+       {
+        "role": "V",
+        "en": "to make",
+        "ja": "〜にする",
+        "note": "enough to do"
+       },
+       {
+        "role": "O",
+        "en": "shopping trips",
+        "ja": "買い物に出かけることを"
+       },
+       {
+        "role": "C",
+        "en": "practical",
+        "ja": "実行可能な"
+       }
+      ]
+     }
+    ],
+    "structure": "主語と動詞の間に if 節が挿入されている。enough の後の to make は make O C の第5文型。",
+    "ja": "公共交通機関は、そもそもあったとしても、買い物に通うのが現実的になるほど頻繁には走っていないかもしれない。",
+    "points": [
+     {
+      "label": "if ... at all",
+      "text": "「仮にあるとしての話だが」と、存在そのものを疑う言い方。at all が強調する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "副詞 + enough to do",
+      "text": "「〜できるほど十分に…」。not があるので「…でないので〜できない」という意味になる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Even when stores exist in poorer neighborhoods, the selection of fresh fruit and vegetables is often limited, and prices may be higher than in suburban supermarkets because small shops cannot buy in large quantities.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Even when stores exist in poorer neighborhoods,",
+      "ja": "貧しい地区に店があるときでも",
+      "children": [
+       {
+        "role": "接",
+        "en": "Even when",
+        "ja": "〜のときでさえ"
+       },
+       {
+        "role": "S",
+        "en": "stores",
+        "ja": "店が"
+       },
+       {
+        "role": "V",
+        "en": "exist",
+        "ja": "ある"
+       },
+       {
+        "role": "M",
+        "en": "in poorer neighborhoods",
+        "ja": "貧しい地区に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the selection of fresh fruit and vegetables",
+      "ja": "新鮮な果物と野菜の品ぞろえは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of fresh fruit and vegetables",
+        "ja": "生鮮青果の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is often limited,",
+      "ja": "限られていることが多い"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "prices",
+      "ja": "価格は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "higher than in suburban supermarkets",
+      "ja": "郊外のスーパーより高い",
+      "children": [
+       {
+        "role": "M",
+        "en": "than in suburban supermarkets",
+        "ja": "郊外のスーパーでの価格より",
+        "note": "than の後に they are が省略"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because small shops cannot buy in large quantities.",
+      "ja": "小さな店は大量に仕入れられないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "small shops",
+        "ja": "小規模な店は"
+       },
+       {
+        "role": "V",
+        "en": "cannot buy",
+        "ja": "仕入れられない"
+       },
+       {
+        "role": "M",
+        "en": "in large quantities",
+        "ja": "大量に"
+       }
+      ]
+     }
+    ],
+    "structure": "Even when 節の後に主節が2つ(品ぞろえが限られる / 値段が高い)。because 節は後半の「高い」の理由。",
+    "ja": "貧しい地区に店があっても、新鮮な果物や野菜の品ぞろえは限られていることが多く、小さな店は大量に仕入れられないため、値段が郊外のスーパーより高いこともある。",
+    "points": [
+     {
+      "label": "than in ...",
+      "text": "higher than (they are) in ... と補う。同じ「価格」を場所で比べる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "in large quantities",
+      "text": "「大量に」。buy の目的語を書かなくても「仕入れる」と分かる",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The consequences for health can be serious.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The consequences for health",
+      "ja": "健康への影響は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for health",
+        "ja": "健康に対する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "serious.",
+      "ja": "深刻に"
+     }
+    ],
+    "structure": "第3段落の主題文。問題の「原因」から「結果」へ話が移る。",
+    "ja": "健康への影響は深刻になりうる。",
+    "points": [
+     {
+      "label": "consequence",
+      "text": "「(原因から生じる)結果、影響」。悪い結果を指すことが多い",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Studies have found that people in food deserts are more likely to suffer from obesity, diabetes, and heart disease.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that people in food deserts are more likely to suffer from obesity, diabetes, and heart disease.",
+      "ja": "フードデザートの人々は肥満、糖尿病、心臓病にかかりやすい、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people in food deserts",
+        "ja": "食の砂漠の人々は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in food deserts",
+          "ja": "フードデザートにいる"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "more likely to suffer from obesity, diabetes, and heart disease",
+        "ja": "肥満・糖尿病・心臓病を患う可能性がより高い",
+        "children": [
+         {
+          "role": "M",
+          "en": "to suffer from obesity, diabetes, and heart disease",
+          "ja": "〜に苦しむ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have found [that S are more likely to do]。3つの病名は suffer from の目的語。",
+    "ja": "研究により、フードデザートに住む人々は、肥満や糖尿病、心臓病になりやすいことが分かっている。",
+    "points": [
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」。more を付けると「ほかの地域の人より〜しやすい」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "suffer from",
+      "text": "「(病気を)患う」。from が必要",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "However, some researchers argue that the relationship is more complicated.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the relationship is more complicated.",
+      "ja": "その関係はもっと複雑だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the relationship",
+        "ja": "その関係は",
+        "note": "食の環境と健康の関係"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more complicated",
+        "ja": "より複雑な"
+       }
+      ]
+     }
+    ],
+    "structure": "However で反論を導入する。「店が遠い → 不健康」という単純な図式への疑問。",
+    "ja": "しかし、両者の関係はもっと複雑だと主張する研究者もいる。",
+    "points": [
+     {
+      "label": "比較の相手の省略",
+      "text": "more complicated は「前の文で述べたより」という意味。than 以下は文脈で補う",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "They point out that even when a new supermarket opens in a food desert, residents' eating habits do not always change.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that even when a new supermarket opens in a food desert, residents' eating habits do not always change.",
+      "ja": "フードデザートに新しいスーパーが開いても、住民の食習慣が必ず変わるわけではない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "even when a new supermarket opens in a food desert",
+        "ja": "新しいスーパーが開店したとしても",
+        "children": [
+         {
+          "role": "接",
+          "en": "even when",
+          "ja": "〜でさえ"
+         },
+         {
+          "role": "S",
+          "en": "a new supermarket",
+          "ja": "新しいスーパーが"
+         },
+         {
+          "role": "V",
+          "en": "opens",
+          "ja": "開店する"
+         },
+         {
+          "role": "M",
+          "en": "in a food desert",
+          "ja": "食の砂漠に"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "residents' eating habits",
+        "ja": "住民の食習慣は"
+       },
+       {
+        "role": "V",
+        "en": "do not always change",
+        "ja": "常に変わるとは限らない"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節は「even when 節 + 主節」。change は自動詞。",
+    "ja": "彼らは、フードデザートに新しいスーパーができても、住民の食生活が変わるとは限らないと指摘する。",
+    "points": [
+     {
+      "label": "部分否定 not always",
+      "text": "「いつも〜とは限らない」。「決して変わらない」(never)ではない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "名詞の所有格",
+      "text": "residents' は複数形 + アポストロフィで「住民たちの」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Price, cooking skills, and food preferences also play an important role in what people choose to eat.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Price, cooking skills, and food preferences",
+      "ja": "価格、料理の腕、食の好みも"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "play",
+      "ja": "果たす"
+     },
+     {
+      "role": "O",
+      "en": "an important role",
+      "ja": "重要な役割を"
+     },
+     {
+      "role": "M",
+      "en": "in what people choose to eat.",
+      "ja": "人々が何を食べることを選ぶかにおいて",
+      "children": [
+       {
+        "role": "O",
+        "en": "what",
+        "ja": "何を",
+        "note": "to eat の目的語"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "choose to eat",
+        "ja": "食べると決める"
+       }
+      ]
+     }
+    ],
+    "structure": "play a role in ...。in の後ろは what 節(間接疑問)で、「何を食べるかを選ぶこと」。",
+    "ja": "値段、料理の腕前、食べ物の好みも、人が何を食べるかを大きく左右する。",
+    "points": [
+     {
+      "label": "前置詞 + what 節",
+      "text": "what 節は名詞の働きなので in の目的語になれる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "3語の並列主語",
+      "text": "A, B, and C は複数扱いなので play(s なし)",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Time is another factor.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Time",
+      "ja": "時間は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "another factor.",
+      "ja": "もう1つの要因"
+     }
+    ],
+    "structure": "短い文で次の要因を予告し、次の文で説明する。",
+    "ja": "時間もまた1つの要因だ。",
+    "points": [
+     {
+      "label": "another",
+      "text": "「もう1つの」。価格などに続けて追加する合図",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "People who work long hours or several jobs may not have the time or energy to prepare meals from fresh ingredients, even when such ingredients are available nearby.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People who work long hours or several jobs",
+      "ja": "長時間働いたり、複数の仕事を持ったりする人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who work long hours or several jobs",
+        "ja": "長時間労働や掛け持ちをする",
+        "note": "People を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その人たちは)"
+         },
+         {
+          "role": "V",
+          "en": "work",
+          "ja": "働く"
+         },
+         {
+          "role": "M",
+          "en": "long hours",
+          "ja": "長時間"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "または"
+         },
+         {
+          "role": "O",
+          "en": "several jobs",
+          "ja": "いくつもの仕事を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may not have",
+      "ja": "持っていないかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the time or energy to prepare meals from fresh ingredients,",
+      "ja": "生の食材から食事を作る時間や気力を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to prepare meals from fresh ingredients",
+        "ja": "新鮮な材料から料理するための",
+        "note": "time or energy を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "to prepare",
+          "ja": "用意する"
+         },
+         {
+          "role": "O",
+          "en": "meals",
+          "ja": "食事を"
+         },
+         {
+          "role": "M",
+          "en": "from fresh ingredients",
+          "ja": "生鮮の材料から"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even when such ingredients are available nearby.",
+      "ja": "そうした食材が近くで手に入るときでさえ",
+      "children": [
+       {
+        "role": "接",
+        "en": "even when",
+        "ja": "〜でも"
+       },
+       {
+        "role": "S",
+        "en": "such ingredients",
+        "ja": "そのような食材が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "available",
+        "ja": "入手できる"
+       },
+       {
+        "role": "M",
+        "en": "nearby",
+        "ja": "近くで"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は jobs まで長い。may not have が主節の動詞。the time or energy に to prepare が後ろからかかる。",
+    "ja": "長時間働いたり仕事を掛け持ちしたりしている人は、たとえ近くで新鮮な食材が手に入っても、それを使って料理をする時間や気力がないかもしれない。",
+    "points": [
+     {
+      "label": "work long hours / several jobs",
+      "text": "long hours は副詞的に「長時間」、several jobs は「複数の仕事をする」。work の後ろが2通りの形",
+      "chapter": "verb"
+     },
+     {
+      "label": "the time to do",
+      "text": "「〜する時間」。形容詞的用法の不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Communities have tried various solutions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Communities",
+      "ja": "地域社会は"
+     },
+     {
+      "role": "V",
+      "en": "have tried",
+      "ja": "試してきた"
+     },
+     {
+      "role": "O",
+      "en": "various solutions.",
+      "ja": "さまざまな解決策を"
+     }
+    ],
+    "structure": "第4段落の主題文。以下に対策の例が並ぶ。",
+    "ja": "各地の地域社会は、さまざまな解決策を試みてきた。",
+    "points": [
+     {
+      "label": "try + 名詞",
+      "text": "「(方法を)試してみる」。まだ成功したとは言っていない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have offered tax benefits to supermarkets that open in underserved areas.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "いくつかの市は"
+     },
+     {
+      "role": "V",
+      "en": "have offered",
+      "ja": "提供してきた"
+     },
+     {
+      "role": "O",
+      "en": "tax benefits",
+      "ja": "税の優遇を"
+     },
+     {
+      "role": "M",
+      "en": "to supermarkets that open in underserved areas.",
+      "ja": "十分なサービスのない地域に出店するスーパーに",
+      "children": [
+       {
+        "role": "M",
+        "en": "that open in underserved areas",
+        "ja": "〜に開店する",
+        "note": "supermarkets を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "open",
+          "ja": "開店する"
+         },
+         {
+          "role": "M",
+          "en": "in underserved areas",
+          "ja": "店などが不足している地域に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "offer A to B「B に A を提供する」。that 節は「どのスーパーか」を限定する。",
+    "ja": "食料品店が足りない地域に出店するスーパーに税の優遇を与えている市もある。",
+    "points": [
+     {
+      "label": "offer A to B",
+      "text": "offer supermarkets tax benefits の語順にもできる。相手が長いので to で後ろに置いている",
+      "chapter": "sentence"
+     },
+     {
+      "label": "underserved",
+      "text": "under-(不十分)+ serve の過去分詞で「サービスが行き届いていない」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Others support farmers' markets or mobile shops that travel to different neighborhoods on a regular schedule.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの市は",
+      "note": "Other cities の意味"
+     },
+     {
+      "role": "V",
+      "en": "support",
+      "ja": "支援する"
+     },
+     {
+      "role": "O",
+      "en": "farmers' markets or mobile shops that travel to different neighborhoods on a regular schedule.",
+      "ja": "定期的にいろいろな地区を回る移動販売や農産物の直売市を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that travel to different neighborhoods on a regular schedule",
+        "ja": "定期的に各地区を回る",
+        "note": "mobile shops を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "travel",
+          "ja": "移動する"
+         },
+         {
+          "role": "M",
+          "en": "to different neighborhoods",
+          "ja": "さまざまな地区へ"
+         },
+         {
+          "role": "M",
+          "en": "on a regular schedule",
+          "ja": "決まった日程で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "support の目的語が A or B。that 節は直前の mobile shops を修飾すると読むのが自然(移動するのは移動販売)。",
+    "ja": "ほかにも、農家の直売市や、決まった日程で各地区を回る移動販売を支援する市もある。",
+    "points": [
+     {
+      "label": "farmers' markets",
+      "text": "「農家たちの市場」で、生産者が直接売る市",
+      "chapter": "noun"
+     },
+     {
+      "label": "on a ... schedule",
+      "text": "「〜な予定で」。前置詞は on",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Community gardens, where residents grow their own vegetables, have also become popular.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Community gardens,",
+      "ja": "地域の共同菜園も"
+     },
+     {
+      "role": "M",
+      "en": "where residents grow their own vegetables,",
+      "ja": "そこで住民が自分の野菜を育てる",
+      "children": [
+       {
+        "role": "M",
+        "en": "where",
+        "ja": "そこで",
+        "note": "gardens を受ける非制限用法の関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "residents",
+        "ja": "住民が"
+       },
+       {
+        "role": "V",
+        "en": "grow",
+        "ja": "育てる"
+       },
+       {
+        "role": "O",
+        "en": "their own vegetables",
+        "ja": "自分たちの野菜を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have also become",
+      "ja": "〜にもなってきた"
+     },
+     {
+      "role": "C",
+      "en": "popular.",
+      "ja": "人気に"
+     }
+    ],
+    "structure": "主語と動詞の間にコンマで挟まれた where 節がある。外して読むと Community gardens have also become popular.",
+    "ja": "住民が自分たちの野菜を育てる地域の共同菜園も、人気を集めるようになっている。",
+    "points": [
+     {
+      "label": "挿入された非制限の where",
+      "text": "菜園がどんなものかの説明を足すだけで、限定はしていない",
+      "chapter": "relative"
+     },
+     {
+      "label": "become + 形容詞",
+      "text": "have become popular は「人気になって今もそう」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Experts say that the most successful programs combine better access to fresh food with education about nutrition and cooking.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べている"
+     },
+     {
+      "role": "O",
+      "en": "that the most successful programs combine better access to fresh food with education about nutrition and cooking.",
+      "ja": "最も成功している取り組みは、新鮮な食料を手に入れやすくすることと、栄養や料理の教育を組み合わせている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the most successful programs",
+        "ja": "最も成果を上げている取り組みは"
+       },
+       {
+        "role": "V",
+        "en": "combine",
+        "ja": "組み合わせる"
+       },
+       {
+        "role": "O",
+        "en": "better access to fresh food",
+        "ja": "生鮮食品へのよりよい入手手段を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to fresh food",
+          "ja": "新鮮な食品への"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "with education about nutrition and cooking",
+        "ja": "栄養と料理についての教育と",
+        "children": [
+         {
+          "role": "M",
+          "en": "about nutrition and cooking",
+          "ja": "栄養と料理についての"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "combine A with B「A と B を組み合わせる」。with が出たら相手の B だと分かる。",
+    "ja": "専門家によれば、最も効果を上げている取り組みは、新鮮な食品を手に入れやすくすることと、栄養や料理に関する教育とを組み合わせたものだという。",
+    "points": [
+     {
+      "label": "combine A with B",
+      "text": "A が長くても with を目印に区切る",
+      "chapter": "preposition"
+     },
+     {
+      "label": "最上級",
+      "text": "the most successful は「数ある取り組みの中で最も成功している」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Online grocery delivery has also been suggested as a solution, and some governments now allow people who receive food assistance to use it for online orders.",
+    "pattern": "受動態の SV + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Online grocery delivery",
+      "ja": "食料品のネット宅配も"
+     },
+     {
+      "role": "M",
+      "en": "has also been suggested as a solution,",
+      "ja": "解決策として提案されてきた",
+      "children": [
+       {
+        "role": "V",
+        "en": "has also been suggested",
+        "ja": "また提案されている",
+        "note": "現在完了の受動態"
+       },
+       {
+        "role": "M",
+        "en": "as a solution",
+        "ja": "解決策として"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some governments",
+      "ja": "一部の政府は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "認めている"
+     },
+     {
+      "role": "O",
+      "en": "people who receive food assistance",
+      "ja": "食料支援を受ける人が",
+      "children": [
+       {
+        "role": "M",
+        "en": "who receive food assistance",
+        "ja": "食料の援助を受けている",
+        "note": "people を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "receive",
+          "ja": "受け取る"
+         },
+         {
+          "role": "O",
+          "en": "food assistance",
+          "ja": "食料支援を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "to use it for online orders.",
+      "ja": "それをネット注文に使うことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to use",
+        "ja": "使うことを"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "food assistance"
+       },
+       {
+        "role": "M",
+        "en": "for online orders",
+        "ja": "オンライン注文に"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文を結ぶ。後半は allow O to do で、O に who 節が付いているので to use まで離れている。",
+    "ja": "食料品のオンライン宅配も解決策として提案されており、現在では、食料支援を受けている人がその支援をネット注文に使えるようにしている政府もある。",
+    "points": [
+     {
+      "label": "allow O to do の離れた形",
+      "text": "allow の後は「人」と「to do」の2つを探す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "it の指す内容",
+      "text": "直前の food assistance(支援の給付)を指し、online delivery ではない",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

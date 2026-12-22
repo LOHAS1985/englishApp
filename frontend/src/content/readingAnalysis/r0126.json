@@ -1,0 +1,691 @@
+{
+ "id": "r0126",
+ "paragraphs": [
+  [
+   {
+    "en": "Every day, restaurants, bakeries, and supermarkets throw away large amounts of food that is still safe to eat.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Every day,",
+      "ja": "毎日、"
+     },
+     {
+      "role": "S",
+      "en": "restaurants, bakeries, and supermarkets",
+      "ja": "飲食店、パン屋、スーパーは"
+     },
+     {
+      "role": "V",
+      "en": "throw away",
+      "ja": "捨てている",
+      "note": "句動詞"
+     },
+     {
+      "role": "O",
+      "en": "large amounts of food that is still safe to eat.",
+      "ja": "まだ安全に食べられる大量の食品を",
+      "children": [
+       {
+        "role": "O",
+        "en": "large amounts of food",
+        "ja": "大量の食品を"
+       },
+       {
+        "role": "M",
+        "en": "that is still safe to eat",
+        "ja": "まだ食べても安全な",
+        "note": "food を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その食品は)",
+          "note": "主格の関係代名詞。food に合わせて is"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "still safe to eat",
+          "ja": "まだ食べるのに安全",
+          "children": [
+           {
+            "role": "M",
+            "en": "to eat",
+            "ja": "食べるのに",
+            "note": "safe を限定する不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "3つの名詞が並ぶ主語 + 句動詞 + O。that の先行詞は amounts ではなく意味上の中心である food。",
+    "ja": "毎日、飲食店やパン屋、スーパーでは、まだ安全に食べられる食品が大量に捨てられている。",
+    "points": [
+     {
+      "label": "safe to eat",
+      "text": "「食べても安全」。主語の食品が eat の目的語の関係にある",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "句動詞 throw away",
+      "text": "目的語が長いときは away を動詞の直後に置く",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "To tackle this problem, several smartphone apps now allow businesses to sell leftover food at a discount.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To tackle this problem,",
+      "ja": "この問題に取り組むため、",
+      "note": "目的の不定詞(文頭)",
+      "children": [
+       {
+        "role": "V",
+        "en": "To tackle",
+        "ja": "取り組むために"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "several smartphone apps",
+      "ja": "いくつかのスマホアプリが"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にしている"
+     },
+     {
+      "role": "O",
+      "en": "businesses",
+      "ja": "店が"
+     },
+     {
+      "role": "C",
+      "en": "to sell leftover food at a discount.",
+      "ja": "売れ残りを割引価格で売ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to sell",
+        "ja": "売ること"
+       },
+       {
+        "role": "O",
+        "en": "leftover food",
+        "ja": "余った食品を"
+       },
+       {
+        "role": "M",
+        "en": "at a discount",
+        "ja": "値引きして"
+       }
+      ]
+     }
+    ],
+    "structure": "目的の M + S allow O to do。businesses はここでは「事業者・店」で、sell するのは店。",
+    "ja": "この問題に対処するため、今ではいくつかのスマホアプリを使って、店が売れ残った食品を割引価格で販売できるようになっている。",
+    "points": [
+     {
+      "label": "文頭の不定詞",
+      "text": "To tackle ... は「〜するために」。意味上の主語は主節の主語側の取り組み",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "at a discount",
+      "text": "「割引して」。価格を表す前置詞は at",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Users can buy a bag of unsold bread or prepared meals for a fraction of the original price and pick it up just before closing time.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Users",
+      "ja": "利用者は"
+     },
+     {
+      "role": "V",
+      "en": "can buy",
+      "ja": "買える"
+     },
+     {
+      "role": "O",
+      "en": "a bag of unsold bread or prepared meals",
+      "ja": "売れ残ったパンや調理済みの食事の入った袋を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of unsold bread or prepared meals",
+        "ja": "売れ残りのパンや総菜の",
+        "note": "bag の中身。unsold と prepared は過去分詞由来の形容詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for a fraction of the original price",
+      "ja": "元の値段のほんの一部の金額で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the original price",
+        "ja": "元値の",
+        "note": "fraction の全体"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "pick it up",
+      "ja": "それを受け取る",
+      "note": "代名詞は句動詞の間に置く",
+      "children": [
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "袋を指す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "just before closing time.",
+      "ja": "閉店の直前に"
+     }
+    ],
+    "structure": "Users can (buy O for ~) and (pick it up ~)。can は2つの動詞にかかる。",
+    "ja": "利用者は、売れ残りのパンや総菜を詰めた袋を元値のごく一部の値段で買い、閉店直前に受け取ることができる。",
+    "points": [
+     {
+      "label": "a fraction of",
+      "text": "「ほんの一部」。for と合わせて「わずかな値段で」",
+      "chapter": "noun"
+     },
+     {
+      "label": "pick it up",
+      "text": "副詞を伴う句動詞では、代名詞の目的語を間にはさむ。pick up it は不可",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The apps have become popular with both businesses and customers.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The apps",
+      "ja": "そのアプリは"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "popular",
+      "ja": "人気に"
+     },
+     {
+      "role": "M",
+      "en": "with both businesses and customers.",
+      "ja": "店にも客にも",
+      "children": [
+       {
+        "role": "M",
+        "en": "both businesses and customers",
+        "ja": "事業者と客の両方",
+        "note": "both A and B"
+       }
+      ]
+     }
+    ],
+    "structure": "become popular with A(A に人気が出る)。both A and B で2者をまとめる。",
+    "ja": "こうしたアプリは、店側にも客にも人気を集めている。",
+    "points": [
+     {
+      "label": "popular with",
+      "text": "「〜に人気がある」。誰に人気かは with(または among)で示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "both A and B",
+      "text": "「A も B も」。A と B には同じ品詞を置く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Shops can recover some of their costs and reduce the amount of waste they produce, while customers enjoy cheap meals.",
+    "pattern": "SVO + SVO(while による対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Shops",
+      "ja": "店は"
+     },
+     {
+      "role": "V",
+      "en": "can recover",
+      "ja": "回収できる"
+     },
+     {
+      "role": "O",
+      "en": "some of their costs",
+      "ja": "費用の一部を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "reduce",
+      "ja": "減らせる"
+     },
+     {
+      "role": "O",
+      "en": "the amount of waste they produce,",
+      "ja": "自分たちが出すごみの量を",
+      "children": [
+       {
+        "role": "M",
+        "en": "they produce",
+        "ja": "店が出す",
+        "note": "目的格の関係代名詞が省略され waste を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "customers",
+      "ja": "客は"
+     },
+     {
+      "role": "V",
+      "en": "enjoy",
+      "ja": "楽しむ"
+     },
+     {
+      "role": "O",
+      "en": "cheap meals.",
+      "ja": "安い食事を"
+     }
+    ],
+    "structure": "前半は Shops can (recover) and (reduce)。while の後は客側の利点。the amount of waste (that) they produce の省略に注意。",
+    "ja": "店は費用の一部を取り戻し、出るごみの量も減らせる一方、客は安く食事を楽しめる。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "waste they produce は「彼らが出すごみ」。名詞+S+V の並びで見抜く",
+      "chapter": "relative"
+     },
+     {
+      "label": "対比の while",
+      "text": "2者の利点を並べて「一方」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In addition, because users often do not know exactly what their bag will contain, the apps add an element of surprise that many people enjoy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "M",
+      "en": "because users often do not know exactly what their bag will contain,",
+      "ja": "利用者は袋の中身が何かを正確には知らないことが多いので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "users",
+        "ja": "利用者は"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "do not know",
+        "ja": "知らない"
+       },
+       {
+        "role": "M",
+        "en": "exactly",
+        "ja": "正確には"
+       },
+       {
+        "role": "O",
+        "en": "what their bag will contain",
+        "ja": "自分の袋に何が入るか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を",
+          "note": "contain の目的語"
+         },
+         {
+          "role": "S",
+          "en": "their bag",
+          "ja": "袋が"
+         },
+         {
+          "role": "V",
+          "en": "will contain",
+          "ja": "含むだろう"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the apps",
+      "ja": "アプリは"
+     },
+     {
+      "role": "V",
+      "en": "add",
+      "ja": "加える"
+     },
+     {
+      "role": "O",
+      "en": "an element of surprise that many people enjoy.",
+      "ja": "多くの人が楽しむ驚きの要素を",
+      "children": [
+       {
+        "role": "O",
+        "en": "an element of surprise",
+        "ja": "意外性という要素を"
+       },
+       {
+        "role": "M",
+        "en": "that many people enjoy",
+        "ja": "多くの人が楽しむ",
+        "note": "element を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "(それを)",
+          "note": "目的格の関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "many people",
+          "ja": "多くの人が"
+         },
+         {
+          "role": "V",
+          "en": "enjoy",
+          "ja": "楽しむ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "because 節が主節の前にある。because 節の目的語は what の節。主節の that 節は enjoy の目的語が欠けた関係詞節。",
+    "ja": "さらに、利用者は袋に何が入っているか正確には分からないことが多いため、多くの人が喜ぶサプライズの要素も加わる。",
+    "points": [
+     {
+      "label": "what の間接疑問",
+      "text": "what their bag will contain は「袋に何が入るか」。語順は S+V",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "not ... exactly",
+      "text": "「正確には知らない」(だいたいは分かる)という部分的な否定",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, some experts point out that these apps deal with the symptoms rather than the cause.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that these apps deal with the symptoms rather than the cause.",
+      "ja": "こうしたアプリは原因ではなく症状に対処していると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these apps",
+        "ja": "これらのアプリは"
+       },
+       {
+        "role": "V",
+        "en": "deal with",
+        "ja": "対処する"
+       },
+       {
+        "role": "O",
+        "en": "the symptoms",
+        "ja": "表れた症状に",
+        "note": "ここでは「余った食品」"
+       },
+       {
+        "role": "M",
+        "en": "rather than the cause",
+        "ja": "原因ではなく",
+        "note": "cause は「作りすぎ」"
+       }
+      ]
+     }
+    ],
+    "structure": "A rather than B(B ではなく A)で、対処の対象を比べる。symptoms と cause は病気にたとえた表現。",
+    "ja": "しかし、こうしたアプリは根本原因ではなく、表面に出た症状に対処しているにすぎないと指摘する専門家もいる。",
+    "points": [
+     {
+      "label": "rather than",
+      "text": "後ろに来る方(the cause)が否定される側",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "deal with",
+      "text": "「〜に対処する」。tackle とほぼ同じ意味の言い換え",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "They argue that to truly reduce food waste, businesses need to avoid producing too much food in the first place, for example by using better data to predict demand.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "some experts"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that to truly reduce food waste, businesses need to avoid producing too much food in the first place,",
+      "ja": "食品廃棄を本当に減らすには、そもそも作りすぎないようにする必要があると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "to truly reduce food waste",
+        "ja": "食品ロスを本当に減らすためには",
+        "note": "目的の不定詞。truly は to と動詞の間に入る"
+       },
+       {
+        "role": "S",
+        "en": "businesses",
+        "ja": "事業者は"
+       },
+       {
+        "role": "V",
+        "en": "need to avoid",
+        "ja": "避ける必要がある"
+       },
+       {
+        "role": "O",
+        "en": "producing too much food",
+        "ja": "食品を作りすぎることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "producing",
+          "ja": "生産すること",
+          "note": "avoid の後は動名詞"
+         },
+         {
+          "role": "O",
+          "en": "too much food",
+          "ja": "多すぎる食品を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "in the first place",
+        "ja": "そもそも最初から"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for example by using better data to predict demand.",
+      "ja": "たとえば、より良いデータを使って需要を予測することで",
+      "note": "避ける方法の例",
+      "children": [
+       {
+        "role": "M",
+        "en": "by using better data",
+        "ja": "より良いデータを使うことで",
+        "children": [
+         {
+          "role": "V",
+          "en": "using",
+          "ja": "使うこと"
+         },
+         {
+          "role": "O",
+          "en": "better data",
+          "ja": "より質の高いデータを"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "to predict demand",
+        "ja": "需要を予測するために"
+       }
+      ]
+     }
+    ],
+    "structure": "argue that (目的の M), S need to avoid doing ..., for example by doing ...。that の直後の to 不定詞は節の主語ではなく、「〜するには」という目的の句。",
+    "ja": "彼らは、食品ロスを本当に減らすには、たとえばデータをより活用して需要を予測するなどして、そもそも作りすぎないようにする必要があると主張している。",
+    "points": [
+     {
+      "label": "avoid + 動名詞",
+      "text": "avoid は to 不定詞をとらず doing をとる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "分離不定詞 to truly reduce",
+      "text": "to と原形の間に副詞を入れ、reduce を強調している",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in the first place",
+      "text": "「そもそも」。問題が起きる前の段階を指す",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

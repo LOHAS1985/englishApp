@@ -1,0 +1,1632 @@
+{
+ "id": "r0176",
+ "paragraphs": [
+  [
+   {
+    "en": "Many of the world's most famous museums contain objects that were taken from other countries during periods of colonial rule or war.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of the world's most famous museums",
+      "ja": "世界で最も有名な博物館の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the world's most famous museums",
+        "ja": "世界屈指の博物館のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "contain",
+      "ja": "収蔵している"
+     },
+     {
+      "role": "O",
+      "en": "objects that were taken from other countries during periods of colonial rule or war.",
+      "ja": "植民地支配や戦争の時代に他国から持ち出された品々を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that were taken from other countries during periods of colonial rule or war",
+        "ja": "植民地時代や戦時中に他国から持ち去られた",
+        "note": "objects を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "were taken",
+          "ja": "持ち出された"
+         },
+         {
+          "role": "M",
+          "en": "from other countries",
+          "ja": "他の国々から"
+         },
+         {
+          "role": "M",
+          "en": "during periods of colonial rule or war",
+          "ja": "植民地支配や戦争の時期に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Many of ... は複数。objects の後の that 節が長く、どんな品かを限定する。",
+    "ja": "世界の名だたる博物館の多くは、植民地支配や戦争の時代に他国から持ち出された品を収蔵している。",
+    "points": [
+     {
+      "label": "Many of the + 最上級",
+      "text": "「最も〜なものの中の多く」。of の後は特定の集団なので the が必要",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "during + 名詞",
+      "text": "期間中を表す前置詞。while は節が後に来る",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, there has been growing pressure for these museums to return such artifacts to their countries of origin.",
+    "pattern": "There is 構文(第1文型)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年"
+     },
+     {
+      "role": "仮S",
+      "en": "there",
+      "ja": "(存在を表す there)"
+     },
+     {
+      "role": "V",
+      "en": "has been",
+      "ja": "ずっと存在してきた"
+     },
+     {
+      "role": "C",
+      "en": "growing pressure for these museums to return such artifacts to their countries of origin.",
+      "ja": "こうした博物館に遺物を原産国へ返すよう求める圧力の高まり",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "高まっている",
+        "note": "現在分詞が pressure を修飾"
+       },
+       {
+        "role": "M",
+        "en": "for these museums",
+        "ja": "これらの博物館が",
+        "note": "to return の意味上の主語"
+       },
+       {
+        "role": "M",
+        "en": "to return such artifacts to their countries of origin",
+        "ja": "そうした遺物を母国に返すようにという",
+        "note": "pressure の内容",
+        "children": [
+         {
+          "role": "V",
+          "en": "to return",
+          "ja": "返すこと"
+         },
+         {
+          "role": "O",
+          "en": "such artifacts",
+          "ja": "そのような文化財を"
+         },
+         {
+          "role": "M",
+          "en": "to their countries of origin",
+          "ja": "もともとの国へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "There has been + 名詞が本体で、pressure の後の for A to do が「誰に何をさせようとする圧力か」を示す。",
+    "ja": "近年、こうした博物館に対して、文化財を原産国へ返還するよう求める声が強まっている。",
+    "points": [
+     {
+      "label": "pressure for A to do",
+      "text": "「Aに〜させようとする圧力」。for A は不定詞の意味上の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "country of origin",
+      "text": "「原産国・出所の国」。origin は「起源」",
+      "chapter": "noun"
+     },
+     {
+      "label": "there has been の時制",
+      "text": "過去から今まで圧力が続いている継続用法",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Governments and communities in Africa, Asia, and other regions argue that these objects are an important part of their cultural heritage and were often taken without permission.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments and communities in Africa, Asia, and other regions",
+      "ja": "アフリカやアジアなどの政府や地域社会は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Africa, Asia, and other regions",
+        "ja": "アフリカ、アジアその他の地域の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that these objects are an important part of their cultural heritage and were often taken without permission.",
+      "ja": "これらの品は自分たちの文化遺産の重要な一部で、許可なく持ち出されたことも多い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these objects",
+        "ja": "これらの品は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "an important part of their cultural heritage",
+        "ja": "自分たちの文化遺産の大切な一部",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their cultural heritage",
+          "ja": "彼らの文化的な遺産の"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "were often taken",
+        "ja": "しばしば持ち出された"
+       },
+       {
+        "role": "M",
+        "en": "without permission",
+        "ja": "許可なしに"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語 these objects に are と were taken の2つの動詞がある。時制が現在と過去で違う点に注目。",
+    "ja": "アフリカ、アジアなどの政府や地域社会は、これらの品は自分たちの文化遺産の重要な一部であり、しばしば無断で持ち去られたものだと主張している。",
+    "points": [
+     {
+      "label": "1つの主語と2つの時制",
+      "text": "今も遺産であること(現在)と、過去に持ち出されたこと(過去)を区別している",
+      "chapter": "tense"
+     },
+     {
+      "label": "heritage",
+      "text": "「受け継がれた遺産」。不可算名詞で cultural heritage という形が定番",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The debate has intensified as researchers have studied the history of museum collections more closely, revealing how many objects were acquired.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "この議論は"
+     },
+     {
+      "role": "V",
+      "en": "has intensified",
+      "ja": "激しくなってきた"
+     },
+     {
+      "role": "M",
+      "en": "as researchers have studied the history of museum collections more closely,",
+      "ja": "研究者が収蔵品の歴史をより詳しく調べるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "researchers",
+        "ja": "研究者が"
+       },
+       {
+        "role": "V",
+        "en": "have studied",
+        "ja": "調査してきた"
+       },
+       {
+        "role": "O",
+        "en": "the history of museum collections",
+        "ja": "博物館の収蔵品の来歴を"
+       },
+       {
+        "role": "M",
+        "en": "more closely",
+        "ja": "より綿密に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "revealing how many objects were acquired.",
+      "ja": "どれほど多くの品が入手されたかを明らかにしながら",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "revealing",
+        "ja": "明らかにして"
+       },
+       {
+        "role": "O",
+        "en": "how many objects were acquired",
+        "ja": "いくつの品がどのように入手されたか",
+        "children": [
+         {
+          "role": "S",
+          "en": "how many objects",
+          "ja": "どれだけ多くの品が"
+         },
+         {
+          "role": "V",
+          "en": "were acquired",
+          "ja": "手に入れられた"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as 節が議論の激化の背景。revealing はその調査の結果を付け加える。how many objects were acquired は間接疑問。",
+    "ja": "研究者が博物館の収蔵品の来歴を詳しく調べ、どれほど多くの品が取得されたのかが明らかになるにつれ、議論は激しさを増している。",
+    "points": [
+     {
+      "label": "how many + 名詞 の間接疑問",
+      "text": "疑問詞+名詞がまとめて主語になり、後は平叙文の語順",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "intensify",
+      "text": "「強まる」という自動詞。intense(形容詞)からできた語",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some museums have begun to respond to these demands.",
+    "pattern": "第3文型(SVO、begin to do)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some museums",
+      "ja": "一部の博物館は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to respond to these demands.",
+      "ja": "これらの要求に応じることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to respond",
+        "ja": "応じる"
+       },
+       {
+        "role": "M",
+        "en": "to these demands",
+        "ja": "こうした要求に"
+       }
+      ]
+     }
+    ],
+    "structure": "begun の後の to respond が目的語。段落の主題文で、次から具体例が続く。",
+    "ja": "こうした要求に応じ始めた博物館もある。",
+    "points": [
+     {
+      "label": "begin to do",
+      "text": "「〜し始める」。doing も使える",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "respond to",
+      "text": "「〜に応じる」。reply と違い、行動で応える場合も含む",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "For example, several European institutions have returned bronze sculptures that were taken from the Kingdom of Benin, in present-day Nigeria, by British soldiers in 1897.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "S",
+      "en": "several European institutions",
+      "ja": "ヨーロッパのいくつかの機関は"
+     },
+     {
+      "role": "V",
+      "en": "have returned",
+      "ja": "返還してきた"
+     },
+     {
+      "role": "O",
+      "en": "bronze sculptures that were taken from the Kingdom of Benin, in present-day Nigeria, by British soldiers in 1897.",
+      "ja": "現在のナイジェリアにあったベニン王国から1897年にイギリス兵が持ち去った青銅の彫像を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that were taken from the Kingdom of Benin, in present-day Nigeria, by British soldiers in 1897",
+        "ja": "ベニン王国から奪われた",
+        "note": "sculptures を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "were taken",
+          "ja": "持ち去られた"
+         },
+         {
+          "role": "M",
+          "en": "from the Kingdom of Benin",
+          "ja": "ベニン王国から"
+         },
+         {
+          "role": "挿入",
+          "en": "in present-day Nigeria",
+          "ja": "今のナイジェリアにあった",
+          "note": "王国の場所を補足"
+         },
+         {
+          "role": "M",
+          "en": "by British soldiers",
+          "ja": "イギリスの兵士によって"
+         },
+         {
+          "role": "M",
+          "en": "in 1897",
+          "ja": "1897年に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中にコンマで挟まれた地理の説明が入る。挿入を飛ばすと were taken from ... by ... in ... とつながる。",
+    "ja": "たとえば、ヨーロッパのいくつかの機関は、1897年にイギリス兵が現在のナイジェリアにあるベニン王国から持ち去った青銅彫刻を返還している。",
+    "points": [
+     {
+      "label": "受動態の by",
+      "text": "持ち去った側(British soldiers)を明示し、歴史的な経緯をはっきりさせている",
+      "chapter": "voice"
+     },
+     {
+      "label": "present-day",
+      "text": "「現代の・今の」という形容詞。昔の国を現在の国名で説明するときに使う",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Other museums have agreed to return human remains and sacred objects to indigenous communities.",
+    "pattern": "第3文型(SVO、agree to do)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other museums",
+      "ja": "ほかの博物館は"
+     },
+     {
+      "role": "V",
+      "en": "have agreed",
+      "ja": "同意してきた"
+     },
+     {
+      "role": "O",
+      "en": "to return human remains and sacred objects to indigenous communities.",
+      "ja": "遺骨や神聖な品を先住民の共同体に返すことに",
+      "children": [
+       {
+        "role": "V",
+        "en": "to return",
+        "ja": "返す"
+       },
+       {
+        "role": "O",
+        "en": "human remains and sacred objects",
+        "ja": "人の遺骸と聖なる品を"
+       },
+       {
+        "role": "M",
+        "en": "to indigenous communities",
+        "ja": "先住民の人々の社会へ"
+       }
+      ]
+     }
+    ],
+    "structure": "agree の目的語に不定詞。return A to B の A が2つ並列。",
+    "ja": "遺骨や神聖な品を先住民の社会に返すことに同意した博物館もある。",
+    "points": [
+     {
+      "label": "remains",
+      "text": "複数形で「遺骸・遺物」。動詞の「残る」とは品詞が違う",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "agree to do",
+      "text": "「〜することに同意する」。agree with(人や意見に賛成)と区別",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Supporters of these returns say that they help correct historical injustices and allow people to reconnect with their own history.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of these returns",
+      "ja": "こうした返還の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these returns",
+        "ja": "これらの返還の",
+        "note": "return は名詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that they help correct historical injustices and allow people to reconnect with their own history.",
+      "ja": "返還は歴史上の不正を正し、人々が自らの歴史と再びつながることを可能にする、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらは",
+        "note": "= these returns"
+       },
+       {
+        "role": "V",
+        "en": "help correct",
+        "ja": "正すのに役立つ"
+       },
+       {
+        "role": "O",
+        "en": "historical injustices",
+        "ja": "歴史的な不当行為を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "allow",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "C",
+        "en": "to reconnect with their own history",
+        "ja": "自分たちの歴史と再び結びつくのを"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中で help correct と allow O to do が並ぶ。they は supporters ではなく returns。",
+    "ja": "返還の支持者は、返還は歴史的な不正の是正に役立ち、人々が自らの歴史とのつながりを取り戻すことを可能にすると言う。",
+    "points": [
+     {
+      "label": "they の指すもの",
+      "text": "主節の主語でなく returns。「〜に役立つ」という動詞の意味から判断する",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "help + 原形",
+      "text": "help correct は to が省かれた形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "re- の接頭辞",
+      "text": "reconnect は「再び結ぶ」。失われた関係の回復を表す",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In some cases, returned objects have been displayed in newly built museums in their home countries, attracting visitors and helping to develop local tourism.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some cases,",
+      "ja": "場合によっては"
+     },
+     {
+      "role": "S",
+      "en": "returned objects",
+      "ja": "返された品は",
+      "children": [
+       {
+        "role": "M",
+        "en": "returned",
+        "ja": "返還された",
+        "note": "過去分詞が前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have been displayed",
+      "ja": "展示されてきた"
+     },
+     {
+      "role": "M",
+      "en": "in newly built museums in their home countries,",
+      "ja": "母国に新しく建てられた博物館で",
+      "children": [
+       {
+        "role": "M",
+        "en": "newly built",
+        "ja": "新しく建てられた"
+       },
+       {
+        "role": "M",
+        "en": "in their home countries",
+        "ja": "自分の国にある"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "attracting visitors and helping to develop local tourism.",
+      "ja": "来館者を引き寄せ、地域の観光の発展を助けている",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "attracting",
+        "ja": "引きつけて"
+       },
+       {
+        "role": "O",
+        "en": "visitors",
+        "ja": "来館者を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "helping",
+        "ja": "助けて"
+       },
+       {
+        "role": "O",
+        "en": "to develop local tourism",
+        "ja": "地元の観光を発展させることを"
+       }
+      ]
+     }
+    ],
+    "structure": "展示の結果を attracting と helping の2つの分詞で続ける。returned は1語なので名詞の前に置かれる。",
+    "ja": "返還された品が母国に新設された博物館で展示され、来館者を呼び込み、地域の観光振興に役立っている例もある。",
+    "points": [
+     {
+      "label": "過去分詞の前置修飾",
+      "text": "returned objects は「返された品」。1語だけなら名詞の前に置く",
+      "chapter": "participle"
+     },
+     {
+      "label": "help to do",
+      "text": "help の後は to あり・なし両方が使える",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the issue is complicated.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the issue",
+      "ja": "この問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "complicated.",
+      "ja": "複雑"
+     }
+    ],
+    "structure": "第3段落の転換の文。以下に複雑さの理由が並ぶ。",
+    "ja": "しかし、この問題は単純ではない。",
+    "points": [
+     {
+      "label": "complicated",
+      "text": "「込み入った」という形容詞。過去分詞由来だが受け身より状態を表す",
+      "chapter": "adjective"
+     },
+     {
+      "label": "予告の文",
+      "text": "短い主題文の後は、「なぜ複雑か」を列挙する流れになると予測できる",
+      "chapter": "sequence-narration"
+     }
+    ]
+   },
+   {
+    "en": "Some museum directors argue that their collections allow millions of visitors from around the world to learn about different cultures in one place.",
+    "pattern": "第3文型(SVO、that 節内は SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some museum directors",
+      "ja": "一部の博物館の館長は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that their collections allow millions of visitors from around the world to learn about different cultures in one place.",
+      "ja": "自分たちの収蔵品は世界中の何百万もの来館者が1つの場所で異文化を学べるようにしている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "their collections",
+        "ja": "自館の収蔵品は"
+       },
+       {
+        "role": "V",
+        "en": "allow",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "millions of visitors from around the world",
+        "ja": "世界各地から来る何百万人もの人が",
+        "children": [
+         {
+          "role": "M",
+          "en": "from around the world",
+          "ja": "世界中からの"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "to learn about different cultures in one place",
+        "ja": "1か所でさまざまな文化を学ぶことを"
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do の O が長い。to learn がどこから始まるかを見つける。",
+    "ja": "館長の中には、自館の収蔵品があるからこそ、世界中の何百万人もの来館者が一か所でさまざまな文化を学べるのだと主張する人もいる。",
+    "points": [
+     {
+      "label": "無生物主語の allow",
+      "text": "「収蔵品が〜を可能にする」→「収蔵品のおかげで〜できる」と訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "millions of",
+      "text": "「何百万もの」。複数の s と of が必要",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They also express concern about whether returned objects will be properly cared for.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "express",
+      "ja": "表明する"
+     },
+     {
+      "role": "O",
+      "en": "concern",
+      "ja": "懸念を"
+     },
+     {
+      "role": "M",
+      "en": "about whether returned objects will be properly cared for.",
+      "ja": "返された品がきちんと管理されるかどうかについて",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか",
+        "note": "名詞節"
+       },
+       {
+        "role": "S",
+        "en": "returned objects",
+        "ja": "返還された品が"
+       },
+       {
+        "role": "V",
+        "en": "will be properly cared for",
+        "ja": "きちんと世話されるだろう",
+        "note": "群動詞の受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "前置詞 about の後に whether 節。care for の受動態は前置詞 for が文末に残る。",
+    "ja": "また、返還された品が適切に保管されるのかという懸念も示している。",
+    "points": [
+     {
+      "label": "句動詞の受動態",
+      "text": "care for O(Oの世話をする)の受動態は be cared for。for を落とさない",
+      "chapter": "voice"
+     },
+     {
+      "label": "whether の名詞節",
+      "text": "前置詞の後では if ではなく whether を使う",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In some cases, it is difficult to determine who the rightful owner of an object is, especially when the borders and governments of countries have changed over time.",
+    "pattern": "形式主語構文(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some cases,",
+      "ja": "場合によっては"
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(そのことは)"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しい"
+     },
+     {
+      "role": "真S",
+      "en": "to determine who the rightful owner of an object is,",
+      "ja": "ある品の正当な所有者が誰かを判断することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "to determine",
+        "ja": "決定する"
+       },
+       {
+        "role": "O",
+        "en": "who the rightful owner of an object is",
+        "ja": "品物の正当な持ち主が誰なのか",
+        "children": [
+         {
+          "role": "C",
+          "en": "who",
+          "ja": "誰か",
+          "note": "補語の疑問詞"
+         },
+         {
+          "role": "S",
+          "en": "the rightful owner of an object",
+          "ja": "品の正当な所有者が"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "especially when the borders and governments of countries have changed over time.",
+      "ja": "特に国の国境や政府が時とともに変わった場合はそうだ",
+      "children": [
+       {
+        "role": "M",
+        "en": "especially",
+        "ja": "とりわけ"
+       },
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "the borders and governments of countries",
+        "ja": "国々の境界や政府が"
+       },
+       {
+        "role": "V",
+        "en": "have changed",
+        "ja": "変化した"
+       },
+       {
+        "role": "M",
+        "en": "over time",
+        "ja": "時の経過とともに"
+       }
+      ]
+     }
+    ],
+    "structure": "it は to determine 以下を指す。who ... is は間接疑問で、疑問文の語順にならず is が最後に来る。",
+    "ja": "特に国境や政府が時代とともに変わった場合には、品の正当な所有者が誰なのかを判断するのが難しいこともある。",
+    "points": [
+     {
+      "label": "間接疑問の語順",
+      "text": "who is the owner ではなく who the owner is。S V の順になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "it is C to do",
+      "text": "形式主語で長い不定詞を後ろに回す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "rightful",
+      "text": "「正当な権利を持つ」。right+-ful の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In addition, laws in some countries prevent national museums from permanently giving away items in their collections.",
+    "pattern": "第3文型(SVO + from doing)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "laws in some countries",
+      "ja": "いくつかの国の法律は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in some countries",
+        "ja": "一部の国の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "prevent",
+      "ja": "妨げる"
+     },
+     {
+      "role": "O",
+      "en": "national museums",
+      "ja": "国立博物館が"
+     },
+     {
+      "role": "M",
+      "en": "from permanently giving away items in their collections.",
+      "ja": "収蔵品を永久に譲渡することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "giving away",
+        "ja": "手放すこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "M",
+        "en": "permanently",
+        "ja": "恒久的に"
+       },
+       {
+        "role": "O",
+        "en": "items in their collections",
+        "ja": "収蔵品の中の品を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in their collections",
+          "ja": "自館の所蔵にある"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "prevent O from doing の形。from の前の national museums が giving の意味上の主語。",
+    "ja": "加えて、国によっては、国立博物館が収蔵品を永久に手放すことを法律で禁じている。",
+    "points": [
+     {
+      "label": "prevent O from -ing",
+      "text": "「Oが〜するのを妨げる」。訳は「法律のため〜できない」とすると自然",
+      "chapter": "gerund"
+     },
+     {
+      "label": "give away",
+      "text": "「ただで譲る・手放す」。副詞 away の句動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some critics also worry that returning objects to governments may not benefit the specific communities from which they were originally taken, especially when those communities have little political influence.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some critics",
+      "ja": "一部の批判者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "O",
+      "en": "that returning objects to governments may not benefit the specific communities from which they were originally taken, especially when those communities have little political influence.",
+      "ja": "政府に品を返しても、もともと品が持ち去られた特定の共同体の利益にならないかもしれない、特にその共同体の政治的影響力が小さい場合は、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "returning objects to governments",
+        "ja": "政府へ品を返すことは",
+        "children": [
+         {
+          "role": "V",
+          "en": "returning",
+          "ja": "返すこと",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "objects",
+          "ja": "品を"
+         },
+         {
+          "role": "M",
+          "en": "to governments",
+          "ja": "政府に"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may not benefit",
+        "ja": "利益にならないかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the specific communities from which they were originally taken",
+        "ja": "元来それが持ち去られた当の共同体に",
+        "children": [
+         {
+          "role": "M",
+          "en": "from which they were originally taken",
+          "ja": "そこからもともと持ち出された",
+          "note": "communities を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "from which",
+            "ja": "その共同体から",
+            "note": "前置詞+関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "品々が"
+           },
+           {
+            "role": "V",
+            "en": "were originally taken",
+            "ja": "もともと持ち去られた"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "especially when those communities have little political influence",
+        "ja": "特にその共同体の政治力が弱いとき",
+        "children": [
+         {
+          "role": "S",
+          "en": "those communities",
+          "ja": "その共同体が"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "little political influence",
+          "ja": "わずかな政治的影響力を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry の後の that 節の主語は動名詞句。from which は from the communities they were taken と戻して読む。",
+    "ja": "また、政府に品を返しても、もともと持ち去られた当の地域社会の利益にはならないのではないか、特にその社会の政治力が弱い場合はそうだと懸念する批判者もいる。",
+    "points": [
+     {
+      "label": "前置詞+関係代名詞",
+      "text": "from which = 「そこから」。took 〜 from the community の from が which の前に移った",
+      "chapter": "relative"
+     },
+     {
+      "label": "little の意味",
+      "text": "a が付かない little は「ほとんどない」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response to these challenges, new forms of cooperation are being developed.",
+    "pattern": "受動態の進行形(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response to these challenges,",
+      "ja": "こうした課題に応えて",
+      "children": [
+       {
+        "role": "M",
+        "en": "to these challenges",
+        "ja": "これらの難題への"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "new forms of cooperation",
+      "ja": "新しい形の協力が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of cooperation",
+        "ja": "協力の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are being developed.",
+      "ja": "開発されつつある"
+     }
+    ],
+    "structure": "are being developed は「今作られている最中」。第4段落の主題文。",
+    "ja": "こうした課題に対処するため、新しい協力の形が生まれつつある。",
+    "points": [
+     {
+      "label": "進行形の受動態",
+      "text": "be being 過去分詞で「〜されつつある」。being を落とすと完了した意味になる",
+      "chapter": "voice"
+     },
+     {
+      "label": "in response to",
+      "text": "「〜に応じて・〜を受けて」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some museums have agreed to long-term loans, in which objects are returned to their countries of origin while legal ownership is discussed.",
+    "pattern": "第1文型(SV、agree to + 名詞)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some museums",
+      "ja": "一部の博物館は"
+     },
+     {
+      "role": "V",
+      "en": "have agreed",
+      "ja": "同意してきた"
+     },
+     {
+      "role": "M",
+      "en": "to long-term loans,",
+      "ja": "長期の貸与に"
+     },
+     {
+      "role": "M",
+      "en": "in which objects are returned to their countries of origin while legal ownership is discussed.",
+      "ja": "その仕組みでは、法的所有権が議論される間、品は原産国に戻される",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which",
+        "ja": "その貸与では",
+        "note": "前置詞+関係代名詞(=in the loans)"
+       },
+       {
+        "role": "S",
+        "en": "objects",
+        "ja": "品々は"
+       },
+       {
+        "role": "V",
+        "en": "are returned",
+        "ja": "戻される"
+       },
+       {
+        "role": "M",
+        "en": "to their countries of origin",
+        "ja": "原産国へ"
+       },
+       {
+        "role": "M",
+        "en": "while legal ownership is discussed",
+        "ja": "法的な所有権が話し合われる間",
+        "children": [
+         {
+          "role": "S",
+          "en": "legal ownership",
+          "ja": "法律上の所有権が"
+         },
+         {
+          "role": "V",
+          "en": "is discussed",
+          "ja": "協議される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+in which で loans の中身を説明。while 節は返却される期間の状況。",
+    "ja": "法的な所有権を協議する間は品を原産国に戻すという長期貸与に同意した博物館もある。",
+    "points": [
+     {
+      "label": "agree to + 名詞",
+      "text": "「提案や条件に同意する」。ここの to は前置詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "in which",
+      "text": "「そこ(その制度の中)では」。where に近い働き",
+      "chapter": "relative"
+     },
+     {
+      "label": "while の同時性",
+      "text": "「議論している間に返す」という時間の重なり",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Others are working with experts from the countries concerned to research the history of their collections and to create exhibitions together.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの博物館は"
+     },
+     {
+      "role": "V",
+      "en": "are working",
+      "ja": "取り組んでいる"
+     },
+     {
+      "role": "M",
+      "en": "with experts from the countries concerned",
+      "ja": "関係国の専門家とともに",
+      "children": [
+       {
+        "role": "M",
+        "en": "from the countries concerned",
+        "ja": "当該国出身の",
+        "children": [
+         {
+          "role": "M",
+          "en": "concerned",
+          "ja": "関係している",
+          "note": "名詞の後ろに置く過去分詞(当該の)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "to research the history of their collections and to create exhibitions together.",
+      "ja": "収蔵品の歴史を調べ、一緒に展示を作るために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to research",
+        "ja": "調査する"
+       },
+       {
+        "role": "O",
+        "en": "the history of their collections",
+        "ja": "自館の収蔵品の歴史を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "to create",
+        "ja": "作る"
+       },
+       {
+        "role": "O",
+        "en": "exhibitions",
+        "ja": "展覧会を"
+       },
+       {
+        "role": "M",
+        "en": "together",
+        "ja": "共同で"
+       }
+      ]
+     }
+    ],
+    "structure": "Others は other museums。目的の不定詞が and で2つ並ぶ。",
+    "ja": "当該国の専門家と協力して収蔵品の歴史を調査し、共同で展覧会を作る取り組みをしている博物館もある。",
+    "points": [
+     {
+      "label": "the countries concerned",
+      "text": "concerned を後ろに置くと「当該の・関係する」。前に置くと「心配そうな」の意味になる",
+      "chapter": "participle"
+     },
+     {
+      "label": "代名詞 others",
+      "text": "前の Some museums と対になる「ほかには」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Many observers believe that such partnerships will become increasingly common in the future.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many observers",
+      "ja": "多くの識者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that such partnerships will become increasingly common in the future.",
+      "ja": "そうした協力関係は今後ますます一般的になる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such partnerships",
+        "ja": "そのような提携は"
+       },
+       {
+        "role": "V",
+        "en": "will become",
+        "ja": "なるだろう"
+       },
+       {
+        "role": "C",
+        "en": "increasingly common",
+        "ja": "ますます普通に"
+       },
+       {
+        "role": "M",
+        "en": "in the future",
+        "ja": "将来"
+       }
+      ]
+     }
+    ],
+    "structure": "observer は「見守る人・識者」。that 節内は SVC。",
+    "ja": "多くの識者は、こうした協力関係は今後ますます広がると考えている。",
+    "points": [
+     {
+      "label": "will の予測",
+      "text": "主語の意志ではなく、将来の見通しを述べる",
+      "chapter": "tense"
+     },
+     {
+      "label": "increasingly + 形容詞",
+      "text": "「次第に〜に」。more and more と同じ意味",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Digital technology is also offering new possibilities.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Digital technology",
+      "ja": "デジタル技術も"
+     },
+     {
+      "role": "V",
+      "en": "is also offering",
+      "ja": "提供しつつある"
+     },
+     {
+      "role": "O",
+      "en": "new possibilities.",
+      "ja": "新しい可能性を"
+     }
+    ],
+    "structure": "返還をめぐる議論に、第三の手段としてデジタル技術を加える導入の文。次の文で具体化する。",
+    "ja": "デジタル技術も新しい可能性を開きつつある。",
+    "points": [
+     {
+      "label": "現在進行形の意味",
+      "text": "変化の途中にあることを示し、まだ発展中だという含みがある",
+      "chapter": "tense"
+     },
+     {
+      "label": "also の働き",
+      "text": "貸与や共同研究に加えて、という追加",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "High-quality 3D scans allow museums to share detailed images of objects online, so that people around the world can study them regardless of where the originals are kept.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "High-quality 3D scans",
+      "ja": "高品質の3Dスキャンは"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "museums",
+      "ja": "博物館が"
+     },
+     {
+      "role": "C",
+      "en": "to share detailed images of objects online,",
+      "ja": "品の精細な画像をオンラインで共有することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to share",
+        "ja": "共有する"
+       },
+       {
+        "role": "O",
+        "en": "detailed images of objects",
+        "ja": "品の詳しい画像を"
+       },
+       {
+        "role": "M",
+        "en": "online",
+        "ja": "ネット上で"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that people around the world can study them regardless of where the originals are kept.",
+      "ja": "原物がどこに保管されていても、世界中の人がそれを研究できるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように",
+        "note": "目的"
+       },
+       {
+        "role": "S",
+        "en": "people around the world",
+        "ja": "世界中の人が"
+       },
+       {
+        "role": "V",
+        "en": "can study",
+        "ja": "調べられる"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "= images(品の画像)"
+       },
+       {
+        "role": "M",
+        "en": "regardless of where the originals are kept",
+        "ja": "原物の保管場所にかかわらず",
+        "children": [
+         {
+          "role": "接",
+          "en": "where",
+          "ja": "どこに",
+          "note": "間接疑問の疑問副詞"
+         },
+         {
+          "role": "S",
+          "en": "the originals",
+          "ja": "原物が"
+         },
+         {
+          "role": "V",
+          "en": "are kept",
+          "ja": "保管されている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do の後に so that 節が目的を足す。regardless of の後は where 節(名詞節)。",
+    "ja": "高画質の3Dスキャンにより、博物館は品の精細な画像をネットで公開でき、実物がどこに保管されていても世界中の人が研究できる。",
+    "points": [
+     {
+      "label": "regardless of + 疑問詞節",
+      "text": "「どこに〜しようと関係なく」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "original の名詞用法",
+      "text": "the originals は複製に対する「原物」",
+      "chapter": "noun"
+     },
+     {
+      "label": "so that S can",
+      "text": "画像を共有する目的を表す。結果と取るより「〜できるようにするため」",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1630 @@
+{
+ "id": "r0140",
+ "paragraphs": [
+  [
+   {
+    "en": "Agriculture accounts for about 70 percent of the fresh water used by humans worldwide.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Agriculture",
+      "ja": "農業は"
+     },
+     {
+      "role": "V",
+      "en": "accounts for",
+      "ja": "占めている"
+     },
+     {
+      "role": "O",
+      "en": "about 70 percent of the fresh water used by humans worldwide.",
+      "ja": "世界で人間が使う淡水の約70%を",
+      "children": [
+       {
+        "role": "M",
+        "en": "used by humans worldwide",
+        "ja": "世界中で人間に使われる",
+        "note": "過去分詞が fresh water を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "account for は「(割合を)占める」の句動詞。used は述語ではなく、water を説明する分詞。",
+    "ja": "農業は、人間が世界中で使う淡水の約70%を占めている。",
+    "points": [
+     {
+      "label": "account for",
+      "text": "「占める」のほか「説明する」の意味もあり、後ろが割合なら「占める」",
+      "chapter": "verb"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "water (which is) used by humans の形",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "As populations grow and climate change makes droughts more frequent, many regions are facing serious water shortages.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As populations grow and climate change makes droughts more frequent,",
+      "ja": "人口が増え、気候変動で干ばつが増えるにつれ",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "populations",
+        "ja": "人口が"
+       },
+       {
+        "role": "V",
+        "en": "grow",
+        "ja": "増える"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "S",
+        "en": "climate change",
+        "ja": "気候変動が"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "する"
+       },
+       {
+        "role": "O",
+        "en": "droughts",
+        "ja": "干ばつを"
+       },
+       {
+        "role": "C",
+        "en": "more frequent",
+        "ja": "より頻繁に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many regions",
+      "ja": "多くの地域が"
+     },
+     {
+      "role": "V",
+      "en": "are facing",
+      "ja": "直面している"
+     },
+     {
+      "role": "O",
+      "en": "serious water shortages.",
+      "ja": "深刻な水不足に"
+     }
+    ],
+    "structure": "As 節の中に2つの節が and で並ぶ。後半は make O C(干ばつをより頻繁にする)。",
+    "ja": "人口が増え、気候変動で干ばつが起こりやすくなるにつれて、多くの地域が深刻な水不足に直面している。",
+    "points": [
+     {
+      "label": "make O 形容詞",
+      "text": "makes droughts more frequent は「干ばつをより頻繁にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "現在進行形の変化",
+      "text": "are facing は今まさに起きつつある状況",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Finding ways to grow food with less water has therefore become one of the most important challenges of the century.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Finding ways to grow food with less water",
+      "ja": "少ない水で食料を育てる方法を見つけることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Finding",
+        "ja": "見つけること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "ways to grow food with less water",
+        "ja": "方法を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to grow food with less water",
+          "ja": "少ない水で作物を育てるための",
+          "note": "ways を説明する不定詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has therefore become",
+      "ja": "したがってなっている"
+     },
+     {
+      "role": "C",
+      "en": "one of the most important challenges of the century.",
+      "ja": "今世紀の最重要課題の一つに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the century",
+        "ja": "今世紀の"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Finding から water まで。therefore は前の文の水不足を受ける。has の後に割り込む。",
+    "ja": "そのため、より少ない水で食料を育てる方法を見つけることは、今世紀で最も重要な課題の一つとなっている。",
+    "points": [
+     {
+      "label": "ways to do",
+      "text": "「〜する方法」。way of doing でも表せる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "therefore の位置",
+      "text": "助動詞 has と過去分詞の間に入ることが多い",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In some regions, farmers are pumping water from underground sources faster than rain can replace it, causing water tables to drop and wells to run dry.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some regions,",
+      "ja": "一部の地域では"
+     },
+     {
+      "role": "S",
+      "en": "farmers",
+      "ja": "農家が"
+     },
+     {
+      "role": "V",
+      "en": "are pumping",
+      "ja": "くみ上げている"
+     },
+     {
+      "role": "O",
+      "en": "water",
+      "ja": "水を"
+     },
+     {
+      "role": "M",
+      "en": "from underground sources",
+      "ja": "地下水源から"
+     },
+     {
+      "role": "M",
+      "en": "faster than rain can replace it,",
+      "ja": "雨が補充できるより速く",
+      "children": [
+       {
+        "role": "M",
+        "en": "than rain can replace it",
+        "ja": "雨が補える速さより",
+        "note": "比較節",
+        "children": [
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜より"
+         },
+         {
+          "role": "S",
+          "en": "rain",
+          "ja": "雨が"
+         },
+         {
+          "role": "V",
+          "en": "can replace",
+          "ja": "補える"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを(地下水)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "causing water tables to drop and wells to run dry.",
+      "ja": "それが地下水位の低下と井戸の枯渇を引き起こす",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "causing",
+        "ja": "引き起こして"
+       },
+       {
+        "role": "O",
+        "en": "water tables",
+        "ja": "地下水面が"
+       },
+       {
+        "role": "C",
+        "en": "to drop",
+        "ja": "下がるように"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
+        "en": "wells",
+        "ja": "井戸が"
+       },
+       {
+        "role": "C",
+        "en": "to run dry",
+        "ja": "干上がるように"
+       }
+      ]
+     }
+    ],
+    "structure": "faster than S can V は「S が V するより速く」。末尾の causing は「そしてその結果」を表し、cause O to do が2つ並ぶ。",
+    "ja": "一部の地域では、雨が補える速度を上回って農家が地下水をくみ上げており、地下水位が下がって井戸が干上がっている。",
+    "points": [
+     {
+      "label": "cause O to do",
+      "text": "「O に〜させる(引き起こす)」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "run dry",
+      "text": "「枯れる」。run + 形容詞で状態の変化",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Water shortages can also lead to conflicts between farmers, cities, and industries that depend on the same rivers.",
+    "pattern": "第3文型(SVO)(lead to を1つの他動詞とみる)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Water shortages",
+      "ja": "水不足は"
+     },
+     {
+      "role": "V",
+      "en": "can also lead to",
+      "ja": "またつながりうる"
+     },
+     {
+      "role": "O",
+      "en": "conflicts between farmers, cities, and industries that depend on the same rivers.",
+      "ja": "同じ川に依存する農家、都市、産業の間の対立に",
+      "children": [
+       {
+        "role": "M",
+        "en": "between farmers, cities, and industries that depend on the same rivers",
+        "ja": "〜の間の",
+        "note": "conflicts の当事者",
+        "children": [
+         {
+          "role": "M",
+          "en": "that depend on the same rivers",
+          "ja": "同じ川に頼る",
+          "note": "主格の関係代名詞節。3者全体を説明",
+          "children": [
+           {
+            "role": "V",
+            "en": "depend on",
+            "ja": "頼る"
+           },
+           {
+            "role": "O",
+            "en": "the same rivers",
+            "ja": "同じ河川に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "lead to は1つの句動詞。that 節は farmers, cities, industries の3つすべてにかかる。",
+    "ja": "水不足は、同じ河川に頼る農家、都市、産業の間の対立を招くこともある。",
+    "points": [
+     {
+      "label": "between A, B, and C",
+      "text": "3者以上でも between を使うことがある",
+      "chapter": "preposition"
+     },
+     {
+      "label": "関係代名詞の先行詞の範囲",
+      "text": "並列の名詞全体にかかる。意味から判断する",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Traditional irrigation methods are often inefficient.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Traditional irrigation methods",
+      "ja": "従来の灌漑方法は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "inefficient.",
+      "ja": "非効率的"
+     }
+    ],
+    "structure": "話題文。次の文で具体例を示す。",
+    "ja": "従来の灌漑方法は、効率が悪いことが多い。",
+    "points": [
+     {
+      "label": "inefficient の接頭辞",
+      "text": "in- は否定。「効率的でない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "often の位置",
+      "text": "be 動詞の後に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In flood irrigation, for example, farmers cover entire fields with water, and much of it evaporates or soaks into the ground beyond the reach of plant roots.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In flood irrigation,",
+      "ja": "水を張る灌漑では"
+     },
+     {
+      "role": "M",
+      "en": "for example,",
+      "ja": "例えば"
+     },
+     {
+      "role": "S",
+      "en": "farmers",
+      "ja": "農家は"
+     },
+     {
+      "role": "V",
+      "en": "cover",
+      "ja": "覆う"
+     },
+     {
+      "role": "O",
+      "en": "entire fields",
+      "ja": "畑全体を"
+     },
+     {
+      "role": "M",
+      "en": "with water,",
+      "ja": "水で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "much of it",
+      "ja": "その多くが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of it",
+        "ja": "水の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "evaporates or soaks",
+      "ja": "蒸発するか染み込む"
+     },
+     {
+      "role": "M",
+      "en": "into the ground beyond the reach of plant roots.",
+      "ja": "植物の根の届かない地中へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "beyond the reach of plant roots",
+        "ja": "根の届く範囲を超えた"
+       }
+      ]
+     }
+    ],
+    "structure": "evaporates or soaks は主語が much of it(単数扱い)。into は soaks にかかる。",
+    "ja": "たとえば水を張って行う灌漑では、農家は畑全体を水で覆うが、その多くは蒸発するか、根の届かない深さまで染み込んでしまう。",
+    "points": [
+     {
+      "label": "cover A with B",
+      "text": "「A を B で覆う」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "beyond the reach of",
+      "text": "「〜の手の届かないところに」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Drip irrigation, by contrast, delivers small amounts of water directly to the roots through tubes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Drip irrigation,",
+      "ja": "点滴灌漑は"
+     },
+     {
+      "role": "挿入",
+      "en": "by contrast,",
+      "ja": "これに対して"
+     },
+     {
+      "role": "V",
+      "en": "delivers",
+      "ja": "届ける"
+     },
+     {
+      "role": "O",
+      "en": "small amounts of water",
+      "ja": "少量の水を"
+     },
+     {
+      "role": "M",
+      "en": "directly to the roots",
+      "ja": "根に直接"
+     },
+     {
+      "role": "M",
+      "en": "through tubes.",
+      "ja": "管を通して"
+     }
+    ],
+    "structure": "by contrast は前の水を張る方法との対比。deliver A to B の形。",
+    "ja": "これに対して点滴灌漑は、管を通して少量の水を根に直接届ける。",
+    "points": [
+     {
+      "label": "amounts of + 不可算名詞",
+      "text": "water は数えないので amounts を使う",
+      "chapter": "noun"
+     },
+     {
+      "label": "by contrast",
+      "text": "「対照的に」。2つの方式を比べる合図",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Studies have shown that it can reduce water use by 30 to 50 percent while maintaining or even increasing crop yields.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that it can reduce water use by 30 to 50 percent while maintaining or even increasing crop yields.",
+      "ja": "作物の収量を維持、あるいは増やしつつ水使用を30〜50%減らせると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(点滴灌漑)は"
+       },
+       {
+        "role": "V",
+        "en": "can reduce",
+        "ja": "減らせる"
+       },
+       {
+        "role": "O",
+        "en": "water use",
+        "ja": "水の使用量を"
+       },
+       {
+        "role": "M",
+        "en": "by 30 to 50 percent",
+        "ja": "30から50%"
+       },
+       {
+        "role": "M",
+        "en": "while maintaining or even increasing crop yields",
+        "ja": "収量を保ち、増やしさえしながら",
+        "children": [
+         {
+          "role": "接",
+          "en": "while",
+          "ja": "〜しながら"
+         },
+         {
+          "role": "V",
+          "en": "maintaining or even increasing",
+          "ja": "維持、さらには増加させて"
+         },
+         {
+          "role": "O",
+          "en": "crop yields",
+          "ja": "作物の収穫量を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "while の後は主語(it)と be が省かれた形。maintaining と increasing は crop yields を共通の目的語にする。",
+    "ja": "研究によると、点滴灌漑は、収穫量を維持、あるいは増やしながら、水の使用量を30〜50%削減できることが示されている。",
+    "points": [
+     {
+      "label": "while doing",
+      "text": "「〜しながら」。同時に起きていることを表す",
+      "chapter": "participle"
+     },
+     {
+      "label": "even の位置",
+      "text": "or even increasing の even は「それどころか増やすことさえ」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Sprinkler systems are more efficient than flooding but still lose water to the wind and to evaporation, especially in hot, dry climates.",
+    "pattern": "SVC + SVO(重文。主語は共通)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sprinkler systems",
+      "ja": "スプリンクラー式は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "more efficient than flooding",
+      "ja": "水張りより効率的",
+      "children": [
+       {
+        "role": "M",
+        "en": "than flooding",
+        "ja": "水を張る方式より"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "それでも"
+     },
+     {
+      "role": "V",
+      "en": "lose",
+      "ja": "失う"
+     },
+     {
+      "role": "O",
+      "en": "water",
+      "ja": "水を"
+     },
+     {
+      "role": "M",
+      "en": "to the wind and to evaporation,",
+      "ja": "風と蒸発に"
+     },
+     {
+      "role": "M",
+      "en": "especially in hot, dry climates.",
+      "ja": "特に暑く乾燥した気候で"
+     }
+    ],
+    "structure": "but の後は Sprinkler systems が省かれている。lose A to B は「B のために A を失う」。",
+    "ja": "スプリンクラー式は水を張るより効率的だが、それでも、特に暑く乾燥した地域では、風や蒸発で水が失われる。",
+    "points": [
+     {
+      "label": "lose A to B",
+      "text": "to は失う原因や相手を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "並列の to の繰り返し",
+      "text": "to the wind and to evaporation で2つの原因を分ける",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Choosing the right method therefore depends on local conditions as well as on cost.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Choosing the right method",
+      "ja": "適切な方法を選ぶことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Choosing",
+        "ja": "選ぶこと"
+       },
+       {
+        "role": "O",
+        "en": "the right method",
+        "ja": "適切な手法を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "したがって"
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "左右される"
+     },
+     {
+      "role": "O",
+      "en": "local conditions as well as on cost.",
+      "ja": "費用だけでなく現地の状況にも",
+      "children": [
+       {
+        "role": "M",
+        "en": "as well as on cost",
+        "ja": "費用にも"
+       }
+      ]
+     }
+    ],
+    "structure": "A as well as B で「B だけでなく A も」。on が cost の前でもう一度使われる。",
+    "ja": "したがって、どの方法を選ぶかは、費用だけでなく現地の条件にも左右される。",
+    "points": [
+     {
+      "label": "as well as の重点",
+      "text": "前の A(local conditions)に重点がある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "動名詞主語",
+      "text": "choosing は単数扱いで depends",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these benefits, drip irrigation has not been widely adopted in many developing countries.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these benefits,",
+      "ja": "こうした利点にもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "drip irrigation",
+      "ja": "点滴灌漑は"
+     },
+     {
+      "role": "V",
+      "en": "has not been widely adopted",
+      "ja": "広く普及していない"
+     },
+     {
+      "role": "M",
+      "en": "in many developing countries.",
+      "ja": "多くの発展途上国では"
+     }
+    ],
+    "structure": "現在完了の受動態の否定。widely は adopted の前に置く。",
+    "ja": "このような利点があるにもかかわらず、多くの開発途上国では点滴灌漑は広く普及していない。",
+    "points": [
+     {
+      "label": "has not been + 過去分詞",
+      "text": "「今まで〜されていない」",
+      "chapter": "voice"
+     },
+     {
+      "label": "adopt の意味",
+      "text": "「導入・採用する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The equipment is expensive to install, and farmers need training to use and maintain it.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The equipment",
+      "ja": "設備は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "expensive to install,",
+      "ja": "設置するのに高価",
+      "children": [
+       {
+        "role": "M",
+        "en": "to install",
+        "ja": "取り付けるには"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "farmers",
+      "ja": "農家は"
+     },
+     {
+      "role": "V",
+      "en": "need",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "training to use and maintain it.",
+      "ja": "使って維持するための訓練を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to use and maintain it",
+        "ja": "使い方と手入れのための",
+        "note": "training の目的を示す"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は expensive to install(設置が高くつく)。it は the equipment。",
+    "ja": "設備は設置費用が高く、農家はその使い方と手入れの方法を学ぶ訓練が必要だ。",
+    "points": [
+     {
+      "label": "形容詞+不定詞",
+      "text": "expensive to install は「設置するのに金がかかる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "training は不可算",
+      "text": "a を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some governments now offer subsidies to help small farmers buy drip systems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some governments",
+      "ja": "一部の政府は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "subsidies to help small farmers buy drip systems.",
+      "ja": "小規模農家が点滴設備を買えるようにする補助金を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to help small farmers buy drip systems",
+        "ja": "〜を助けるための",
+        "note": "subsidies の目的",
+        "children": [
+         {
+          "role": "V",
+          "en": "to help",
+          "ja": "助ける"
+         },
+         {
+          "role": "O",
+          "en": "small farmers",
+          "ja": "小規模農家が"
+         },
+         {
+          "role": "C",
+          "en": "buy drip systems",
+          "ja": "点滴装置を買うのを",
+          "note": "help O 原形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "subsidies の後の不定詞が、何のための補助金かを説明する。",
+    "ja": "小規模農家が点滴灌漑の設備を購入できるよう、補助金を出す政府もある。",
+    "points": [
+     {
+      "label": "help + O + 原形",
+      "text": "to を省くことが多い",
+      "chapter": "verb"
+     },
+     {
+      "label": "subsidy の意味",
+      "text": "「補助金」。可算で複数形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In India, for example, such programs have helped hundreds of thousands of farmers switch to more efficient methods.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In India,",
+      "ja": "インドでは"
+     },
+     {
+      "role": "M",
+      "en": "for example,",
+      "ja": "例えば"
+     },
+     {
+      "role": "S",
+      "en": "such programs",
+      "ja": "こうした制度は"
+     },
+     {
+      "role": "V",
+      "en": "have helped",
+      "ja": "助けてきた"
+     },
+     {
+      "role": "O",
+      "en": "hundreds of thousands of farmers",
+      "ja": "何十万もの農家が"
+     },
+     {
+      "role": "C",
+      "en": "switch to more efficient methods.",
+      "ja": "より効率的な方法に切り替えるのを",
+      "children": [
+       {
+        "role": "M",
+        "en": "to more efficient methods",
+        "ja": "より効率の良い方法へ"
+       }
+      ]
+     }
+    ],
+    "structure": "help O (to) do。hundreds of thousands of は「何十万もの」。",
+    "ja": "たとえばインドでは、こうした事業のおかげで、何十万もの農家がより効率的な方法に切り替えることができた。",
+    "points": [
+     {
+      "label": "hundreds of thousands of",
+      "text": "具体的な数がないときは hundreds, thousands を複数にする",
+      "chapter": "noun"
+     },
+     {
+      "label": "switch to",
+      "text": "「〜に切り替える」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In addition, drip systems can become blocked by minerals in the water, so they require regular cleaning.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "drip systems",
+      "ja": "点滴設備は"
+     },
+     {
+      "role": "V",
+      "en": "can become blocked",
+      "ja": "詰まることがある"
+     },
+     {
+      "role": "M",
+      "en": "by minerals in the water,",
+      "ja": "水中の鉱物で",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the water",
+        "ja": "水に含まれる"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "regular cleaning.",
+      "ja": "定期的な清掃を"
+     }
+    ],
+    "structure": "become blocked は「詰まった状態になる」で、受動に近い。so は結果。",
+    "ja": "また、点滴灌漑の装置は水に含まれる鉱物で詰まることがあるため、定期的な掃除が必要になる。",
+    "points": [
+     {
+      "label": "become + 過去分詞",
+      "text": "状態の変化を表す。blocked は「詰まった」",
+      "chapter": "voice"
+     },
+     {
+      "label": "so の接続詞",
+      "text": "「だから」。原因が前にある",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Without proper maintenance, their efficiency can fall significantly within a few years.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Without proper maintenance,",
+      "ja": "適切な手入れがないと"
+     },
+     {
+      "role": "S",
+      "en": "their efficiency",
+      "ja": "それらの効率は"
+     },
+     {
+      "role": "V",
+      "en": "can fall",
+      "ja": "落ちうる"
+     },
+     {
+      "role": "M",
+      "en": "significantly",
+      "ja": "大きく"
+     },
+     {
+      "role": "M",
+      "en": "within a few years.",
+      "ja": "数年以内に"
+     }
+    ],
+    "structure": "Without は「もし〜がなければ」という条件の働き。their は drip systems。",
+    "ja": "適切な手入れをしないと、数年のうちに効率が大幅に下がることがある。",
+    "points": [
+     {
+      "label": "without の条件",
+      "text": "if 節の代わりに名詞で条件を表せる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "within a few years",
+      "text": "「数年以内に」。期間の範囲",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Technology is also offering new solutions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術も"
+     },
+     {
+      "role": "V",
+      "en": "is also offering",
+      "ja": "提供し始めている"
+     },
+     {
+      "role": "O",
+      "en": "new solutions.",
+      "ja": "新しい解決策を"
+     }
+    ],
+    "structure": "話題文。also は設備以外の方法を追加する。",
+    "ja": "テクノロジーも新たな解決策を提供しつつある。",
+    "points": [
+     {
+      "label": "進行形の用法",
+      "text": "今広がりつつある状況を表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "technology は不可算",
+      "text": "全般を指すときは冠詞なし",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Sensors placed in the soil can measure moisture levels and send information to farmers' smartphones, allowing them to water crops only when necessary.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sensors placed in the soil",
+      "ja": "土に設置されたセンサーは",
+      "children": [
+       {
+        "role": "M",
+        "en": "placed in the soil",
+        "ja": "土の中に置かれた",
+        "note": "過去分詞の後置修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can measure",
+      "ja": "測定できる"
+     },
+     {
+      "role": "O",
+      "en": "moisture levels",
+      "ja": "水分量を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送れる",
+      "note": "can を共有"
+     },
+     {
+      "role": "O",
+      "en": "information",
+      "ja": "情報を"
+     },
+     {
+      "role": "M",
+      "en": "to farmers' smartphones,",
+      "ja": "農家のスマホに"
+     },
+     {
+      "role": "M",
+      "en": "allowing them to water crops only when necessary.",
+      "ja": "それで農家は必要なときだけ水をやれる",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "可能にして"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "農家が"
+       },
+       {
+        "role": "C",
+        "en": "to water crops only when necessary",
+        "ja": "必要な時だけ水をやるのを",
+        "children": [
+         {
+          "role": "M",
+          "en": "only when necessary",
+          "ja": "必要な時だけ",
+          "note": "when (it is) necessary の省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "placed は述語ではなく Sensors を修飾。can measure and send の2つが並ぶ。末尾の them は farmers。",
+    "ja": "土の中に埋めたセンサーは水分量を測って農家のスマートフォンに情報を送れるため、必要なときだけ作物に水をやることができる。",
+    "points": [
+     {
+      "label": "water の動詞",
+      "text": "「水をやる」。名詞の water と区別",
+      "chapter": "verb"
+     },
+     {
+      "label": "when necessary",
+      "text": "when it is necessary の省略",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Scientists are also developing crop varieties that can survive with less water.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are also developing",
+      "ja": "また開発している"
+     },
+     {
+      "role": "O",
+      "en": "crop varieties that can survive with less water.",
+      "ja": "より少ない水で生き延びる品種を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can survive with less water",
+        "ja": "少ない水で生きられる",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "can survive",
+          "ja": "生き残れる"
+         },
+         {
+          "role": "M",
+          "en": "with less water",
+          "ja": "より少量の水で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "単文。varieties は「品種」。",
+    "ja": "科学者はまた、少ない水で育つ作物の品種を開発している。",
+    "points": [
+     {
+      "label": "variety の意味",
+      "text": "ここは「多様性」ではなく「品種」",
+      "chapter": "noun"
+     },
+     {
+      "label": "less + 不可算名詞",
+      "text": "water は数えないので less",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "However, experts warn that saving water on farms may not reduce total water use if farmers simply use the savings to expand their fields.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告している"
+     },
+     {
+      "role": "O",
+      "en": "that saving water on farms may not reduce total water use if farmers simply use the savings to expand their fields.",
+      "ja": "農家が節約分を畑の拡大に使うだけなら、農場で水を節約しても総使用量は減らないかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "saving water on farms",
+        "ja": "農場で水を節約することは",
+        "children": [
+         {
+          "role": "V",
+          "en": "saving",
+          "ja": "節約すること"
+         },
+         {
+          "role": "O",
+          "en": "water",
+          "ja": "水を"
+         },
+         {
+          "role": "M",
+          "en": "on farms",
+          "ja": "農場で"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may not reduce",
+        "ja": "減らさないかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "total water use",
+        "ja": "全体の水使用量を"
+       },
+       {
+        "role": "M",
+        "en": "if farmers simply use the savings to expand their fields",
+        "ja": "農家が節約分をただ畑の拡大に使うなら",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし"
+         },
+         {
+          "role": "S",
+          "en": "farmers",
+          "ja": "農家が"
+         },
+         {
+          "role": "M",
+          "en": "simply",
+          "ja": "ただ単に"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "the savings",
+          "ja": "節約した分を"
+         },
+         {
+          "role": "M",
+          "en": "to expand their fields",
+          "ja": "畑を広げるために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は動名詞句。条件の if 節が後ろに付き、節約の効果が打ち消される場合を述べる。savings は「節約分」。",
+    "ja": "しかし専門家は、農家が節約した水を単に畑の拡大に回すだけなら、農場で水を節約しても全体の使用量は減らない可能性があると警告している。",
+    "points": [
+     {
+      "label": "savings の意味",
+      "text": "「貯金」でなく「節約できた量」",
+      "chapter": "noun"
+     },
+     {
+      "label": "不定詞の目的",
+      "text": "to expand は「拡大するために」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "They argue that efficient technology must be combined with policies that limit how much water can be taken from rivers and underground sources.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that efficient technology must be combined with policies that limit how much water can be taken from rivers and underground sources.",
+      "ja": "効率的な技術は、川や地下水源から取れる水量を制限する政策と組み合わせるべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "efficient technology",
+        "ja": "効率的な技術は"
+       },
+       {
+        "role": "V",
+        "en": "must be combined",
+        "ja": "組み合わせなければならない"
+       },
+       {
+        "role": "M",
+        "en": "with policies that limit how much water can be taken from rivers and underground sources",
+        "ja": "取水量を制限する政策と",
+        "children": [
+         {
+          "role": "M",
+          "en": "that limit how much water can be taken from rivers and underground sources",
+          "ja": "取水量を制限する",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "limit",
+            "ja": "制限する"
+           },
+           {
+            "role": "O",
+            "en": "how much water can be taken from rivers and underground sources",
+            "ja": "どれだけの水を取れるか"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that が2回(接続詞と関係代名詞)。limit の目的語は how much で始まる間接疑問で、how much water がまとまって主語。",
+    "ja": "彼らは、効率的な技術は、川や地下水から取水できる量を制限する政策と組み合わせる必要があると主張している。",
+    "points": [
+     {
+      "label": "be combined with",
+      "text": "「〜と組み合わされる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "間接疑問が目的語",
+      "text": "how much water can be taken「どれだけ取れるか」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers also emphasize the role of consumers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "the role of consumers.",
+      "ja": "消費者の役割を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of consumers",
+        "ja": "消費者の"
+       }
+      ]
+     }
+    ],
+    "structure": "短い話題文。次の文が理由を説明する。",
+    "ja": "消費者の役割を重視する研究者もいる。",
+    "points": [
+     {
+      "label": "emphasize",
+      "text": "「重要性を強く述べる」。他動詞なので on は付けない",
+      "chapter": "verb"
+     },
+     {
+      "label": "role の意味",
+      "text": "「役割」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Producing meat and certain crops such as almonds requires large amounts of water, so changes in diet can have a significant effect on total agricultural water use.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Producing meat and certain crops such as almonds",
+      "ja": "肉やアーモンドのような一部の作物を生産することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Producing",
+        "ja": "生産すること"
+       },
+       {
+        "role": "O",
+        "en": "meat and certain crops such as almonds",
+        "ja": "肉や特定の作物を",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as almonds",
+          "ja": "アーモンドのような",
+          "note": "crops の例"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "large amounts of water,",
+      "ja": "大量の水を"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "changes in diet",
+      "ja": "食生活の変化は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in diet",
+        "ja": "食事における"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can have",
+      "ja": "もたらしうる"
+     },
+     {
+      "role": "O",
+      "en": "a significant effect on total agricultural water use.",
+      "ja": "農業用水の総使用量への大きな影響を",
+      "children": [
+       {
+        "role": "M",
+        "en": "on total agricultural water use",
+        "ja": "農業の総水使用量への"
+       }
+      ]
+     }
+    ],
+    "structure": "前半の主語は動名詞で単数扱い(requires)。後半の changes は複数。",
+    "ja": "肉やアーモンドなどの一部の作物の生産には大量の水が必要なため、食生活を変えることは農業用水の総使用量に大きな影響を与えうる。",
+    "points": [
+     {
+      "label": "have an effect on",
+      "text": "「〜に影響を与える」",
+      "chapter": "noun"
+     },
+     {
+      "label": "certain + 複数名詞",
+      "text": "「ある特定の」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

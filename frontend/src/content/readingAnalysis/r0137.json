@@ -1,0 +1,1516 @@
+{
+ "id": "r0137",
+ "paragraphs": [
+  [
+   {
+    "en": "Home-sharing platforms, which allow people to rent out rooms or entire apartments to travelers, have become extremely popular over the past fifteen years.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Home-sharing platforms, which allow people to rent out rooms or entire apartments to travelers,",
+      "ja": "旅行者に部屋やアパート一室を丸ごと貸せるようにする民泊の仲介サービスは",
+      "children": [
+       {
+        "role": "M",
+        "en": "which allow people to rent out rooms or entire apartments to travelers",
+        "ja": "人々が旅行者に貸すのを可能にする",
+        "note": "非制限用法の主格。platforms を説明",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "可能にする"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "C",
+          "en": "to rent out rooms or entire apartments to travelers",
+          "ja": "旅行者に部屋や部屋全体を貸すことを",
+          "children": [
+           {
+            "role": "V",
+            "en": "to rent out",
+            "ja": "貸し出すこと"
+           },
+           {
+            "role": "O",
+            "en": "rooms or entire apartments",
+            "ja": "部屋やアパート全体を"
+           },
+           {
+            "role": "M",
+            "en": "to travelers",
+            "ja": "旅行者に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "〜になった"
+     },
+     {
+      "role": "C",
+      "en": "extremely popular",
+      "ja": "非常に人気に"
+     },
+     {
+      "role": "M",
+      "en": "over the past fifteen years.",
+      "ja": "過去15年の間に"
+     }
+    ],
+    "structure": "主語 Home-sharing platforms の後に , which ... , が挟まり、本当の述語 have become は少し後に現れる。",
+    "ja": "旅行者に部屋やアパートを丸ごと貸せる民泊の仲介サービスは、この15年で非常に人気を集めるようになった。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜するのを可能にする・許す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "現在完了と over the past",
+      "text": "過去から現在までの変化を表す。over the past+期間は現在完了と相性がよい",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "For travelers, these services often offer cheaper accommodation than hotels and the chance to stay in residential neighborhoods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For travelers,",
+      "ja": "旅行者にとっては、"
+     },
+     {
+      "role": "S",
+      "en": "these services",
+      "ja": "これらのサービスは"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "たいてい"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "cheaper accommodation than hotels and the chance to stay in residential neighborhoods.",
+      "ja": "ホテルより安い宿泊と、住宅街に滞在する機会を",
+      "children": [
+       {
+        "role": "M",
+        "en": "than hotels",
+        "ja": "ホテルより",
+        "note": "cheaper の比較対象"
+       },
+       {
+        "role": "M",
+        "en": "to stay in residential neighborhoods",
+        "ja": "住宅街に泊まるという",
+        "note": "chance の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "offer の目的語が2つ(cheaper accommodation と the chance)で and に並ぶ。For travelers は次の文の For homeowners と対になる。",
+    "ja": "旅行者にとって、こうしたサービスはホテルより安い宿を、また住宅街に泊まる機会を提供してくれることが多い。",
+    "points": [
+     {
+      "label": "比較級+than+名詞",
+      "text": "cheaper accommodation than hotels は「ホテルより安い宿泊」。than 以下が名詞の後に置かれる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "accommodation は不可算",
+      "text": "「宿泊施設」の意味でも a を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For homeowners, they provide an extra source of income.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For homeowners,",
+      "ja": "住宅の所有者にとっては、"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "an extra source of income.",
+      "ja": "追加の収入源を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of income",
+        "ja": "収入の",
+        "note": "source の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。they は前の文の these services。",
+    "ja": "住宅を持つ人にとっては、追加の収入源になる。",
+    "points": [
+     {
+      "label": "対比の並べ方",
+      "text": "For travelers と For homeowners を文頭にそろえ、利点を受け手ごとに整理している",
+      "chapter": "sentence"
+     },
+     {
+      "label": "provide の目的語",
+      "text": "provide income のように物を直接とる。人を先に置くなら provide A with B",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The largest platforms now list millions of properties in almost every country, ranging from single rooms in shared apartments to luxury villas and even castles.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The largest platforms",
+      "ja": "最大手の仲介サービスは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "list",
+      "ja": "掲載している"
+     },
+     {
+      "role": "O",
+      "en": "millions of properties",
+      "ja": "何百万もの物件を"
+     },
+     {
+      "role": "M",
+      "en": "in almost every country,",
+      "ja": "ほぼすべての国で"
+     },
+     {
+      "role": "M",
+      "en": "ranging from single rooms in shared apartments to luxury villas and even castles.",
+      "ja": "共同住宅の1部屋から高級な別荘、城にまで及ぶ",
+      "note": "分詞構文。properties を説明",
+      "children": [
+       {
+        "role": "V",
+        "en": "ranging",
+        "ja": "範囲が及んで"
+       },
+       {
+        "role": "M",
+        "en": "from single rooms in shared apartments",
+        "ja": "共用アパートの個室から"
+       },
+       {
+        "role": "M",
+        "en": "to luxury villas and even castles",
+        "ja": "高級な別荘や城にまで"
+       }
+      ]
+     }
+    ],
+    "structure": "range from A to B の現在分詞が、直前の millions of properties の内容を付け足す。list はここでは「掲載する」という動詞。",
+    "ja": "大手の仲介サービスは今や、ほぼすべての国で何百万件もの物件を掲載しており、その内容は共同アパートの個室から高級別荘、さらには城にまで及ぶ。",
+    "points": [
+     {
+      "label": "range from A to B",
+      "text": "「A から B まで幅がある」。even は castles を意外な例として強調",
+      "chapter": "participle"
+     },
+     {
+      "label": "list の動詞用法",
+      "text": "「(一覧に)載せる」。名詞の「リスト」と区別",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many hosts also say they enjoy meeting people from around the world and sharing recommendations about their neighborhoods.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many hosts",
+      "ja": "多くの貸し手は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "they enjoy meeting people from around the world and sharing recommendations about their neighborhoods.",
+      "ja": "世界中の人と出会い、近所のおすすめを伝えるのが楽しいと",
+      "note": "that が省略された節",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "enjoy",
+        "ja": "楽しむ"
+       },
+       {
+        "role": "O",
+        "en": "meeting people from around the world and sharing recommendations about their neighborhoods",
+        "ja": "世界の人に会うこととおすすめを伝えることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "meeting",
+          "ja": "出会うこと"
+         },
+         {
+          "role": "O",
+          "en": "people from around the world",
+          "ja": "世界中からの人々に"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "sharing",
+          "ja": "共有すること"
+         },
+         {
+          "role": "O",
+          "en": "recommendations about their neighborhoods",
+          "ja": "近所についてのおすすめを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後に接続詞 that の省略。enjoy の目的語は meeting と sharing の2つの動名詞。",
+    "ja": "世界中の人と出会い、近所のおすすめ情報を伝えるのが楽しいと言う貸し手も多い。",
+    "points": [
+     {
+      "label": "enjoy の後は動名詞",
+      "text": "enjoy doing は「〜するのを楽しむ」。不定詞は取らない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "say (that)",
+      "text": "動詞の直後に S V が来たら that が省略されている",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, many cities have begun to worry about the effects of short-term rentals on housing.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "many cities",
+      "ja": "多くの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have begun to worry",
+      "ja": "心配し始めている"
+     },
+     {
+      "role": "M",
+      "en": "about the effects of short-term rentals on housing.",
+      "ja": "短期賃貸が住宅に与える影響について",
+      "children": [
+       {
+        "role": "M",
+        "en": "of short-term rentals",
+        "ja": "短期の貸し出しの",
+        "note": "effects の原因"
+       },
+       {
+        "role": "M",
+        "en": "on housing",
+        "ja": "住宅事情への",
+        "note": "影響が及ぶ先"
+       }
+      ]
+     }
+    ],
+    "structure": "effects of A on B で「A が B に与える影響」。worry about は1つの動詞のまとまりと考えてもよい。",
+    "ja": "しかし、多くの都市が、短期賃貸が住宅事情に与える影響を心配し始めている。",
+    "points": [
+     {
+      "label": "effect of A on B",
+      "text": "on は影響の受け手を示す決まった組み合わせ",
+      "chapter": "preposition"
+     },
+     {
+      "label": "begin to do",
+      "text": "現在完了+begin で、最近になって始まり続いていることを示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In popular tourist destinations, some property owners have discovered that they can earn more by renting apartments to tourists than to long-term residents.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In popular tourist destinations,",
+      "ja": "人気の観光地では、"
+     },
+     {
+      "role": "S",
+      "en": "some property owners",
+      "ja": "一部の物件所有者は"
+     },
+     {
+      "role": "V",
+      "en": "have discovered",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "that they can earn more by renting apartments to tourists than to long-term residents.",
+      "ja": "長期の住民より観光客に貸すほうが稼げると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "所有者は"
+       },
+       {
+        "role": "V",
+        "en": "can earn",
+        "ja": "稼げる"
+       },
+       {
+        "role": "O",
+        "en": "more",
+        "ja": "より多く"
+       },
+       {
+        "role": "M",
+        "en": "by renting apartments to tourists than to long-term residents",
+        "ja": "長期の住民でなく観光客に部屋を貸すことで",
+        "children": [
+         {
+          "role": "V",
+          "en": "renting",
+          "ja": "貸すこと"
+         },
+         {
+          "role": "O",
+          "en": "apartments",
+          "ja": "部屋を"
+         },
+         {
+          "role": "M",
+          "en": "to tourists",
+          "ja": "観光客に"
+         },
+         {
+          "role": "M",
+          "en": "than to long-term residents",
+          "ja": "長期の住民に貸すより",
+          "note": "比較の対象"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "more ... than の比較の対象は to tourists と to long-term residents(どちらも renting の相手)。than の後にも to があるので、比べているのが「誰に貸すか」だとわかる。",
+    "ja": "人気の観光地では、長期の住民に貸すより観光客に貸すほうが多くの収入を得られることに気づいた所有者もいる。",
+    "points": [
+     {
+      "label": "than to の対比",
+      "text": "前置詞 to を繰り返して比べる要素をそろえる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "by -ing",
+      "text": "「〜することによって」という手段",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "As a result, fewer homes are available for local people, and rents have risen.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "fewer homes",
+      "ja": "より少ない住宅が"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "available for local people,",
+      "ja": "地元の人が利用できる",
+      "children": [
+       {
+        "role": "M",
+        "en": "for local people",
+        "ja": "地元の人にとって"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "rents",
+      "ja": "家賃は"
+     },
+     {
+      "role": "V",
+      "en": "have risen.",
+      "ja": "上がってきた"
+     }
+    ],
+    "structure": "fewer homes are available は「利用できる住宅がより少ない」という主語の否定に近い表現。後半は現在完了で、今も高い状態。",
+    "ja": "その結果、地元の人が住める住宅は少なくなり、家賃が上がっている。",
+    "points": [
+     {
+      "label": "rise と raise",
+      "text": "rise は自動詞(rose, risen)。raise は「〜を上げる」の他動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "fewer+数える名詞",
+      "text": "homes は可算なので less ではなく fewer",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In some historic city centers, residents complain that their neighborhoods have lost their sense of community, as apartments are filled with constantly changing groups of visitors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some historic city centers,",
+      "ja": "歴史ある都心部では、"
+     },
+     {
+      "role": "S",
+      "en": "residents",
+      "ja": "住民は"
+     },
+     {
+      "role": "V",
+      "en": "complain",
+      "ja": "不満を訴えている"
+     },
+     {
+      "role": "O",
+      "en": "that their neighborhoods have lost their sense of community,",
+      "ja": "自分たちの地区が共同体意識を失ったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "their neighborhoods",
+        "ja": "自分たちの近所が"
+       },
+       {
+        "role": "V",
+        "en": "have lost",
+        "ja": "失った"
+       },
+       {
+        "role": "O",
+        "en": "their sense of community",
+        "ja": "仲間意識を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of community",
+          "ja": "地域のつながりという"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as apartments are filled with constantly changing groups of visitors.",
+      "ja": "アパートが次々と入れ替わる訪問客の集団でいっぱいになるので",
+      "note": "理由の as 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜ので"
+       },
+       {
+        "role": "S",
+        "en": "apartments",
+        "ja": "部屋が"
+       },
+       {
+        "role": "V",
+        "en": "are filled with",
+        "ja": "いっぱいになる"
+       },
+       {
+        "role": "O",
+        "en": "constantly changing groups of visitors",
+        "ja": "絶えず入れ替わる観光客の集団で",
+        "children": [
+         {
+          "role": "M",
+          "en": "constantly changing",
+          "ja": "絶えず入れ替わる",
+          "note": "現在分詞が groups を前から修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "complain + that 節の後に、as 節がコミュニティ喪失の理由を述べる。changing は進行形ではなく名詞を修飾する分詞。",
+    "ja": "歴史ある都心部の一部では、部屋が絶えず入れ替わる旅行者の一団で埋まり、地域の一体感が失われたと住民が訴えている。",
+    "points": [
+     {
+      "label": "complain that",
+      "text": "「〜だと苦情を言う」。that 節をとる自動詞",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be filled with",
+      "text": "「〜で満たされる」。受け身だが by ではなく with",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Long-term residents have also reported problems such as noise late at night, increased amounts of garbage, and strangers coming and going in shared buildings, which can create tension between hosts and their neighbors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Long-term residents",
+      "ja": "長期の住民は"
+     },
+     {
+      "role": "V",
+      "en": "have also reported",
+      "ja": "また報告している"
+     },
+     {
+      "role": "O",
+      "en": "problems such as noise late at night, increased amounts of garbage, and strangers coming and going in shared buildings,",
+      "ja": "深夜の騒音、ごみの増加、共有の建物を出入りする見知らぬ人といった問題を",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as noise late at night, increased amounts of garbage, and strangers coming and going in shared buildings",
+        "ja": "〜といった",
+        "note": "problems の例3つ",
+        "children": [
+         {
+          "role": "O",
+          "en": "noise late at night",
+          "ja": "深夜の騒音"
+         },
+         {
+          "role": "O",
+          "en": "increased amounts of garbage",
+          "ja": "増えたごみの量"
+         },
+         {
+          "role": "O",
+          "en": "strangers coming and going in shared buildings",
+          "ja": "共有の建物を出入りする見知らぬ人",
+          "children": [
+           {
+            "role": "M",
+            "en": "coming and going in shared buildings",
+            "ja": "出入りする",
+            "note": "現在分詞が strangers を後ろから修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can create tension between hosts and their neighbors.",
+      "ja": "それが貸し手と近隣の間に緊張を生みうる",
+      "note": "前の問題全体を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "can create",
+        "ja": "生み出しうる"
+       },
+       {
+        "role": "O",
+        "en": "tension between hosts and their neighbors",
+        "ja": "貸し手と近所の人の間の対立を",
+        "children": [
+         {
+          "role": "M",
+          "en": "between hosts and their neighbors",
+          "ja": "貸し手と近隣住民の間の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "such as の後に noise, amounts, strangers の3つが and で並ぶ。末尾の which は、挙げた問題全体を受ける。",
+    "ja": "長く住んでいる人たちはまた、深夜の騒音、ごみの増加、共同住宅を見知らぬ人が出入りすることといった問題を訴えており、こうしたことは貸し手と近隣の間の緊張につながりかねない。",
+    "points": [
+     {
+      "label": "関係代名詞 which の前の内容を受ける用法",
+      "text": "コンマ+which は直前の文の内容全体を指せる",
+      "chapter": "relative"
+     },
+     {
+      "label": "名詞+現在分詞",
+      "text": "strangers coming and going は「出入りしている見知らぬ人」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, several cities have introduced regulations.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対応して、"
+     },
+     {
+      "role": "S",
+      "en": "several cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have introduced",
+      "ja": "導入した"
+     },
+     {
+      "role": "O",
+      "en": "regulations.",
+      "ja": "規制を"
+     }
+    ],
+    "structure": "短い話題文。In response は前の段落の問題を受ける。",
+    "ja": "これを受けて、いくつかの都市は規制を導入した。",
+    "points": [
+     {
+      "label": "in response",
+      "text": "「それに応えて」。後ろに to を付けることもある",
+      "chapter": "preposition"
+     },
+     {
+      "label": "regulation の複数",
+      "text": "個々の規則を指すので可算名詞の複数形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Amsterdam limits the number of nights per year that an entire home can be rented to tourists, while Barcelona has stopped issuing new licenses for tourist apartments in its city center.",
+    "pattern": "第3文型(SVO)+ while による対比(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Amsterdam",
+      "ja": "アムステルダムは"
+     },
+     {
+      "role": "V",
+      "en": "limits",
+      "ja": "制限している"
+     },
+     {
+      "role": "O",
+      "en": "the number of nights per year that an entire home can be rented to tourists,",
+      "ja": "1軒まるごとを観光客に貸せる年間の泊数を",
+      "children": [
+       {
+        "role": "M",
+        "en": "per year",
+        "ja": "1年あたり"
+       },
+       {
+        "role": "M",
+        "en": "that an entire home can be rented to tourists",
+        "ja": "家全体を観光客に貸せる",
+        "note": "関係副詞の働きの that。nights を説明",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜する(泊)"
+         },
+         {
+          "role": "S",
+          "en": "an entire home",
+          "ja": "家全体が"
+         },
+         {
+          "role": "V",
+          "en": "can be rented",
+          "ja": "貸し出せる"
+         },
+         {
+          "role": "M",
+          "en": "to tourists",
+          "ja": "観光客に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で",
+      "note": "2都市の対比"
+     },
+     {
+      "role": "S",
+      "en": "Barcelona",
+      "ja": "バルセロナは"
+     },
+     {
+      "role": "V",
+      "en": "has stopped issuing",
+      "ja": "発行をやめた"
+     },
+     {
+      "role": "O",
+      "en": "new licenses for tourist apartments in its city center.",
+      "ja": "中心部の観光客向けアパートの新規免許を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for tourist apartments in its city center",
+        "ja": "都心の観光用の部屋のための"
+       }
+      ]
+     }
+    ],
+    "structure": "while は「一方」の対比。前半の nights の後の that は、「その泊数の間」を意味し、節の中に欠けた要素がない(in which に近い)。",
+    "ja": "アムステルダムは、住宅1軒を丸ごと観光客に貸し出せる年間の泊数を制限しており、一方バルセロナは、市の中心部で観光客向けアパートの新たな許可証の発行を停止している。",
+    "points": [
+     {
+      "label": "stop doing と stop to do",
+      "text": "stop issuing は「発行するのをやめる」。stop to issue は「発行するために立ち止まる」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "受動態の助動詞",
+      "text": "can be rented は「貸し出される可能性がある=貸せる」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "New York requires most hosts to be present in the home during guests' stays.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "New York",
+      "ja": "ニューヨークは"
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "義務づけている"
+     },
+     {
+      "role": "O",
+      "en": "most hosts",
+      "ja": "ほとんどの貸し手に"
+     },
+     {
+      "role": "C",
+      "en": "to be present in the home during guests' stays.",
+      "ja": "宿泊客の滞在中はその家にいることを",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the home",
+        "ja": "その家の中に"
+       },
+       {
+        "role": "M",
+        "en": "during guests' stays",
+        "ja": "客の滞在の間"
+       }
+      ]
+     }
+    ],
+    "structure": "require O to do。to be present が O の most hosts の行動。guests' はs の後のアポストロフィで複数の所有格。",
+    "ja": "ニューヨークは、ほとんどの貸し手に、宿泊客の滞在中はその住居にいることを義務づけている。",
+    "points": [
+     {
+      "label": "require O to do",
+      "text": "「O に〜することを義務づける」。第5文型に分類できる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "複数の所有格",
+      "text": "guests' stays は「宿泊客たちの滞在」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Such rules have reduced the number of listings in these cities, although enforcing them can be difficult.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such rules",
+      "ja": "こうした規則は"
+     },
+     {
+      "role": "V",
+      "en": "have reduced",
+      "ja": "減らした"
+     },
+     {
+      "role": "O",
+      "en": "the number of listings in these cities,",
+      "ja": "これらの都市の掲載件数を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of listings in these cities",
+        "ja": "これらの都市の掲載の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although enforcing them can be difficult.",
+      "ja": "ただし、それを守らせるのは難しいことがある",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "enforcing them",
+        "ja": "規則を守らせることは",
+        "note": "動名詞の主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "enforcing",
+          "ja": "施行すること"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それら(規則)を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜でありうる"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しい"
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後に although の譲歩節。them は Such rules を指し、listings を指すのではないことに注意。",
+    "ja": "こうした規則により、これらの都市の掲載件数は減ったが、規則を徹底させるのは難しい場合もある。",
+    "points": [
+     {
+      "label": "enforce の意味",
+      "text": "「(法律などを)守らせる・施行する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "代名詞の指す先",
+      "text": "them は文の意味から rules。直前の cities ではない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have also required hosts to register with local authorities and to display their registration numbers in online listings, making it easier for officials to identify illegal rentals.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "一部の都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also required",
+      "ja": "また義務づけてきた"
+     },
+     {
+      "role": "O",
+      "en": "hosts",
+      "ja": "貸し手に"
+     },
+     {
+      "role": "C",
+      "en": "to register with local authorities and to display their registration numbers in online listings,",
+      "ja": "地元当局への登録と、ネット掲載への登録番号の表示を",
+      "children": [
+       {
+        "role": "V",
+        "en": "to register",
+        "ja": "登録すること"
+       },
+       {
+        "role": "M",
+        "en": "with local authorities",
+        "ja": "地元の当局に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "to display",
+        "ja": "表示すること"
+       },
+       {
+        "role": "O",
+        "en": "their registration numbers",
+        "ja": "自分の登録番号を"
+       },
+       {
+        "role": "M",
+        "en": "in online listings",
+        "ja": "ネット上の掲載情報に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "making it easier for officials to identify illegal rentals.",
+      "ja": "それによって担当者が違法な貸し出しを見つけやすくする",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "〜にして"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       },
+       {
+        "role": "真O",
+        "en": "for officials to identify illegal rentals",
+        "ja": "担当者が違法な賃貸を特定することを",
+        "children": [
+         {
+          "role": "M",
+          "en": "for officials",
+          "ja": "職員が",
+          "note": "不定詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to identify",
+          "ja": "特定すること"
+         },
+         {
+          "role": "O",
+          "en": "illegal rentals",
+          "ja": "違法な貸し出しを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "require hosts to register and to display の2つの不定詞が and で並ぶ。コンマの後の making は「その結果〜しやすくする」。",
+    "ja": "また、貸し手に地元当局への登録と、ネット上の掲載に登録番号を表示することを義務づけ、担当者が違法な貸し出しを見つけやすくしている都市もある。",
+    "points": [
+     {
+      "label": "分詞構文の結果",
+      "text": "..., making は「そのことで〜になる」と前の内容の結果を加える",
+      "chapter": "participle"
+     },
+     {
+      "label": "register with",
+      "text": "「(機関)に登録する」。前置詞は with",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The home-sharing companies argue that they are being unfairly blamed for housing problems that have many causes, including a lack of new construction.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The home-sharing companies",
+      "ja": "民泊仲介会社は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張している"
+     },
+     {
+      "role": "O",
+      "en": "that they are being unfairly blamed for housing problems that have many causes, including a lack of new construction.",
+      "ja": "原因が多い住宅問題を、不当に自分たちのせいにされていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "会社は"
+       },
+       {
+        "role": "V",
+        "en": "are being unfairly blamed",
+        "ja": "不当に非難されている",
+        "note": "現在進行形の受動態"
+       },
+       {
+        "role": "M",
+        "en": "for housing problems that have many causes, including a lack of new construction",
+        "ja": "原因がいくつもある住宅問題の責任として",
+        "children": [
+         {
+          "role": "M",
+          "en": "that have many causes, including a lack of new construction",
+          "ja": "多くの原因をもつ",
+          "note": "主格の関係代名詞節。problems を修飾",
+          "children": [
+           {
+            "role": "V",
+            "en": "have",
+            "ja": "持つ"
+           },
+           {
+            "role": "O",
+            "en": "many causes, including a lack of new construction",
+            "ja": "新規建設の不足などの多くの原因を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "blame A for B の受動態が A is blamed for B。unfairly は are being と blamed の間に入る。including は causes の例を示す前置詞。",
+    "ja": "仲介会社側は、住宅問題には新築の不足を含む多くの原因があるのに、自分たちが不当に責任を負わされていると主張している。",
+    "points": [
+     {
+      "label": "進行形の受動態",
+      "text": "are being blamed は「今まさに非難されている」",
+      "chapter": "voice"
+     },
+     {
+      "label": "including の働き",
+      "text": "「〜を含む」という前置詞で、例を付け足す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They point out that many hosts are ordinary people who depend on the extra income.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘している"
+     },
+     {
+      "role": "O",
+      "en": "that many hosts are ordinary people who depend on the extra income.",
+      "ja": "多くの貸し手は追加の収入に頼る普通の人だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "many hosts",
+        "ja": "多くの貸し手は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "ordinary people who depend on the extra income",
+        "ja": "副収入に頼る普通の人々",
+        "children": [
+         {
+          "role": "M",
+          "en": "who depend on the extra income",
+          "ja": "副収入を頼りにする",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "depend on",
+            "ja": "〜に頼る"
+           },
+           {
+            "role": "O",
+            "en": "the extra income",
+            "ja": "追加の収入を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out は「指摘する」の句動詞。補語の ordinary people を who 節が説明する。",
+    "ja": "また、貸し手の多くは副収入を頼りにしている普通の人々だとも指摘している。",
+    "points": [
+     {
+      "label": "句動詞 point out",
+      "text": "「指摘する」。目的語に that 節をとる",
+      "chapter": "verb"
+     },
+     {
+      "label": "depend on",
+      "text": "「〜に依存する」。on 以下が目的語に相当する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Most experts agree that short-term rentals are only one factor in rising housing costs, but they say the effect can be significant in neighborhoods popular with tourists.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most experts",
+      "ja": "ほとんどの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "同意している"
+     },
+     {
+      "role": "O",
+      "en": "that short-term rentals are only one factor in rising housing costs,",
+      "ja": "短期賃貸は住居費上昇の一因にすぎないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "short-term rentals",
+        "ja": "短期の貸し出しは"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "only one factor in rising housing costs",
+        "ja": "住宅費の上昇の一要因にすぎない",
+        "children": [
+         {
+          "role": "M",
+          "en": "in rising housing costs",
+          "ja": "住宅費の上昇における"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "the effect can be significant in neighborhoods popular with tourists.",
+      "ja": "観光客に人気の地区では影響が大きいこともあると",
+      "note": "that が省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "the effect",
+        "ja": "その影響は"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜でありうる"
+       },
+       {
+        "role": "C",
+        "en": "significant",
+        "ja": "大きい"
+       },
+       {
+        "role": "M",
+        "en": "in neighborhoods popular with tourists",
+        "ja": "観光客に人気の地区では",
+        "children": [
+         {
+          "role": "M",
+          "en": "popular with tourists",
+          "ja": "観光客に人気の",
+          "note": "形容詞句が neighborhoods を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "but で専門家の同意(譲歩)と補足の主張を対比する。say の後は that の省略。",
+    "ja": "ほとんどの専門家は、短期賃貸は住宅費高騰の一因にすぎないという点では一致しているが、観光客に人気の地区ではその影響が大きくなりうると述べている。",
+    "points": [
+     {
+      "label": "後置修飾の形容詞句",
+      "text": "popular with tourists のように、形容詞が他の語を伴うと名詞の後ろに置く",
+      "chapter": "adjective"
+     },
+     {
+      "label": "rising の分詞",
+      "text": "rising housing costs は「上がり続ける住宅費」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some cities are now trying to find a balance, for example by allowing residents to rent out a room in their own home while restricting companies that buy many apartments solely to rent them to tourists.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "一部の都市は"
+     },
+     {
+      "role": "V",
+      "en": "are now trying to find",
+      "ja": "現在、見つけようとしている"
+     },
+     {
+      "role": "O",
+      "en": "a balance,",
+      "ja": "折り合いを"
+     },
+     {
+      "role": "M",
+      "en": "for example by allowing residents to rent out a room in their own home while restricting companies that buy many apartments solely to rent them to tourists.",
+      "ja": "たとえば住民には自宅の1室の貸し出しを認め、観光客に貸すためだけに多数の部屋を買う企業は制限することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "認めること"
+       },
+       {
+        "role": "O",
+        "en": "residents",
+        "ja": "住民が"
+       },
+       {
+        "role": "C",
+        "en": "to rent out a room in their own home",
+        "ja": "自宅の1部屋を貸し出すことを"
+       },
+       {
+        "role": "M",
+        "en": "while restricting companies that buy many apartments solely to rent them to tourists",
+        "ja": "一方で〜する企業を制限しながら",
+        "children": [
+         {
+          "role": "接",
+          "en": "while",
+          "ja": "一方で"
+         },
+         {
+          "role": "V",
+          "en": "restricting",
+          "ja": "制限する"
+         },
+         {
+          "role": "O",
+          "en": "companies that buy many apartments solely to rent them to tourists",
+          "ja": "観光客に貸すためだけに多くの部屋を買う企業を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that buy many apartments solely to rent them to tourists",
+            "ja": "〜する企業",
+            "note": "主格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "find a balance の手段を by doing で示す。by allowing と while restricting が対になり、認める相手と制限する相手を分けている。",
+    "ja": "現在、一部の都市は、住民には自宅の一室の貸し出しを認める一方で、観光客に貸すことだけを目的に多数の部屋を買う企業は制限するなどして、バランスを取ろうとしている。",
+    "points": [
+     {
+      "label": "目的の不定詞 to rent",
+      "text": "solely to rent them は「貸すためだけに」。solely が目的を限定する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "while + 分詞",
+      "text": "接続詞の後の主語を省いた形で「〜しながら一方で」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

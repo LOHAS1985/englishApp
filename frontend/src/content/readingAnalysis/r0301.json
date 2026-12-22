@@ -1,0 +1,2063 @@
+{
+ "id": "r0301",
+ "paragraphs": [
+  [
+   {
+    "en": "Radiocarbon dating transformed archaeology by giving scientists a way to estimate the age of organic material.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Radiocarbon dating",
+      "ja": "放射性炭素年代測定は"
+     },
+     {
+      "role": "V",
+      "en": "transformed",
+      "ja": "一変させた"
+     },
+     {
+      "role": "O",
+      "en": "archaeology",
+      "ja": "考古学を"
+     },
+     {
+      "role": "M",
+      "en": "by giving scientists a way to estimate the age of organic material.",
+      "ja": "有機物の年代を推定する方法を科学者に与えることによって",
+      "children": [
+       {
+        "role": "接",
+        "en": "by",
+        "ja": "〜することで"
+       },
+       {
+        "role": "V",
+        "en": "giving",
+        "ja": "与える",
+        "note": "動名詞"
+       },
+       {
+        "role": "O1",
+        "en": "scientists",
+        "ja": "科学者に"
+       },
+       {
+        "role": "O2",
+        "en": "a way to estimate the age of organic material.",
+        "ja": "有機物の古さを見積もる手段を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to estimate the age of organic material.",
+          "ja": "生物由来の物質の年代を推定するための",
+          "note": "way を修飾する不定詞",
+          "children": [
+           {
+            "role": "V",
+            "en": "to estimate",
+            "ja": "推定する"
+           },
+           {
+            "role": "O",
+            "en": "the age of organic material.",
+            "ja": "有機物の年齢を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O + by doing。giving の後は「人に物を」の2つの目的語で、a way に to 不定詞がかかる。",
+    "ja": "放射性炭素年代測定は、有機物の年代を推定する手段を科学者にもたらし、考古学を大きく変えた。",
+    "points": [
+     {
+      "label": "give O1 O2",
+      "text": "動名詞になっても「人に物を与える」の語順は変わらない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "a way to do",
+      "text": "「〜する方法」。形容詞的用法の不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The method is based on the fact that living things absorb carbon from the atmosphere, including a small proportion of a radioactive form called carbon-14.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The method",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "is based on",
+      "ja": "基づいている"
+     },
+     {
+      "role": "O",
+      "en": "the fact that living things absorb carbon from the atmosphere, including a small proportion of a radioactive form called carbon-14.",
+      "ja": "生物が大気から炭素を吸収し、その中に炭素14という放射性の形がわずかに含まれるという事実に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that living things absorb carbon from the atmosphere,",
+        "ja": "生物は大気から炭素を取り込むという",
+        "note": "fact の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "living things",
+          "ja": "生き物は"
+         },
+         {
+          "role": "V",
+          "en": "absorb",
+          "ja": "吸収する"
+         },
+         {
+          "role": "O",
+          "en": "carbon",
+          "ja": "炭素を"
+         },
+         {
+          "role": "M",
+          "en": "from the atmosphere,",
+          "ja": "大気中から"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "including a small proportion of a radioactive form called carbon-14.",
+        "ja": "炭素14と呼ばれる放射性の種類のわずかな割合も含めて",
+        "note": "carbon を補足する",
+        "children": [
+         {
+          "role": "V",
+          "en": "including",
+          "ja": "〜を含んで"
+         },
+         {
+          "role": "O",
+          "en": "a small proportion of a radioactive form",
+          "ja": "放射性の形のごく一部を"
+         },
+         {
+          "role": "M",
+          "en": "called carbon-14.",
+          "ja": "炭素14と呼ばれる",
+          "note": "過去分詞句が form を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be based on + the fact + 同格 that 節。including 以下は、取り込まれる carbon の内訳を説明する。",
+    "ja": "この方法は、生物が大気から炭素を取り込み、その中には炭素14という放射性のものがわずかに含まれている、という事実を土台にしている。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the fact that S V。that 節の中に欠けた要素がなく、fact の内容そのものになる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "called + 名詞",
+      "text": "「〜と呼ばれる」。call O C の受け身が分詞となって後ろから説明する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "After death, this intake stops, and the carbon-14 gradually decays.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After death,",
+      "ja": "死後は、"
+     },
+     {
+      "role": "S",
+      "en": "this intake",
+      "ja": "この取り込みは"
+     },
+     {
+      "role": "V",
+      "en": "stops,",
+      "ja": "止まる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the carbon-14",
+      "ja": "炭素14は"
+     },
+     {
+      "role": "M",
+      "en": "gradually",
+      "ja": "徐々に"
+     },
+     {
+      "role": "V",
+      "en": "decays.",
+      "ja": "崩壊していく"
+     }
+    ],
+    "structure": "2つの自動詞の文を and でつなぐ。this intake は前の文の「炭素の吸収」を名詞で言い直したもの。",
+    "ja": "死後はこの取り込みが止まり、炭素14は少しずつ崩壊していく。",
+    "points": [
+     {
+      "label": "現在形(科学的事実)",
+      "text": "いつでも成り立つ性質なので現在形",
+      "chapter": "tense"
+     },
+     {
+      "label": "this + 名詞のまとめ",
+      "text": "前文の動詞 absorb を intake という名詞で受けている",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "By measuring how much remains, researchers can estimate how long ago the organism died.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By measuring how much remains,",
+      "ja": "どれだけ残っているかを測ることで、",
+      "children": [
+       {
+        "role": "接",
+        "en": "By",
+        "ja": "〜することにより"
+       },
+       {
+        "role": "V",
+        "en": "measuring",
+        "ja": "測定する"
+       },
+       {
+        "role": "O",
+        "en": "how much remains,",
+        "ja": "どのくらい残っているかを",
+        "note": "疑問詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "how much",
+          "ja": "どれほどの量が"
+         },
+         {
+          "role": "V",
+          "en": "remains,",
+          "ja": "残っているか"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "can estimate",
+      "ja": "推定できる"
+     },
+     {
+      "role": "O",
+      "en": "how long ago the organism died.",
+      "ja": "その生物がどれくらい前に死んだかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "how long ago",
+        "ja": "どのくらい昔に"
+       },
+       {
+        "role": "S",
+        "en": "the organism",
+        "ja": "その生物が"
+       },
+       {
+        "role": "V",
+        "en": "died.",
+        "ja": "死んだ"
+       }
+      ]
+     }
+    ],
+    "structure": "By doing(手段)+ S V O。how を含む節が2つあり、前者では how much 自体が主語、後者では how long ago が副詞で主語は the organism。",
+    "ja": "研究者は残っている量を測ることで、その生物がどれほど前に死んだかを推定できる。",
+    "points": [
+     {
+      "label": "間接疑問の語順",
+      "text": "how long ago the organism died と平叙文の語順になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "by doing",
+      "text": "「〜することによって」。推定の手段を示す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "In its early years, the method was celebrated as a simple and reliable clock.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In its early years,",
+      "ja": "登場して間もないころ、"
+     },
+     {
+      "role": "S",
+      "en": "the method",
+      "ja": "この方法は"
+     },
+     {
+      "role": "V",
+      "en": "was celebrated",
+      "ja": "もてはやされた"
+     },
+     {
+      "role": "M",
+      "en": "as a simple and reliable clock.",
+      "ja": "単純で信頼できる時計として"
+     }
+    ],
+    "structure": "be celebrated as A(A として称賛される)。its は the method を指し、後ろの名詞を先取りしている。",
+    "ja": "登場した当初、この方法は簡便で信頼できる「時計」として称賛された。",
+    "points": [
+     {
+      "label": "先行する its",
+      "text": "文頭の句の its が、後から出る主語 the method を指す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "受動態 + as",
+      "text": "「〜として…される」。as は資格や位置づけを表す",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The first versions of the method rested on an assumption that the amount of carbon-14 in the atmosphere had remained steady over time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The first versions of the method",
+      "ja": "この方法の最初の型は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the method",
+        "ja": "その測定法の",
+        "note": "versions を限定"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "rested on",
+      "ja": "依拠していた"
+     },
+     {
+      "role": "O",
+      "en": "an assumption that the amount of carbon-14 in the atmosphere had remained steady over time.",
+      "ja": "大気中の炭素14の量は時を経ても一定だったという仮定に",
+      "children": [
+       {
+        "role": "M",
+        "en": "that the amount of carbon-14 in the atmosphere had remained steady over time.",
+        "ja": "大気の炭素14の量がずっと安定していたという",
+        "note": "assumption と同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "the amount of carbon-14 in the atmosphere",
+          "ja": "大気中の炭素14の量は",
+          "children": [
+           {
+            "role": "M",
+            "en": "in the atmosphere",
+            "ja": "大気に含まれる",
+            "note": "carbon-14 を修飾"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "had remained",
+          "ja": "ずっと〜のままだった",
+          "note": "過去完了"
+         },
+         {
+          "role": "C",
+          "en": "steady",
+          "ja": "安定した状態"
+         },
+         {
+          "role": "M",
+          "en": "over time.",
+          "ja": "時の経過を通じて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rest on + an assumption + 同格 that 節。節の主語は amount(単数)で、動詞は had remained、後ろは第2文型。",
+    "ja": "初期の測定法は、大気中の炭素14の量が長い年月を通じて一定に保たれてきた、という前提に立っていた。",
+    "points": [
+     {
+      "label": "過去完了",
+      "text": "測定法が前提にした時点より前からの状態なので had remained",
+      "chapter": "tense"
+     },
+     {
+      "label": "remain + 形容詞",
+      "text": "「〜のままである」。SVC を作る",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "If that were true, a measured date could be converted directly into a calendar age.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If that were true,",
+      "ja": "もしそれが正しいのであれば、",
+      "note": "仮定法過去の条件節",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし"
+       },
+       {
+        "role": "S",
+        "en": "that",
+        "ja": "その前提が"
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "〜だったなら"
+       },
+       {
+        "role": "C",
+        "en": "true,",
+        "ja": "本当"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a measured date",
+      "ja": "測定した年代は",
+      "children": [
+       {
+        "role": "M",
+        "en": "measured",
+        "ja": "測定された",
+        "note": "過去分詞が前から date を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could be converted",
+      "ja": "変換できることになる"
+     },
+     {
+      "role": "M",
+      "en": "directly",
+      "ja": "そのまま"
+     },
+     {
+      "role": "M",
+      "en": "into a calendar age.",
+      "ja": "暦の上の年代へと"
+     }
+    ],
+    "structure": "If + 過去形(were), S could + 動詞の原形。実際には正しくなかったことを念頭に、当時の前提が成り立つ場合を述べる。",
+    "ja": "もしそれが正しければ、測定で得た年代はそのまま暦の年代に置き換えられるはずだった。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "were と could で、事実でない(後で否定される)条件を表す",
+      "chapter": "mood"
+     },
+     {
+      "label": "convert A into B の受動態",
+      "text": "A be converted into B「A が B に変換される」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "However, researchers soon found that this assumption was not quite correct.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかし、",
+      "note": "仮定が崩れることを予告する"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "soon",
+      "ja": "まもなく"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "that this assumption was not quite correct.",
+      "ja": "この仮定があまり正確ではないことに",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this assumption",
+        "ja": "この前提は"
+       },
+       {
+        "role": "V",
+        "en": "was not",
+        "ja": "〜ではなかった"
+       },
+       {
+        "role": "M",
+        "en": "quite",
+        "ja": "完全に",
+        "note": "not quite で「必ずしも〜ない」"
+       },
+       {
+        "role": "C",
+        "en": "correct.",
+        "ja": "正しい"
+       }
+      ]
+     }
+    ],
+    "structure": "S found that ... の単純な形。However は接続副詞で、前の仮定法の内容を打ち消す方向へ進む。",
+    "ja": "しかし研究者はまもなく、この前提が完全には正しくないことを突き止めた。",
+    "points": [
+     {
+      "label": "not quite",
+      "text": "「完全には〜でない」という控えめな否定",
+      "chapter": "adverb"
+     },
+     {
+      "label": "時制の一致",
+      "text": "found に合わせて that 節も was になる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Changes in the Earth's magnetic field and in solar activity affect how much carbon-14 is produced, so the atmospheric level has varied over the millennia.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Changes in the Earth's magnetic field and in solar activity",
+      "ja": "地球の磁場の変化と太陽活動の変化は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the Earth's magnetic field and in solar activity",
+        "ja": "地磁気と太陽の活動における",
+        "note": "in が2回出て、Changes の2つの領域を並べる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "affect",
+      "ja": "影響する"
+     },
+     {
+      "role": "O",
+      "en": "how much carbon-14 is produced,",
+      "ja": "どれだけの炭素14が生成されるかに",
+      "children": [
+       {
+        "role": "S",
+        "en": "how much carbon-14",
+        "ja": "どれほどの炭素14が"
+       },
+       {
+        "role": "V",
+        "en": "is produced,",
+        "ja": "作られるか"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "the atmospheric level",
+      "ja": "大気中の濃度は"
+     },
+     {
+      "role": "V",
+      "en": "has varied",
+      "ja": "変動してきた"
+     },
+     {
+      "role": "M",
+      "en": "over the millennia.",
+      "ja": "何千年にもわたって"
+     }
+    ],
+    "structure": "主語が長い(Changes in A and in B)。affect の目的語は how 節。so 以下が結果を述べる。",
+    "ja": "地球の磁場や太陽活動の変化は炭素14の生成量を左右するため、大気中の濃度は数千年の間に変動してきた。",
+    "points": [
+     {
+      "label": "affect と effect",
+      "text": "affect は動詞で「影響を与える」、effect は主に名詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "継続の現在完了",
+      "text": "over the millennia とともに、長い期間の変動を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Early radiocarbon dates were therefore not simply wrong, but they were systematically offset in ways that became clearer only later.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early radiocarbon dates",
+      "ja": "初期の放射性炭素年代は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "そのため"
+     },
+     {
+      "role": "C",
+      "en": "not simply wrong,",
+      "ja": "単に間違っていたのではなく"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "were systematically offset",
+      "ja": "規則的にずれていた"
+     },
+     {
+      "role": "M",
+      "en": "in ways that became clearer only later.",
+      "ja": "後になって初めてはっきりする形で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that became clearer only later.",
+        "ja": "後年ようやく明らかになる",
+        "note": "ways を修飾する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "そのずれ方は"
+         },
+         {
+          "role": "V",
+          "en": "became",
+          "ja": "なった"
+         },
+         {
+          "role": "C",
+          "en": "clearer",
+          "ja": "より明確に"
+         },
+         {
+          "role": "M",
+          "en": "only later.",
+          "ja": "後になってようやく"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not simply A, but B(単に A というのではなく B)の流れ。but の後は they were offset という新しい節。offset は過去分詞で「ずれた」。",
+    "ja": "したがって初期の放射性炭素年代は、ただ間違っていたのではなく、後になって初めて詳しく分かる形で、系統的にずれていたのである。",
+    "points": [
+     {
+      "label": "offset の活用",
+      "text": "offset は原形・過去形・過去分詞が同じ形。were があるので過去分詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "only later",
+      "text": "「後になってやっと」。only が時の副詞を強める",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The solution was calibration.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The solution",
+      "ja": "解決策は"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "calibration.",
+      "ja": "較正"
+     }
+    ],
+    "structure": "短い文で段落の主題を提示する。前の段落の問題(ずれ)への答え。",
+    "ja": "その解決策が較正(年代の補正)だった。",
+    "points": [
+     {
+      "label": "冠詞 the",
+      "text": "the solution は前に述べた問題に対する「その解決策」を指す",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Scientists turned to materials with known ages, such as the growth rings of very old trees, which record the carbon-14 content of each year.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "turned to",
+      "ja": "頼った"
+     },
+     {
+      "role": "O",
+      "en": "materials with known ages,",
+      "ja": "年代の分かっている材料に",
+      "children": [
+       {
+        "role": "M",
+        "en": "with known ages,",
+        "ja": "年齢が判明している",
+        "note": "materials を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as the growth rings of very old trees,",
+      "ja": "たとえば非常に古い樹木の年輪のような",
+      "children": [
+       {
+        "role": "M",
+        "en": "of very old trees,",
+        "ja": "とても古い木の",
+        "note": "growth rings の持ち主"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which record the carbon-14 content of each year.",
+      "ja": "その年輪は各年の炭素14含有量を記録している",
+      "note": "非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは",
+        "note": "growth rings を受ける"
+       },
+       {
+        "role": "V",
+        "en": "record",
+        "ja": "記録している",
+        "note": "複数の先行詞なので s がない"
+       },
+       {
+        "role": "O",
+        "en": "the carbon-14 content of each year.",
+        "ja": "毎年の炭素14の量を"
+       }
+      ]
+     }
+    ],
+    "structure": "turn to A, such as B, which ...。which の先行詞は直前の trees ではなく the growth rings(年ごとの量を記録するのは年輪)。",
+    "ja": "科学者は、年代が分かっている試料、たとえば樹齢の非常に高い木の年輪を手がかりにした。年輪には各年の炭素14の量が記録されているからだ。",
+    "points": [
+     {
+      "label": "turn to",
+      "text": "「〜に助けを求める、〜を当てにする」",
+      "chapter": "verb"
+     },
+     {
+      "label": "分詞形の限定形容詞",
+      "text": "known ages は「知られている年代」。過去分詞が前から修飾",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Other archives, including layered sediments and corals, provided additional evidence.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other archives, including layered sediments and corals,",
+      "ja": "堆積層やサンゴなど他の記録媒体も",
+      "children": [
+       {
+        "role": "M",
+        "en": "including layered sediments and corals,",
+        "ja": "層をなす堆積物やサンゴを含む",
+        "note": "archives の例",
+        "children": [
+         {
+          "role": "V",
+          "en": "including",
+          "ja": "〜を含めて"
+         },
+         {
+          "role": "O",
+          "en": "layered sediments and corals,",
+          "ja": "地層状の堆積物とサンゴを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "provided",
+      "ja": "提供した"
+     },
+     {
+      "role": "O",
+      "en": "additional evidence.",
+      "ja": "追加の証拠を"
+     }
+    ],
+    "structure": "主語の中にコンマで挟まれた例示がある。それを飛ばすと Other archives provided additional evidence。",
+    "ja": "堆積層やサンゴをはじめとする他の記録も、さらなる手がかりを与えた。",
+    "points": [
+     {
+      "label": "archives の比喩的な意味",
+      "text": "ここは書類の保管庫ではなく、過去の情報が蓄えられた自然の記録",
+      "chapter": "noun"
+     },
+     {
+      "label": "evidence は不可算",
+      "text": "an を付けず複数形にもしない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "By comparing radiocarbon measurements with these records, researchers built calibration curves that convert a radiocarbon age into a calendar date.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By comparing radiocarbon measurements with these records,",
+      "ja": "放射性炭素の測定値をこれらの記録と比べることで、",
+      "children": [
+       {
+        "role": "接",
+        "en": "By",
+        "ja": "〜することで"
+       },
+       {
+        "role": "V",
+        "en": "comparing",
+        "ja": "比較する"
+       },
+       {
+        "role": "O",
+        "en": "radiocarbon measurements",
+        "ja": "炭素年代の測定値を"
+       },
+       {
+        "role": "M",
+        "en": "with these records,",
+        "ja": "これらの記録と"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "built",
+      "ja": "作り上げた"
+     },
+     {
+      "role": "O",
+      "en": "calibration curves that convert a radiocarbon age into a calendar date.",
+      "ja": "炭素年代を暦年代に変換する較正曲線を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that convert a radiocarbon age into a calendar date.",
+        "ja": "測定年代を実際の暦の日付に直す",
+        "note": "curves を修飾する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その曲線は"
+         },
+         {
+          "role": "V",
+          "en": "convert",
+          "ja": "変換する"
+         },
+         {
+          "role": "O",
+          "en": "a radiocarbon age",
+          "ja": "放射性炭素年代を"
+         },
+         {
+          "role": "M",
+          "en": "into a calendar date.",
+          "ja": "暦上の年代に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "By doing + S V O。O の calibration curves を that 節が説明する。",
+    "ja": "研究者は放射性炭素の測定値をこうした記録と突き合わせ、炭素年代を暦の年代に換算する較正曲線を作り上げた。",
+    "points": [
+     {
+      "label": "compare A with B",
+      "text": "「A を B と比べる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "主格の that",
+      "text": "直後に動詞 convert が来るので、that は節の主語",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Many dates that had been published were revised as a result, and some archaeological periods had to be rewritten.",
+    "pattern": "SV + SV(重文・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many dates that had been published",
+      "ja": "それまでに発表されていた多くの年代は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that had been published",
+        "ja": "すでに公表されていた",
+        "note": "dates を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "had been published",
+          "ja": "発表されていた",
+          "note": "過去完了の受動態"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were revised",
+      "ja": "改訂された"
+     },
+     {
+      "role": "M",
+      "en": "as a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some archaeological periods",
+      "ja": "考古学上の時代区分の一部は"
+     },
+     {
+      "role": "V",
+      "en": "had to be rewritten.",
+      "ja": "書き直さなければならなかった"
+     }
+    ],
+    "structure": "2つの受動態。前半は主語の関係詞節が過去完了で、主節の were revised より前の出来事を示す。",
+    "ja": "その結果、すでに公表されていた多くの年代が改められ、考古学の時代区分の中には書き換えを迫られたものもあった。",
+    "points": [
+     {
+      "label": "過去完了の受動態",
+      "text": "had been + 過去分詞。改訂より前に発表されていた",
+      "chapter": "tense"
+     },
+     {
+      "label": "had to be done",
+      "text": "「〜されなければならなかった」。義務の過去と受動態の組み合わせ",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Calibration, however, is not a single correction that can be applied everywhere.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Calibration,",
+      "ja": "較正は、"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかしながら、"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "ではない"
+     },
+     {
+      "role": "C",
+      "en": "a single correction that can be applied everywhere.",
+      "ja": "どこにでも当てはめられる単一の補正",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can be applied everywhere.",
+        "ja": "あらゆる場所に適用できる",
+        "note": "correction を限定する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その補正は"
+         },
+         {
+          "role": "V",
+          "en": "can be applied",
+          "ja": "適用されうる"
+         },
+         {
+          "role": "M",
+          "en": "everywhere.",
+          "ja": "どこでも"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語と動詞の間に however が挿入されている。否定は「どこでも使える1つの補正、というわけではない」という意味。",
+    "ja": "とはいえ、較正はどこにでも一律に当てはめられる一つの補正ではない。",
+    "points": [
+     {
+      "label": "助動詞を含む受動態",
+      "text": "can be applied「適用できる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "however の挿入",
+      "text": "コンマで挟み、直前の Calibration を対比の焦点にする",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Materials that grew in the ocean, for example, often appear older than their true age, because seawater carries carbon that is depleted in carbon-14.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Materials that grew in the ocean,",
+      "ja": "海で育った物質は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "that grew in the ocean,",
+        "ja": "海中で成長した",
+        "note": "Materials を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "grew",
+          "ja": "育った"
+         },
+         {
+          "role": "M",
+          "en": "in the ocean,",
+          "ja": "海の中で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "例えば、"
+     },
+     {
+      "role": "V",
+      "en": "often appear",
+      "ja": "しばしば見える"
+     },
+     {
+      "role": "C",
+      "en": "older than their true age,",
+      "ja": "本当の年齢より古く",
+      "children": [
+       {
+        "role": "M",
+        "en": "than their true age,",
+        "ja": "実際の年代よりも"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because seawater carries carbon that is depleted in carbon-14.",
+      "ja": "海水は炭素14の乏しい炭素を含んでいるから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "seawater",
+        "ja": "海水は"
+       },
+       {
+        "role": "V",
+        "en": "carries",
+        "ja": "運んでいる"
+       },
+       {
+        "role": "O",
+        "en": "carbon that is depleted in carbon-14.",
+        "ja": "炭素14の少ない炭素を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that is depleted in carbon-14.",
+          "ja": "炭素14が減った状態の",
+          "note": "carbon を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その炭素は"
+           },
+           {
+            "role": "V",
+            "en": "is depleted",
+            "ja": "乏しくなっている"
+           },
+           {
+            "role": "M",
+            "en": "in carbon-14.",
+            "ja": "炭素14の点で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "appear + 形容詞で SVC。because 節の中の carbon に、さらに that 節が付く。",
+    "ja": "例えば、海で育ったものは実際より古く見えることが多い。海水に含まれる炭素は炭素14が少ないためである。",
+    "points": [
+     {
+      "label": "appear C",
+      "text": "「〜のように見える」。seem に近い",
+      "chapter": "verb"
+     },
+     {
+      "label": "be depleted in",
+      "text": "「〜が乏しい」。in は何の点で減っているかを示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "This effect, known as a marine reserve offset, differs from one region to another.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This effect, known as a marine reserve offset,",
+      "ja": "海洋リザーバー効果のずれとして知られるこの現象は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as a marine reserve offset,",
+        "ja": "海洋の「リザーブ・オフセット」と呼ばれる",
+        "note": "過去分詞句を挿入して effect を説明",
+        "children": [
+         {
+          "role": "V",
+          "en": "known as",
+          "ja": "〜として知られる"
+         },
+         {
+          "role": "O",
+          "en": "a marine reserve offset,",
+          "ja": "海洋リザーブ・オフセット"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "differs",
+      "ja": "異なる"
+     },
+     {
+      "role": "M",
+      "en": "from one region to another.",
+      "ja": "地域ごとに"
+     }
+    ],
+    "structure": "主語と動詞の間に分詞句が挟まる。known は述語ではなく、動詞は differs。",
+    "ja": "この現象は海洋リザーバーによる年代のずれとして知られ、地域によって大きさが異なる。",
+    "points": [
+     {
+      "label": "from one ~ to another",
+      "text": "「〜ごとに、次々と」違いがあることを表す慣用表現",
+      "chapter": "preposition"
+     },
+     {
+      "label": "分詞の挿入",
+      "text": "(which is) known as ... と補って読む",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "A shell from one coastline may therefore require a different adjustment than a shell from another, unless the local offset has been measured.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A shell from one coastline",
+      "ja": "ある海岸の貝殻には",
+      "children": [
+       {
+        "role": "M",
+        "en": "from one coastline",
+        "ja": "ある沿岸で採れた",
+        "note": "shell を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may therefore require",
+      "ja": "そのため必要になるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a different adjustment than a shell from another,",
+      "ja": "別の海岸の貝殻とは違う補正が",
+      "children": [
+       {
+        "role": "M",
+        "en": "than a shell from another,",
+        "ja": "ほかの海岸の貝とは",
+        "note": "different と呼応する than",
+        "children": [
+         {
+          "role": "M",
+          "en": "from another,",
+          "ja": "別の沿岸の",
+          "note": "another coastline の省略"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "unless the local offset has been measured.",
+      "ja": "その土地固有のずれが測定されていないかぎり",
+      "children": [
+       {
+        "role": "接",
+        "en": "unless",
+        "ja": "〜しないかぎり"
+       },
+       {
+        "role": "S",
+        "en": "the local offset",
+        "ja": "その地域のずれが"
+       },
+       {
+        "role": "V",
+        "en": "has been measured.",
+        "ja": "測定されている"
+       }
+      ]
+     }
+    ],
+    "structure": "a different A than B の比較。unless 節は現在完了の受動態で「測定が済んでいないかぎり」。",
+    "ja": "そのため、地域固有のずれが測定されていなければ、ある海岸の貝と別の海岸の貝とでは、異なる補正が必要になる可能性がある。",
+    "points": [
+     {
+      "label": "different than",
+      "text": "different from が基本だが、アメリカ英語では different ... than も使う",
+      "chapter": "comparison"
+     },
+     {
+      "label": "条件節の現在完了",
+      "text": "unless の中で「測定が完了している」状態を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Scientists who ignore this variation may draw confident conclusions from numbers that are systematically off.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists who ignore this variation",
+      "ja": "この違いを無視する科学者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who ignore this variation",
+        "ja": "この地域差を考慮しない",
+        "note": "Scientists を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その科学者は"
+         },
+         {
+          "role": "V",
+          "en": "ignore",
+          "ja": "無視する"
+         },
+         {
+          "role": "O",
+          "en": "this variation",
+          "ja": "この変動を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may draw",
+      "ja": "引き出してしまうかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "confident conclusions",
+      "ja": "自信に満ちた結論を"
+     },
+     {
+      "role": "M",
+      "en": "from numbers that are systematically off.",
+      "ja": "系統的にずれた数値から",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are systematically off.",
+        "ja": "一定の方向に狂っている",
+        "note": "numbers を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その数値は"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "systematically off.",
+          "ja": "規則的に外れた状態",
+          "note": "off は「ずれている」という形容詞的な副詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語に who 節、from の後の numbers に that 節。draw conclusions from A で「A から結論を引き出す」。",
+    "ja": "この地域差を無視する研究者は、系統的にずれた数値をもとに、自信満々の結論を出してしまうおそれがある。",
+    "points": [
+     {
+      "label": "draw a conclusion",
+      "text": "「結論を出す」というまとまった言い方",
+      "chapter": "verb"
+     },
+     {
+      "label": "be off",
+      "text": "「(数値が)外れている、狂っている」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Contamination adds another layer of complexity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Contamination",
+      "ja": "汚染は"
+     },
+     {
+      "role": "V",
+      "en": "adds",
+      "ja": "加える"
+     },
+     {
+      "role": "O",
+      "en": "another layer of complexity.",
+      "ja": "さらにもう一段の複雑さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of complexity.",
+        "ja": "複雑さの",
+        "note": "layer の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "短い導入文。another layer は、海洋の問題に続く「もう1つの厄介さ」。",
+    "ja": "汚染もまた、事態をいっそう複雑にする。",
+    "points": [
+     {
+      "label": "another + 単数名詞",
+      "text": "「さらにもう1つの」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "比喩の layer",
+      "text": "問題が積み重なる様子を「層」と表現している",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Samples can pick up modern carbon from groundwater, from handling, or from the preservatives used during excavation, and this can make an ancient object seem younger than it is.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Samples",
+      "ja": "試料は"
+     },
+     {
+      "role": "V",
+      "en": "can pick up",
+      "ja": "取り込むことがある"
+     },
+     {
+      "role": "O",
+      "en": "modern carbon",
+      "ja": "現代の炭素を"
+     },
+     {
+      "role": "M",
+      "en": "from groundwater, from handling, or from the preservatives used during excavation,",
+      "ja": "地下水や取り扱い、あるいは発掘中に使う保存剤から",
+      "children": [
+       {
+        "role": "M",
+        "en": "used during excavation,",
+        "ja": "発掘の際に使われる",
+        "note": "過去分詞句が preservatives を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "this",
+      "ja": "このことが"
+     },
+     {
+      "role": "V",
+      "en": "can make",
+      "ja": "させることがある"
+     },
+     {
+      "role": "O",
+      "en": "an ancient object",
+      "ja": "古い物を"
+     },
+     {
+      "role": "C",
+      "en": "seem younger than it is.",
+      "ja": "実際より新しく見えるように",
+      "note": "make + O + 原形",
+      "children": [
+       {
+        "role": "V",
+        "en": "seem",
+        "ja": "見える"
+       },
+       {
+        "role": "C",
+        "en": "younger than it is.",
+        "ja": "実際より若く",
+        "children": [
+         {
+          "role": "M",
+          "en": "than it is.",
+          "ja": "本当の姿よりも",
+          "note": "is の後の young が省かれている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "from が3回出る並列 A, B, or C。後半は使役の make O 原形で、seem 以下が C にあたる。",
+    "ja": "試料は、地下水や取り扱い作業、発掘時に使う保存剤から現代の炭素を取り込むことがあり、そのために古い遺物が実際より新しく見える場合がある。",
+    "points": [
+     {
+      "label": "make O + 原形不定詞",
+      "text": "「O に〜させる」。seem に to は付かない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "than it is",
+      "text": "than の後で、繰り返しになる形容詞を省く",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Laboratories now apply strict cleaning procedures, and they report uncertainty ranges rather than single dates.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Laboratories",
+      "ja": "研究所は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "現在では"
+     },
+     {
+      "role": "V",
+      "en": "apply",
+      "ja": "適用している"
+     },
+     {
+      "role": "O",
+      "en": "strict cleaning procedures,",
+      "ja": "厳格な洗浄手順を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "研究所は"
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告する"
+     },
+     {
+      "role": "O",
+      "en": "uncertainty ranges rather than single dates.",
+      "ja": "単一の年代ではなく不確かさの幅を",
+      "children": [
+       {
+        "role": "M",
+        "en": "rather than single dates.",
+        "ja": "1つの年代というより"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文。report A rather than B で「B ではなく A を報告する」。",
+    "ja": "現在、研究所は厳密な洗浄の手順を踏み、年代を一点ではなく誤差の幅をもって報告している。",
+    "points": [
+     {
+      "label": "rather than",
+      "text": "A と B の名詞を対比し、A を選ぶ",
+      "chapter": "comparison"
+     },
+     {
+      "label": "現在形の習慣",
+      "text": "now とともに、今の標準的な慣行を表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "However, a sample that is badly contaminated cannot be rescued by calibration alone, and a responsible report should say so, instead of presenting a doubtful date as settled.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "a sample that is badly contaminated",
+      "ja": "ひどく汚染された試料は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that is badly contaminated",
+        "ja": "深刻に汚れた",
+        "note": "sample を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is badly contaminated",
+          "ja": "ひどく汚染されている"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "cannot be rescued",
+      "ja": "救うことはできない"
+     },
+     {
+      "role": "M",
+      "en": "by calibration alone,",
+      "ja": "較正だけでは"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a responsible report",
+      "ja": "責任ある報告は"
+     },
+     {
+      "role": "V",
+      "en": "should say",
+      "ja": "述べるべきである"
+     },
+     {
+      "role": "O",
+      "en": "so,",
+      "ja": "そうだと",
+      "note": "前の内容を受ける"
+     },
+     {
+      "role": "M",
+      "en": "instead of presenting a doubtful date as settled.",
+      "ja": "疑わしい年代を確定したかのように示すのではなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "instead of",
+        "ja": "〜する代わりに"
+       },
+       {
+        "role": "V",
+        "en": "presenting",
+        "ja": "提示する",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a doubtful date",
+        "ja": "疑わしい年代を"
+       },
+       {
+        "role": "C",
+        "en": "as settled.",
+        "ja": "確定したものとして"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は関係詞節付き主語の受動態。後半の say so の so は「救えないこと」を指す。present A as B で「A を B として示す」。",
+    "ja": "しかし、汚染のひどい試料は較正だけでは救えない。責任ある報告書は、怪しい年代を確定したもののように示すのではなく、その事実を明記すべきである。",
+    "points": [
+     {
+      "label": "say so",
+      "text": "so は前の節の内容を受ける代名詞的な用法",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "instead of doing",
+      "text": "前置詞 of の後なので動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The history of radiocarbon dating therefore shows how a scientific tool improves through correction.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The history of radiocarbon dating",
+      "ja": "放射性炭素年代測定の歴史は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of radiocarbon dating",
+        "ja": "その測定法の",
+        "note": "history の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "therefore shows",
+      "ja": "それゆえ示している"
+     },
+     {
+      "role": "O",
+      "en": "how a scientific tool improves through correction.",
+      "ja": "科学の道具が修正を通じてどう良くなるかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "a scientific tool",
+        "ja": "科学的な手段が"
+       },
+       {
+        "role": "V",
+        "en": "improves",
+        "ja": "改善する"
+       },
+       {
+        "role": "M",
+        "en": "through correction.",
+        "ja": "訂正を重ねることで"
+       }
+      ]
+     }
+    ],
+    "structure": "shows の目的語が how 節。therefore は全体の結論を示す。",
+    "ja": "このように放射性炭素年代測定の歴史は、科学の道具が修正を重ねてどのように改良されていくかを示している。",
+    "points": [
+     {
+      "label": "how 節の名詞的用法",
+      "text": "「どのように〜するか」が目的語になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "自動詞の improve",
+      "text": "目的語なしで「よくなる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Its early results were useful but incomplete, and its later refinements have changed the timelines of entire regions.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Its early results",
+      "ja": "初期の成果は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "useful but incomplete,",
+      "ja": "有用だが不完全"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "its later refinements",
+      "ja": "後の改良は"
+     },
+     {
+      "role": "V",
+      "en": "have changed",
+      "ja": "変えてきた"
+     },
+     {
+      "role": "O",
+      "en": "the timelines of entire regions.",
+      "ja": "地域全体の年表を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of entire regions.",
+        "ja": "丸ごとの地域の"
+       }
+      ]
+     }
+    ],
+    "structure": "early と later、were(過去)と have changed(現在完了)が対になっている。",
+    "ja": "初期の結果は役立ったものの不完全であり、その後の改良は、いくつもの地域の年表を丸ごと塗り替えてきた。",
+    "points": [
+     {
+      "label": "過去形と現在完了の使い分け",
+      "text": "初期の結果は過去の話、改良の影響は今に残るので現在完了",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "For readers of archaeology, the lesson is not to distrust every date, but to remember that a single number is only as good as the assumptions and checks that stand behind it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For readers of archaeology,",
+      "ja": "考古学の文章を読む人にとって、"
+     },
+     {
+      "role": "S",
+      "en": "the lesson",
+      "ja": "教訓は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not to distrust every date, but to remember that a single number is only as good as the assumptions and checks that stand behind it.",
+      "ja": "すべての年代を疑うことではなく、1つの数値は背後の前提と検証の質以上にはならないと心に留めること",
+      "children": [
+       {
+        "role": "C",
+        "en": "not to distrust every date,",
+        "ja": "どの年代も疑うことではなく",
+        "note": "not A but B の A",
+        "children": [
+         {
+          "role": "V",
+          "en": "to distrust",
+          "ja": "信用しないこと"
+         },
+         {
+          "role": "O",
+          "en": "every date,",
+          "ja": "あらゆる年代を"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "to remember that a single number is only as good as the assumptions and checks that stand behind it.",
+        "ja": "覚えておくことである",
+        "note": "not A but B の B",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remember",
+          "ja": "心に留めること"
+         },
+         {
+          "role": "O",
+          "en": "that a single number is only as good as the assumptions and checks that stand behind it.",
+          "ja": "1つの数字の価値はその裏付け次第だと",
+          "children": [
+           {
+            "role": "S",
+            "en": "a single number",
+            "ja": "ただ1つの数値は"
+           },
+           {
+            "role": "V",
+            "en": "is",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "only as good as the assumptions and checks that stand behind it.",
+            "ja": "背後にある前提と確認作業と同じ程度にしか良くない"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The lesson is not to A, but to B。B の remember の目的語が that 節で、その中に as good as の比較があり、さらに assumptions and checks を関係代名詞 that stand behind it が修飾する。",
+    "ja": "考古学の文章を読む人が学ぶべきは、あらゆる年代を疑ってかかることではなく、一つの数値の信頼度は、それを支える前提と検証の確かさで決まると覚えておくことである。",
+    "points": [
+     {
+      "label": "not to A but to B",
+      "text": "2つの to 不定詞を対にした名詞的用法",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "only as good as",
+      "text": "「〜の良し悪し次第でしかない」という慣用的な比較",
+      "chapter": "comparison"
+     },
+     {
+      "label": "複数の先行詞と stand",
+      "text": "that stand の stand は assumptions and checks に一致する",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ]
+ ]
+}

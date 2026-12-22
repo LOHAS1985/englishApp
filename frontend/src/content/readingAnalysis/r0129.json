@@ -1,0 +1,1688 @@
+{
+ "id": "r0129",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent years, a number of cities around the world have restricted cars in their central districts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年、"
+     },
+     {
+      "role": "S",
+      "en": "a number of cities around the world",
+      "ja": "世界中の多くの都市が",
+      "children": [
+       {
+        "role": "M",
+        "en": "a number of",
+        "ja": "いくつもの",
+        "note": "cities にかかる数量表現"
+       },
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界各地の",
+        "note": "cities を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have restricted",
+      "ja": "制限してきた"
+     },
+     {
+      "role": "O",
+      "en": "cars",
+      "ja": "車を"
+     },
+     {
+      "role": "M",
+      "en": "in their central districts.",
+      "ja": "中心部で"
+     }
+    ],
+    "structure": "単文。In recent years と現在完了の組み合わせで、最近の傾向を述べる話題提示の文。",
+    "ja": "近年、世界中の多くの都市が、中心部への車の乗り入れを制限している。",
+    "points": [
+     {
+      "label": "a number of は複数扱い",
+      "text": "中心は cities なので have restricted",
+      "chapter": "agreement"
+     },
+     {
+      "label": "restrict の意味",
+      "text": "restrict cars は「車の使用を制限する」。全面禁止(ban)より弱い",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Oslo, the capital of Norway, removed most parking spaces from its city center and replaced them with bicycle lanes, benches, and small parks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Oslo, the capital of Norway,",
+      "ja": "ノルウェーの首都オスロは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "the capital of Norway",
+        "ja": "ノルウェーの首都",
+        "note": "Oslo を言い換える"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "removed",
+      "ja": "撤去した"
+     },
+     {
+      "role": "O",
+      "en": "most parking spaces",
+      "ja": "ほとんどの駐車スペースを"
+     },
+     {
+      "role": "M",
+      "en": "from its city center",
+      "ja": "市の中心部から"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "replaced",
+      "ja": "置き換えた"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを"
+     },
+     {
+      "role": "M",
+      "en": "with bicycle lanes, benches, and small parks.",
+      "ja": "自転車レーン、ベンチ、小公園に"
+     }
+    ],
+    "structure": "主語は Oslo で、removed と replaced の2つの動詞が and で並ぶ。コンマで挟まれた同格は読み飛ばして骨組みをつかめる。",
+    "ja": "ノルウェーの首都オスロは、中心部の駐車スペースの大半を撤去し、自転車レーン、ベンチ、小さな公園に置き換えた。",
+    "points": [
+     {
+      "label": "replace A with B",
+      "text": "「A を取り去って B を入れる」。with の後が新しいもの",
+      "chapter": "preposition"
+     },
+     {
+      "label": "most+名詞",
+      "text": "most parking spaces は「駐車スペースの大部分」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Other cities, such as Madrid and Seoul, have created large zones where only residents, delivery vehicles, and public transportation are allowed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other cities, such as Madrid and Seoul,",
+      "ja": "マドリードやソウルなどのほかの都市は",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as Madrid and Seoul",
+        "ja": "たとえばマドリードやソウル",
+        "note": "cities の例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have created",
+      "ja": "作ってきた"
+     },
+     {
+      "role": "O",
+      "en": "large zones where only residents, delivery vehicles, and public transportation are allowed.",
+      "ja": "住民と配送車と公共交通だけが許される広い区域を",
+      "children": [
+       {
+        "role": "M",
+        "en": "where only residents, delivery vehicles, and public transportation are allowed",
+        "ja": "そこでは住民、配達車両、公共交通機関だけが許可される",
+        "note": "zones を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "where",
+          "ja": "その区域では"
+         },
+         {
+          "role": "S",
+          "en": "only residents, delivery vehicles, and public transportation",
+          "ja": "住民、配送車、公共交通のみが"
+         },
+         {
+          "role": "V",
+          "en": "are allowed",
+          "ja": "許されている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語に例示が挟まり、目的語 large zones を where 節が説明する。節の中は受動態。",
+    "ja": "マドリードやソウルなど、ほかの都市では、住民と配送車両と公共交通機関しか入れない広い区域を設けている。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "場所を表す先行詞 zones を受け、in which と同じ",
+      "chapter": "relative"
+     },
+     {
+      "label": "only の位置",
+      "text": "直後の3つの並列全体を限定する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "These changes are part of a wider movement to rethink how urban space is used.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These changes",
+      "ja": "これらの変化は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "part of a wider movement to rethink how urban space is used.",
+      "ja": "都市空間の使われ方を考え直す、より広い動きの一部",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a wider movement",
+        "ja": "より大きな動きの"
+       },
+       {
+        "role": "M",
+        "en": "to rethink how urban space is used",
+        "ja": "都市の空間の使い方を再考するという",
+        "note": "movement の内容を示す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to rethink",
+          "ja": "考え直す"
+         },
+         {
+          "role": "O",
+          "en": "how urban space is used",
+          "ja": "都市の空間がどう使われているかを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "part of ... が補語。movement の後ろの to 以下がその目的、rethink の目的語は how で始まる間接疑問。",
+    "ja": "こうした変化は、都市の空間の使い方を見直そうという、より大きな流れの一部である。",
+    "points": [
+     {
+      "label": "比較級 wider",
+      "text": "比較相手は書かれていないが「個々の都市の施策より広い」という意味",
+      "chapter": "comparison"
+     },
+     {
+      "label": "how+S+V",
+      "text": "「どのように〜されているか」。how 節の中は平叙文の語順",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "In many cities, roads and parking spaces take up a large share of the land in the center, even though only a minority of residents travel there by car.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cities,",
+      "ja": "多くの都市では、"
+     },
+     {
+      "role": "S",
+      "en": "roads and parking spaces",
+      "ja": "道路と駐車場が"
+     },
+     {
+      "role": "V",
+      "en": "take up",
+      "ja": "占めている",
+      "note": "take up で「(場所を)占める」"
+     },
+     {
+      "role": "O",
+      "en": "a large share of the land in the center,",
+      "ja": "中心部の土地の大きな割合を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the land in the center",
+        "ja": "中心地の土地の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even though only a minority of residents travel there by car.",
+      "ja": "そこへ車で来る住民は少数にすぎないにもかかわらず",
+      "children": [
+       {
+        "role": "接",
+        "en": "even though",
+        "ja": "〜にもかかわらず"
+       },
+       {
+        "role": "S",
+        "en": "only a minority of residents",
+        "ja": "住民のほんの少数が"
+       },
+       {
+        "role": "V",
+        "en": "travel",
+        "ja": "移動する"
+       },
+       {
+        "role": "M",
+        "en": "there",
+        "ja": "そこへ",
+        "note": "副詞なので to は不要"
+       },
+       {
+        "role": "M",
+        "en": "by car",
+        "ja": "車で"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + even though の譲歩節。土地の占有は大きいのに利用者は少ない、という対比が筆者の論点。",
+    "ja": "多くの都市では、車で中心部に来る住民は少数派なのに、道路と駐車場が中心部の土地の大部分を占めている。",
+    "points": [
+     {
+      "label": "even though",
+      "text": "though を強めた形で、事実を認めたうえで「それなのに」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "by+乗り物",
+      "text": "by car は無冠詞で手段を表す",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters of these policies point to several benefits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of these policies",
+      "ja": "こうした政策の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these policies",
+        "ja": "これらの方針の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "point to",
+      "ja": "挙げる",
+      "note": "point to は「根拠として指し示す」"
+     },
+     {
+      "role": "O",
+      "en": "several benefits.",
+      "ja": "いくつもの利点を"
+     }
+    ],
+    "structure": "段落の見出しとなる文。以下の文で benefits が1つずつ示される。",
+    "ja": "こうした政策の支持者は、いくつかの利点を挙げている。",
+    "points": [
+     {
+      "label": "point to",
+      "text": "point out は「指摘する」、point to は「〜を根拠として挙げる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "several",
+      "text": "「いくつかの」。few と違い否定の含みはない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Air quality in the restricted areas has generally improved, and traffic accidents have decreased.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Air quality in the restricted areas",
+      "ja": "制限区域の大気の質は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the restricted areas",
+        "ja": "車の制限された地域の",
+        "children": [
+         {
+          "role": "M",
+          "en": "restricted",
+          "ja": "制限された",
+          "note": "過去分詞が areas を前から修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has generally improved,",
+      "ja": "おおむね良くなった"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "traffic accidents",
+      "ja": "交通事故は"
+     },
+     {
+      "role": "V",
+      "en": "have decreased.",
+      "ja": "減った"
+     }
+    ],
+    "structure": "どちらも目的語のない自動詞の文。利点を2つ並べている。",
+    "ja": "制限区域では大気の状態がおおむね改善し、交通事故も減っている。",
+    "points": [
+     {
+      "label": "自動詞の improve",
+      "text": "「(自然に)良くなる」。受け身 has been improved にしなくてよい",
+      "chapter": "verb"
+     },
+     {
+      "label": "generally の限定",
+      "text": "「すべてではないが大体は」と言い切りを避ける",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In Oslo, no pedestrians or cyclists were killed in traffic accidents in 2019, a remarkable achievement for a capital city.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Oslo,",
+      "ja": "オスロでは、"
+     },
+     {
+      "role": "S",
+      "en": "no pedestrians or cyclists",
+      "ja": "歩行者も自転車利用者も1人も",
+      "note": "no が両方にかかる"
+     },
+     {
+      "role": "V",
+      "en": "were killed",
+      "ja": "死亡しなかった"
+     },
+     {
+      "role": "M",
+      "en": "in traffic accidents",
+      "ja": "交通事故で"
+     },
+     {
+      "role": "M",
+      "en": "in 2019,",
+      "ja": "2019年には"
+     },
+     {
+      "role": "同格",
+      "en": "a remarkable achievement for a capital city.",
+      "ja": "(これは)首都としては驚くべき成果",
+      "note": "前の内容全体と同格",
+      "children": [
+       {
+        "role": "M",
+        "en": "for a capital city",
+        "ja": "首都にしては"
+       }
+      ]
+     }
+    ],
+    "structure": "no+主語で文全体が否定になる。コンマ以下の名詞句は which was a remarkable achievement のように、直前の事実への評価を付ける。",
+    "ja": "オスロでは2019年、交通事故で亡くなった歩行者と自転車利用者は1人もおらず、これは首都としては目覚ましい成果である。",
+    "points": [
+     {
+      "label": "文の内容を言い換える同格",
+      "text": "コンマ+a+名詞で「それは〜だ」と評価を添える",
+      "chapter": "noun"
+     },
+     {
+      "label": "be killed in",
+      "text": "事故や戦争で死ぬことは受け身の was killed で表す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Supporters also argue that streets without cars are more pleasant places to spend time, which encourages people to walk, meet friends, and visit local shops.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that streets without cars are more pleasant places to spend time, which encourages people to walk, meet friends, and visit local shops.",
+      "ja": "車のない通りは過ごすのにより快適な場所で、それが人々に歩き、友人と会い、地元の店を訪れるよう促す、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "streets without cars",
+        "ja": "車のない通りは",
+        "children": [
+         {
+          "role": "M",
+          "en": "without cars",
+          "ja": "車が走らない"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more pleasant places to spend time",
+        "ja": "時間を過ごすのにより気持ちの良い場所",
+        "children": [
+         {
+          "role": "M",
+          "en": "to spend time",
+          "ja": "時を過ごすための",
+          "note": "places を修飾する形容詞的用法"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which encourages people to walk, meet friends, and visit local shops",
+        "ja": "それが人々に歩いたり友人に会ったり地元の店に行ったりさせる",
+        "note": "直前の内容を受ける非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "そのことが"
+         },
+         {
+          "role": "V",
+          "en": "encourages",
+          "ja": "促す"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々を"
+         },
+         {
+          "role": "C",
+          "en": "to walk, meet friends, and visit local shops",
+          "ja": "歩き、友人に会い、近くの店を訪れるように"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の後の which は、「通りが快適な場所になる」という内容を受ける(動詞が単数の encourages なので places ではない)。to は walk, meet, visit の3つにかかる。",
+    "ja": "支持者はまた、車のない通りはより心地よく過ごせる場所になり、そのことで人々が歩き、友人と会い、地元の店を訪れるようになると主張している。",
+    "points": [
+     {
+      "label": "単数の which",
+      "text": "複数の名詞が直前にあるのに encourages なので、先行詞は内容全体",
+      "chapter": "relative"
+     },
+     {
+      "label": "encourage O to do",
+      "text": "「O が〜するよう後押しする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Noise levels have also fallen in many car-free areas, which residents say has improved their sleep and quality of life.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Noise levels",
+      "ja": "騒音の水準は"
+     },
+     {
+      "role": "V",
+      "en": "have also fallen",
+      "ja": "また下がった"
+     },
+     {
+      "role": "M",
+      "en": "in many car-free areas, which residents say has improved their sleep and quality of life.",
+      "ja": "車のない多くの地区で。住民によるとそれで睡眠と生活の質が向上した",
+      "children": [
+       {
+        "role": "M",
+        "en": "car-free",
+        "ja": "車のない",
+        "note": "名詞-free は「〜のない」"
+       },
+       {
+        "role": "M",
+        "en": "which residents say has improved their sleep and quality of life",
+        "ja": "住民の話では、それが睡眠と生活の質を良くした",
+        "note": "騒音低下という内容を受ける連鎖関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "そのことは",
+          "note": "主格。has improved の主語"
+         },
+         {
+          "role": "挿入",
+          "en": "residents say",
+          "ja": "住民が言うには",
+          "note": "関係詞の直後に入り込んだ S+V"
+         },
+         {
+          "role": "V",
+          "en": "has improved",
+          "ja": "改善した"
+         },
+         {
+          "role": "O",
+          "en": "their sleep and quality of life",
+          "ja": "自分たちの睡眠と生活の質を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "which の後の residents say をかっこに入れて読むと which has improved ... となる。which は areas ではなく「騒音が下がったこと」を指すので has。",
+    "ja": "車のない地区の多くでは騒音も減っており、住民によれば、そのおかげで睡眠や生活の質が向上したという。",
+    "points": [
+     {
+      "label": "連鎖関係代名詞",
+      "text": "関係代名詞+S say+V の形。which が say の目的語ではなく has improved の主語",
+      "chapter": "relative"
+     },
+     {
+      "label": "fall の活用",
+      "text": "fall-fell-fallen。ここは「低下する」の意味",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the space once used for parking has allowed cities to plant trees, which provide shade and help reduce temperatures during summer heat waves.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "the space once used for parking",
+      "ja": "かつて駐車に使われていた空間は",
+      "children": [
+       {
+        "role": "M",
+        "en": "once used for parking",
+        "ja": "以前は駐車用だった",
+        "note": "過去分詞が space を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has allowed",
+      "ja": "可能にした"
+     },
+     {
+      "role": "O",
+      "en": "cities",
+      "ja": "都市が"
+     },
+     {
+      "role": "C",
+      "en": "to plant trees, which provide shade and help reduce temperatures during summer heat waves.",
+      "ja": "木を植えることを(木は日陰を作り、夏の熱波のとき気温を下げるのに役立つ)",
+      "children": [
+       {
+        "role": "V",
+        "en": "to plant",
+        "ja": "植えること"
+       },
+       {
+        "role": "O",
+        "en": "trees",
+        "ja": "樹木を"
+       },
+       {
+        "role": "M",
+        "en": "which provide shade and help reduce temperatures during summer heat waves",
+        "ja": "その木々は日陰を提供し、夏の猛暑の際の気温低下を助ける",
+        "note": "trees を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "その木は"
+         },
+         {
+          "role": "V",
+          "en": "provide",
+          "ja": "与える"
+         },
+         {
+          "role": "O",
+          "en": "shade",
+          "ja": "日陰を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "help reduce",
+          "ja": "下げる助けになる",
+          "note": "help の後の原形"
+         },
+         {
+          "role": "O",
+          "en": "temperatures",
+          "ja": "気温を"
+         },
+         {
+          "role": "M",
+          "en": "during summer heat waves",
+          "ja": "夏の熱波の間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "allow O to do の無生物主語構文。which の動詞が provide, help と複数形なので先行詞は trees。",
+    "ja": "さらに、かつて駐車に使われていた空間のおかげで、都市は木を植えられるようになった。木は日陰を作り、夏の熱波の際に気温を下げるのに役立つ。",
+    "points": [
+     {
+      "label": "once の意味",
+      "text": "「一度」ではなく「かつて」。過去分詞の前に置かれている",
+      "chapter": "adverb"
+     },
+     {
+      "label": "help+原形",
+      "text": "help reduce は「減らすのに役立つ」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Not everyone is convinced, however.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Not everyone",
+      "ja": "全員が〜というわけではない",
+      "note": "not+every の部分否定"
+     },
+     {
+      "role": "V",
+      "en": "is convinced,",
+      "ja": "納得している"
+     },
+     {
+      "role": "接",
+      "en": "however.",
+      "ja": "しかしながら",
+      "note": "文末に置かれた however"
+     }
+    ],
+    "structure": "段落の転換点となる短い文。convinced は「納得した状態」を表す。文末の however が、利点の説明から反対意見への切り替えを示す。",
+    "ja": "しかし、誰もが納得しているわけではない。",
+    "points": [
+     {
+      "label": "not everyone",
+      "text": "「誰も〜ない(no one)」ではなく「全員ではない」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "however の位置",
+      "text": "文頭・文中・文末のどこにも置ける",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some business owners feared that customers would stop coming if they could no longer drive into the city center.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some business owners",
+      "ja": "一部の経営者は"
+     },
+     {
+      "role": "V",
+      "en": "feared",
+      "ja": "恐れた"
+     },
+     {
+      "role": "O",
+      "en": "that customers would stop coming if they could no longer drive into the city center.",
+      "ja": "中心部に車で入れなくなれば客が来なくなるのではないか、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "customers",
+        "ja": "客が"
+       },
+       {
+        "role": "V",
+        "en": "would stop",
+        "ja": "やめるだろう"
+       },
+       {
+        "role": "O",
+        "en": "coming",
+        "ja": "来ることを",
+        "note": "stop の目的語の動名詞"
+       },
+       {
+        "role": "M",
+        "en": "if they could no longer drive into the city center",
+        "ja": "もはや市の中心まで車で来られなければ",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "客が"
+         },
+         {
+          "role": "V",
+          "en": "could no longer drive",
+          "ja": "もう運転できない"
+         },
+         {
+          "role": "M",
+          "en": "into the city center",
+          "ja": "中心街の中へ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "feared [that S would V if S could V]。主節が過去なので、will, can がそれぞれ would, could になっている。",
+    "ja": "経営者の中には、車で中心部に乗り入れられなくなれば、客が来なくなるのではと心配する人もいた。",
+    "points": [
+     {
+      "label": "時制の一致",
+      "text": "当時の「客は来なくなるだろう」を過去の視点で表す",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」。not ... any longer と同じ",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In several cities, shopkeepers protested when the plans were first announced.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In several cities,",
+      "ja": "いくつかの都市では、"
+     },
+     {
+      "role": "S",
+      "en": "shopkeepers",
+      "ja": "商店主たちが"
+     },
+     {
+      "role": "V",
+      "en": "protested",
+      "ja": "抗議した"
+     },
+     {
+      "role": "M",
+      "en": "when the plans were first announced.",
+      "ja": "計画が最初に発表されたとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "the plans",
+        "ja": "その計画が"
+       },
+       {
+        "role": "V",
+        "en": "were first announced",
+        "ja": "初めて公表された"
+       }
+      ]
+     }
+    ],
+    "structure": "protest は自動詞で使われ、when 節が抗議の時点を示す。",
+    "ja": "いくつかの都市では、計画が最初に発表されたとき、商店主たちが抗議した。",
+    "points": [
+     {
+      "label": "受動態で主体を伏せる",
+      "text": "発表した主体(市当局)は明らかなので by が省かれる",
+      "chapter": "voice"
+     },
+     {
+      "label": "first の位置",
+      "text": "be 動詞と過去分詞の間で「初めて」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "People with disabilities and elderly residents have also expressed concern that they may find it harder to travel without the option of using a car.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People with disabilities and elderly residents",
+      "ja": "障害のある人々と高齢の住民は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with disabilities",
+        "ja": "障害をもつ",
+        "note": "People を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have also expressed",
+      "ja": "また表明してきた"
+     },
+     {
+      "role": "O",
+      "en": "concern that they may find it harder to travel without the option of using a car.",
+      "ja": "車を使う選択肢がなければ移動がより難しくなるかもしれないという懸念を",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that they may find it harder to travel without the option of using a car",
+        "ja": "車という手段なしでは移動しづらくなりうるという",
+        "note": "concern の内容を示す同格節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "自分たちは"
+         },
+         {
+          "role": "V",
+          "en": "may find",
+          "ja": "〜と感じるかもしれない"
+         },
+         {
+          "role": "仮O",
+          "en": "it",
+          "ja": "(to travel 以下を指す)"
+         },
+         {
+          "role": "C",
+          "en": "harder",
+          "ja": "より難しい"
+         },
+         {
+          "role": "真O",
+          "en": "to travel without the option of using a car",
+          "ja": "車を使えるという選択肢なしに移動すること",
+          "children": [
+           {
+            "role": "M",
+            "en": "of using a car",
+            "ja": "車を使うという",
+            "note": "option の内容を示す"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "express concern that ... の that は同格。節の中は find it C to do の形式目的語構文。",
+    "ja": "障害のある人や高齢の住民も、車を使うという手段がなくなると移動が難しくなるのではないかという懸念を示している。",
+    "points": [
+     {
+      "label": "find it+形容詞+to do",
+      "text": "it は後ろの to 以下を指す仮の目的語",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "同格の that",
+      "text": "that の中は文として完結しているので関係代名詞ではない",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Delivery companies have raised practical concerns as well, since restrictions on vehicles can make it harder and more expensive to bring goods to shops and restaurants.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Delivery companies",
+      "ja": "配送会社は"
+     },
+     {
+      "role": "V",
+      "en": "have raised",
+      "ja": "提起してきた"
+     },
+     {
+      "role": "O",
+      "en": "practical concerns",
+      "ja": "実務上の懸念を"
+     },
+     {
+      "role": "M",
+      "en": "as well,",
+      "ja": "同じく"
+     },
+     {
+      "role": "M",
+      "en": "since restrictions on vehicles can make it harder and more expensive to bring goods to shops and restaurants.",
+      "ja": "車両の制限は商店や飲食店への商品の運搬をより難しく高くつくものにしうるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "restrictions on vehicles",
+        "ja": "車両への規制は",
+        "children": [
+         {
+          "role": "M",
+          "en": "on vehicles",
+          "ja": "車に対する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can make",
+        "ja": "〜にすることがある"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(to bring 以下を指す)"
+       },
+       {
+        "role": "C",
+        "en": "harder and more expensive",
+        "ja": "より困難でより高価に"
+       },
+       {
+        "role": "真O",
+        "en": "to bring goods to shops and restaurants",
+        "ja": "店やレストランに品物を運ぶことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to bring",
+          "ja": "届けること"
+         },
+         {
+          "role": "O",
+          "en": "goods",
+          "ja": "商品を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + 理由の since 節。since 節は make it C to do の形で、本当の目的語は文末の to 以下。",
+    "ja": "配送会社も実務面の心配を訴えている。車両の制限によって、店や飲食店に商品を運ぶのが難しくなり、費用もかさむおそれがあるからだ。",
+    "points": [
+     {
+      "label": "形式目的語の it",
+      "text": "make の直後に長い to 句を置けないので it を先に置く",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "as well",
+      "text": "文末で「〜もまた」。前の文の人々に加えて、という意味",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In some cities, deliveries are now allowed only during certain hours in the early morning.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some cities,",
+      "ja": "一部の都市では、"
+     },
+     {
+      "role": "S",
+      "en": "deliveries",
+      "ja": "配達は"
+     },
+     {
+      "role": "V",
+      "en": "are now allowed",
+      "ja": "今では認められている"
+     },
+     {
+      "role": "M",
+      "en": "only during certain hours in the early morning.",
+      "ja": "早朝の決まった時間帯にだけ",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the early morning",
+        "ja": "朝早くの",
+        "note": "hours を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。only が during 以下を限定し、前の文の懸念の具体例になっている。",
+    "ja": "一部の都市では現在、配達は早朝の決められた時間帯にしか許されていない。",
+    "points": [
+     {
+      "label": "certain",
+      "text": "「確かな」ではなく「特定の・決まった」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "only+時の表現",
+      "text": "「〜の間だけ」と訳し、それ以外は不可という含み",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The experience of cities that have introduced car-free zones suggests that careful planning is essential.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The experience of cities that have introduced car-free zones",
+      "ja": "車のない区域を導入した都市の経験は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of cities that have introduced car-free zones",
+        "ja": "カーフリー区域を導入した都市の",
+        "children": [
+         {
+          "role": "M",
+          "en": "that have introduced car-free zones",
+          "ja": "車を締め出す区域を設けた",
+          "note": "cities を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その都市は"
+           },
+           {
+            "role": "V",
+            "en": "have introduced",
+            "ja": "取り入れた"
+           },
+           {
+            "role": "O",
+            "en": "car-free zones",
+            "ja": "車のない区域を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that careful planning is essential.",
+      "ja": "入念な計画が不可欠だということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "careful planning",
+        "ja": "注意深い計画が"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "essential",
+        "ja": "欠かせない"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が zones まで長い。本動詞は suggests で、主語の中心 experience(単数)に一致している。",
+    "ja": "車のない区域を導入した都市の経験からは、入念な計画が欠かせないことがわかる。",
+    "points": [
+     {
+      "label": "長い主語の一致",
+      "text": "直前の zones につられず、experience に合わせて suggests",
+      "chapter": "agreement"
+     },
+     {
+      "label": "無生物主語の suggest",
+      "text": "「〜から…がうかがえる」と訳す",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Successful cities have generally improved public transportation before restricting cars, so that people have convenient alternatives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Successful cities",
+      "ja": "成功した都市は"
+     },
+     {
+      "role": "V",
+      "en": "have generally improved",
+      "ja": "概して改善してきた"
+     },
+     {
+      "role": "O",
+      "en": "public transportation",
+      "ja": "公共交通を"
+     },
+     {
+      "role": "M",
+      "en": "before restricting cars,",
+      "ja": "車を制限する前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜の前に"
+       },
+       {
+        "role": "V",
+        "en": "restricting",
+        "ja": "制限すること",
+        "note": "before の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "cars",
+        "ja": "車を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that people have convenient alternatives.",
+      "ja": "人々が便利な代わりの手段をもてるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "convenient alternatives",
+        "ja": "便利な代替手段を"
+       }
+      ]
+     }
+    ],
+    "structure": "「A する前に B」で順序を示し、so that がその順序にする目的を述べる。",
+    "ja": "成功している都市はおおむね、車を制限する前に公共交通を充実させ、人々が便利な代わりの手段を使えるようにしてきた。",
+    "points": [
+     {
+      "label": "so that+S+現在形",
+      "text": "目的を表し、can を付けずに現在形も使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "before+動名詞",
+      "text": "主節と主語が同じなので before they restrict を短くできる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "They have also made exceptions for people with special needs and given businesses time to adjust.",
+    "pattern": "SVO + SVOO",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also made",
+      "ja": "また設けてきた"
+     },
+     {
+      "role": "O",
+      "en": "exceptions for people with special needs",
+      "ja": "特別な配慮が必要な人への例外を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for people with special needs",
+        "ja": "特別な事情をもつ人々のための"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "given",
+      "ja": "与えてきた",
+      "note": "have given の have が省略"
+     },
+     {
+      "role": "O1",
+      "en": "businesses",
+      "ja": "事業者に"
+     },
+     {
+      "role": "O2",
+      "en": "time to adjust.",
+      "ja": "適応する時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to adjust",
+        "ja": "順応するための",
+        "note": "time を修飾する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "1つの主語に have made と (have) given の2つが並ぶ。後半は give+人+物の第4文型。",
+    "ja": "そうした都市はまた、特別な配慮を必要とする人には例外を設け、事業者には対応する時間を与えてきた。",
+    "points": [
+     {
+      "label": "共通の have",
+      "text": "and の後の過去分詞 given は、前の have とつながる",
+      "chapter": "tense"
+     },
+     {
+      "label": "time to do",
+      "text": "「〜するための時間」という形容詞的用法",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In many cases, shop owners who were initially opposed later reported that the number of customers had stayed the same or even increased, as more people walked through the area.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many cases,",
+      "ja": "多くの場合、"
+     },
+     {
+      "role": "S",
+      "en": "shop owners who were initially opposed",
+      "ja": "当初は反対していた店主たちは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were initially opposed",
+        "ja": "最初は反対していた",
+        "note": "owners を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その店主たちは"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "だった"
+         },
+         {
+          "role": "M",
+          "en": "initially",
+          "ja": "当初は"
+         },
+         {
+          "role": "C",
+          "en": "opposed",
+          "ja": "反対の立場"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "later reported",
+      "ja": "後に報告した"
+     },
+     {
+      "role": "O",
+      "en": "that the number of customers had stayed the same or even increased,",
+      "ja": "客数は変わらないか、むしろ増えた、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the number of customers",
+        "ja": "客の数は"
+       },
+       {
+        "role": "V",
+        "en": "had stayed",
+        "ja": "〜のままだった"
+       },
+       {
+        "role": "C",
+        "en": "the same",
+        "ja": "同じ"
+       },
+       {
+        "role": "接",
+        "en": "or even",
+        "ja": "あるいはむしろ"
+       },
+       {
+        "role": "V",
+        "en": "increased",
+        "ja": "増えた"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as more people walked through the area.",
+      "ja": "より多くの人がその地区を歩くようになったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので・〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "more people",
+        "ja": "より多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "walked",
+        "ja": "歩いた"
+       },
+       {
+        "role": "M",
+        "en": "through the area",
+        "ja": "その一帯を通って"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の中の who 節は opposed まで。本動詞は reported。末尾の as 節は客数が保たれた・増えた理由。",
+    "ja": "多くの場合、最初は反対していた店主たちも、通りを歩く人が増えたことで客の数は変わらないか、かえって増えたと後に報告している。",
+    "points": [
+     {
+      "label": "be opposed",
+      "text": "「反対している」という状態を表す形容詞的な言い方",
+      "chapter": "voice"
+     },
+     {
+      "label": "had stayed の過去完了",
+      "text": "報告した時点までの客数の動き",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Several cities have also introduced changes in stages, beginning with temporary car-free days or summer trials, so that residents can experience the benefits before permanent rules are adopted.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also introduced",
+      "ja": "また導入してきた"
+     },
+     {
+      "role": "O",
+      "en": "changes",
+      "ja": "変更を"
+     },
+     {
+      "role": "M",
+      "en": "in stages,",
+      "ja": "段階的に"
+     },
+     {
+      "role": "M",
+      "en": "beginning with temporary car-free days or summer trials,",
+      "ja": "一時的なノーカーデーや夏の試験実施から始めて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "beginning with",
+        "ja": "〜から始めて"
+       },
+       {
+        "role": "O",
+        "en": "temporary car-free days or summer trials",
+        "ja": "期間限定の車なしの日や夏の試行"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that residents can experience the benefits before permanent rules are adopted.",
+      "ja": "恒久的な規則が採用される前に、住民が利点を体験できるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜できるように"
+       },
+       {
+        "role": "S",
+        "en": "residents",
+        "ja": "住民が"
+       },
+       {
+        "role": "V",
+        "en": "can experience",
+        "ja": "体験できる"
+       },
+       {
+        "role": "O",
+        "en": "the benefits",
+        "ja": "その恩恵を"
+       },
+       {
+        "role": "M",
+        "en": "before permanent rules are adopted",
+        "ja": "恒久的な決まりが採択される前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "permanent rules",
+          "ja": "恒久的な規則が"
+         },
+         {
+          "role": "V",
+          "en": "are adopted",
+          "ja": "採用される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後に、始め方(beginning with ...)と狙い(so that ...)が順に続く。before 節は未来の内容でも現在形。",
+    "ja": "いくつかの都市では、期間限定のノーカーデーや夏の試験的実施から始めるなど、段階を踏んで変更を進め、恒久的なルールが決まる前に住民が利点を体験できるようにしている。",
+    "points": [
+     {
+      "label": "in stages",
+      "text": "「段階的に」。all at once(一度に)の反対",
+      "chapter": "preposition"
+     },
+     {
+      "label": "時の節の現在形",
+      "text": "before の中は will を使わず are adopted",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ]
+ ]
+}

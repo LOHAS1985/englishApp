@@ -1,0 +1,1657 @@
+{
+ "id": "r0135",
+ "paragraphs": [
+  [
+   {
+    "en": "In 2017, a study in Germany reported that the total mass of flying insects in nature reserves had fallen by more than 75 percent over 27 years.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In 2017,",
+      "ja": "2017年に、"
+     },
+     {
+      "role": "S",
+      "en": "a study in Germany",
+      "ja": "ドイツのある研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Germany",
+        "ja": "ドイツの",
+        "note": "study を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "that the total mass of flying insects in nature reserves had fallen by more than 75 percent over 27 years.",
+      "ja": "自然保護区の飛ぶ昆虫の総重量が27年で75%超減った、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "reported の目的語になる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "the total mass of flying insects in nature reserves",
+        "ja": "自然保護区の飛翔昆虫の総量は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of flying insects",
+          "ja": "飛ぶ昆虫の",
+          "note": "mass の中身"
+         },
+         {
+          "role": "M",
+          "en": "in nature reserves",
+          "ja": "自然保護区にいる",
+          "note": "insects の場所"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "had fallen",
+        "ja": "減っていた",
+        "note": "過去完了"
+       },
+       {
+        "role": "M",
+        "en": "by more than 75 percent",
+        "ja": "75%以上",
+        "note": "減少の幅を表す by"
+       },
+       {
+        "role": "M",
+        "en": "over 27 years",
+        "ja": "27年間で"
+       }
+      ]
+     }
+    ],
+    "structure": "a study reported [that ...]。that 節の主語は mass(総量)で、of と in のかたまりが後ろから付いて長い。insects を主語と取り違えないこと。",
+    "ja": "2017年、ドイツのある研究は、自然保護区に生息する飛ぶ昆虫の総量が27年間で75%以上減少したと報告した。",
+    "points": [
+     {
+      "label": "過去完了 had fallen",
+      "text": "報告した時点(過去)より前に起きた減少なので過去完了",
+      "chapter": "tense"
+     },
+     {
+      "label": "差の by",
+      "text": "fall by X は「X の分だけ下がる」。fall to X(X まで下がる)と区別する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The finding shocked scientists and the public, and similar declines have since been reported in many other parts of the world.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The finding",
+      "ja": "この発見は"
+     },
+     {
+      "role": "V",
+      "en": "shocked",
+      "ja": "衝撃を与えた"
+     },
+     {
+      "role": "O",
+      "en": "scientists and the public,",
+      "ja": "科学者と一般の人々に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "similar declines",
+      "ja": "同様の減少が"
+     },
+     {
+      "role": "V",
+      "en": "have since been reported",
+      "ja": "それ以来報告されている",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "in many other parts of the world.",
+      "ja": "世界のほかの多くの地域で"
+     }
+    ],
+    "structure": "and で2文を結ぶ。後半は過去形の前半と違い、現在完了の受動態になる。have と been の間の since は「その後」という副詞。",
+    "ja": "この発見は科学者にも一般の人々にも衝撃を与え、その後、世界のほかの多くの地域でも同様の減少が報告されている。",
+    "points": [
+     {
+      "label": "since の副詞用法",
+      "text": "have since been reported の since は「あれ以来」。後ろに S V や時の語句がなくても使える",
+      "chapter": "adverb"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "have been + 過去分詞で「(これまで)〜されてきた」。誰が報告したかは重要でないので by はない",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Because insects pollinate crops, break down waste, and serve as food for birds and other animals, their decline could have serious consequences for entire ecosystems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because insects pollinate crops, break down waste, and serve as food for birds and other animals,",
+      "ja": "昆虫は作物の受粉をし、廃物を分解し、鳥などの餌になるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "insects",
+        "ja": "昆虫は"
+       },
+       {
+        "role": "V",
+        "en": "pollinate",
+        "ja": "受粉させる"
+       },
+       {
+        "role": "O",
+        "en": "crops",
+        "ja": "作物を"
+       },
+       {
+        "role": "V",
+        "en": "break down",
+        "ja": "分解する"
+       },
+       {
+        "role": "O",
+        "en": "waste",
+        "ja": "廃物を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "serve",
+        "ja": "役目を果たす"
+       },
+       {
+        "role": "M",
+        "en": "as food for birds and other animals",
+        "ja": "鳥やほかの動物の食料として",
+        "children": [
+         {
+          "role": "M",
+          "en": "for birds and other animals",
+          "ja": "鳥やほかの動物にとっての"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "their decline",
+      "ja": "その減少は"
+     },
+     {
+      "role": "V",
+      "en": "could have",
+      "ja": "もたらすおそれがある"
+     },
+     {
+      "role": "O",
+      "en": "serious consequences for entire ecosystems.",
+      "ja": "生態系全体への深刻な影響を",
+      "children": [
+       {
+        "role": "M",
+        "en": "for entire ecosystems",
+        "ja": "生態系全体に対する",
+        "note": "consequences が及ぶ先"
+       }
+      ]
+     }
+    ],
+    "structure": "前半の Because 節に、insects を共通の主語とする動詞が3つ(pollinate / break down / serve)並ぶ。コンマの後が主節で、their は insects を指す。",
+    "ja": "昆虫は作物を受粉させ、廃棄物を分解し、鳥などの動物の餌になるので、その減少は生態系全体に深刻な影響を及ぼしかねない。",
+    "points": [
+     {
+      "label": "3つの動詞の並列",
+      "text": "A, B, and C の形。waste の後のコンマは文の切れ目ではなく、並列の区切り",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "could の推量",
+      "text": "「〜する可能性がある」。will より控えめ",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Many people also notice the change in everyday life.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "notice",
+      "ja": "気づいている"
+     },
+     {
+      "role": "O",
+      "en": "the change in everyday life.",
+      "ja": "日常生活の中の変化に",
+      "children": [
+       {
+        "role": "M",
+        "en": "in everyday life",
+        "ja": "日々の暮らしの中で",
+        "note": "変化がどこで感じられるかを示す"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。also は「研究だけでなく一般の人も」という追加。the change は前に述べた昆虫の減少。",
+    "ja": "多くの人も、日常生活の中でこの変化に気づいている。",
+    "points": [
+     {
+      "label": "the が指すもの",
+      "text": "the change は前の段落の話題(昆虫の減少)を受ける定冠詞",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Drivers who once had to clean large numbers of insects from their windshields after summer trips now find that this rarely happens, an observation sometimes called the windshield phenomenon.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Drivers who once had to clean large numbers of insects from their windshields after summer trips",
+      "ja": "かつて夏の旅行の後に大量の虫をフロントガラスから掃除しなければならなかった運転者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who once had to clean large numbers of insects from their windshields after summer trips",
+        "ja": "かつて〜しなければならなかった",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "had to clean",
+          "ja": "掃除しなければならなかった"
+         },
+         {
+          "role": "O",
+          "en": "large numbers of insects",
+          "ja": "大量の虫を"
+         },
+         {
+          "role": "M",
+          "en": "from their windshields",
+          "ja": "フロントガラスから"
+         },
+         {
+          "role": "M",
+          "en": "after summer trips",
+          "ja": "夏の遠出の後に"
+         },
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつては"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that this rarely happens,",
+      "ja": "そうしたことはめったに起きないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "そういうことは"
+       },
+       {
+        "role": "M",
+        "en": "rarely",
+        "ja": "めったに〜ない"
+       },
+       {
+        "role": "V",
+        "en": "happens",
+        "ja": "起こる"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "an observation sometimes called the windshield phenomenon.",
+      "ja": "それは時に「フロントガラス現象」と呼ばれる観察である",
+      "note": "前の文の内容全体の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "sometimes called the windshield phenomenon",
+        "ja": "時にフロントガラス現象と呼ばれる",
+        "note": "過去分詞の後置修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "sometimes",
+          "ja": "時に"
+         },
+         {
+          "role": "V",
+          "en": "called",
+          "ja": "呼ばれる"
+         },
+         {
+          "role": "C",
+          "en": "the windshield phenomenon",
+          "ja": "フロントガラス現象と"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Drivers から trips までと非常に長く、本当の述語は now find。末尾の an observation は、前の内容(運転者が気づくこと)をまとめて言い換える同格。",
+    "ja": "かつては夏の遠出の後、フロントガラスから大量の虫をふき取らなければならなかった運転者が、今ではそうしたことがめったにないと気づいている。これは「フロントガラス現象」と呼ばれることもある。",
+    "points": [
+     {
+      "label": "文の内容を受ける同格",
+      "text": "コンマの後の名詞(an observation)が、直前の節全体を言い換える",
+      "chapter": "sentence"
+     },
+     {
+      "label": "once と now の対比",
+      "text": "once は「かつて」で過去、now が現在を示し、変化を際立たせる",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers have identified several causes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have identified",
+      "ja": "突き止めている"
+     },
+     {
+      "role": "O",
+      "en": "several causes.",
+      "ja": "いくつかの原因を"
+     }
+    ],
+    "structure": "段落の冒頭にある短い話題文。以下で several causes の中身が順に説明される。",
+    "ja": "研究者は、いくつかの原因を特定している。",
+    "points": [
+     {
+      "label": "several と causes",
+      "text": "several は「いくつかの」で、後ろは可算名詞の複数形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The most important appears to be the loss of habitat, as natural areas are converted into farmland, roads, and buildings.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most important",
+      "ja": "最も重要なもの",
+      "note": "後ろに cause が省かれている"
+     },
+     {
+      "role": "V",
+      "en": "appears to be",
+      "ja": "〜であるように見える"
+     },
+     {
+      "role": "C",
+      "en": "the loss of habitat,",
+      "ja": "生息地の喪失",
+      "children": [
+       {
+        "role": "M",
+        "en": "of habitat",
+        "ja": "生息地の",
+        "note": "loss の中身"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as natural areas are converted into farmland, roads, and buildings.",
+      "ja": "自然の土地が農地や道路や建物に変えられるにつれて",
+      "note": "as 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて・〜なので"
+       },
+       {
+        "role": "S",
+        "en": "natural areas",
+        "ja": "自然の地域が"
+       },
+       {
+        "role": "V",
+        "en": "are converted",
+        "ja": "変えられる"
+       },
+       {
+        "role": "M",
+        "en": "into farmland, roads, and buildings",
+        "ja": "農地、道路、建物へと"
+       }
+      ]
+     }
+    ],
+    "structure": "The most important (cause) appears to be the loss of habitat という形。appear to be は1つの動詞のまとまりと見ると読みやすい。as 以下は喪失が起きる具体的な過程。",
+    "ja": "なかでも最も重要なのは、自然の土地が農地や道路や建物に変えられることによる生息地の喪失のようだ。",
+    "points": [
+     {
+      "label": "the+最上級の名詞省略",
+      "text": "The most important は前の causes を受け、The most important cause の意味",
+      "chapter": "adjective"
+     },
+     {
+      "label": "convert A into B",
+      "text": "「A を B に変える」の受動態 A is converted into B",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Intensive agriculture also plays a role.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Intensive agriculture",
+      "ja": "集約的な農業も"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "plays",
+      "ja": "果たしている"
+     },
+     {
+      "role": "O",
+      "en": "a role.",
+      "ja": "一因としての役割を"
+     }
+    ],
+    "structure": "単文。生息地の喪失に加える2つ目の原因を出す。",
+    "ja": "集約型の農業も一因となっている。",
+    "points": [
+     {
+      "label": "play a role",
+      "text": "「(原因として)一役を担う」という決まった言い方。play の意味は「遊ぶ」ではない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Large fields of a single crop provide few flowers for insects to feed on, and pesticides can kill insects directly or weaken them.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Large fields of a single crop",
+      "ja": "単一作物の大きな畑は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a single crop",
+        "ja": "1種類の作物の",
+        "note": "fields の内容"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "few flowers for insects to feed on,",
+      "ja": "昆虫が餌にできる花はほとんどないまま",
+      "note": "few は否定の意味",
+      "children": [
+       {
+        "role": "M",
+        "en": "for insects to feed on",
+        "ja": "昆虫が食べるための",
+        "note": "flowers を修飾する不定詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "insects",
+          "ja": "昆虫が",
+          "note": "to 不定詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to feed on",
+          "ja": "(それを)餌にする"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "S",
+      "en": "pesticides",
+      "ja": "農薬は"
+     },
+     {
+      "role": "V",
+      "en": "can kill",
+      "ja": "殺すことがある"
+     },
+     {
+      "role": "O",
+      "en": "insects",
+      "ja": "昆虫を"
+     },
+     {
+      "role": "M",
+      "en": "directly",
+      "ja": "直接"
+     },
+     {
+      "role": "V",
+      "en": "or weaken",
+      "ja": "あるいは弱らせる"
+     },
+     {
+      "role": "O",
+      "en": "them.",
+      "ja": "それらを"
+     }
+    ],
+    "structure": "and で2文を結ぶ。前半は flowers を for insects to feed on が説明する。後半は can が kill と weaken の両方にかかる。",
+    "ja": "単一の作物を育てる広大な畑には、昆虫が蜜などを得られる花がほとんどなく、農薬は昆虫を直接殺したり弱らせたりすることがある。",
+    "points": [
+     {
+      "label": "feed on と不定詞の前置詞",
+      "text": "flowers to feed on は、feed on flowers の関係なので、on が最後に残る",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "few と a few",
+      "text": "few は「ほとんどない」という否定寄り。a few なら「少しはある」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Climate change and light pollution, which confuses insects that are active at night, are also thought to contribute.",
+    "pattern": "第3文型(SVO)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Climate change and light pollution, which confuses insects that are active at night,",
+      "ja": "気候変動と、夜行性の昆虫を惑わす光害も",
+      "children": [
+       {
+        "role": "M",
+        "en": "which confuses insects that are active at night,",
+        "ja": "夜に活動する昆虫を混乱させる",
+        "note": "直前の light pollution を説明する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "confuses",
+          "ja": "混乱させる"
+         },
+         {
+          "role": "O",
+          "en": "insects that are active at night",
+          "ja": "夜間に活動する昆虫を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that are active at night",
+            "ja": "夜に活動する",
+            "note": "主格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are also thought",
+      "ja": "また考えられている"
+     },
+     {
+      "role": "M",
+      "en": "to contribute.",
+      "ja": "一因になると",
+      "note": "think O to do の受動態"
+     }
+    ],
+    "structure": "主語は Climate change and light pollution(複数なので are)。間のコンマで挟まれた which 節は light pollution だけを説明し(動詞が単数の confuses)、本筋は are thought to contribute。",
+    "ja": "気候変動と、夜に活動する昆虫を惑わす光害も、原因の一端を担っていると考えられている。",
+    "points": [
+     {
+      "label": "S is thought to do",
+      "text": "It is thought that S ... と同じ意味で、「〜と考えられている」",
+      "chapter": "voice"
+     },
+     {
+      "label": "関係代名詞の数の一致",
+      "text": "which confuses の confuses が単数なので、先行詞は light pollution だと判断できる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "These factors often work together.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These factors",
+      "ja": "こうした要因は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "work",
+      "ja": "働く"
+     },
+     {
+      "role": "M",
+      "en": "together.",
+      "ja": "組み合わさって"
+     }
+    ],
+    "structure": "短い文。次の文で「組み合わさる」の例が示される。",
+    "ja": "これらの要因は、しばしば重なって作用する。",
+    "points": [
+     {
+      "label": "work の自動詞用法",
+      "text": "ここは「働く・作用する」。「勉強・仕事をする」ではない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "An insect population that has already been weakened by habitat loss, for example, may be less able to survive an unusually hot summer or the arrival of a new disease.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "An insect population that has already been weakened by habitat loss,",
+      "ja": "生息地の喪失ですでに弱っている昆虫の個体群は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that has already been weakened by habitat loss",
+        "ja": "すでに弱らされている",
+        "note": "主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "has already been weakened",
+          "ja": "すでに弱められている",
+          "note": "現在完了の受動態"
+         },
+         {
+          "role": "M",
+          "en": "by habitat loss",
+          "ja": "生息地の減少によって"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "less able to survive an unusually hot summer or the arrival of a new disease.",
+      "ja": "異常に暑い夏や新しい病気の到来を乗り越える力がより低い",
+      "children": [
+       {
+        "role": "M",
+        "en": "to survive an unusually hot summer or the arrival of a new disease",
+        "ja": "生き延びる",
+        "note": "able の中身を示す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to survive",
+          "ja": "生き延びる"
+         },
+         {
+          "role": "O",
+          "en": "an unusually hot summer or the arrival of a new disease",
+          "ja": "異常な猛暑や新病の流行を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語(population + that 節)の後、for example が挟まり、may be less able to ... が述語。less able は「より〜できない」。",
+    "ja": "たとえば、生息地の喪失ですでに弱っている昆虫の集団は、異常に暑い夏や新しい病気の出現に耐えにくくなっているかもしれない。",
+    "points": [
+     {
+      "label": "less able to do",
+      "text": "be able to の比較級で、能力が下がっていることを表す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "has been weakened は過去に弱められ、今もその状態にあること",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Measuring insect populations, however, is difficult.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Measuring insect populations,",
+      "ja": "昆虫の数を調べることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Measuring",
+        "ja": "測定すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "insect populations",
+        "ja": "昆虫の個体数を"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "difficult.",
+      "ja": "難しい"
+     }
+    ],
+    "structure": "主語は動名詞句。however は文の途中にコンマで挟まれ、原因の説明から調査の難しさへ話が変わることを示す。",
+    "ja": "しかし、昆虫の個体数を測ることは難しい。",
+    "points": [
+     {
+      "label": "however の位置",
+      "text": "文頭のほか、主語の後にコンマで挟んで置くこともできる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "There are millions of species, many of which have never been studied, and long-term data exist for only a small number of places.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "There",
+      "ja": "(ある)"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "存在する"
+     },
+     {
+      "role": "S",
+      "en": "millions of species, many of which have never been studied,",
+      "ja": "その多くが未研究の何百万もの種が",
+      "children": [
+       {
+        "role": "M",
+        "en": "many of which have never been studied,",
+        "ja": "その多くは一度も研究されていない",
+        "note": "非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "many of which",
+          "ja": "その多くは"
+         },
+         {
+          "role": "V",
+          "en": "have never been studied",
+          "ja": "研究されたことがない"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "long-term data",
+      "ja": "長期のデータは"
+     },
+     {
+      "role": "V",
+      "en": "exist",
+      "ja": "存在する"
+     },
+     {
+      "role": "M",
+      "en": "for only a small number of places.",
+      "ja": "ごく少数の場所についてだけ"
+     }
+    ],
+    "structure": "There are 構文と通常の SV 文が and でつながる。many of which は「そしてそのうちの多くは」と情報を足す形。",
+    "ja": "昆虫の種は何百万もあり、その多くは一度も研究されたことがなく、長期のデータがあるのもごくわずかな地域だけである。",
+    "points": [
+     {
+      "label": "many of which",
+      "text": "前置詞+関係代名詞に数量語が付く形で、which は species を指す",
+      "chapter": "relative"
+     },
+     {
+      "label": "data の数",
+      "text": "data は複数扱いにすることがあるので、ここは exist",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Some scientists warn against assuming that all insects are declining everywhere at the same rate.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some scientists",
+      "ja": "一部の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告している"
+     },
+     {
+      "role": "M",
+      "en": "against assuming that all insects are declining everywhere at the same rate.",
+      "ja": "すべての昆虫が至る所で同じ速さで減っていると決めつけないように",
+      "note": "warn against doing",
+      "children": [
+       {
+        "role": "V",
+        "en": "assuming",
+        "ja": "決めてかかること"
+       },
+       {
+        "role": "O",
+        "en": "that all insects are declining everywhere at the same rate",
+        "ja": "すべての虫がどこでも同じ割合で減っていると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜と"
+         },
+         {
+          "role": "S",
+          "en": "all insects",
+          "ja": "すべての昆虫が"
+         },
+         {
+          "role": "V",
+          "en": "are declining",
+          "ja": "減少している"
+         },
+         {
+          "role": "M",
+          "en": "everywhere",
+          "ja": "どこでも"
+         },
+         {
+          "role": "M",
+          "en": "at the same rate",
+          "ja": "同じ速さで"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "warn against doing で「〜しないよう警告する」。against の後は動名詞で、その目的語が that 節。",
+    "ja": "昆虫のすべてが世界中で同じ速さで減っていると思い込むべきではない、と注意を促す科学者もいる。",
+    "points": [
+     {
+      "label": "warn against doing",
+      "text": "「〜することに反対して警告する」、つまり「〜するな」という意味になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "部分否定に近い含み",
+      "text": "all ... at the same rate を否定するので、減り方は一様ではないという主張",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In some areas, certain species have actually increased.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some areas,",
+      "ja": "一部の地域では、"
+     },
+     {
+      "role": "S",
+      "en": "certain species",
+      "ja": "特定の種は"
+     },
+     {
+      "role": "V",
+      "en": "have actually increased.",
+      "ja": "実際に増えている"
+     }
+    ],
+    "structure": "単文。前の文の「一様ではない」の具体例。species は単複同形で、ここは動詞が have なので複数。",
+    "ja": "地域によっては、ある種の昆虫が実際に増えている。",
+    "points": [
+     {
+      "label": "certain の意味",
+      "text": "名詞の前の certain は「ある特定の」で、「確かな」ではない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "To fill these gaps, some projects now rely on volunteers who count insects in their gardens or use smartphone apps to photograph and identify the species they see.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To fill these gaps,",
+      "ja": "こうした空白を埋めるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "To fill",
+        "ja": "埋めるために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "these gaps",
+        "ja": "これらの空白を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some projects",
+      "ja": "一部の計画は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "rely on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "volunteers who count insects in their gardens or use smartphone apps to photograph and identify the species they see.",
+      "ja": "庭で虫を数えたり、スマホのアプリで見た種を撮影して特定したりするボランティアに",
+      "children": [
+       {
+        "role": "M",
+        "en": "who count insects in their gardens or use smartphone apps to photograph and identify the species they see",
+        "ja": "〜する",
+        "note": "volunteers を説明する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "count",
+          "ja": "数える"
+         },
+         {
+          "role": "O",
+          "en": "insects",
+          "ja": "昆虫を"
+         },
+         {
+          "role": "M",
+          "en": "in their gardens",
+          "ja": "自分の庭で"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "smartphone apps",
+          "ja": "スマートフォンのアプリを"
+         },
+         {
+          "role": "M",
+          "en": "to photograph and identify the species they see",
+          "ja": "見た種を撮影して特定するために",
+          "note": "目的の不定詞",
+          "children": [
+           {
+            "role": "V",
+            "en": "to photograph and identify",
+            "ja": "撮影して特定する"
+           },
+           {
+            "role": "O",
+            "en": "the species they see",
+            "ja": "自分が見る種を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の To fill は目的。rely on の目的語 volunteers を who 節が説明し、その中で count と use が or で並ぶ。the species they see は目的格の関係代名詞が省略された形。",
+    "ja": "こうした情報の欠落を埋めるため、現在では、庭の虫を数えたり、スマートフォンのアプリで目にした種を撮影して特定したりするボランティアに頼る事業もある。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "the species (that) they see のように目的格は省ける。名詞の直後に S+V が続いたら省略を疑う",
+      "chapter": "relative"
+     },
+     {
+      "label": "文頭の不定詞",
+      "text": "To ..., S V は「〜するために」という目的",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Long-term monitoring programs are expensive to run.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Long-term monitoring programs",
+      "ja": "長期の監視プログラムは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "expensive to run.",
+      "ja": "運営するのに費用がかかる",
+      "children": [
+       {
+        "role": "M",
+        "en": "to run",
+        "ja": "運営するには",
+        "note": "expensive を限定する不定詞。run の目的語は主語にあたる"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。expensive to run は「(それを)運営すると費用がかかる」という形で、主語 programs が run の意味上の目的語。",
+    "ja": "長期の監視事業は、運営に多額の費用がかかる。",
+    "points": [
+     {
+      "label": "形容詞+不定詞(tough 構文に近い形)",
+      "text": "S is expensive to run = It is expensive to run S",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these uncertainties, experts say that people can take simple steps to help.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these uncertainties,",
+      "ja": "こうした不確かさはあるものの、"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べている"
+     },
+     {
+      "role": "O",
+      "en": "that people can take simple steps to help.",
+      "ja": "人々が手助けのために簡単な手を打てると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "一般の人は"
+       },
+       {
+        "role": "V",
+        "en": "can take",
+        "ja": "取ることができる"
+       },
+       {
+        "role": "O",
+        "en": "simple steps to help",
+        "ja": "助けになる簡単な手段を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to help",
+          "ja": "助けるための",
+          "note": "steps を修飾する形容詞的用法"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Despite + 名詞で譲歩し、主節は experts say that ...。take steps は「対策を取る」のまとまり。",
+    "ja": "こうした不確実な点はあるものの、専門家は、人々が手助けとなる簡単な対策を取れると述べている。",
+    "points": [
+     {
+      "label": "take steps to do",
+      "text": "「〜するために措置をとる」。step は「歩み」ではなく「手段」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Farmers can leave strips of wildflowers along the edges of fields, and cities can reduce the mowing of grass in parks.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers",
+      "ja": "農家は"
+     },
+     {
+      "role": "V",
+      "en": "can leave",
+      "ja": "残すことができる"
+     },
+     {
+      "role": "O",
+      "en": "strips of wildflowers",
+      "ja": "野草の花の帯を"
+     },
+     {
+      "role": "M",
+      "en": "along the edges of fields,",
+      "ja": "畑の縁に沿って"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "cities",
+      "ja": "市は"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "減らすことができる"
+     },
+     {
+      "role": "O",
+      "en": "the mowing of grass in parks.",
+      "ja": "公園の草刈りを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of grass",
+        "ja": "草の",
+        "note": "mowing の対象"
+       },
+       {
+        "role": "M",
+        "en": "in parks",
+        "ja": "公園の"
+       }
+      ]
+     }
+    ],
+    "structure": "and で農家と市の2つの対策を並べる。mowing は「刈ること」という名詞で、of grass がその対象。",
+    "ja": "農家は畑の端に野の花を帯状に残すことができ、市は公園の草刈りを減らすことができる。",
+    "points": [
+     {
+      "label": "名詞化した -ing",
+      "text": "the mowing of grass は「草を刈ること」。the が付き、目的語を of で示すのは名詞としての使い方",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Even individuals can make a difference by planting native flowers in their gardens and avoiding the use of pesticides.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even individuals",
+      "ja": "個人でさえ"
+     },
+     {
+      "role": "V",
+      "en": "can make",
+      "ja": "生み出すことができる"
+     },
+     {
+      "role": "O",
+      "en": "a difference",
+      "ja": "違いを"
+     },
+     {
+      "role": "M",
+      "en": "by planting native flowers in their gardens and avoiding the use of pesticides.",
+      "ja": "庭に在来の花を植え、農薬を使わないことで",
+      "children": [
+       {
+        "role": "V",
+        "en": "planting",
+        "ja": "植えること"
+       },
+       {
+        "role": "O",
+        "en": "native flowers",
+        "ja": "在来の花を"
+       },
+       {
+        "role": "M",
+        "en": "in their gardens",
+        "ja": "自分の庭に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "avoiding",
+        "ja": "避けること"
+       },
+       {
+        "role": "O",
+        "en": "the use of pesticides",
+        "ja": "農薬の使用を"
+       }
+      ]
+     }
+    ],
+    "structure": "by の後に planting と avoiding の2つの動名詞が並ぶ。make a difference は「影響を与える・役に立つ」。",
+    "ja": "個人でも、庭に在来の花を植え、農薬の使用を控えることで、状況を変えることができる。",
+    "points": [
+     {
+      "label": "even の強調",
+      "text": "主語の前に置いて「〜でさえ」。個人という小さな存在にも効果があると示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "by doing",
+      "text": "手段を表す前置詞+動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Researchers stress that because insects reproduce quickly, populations can often recover if their habitats are restored.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "stress",
+      "ja": "強調している"
+     },
+     {
+      "role": "O",
+      "en": "that because insects reproduce quickly, populations can often recover if their habitats are restored.",
+      "ja": "昆虫は繁殖が速いので、生息地が回復すれば個体数は戻ることが多いと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "stress の目的語を作る"
+       },
+       {
+        "role": "M",
+        "en": "because insects reproduce quickly",
+        "ja": "昆虫は繁殖が速いので",
+        "children": [
+         {
+          "role": "S",
+          "en": "insects",
+          "ja": "昆虫は"
+         },
+         {
+          "role": "V",
+          "en": "reproduce",
+          "ja": "繁殖する"
+         },
+         {
+          "role": "M",
+          "en": "quickly",
+          "ja": "速く"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "populations",
+        "ja": "個体数は"
+       },
+       {
+        "role": "V",
+        "en": "can often recover",
+        "ja": "多くの場合回復できる"
+       },
+       {
+        "role": "M",
+        "en": "if their habitats are restored",
+        "ja": "生息地が元に戻されれば",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "their habitats",
+          "ja": "生息地が"
+         },
+         {
+          "role": "V",
+          "en": "are restored",
+          "ja": "復元される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中に、先に because 節が入り、次に主語 populations、最後に if 節が続く。that because と並ぶのは that 節の始まりと理由の始まりが続くだけ。",
+    "ja": "研究者は、昆虫は繁殖が速いため、生息地が回復されれば、個体数はしばしば元に戻りうると強調している。",
+    "points": [
+     {
+      "label": "that 節内の従属節",
+      "text": "that の直後の because 節を閉じてから、節の本当の主語が現れる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "受動態の条件節",
+      "text": "if their habitats are restored は未来のことでも現在形",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Several governments have also begun to restrict the use of certain pesticides that are especially harmful to bees, and some companies now pay farmers to create habitats for pollinators on their land.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several governments",
+      "ja": "いくつかの政府は"
+     },
+     {
+      "role": "V",
+      "en": "have also begun",
+      "ja": "また始めている"
+     },
+     {
+      "role": "O",
+      "en": "to restrict the use of certain pesticides that are especially harmful to bees,",
+      "ja": "ミツバチに特に有害な特定の農薬の使用を制限することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to restrict",
+        "ja": "制限することを"
+       },
+       {
+        "role": "O",
+        "en": "the use of certain pesticides that are especially harmful to bees",
+        "ja": "ある種の農薬の使用を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of certain pesticides that are especially harmful to bees",
+          "ja": "ミツバチに特に有害な農薬の",
+          "children": [
+           {
+            "role": "M",
+            "en": "that are especially harmful to bees",
+            "ja": "ハチに特に害のある",
+            "note": "主格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "S",
+      "en": "some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今や"
+     },
+     {
+      "role": "V",
+      "en": "pay",
+      "ja": "支払っている"
+     },
+     {
+      "role": "O",
+      "en": "farmers",
+      "ja": "農家に"
+     },
+     {
+      "role": "M",
+      "en": "to create habitats for pollinators on their land.",
+      "ja": "自分の土地に花粉を運ぶ生き物の生息地を作ってもらうために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to create",
+        "ja": "作るように"
+       },
+       {
+        "role": "O",
+        "en": "habitats for pollinators",
+        "ja": "送粉者の生息地を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for pollinators",
+          "ja": "花粉媒介者のための"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "on their land",
+        "ja": "自分の土地に",
+        "note": "their は farmers"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は begin to restrict、後半は pay O to do(O にお金を払って〜してもらう)。and の後の主語は some companies。",
+    "ja": "いくつかの政府はミツバチに特に有害な農薬の使用を制限し始めており、現在では、農家に自分の土地で花粉媒介者の生息地を作ってもらうために、お金を払う企業もある。",
+    "points": [
+     {
+      "label": "pay O to do",
+      "text": "「O に報酬を払って〜してもらう」。to create の意味上の主語は farmers",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "be harmful to",
+      "text": "「〜に有害だ」。to は対象を表す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

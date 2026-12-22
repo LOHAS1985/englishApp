@@ -1,0 +1,1942 @@
+{
+ "id": "r0168",
+ "paragraphs": [
+  [
+   {
+    "en": "Islands are home to many unique plants and animals that are found nowhere else in the world.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Islands",
+      "ja": "島は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "home to many unique plants and animals that are found nowhere else in the world.",
+      "ja": "世界のほかのどこにも見られない多くの固有の動植物の生息地",
+      "children": [
+       {
+        "role": "M",
+        "en": "to many unique plants and animals",
+        "ja": "多くの固有の動植物にとっての"
+       },
+       {
+        "role": "M",
+        "en": "that are found nowhere else in the world",
+        "ja": "世界のほかの場所には見られない",
+        "note": "plants and animals を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "are found",
+          "ja": "見られる",
+          "note": "受動態"
+         },
+         {
+          "role": "M",
+          "en": "nowhere else",
+          "ja": "ほかのどこにも〜ない"
+         },
+         {
+          "role": "M",
+          "en": "in the world",
+          "ja": "世界で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be home to A「A のすみかである」。A の後ろに that 節が付いて文末まで続く。",
+    "ja": "島には、世界のほかのどこにも見られない固有の動植物がたくさん生息している。",
+    "points": [
+     {
+      "label": "be home to",
+      "text": "この home は「生息地」という名詞で冠詞を付けない。主語は場所、to の後ろに住んでいる生き物",
+      "chapter": "noun"
+     },
+     {
+      "label": "nowhere else",
+      "text": "nowhere を含むので否定の意味。not を重ねない",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Because these species evolved in isolation, they often have no natural defenses against predators from the mainland.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because these species evolved in isolation,",
+      "ja": "これらの種は隔絶された環境で進化したので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "these species",
+        "ja": "これらの種は"
+       },
+       {
+        "role": "V",
+        "en": "evolved",
+        "ja": "進化した",
+        "note": "自動詞"
+       },
+       {
+        "role": "M",
+        "en": "in isolation",
+        "ja": "隔離された状態で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "no natural defenses against predators from the mainland.",
+      "ja": "本土から来る捕食者に対する生来の防御手段を(持たない)",
+      "children": [
+       {
+        "role": "M",
+        "en": "against predators from the mainland",
+        "ja": "本土からの捕食者に対する",
+        "children": [
+         {
+          "role": "M",
+          "en": "from the mainland",
+          "ja": "本土から来た",
+          "note": "predators を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節(理由・過去)+ 主節(現在)。進化は過去の出来事、防御を持たないのは今も続く性質。",
+    "ja": "こうした種は他から隔てられた環境で進化したため、本土から来る捕食者に対して、生まれつきの身を守る手段を持たないことが多い。",
+    "points": [
+     {
+      "label": "have no + 名詞",
+      "text": "「〜をまったく持たない」。否定が名詞にかかるので訳では述語を否定する",
+      "chapter": "adjective"
+     },
+     {
+      "label": "species の単複同形",
+      "text": "these species で複数だと分かる。代名詞も they",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "When humans arrived on islands, they frequently brought other animals with them, sometimes on purpose and sometimes by accident.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When humans arrived on islands,",
+      "ja": "人間が島にやって来たとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜したとき"
+       },
+       {
+        "role": "S",
+        "en": "humans",
+        "ja": "人間が"
+       },
+       {
+        "role": "V",
+        "en": "arrived",
+        "ja": "到着した"
+       },
+       {
+        "role": "M",
+        "en": "on islands",
+        "ja": "島に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "人間は"
+     },
+     {
+      "role": "M",
+      "en": "frequently",
+      "ja": "たびたび"
+     },
+     {
+      "role": "V",
+      "en": "brought",
+      "ja": "連れてきた"
+     },
+     {
+      "role": "O",
+      "en": "other animals",
+      "ja": "ほかの動物を"
+     },
+     {
+      "role": "M",
+      "en": "with them,",
+      "ja": "自分たちと一緒に"
+     },
+     {
+      "role": "M",
+      "en": "sometimes on purpose and sometimes by accident.",
+      "ja": "時には意図的に、時には偶然に",
+      "children": [
+       {
+        "role": "M",
+        "en": "on purpose",
+        "ja": "わざと"
+       },
+       {
+        "role": "M",
+        "en": "by accident",
+        "ja": "偶然に"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節。最後の sometimes A and sometimes B が持ち込み方を2通りに分ける。",
+    "ja": "人間は島にやって来たとき、ほかの動物を連れてくることが多かった。意図的な場合もあれば、たまたまの場合もあった。",
+    "points": [
+     {
+      "label": "bring O with 人",
+      "text": "with them の them は主語の humans 自身。「一緒に連れて」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "on purpose と by accident",
+      "text": "反対の意味の熟語の組。前置詞が on と by で違う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Rats, cats, and goats have caused enormous damage to island ecosystems, and invasive species are considered one of the main causes of extinction on islands.",
+    "pattern": "第3文型(SVO) + 受動態(SVC)(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rats, cats, and goats",
+      "ja": "ネズミ、猫、ヤギは"
+     },
+     {
+      "role": "V",
+      "en": "have caused",
+      "ja": "引き起こしてきた"
+     },
+     {
+      "role": "O",
+      "en": "enormous damage to island ecosystems,",
+      "ja": "島の生態系に莫大な被害を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to island ecosystems",
+        "ja": "島の生態系に対する",
+        "note": "damage の後は to"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "invasive species",
+      "ja": "外来種は"
+     },
+     {
+      "role": "V",
+      "en": "are considered",
+      "ja": "考えられている",
+      "note": "consider O C の受動態"
+     },
+     {
+      "role": "C",
+      "en": "one of the main causes of extinction on islands.",
+      "ja": "島での絶滅の主な原因の1つだと",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the main causes",
+        "ja": "主な原因のうちの"
+       },
+       {
+        "role": "M",
+        "en": "of extinction on islands",
+        "ja": "島における絶滅の"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文を結ぶ。前半は具体的な動物の被害、後半は「外来種」とまとめて一般化する。",
+    "ja": "ネズミや猫、ヤギは島の生態系に甚大な被害をもたらしてきた。侵略的外来種は、島における絶滅の主な原因の1つとされている。",
+    "points": [
+     {
+      "label": "one of the + 複数名詞",
+      "text": "one of the main causes と causes は複数形。「主な原因のうちの1つ」",
+      "chapter": "agreement"
+     },
+     {
+      "label": "cause damage to",
+      "text": "「〜に損害を与える」。damage は不可算なので a は付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some invasive species were introduced deliberately.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some invasive species",
+      "ja": "一部の外来種は"
+     },
+     {
+      "role": "V",
+      "en": "were introduced",
+      "ja": "持ち込まれた",
+      "note": "受動態"
+     },
+     {
+      "role": "M",
+      "en": "deliberately.",
+      "ja": "意図的に"
+     }
+    ],
+    "structure": "短い主題文。3文目の on purpose を deliberately で言い換え、次の文で例を出す。",
+    "ja": "外来種の中には、意図的に持ち込まれたものもある。",
+    "points": [
+     {
+      "label": "introduce の意味",
+      "text": "「紹介する」ではなく「(動植物を新しい土地に)持ち込む」",
+      "chapter": "verb"
+     },
+     {
+      "label": "言い換え",
+      "text": "deliberately = on purpose。言い換えは長文読解の設問でよく問われる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "For example, goats were sometimes left on islands by sailors so that there would be a supply of meat for future visits.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "S",
+      "en": "goats",
+      "ja": "ヤギは"
+     },
+     {
+      "role": "V",
+      "en": "were sometimes left",
+      "ja": "置いていかれることがあった"
+     },
+     {
+      "role": "M",
+      "en": "on islands",
+      "ja": "島に"
+     },
+     {
+      "role": "M",
+      "en": "by sailors",
+      "ja": "船乗りによって"
+     },
+     {
+      "role": "M",
+      "en": "so that there would be a supply of meat for future visits.",
+      "ja": "将来訪れるときの肉の供給があるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的の接続詞"
+       },
+       {
+        "role": "M",
+        "en": "there",
+        "ja": "(存在を表す)",
+        "note": "there is 構文の there"
+       },
+       {
+        "role": "V",
+        "en": "would be",
+        "ja": "あるだろう",
+        "note": "時制の一致で would"
+       },
+       {
+        "role": "S",
+        "en": "a supply of meat",
+        "ja": "肉の蓄え",
+        "children": [
+         {
+          "role": "M",
+          "en": "of meat",
+          "ja": "肉の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "for future visits",
+        "ja": "次に来るときのための"
+       }
+      ]
+     }
+    ],
+    "structure": "so that + S would ... は「S が〜するように」という目的。中は There would be S の存在構文。",
+    "ja": "たとえば、船乗りは次に訪れるときに肉が手に入るようにと、ヤギを島に放していくことがあった。",
+    "points": [
+     {
+      "label": "so that ... would",
+      "text": "過去の時点から見た目的なので will ではなく would",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "leave の意味",
+      "text": "「(わざと)残していく」。by sailors があるので受動態",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, conservation groups have carried out projects to remove invasive animals from islands.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対応して",
+      "note": "前の段落の被害を受けて"
+     },
+     {
+      "role": "S",
+      "en": "conservation groups",
+      "ja": "保護団体は"
+     },
+     {
+      "role": "V",
+      "en": "have carried out",
+      "ja": "実施してきた",
+      "note": "carry out で1つの動詞の働き"
+     },
+     {
+      "role": "O",
+      "en": "projects to remove invasive animals from islands.",
+      "ja": "島から外来動物を取り除く事業を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to remove invasive animals from islands",
+        "ja": "外来動物を島から駆除するための",
+        "note": "projects を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remove",
+          "ja": "取り除く"
+         },
+         {
+          "role": "O",
+          "en": "invasive animals",
+          "ja": "外来の動物を"
+         },
+         {
+          "role": "M",
+          "en": "from islands",
+          "ja": "島から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の主題文(問題 → 対策)。to remove 以下が projects の目的を説明する。",
+    "ja": "こうした状況を受けて、自然保護団体は島から外来動物を排除する事業を実施してきた。",
+    "points": [
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "projects to do「〜するための事業」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "carry out",
+      "text": "「(計画を)実行する」。conduct と言い換えられる",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "On some small islands, rats have been eliminated using poison bait dropped from helicopters.",
+    "pattern": "受動態の第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On some small islands,",
+      "ja": "いくつかの小さな島では"
+     },
+     {
+      "role": "S",
+      "en": "rats",
+      "ja": "ネズミは"
+     },
+     {
+      "role": "V",
+      "en": "have been eliminated",
+      "ja": "根絶されてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "using poison bait dropped from helicopters.",
+      "ja": "ヘリコプターから落とした毒入りの餌を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使って",
+        "note": "分詞構文(手段)"
+       },
+       {
+        "role": "O",
+        "en": "poison bait dropped from helicopters",
+        "ja": "ヘリから投下された毒餌を",
+        "children": [
+         {
+          "role": "M",
+          "en": "dropped from helicopters",
+          "ja": "ヘリコプターから落とされた",
+          "note": "bait を後ろから修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "using の意味上の主語は、書かれていない駆除する人たち。dropped は述語ではなく bait の説明。",
+    "ja": "いくつかの小さな島では、ヘリコプターから投下した毒餌を使って、ネズミが根絶された。",
+    "points": [
+     {
+      "label": "using = by using",
+      "text": "手段を表す分詞。受動態の文でも「人がそれを使って」の意味で慣用的に使う",
+      "chapter": "participle"
+     },
+     {
+      "label": "eliminate",
+      "text": "「完全に取り除く」。remove より「ゼロにする」感じが強い",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "After the rats disappeared, populations of seabirds, which had been unable to raise their chicks because rats ate their eggs, began to recover rapidly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the rats disappeared,",
+      "ja": "ネズミがいなくなった後",
+      "children": [
+       {
+        "role": "接",
+        "en": "After",
+        "ja": "〜した後"
+       },
+       {
+        "role": "S",
+        "en": "the rats",
+        "ja": "ネズミが"
+       },
+       {
+        "role": "V",
+        "en": "disappeared",
+        "ja": "姿を消した"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "populations of seabirds,",
+      "ja": "海鳥の個体数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of seabirds",
+        "ja": "海鳥の"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "which had been unable to raise their chicks because rats ate their eggs,",
+      "ja": "それらはネズミに卵を食べられてひなを育てられなかったのだが",
+      "note": "seabirds を補足する非制限用法の関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その海鳥たちは"
+       },
+       {
+        "role": "V",
+        "en": "had been",
+        "ja": "〜だった",
+        "note": "過去完了"
+       },
+       {
+        "role": "C",
+        "en": "unable to raise their chicks",
+        "ja": "ひなを育てることができない",
+        "children": [
+         {
+          "role": "M",
+          "en": "to raise their chicks",
+          "ja": "ひなを育てることが"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "because rats ate their eggs",
+        "ja": "ネズミが卵を食べたので",
+        "children": [
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "rats",
+          "ja": "ネズミが"
+         },
+         {
+          "role": "V",
+          "en": "ate",
+          "ja": "食べた"
+         },
+         {
+          "role": "O",
+          "en": "their eggs",
+          "ja": "その卵を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "began",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to recover rapidly.",
+      "ja": "急速に回復することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to recover",
+        "ja": "回復し"
+       },
+       {
+        "role": "M",
+        "en": "rapidly",
+        "ja": "急速に"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 populations of seabirds と動詞 began の間に長い which 節が挟まっている。コンマからコンマまでを飛ばすと骨組みが見える。",
+    "ja": "ネズミがいなくなると、それまでネズミに卵を食べられてひなを育てられなかった海鳥の数が、急速に回復し始めた。",
+    "points": [
+     {
+      "label": "過去完了 had been",
+      "text": "began(回復し始めた)より前の状態なので had + 過去分詞",
+      "chapter": "tense"
+     },
+     {
+      "label": "挿入された関係詞節",
+      "text": "主語と動詞が離れたときは、コンマの次の動詞 began を探す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "In some cases, plants that had not been seen for decades started to grow again because goats were no longer eating them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some cases,",
+      "ja": "場合によっては"
+     },
+     {
+      "role": "S",
+      "en": "plants that had not been seen for decades",
+      "ja": "何十年も見られなかった植物が",
+      "children": [
+       {
+        "role": "M",
+        "en": "that had not been seen for decades",
+        "ja": "数十年間目撃されていなかった",
+        "note": "plants を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "had not been seen",
+          "ja": "見られていなかった",
+          "note": "過去完了の受動態"
+         },
+         {
+          "role": "M",
+          "en": "for decades",
+          "ja": "何十年間も"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "started",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to grow again",
+      "ja": "再び育つことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to grow",
+        "ja": "生え"
+       },
+       {
+        "role": "M",
+        "en": "again",
+        "ja": "再び"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because goats were no longer eating them.",
+      "ja": "ヤギがもうそれを食べなくなったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "goats",
+        "ja": "ヤギが"
+       },
+       {
+        "role": "V",
+        "en": "were no longer eating",
+        "ja": "もはや食べていなかった",
+        "note": "過去進行形"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "plants"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 plants に that 節が付き、started が主節の動詞。最後の because 節が理由。",
+    "ja": "ヤギに食べられなくなったことで、何十年も姿が見られなかった植物が再び生え始めた例もある。",
+    "points": [
+     {
+      "label": "had not been seen for decades",
+      "text": "started の時点まで何十年も続いた状態を過去完了で表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」。not ... any longer と同じ",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "These projects require careful planning, often taking several years to prepare.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These projects",
+      "ja": "こうした事業は"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "careful planning,",
+      "ja": "入念な計画を"
+     },
+     {
+      "role": "M",
+      "en": "often taking several years to prepare.",
+      "ja": "準備に数年かかることも多い",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "taking",
+        "ja": "(時間が)かかり",
+        "note": "意味上の主語は projects"
+       },
+       {
+        "role": "O",
+        "en": "several years",
+        "ja": "数年を"
+       },
+       {
+        "role": "M",
+        "en": "to prepare",
+        "ja": "準備するのに"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の taking は分詞構文で、「そして〜かかる」と補足する。",
+    "ja": "こうした事業には綿密な計画が必要で、準備に数年かかることも少なくない。",
+    "points": [
+     {
+      "label": "take + 時間 + to do",
+      "text": "「〜するのに時間がかかる」。分詞構文の中でもこの形が保たれる",
+      "chapter": "participle"
+     },
+     {
+      "label": "planning は不可算",
+      "text": "careful planning に a は付かない。「計画を立てる作業」の意味",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Scientists must make sure that every individual animal is removed, because a single surviving pair of rats can quickly rebuild the population.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "must make sure",
+      "ja": "確かめなければならない",
+      "note": "make sure で「確実にする」"
+     },
+     {
+      "role": "O",
+      "en": "that every individual animal is removed,",
+      "ja": "すべての個体が取り除かれることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "every individual animal",
+        "ja": "すべての個々の動物が",
+        "note": "every の後は単数"
+       },
+       {
+        "role": "V",
+        "en": "is removed",
+        "ja": "駆除される"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because a single surviving pair of rats can quickly rebuild the population.",
+      "ja": "生き残ったネズミがたった1つがいでも、個体数はすぐに元に戻りうるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a single surviving pair of rats",
+        "ja": "生き残ったただ1組のネズミが",
+        "children": [
+         {
+          "role": "M",
+          "en": "surviving",
+          "ja": "生き残っている",
+          "note": "pair を前から修飾する現在分詞"
+         },
+         {
+          "role": "M",
+          "en": "of rats",
+          "ja": "ネズミの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can quickly rebuild",
+        "ja": "すぐに再び増やすことができる"
+       },
+       {
+        "role": "O",
+        "en": "the population",
+        "ja": "個体数を"
+       }
+      ]
+     }
+    ],
+    "structure": "make sure that S V + because 節。because 以下が「1匹も残してはいけない」理由。",
+    "ja": "ネズミは1つがいでも生き残ればすぐに数が元に戻るため、科学者は1匹残らず確実に駆除しなければならない。",
+    "points": [
+     {
+      "label": "make sure that",
+      "text": "that 節の中は未来のことでも現在形 is removed を使う",
+      "chapter": "tense"
+     },
+     {
+      "label": "a single",
+      "text": "「たった1つの」。a を強調して「1組だけでも」という条件の感じを出す",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "These projects, however, are not without controversy.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These projects,",
+      "ja": "こうした事業は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "without controversy.",
+      "ja": "論争がない(わけではない)"
+     }
+    ],
+    "structure": "第3段落の主題文。however が主語の後に挿入され、話が問題点に移る。",
+    "ja": "しかし、こうした事業には反対意見もある。",
+    "points": [
+     {
+      "label": "二重否定 not without",
+      "text": "「〜がないわけではない」=「〜はある」。控えめで改まった言い方",
+      "chapter": "adjective"
+     },
+     {
+      "label": "文中の however",
+      "text": "主語の直後にコンマで挟んで置くと、「この事業のほうは」と主語が軽く強調される",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Poison can kill other animals that are not targets, and some people object to killing large numbers of animals, even if they are invasive.",
+    "pattern": "第3文型(SVO) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Poison",
+      "ja": "毒は"
+     },
+     {
+      "role": "V",
+      "en": "can kill",
+      "ja": "殺すことがある"
+     },
+     {
+      "role": "O",
+      "en": "other animals that are not targets,",
+      "ja": "標的ではないほかの動物を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that are not targets",
+        "ja": "駆除対象でない",
+        "note": "animals を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "are not",
+          "ja": "〜ではない"
+         },
+         {
+          "role": "C",
+          "en": "targets",
+          "ja": "標的"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "object to",
+      "ja": "反対する",
+      "note": "object to で「〜に反対する」"
+     },
+     {
+      "role": "O",
+      "en": "killing large numbers of animals,",
+      "ja": "大量の動物を殺すことに",
+      "children": [
+       {
+        "role": "V",
+        "en": "killing",
+        "ja": "殺すこと",
+        "note": "to の後なので動名詞"
+       },
+       {
+        "role": "O",
+        "en": "large numbers of animals",
+        "ja": "非常に多くの動物を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even if they are invasive.",
+      "ja": "たとえそれらが外来種であっても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even if",
+        "ja": "たとえ〜でも"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その動物が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "invasive",
+        "ja": "侵略的な外来の"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの批判を並べる。「対象外まで死ぬ」と「大量に殺すこと自体」。",
+    "ja": "毒は標的でない動物まで殺してしまうことがあるし、たとえ外来種であっても大量の動物を殺すことに反対する人もいる。",
+    "points": [
+     {
+      "label": "object to doing",
+      "text": "to は前置詞なので後ろは動名詞。object to kill とはしない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "large numbers of",
+      "text": "「多数の」。numbers が複数形だと量の多さが強調される",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Removing invasive species from larger islands where people live is also much more difficult.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Removing invasive species from larger islands where people live",
+      "ja": "人が住む大きめの島から外来種を駆除することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Removing",
+        "ja": "取り除くこと",
+        "note": "動名詞が主語の中心"
+       },
+       {
+        "role": "O",
+        "en": "invasive species",
+        "ja": "外来種を"
+       },
+       {
+        "role": "M",
+        "en": "from larger islands where people live",
+        "ja": "人の住むより大きな島から",
+        "children": [
+         {
+          "role": "M",
+          "en": "where people live",
+          "ja": "人が暮らしている",
+          "note": "islands を限定する関係副詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "people",
+            "ja": "人が"
+           },
+           {
+            "role": "V",
+            "en": "live",
+            "ja": "住む"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "much more difficult.",
+      "ja": "はるかに難しい"
+     }
+    ],
+    "structure": "主語が live まで長く、動詞 is は単数(主語は「取り除くこと」)。直前の live を is の主語と考えない。",
+    "ja": "また、人が住んでいる大きな島から外来種を駆除するのは、はるかに難しい。",
+    "points": [
+     {
+      "label": "much + 比較級",
+      "text": "much は比較級を強めて「ずっと」。very more とは言わない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "動名詞主語の一致",
+      "text": "直前に species や islands があっても、主語は Removing なので is",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Residents may keep cats as pets, and it is hard to prevent new rats from arriving on ships.",
+    "pattern": "第3文型(SVO) + 第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Residents",
+      "ja": "住民は"
+     },
+     {
+      "role": "V",
+      "en": "may keep",
+      "ja": "飼っているかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "cats",
+      "ja": "猫を"
+     },
+     {
+      "role": "C",
+      "en": "as pets,",
+      "ja": "ペットとして"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(後ろの to 以下を指す)"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "hard",
+      "ja": "難しい"
+     },
+     {
+      "role": "真S",
+      "en": "to prevent new rats from arriving on ships.",
+      "ja": "新たなネズミが船で到着するのを防ぐことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "to prevent",
+        "ja": "防ぐこと"
+       },
+       {
+        "role": "O",
+        "en": "new rats",
+        "ja": "新しいネズミが"
+       },
+       {
+        "role": "M",
+        "en": "from arriving on ships",
+        "ja": "船に乗って来るのを",
+        "children": [
+         {
+          "role": "V",
+          "en": "from arriving",
+          "ja": "到着することから",
+          "note": "prevent O from doing"
+         },
+         {
+          "role": "M",
+          "en": "on ships",
+          "ja": "船で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの難しさを並べる。後半は形式主語 it ... to do。",
+    "ja": "住民が猫をペットとして飼っていることもあるし、新たなネズミが船に乗って入ってくるのを防ぐのも難しい。",
+    "points": [
+     {
+      "label": "prevent O from doing",
+      "text": "「O が〜するのを妨げる」。from の後ろは動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "形式主語 it",
+      "text": "to prevent 以下が長いので後ろに回している",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "If even a few animals survive, the population can quickly return to its previous level.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If even a few animals survive,",
+      "ja": "ほんの数匹でも生き残れば",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "even a few animals",
+        "ja": "ほんの数匹の動物でも"
+       },
+       {
+        "role": "V",
+        "en": "survive",
+        "ja": "生き残る",
+        "note": "条件節なので現在形"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the population",
+      "ja": "個体数は"
+     },
+     {
+      "role": "V",
+      "en": "can quickly return",
+      "ja": "すぐに戻りうる"
+     },
+     {
+      "role": "M",
+      "en": "to its previous level.",
+      "ja": "以前の水準に"
+     }
+    ],
+    "structure": "If 節(条件)+ 主節。起こりうる一般的な条件なので仮定法ではなく現在形。",
+    "ja": "たとえ数匹でも生き残れば、個体数はあっという間に元の水準に戻る可能性がある。",
+    "points": [
+     {
+      "label": "even a few",
+      "text": "a few は「少しはある」。even が付いて「わずかでもいれば」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "直説法の if",
+      "text": "実際に起こりうることなので survive と can return",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "The cost is another issue.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The cost",
+      "ja": "費用は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "another issue.",
+      "ja": "もう1つの問題"
+     }
+    ],
+    "structure": "短い文で次の論点(費用)を予告する。",
+    "ja": "費用ももう1つの問題である。",
+    "points": [
+     {
+      "label": "another issue",
+      "text": "「別の問題」。毒や住民の問題に追加する合図",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Removing rats from a large island can cost tens of millions of dollars, and conservation groups must decide which islands should be given priority.",
+    "pattern": "第3文型(SVO) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Removing rats from a large island",
+      "ja": "大きな島からネズミを駆除することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Removing",
+        "ja": "駆除すること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "rats",
+        "ja": "ネズミを"
+       },
+       {
+        "role": "M",
+        "en": "from a large island",
+        "ja": "大きな島から"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can cost",
+      "ja": "費用がかかることがある"
+     },
+     {
+      "role": "O",
+      "en": "tens of millions of dollars,",
+      "ja": "数千万ドルが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of dollars",
+        "ja": "ドルの",
+        "note": "tens of millions は「数千万」"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "conservation groups",
+      "ja": "保護団体は"
+     },
+     {
+      "role": "V",
+      "en": "must decide",
+      "ja": "決めなければならない"
+     },
+     {
+      "role": "O",
+      "en": "which islands should be given priority.",
+      "ja": "どの島を優先すべきかを",
+      "children": [
+       {
+        "role": "S",
+        "en": "which islands",
+        "ja": "どの島が",
+        "note": "疑問詞が主語なので後ろはすぐ動詞"
+       },
+       {
+        "role": "V",
+        "en": "should be given",
+        "ja": "与えられるべきか"
+       },
+       {
+        "role": "O",
+        "en": "priority",
+        "ja": "優先権を",
+        "note": "受動態の後に残った目的語"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文を結ぶ。費用が高い → だから優先順位を付ける、という流れ。",
+    "ja": "大きな島のネズミを駆除するには数千万ドルかかることもあり、保護団体はどの島を優先するかを決めなければならない。",
+    "points": [
+     {
+      "label": "tens of millions of",
+      "text": "「何千万もの」。million が10の単位で数個あるという意味",
+      "chapter": "noun"
+     },
+     {
+      "label": "間接疑問 which islands",
+      "text": "which が名詞を伴って節の主語になる。give priority to islands の受動態",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists are now testing new methods that could make such projects more effective.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are now testing",
+      "ja": "今、試している",
+      "note": "現在進行形"
+     },
+     {
+      "role": "O",
+      "en": "new methods that could make such projects more effective.",
+      "ja": "そうした事業をより効果的にできる新しい方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that could make such projects more effective",
+        "ja": "〜を可能にするかもしれない",
+        "note": "methods を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらは"
+         },
+         {
+          "role": "V",
+          "en": "could make",
+          "ja": "〜にできるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "such projects",
+          "ja": "そうした事業を"
+         },
+         {
+          "role": "C",
+          "en": "more effective",
+          "ja": "より効果的に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第4段落の主題文。that 節の中は make O C の第5文型。",
+    "ja": "科学者は現在、こうした事業の効果を高められる可能性のある新しい方法を試験している。",
+    "points": [
+     {
+      "label": "現在進行形",
+      "text": "今まさに取り組み中で、結果が確定していないことを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "could の控えめな可能性",
+      "text": "「うまくいけば〜できるかもしれない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "These include using trained dogs to find the last remaining animals and developing traps that can send a signal to a phone when an animal has been caught.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These",
+      "ja": "これらには",
+      "note": "new methods を指す"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含まれる"
+     },
+     {
+      "role": "O",
+      "en": "using trained dogs to find the last remaining animals and developing traps that can send a signal to a phone when an animal has been caught.",
+      "ja": "残った最後の動物を見つけるのに訓練した犬を使うことと、動物がかかると電話に信号を送れるわなを開発すること",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使うこと",
+        "note": "include の目的語1"
+       },
+       {
+        "role": "O",
+        "en": "trained dogs",
+        "ja": "訓練された犬を"
+       },
+       {
+        "role": "M",
+        "en": "to find the last remaining animals",
+        "ja": "最後に残った動物を見つけるために",
+        "children": [
+         {
+          "role": "V",
+          "en": "to find",
+          "ja": "見つける"
+         },
+         {
+          "role": "O",
+          "en": "the last remaining animals",
+          "ja": "最後まで残っている動物を"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "developing",
+        "ja": "開発すること",
+        "note": "include の目的語2"
+       },
+       {
+        "role": "O",
+        "en": "traps that can send a signal to a phone when an animal has been caught",
+        "ja": "動物が捕まると電話に通知できるわなを",
+        "children": [
+         {
+          "role": "M",
+          "en": "that can send a signal to a phone",
+          "ja": "電話に信号を送れる",
+          "note": "traps を限定する関係代名詞節"
+         },
+         {
+          "role": "M",
+          "en": "when an animal has been caught",
+          "ja": "動物がかかったときに",
+          "children": [
+           {
+            "role": "S",
+            "en": "an animal",
+            "ja": "動物が"
+           },
+           {
+            "role": "V",
+            "en": "has been caught",
+            "ja": "捕まった",
+            "note": "現在完了の受動態"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "include の後に動名詞が2つ(using ... と developing ...)。animals の後の and は、find と developing ではなく using と developing を結ぶ。",
+    "ja": "その方法には、最後に残った個体を訓練した犬に探させることや、動物がかかると携帯電話に信号を送るわなを開発することなどがある。",
+    "points": [
+     {
+      "label": "並列の形を手がかりにする",
+      "text": "developing は -ing 形なので、同じ -ing の using と対になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "when 節の現在完了",
+      "text": "「捕まったら」と完了した後を表す。will は使わない",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Researchers say that preventing new invasions is just as important.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べている"
+     },
+     {
+      "role": "O",
+      "en": "that preventing new invasions is just as important.",
+      "ja": "新たな侵入を防ぐことも同じくらい重要だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "preventing new invasions",
+        "ja": "新たな侵入を防ぐことは",
+        "children": [
+         {
+          "role": "V",
+          "en": "preventing",
+          "ja": "防ぐこと"
+         },
+         {
+          "role": "O",
+          "en": "new invasions",
+          "ja": "新しい侵入を"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "just as important",
+        "ja": "ちょうど同じくらい重要"
+       }
+      ]
+     }
+    ],
+    "structure": "just as important の後に as removing them already present(すでにいるものの駆除と)が省略されている。",
+    "ja": "研究者は、新たな外来種の侵入を防ぐことも同じくらい重要だと述べている。",
+    "points": [
+     {
+      "label": "just as ... の比較相手の省略",
+      "text": "「何と同じくらいか」は前の文脈(駆除の方法)から補う",
+      "chapter": "comparison"
+     },
+     {
+      "label": "動名詞主語",
+      "text": "preventing が主語なので is",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Strict checks on boats and cargo arriving at islands can stop invasive species before they have a chance to establish themselves.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Strict checks on boats and cargo arriving at islands",
+      "ja": "島に着く船や積み荷の厳しい検査は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on boats and cargo",
+        "ja": "船と積み荷に対する",
+        "note": "checks の対象"
+       },
+       {
+        "role": "M",
+        "en": "arriving at islands",
+        "ja": "島に到着する",
+        "note": "boats and cargo を後ろから修飾する現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can stop",
+      "ja": "阻止できる"
+     },
+     {
+      "role": "O",
+      "en": "invasive species",
+      "ja": "外来種を"
+     },
+     {
+      "role": "M",
+      "en": "before they have a chance to establish themselves.",
+      "ja": "それらが定着する機会を持つ前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "外来種が"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "a chance to establish themselves",
+        "ja": "定着する機会を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to establish themselves",
+          "ja": "自分たちを定着させる",
+          "note": "chance の内容を示す不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は islands まで。stop は「止める」で目的語は invasive species。before 節がタイミングを示す。",
+    "ja": "島に到着する船や積み荷を厳しく検査すれば、外来種が定着する前に食い止めることができる。",
+    "points": [
+     {
+      "label": "establish oneself",
+      "text": "「定着する」。再帰代名詞を目的語にして自動詞のように使う",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "無生物主語",
+      "text": "Strict checks can stop は「厳しく検査すれば阻止できる」と条件のように訳せる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers are also studying genetic methods that could reduce the number of offspring that invasive animals produce, although such techniques raise their own ethical questions and are not yet used in the wild.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "are also studying",
+      "ja": "また研究している"
+     },
+     {
+      "role": "O",
+      "en": "genetic methods that could reduce the number of offspring that invasive animals produce,",
+      "ja": "外来動物が産む子の数を減らせるかもしれない遺伝学的な方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that could reduce the number of offspring that invasive animals produce",
+        "ja": "子の数を減らせる可能性のある",
+        "note": "methods を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "could reduce",
+          "ja": "減らせるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "the number of offspring that invasive animals produce",
+          "ja": "外来動物が産む子の数を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that invasive animals produce",
+            "ja": "外来動物が産む",
+            "note": "offspring を限定する目的格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although such techniques raise their own ethical questions and are not yet used in the wild.",
+      "ja": "ただし、そうした技術には固有の倫理的な問題があり、野外ではまだ使われていない",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "such techniques",
+        "ja": "そのような技術は"
+       },
+       {
+        "role": "V",
+        "en": "raise",
+        "ja": "生じさせる"
+       },
+       {
+        "role": "O",
+        "en": "their own ethical questions",
+        "ja": "それ特有の倫理上の問いを"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "are not yet used",
+        "ja": "まだ使われていない"
+       },
+       {
+        "role": "M",
+        "en": "in the wild",
+        "ja": "自然界で"
+       }
+      ]
+     }
+    ],
+    "structure": "methods の後の that 節の中に、offspring にかかる別の that 節がある二重の関係詞節。最後の although 節が但し書き。",
+    "ja": "外来動物の産む子の数を減らせるかもしれない遺伝子技術を研究している研究者もいるが、こうした技術には独自の倫理的な問題があり、まだ野外では使われていない。",
+    "points": [
+     {
+      "label": "二重の関係代名詞 that",
+      "text": "1つ目は主格(後ろが動詞)、2つ目は目的格(後ろが S V で produce の目的語がない)",
+      "chapter": "relative"
+     },
+     {
+      "label": "in the wild",
+      "text": "「野生の状態で、自然界で」。the wild は名詞",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ]
+ ]
+}

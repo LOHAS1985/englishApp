@@ -1,0 +1,739 @@
+{
+ "id": "r0159",
+ "paragraphs": [
+  [
+   {
+    "en": "When digital music and streaming services became popular, many people expected vinyl records to disappear completely.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When digital music and streaming services became popular,",
+      "ja": "デジタル音楽や配信サービスが普及したとき、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜したとき"
+       },
+       {
+        "role": "S",
+        "en": "digital music and streaming services",
+        "ja": "デジタル音源と配信サービスが"
+       },
+       {
+        "role": "V",
+        "en": "became",
+        "ja": "なった"
+       },
+       {
+        "role": "C",
+        "en": "popular",
+        "ja": "人気に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "expected",
+      "ja": "予想した"
+     },
+     {
+      "role": "O",
+      "en": "vinyl records",
+      "ja": "アナログレコードが"
+     },
+     {
+      "role": "C",
+      "en": "to disappear completely.",
+      "ja": "完全に消えることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to disappear",
+        "ja": "消えること"
+       },
+       {
+        "role": "M",
+        "en": "completely",
+        "ja": "完全に"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S expect O to do(O が〜すると予想する)。vinyl records が disappear の意味上の主語。",
+    "ja": "デジタル音楽や配信サービスが広まったとき、多くの人はレコードが完全に姿を消すと予想した。",
+    "points": [
+     {
+      "label": "expect O to do",
+      "text": "「O が〜すると思う」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "過去の予想",
+      "text": "過去形 expected は、その予想が後で外れたことを次の文が示す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Surprisingly, the opposite has happened.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Surprisingly,",
+      "ja": "意外にも、",
+      "note": "文全体への評価を表す副詞"
+     },
+     {
+      "role": "S",
+      "en": "the opposite",
+      "ja": "正反対のことが"
+     },
+     {
+      "role": "V",
+      "en": "has happened.",
+      "ja": "起きた"
+     }
+    ],
+    "structure": "短い文。the opposite は「消える」の反対、つまりレコードの復活。",
+    "ja": "ところが意外なことに、起きたのはその逆だった。",
+    "points": [
+     {
+      "label": "文修飾副詞 surprisingly",
+      "text": "「驚いたことに」。動詞の様子ではなく話し手の評価",
+      "chapter": "adverb"
+     },
+     {
+      "label": "the opposite",
+      "text": "形容詞に the を付けた形の名詞で「反対のこと」",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In several countries, sales of vinyl records have increased every year for more than a decade, and some new albums now sell more copies in vinyl format than on CD.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In several countries,",
+      "ja": "いくつかの国では、"
+     },
+     {
+      "role": "S",
+      "en": "sales of vinyl records",
+      "ja": "レコードの売り上げが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of vinyl records",
+        "ja": "レコードの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have increased",
+      "ja": "増え続けている"
+     },
+     {
+      "role": "M",
+      "en": "every year for more than a decade,",
+      "ja": "10年以上にわたって毎年"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some new albums",
+      "ja": "一部の新作アルバムは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "sell",
+      "ja": "売れる",
+      "note": "自動詞的な「売れる」に数量の目的語が付く形"
+     },
+     {
+      "role": "O",
+      "en": "more copies in vinyl format than on CD.",
+      "ja": "CD よりレコード版で多くの枚数を",
+      "children": [
+       {
+        "role": "O",
+        "en": "more copies",
+        "ja": "より多くの枚数を"
+       },
+       {
+        "role": "M",
+        "en": "in vinyl format",
+        "ja": "レコードの形式で"
+       },
+       {
+        "role": "M",
+        "en": "than on CD",
+        "ja": "CD でよりも",
+        "note": "in vinyl format と on CD を比べる"
+       }
+      ]
+     }
+    ],
+    "structure": "and の前は10年以上の継続(現在完了)、後は現在の状況。than の後は on CD だけで、(they sell) on CD の省略。",
+    "ja": "いくつかの国では、レコードの売り上げが10年以上毎年伸び続けており、今では CD よりレコードのほうが多く売れる新作アルバムもある。",
+    "points": [
+     {
+      "label": "for more than a decade",
+      "text": "期間の for は現在完了の継続と使う",
+      "chapter": "tense"
+     },
+     {
+      "label": "sell の使い方",
+      "text": "商品を主語にして sell + 数量 copies で「〜枚売れる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "比較の相手の省略",
+      "text": "than on CD は前置詞句同士の比較",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Many fans say that they prefer the warm sound of vinyl, although experts disagree about whether it is actually better than digital audio.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many fans",
+      "ja": "多くのファンは"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that they prefer the warm sound of vinyl,",
+      "ja": "レコードの温かい音のほうが好きだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分は"
+       },
+       {
+        "role": "V",
+        "en": "prefer",
+        "ja": "より好む"
+       },
+       {
+        "role": "O",
+        "en": "the warm sound of vinyl",
+        "ja": "レコードの温かみのある音を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of vinyl",
+          "ja": "レコードの"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although experts disagree about whether it is actually better than digital audio.",
+      "ja": "ただし、それが実際にデジタル音声より優れているかについては専門家の意見が分かれている",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが",
+        "note": "譲歩"
+       },
+       {
+        "role": "S",
+        "en": "experts",
+        "ja": "専門家は"
+       },
+       {
+        "role": "V",
+        "en": "disagree",
+        "ja": "意見が一致しない"
+       },
+       {
+        "role": "M",
+        "en": "about whether it is actually better than digital audio",
+        "ja": "それが本当にデジタルより良いかどうかについて",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが",
+          "note": "レコードの音"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "M",
+          "en": "actually",
+          "ja": "実際に"
+         },
+         {
+          "role": "C",
+          "en": "better than digital audio",
+          "ja": "デジタル音声より良い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節(ファンの好み)+ although 節(客観的には決着していない)。about の後に whether 節が名詞として続く。",
+    "ja": "多くのファンはレコードの温かい音が好きだと言うが、実際にデジタル音源より優れているかどうかについては、専門家の間でも意見が分かれる。",
+    "points": [
+     {
+      "label": "whether 節",
+      "text": "「〜かどうか」。前置詞の後では if ではなく whether を使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "disagree about",
+      "text": "「〜について意見が合わない」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "For others, the appeal lies in the physical experience.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For others,",
+      "ja": "ほかの人にとっては、"
+     },
+     {
+      "role": "S",
+      "en": "the appeal",
+      "ja": "魅力は"
+     },
+     {
+      "role": "V",
+      "en": "lies",
+      "ja": "ある",
+      "note": "lie は「存在する」"
+     },
+     {
+      "role": "M",
+      "en": "in the physical experience.",
+      "ja": "物に触れる体験の中に"
+     }
+    ],
+    "structure": "the appeal lies in ...(魅力は〜にある)。For others は前の「音が好きな人」との対比。",
+    "ja": "また、実際に手で扱う体験に魅力を感じる人もいる。",
+    "points": [
+     {
+      "label": "lie in",
+      "text": "「〜にある」。lie-lay-lain の自動詞で、lay(置く)と区別する",
+      "chapter": "verb"
+     },
+     {
+      "label": "physical",
+      "text": "ここは「身体の」より「物理的な・実物に触れる」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Taking a record out of its sleeve and placing it on a turntable encourages people to listen carefully rather than treating music as background noise.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Taking a record out of its sleeve and placing it on a turntable",
+      "ja": "レコードをジャケットから出してプレーヤーに載せることは",
+      "note": "2つの動名詞をまとめた主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Taking",
+        "ja": "取り出すこと"
+       },
+       {
+        "role": "O",
+        "en": "a record",
+        "ja": "レコードを"
+       },
+       {
+        "role": "M",
+        "en": "out of its sleeve",
+        "ja": "ジャケットから"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "placing",
+        "ja": "置くこと"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを"
+       },
+       {
+        "role": "M",
+        "en": "on a turntable",
+        "ja": "回転盤の上に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "encourages",
+      "ja": "促す"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人が"
+     },
+     {
+      "role": "C",
+      "en": "to listen carefully rather than treating music as background noise.",
+      "ja": "音楽を背景の雑音扱いせず、じっくり聴くように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to listen",
+        "ja": "聴くこと"
+       },
+       {
+        "role": "M",
+        "en": "carefully",
+        "ja": "注意深く"
+       },
+       {
+        "role": "M",
+        "en": "rather than treating music as background noise",
+        "ja": "音楽を BGM 扱いするのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "treating",
+          "ja": "扱うこと"
+         },
+         {
+          "role": "O",
+          "en": "music",
+          "ja": "音楽を"
+         },
+         {
+          "role": "M",
+          "en": "as background noise",
+          "ja": "背景の音として"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い動名詞の主語(taking ... and placing ...)+ encourages O to do。2つの動作は一連の行為なので単数扱い。",
+    "ja": "レコードをジャケットから取り出してターンテーブルに載せるという行為によって、音楽を BGM として聞き流すのではなく、じっくり耳を傾ける気持ちになる。",
+    "points": [
+     {
+      "label": "一連の動作の主語",
+      "text": "A and B でも1つの体験なら単数(encourages)",
+      "chapter": "agreement"
+     },
+     {
+      "label": "treat A as B",
+      "text": "「A を B として扱う」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "rather than doing",
+      "text": "「〜するのではなく」。ここでは動名詞が続く",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The revival has created problems, however.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The revival",
+      "ja": "この復活は"
+     },
+     {
+      "role": "V",
+      "en": "has created",
+      "ja": "生み出した"
+     },
+     {
+      "role": "O",
+      "en": "problems,",
+      "ja": "問題を"
+     },
+     {
+      "role": "M",
+      "en": "however.",
+      "ja": "しかし"
+     }
+    ],
+    "structure": "however が文末に置かれ、良い話から問題点へ移る。",
+    "ja": "もっとも、この復活は問題も生んでいる。",
+    "points": [
+     {
+      "label": "文末の however",
+      "text": "前にコンマを打って文末に置ける",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "revival",
+      "text": "動詞 revive(復活する)の名詞形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Because there are only a limited number of factories that can press records, musicians sometimes have to wait months for their albums to be produced.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because there are only a limited number of factories that can press records,",
+      "ja": "レコードをプレスできる工場が限られた数しかないので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "there",
+        "ja": "(存在を表す)"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "ある"
+       },
+       {
+        "role": "C",
+        "en": "only a limited number of factories that can press records",
+        "ja": "プレスできる限られた数の工場だけが",
+        "children": [
+         {
+          "role": "M",
+          "en": "only",
+          "ja": "〜しか"
+         },
+         {
+          "role": "M",
+          "en": "that can press records",
+          "ja": "レコードを製造できる",
+          "note": "factories を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(その工場は)"
+           },
+           {
+            "role": "V",
+            "en": "can press",
+            "ja": "プレスできる"
+           },
+           {
+            "role": "O",
+            "en": "records",
+            "ja": "レコードを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "musicians",
+      "ja": "音楽家は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときに"
+     },
+     {
+      "role": "V",
+      "en": "have to wait",
+      "ja": "待たなければならない"
+     },
+     {
+      "role": "M",
+      "en": "months",
+      "ja": "何か月も"
+     },
+     {
+      "role": "M",
+      "en": "for their albums to be produced.",
+      "ja": "アルバムが製造されるのを",
+      "children": [
+       {
+        "role": "S",
+        "en": "their albums",
+        "ja": "自分のアルバムが",
+        "note": "不定詞の意味上の主語"
+       },
+       {
+        "role": "V",
+        "en": "to be produced",
+        "ja": "作られること",
+        "note": "受動態の不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "Because there are ... that ... が長い理由節。主節の wait for A to be done は「A が〜されるのを待つ」。",
+    "ja": "レコードをプレスできる工場が限られているため、音楽家はアルバムの製造を何か月も待たなければならないことがある。",
+    "points": [
+     {
+      "label": "a limited number of",
+      "text": "「限られた数の」。there are と複数で受ける",
+      "chapter": "agreement"
+     },
+     {
+      "label": "wait for A to do",
+      "text": "「A が〜するのを待つ」。for の後が意味上の主語",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the price of vinyl records has risen considerably, making them less affordable for young listeners.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "the price of vinyl records",
+      "ja": "レコードの価格は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of vinyl records",
+        "ja": "レコードの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has risen",
+      "ja": "上がった"
+     },
+     {
+      "role": "M",
+      "en": "considerably,",
+      "ja": "かなり"
+     },
+     {
+      "role": "M",
+      "en": "making them less affordable for young listeners.",
+      "ja": "そのため若い聞き手には手が届きにくくなっている",
+      "note": "結果の分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "〜にして"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを",
+        "note": "records を指す"
+       },
+       {
+        "role": "C",
+        "en": "less affordable",
+        "ja": "より手の届きにくい状態に"
+       },
+       {
+        "role": "M",
+        "en": "for young listeners",
+        "ja": "若いリスナーにとって"
+       }
+      ]
+     }
+    ],
+    "structure": "S has risen, making O C。making の主語は「値上がりしたこと」で、them は price ではなく複数の records。",
+    "ja": "さらに、レコードの価格がかなり上がったため、若い音楽ファンには買いにくくなっている。",
+    "points": [
+     {
+      "label": "結果の分詞構文",
+      "text": ", making ... は「その結果〜にする」",
+      "chapter": "participle"
+     },
+     {
+      "label": "them の指す先",
+      "text": "主語 the price は単数なので、them は records",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "less affordable",
+      "text": "「前より買いにくい」という劣等比較",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

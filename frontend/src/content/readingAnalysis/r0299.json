@@ -1,0 +1,2168 @@
+{
+ "id": "r0299",
+ "paragraphs": [
+  [
+   {
+    "en": "Today, most people accept that the clocks in their country show the same time, even though the sun reaches noon at different moments across a wide region.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "most people",
+      "ja": "たいていの人は"
+     },
+     {
+      "role": "V",
+      "en": "accept",
+      "ja": "受け入れている"
+     },
+     {
+      "role": "O",
+      "en": "that the clocks in their country show the same time,",
+      "ja": "自国の時計が同じ時刻を指すことを",
+      "note": "accept の目的語になる that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節を作る接続詞"
+       },
+       {
+        "role": "S",
+        "en": "the clocks in their country",
+        "ja": "自分の国の時計は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in their country",
+          "ja": "自国にある",
+          "note": "clocks を後ろから限定する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "show",
+        "ja": "指し示す"
+       },
+       {
+        "role": "O",
+        "en": "the same time,",
+        "ja": "同じ時刻を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even though the sun reaches noon at different moments across a wide region.",
+      "ja": "たとえ広い地域の中で太陽が正午の位置に来る瞬間が場所ごとに違っていても",
+      "note": "譲歩の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "even though",
+        "ja": "〜にもかかわらず",
+        "note": "事実を認めたうえで逆の内容を言う"
+       },
+       {
+        "role": "S",
+        "en": "the sun",
+        "ja": "太陽は"
+       },
+       {
+        "role": "V",
+        "en": "reaches",
+        "ja": "到達する"
+       },
+       {
+        "role": "O",
+        "en": "noon",
+        "ja": "正午に",
+        "note": "太陽がいちばん高い位置に来ること"
+       },
+       {
+        "role": "M",
+        "en": "at different moments",
+        "ja": "異なる瞬間に",
+        "note": "reaches を修飾する時の副詞句"
+       },
+       {
+        "role": "M",
+        "en": "across a wide region.",
+        "ja": "広い地域にわたって",
+        "note": "「地域内のあちこちで」という範囲"
+       }
+      ]
+     }
+    ],
+    "structure": "Today + S + V + [that 節] + [even though 節]。even though 以下は accept にかかり、「天文学的には正午がずれているのに、同じ時刻を当然とする」という対比を作る。that 節は the same time までで切れる。",
+    "ja": "広い地域の中では太陽が正午を迎える瞬間が場所によって違うのに、今日ではたいていの人が、国じゅうの時計が同じ時刻を指すことを当たり前に受け入れている。",
+    "points": [
+     {
+      "label": "even though",
+      "text": "though を強めた形で、「実際に〜なのだが」と事実を譲歩する。仮定の even if とは区別する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "most people",
+      "text": "「大半の人」。特定の集団でなければ most of the people とは言わず、most + 無冠詞の名詞で表す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "This system of standard time seems so natural that it is easy to assume it was always there.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This system of standard time",
+      "ja": "この標準時という制度は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of standard time",
+        "ja": "標準時という",
+        "note": "of は同格の働きで、system の中身を示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "思える"
+     },
+     {
+      "role": "C",
+      "en": "so natural",
+      "ja": "とても自然に"
+     },
+     {
+      "role": "M",
+      "en": "that it is easy to assume it was always there.",
+      "ja": "その結果、ずっと存在していたと思い込みやすい",
+      "note": "so ... that の結果節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "その結果〜",
+        "note": "前の so と呼応する接続詞"
+       },
+       {
+        "role": "仮S",
+        "en": "it",
+        "ja": "(後ろの to 以下を指す)"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜だ"
+       },
+       {
+        "role": "C",
+        "en": "easy",
+        "ja": "たやすい"
+       },
+       {
+        "role": "真S",
+        "en": "to assume it was always there.",
+        "ja": "それがずっとそこにあったと考えることは",
+        "note": "名詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to assume",
+          "ja": "思い込むこと"
+         },
+         {
+          "role": "O",
+          "en": "it was always there",
+          "ja": "それがずっと存在していたと",
+          "note": "接続詞 that が省かれた名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それ(標準時の制度)は"
+           },
+           {
+            "role": "V",
+            "en": "was",
+            "ja": "存在した"
+           },
+           {
+            "role": "M",
+            "en": "always there",
+            "ja": "ずっとそこに"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so + 形容詞 + that ...(とても〜なので…)の骨組み。that の後は形式主語 it と真主語 to assume の文で、assume の後にさらに節が入る入れ子になっている。2つの it は指すものが違う(前は形式主語、後は制度)。",
+    "ja": "この標準時という制度はあまりに自然に思えるので、昔からずっとあったものだとつい考えてしまう。",
+    "points": [
+     {
+      "label": "so ... that",
+      "text": "so の後の程度が、that 以下の結果を引き起こすほどであると述べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "形式主語 it",
+      "text": "it is easy to V は「Vするのは簡単だ」。長い to 以下を後ろに回すための形",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Until the late nineteenth century, however, most towns kept their own local time, based on the position of the sun in the sky.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Until the late nineteenth century,",
+      "ja": "19世紀の終わりごろまでは、",
+      "note": "継続の期限を示す"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら、",
+      "note": "前の「ずっとあった」という思い込みを打ち消す"
+     },
+     {
+      "role": "S",
+      "en": "most towns",
+      "ja": "ほとんどの町は"
+     },
+     {
+      "role": "V",
+      "en": "kept",
+      "ja": "保っていた"
+     },
+     {
+      "role": "O",
+      "en": "their own local time,",
+      "ja": "自分たち独自の地方時を"
+     },
+     {
+      "role": "M",
+      "en": "based on the position of the sun in the sky.",
+      "ja": "空における太陽の位置を基準にした",
+      "note": "local time を後ろから説明する過去分詞句",
+      "children": [
+       {
+        "role": "V",
+        "en": "based on",
+        "ja": "〜に基づいた",
+        "note": "(which was) based on と補える"
+       },
+       {
+        "role": "O",
+        "en": "the position of the sun in the sky",
+        "ja": "空の太陽の位置に",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the sun in the sky",
+          "ja": "空にある太陽の",
+          "note": "position を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "単文。文頭の Until 句と however の後に、S(most towns)V(kept)O が続く。コンマの後の based on は直前の local time を補足する分詞句で、動詞の過去形ではない。",
+    "ja": "しかし19世紀末まで、ほとんどの町は空の太陽の位置をもとにした独自の地方時を使っていた。",
+    "points": [
+     {
+      "label": "until と by",
+      "text": "until はその時点まで状態が続くことを表す。kept という継続する動作と合う。期限までの完了を表す by とは違う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": ", based on ... は「そしてそれは〜に基づいていた」と、前の名詞に情報を足す",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "A city a few hundred kilometers to the east might be several minutes ahead, and no one found this strange.",
+    "pattern": "SVC + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A city a few hundred kilometers to the east",
+      "ja": "東に数百キロ離れた町は",
+      "children": [
+       {
+        "role": "M",
+        "en": "a few hundred kilometers to the east",
+        "ja": "東へ数百キロの所にある",
+        "note": "city を後ろから修飾。距離を表す名詞句が副詞的に働く"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "might be",
+      "ja": "であったかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "several minutes ahead,",
+      "ja": "数分進んだ状態で",
+      "children": [
+       {
+        "role": "M",
+        "en": "several minutes",
+        "ja": "数分だけ",
+        "note": "ahead の程度(差の大きさ)を示す"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "no one",
+      "ja": "誰も〜ない"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "思わなかった"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "このことを"
+     },
+     {
+      "role": "C",
+      "en": "strange.",
+      "ja": "奇妙だと"
+     }
+    ],
+    "structure": "and で2つの文がつながる。前半は主語が「A city + 位置の説明」と長い。後半は find O C(O を C だと思う)の形で、this は前半の内容全体を指す。",
+    "ja": "東に数百キロ離れた町では時計が数分進んでいることもあったが、それを不思議に思う人は誰もいなかった。",
+    "points": [
+     {
+      "label": "過去の推量の might be",
+      "text": "過去の話の中で「〜ということもありえた」という可能性を述べる。might have been と違い、当時の一般的な状況を地の文の時制に合わせて書いている",
+      "chapter": "modal"
+     },
+     {
+      "label": "find O C",
+      "text": "find this strange で「これを奇妙だと感じる」。strange は this を説明する補語",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The story most often told to explain the change is that railways forced it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The story most often told to explain the change",
+      "ja": "この変化を説明するために最もよく語られる話は",
+      "children": [
+       {
+        "role": "M",
+        "en": "most often told to explain the change",
+        "ja": "変化を説明するために一番よく語られる",
+        "note": "過去分詞句が story を後ろから修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "most often",
+          "ja": "最も頻繁に",
+          "note": "told を修飾する副詞の最上級"
+         },
+         {
+          "role": "M",
+          "en": "to explain the change",
+          "ja": "その変化を説明するために",
+          "note": "目的を表す副詞的用法の不定詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that railways forced it.",
+      "ja": "鉄道がそれを強いたというもの",
+      "note": "補語になる that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節を作る接続詞"
+       },
+       {
+        "role": "S",
+        "en": "railways",
+        "ja": "鉄道が"
+       },
+       {
+        "role": "V",
+        "en": "forced",
+        "ja": "無理に引き起こした"
+       },
+       {
+        "role": "O",
+        "en": "it.",
+        "ja": "その変化を",
+        "note": "it は the change"
+       }
+      ]
+     }
+    ],
+    "structure": "S is C の単純な骨組みだが、主語が The story ... the change まで長い。told は「語った」ではなく「語られる」で、本当の動詞は is。",
+    "ja": "この変化を説明する話として最もよく語られるのは、鉄道がそれを余儀なくさせたというものである。",
+    "points": [
+     {
+      "label": "過去分詞と述語動詞の見分け",
+      "text": "told の後に is が現れるので、told は story にかかる分詞だと分かる",
+      "chapter": "participle"
+     },
+     {
+      "label": "C になる that 節",
+      "text": "The story is that ... で「その話とは〜ということだ」。主語の中身を節で示す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Trains needed timetables, and a timetable was useless if every station ran on a slightly different clock.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Trains",
+      "ja": "列車は"
+     },
+     {
+      "role": "V",
+      "en": "needed",
+      "ja": "必要とした"
+     },
+     {
+      "role": "O",
+      "en": "timetables,",
+      "ja": "時刻表を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a timetable",
+      "ja": "時刻表は"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "useless",
+      "ja": "役に立たない"
+     },
+     {
+      "role": "M",
+      "en": "if every station ran on a slightly different clock.",
+      "ja": "もしどの駅も少しずつ違う時計で動いていたなら",
+      "note": "条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "every station",
+        "ja": "すべての駅が"
+       },
+       {
+        "role": "V",
+        "en": "ran",
+        "ja": "動いていた",
+        "note": "run on は「〜を基準に動く」"
+       },
+       {
+        "role": "M",
+        "en": "on a slightly different clock.",
+        "ja": "わずかに異なる時計に従って",
+        "children": [
+         {
+          "role": "M",
+          "en": "slightly",
+          "ja": "わずかに",
+          "note": "different を修飾する副詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半で「列車には時刻表が要る」、and 以下で「駅ごとに時計が違えば時刻表は無意味」と理由を重ねる。if 節は後半の was useless にだけかかる。",
+    "ja": "列車には時刻表が必要で、駅ごとに時計が少しずつ違っていては、時刻表は役に立たなかった。",
+    "points": [
+     {
+      "label": "過去の事実についての条件",
+      "text": "ここの if ran は仮定法ではなく、「当時そういう状態なら役に立たない」という過去の一般的な条件として読める",
+      "chapter": "mood"
+     },
+     {
+      "label": "every + 単数名詞",
+      "text": "every station は「どの駅も」で単数扱い。後ろも a clock と単数になる",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Railway companies therefore adopted a common time for their own operations, and the wider public gradually followed.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Railway companies",
+      "ja": "鉄道会社は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "それゆえに",
+      "note": "前の文の事情を受けた結論"
+     },
+     {
+      "role": "V",
+      "en": "adopted",
+      "ja": "採用した"
+     },
+     {
+      "role": "O",
+      "en": "a common time",
+      "ja": "共通の時刻を"
+     },
+     {
+      "role": "M",
+      "en": "for their own operations,",
+      "ja": "自社の運行のために"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the wider public",
+      "ja": "より広い一般の人々は"
+     },
+     {
+      "role": "V",
+      "en": "gradually followed.",
+      "ja": "次第に従った",
+      "note": "followed は目的語なしで「後に続く」"
+     }
+    ],
+    "structure": "therefore を含む前半と、and 以下の後半の2文。後半の follow は自動詞で、「鉄道会社にならった」という意味。",
+    "ja": "そのため鉄道会社は自社の運行用に共通の時刻を採用し、一般社会も徐々にそれにならった。",
+    "points": [
+     {
+      "label": "therefore の位置",
+      "text": "接続副詞は主語と動詞の間にも置ける。前の文が原因、この文が結果",
+      "chapter": "adverb"
+     },
+     {
+      "label": "the + public",
+      "text": "the public は「一般の人々」という集合を表す名詞。wider は「鉄道関係者よりも広い」という比較",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "This explanation is attractive because it is simple and because it links a technology to a social change.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This explanation",
+      "ja": "この説明は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "attractive",
+      "ja": "魅力的"
+     },
+     {
+      "role": "M",
+      "en": "because it is simple and because it links a technology to a social change.",
+      "ja": "単純であり、また技術を社会の変化に結びつけるから",
+      "note": "理由の副詞節が2つ並ぶ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから",
+        "note": "1つ目の理由"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その説明は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜だ"
+       },
+       {
+        "role": "C",
+        "en": "simple",
+        "ja": "単純"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "2つの because 節をつなぐ"
+       },
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから",
+        "note": "2つ目の理由"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "links",
+        "ja": "結びつける"
+       },
+       {
+        "role": "O",
+        "en": "a technology",
+        "ja": "ある技術を"
+       },
+       {
+        "role": "M",
+        "en": "to a social change.",
+        "ja": "社会の変化に"
+       }
+      ]
+     }
+    ],
+    "structure": "S is C + [because ...] and [because ...]。because を繰り返すことで、理由が2つあることを明示している。",
+    "ja": "この説明は、単純で、しかも技術と社会の変化を結びつけてくれるので、魅力的である。",
+    "points": [
+     {
+      "label": "because の反復",
+      "text": "and の後にも because を置くと、どちらも attractive の理由だとはっきりする",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "link A to B",
+      "text": "「A を B に結びつける」。to は結びつく相手を示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Yet it has been revised by historians, who have found that it describes only part of the process.",
+    "pattern": "第3文型(SVO)の受動態",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし",
+      "note": "前の「魅力的」に対して反対の流れを作る等位接続詞"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それ(この説明)は"
+     },
+     {
+      "role": "V",
+      "en": "has been revised",
+      "ja": "修正されてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "by historians,",
+      "ja": "歴史家たちによって、"
+     },
+     {
+      "role": "M",
+      "en": "who have found that it describes only part of the process.",
+      "ja": "その歴史家たちは、それが過程の一部しか述べていないことを突き止めた",
+      "note": "historians を補足する非制限用法の関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その人たちは",
+        "note": "主格の関係代名詞(= and they)"
+       },
+       {
+        "role": "V",
+        "en": "have found",
+        "ja": "突き止めた"
+       },
+       {
+        "role": "O",
+        "en": "that it describes only part of the process.",
+        "ja": "その説明が過程の一部しか描いていないと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "describes",
+          "ja": "描写している"
+         },
+         {
+          "role": "O",
+          "en": "only part of the process.",
+          "ja": "過程のほんの一部を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は it has been revised by historians で完結し、コンマ + who 以下が historians の説明を足す。who の中にさらに that 節が入る。",
+    "ja": "しかしこの説明は歴史家によって修正されてきた。彼らは、それが一連の過程の一部しか説明していないことに気づいたのである。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "has been revised で「修正がなされ、今はその修正後の理解がある」",
+      "chapter": "voice"
+     },
+     {
+      "label": ", who の非制限用法",
+      "text": "歴史家を絞り込むのではなく、「その歴史家たちはこう分かった」と話を続ける",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The revision begins with the telegraph.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The revision",
+      "ja": "その見直しは"
+     },
+     {
+      "role": "V",
+      "en": "begins",
+      "ja": "始まる"
+     },
+     {
+      "role": "M",
+      "en": "with the telegraph.",
+      "ja": "電信から"
+     }
+    ],
+    "structure": "短い単文で、段落の主題(電信)を提示する。以下の文がこの中身を具体的に述べる。",
+    "ja": "その見直しは、まず電信の話から始まる。",
+    "points": [
+     {
+      "label": "begin with",
+      "text": "「〜から始まる」。with が出発点を表す。from とはふつう言わない",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Long before railway managers standardized their clocks, telegraph lines had made it possible to send the same signal across great distances in a fraction of a second.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Long before railway managers standardized their clocks,",
+      "ja": "鉄道の経営者が時計を統一するよりずっと前に、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "M",
+        "en": "Long",
+        "ja": "ずっと",
+        "note": "before を強める副詞"
+       },
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "railway managers",
+        "ja": "鉄道の経営者が"
+       },
+       {
+        "role": "V",
+        "en": "standardized",
+        "ja": "統一した"
+       },
+       {
+        "role": "O",
+        "en": "their clocks,",
+        "ja": "自分たちの時計を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "telegraph lines",
+      "ja": "電信線は"
+     },
+     {
+      "role": "V",
+      "en": "had made",
+      "ja": "していた",
+      "note": "過去完了"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(後ろの to 以下を指す)"
+     },
+     {
+      "role": "C",
+      "en": "possible",
+      "ja": "可能な状態に"
+     },
+     {
+      "role": "真O",
+      "en": "to send the same signal across great distances in a fraction of a second.",
+      "ja": "同じ信号を一瞬で遠くまで送ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to send",
+        "ja": "送ること"
+       },
+       {
+        "role": "O",
+        "en": "the same signal",
+        "ja": "同じ信号を"
+       },
+       {
+        "role": "M",
+        "en": "across great distances",
+        "ja": "長い距離を越えて"
+       },
+       {
+        "role": "M",
+        "en": "in a fraction of a second.",
+        "ja": "1秒の何分の一かで",
+        "note": "「ほんの一瞬で」"
+       }
+      ]
+     }
+    ],
+    "structure": "[Long before 節], S had made it possible to V。it は形式目的語で、実際の目的語は to send 以下。「電信線が、〜を送ることを可能にしていた」と読む。",
+    "ja": "鉄道の管理者が時計の時刻をそろえるずっと前に、電信線は同じ信号を一瞬で遠方へ送ることを可能にしていた。",
+    "points": [
+     {
+      "label": "過去完了",
+      "text": "鉄道の統一(過去)より前に可能になっていたので had made。before があっても前後をはっきりさせるために使っている",
+      "chapter": "tense"
+     },
+     {
+      "label": "形式目的語 it",
+      "text": "make it possible to V は「V することを可能にする」。it を飛ばして to 以下を目的語として読む",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Operators used this to set clocks in distant places at once, which made the idea of a single time for a region practical.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Operators",
+      "ja": "電信の技手は"
+     },
+     {
+      "role": "V",
+      "en": "used",
+      "ja": "使った"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを",
+      "note": "瞬時の送信という仕組み"
+     },
+     {
+      "role": "M",
+      "en": "to set clocks in distant places at once,",
+      "ja": "遠く離れた場所の時計をいっせいに合わせるために",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to set",
+        "ja": "合わせるために"
+       },
+       {
+        "role": "O",
+        "en": "clocks in distant places",
+        "ja": "遠い土地の時計を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in distant places",
+          "ja": "離れた場所にある",
+          "note": "clocks を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "at once,",
+        "ja": "同時に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which made the idea of a single time for a region practical.",
+      "ja": "そのことが地域で1つの時刻という考えを実現可能にした",
+      "note": "前の内容全体を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の「時計を一斉に合わせる」こと全体"
+       },
+       {
+        "role": "V",
+        "en": "made",
+        "ja": "〜にした"
+       },
+       {
+        "role": "O",
+        "en": "the idea of a single time for a region",
+        "ja": "1つの地域に1つの時刻という考えを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a single time for a region",
+          "ja": "地域共通の単一の時刻という",
+          "note": "idea の中身"
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "practical.",
+        "ja": "現実的なものに"
+       }
+      ]
+     }
+    ],
+    "structure": "S V O + [to 不定詞(目的)] + [, which V O C]。which の節は第5文型で、O が長いため C の practical が文末に離れている。",
+    "ja": "技手たちはこれを使って遠方の時計をいっせいに合わせ、そのおかげで、地域で時刻を1つにするという考えが現実味を帯びた。",
+    "points": [
+     {
+      "label": "前の節全体を先行詞にする which",
+      "text": "コンマの後の which は直前の名詞だけでなく、前に述べた行為全体を指せる",
+      "chapter": "relative"
+     },
+     {
+      "label": "make O C",
+      "text": "make the idea practical。O が長いときは C を見落とさないこと",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Railways benefited from this technology, but they did not create it, and some of the early coordination was carried out by telegraph offices and private firms rather than by the railways alone.",
+    "pattern": "SVO + SVO + SV(重文・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Railways",
+      "ja": "鉄道は"
+     },
+     {
+      "role": "V",
+      "en": "benefited from",
+      "ja": "恩恵を受けた",
+      "note": "benefit from でひとまとまり"
+     },
+     {
+      "role": "O",
+      "en": "this technology,",
+      "ja": "この技術の"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "鉄道は"
+     },
+     {
+      "role": "V",
+      "en": "did not create",
+      "ja": "生み出したのではない"
+     },
+     {
+      "role": "O",
+      "en": "it,",
+      "ja": "その技術を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some of the early coordination",
+      "ja": "初期の調整の一部は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the early coordination",
+        "ja": "早い時期の時刻調整の",
+        "note": "some の範囲"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was carried out",
+      "ja": "実行された",
+      "note": "carry out の受動態"
+     },
+     {
+      "role": "M",
+      "en": "by telegraph offices and private firms",
+      "ja": "電信局や民間企業によって"
+     },
+     {
+      "role": "M",
+      "en": "rather than by the railways alone.",
+      "ja": "鉄道だけによるのではなく",
+      "children": [
+       {
+        "role": "接",
+        "en": "rather than",
+        "ja": "〜ではなくむしろ"
+       },
+       {
+        "role": "M",
+        "en": "by the railways alone.",
+        "ja": "鉄道単独によって",
+        "note": "by を繰り返して前の by 句と対比する"
+       }
+      ]
+     }
+    ],
+    "structure": "A, but B, and C の3つの節。3つ目は受動態で、by ... rather than by ... と行為者を対比している。",
+    "ja": "鉄道はこの技術の恩恵を受けたが、それを生み出したわけではなく、初期の時刻調整の一部は、鉄道だけではなく電信局や民間企業が担っていた。",
+    "points": [
+     {
+      "label": "rather than の並列",
+      "text": "by A rather than by B と同じ形の句を比べる。「B ではなく A」と後ろから打ち消す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "句動詞の受動態",
+      "text": "carry out(実行する)は受動態でも out が残り was carried out",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The revision also complicates the idea that the new system was accepted without resistance.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The revision",
+      "ja": "この見直しは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "さらに"
+     },
+     {
+      "role": "V",
+      "en": "complicates",
+      "ja": "複雑にする"
+     },
+     {
+      "role": "O",
+      "en": "the idea that the new system was accepted without resistance.",
+      "ja": "新制度が抵抗なく受け入れられたという考えを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that the new system was accepted without resistance.",
+        "ja": "新制度が抵抗なしに受け入れられたという",
+        "note": "idea の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という",
+          "note": "同格。節の中に欠けた要素はない"
+         },
+         {
+          "role": "S",
+          "en": "the new system",
+          "ja": "新しい制度は"
+         },
+         {
+          "role": "V",
+          "en": "was accepted",
+          "ja": "受け入れられた"
+         },
+         {
+          "role": "M",
+          "en": "without resistance.",
+          "ja": "反対を受けずに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "単文の骨組みは S V O。the idea の後の that 節は完全な文なので、関係代名詞ではなく同格。complicate は「話はそう単純ではないと示す」という意味。",
+    "ja": "この見直しは、新しい制度が抵抗なく受け入れられたという見方も、そう単純ではないと示している。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the idea that S V で「S が V するという考え」。that の後が欠けのない文かで関係詞と区別する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "complicate の意味",
+      "text": "目的語が idea のときは「その考えに疑問点を加える」。論説文でよく使う",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many towns continued to use local time for civic purposes, and some residents viewed the change as an intrusion from distant companies.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many towns",
+      "ja": "多くの町は"
+     },
+     {
+      "role": "V",
+      "en": "continued",
+      "ja": "続けた"
+     },
+     {
+      "role": "O",
+      "en": "to use local time for civic purposes,",
+      "ja": "町の公的な用途に地方時を使うことを",
+      "note": "continue の目的語の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to use",
+        "ja": "使うことを"
+       },
+       {
+        "role": "O",
+        "en": "local time",
+        "ja": "地方時を"
+       },
+       {
+        "role": "M",
+        "en": "for civic purposes,",
+        "ja": "行政や市民生活の目的で"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some residents",
+      "ja": "一部の住民は"
+     },
+     {
+      "role": "V",
+      "en": "viewed",
+      "ja": "みなした"
+     },
+     {
+      "role": "O",
+      "en": "the change",
+      "ja": "その変化を"
+     },
+     {
+      "role": "C",
+      "en": "as an intrusion from distant companies.",
+      "ja": "遠くの会社からの干渉だと",
+      "children": [
+       {
+        "role": "M",
+        "en": "from distant companies.",
+        "ja": "遠方の企業による",
+        "note": "intrusion を修飾(どこからの侵入か)"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文を接続。後半は view A as B(A を B とみなす)の形で、as 以下が目的語の説明になる。",
+    "ja": "多くの町は行政などの用途には地方時を使い続け、住民の中には、この変更を遠くの会社による押しつけと受け止める人もいた。",
+    "points": [
+     {
+      "label": "view A as B",
+      "text": "regard A as B、see A as B と同じ型。as の後は名詞や形容詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "continue to do",
+      "text": "「〜し続ける」。continue doing とも言え、意味はほとんど同じ",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In some places, clocks on public buildings showed one time while the railway station showed another, and people simply learned which clock to trust for which purpose.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some places,",
+      "ja": "場所によっては、"
+     },
+     {
+      "role": "S",
+      "en": "clocks on public buildings",
+      "ja": "公共の建物の時計は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on public buildings",
+        "ja": "公共施設に付いた",
+        "note": "clocks を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "showed",
+      "ja": "示した"
+     },
+     {
+      "role": "O",
+      "en": "one time",
+      "ja": "ある時刻を"
+     },
+     {
+      "role": "M",
+      "en": "while the railway station showed another,",
+      "ja": "一方で鉄道の駅は別の時刻を示していた",
+      "note": "対比の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜であるのに対して"
+       },
+       {
+        "role": "S",
+        "en": "the railway station",
+        "ja": "鉄道の駅は"
+       },
+       {
+        "role": "V",
+        "en": "showed",
+        "ja": "表示した"
+       },
+       {
+        "role": "O",
+        "en": "another,",
+        "ja": "別の時刻を",
+        "note": "another time の time を省いた代名詞"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "simply learned",
+      "ja": "ただ覚えた"
+     },
+     {
+      "role": "O",
+      "en": "which clock to trust for which purpose.",
+      "ja": "どの用事にはどの時計を信じればよいかを",
+      "note": "疑問詞 + to 不定詞",
+      "children": [
+       {
+        "role": "O",
+        "en": "which clock",
+        "ja": "どの時計を",
+        "note": "to trust の目的語"
+       },
+       {
+        "role": "V",
+        "en": "to trust",
+        "ja": "信頼すべきか"
+       },
+       {
+        "role": "M",
+        "en": "for which purpose.",
+        "ja": "どの目的のときに"
+       }
+      ]
+     }
+    ],
+    "structure": "[clocks showed one time while the station showed another], and [people learned which ... to trust]。one と another が対になる。後半は which が2回出て、「どの時計」と「どの目的」を組み合わせる。",
+    "ja": "公共の建物の時計と駅の時計が違う時刻を指す場所もあり、人々は用事に応じてどちらの時計を頼ればよいかを自然に覚えていった。",
+    "points": [
+     {
+      "label": "one ... another",
+      "text": "複数ありうるうちの「ある1つ」と「別の1つ」。2つに限定するなら the other",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "which + 名詞 + to 不定詞",
+      "text": "「どの〜を…すべきか」という名詞のかたまりになり、learn の目的語になる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "The change, in other words, was less a clean break than a long negotiation.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The change,",
+      "ja": "その変化は、"
+     },
+     {
+      "role": "挿入",
+      "en": "in other words,",
+      "ja": "言い換えれば、",
+      "note": "前の段落内容のまとめを示す"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "less a clean break than a long negotiation.",
+      "ja": "すっぱりした断絶というより長い交渉",
+      "children": [
+       {
+        "role": "M",
+        "en": "less",
+        "ja": "〜というより",
+        "note": "than と呼応して比較する"
+       },
+       {
+        "role": "C",
+        "en": "a clean break",
+        "ja": "きっぱりした切り替え"
+       },
+       {
+        "role": "M",
+        "en": "than a long negotiation.",
+        "ja": "長い折り合いのつけ合いよりも"
+       }
+      ]
+     }
+    ],
+    "structure": "less A than B は「A というより B」。言いたいのは後ろの B(長い交渉)のほうである。in other words は主語と動詞の間に挿入されている。",
+    "ja": "言い換えれば、この変化はすっぱりと切り替わったというより、時間をかけて折り合いをつけていく過程だった。",
+    "points": [
+     {
+      "label": "less A than B",
+      "text": "not so much A as B と同じ意味。A を否定気味にし、B を強調する",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A further correction concerns the scope of the reform.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A further correction",
+      "ja": "さらにもう1つの修正点は"
+     },
+     {
+      "role": "V",
+      "en": "concerns",
+      "ja": "関係している"
+     },
+     {
+      "role": "O",
+      "en": "the scope of the reform.",
+      "ja": "この改革の及んだ範囲に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the reform.",
+        "ja": "改革の",
+        "note": "scope を限定"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。further は「追加の」の意味で、次の話題(改革の範囲)を予告する文。",
+    "ja": "もう1つの修正点は、改革がどこまで及んだかということに関するものだ。",
+    "points": [
+     {
+      "label": "further(さらなる)",
+      "text": "far の比較級だが、距離ではなく「追加の」という意味で名詞を修飾している",
+      "chapter": "adjective"
+     },
+     {
+      "label": "concern の動詞用法",
+      "text": "「〜に関するものだ」。名詞の「懸念」とは別の意味",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Standard time was not adopted everywhere at once, and it was not always adopted in the form that later textbooks describe.",
+    "pattern": "SV + SV(重文・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Standard time",
+      "ja": "標準時は"
+     },
+     {
+      "role": "V",
+      "en": "was not adopted",
+      "ja": "採用されたのではなかった"
+     },
+     {
+      "role": "M",
+      "en": "everywhere at once,",
+      "ja": "どこでも一斉にというわけでは"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "was not always adopted",
+      "ja": "必ず採用されたわけでもなかった",
+      "note": "部分否定"
+     },
+     {
+      "role": "M",
+      "en": "in the form that later textbooks describe.",
+      "ja": "後の教科書が述べる形で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that later textbooks describe.",
+        "ja": "後世の教科書が描くような",
+        "note": "form を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "それを",
+          "note": "describe の目的語にあたる関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "later textbooks",
+          "ja": "後の教科書が"
+         },
+         {
+          "role": "V",
+          "en": "describe",
+          "ja": "記述している"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "2つの受動態を and で並べる。not ... everywhere at once と not always はどちらも部分否定。that 節は describe の後に目的語が欠けているので関係代名詞。",
+    "ja": "標準時はあらゆる場所で一度に採用されたわけではなく、後の教科書が描くとおりの形で採用されたとも限らなかった。",
+    "points": [
+     {
+      "label": "部分否定",
+      "text": "not always は「いつも〜とは限らない」、not everywhere は「どこでもというわけではない」。全否定と取り違えない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "the form that S describe。describe の目的語が空いていることを手がかりに読む",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some countries introduced a single national time, while others divided themselves into zones; some regions adopted a time that was not based on the nearest meridian at all.",
+    "pattern": "SVO + SVO; SVO",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "ある国々は"
+     },
+     {
+      "role": "V",
+      "en": "introduced",
+      "ja": "導入した"
+     },
+     {
+      "role": "O",
+      "en": "a single national time,",
+      "ja": "全国で1つの時刻を"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの国々は"
+     },
+     {
+      "role": "V",
+      "en": "divided",
+      "ja": "分けた"
+     },
+     {
+      "role": "O",
+      "en": "themselves",
+      "ja": "自国を",
+      "note": "再帰代名詞"
+     },
+     {
+      "role": "M",
+      "en": "into zones;",
+      "ja": "いくつかの時間帯に"
+     },
+     {
+      "role": "S",
+      "en": "some regions",
+      "ja": "地域によっては"
+     },
+     {
+      "role": "V",
+      "en": "adopted",
+      "ja": "採用した"
+     },
+     {
+      "role": "O",
+      "en": "a time that was not based on the nearest meridian at all.",
+      "ja": "最も近い子午線にまったく基づかない時刻を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that was not based on the nearest meridian at all.",
+        "ja": "いちばん近い経線を基準にしていない",
+        "note": "time を修飾する主格の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その時刻は"
+         },
+         {
+          "role": "V",
+          "en": "was not based on",
+          "ja": "基づいていなかった"
+         },
+         {
+          "role": "O",
+          "en": "the nearest meridian",
+          "ja": "最寄りの子午線に"
+         },
+         {
+          "role": "M",
+          "en": "at all.",
+          "ja": "まったく",
+          "note": "not を強める"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Some ~, while others ... の対比の後、セミコロンで3つ目の例を追加する。セミコロンは and に近い強さで文をつなぐ。",
+    "ja": "全国共通の時刻を1つ導入した国もあれば、国内をいくつかの時間帯に分けた国もあり、さらに、最寄りの子午線とはまったく無関係な時刻を採用した地域もあった。",
+    "points": [
+     {
+      "label": "some ... others",
+      "text": "「〜するものもあれば、…するものもある」。others は other countries",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "divide A into B",
+      "text": "「A を B に分ける」。自分自身を分けるので themselves を使う",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "not ... at all",
+      "text": "否定を強めて「まったく〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The most accurate account, then, is that the railways accelerated a change that was already underway, but did not single-handedly invent it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The most accurate account,",
+      "ja": "最も正確な説明は、"
+     },
+     {
+      "role": "挿入",
+      "en": "then,",
+      "ja": "それならば、",
+      "note": "ここまでの議論の結論を示す"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that the railways accelerated a change that was already underway, but did not single-handedly invent it.",
+      "ja": "鉄道はすでに進んでいた変化を加速させたが、単独で発明したのではないということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語の名詞節"
+       },
+       {
+        "role": "S",
+        "en": "the railways",
+        "ja": "鉄道は"
+       },
+       {
+        "role": "V",
+        "en": "accelerated",
+        "ja": "加速させた"
+       },
+       {
+        "role": "O",
+        "en": "a change that was already underway,",
+        "ja": "すでに進行中だった変化を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that was already underway,",
+          "ja": "もう始まっていた",
+          "note": "change を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その変化は"
+           },
+           {
+            "role": "V",
+            "en": "was",
+            "ja": "あった"
+           },
+           {
+            "role": "C",
+            "en": "already underway,",
+            "ja": "すでに進行中で"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "V",
+        "en": "did not single-handedly invent",
+        "ja": "独力で考え出したわけではない",
+        "note": "主語は同じ the railways"
+       },
+       {
+        "role": "O",
+        "en": "it.",
+        "ja": "その変化を"
+       }
+      ]
+     }
+    ],
+    "structure": "S is that ... の形。that 節の中は「鉄道は accelerated ~ but did not invent it」と動詞が2つあり、but の後も主語は鉄道。内側の that はすぐ前の change を修飾する関係代名詞。",
+    "ja": "したがって最も正確な説明は、鉄道はすでに始まっていた変化を加速させたのであって、自分たちだけでそれを生み出したのではない、というものである。",
+    "points": [
+     {
+      "label": "2種類の that",
+      "text": "最初の that は接続詞(後ろが完全な文)、2つ目は主格の関係代名詞(後ろに主語がない)",
+      "chapter": "relative"
+     },
+     {
+      "label": "single-handedly",
+      "text": "「他の助けなしに」。not と組み合わさり「鉄道だけの功績ではない」という意味になる",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The lesson for everyday life is that the most familiar systems often have complicated origins.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The lesson for everyday life",
+      "ja": "日常生活への教訓は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for everyday life",
+        "ja": "普段の暮らしに対する",
+        "note": "lesson を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that the most familiar systems often have complicated origins.",
+      "ja": "最もなじみのある仕組みがしばしば複雑な起源を持つということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the most familiar systems",
+        "ja": "いちばん身近な制度が"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持っている"
+       },
+       {
+        "role": "O",
+        "en": "complicated origins.",
+        "ja": "込み入った成り立ちを"
+       }
+      ]
+     }
+    ],
+    "structure": "The lesson is that S V O。冒頭の文と同じく身近な制度に話を戻し、結論を述べる。",
+    "ja": "日常生活にとっての教訓は、ごく当たり前の仕組みほど、複雑な成り立ちを持つことが多いということだ。",
+    "points": [
+     {
+      "label": "最上級の the most familiar",
+      "text": "「最もなじみ深い」。ここでは「ごく身近な仕組みでさえ」という含みもある",
+      "chapter": "comparison"
+     },
+     {
+      "label": "過去分詞由来の形容詞",
+      "text": "complicated は「複雑な」という形容詞として定着している",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The clock on the wall seems to measure an objective truth, but it reflects decisions made by people who needed to coordinate trains, telegraphs, and business.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The clock on the wall",
+      "ja": "壁の時計は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the wall",
+        "ja": "壁に掛かった",
+        "note": "clock を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "見える"
+     },
+     {
+      "role": "C",
+      "en": "to measure an objective truth,",
+      "ja": "客観的な真実を測っているように",
+      "note": "seem to do",
+      "children": [
+       {
+        "role": "V",
+        "en": "to measure",
+        "ja": "測っている"
+       },
+       {
+        "role": "O",
+        "en": "an objective truth,",
+        "ja": "客観的な事実を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "その時計は"
+     },
+     {
+      "role": "V",
+      "en": "reflects",
+      "ja": "映し出している"
+     },
+     {
+      "role": "O",
+      "en": "decisions made by people who needed to coordinate trains, telegraphs, and business.",
+      "ja": "列車・電信・商取引を調整する必要があった人々が下した決定を",
+      "children": [
+       {
+        "role": "M",
+        "en": "made by people who needed to coordinate trains, telegraphs, and business.",
+        "ja": "調整を必要とした人々によって下された",
+        "note": "過去分詞句が decisions を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "by people",
+          "ja": "人々によって"
+         },
+         {
+          "role": "M",
+          "en": "who needed to coordinate trains, telegraphs, and business.",
+          "ja": "調整する必要のあった",
+          "note": "people を修飾する主格の関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人々は"
+           },
+           {
+            "role": "V",
+            "en": "needed to coordinate",
+            "ja": "調整する必要があった"
+           },
+           {
+            "role": "O",
+            "en": "trains, telegraphs, and business.",
+            "ja": "列車、電信、商業活動を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は S seems to V(Vするように見える)、but 以下で「実際は」と反転する。decisions の後ろは made ... → people → who ... と修飾が2段に重なる。",
+    "ja": "壁の時計は客観的な真理を測っているように見えるが、実は、列車や電信や商売の足並みをそろえる必要があった人々の決定を映し出している。",
+    "points": [
+     {
+      "label": "seem to do",
+      "text": "「〜するように思われる」。but の後で実態を述べる対比の定番",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "修飾の二重構造",
+      "text": "made は decisions を、who 節は people を修飾する。どの名詞にかかるかを順に押さえる",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Even now, the time we follow is a shared agreement, and like all agreements, it can be revised when the people who depend on it decide that it no longer serves them.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Even now,",
+      "ja": "今でもなお、"
+     },
+     {
+      "role": "S",
+      "en": "the time we follow",
+      "ja": "私たちが従っている時刻は",
+      "children": [
+       {
+        "role": "M",
+        "en": "we follow",
+        "ja": "私たちが従う",
+        "note": "目的格の関係代名詞が省かれた節",
+        "children": [
+         {
+          "role": "S",
+          "en": "we",
+          "ja": "私たちが"
+         },
+         {
+          "role": "V",
+          "en": "follow",
+          "ja": "従っている"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a shared agreement,",
+      "ja": "共有された取り決め"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "like all agreements,",
+      "ja": "あらゆる取り決めと同じように、"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "can be revised",
+      "ja": "改められうる"
+     },
+     {
+      "role": "M",
+      "en": "when the people who depend on it decide that it no longer serves them.",
+      "ja": "それに頼る人々がもう役に立たないと判断したときには",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するときに"
+       },
+       {
+        "role": "S",
+        "en": "the people who depend on it",
+        "ja": "それに依存している人々が",
+        "children": [
+         {
+          "role": "M",
+          "en": "who depend on it",
+          "ja": "それを頼りにしている",
+          "note": "people を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人々は"
+           },
+           {
+            "role": "V",
+            "en": "depend on",
+            "ja": "頼っている"
+           },
+           {
+            "role": "O",
+            "en": "it",
+            "ja": "それに"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "decide",
+        "ja": "判断する",
+        "note": "未来のことでも when 節は現在形"
+       },
+       {
+        "role": "O",
+        "en": "that it no longer serves them.",
+        "ja": "それがもはや自分たちの役に立たないと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは"
+         },
+         {
+          "role": "M",
+          "en": "no longer",
+          "ja": "もはや〜ない"
+         },
+         {
+          "role": "V",
+          "en": "serves",
+          "ja": "役立つ"
+         },
+         {
+          "role": "O",
+          "en": "them.",
+          "ja": "その人々の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "the time we follow は名詞の直後に S V が続く省略の形。後半の when 節は、S(the people + who 節)V(decide)O(that 節)と3層になる。it はすべて「取り決め(時刻)」を指す。",
+    "ja": "今でも、私たちが従っている時刻は社会で共有する取り決めであり、どんな取り決めもそうであるように、それに頼る人々がもはや役に立たないと判断すれば、改めることができる。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "the time (that) we follow。名詞の後にいきなり S V が来たら省略を疑う",
+      "chapter": "relative"
+     },
+     {
+      "label": "時の節の現在形",
+      "text": "when 節の中は未来の内容でも decide と現在形にする",
+      "chapter": "tense"
+     },
+     {
+      "label": "like(〜のように)",
+      "text": "ここの like は前置詞で、後ろに名詞が来る",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

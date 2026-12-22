@@ -1,0 +1,1955 @@
+{
+ "id": "r0164",
+ "paragraphs": [
+  [
+   {
+    "en": "In many workplaces, sleeping during the day has traditionally been seen as a sign of laziness.",
+    "pattern": "第3文型の受動態(see O as C → O be seen as C)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many workplaces,",
+      "ja": "多くの職場では"
+     },
+     {
+      "role": "S",
+      "en": "sleeping during the day",
+      "ja": "日中に眠ることは",
+      "children": [
+       {
+        "role": "M",
+        "en": "during the day",
+        "ja": "昼間に",
+        "note": "sleeping を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has traditionally been seen",
+      "ja": "昔から見なされてきた",
+      "note": "現在完了の受動態。副詞は has の後に入る"
+     },
+     {
+      "role": "C",
+      "en": "as a sign of laziness.",
+      "ja": "怠けの表れだと",
+      "children": [
+       {
+        "role": "M",
+        "en": "of laziness",
+        "ja": "怠惰の",
+        "note": "sign の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "「M(場所)+ S(動名詞句)+ V + as ...」。People have seen sleeping ... as a sign of laziness. を受動態にした形。",
+    "ja": "多くの職場では、昼間に眠ることは昔から怠けている証拠だと見られてきた。",
+    "points": [
+     {
+      "label": "see A as B の受動態",
+      "text": "「A を B と見なす」が A is seen as B になる。as 以下が A の評価を表す",
+      "chapter": "voice"
+     },
+     {
+      "label": "動名詞の主語",
+      "text": "sleeping during the day 全体が1つの主語で、単数扱いなので has になる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Recently, however, a growing number of companies have begun to encourage short naps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently, however,",
+      "ja": "しかし最近は",
+      "note": "however が前の文との対比を示す"
+     },
+     {
+      "role": "S",
+      "en": "a growing number of companies",
+      "ja": "ますます多くの企業が",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "増えつつある",
+        "note": "number を前から修飾する現在分詞"
+       },
+       {
+        "role": "M",
+        "en": "of companies",
+        "ja": "企業の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めている"
+     },
+     {
+      "role": "O",
+      "en": "to encourage short naps.",
+      "ja": "短い昼寝を勧めることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to encourage",
+        "ja": "奨励すること"
+       },
+       {
+        "role": "O",
+        "en": "short naps",
+        "ja": "短い昼寝を"
+       }
+      ]
+     }
+    ],
+    "structure": "a growing number of + 複数名詞は「ますます多くの〜」で、複数扱いの主語(have)。",
+    "ja": "しかし最近、短い昼寝を勧める企業が増え始めている。",
+    "points": [
+     {
+      "label": "a growing number of",
+      "text": "a number of(多くの)に growing(増えている)を足した形。中心は companies なので have",
+      "chapter": "agreement"
+     },
+     {
+      "label": "「昔」と「今」の対比",
+      "text": "1文目の traditionally と Recently, however が対になり、本文の主題が「変化」だと分かる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some offices in Japan, the United States, and Europe now have quiet rooms where employees can rest for 15 to 20 minutes during the afternoon.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some offices in Japan, the United States, and Europe",
+      "ja": "日本、アメリカ、ヨーロッパのいくつかのオフィスには",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Japan, the United States, and Europe",
+        "ja": "日米欧の",
+        "note": "offices を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "quiet rooms where employees can rest for 15 to 20 minutes during the afternoon.",
+      "ja": "午後に従業員が15〜20分休める静かな部屋が",
+      "children": [
+       {
+        "role": "M",
+        "en": "where employees can rest for 15 to 20 minutes during the afternoon",
+        "ja": "そこで従業員が休むことのできる",
+        "note": "rooms を限定する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "employees",
+          "ja": "従業員が"
+         },
+         {
+          "role": "V",
+          "en": "can rest",
+          "ja": "休める"
+         },
+         {
+          "role": "M",
+          "en": "for 15 to 20 minutes",
+          "ja": "15〜20分間"
+         },
+         {
+          "role": "M",
+          "en": "during the afternoon",
+          "ja": "午後の間に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語が長い(Some offices in ...)。目的語の quiet rooms に where 節が付いて文の最後まで続く。",
+    "ja": "今では、日本やアメリカ、ヨーロッパには、従業員が午後に15分から20分休憩できる静かな部屋を備えたオフィスもある。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "where = in which。rooms という場所を受けて、節の中では「その部屋で」という副詞の働きをする",
+      "chapter": "relative"
+     },
+     {
+      "label": "for と during",
+      "text": "for は「どのくらいの長さ」(15〜20分間)、during は「いつの間に」(午後のうちに)",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Supporters of this trend argue that a brief nap can improve concentration and reduce mistakes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of this trend",
+      "ja": "この流れの支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this trend",
+        "ja": "この傾向の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a brief nap can improve concentration and reduce mistakes.",
+      "ja": "短い昼寝は集中力を高め、ミスを減らせる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "argue の目的語"
+       },
+       {
+        "role": "S",
+        "en": "a brief nap",
+        "ja": "短い昼寝は"
+       },
+       {
+        "role": "V",
+        "en": "can improve",
+        "ja": "高めることができる"
+       },
+       {
+        "role": "O",
+        "en": "concentration",
+        "ja": "集中力を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす",
+        "note": "can が共通"
+       },
+       {
+        "role": "O",
+        "en": "mistakes",
+        "ja": "ミスを"
+       }
+      ]
+     }
+    ],
+    "structure": "S argue [that S can V1 O1 and V2 O2]。昼寝が主語の無生物主語構文。",
+    "ja": "この流れを支持する人々は、短い昼寝で集中力が上がり、ミスが減ると主張している。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "a brief nap can improve ... は「少し昼寝をすれば〜が高まる」と、主語を条件のように訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "brief の言い換え",
+      "text": "前の文の short naps を brief nap と言い換えている。同じ内容を別の語で受けるのは英語の長文の基本",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In some countries, napping during the workday has long been part of the culture.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some countries,",
+      "ja": "いくつかの国では"
+     },
+     {
+      "role": "S",
+      "en": "napping during the workday",
+      "ja": "勤務日の昼寝は",
+      "children": [
+       {
+        "role": "M",
+        "en": "during the workday",
+        "ja": "仕事のある日の日中の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has long been",
+      "ja": "長く〜であり続けてきた"
+     },
+     {
+      "role": "C",
+      "en": "part of the culture.",
+      "ja": "文化の一部",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the culture",
+        "ja": "文化の"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。動名詞 napping が主語。前の段落の「最近の動き」に対し、「昔から昼寝が当たり前の国もある」と補足する。",
+    "ja": "仕事の日の昼寝が、昔から文化の一部になっている国もある。",
+    "points": [
+     {
+      "label": "現在完了の継続",
+      "text": "has long been で「ずっと前から今も〜である」",
+      "chapter": "tense"
+     },
+     {
+      "label": "part of の無冠詞",
+      "text": "「〜の一部をなす」の part は冠詞を付けないことが多い",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "The traditional afternoon rest in Spain, for example, developed partly because of the intense heat in the middle of the day.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The traditional afternoon rest in Spain,",
+      "ja": "スペインの伝統的な午後の休息は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Spain",
+        "ja": "スペインの"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "たとえば",
+      "note": "前の文の some countries の実例であることを示す"
+     },
+     {
+      "role": "V",
+      "en": "developed",
+      "ja": "生まれ、発達した",
+      "note": "自動詞"
+     },
+     {
+      "role": "M",
+      "en": "partly",
+      "ja": "一つには",
+      "note": "because 以下を限定する副詞"
+     },
+     {
+      "role": "M",
+      "en": "because of the intense heat in the middle of the day.",
+      "ja": "日中の厳しい暑さのために",
+      "children": [
+       {
+        "role": "M",
+        "en": "because of",
+        "ja": "〜のために",
+        "note": "2語で前置詞の働き"
+       },
+       {
+        "role": "M",
+        "en": "in the middle of the day",
+        "ja": "真昼の",
+        "note": "heat を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "S(長い)+ 挿入 + V + M。because of の後ろは名詞句だけで、節(S+V)は来ない。",
+    "ja": "たとえばスペインの伝統的な午後の休憩は、一つには真昼の厳しい暑さが理由で広まった。",
+    "points": [
+     {
+      "label": "partly because",
+      "text": "「理由の一部は〜」。ほかにも理由があることを含ませる言い方",
+      "chapter": "adverb"
+     },
+     {
+      "label": "because of と because",
+      "text": "because of + 名詞、because + S V。ここは the intense heat という名詞なので of が必要",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientific research appears to support these claims.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientific research",
+      "ja": "科学研究は"
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "〜ようである"
+     },
+     {
+      "role": "C",
+      "en": "to support these claims.",
+      "ja": "これらの主張を裏づけているようだ",
+      "children": [
+       {
+        "role": "V",
+        "en": "to support",
+        "ja": "支持する"
+       },
+       {
+        "role": "O",
+        "en": "these claims",
+        "ja": "これらの主張を",
+        "note": "集中力向上などの主張"
+       }
+      ]
+     }
+    ],
+    "structure": "appear to do「〜するように見える」。第2段落の主題文で、ここから研究の例が並ぶ。",
+    "ja": "科学的な研究も、こうした主張を裏づけているようだ。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "seem to do とほぼ同じで、書き手が断言を控える表現。It appears that research supports ... とも言える",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "claim の指す内容",
+      "text": "these claims は4文目の Supporters argue の中身を受ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Studies have shown that people who take a short nap in the early afternoon perform better on memory tests and react more quickly than those who stay awake.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "複数の研究が"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that people who take a short nap in the early afternoon perform better on memory tests and react more quickly than those who stay awake.",
+      "ja": "午後の早い時間に短く昼寝する人は、起きたままの人より記憶テストの成績がよく、反応も速い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who take a short nap in the early afternoon",
+        "ja": "午後早くに短い昼寝をする人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who take a short nap in the early afternoon",
+          "ja": "昼寝をする",
+          "note": "people を限定する関係詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その人たちが)"
+           },
+           {
+            "role": "V",
+            "en": "take",
+            "ja": "とる"
+           },
+           {
+            "role": "O",
+            "en": "a short nap",
+            "ja": "短い昼寝を"
+           },
+           {
+            "role": "M",
+            "en": "in the early afternoon",
+            "ja": "午後の早い時間に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "perform",
+        "ja": "成績を出す",
+        "note": "述語の1つ目"
+       },
+       {
+        "role": "M",
+        "en": "better on memory tests",
+        "ja": "記憶テストでより上手に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "react",
+        "ja": "反応する",
+        "note": "述語の2つ目"
+       },
+       {
+        "role": "M",
+        "en": "more quickly",
+        "ja": "より速く"
+       },
+       {
+        "role": "M",
+        "en": "than those who stay awake",
+        "ja": "起きている人たちより",
+        "note": "better と more quickly の両方の比較対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "who stay awake",
+          "ja": "起き続ける",
+          "note": "those を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "stay",
+            "ja": "〜のままでいる"
+           },
+           {
+            "role": "C",
+            "en": "awake",
+            "ja": "目覚めた状態"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は people who ... afternoon まで。そこから perform と react の2つの動詞が出て、最後の than ... が両方の比較の相手になる。",
+    "ja": "研究によれば、午後の早い時間に短い昼寝をする人は、起きたままの人よりも記憶テストの成績がよく、反応も速い。",
+    "points": [
+     {
+      "label": "than の相手は両方の動詞にかかる",
+      "text": "perform better ... and react more quickly than ... の than 以下は、成績と反応の速さの両方を比べている",
+      "chapter": "comparison"
+     },
+     {
+      "label": "stay awake",
+      "text": "stay + 形容詞で「〜のままでいる」。awake は名詞の前には置かず、補語として使う形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Researchers believe that naps allow the brain to process information learned earlier in the day.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that naps allow the brain to process information learned earlier in the day.",
+      "ja": "昼寝は、その日それまでに学んだ情報を脳が処理するのを可能にする、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "naps",
+        "ja": "昼寝は"
+       },
+       {
+        "role": "V",
+        "en": "allow",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "the brain",
+        "ja": "脳が"
+       },
+       {
+        "role": "C",
+        "en": "to process information learned earlier in the day",
+        "ja": "情報を処理することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to process",
+          "ja": "処理する"
+         },
+         {
+          "role": "O",
+          "en": "information learned earlier in the day",
+          "ja": "その日の早い時間に覚えた情報を",
+          "children": [
+           {
+            "role": "M",
+            "en": "learned earlier in the day",
+            "ja": "その日それまでに学ばれた",
+            "note": "過去分詞が information を後ろから修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中は allow O to do(O が〜できるようにする)。learned 以下は information の説明で、述語ではない。",
+    "ja": "研究者は、昼寝のおかげで、脳はその日それまでに学んだ情報を整理できるのだと考えている。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "無生物主語なら「〜のおかげで O が…できる」と訳すと自然",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "後置修飾の learned",
+      "text": "information (that was) learned「学ばれた情報」。脳が「学んだ」という過去の述語動詞ではない",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "In one experiment, pilots who were allowed to nap for about 25 minutes during long flights were significantly more alert during landing than pilots who did not nap.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment,",
+      "ja": "ある実験では"
+     },
+     {
+      "role": "S",
+      "en": "pilots who were allowed to nap for about 25 minutes during long flights",
+      "ja": "長距離飛行中に約25分の仮眠を許されたパイロットは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were allowed to nap for about 25 minutes during long flights",
+        "ja": "仮眠を許可された",
+        "note": "pilots を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(そのパイロットたちは)"
+         },
+         {
+          "role": "V",
+          "en": "were allowed",
+          "ja": "許された",
+          "note": "allow O to do の受動態"
+         },
+         {
+          "role": "C",
+          "en": "to nap for about 25 minutes",
+          "ja": "約25分眠ることを"
+         },
+         {
+          "role": "M",
+          "en": "during long flights",
+          "ja": "長時間の飛行中に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "significantly more alert during landing than pilots who did not nap.",
+      "ja": "仮眠しなかったパイロットより、着陸時にかなり注意力が高かった",
+      "children": [
+       {
+        "role": "M",
+        "en": "significantly",
+        "ja": "大幅に",
+        "note": "more alert を強める"
+       },
+       {
+        "role": "M",
+        "en": "during landing",
+        "ja": "着陸の間"
+       },
+       {
+        "role": "M",
+        "en": "than pilots who did not nap",
+        "ja": "昼寝をしなかったパイロットより",
+        "note": "比較の対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "who did not nap",
+          "ja": "眠らなかった",
+          "note": "pilots を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "did not nap",
+            "ja": "仮眠しなかった"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語が flights まで長く続き、2つ目の were が主節の動詞。最初の were allowed は関係詞節の中の動詞なので、主節の動詞と取り違えない。",
+    "ja": "ある実験では、長距離飛行中に約25分の仮眠を認められたパイロットは、仮眠しなかったパイロットに比べて、着陸の際の注意力が明らかに高かった。",
+    "points": [
+     {
+      "label": "were allowed to nap",
+      "text": "「眠ることを許された」。実際に眠ったという含みで実験の条件を表す",
+      "chapter": "voice"
+     },
+     {
+      "label": "significantly",
+      "text": "研究の文章では「かなり」に加え、「偶然とは考えにくい差で」という意味合いを持つ",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some research also suggests that short naps may benefit the heart.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some research",
+      "ja": "研究の中には"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "さらに"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆しているものもある"
+     },
+     {
+      "role": "O",
+      "en": "that short naps may benefit the heart.",
+      "ja": "短い昼寝は心臓によい可能性がある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "short naps",
+        "ja": "短い昼寝は"
+       },
+       {
+        "role": "V",
+        "en": "may benefit",
+        "ja": "益になるかもしれない",
+        "note": "benefit はここでは他動詞"
+       },
+       {
+        "role": "O",
+        "en": "the heart",
+        "ja": "心臓に"
+       }
+      ]
+     }
+    ],
+    "structure": "単純な S suggests that S V。also で「脳の働きのほかに、体への効果も」と話題を足す。",
+    "ja": "また、短い昼寝は心臓にもよいかもしれないことを示す研究もある。",
+    "points": [
+     {
+      "label": "suggest の意味",
+      "text": "主語が研究のときの suggest は「提案する」ではなく「示唆する」。that 節に should は使わない",
+      "chapter": "verb"
+     },
+     {
+      "label": "may で控えめに",
+      "text": "suggests と may を重ねて、まだ確定ではないことを示している",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In a large study in Greece, adults who napped regularly had a lower risk of heart disease, although the researchers noted that other factors may have been involved.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a large study in Greece,",
+      "ja": "ギリシャの大規模な研究では",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Greece",
+        "ja": "ギリシャで行われた",
+        "note": "study を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "adults who napped regularly",
+      "ja": "定期的に昼寝をしていた成人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who napped regularly",
+        "ja": "習慣的に昼寝をしていた",
+        "note": "adults を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その大人たちは)"
+         },
+         {
+          "role": "V",
+          "en": "napped",
+          "ja": "昼寝していた"
+         },
+         {
+          "role": "M",
+          "en": "regularly",
+          "ja": "習慣的に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "持っていた"
+     },
+     {
+      "role": "O",
+      "en": "a lower risk of heart disease,",
+      "ja": "より低い心臓病のリスクを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of heart disease",
+        "ja": "心臓病の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although the researchers noted that other factors may have been involved.",
+      "ja": "もっとも、研究者はほかの要因が関係していた可能性もあると指摘している",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが",
+        "note": "譲歩の副詞節"
+       },
+       {
+        "role": "S",
+        "en": "the researchers",
+        "ja": "研究者たちは"
+       },
+       {
+        "role": "V",
+        "en": "noted",
+        "ja": "指摘した"
+       },
+       {
+        "role": "O",
+        "en": "that other factors may have been involved",
+        "ja": "ほかの要因が関わっていたかもしれないと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "other factors",
+          "ja": "ほかの要因が"
+         },
+         {
+          "role": "V",
+          "en": "may have been involved",
+          "ja": "関係していたかもしれない",
+          "note": "may have + 過去分詞 + 受動"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は adults had a lower risk。コンマ以降の although 節が「ただし、昼寝だけが原因とは言い切れない」と結果に条件を付ける。",
+    "ja": "ギリシャの大規模な調査では、習慣的に昼寝をする大人は心臓病のリスクが低かった。ただし研究者は、ほかの要因が影響した可能性もあると述べている。",
+    "points": [
+     {
+      "label": "may have been + 過去分詞",
+      "text": "過去のことを現在から推量して「〜されていたのかもしれない」",
+      "chapter": "modal"
+     },
+     {
+      "label": "譲歩の although",
+      "text": "主節の結果を認めつつ、解釈の注意点を後から足す。設問で「因果関係は確定していない」と問われやすい箇所",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the length of the nap appears to be important.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "the length of the nap",
+      "ja": "昼寝の長さは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the nap",
+        "ja": "昼寝の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "〜らしい"
+     },
+     {
+      "role": "C",
+      "en": "to be important.",
+      "ja": "重要である(らしい)"
+     }
+    ],
+    "structure": "第3段落の主題文。長所の説明から「長さに注意が必要」という話に切り替わる。",
+    "ja": "ただし、昼寝の長さは重要なようである。",
+    "points": [
+     {
+      "label": "appear to be C",
+      "text": "「C であるようだ」。to be を省いて appears important とも言える",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "the length of",
+      "text": "long の名詞形。「昼寝をどれだけ長くするか」という意味",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "When people sleep for more than about 30 minutes, they often enter a deep stage of sleep.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When people sleep for more than about 30 minutes,",
+      "ja": "約30分を超えて眠ると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜するとき",
+        "note": "一般的な条件を表す"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "sleep",
+        "ja": "眠る"
+       },
+       {
+        "role": "M",
+        "en": "for more than about 30 minutes",
+        "ja": "およそ30分より長く"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "その人たちは"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "enter",
+      "ja": "入る"
+     },
+     {
+      "role": "O",
+      "en": "a deep stage of sleep.",
+      "ja": "深い睡眠の段階に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of sleep",
+        "ja": "睡眠の"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節(条件)+ 主節。どちらも現在形で、いつでも当てはまる一般的な事実を述べる。",
+    "ja": "30分ほどを超えて眠ると、深い睡眠の段階に入ることが多い。",
+    "points": [
+     {
+      "label": "習慣・一般的事実の when",
+      "text": "ここの when は「〜すると(いつも)」で、if に近い意味",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "more than about",
+      "text": "about(およそ)が30を、more than がそれ全体を修飾して「30分くらいより長く」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Waking up from this stage can leave them feeling groggy and confused for some time, a condition known as sleep inertia.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Waking up from this stage",
+      "ja": "この段階から目覚めることは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "M",
+        "en": "from this stage",
+        "ja": "この深い段階から"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can leave",
+      "ja": "〜の状態にすることがある"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "人を"
+     },
+     {
+      "role": "C",
+      "en": "feeling groggy and confused",
+      "ja": "ふらふらして頭が混乱した感じがする状態に",
+      "note": "leave O doing",
+      "children": [
+       {
+        "role": "V",
+        "en": "feeling",
+        "ja": "感じている"
+       },
+       {
+        "role": "C",
+        "en": "groggy and confused",
+        "ja": "もうろうとして混乱した"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for some time,",
+      "ja": "しばらくの間"
+     },
+     {
+      "role": "同格",
+      "en": "a condition known as sleep inertia.",
+      "ja": "睡眠慣性として知られる状態",
+      "note": "直前の状態を言い直す",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as sleep inertia",
+        "ja": "睡眠慣性と呼ばれる",
+        "note": "condition を後ろから修飾する過去分詞"
+       }
+      ]
+     }
+    ],
+    "structure": "Waking up ...(S)can leave(V)them(O)feeling ...(C)。最後のコンマ以下は「ふらふらする状態」全体を名詞 a condition で言い換えた同格。",
+    "ja": "この段階で目を覚ますと、しばらく頭がぼんやりして混乱した感じが続くことがある。これは「睡眠慣性」と呼ばれる状態である。",
+    "points": [
+     {
+      "label": "leave O doing",
+      "text": "「O を〜している状態にする」。「人を残して去る」の leave ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "文の内容を受ける同格",
+      "text": ", a condition ... は直前の「起きた後もふらふらすること」を名詞でまとめて名前を与える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Long naps late in the afternoon may also make it more difficult to fall asleep at night, which can create a cycle of poor sleep.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Long naps late in the afternoon",
+      "ja": "午後遅くの長い昼寝は",
+      "children": [
+       {
+        "role": "M",
+        "en": "late in the afternoon",
+        "ja": "午後の遅い時間の",
+        "note": "naps を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may also make",
+      "ja": "〜にする可能性もある"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(後ろの to 以下を指す)",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "more difficult",
+      "ja": "より難しく"
+     },
+     {
+      "role": "真O",
+      "en": "to fall asleep at night,",
+      "ja": "夜に寝つくことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to fall",
+        "ja": "落ちる"
+       },
+       {
+        "role": "C",
+        "en": "asleep",
+        "ja": "眠った状態に"
+       },
+       {
+        "role": "M",
+        "en": "at night",
+        "ja": "夜に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can create a cycle of poor sleep.",
+      "ja": "そしてそれは睡眠不足の悪循環を生みうる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "先行詞は前の内容(寝つきにくくなること)"
+       },
+       {
+        "role": "V",
+        "en": "can create",
+        "ja": "作り出すことがある"
+       },
+       {
+        "role": "O",
+        "en": "a cycle of poor sleep",
+        "ja": "質の悪い睡眠の繰り返しを"
+       }
+      ]
+     }
+    ],
+    "structure": "make it + C + to do の形式目的語構文。コンマ + which は前の名詞 night ではなく、前の節全体を受ける。",
+    "ja": "また、午後遅くに長く昼寝をすると夜に寝つきにくくなる可能性があり、それが睡眠の悪循環を生むこともある。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "make の直後に長い to 不定詞を置けないので、it を仮に置いて本体を後ろに回す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "前の文全体を受ける which",
+      "text": "「, which」は「そしてそのことは」。コンマがあるときは直前の語だけでなく節全体も先行詞になれる",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some people try to avoid this problem by drinking a cup of coffee just before a short nap.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "try",
+      "ja": "試みる"
+     },
+     {
+      "role": "O",
+      "en": "to avoid this problem",
+      "ja": "この問題を避けることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to avoid",
+        "ja": "避けようと"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題を",
+        "note": "深い眠りから起きるだるさなど"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by drinking a cup of coffee just before a short nap.",
+      "ja": "短い昼寝の直前にコーヒーを1杯飲むことで",
+      "children": [
+       {
+        "role": "V",
+        "en": "by drinking",
+        "ja": "飲むことによって",
+        "note": "手段"
+       },
+       {
+        "role": "O",
+        "en": "a cup of coffee",
+        "ja": "コーヒー1杯を"
+       },
+       {
+        "role": "M",
+        "en": "just before a short nap",
+        "ja": "短い昼寝の直前に"
+       }
+      ]
+     }
+    ],
+    "structure": "try to do(目的)+ by doing(手段)。何をしようとし、どうやるのかが順に並ぶ。",
+    "ja": "この問題を避けるために、短い昼寝の直前にコーヒーを1杯飲むという人もいる。",
+    "points": [
+     {
+      "label": "by + 動名詞",
+      "text": "「〜することによって」。方法を尋ねる設問の答えになりやすい部分",
+      "chapter": "gerund"
+     },
+     {
+      "label": "just before",
+      "text": "just は「ちょうど、直前に」と before の時間の幅を狭める",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Because caffeine takes about twenty minutes to have an effect, they wake up just as it begins to work.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because caffeine takes about twenty minutes to have an effect,",
+      "ja": "カフェインは効くまでに約20分かかるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "caffeine",
+        "ja": "カフェインは"
+       },
+       {
+        "role": "V",
+        "en": "takes",
+        "ja": "(時間が)かかる"
+       },
+       {
+        "role": "O",
+        "en": "about twenty minutes",
+        "ja": "およそ20分"
+       },
+       {
+        "role": "M",
+        "en": "to have an effect",
+        "ja": "効果を出すのに",
+        "note": "副詞的用法の不定詞"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "その人たちは"
+     },
+     {
+      "role": "V",
+      "en": "wake up",
+      "ja": "目を覚ます"
+     },
+     {
+      "role": "M",
+      "en": "just as it begins to work.",
+      "ja": "ちょうどそれが効き始めるときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "just as",
+        "ja": "ちょうど〜するときに"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "caffeine"
+       },
+       {
+        "role": "V",
+        "en": "begins",
+        "ja": "始める"
+       },
+       {
+        "role": "O",
+        "en": "to work",
+        "ja": "効くことを"
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節(理由)+ 主節 + just as 節(時)。前の文の「コーヒーを飲んでから昼寝する」方法がなぜ有効かを説明する。",
+    "ja": "カフェインは効果が出るまで20分ほどかかるため、効き始めるちょうどそのころに目が覚めることになる。",
+    "points": [
+     {
+      "label": "take + 時間 + to do",
+      "text": "「〜するのに(時間が)かかる」。主語には人、もの、形式主語 it のどれも置ける",
+      "chapter": "verb"
+     },
+     {
+      "label": "時を表す as",
+      "text": "just as は「ちょうど〜するその瞬間に」。when より同時性が強い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "work の意味",
+      "text": "ここでは「働く」ではなく「(薬などが)効く」で、have an effect の言い換え",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some experts also warn that naps should not be used as a substitute for proper sleep at night.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "専門家の中には"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告する人もいる"
+     },
+     {
+      "role": "O",
+      "en": "that naps should not be used as a substitute for proper sleep at night.",
+      "ja": "昼寝を夜の十分な睡眠の代わりにすべきではない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "naps",
+        "ja": "昼寝は"
+       },
+       {
+        "role": "V",
+        "en": "should not be used",
+        "ja": "使われるべきではない"
+       },
+       {
+        "role": "M",
+        "en": "as a substitute for proper sleep at night",
+        "ja": "夜のきちんとした睡眠の代用として",
+        "children": [
+         {
+          "role": "M",
+          "en": "for proper sleep at night",
+          "ja": "夜の適切な睡眠の",
+          "note": "substitute の後は for"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S warn [that S should not be p.p.]。第4段落は「昼寝だけに頼るな」という注意から始まる。",
+    "ja": "また、昼寝を夜の十分な睡眠の代わりにしてはならないと警告する専門家もいる。",
+    "points": [
+     {
+      "label": "a substitute for",
+      "text": "「〜の代わりになるもの」。前置詞は for",
+      "chapter": "preposition"
+     },
+     {
+      "label": "助動詞+受動態",
+      "text": "should not be used は「使われるべきではない」。誰が使うかは一般の人なので by は不要",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "They point out that many people who feel the need to nap are simply not getting enough sleep because of long working hours or late-night smartphone use.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "前の文の Some experts"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that many people who feel the need to nap are simply not getting enough sleep because of long working hours or late-night smartphone use.",
+      "ja": "昼寝の必要を感じる人の多くは、長時間労働や夜遅いスマホ利用のせいで、単に睡眠が足りていないのだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many people who feel the need to nap",
+        "ja": "昼寝をしたいと感じる多くの人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who feel the need to nap",
+          "ja": "昼寝の必要を感じる",
+          "note": "people を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "feel",
+            "ja": "感じる"
+           },
+           {
+            "role": "O",
+            "en": "the need to nap",
+            "ja": "昼寝する必要性を",
+            "note": "to nap は need の内容を示す不定詞"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are simply not getting",
+        "ja": "ただ単に得られていない",
+        "note": "現在進行形の否定"
+       },
+       {
+        "role": "O",
+        "en": "enough sleep",
+        "ja": "十分な睡眠を"
+       },
+       {
+        "role": "M",
+        "en": "because of long working hours or late-night smartphone use",
+        "ja": "長い労働時間や深夜のスマートフォン利用が原因で"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は people who feel the need to nap まで。その後の are not getting が節の動詞。",
+    "ja": "彼らは、昼寝が必要だと感じる人の多くは、長時間労働や深夜のスマートフォン利用のために、単に睡眠が足りていないだけだと指摘している。",
+    "points": [
+     {
+      "label": "simply not",
+      "text": "「単に〜していないだけ」。simply が not の前にあり、問題の原因はもっと単純だと述べる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "the need to do",
+      "text": "need が名詞のとき、to 不定詞が「〜する必要」と中身を説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In such cases, they argue, companies should focus on reducing excessive overtime rather than providing nap rooms.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In such cases,",
+      "ja": "そのような場合には"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue,",
+      "ja": "と主張する",
+      "note": "they argue が that 節の前で挿入のように置かれた形"
+     },
+     {
+      "role": "O",
+      "en": "companies should focus on reducing excessive overtime rather than providing nap rooms.",
+      "ja": "企業は昼寝部屋を用意するより、過度な残業を減らすことに力を注ぐべきだ",
+      "children": [
+       {
+        "role": "S",
+        "en": "companies",
+        "ja": "企業は"
+       },
+       {
+        "role": "V",
+        "en": "should focus on",
+        "ja": "集中すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "reducing excessive overtime",
+        "ja": "過剰な残業を減らすことに",
+        "children": [
+         {
+          "role": "V",
+          "en": "reducing",
+          "ja": "減らすこと",
+          "note": "on の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "excessive overtime",
+          "ja": "度を超えた残業を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than providing nap rooms",
+        "ja": "仮眠室を提供するよりむしろ",
+        "children": [
+         {
+          "role": "V",
+          "en": "providing",
+          "ja": "提供すること",
+          "note": "reducing と形をそろえる"
+         },
+         {
+          "role": "O",
+          "en": "nap rooms",
+          "ja": "昼寝用の部屋を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "本来は they argue that companies should ...。they argue が文の途中にコンマで挟まれ、that が省かれている。",
+    "ja": "そのような場合、企業は仮眠室を設けるより、過度な残業を減らすことに力を入れるべきだ、というのが彼らの主張である。",
+    "points": [
+     {
+      "label": "主張の動詞の挿入",
+      "text": "「, they argue,」は文の中身が誰の意見かを示すだけ。いったん外して読むと主節の骨組みが見える",
+      "chapter": "sentence"
+     },
+     {
+      "label": "A rather than B",
+      "text": "focus on の目的語として reducing と providing を比べ、前者を勧める",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Still, most researchers agree that, for people who already sleep well at night, a short afternoon nap can be a simple and effective way to stay productive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Still,",
+      "ja": "それでも",
+      "note": "前の注意点を認めた上で話を戻す"
+     },
+     {
+      "role": "S",
+      "en": "most researchers",
+      "ja": "ほとんどの研究者は"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "同意している"
+     },
+     {
+      "role": "O",
+      "en": "that, for people who already sleep well at night, a short afternoon nap can be a simple and effective way to stay productive.",
+      "ja": "夜すでによく眠れている人にとっては、午後の短い昼寝は生産性を保つ簡単で効果的な方法になりうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that,",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "for people who already sleep well at night",
+        "ja": "夜にすでによく眠っている人にとっては",
+        "children": [
+         {
+          "role": "M",
+          "en": "who already sleep well at night",
+          "ja": "夜よく眠れている",
+          "note": "people を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "sleep",
+            "ja": "眠る"
+           },
+           {
+            "role": "M",
+            "en": "well",
+            "ja": "よく"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "a short afternoon nap",
+        "ja": "午後の短い昼寝は"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜になりうる"
+       },
+       {
+        "role": "C",
+        "en": "a simple and effective way to stay productive",
+        "ja": "生産性を保つための簡単で有効な方法",
+        "children": [
+         {
+          "role": "M",
+          "en": "to stay productive",
+          "ja": "生産的であり続けるための",
+          "note": "way を修飾する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "agree that の直後に for people ... at night が割り込み、その後に that 節の主語 a short afternoon nap が来る。",
+    "ja": "それでも、ほとんどの研究者は、夜きちんと眠れている人にとっては、午後の短い昼寝は仕事の能率を保つ手軽で効果的な方法になりうると認めている。",
+    "points": [
+     {
+      "label": "Still の働き",
+      "text": "「それでもやはり」という副詞。結論を述べる直前に置かれることが多い",
+      "chapter": "adverb"
+     },
+     {
+      "label": "a way to do",
+      "text": "「〜する方法」。stay productive は stay + 形容詞で「生産的なままでいる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Experts also note that individual needs vary.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "note",
+      "ja": "指摘している"
+     },
+     {
+      "role": "O",
+      "en": "that individual needs vary.",
+      "ja": "必要なものは人によって異なる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "individual needs",
+        "ja": "一人ひとりの必要は"
+       },
+       {
+        "role": "V",
+        "en": "vary",
+        "ja": "異なる",
+        "note": "自動詞"
+       }
+      ]
+     }
+    ],
+    "structure": "短い文。次の文でその具体例を示す。",
+    "ja": "専門家はさらに、必要な睡眠のとり方には個人差があるとも述べている。",
+    "points": [
+     {
+      "label": "note",
+      "text": "「メモする」のほかに「(重要な点として)述べる」の意味がある",
+      "chapter": "verb"
+     },
+     {
+      "label": "vary は自動詞",
+      "text": "目的語なしで「さまざまである」。形容詞は various、名詞は variety",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some people find that even a short nap disturbs their nighttime sleep, and they may be better off taking a short walk or a break from screens instead.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "人によっては"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that even a short nap disturbs their nighttime sleep,",
+      "ja": "短い昼寝でさえ夜の眠りを妨げる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "even a short nap",
+        "ja": "短い昼寝でさえ"
+       },
+       {
+        "role": "V",
+        "en": "disturbs",
+        "ja": "妨げる"
+       },
+       {
+        "role": "O",
+        "en": "their nighttime sleep",
+        "ja": "自分の夜間の睡眠を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "その人たちは"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "better off taking a short walk or a break from screens instead.",
+      "ja": "代わりに少し散歩したり画面から離れて休んだりするほうがよい",
+      "children": [
+       {
+        "role": "M",
+        "en": "taking a short walk or a break from screens",
+        "ja": "短い散歩や画面を離れる休憩をとるほうが",
+        "note": "be better off doing",
+        "children": [
+         {
+          "role": "V",
+          "en": "taking",
+          "ja": "とること"
+         },
+         {
+          "role": "O",
+          "en": "a short walk or a break from screens",
+          "ja": "短い散歩か、画面から離れる休憩を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "instead",
+        "ja": "その代わりに"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの文を結ぶ。前半が条件のような状況、後半がその人たちへの助言。",
+    "ja": "短い昼寝でも夜の睡眠が乱れてしまう人もおり、そういう人は代わりに軽く散歩したり、画面から離れて休憩したりするほうがよいかもしれない。",
+    "points": [
+     {
+      "label": "be better off doing",
+      "text": "「〜するほうが得だ、ましだ」という決まった形。後ろは動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "even の焦点",
+      "text": "even a short nap は「短いものですら」と、直後の語句を強調する",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

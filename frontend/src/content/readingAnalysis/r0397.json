@@ -1,0 +1,1816 @@
+{
+ "id": "r0397",
+ "paragraphs": [
+  [
+   {
+    "en": "For most of the twentieth century, a serious illness meant a bed in a hospital.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For most of the twentieth century,",
+      "ja": "20世紀の大部分の間",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the twentieth century",
+        "ja": "20世紀の",
+        "note": "most の母体"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a serious illness",
+      "ja": "重い病気は"
+     },
+     {
+      "role": "V",
+      "en": "meant",
+      "ja": "意味した"
+     },
+     {
+      "role": "O",
+      "en": "a bed in a hospital.",
+      "ja": "病院のベッドを",
+      "children": [
+       {
+        "role": "M",
+        "en": "in a hospital",
+        "ja": "病院の",
+        "note": "bed を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "期間の For 句 + SVO。「重病=入院」という当時の常識を、mean の目的語を「ベッド」にして表している。",
+    "ja": "20世紀の大半の間、重い病気といえば病院のベッドで過ごすことを意味した。",
+    "points": [
+     {
+      "label": "mean の用法",
+      "text": "A means B で「A とは B ということだ」。過去形なので今は変わりつつあると示す",
+      "chapter": "verb"
+     },
+     {
+      "label": "most of the",
+      "text": "「〜の大部分」。特定の世紀なので the が付く",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, however, a growing number of health systems have introduced \"hospital at home\" programs, in which patients who would otherwise be admitted receive acute care in their own beds.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "a growing number of health systems",
+      "ja": "ますます多くの医療機関が",
+      "children": [
+       {
+        "role": "M",
+        "en": "a growing number of",
+        "ja": "ますます多くの",
+        "note": "number を「増え続ける」で修飾したまとまり"
+       },
+       {
+        "role": "M",
+        "en": "health",
+        "ja": "医療の",
+        "note": "systems を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have introduced",
+      "ja": "導入してきた"
+     },
+     {
+      "role": "O",
+      "en": "\"hospital at home\" programs,",
+      "ja": "「在宅病院」という制度を"
+     },
+     {
+      "role": "M",
+      "en": "in which patients who would otherwise be admitted receive acute care in their own beds.",
+      "ja": "その制度では、本来なら入院するはずの患者が自分のベッドで急性期の治療を受ける",
+      "children": [
+       {
+        "role": "接",
+        "en": "in which",
+        "ja": "その制度では",
+        "note": "programs を補足する前置詞 + 関係代名詞"
+       },
+       {
+        "role": "S",
+        "en": "patients who would otherwise be admitted",
+        "ja": "そうでなければ入院する患者が",
+        "children": [
+         {
+          "role": "M",
+          "en": "who would otherwise be admitted",
+          "ja": "本来なら入院するはずの",
+          "note": "patients を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その患者が"
+           },
+           {
+            "role": "V",
+            "en": "would otherwise be admitted",
+            "ja": "そうしなければ入院させられるだろう"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "receive",
+        "ja": "受ける"
+       },
+       {
+        "role": "O",
+        "en": "acute care",
+        "ja": "急性期の治療を"
+       },
+       {
+        "role": "M",
+        "en": "in their own beds",
+        "ja": "自宅の自分のベッドで"
+       }
+      ]
+     }
+    ],
+    "structure": "現在完了の SVO の後に、コンマ + in which で programs の中身を説明する。in which 節の主語には who の節が入り、動詞 receive まで距離がある。",
+    "ja": "しかし近年、ますます多くの医療機関が「在宅病院」の制度を導入している。この制度では、本来なら入院するはずの患者が、自分のベッドで急性期の治療を受ける。",
+    "points": [
+     {
+      "label": "otherwise と would",
+      "text": "otherwise は「そうでなければ(=この制度がなければ)」という条件を含み、would が仮定を表す",
+      "chapter": "mood"
+     },
+     {
+      "label": "in which",
+      "text": "in the programs のこと。前置詞 in を関係代名詞の前に置いた形",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Nurses visit twice a day, doctors check progress by video, and equipment such as oxygen supplies and heart monitors is delivered to the house.",
+    "pattern": "SV + SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Nurses",
+      "ja": "看護師は"
+     },
+     {
+      "role": "V",
+      "en": "visit",
+      "ja": "訪問する"
+     },
+     {
+      "role": "M",
+      "en": "twice a day,",
+      "ja": "1日2回"
+     },
+     {
+      "role": "S",
+      "en": "doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "check",
+      "ja": "確認する"
+     },
+     {
+      "role": "O",
+      "en": "progress",
+      "ja": "経過を"
+     },
+     {
+      "role": "M",
+      "en": "by video,",
+      "ja": "ビデオで"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "equipment such as oxygen supplies and heart monitors",
+      "ja": "酸素供給装置や心拍モニターなどの機器が",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as oxygen supplies and heart monitors",
+        "ja": "酸素の供給装置や心臓のモニターのような",
+        "note": "equipment の具体例"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is delivered",
+      "ja": "届けられる"
+     },
+     {
+      "role": "M",
+      "en": "to the house.",
+      "ja": "自宅へ"
+     }
+    ],
+    "structure": "3つの文がコンマと and で並ぶ。看護師・医師・機器と主語が切り替わる。最後の文は受動態で、主語は equipment。",
+    "ja": "看護師は1日2回訪問し、医師はビデオで経過を確認し、酸素供給装置や心臓モニターなどの機器は自宅に届けられる。",
+    "points": [
+     {
+      "label": "equipment は不可算",
+      "text": "複数の例が続いても単数扱いなので is delivered",
+      "chapter": "agreement"
+     },
+     {
+      "label": "twice a day",
+      "text": "a は「〜につき」。頻度を表す",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters list several advantages.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "list",
+      "ja": "挙げる"
+     },
+     {
+      "role": "O",
+      "en": "several advantages.",
+      "ja": "いくつかの利点を"
+     }
+    ],
+    "structure": "短い単文で、後に続く2〜3文の利点を予告している。list は動詞で「列挙する」。",
+    "ja": "支持者は利点をいくつか挙げている。",
+    "points": [
+     {
+      "label": "動詞の list",
+      "text": "名詞「一覧」ではなく「挙げる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "several",
+      "text": "「いくつかの」。some より具体的な複数を想像させる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Patients usually sleep better, move around more, and are less likely to catch infections that spread easily inside hospitals.",
+    "pattern": "SV + SV + SVC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "usually sleep",
+      "ja": "たいていよく眠り"
+     },
+     {
+      "role": "M",
+      "en": "better,",
+      "ja": "より良く"
+     },
+     {
+      "role": "V",
+      "en": "move around",
+      "ja": "動き回り"
+     },
+     {
+      "role": "M",
+      "en": "more,",
+      "ja": "より多く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "less likely to catch infections that spread easily inside hospitals.",
+      "ja": "院内で広がりやすい感染症にかかりにくい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to catch infections that spread easily inside hospitals",
+        "ja": "院内で広がる感染症にかかること",
+        "note": "less likely の内容",
+        "children": [
+         {
+          "role": "V",
+          "en": "catch",
+          "ja": "かかる"
+         },
+         {
+          "role": "O",
+          "en": "infections that spread easily inside hospitals",
+          "ja": "病院内で簡単に広がる感染症に",
+          "children": [
+           {
+            "role": "M",
+            "en": "that spread easily inside hospitals",
+            "ja": "院内で容易に広まる",
+            "note": "infections を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Patients に対して sleep better / move around more / are less likely to の3つの述語が並列。比較の相手は入院した場合。",
+    "ja": "患者はふつう、よく眠れ、よく動き回り、院内で広がりやすい感染症にもかかりにくい。",
+    "points": [
+     {
+      "label": "比較級のみの比較",
+      "text": "better, more, less likely は「入院した場合より」という比較の相手が省略されている",
+      "chapter": "comparison"
+     },
+     {
+      "label": "be likely to の否定寄り",
+      "text": "less likely to は「〜する可能性がより低い」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Studies of programs for conditions such as pneumonia and heart failure have found that medical outcomes are similar to those of ordinary hospital care, and that patients rate their experience more highly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies of programs for conditions such as pneumonia and heart failure",
+      "ja": "肺炎や心不全などの病気を対象にした制度の研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of programs for conditions such as pneumonia and heart failure",
+        "ja": "〜向けの制度についての",
+        "note": "studies の対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "for conditions such as pneumonia and heart failure",
+          "ja": "肺炎や心不全などの症状を対象にした",
+          "note": "programs を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "such as pneumonia and heart failure",
+            "ja": "肺炎や心不全のような",
+            "note": "conditions の例"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見出した"
+     },
+     {
+      "role": "O",
+      "en": "that medical outcomes are similar to those of ordinary hospital care,",
+      "ja": "医療の成果は通常の入院治療のものと同等だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "medical outcomes",
+        "ja": "治療の結果は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "similar to those of ordinary hospital care",
+        "ja": "通常の入院治療のものと似ている",
+        "children": [
+         {
+          "role": "O",
+          "en": "those of ordinary hospital care",
+          "ja": "通常の入院治療の結果",
+          "children": [
+           {
+            "role": "M",
+            "en": "of ordinary hospital care",
+            "ja": "通常の入院治療の",
+            "note": "those の持ち主"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "O",
+      "en": "that patients rate their experience more highly.",
+      "ja": "患者は自分の体験をより高く評価すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "patients",
+        "ja": "患者は"
+       },
+       {
+        "role": "V",
+        "en": "rate",
+        "ja": "評価する"
+       },
+       {
+        "role": "O",
+        "en": "their experience",
+        "ja": "自分の体験を"
+       },
+       {
+        "role": "M",
+        "en": "more highly",
+        "ja": "より高く"
+       }
+      ]
+     }
+    ],
+    "structure": "have found の目的語に that 節が2つ並ぶ。主語は長いが中心は Studies。those は outcomes の代わり。",
+    "ja": "肺炎や心不全などを対象にした制度の研究では、治療成果は通常の入院と同程度で、患者の体験に対する評価はより高いことがわかっている。",
+    "points": [
+     {
+      "label": "those of",
+      "text": "前に出た複数名詞 outcomes の繰り返しを避ける代名詞。比較対象をそろえる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "that 節の2つ並び",
+      "text": "and の後にも that があるので、found の目的語が2つだと確認できる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Costs are often lower as well, because a home does not require round-the-clock hospital staffing.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Costs",
+      "ja": "費用は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "lower",
+      "ja": "より安い"
+     },
+     {
+      "role": "M",
+      "en": "as well,",
+      "ja": "同様に"
+     },
+     {
+      "role": "M",
+      "en": "because a home does not require round-the-clock hospital staffing.",
+      "ja": "自宅では病院のような24時間の人員配置が要らないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "a home",
+        "ja": "自宅は"
+       },
+       {
+        "role": "V",
+        "en": "does not require",
+        "ja": "必要としない"
+       },
+       {
+        "role": "O",
+        "en": "round-the-clock hospital staffing",
+        "ja": "24時間体制の病院の人員配置を",
+        "children": [
+         {
+          "role": "M",
+          "en": "round-the-clock",
+          "ja": "24時間の",
+          "note": "ハイフンで結んだ形容詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節 SVC + as well(〜も)+ because 節。lower は前の利点に並ぶ追加の利点。",
+    "ja": "また費用も安くなることが多い。自宅では病院のように24時間体制で人を配置する必要がないからだ。",
+    "points": [
+     {
+      "label": "as well",
+      "text": "「同様に・も」。文末に置くと前の内容に追加する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "staffing",
+      "text": "staff(職員を配置する)の -ing 形が「人員配置」という名詞になった",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Families often say that they feel more in control at home, since they can ask questions of the nurses without the pressure of a busy ward.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Families",
+      "ja": "家族は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that they feel more in control at home,",
+      "ja": "家ではより状況を把握できていると感じると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "家族は"
+       },
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる"
+       },
+       {
+        "role": "C",
+        "en": "more in control",
+        "ja": "より主導権を握っている"
+       },
+       {
+        "role": "M",
+        "en": "at home",
+        "ja": "自宅で"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since they can ask questions of the nurses without the pressure of a busy ward.",
+      "ja": "忙しい病棟の重圧なしに看護師に質問できるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "can ask",
+        "ja": "尋ねることができる"
+       },
+       {
+        "role": "O",
+        "en": "questions",
+        "ja": "質問を"
+       },
+       {
+        "role": "M",
+        "en": "of the nurses",
+        "ja": "看護師に",
+        "note": "ask A of B の形"
+       },
+       {
+        "role": "M",
+        "en": "without the pressure of a busy ward",
+        "ja": "忙しい病棟の圧迫なしに",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a busy ward",
+          "ja": "忙しい病棟の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that 節の後に理由の since 節。ask questions of B は ask B questions と同じ意味。",
+    "ja": "家族は、忙しい病棟のような気兼ねなしに看護師に質問できるので、自宅のほうが自分たちで状況を握れていると感じる、とよく言う。",
+    "points": [
+     {
+      "label": "in control",
+      "text": "前置詞 + 名詞が形容詞のように働き「掌握している」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "ask a question of 人",
+      "text": "ask 人 a question の別の形。人の前に of を置く",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The model has limits, however.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The model",
+      "ja": "この方式は"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "limits,",
+      "ja": "限界を"
+     },
+     {
+      "role": "M",
+      "en": "however.",
+      "ja": "しかしながら"
+     }
+    ],
+    "structure": "短い単文。however を文末に置き、ここから話題が利点から限界へ移る。",
+    "ja": "しかし、この方式には限界もある。",
+    "points": [
+     {
+      "label": "文末の however",
+      "text": "接続副詞は文頭だけでなく文中・文末にも置ける",
+      "chapter": "adverb"
+     },
+     {
+      "label": "limits の複数形",
+      "text": "「制約・限界」がいくつかあることを示し、次の文以降で具体化する",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Only patients whose condition is stable enough, who live reasonably close to the hospital, and who have a safe home with a working telephone can take part.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Only patients whose condition is stable enough, who live reasonably close to the hospital, and who have a safe home with a working telephone",
+      "ja": "状態が十分安定し、病院にほどよく近く、電話が使える安全な家がある患者だけが",
+      "children": [
+       {
+        "role": "M",
+        "en": "Only",
+        "ja": "〜だけ",
+        "note": "patients を限定"
+       },
+       {
+        "role": "M",
+        "en": "whose condition is stable enough",
+        "ja": "容態が十分に安定している",
+        "note": "patients を修飾する1つ目の節",
+        "children": [
+         {
+          "role": "S",
+          "en": "whose condition",
+          "ja": "その患者の容態が"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "stable enough",
+          "ja": "十分に安定している"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "who live reasonably close to the hospital",
+        "ja": "病院にまずまず近くに住んでいる",
+        "note": "2つ目の節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "住む"
+         },
+         {
+          "role": "M",
+          "en": "reasonably close to the hospital",
+          "ja": "病院にそこそこ近く"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "who have a safe home with a working telephone",
+        "ja": "使える電話のある安全な家を持つ",
+        "note": "3つ目の節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "a safe home with a working telephone",
+          "ja": "通じる電話のある安全な住まいを",
+          "children": [
+           {
+            "role": "M",
+            "en": "with a working telephone",
+            "ja": "使える電話を備えた",
+            "note": "home を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can take part.",
+      "ja": "参加できる"
+     }
+    ],
+    "structure": "主語が非常に長く、patients に whose / who / who の3つの関係詞節が付く。最後の can take part が述語。どこまでが主語かを確認するのがポイント。",
+    "ja": "参加できるのは、容態が十分に安定していて、病院からそれほど遠くない場所に住み、使える電話のある安全な住居を持つ患者だけである。",
+    "points": [
+     {
+      "label": "所有格の関係代名詞 whose",
+      "text": "「その患者の容態」。whose + 名詞で節の主語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "enough の位置",
+      "text": "形容詞の後に置いて stable enough「十分安定している」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Those who live alone may struggle, since family members often need to help with simple daily tasks.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who live alone",
+      "ja": "一人暮らしの人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who live alone",
+        "ja": "一人で暮らしている",
+        "note": "Those を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "暮らす"
+         },
+         {
+          "role": "C",
+          "en": "alone",
+          "ja": "一人で",
+          "note": "様子を表す"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may struggle,",
+      "ja": "苦労するかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "since family members often need to help with simple daily tasks.",
+      "ja": "家族が日常の簡単な用事を手伝う必要があることが多いので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "family members",
+        "ja": "家族が"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "need to help",
+        "ja": "手伝う必要がある"
+       },
+       {
+        "role": "M",
+        "en": "with simple daily tasks",
+        "ja": "簡単な日々の作業を"
+       }
+      ]
+     }
+    ],
+    "structure": "Those who ...(〜する人々)+ may struggle + 理由の since 節。help with は「〜を手伝う」。",
+    "ja": "一人暮らしの人は苦労するかもしれない。家族が日常のちょっとした用事を手伝わなければならないことが多いからだ。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」。先行詞の those と who の組",
+      "chapter": "relative"
+     },
+     {
+      "label": "help with",
+      "text": "help with A で「A の手伝いをする」。人を手伝うときは help 人 with A",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some doctors also worry that moving care away from the hospital could make it harder to respond to sudden emergencies, although the programs usually include a plan for returning patients quickly.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some doctors",
+      "ja": "一部の医師は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that moving care away from the hospital could make it harder to respond to sudden emergencies,",
+      "ja": "治療を病院の外に移すと急な緊急事態への対応が難しくなりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "moving care away from the hospital",
+        "ja": "治療を病院から離すことは",
+        "note": "動名詞句",
+        "children": [
+         {
+          "role": "V",
+          "en": "moving",
+          "ja": "移すこと"
+         },
+         {
+          "role": "O",
+          "en": "care",
+          "ja": "治療を"
+         },
+         {
+          "role": "M",
+          "en": "away from the hospital",
+          "ja": "病院から"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could make",
+        "ja": "しうる"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "それを",
+        "note": "後ろの to 不定詞を指す形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "harder",
+        "ja": "より難しく"
+       },
+       {
+        "role": "真O",
+        "en": "to respond to sudden emergencies",
+        "ja": "急な緊急事態に対応することを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although the programs usually include a plan for returning patients quickly.",
+      "ja": "ただし制度には通常、患者を急いで戻す計画が含まれる",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "the programs",
+        "ja": "制度は"
+       },
+       {
+        "role": "M",
+        "en": "usually",
+        "ja": "たいてい"
+       },
+       {
+        "role": "V",
+        "en": "include",
+        "ja": "含む"
+       },
+       {
+        "role": "O",
+        "en": "a plan for returning patients quickly",
+        "ja": "患者を素早く戻すための計画を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for returning patients quickly",
+          "ja": "患者を急いで戻すための",
+          "note": "plan を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry that 節の中は動名詞句が主語で、make it C to do(形式目的語)の第5文型。文末の although 節が心配を一部打ち消す。",
+    "ja": "病院の外に治療を移すと急な緊急事態への対応が難しくなるのではないかと心配する医師もいる。もっとも、制度には通常、患者をすぐに病院へ戻す計画が用意されている。",
+    "points": [
+     {
+      "label": "make it + 形容詞 + to do",
+      "text": "it は後ろの to 以下を指す形式目的語。「〜するのを…にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "worry that",
+      "text": "「〜ということを心配する」。that 節が心配の中身",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Patients are also given a number to call at any hour, and a nurse can arrive within an hour if their condition changes.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "are also given",
+      "ja": "与えられる"
+     },
+     {
+      "role": "O",
+      "en": "a number to call at any hour,",
+      "ja": "何時でもかけられる電話番号を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to call at any hour",
+        "ja": "いつでもかけるための",
+        "note": "number を修飾する形容詞的用法",
+        "children": [
+         {
+          "role": "M",
+          "en": "at any hour",
+          "ja": "どんな時刻にも"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a nurse",
+      "ja": "看護師は"
+     },
+     {
+      "role": "V",
+      "en": "can arrive",
+      "ja": "到着できる"
+     },
+     {
+      "role": "M",
+      "en": "within an hour",
+      "ja": "1時間以内に"
+     },
+     {
+      "role": "M",
+      "en": "if their condition changes.",
+      "ja": "患者の容態が変わった場合",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "their condition",
+        "ja": "患者の容態が"
+       },
+       {
+        "role": "V",
+        "en": "changes",
+        "ja": "変化する"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は give 人 物の受動態(Patients are given a number)。後半は別の主語 a nurse の文で、if 節が条件。",
+    "ja": "患者には何時でも電話できる番号も渡され、容態に変化があれば看護師が1時間以内に駆けつけられる。",
+    "points": [
+     {
+      "label": "第4文型の受動態",
+      "text": "人を主語にした be given + 物 の形。O はそのまま残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "条件節の現在形",
+      "text": "if their condition changes は未来のことでも現在形",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Hospitals face practical obstacles too.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hospitals",
+      "ja": "病院は"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面する"
+     },
+     {
+      "role": "O",
+      "en": "practical obstacles",
+      "ja": "実務上の障害に"
+     },
+     {
+      "role": "M",
+      "en": "too.",
+      "ja": "また"
+     }
+    ],
+    "structure": "単文。too で患者側の限界に続き、病院側の問題を追加する。",
+    "ja": "病院の側にも実務上の障害がある。",
+    "points": [
+     {
+      "label": "face の他動詞",
+      "text": "「〜に直面する」。face to とは言わない",
+      "chapter": "verb"
+     },
+     {
+      "label": "too の位置",
+      "text": "文末で「〜も」。also より口語的な追加",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Insurance rules in many places were written with hospital stays in mind, so payment for home care can be uncertain, and staff must be trained to work in unfamiliar surroundings.",
+    "pattern": "SV + SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Insurance rules in many places",
+      "ja": "多くの地域の保険の規則は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in many places",
+        "ja": "多くの地域の",
+        "note": "rules を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were written",
+      "ja": "書かれた"
+     },
+     {
+      "role": "M",
+      "en": "with hospital stays in mind,",
+      "ja": "入院を念頭に置いて",
+      "children": [
+       {
+        "role": "M",
+        "en": "hospital stays",
+        "ja": "入院を",
+        "note": "with O C の付帯状況の O"
+       },
+       {
+        "role": "C",
+        "en": "in mind",
+        "ja": "念頭に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "payment for home care",
+      "ja": "在宅治療への支払いは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for home care",
+        "ja": "在宅治療の",
+        "note": "payment の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜でありうる"
+     },
+     {
+      "role": "C",
+      "en": "uncertain,",
+      "ja": "不確かな"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "staff",
+      "ja": "職員は"
+     },
+     {
+      "role": "V",
+      "en": "must be trained",
+      "ja": "訓練されなければならない"
+     },
+     {
+      "role": "M",
+      "en": "to work in unfamiliar surroundings.",
+      "ja": "慣れない環境で働けるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to work",
+        "ja": "働くために"
+       },
+       {
+        "role": "M",
+        "en": "in unfamiliar surroundings",
+        "ja": "不慣れな環境で"
+       }
+      ]
+     }
+    ],
+    "structure": "so で「規則が入院前提だから支払いが不確実」と因果をつなぎ、and でさらに職員の訓練を追加する。with A in mind は「A を念頭に」。",
+    "ja": "多くの地域の保険の規則は入院を想定して作られているため、在宅治療の支払いがどうなるかは不確かなことがあり、職員には不慣れな環境で働くための訓練も必要になる。",
+    "points": [
+     {
+      "label": "付帯状況の with O C",
+      "text": "with hospital stays in mind で「入院を頭に置いた状態で」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "助動詞を含む受動態",
+      "text": "must be trained は「訓練されなければならない」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "The programs that have succeeded tend to start small, choose conditions carefully, and measure their results before expanding to more patients.",
+    "pattern": "SVC + SVO + SVO(主語を共有)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The programs that have succeeded",
+      "ja": "成功した制度は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that have succeeded",
+        "ja": "成功してきた",
+        "note": "programs を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "have succeeded",
+          "ja": "成功してきた"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tend to start",
+      "ja": "始める傾向がある"
+     },
+     {
+      "role": "C",
+      "en": "small,",
+      "ja": "小さく"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選び"
+     },
+     {
+      "role": "O",
+      "en": "conditions",
+      "ja": "対象の病気を"
+     },
+     {
+      "role": "M",
+      "en": "carefully,",
+      "ja": "慎重に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "measure",
+      "ja": "測定する"
+     },
+     {
+      "role": "O",
+      "en": "their results",
+      "ja": "自分たちの成果を"
+     },
+     {
+      "role": "M",
+      "en": "before expanding to more patients.",
+      "ja": "患者数を広げる前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "V",
+        "en": "expanding",
+        "ja": "拡大すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "M",
+        "en": "to more patients",
+        "ja": "より多くの患者へ"
+       }
+      ]
+     }
+    ],
+    "structure": "tend to が start, choose, measure の3つにかかる並列。start small は「小規模に始める」。最後の before は前置詞的に動名詞をとる。",
+    "ja": "成功している制度は、小さく始め、対象の病気を慎重に選び、患者を増やす前に成果を測定する傾向がある。",
+    "points": [
+     {
+      "label": "start small",
+      "text": "small は形容詞が様子を表して「小規模に始める」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "to の共有",
+      "text": "tend to start, choose, and measure で to は1回だけ",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Hospitals also need extra drivers, equipment storage, and technology to monitor patients from a distance, which add to the start-up costs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hospitals",
+      "ja": "病院は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "need",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "extra drivers, equipment storage, and technology to monitor patients from a distance,",
+      "ja": "追加の運転手、機器の保管場所、遠隔で患者を見守る技術を",
+      "children": [
+       {
+        "role": "M",
+        "en": "extra",
+        "ja": "追加の",
+        "note": "drivers を修飾"
+       },
+       {
+        "role": "M",
+        "en": "to monitor patients from a distance",
+        "ja": "遠くから患者を監視するための",
+        "note": "technology を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "monitor",
+          "ja": "監視する"
+         },
+         {
+          "role": "O",
+          "en": "patients",
+          "ja": "患者を"
+         },
+         {
+          "role": "M",
+          "en": "from a distance",
+          "ja": "離れた場所から"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which add to the start-up costs.",
+      "ja": "それらは初期費用を増やす",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは",
+        "note": "先行詞は3つの必要物"
+       },
+       {
+        "role": "V",
+        "en": "add to",
+        "ja": "増やす"
+       },
+       {
+        "role": "O",
+        "en": "the start-up costs",
+        "ja": "開始時の費用を"
+       }
+      ]
+     }
+    ],
+    "structure": "need の目的語が3つの並列。コンマ後の which はそれら全部を受けるので add は複数の形。",
+    "ja": "病院には、追加の運転手、機器の保管場所、遠隔で患者を見守る技術も必要で、これらは導入時の費用を押し上げる。",
+    "points": [
+     {
+      "label": "add to",
+      "text": "「〜を増やす」。add A to B(A を B に加える)とは別の使い方",
+      "chapter": "preposition"
+     },
+     {
+      "label": "コンマ + which の複数受け",
+      "text": "3つの名詞をまとめて受けるので add(-s なし)",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The idea does not replace hospitals; it changes who needs them.",
+    "pattern": "SVO + SVO(セミコロンでつなぐ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考え方は"
+     },
+     {
+      "role": "V",
+      "en": "does not replace",
+      "ja": "取って代わらない"
+     },
+     {
+      "role": "O",
+      "en": "hospitals;",
+      "ja": "病院に"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "changes",
+      "ja": "変える"
+     },
+     {
+      "role": "O",
+      "en": "who needs them.",
+      "ja": "誰が病院を必要とするかを",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "誰が"
+       },
+       {
+        "role": "V",
+        "en": "needs",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "病院を"
+       }
+      ]
+     }
+    ],
+    "structure": "セミコロンが but に近い役割で、「置き換えるのではなく、対象を変える」と言い直す。2つ目の O は疑問詞 who の節。",
+    "ja": "この考えは病院に取って代わるものではなく、病院を必要とする人が誰かを変えるものである。",
+    "points": [
+     {
+      "label": "セミコロン",
+      "text": "2つの文を密接につなぎ、対比や言い換えを示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "who が主語の名詞節",
+      "text": "who needs them は「誰がそれを必要とするか」という目的語",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "If more patients can recover safely at home, hospital beds can be kept for the most seriously ill, and this may turn out to be the greatest benefit of all.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If more patients can recover safely at home,",
+      "ja": "多くの患者が自宅で安全に回復できるなら",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "more patients",
+        "ja": "より多くの患者が"
+       },
+       {
+        "role": "V",
+        "en": "can recover",
+        "ja": "回復できる"
+       },
+       {
+        "role": "M",
+        "en": "safely",
+        "ja": "安全に"
+       },
+       {
+        "role": "M",
+        "en": "at home",
+        "ja": "自宅で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "hospital beds",
+      "ja": "病床は"
+     },
+     {
+      "role": "V",
+      "en": "can be kept",
+      "ja": "確保しておける"
+     },
+     {
+      "role": "M",
+      "en": "for the most seriously ill,",
+      "ja": "最も重症の人のために",
+      "children": [
+       {
+        "role": "O",
+        "en": "the most seriously ill",
+        "ja": "最も重い病の人々"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "this",
+      "ja": "このことは"
+     },
+     {
+      "role": "V",
+      "en": "may turn out",
+      "ja": "判明するかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "to be the greatest benefit of all.",
+      "ja": "すべての中で最大の利益であると",
+      "children": [
+       {
+        "role": "V",
+        "en": "to be",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "the greatest benefit of all",
+        "ja": "全体の中で最大の利点",
+        "children": [
+         {
+          "role": "M",
+          "en": "of all",
+          "ja": "すべての中で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "If 節 + 受動態の主節に、and で結論を足す。the most seriously ill は the + 形容詞で「〜な人々」。",
+    "ja": "より多くの患者が自宅で安全に回復できれば、病床は最も重症の患者のために残しておける。そしてこれが何より大きな利点だとわかるかもしれない。",
+    "points": [
+     {
+      "label": "the + 形容詞",
+      "text": "the ill で「病人たち」。複数の人を表す",
+      "chapter": "adjective"
+     },
+     {
+      "label": "turn out to be",
+      "text": "「結果として〜だとわかる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Whether the model spreads widely will depend largely on how insurers and governments decide to pay for it.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether the model spreads widely",
+      "ja": "この方式が広く普及するかどうかは",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whether",
+        "ja": "〜かどうか",
+        "note": "名詞節が主語"
+       },
+       {
+        "role": "S",
+        "en": "the model",
+        "ja": "この方式が"
+       },
+       {
+        "role": "V",
+        "en": "spreads",
+        "ja": "広まる"
+       },
+       {
+        "role": "M",
+        "en": "widely",
+        "ja": "広く"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "will depend",
+      "ja": "左右されるだろう"
+     },
+     {
+      "role": "M",
+      "en": "largely",
+      "ja": "大部分は"
+     },
+     {
+      "role": "M",
+      "en": "on how insurers and governments decide to pay for it.",
+      "ja": "保険会社と政府がその費用をどう支払うと決めるかに",
+      "children": [
+       {
+        "role": "O",
+        "en": "how insurers and governments decide to pay for it",
+        "ja": "どのように支払うと決めるか",
+        "note": "前置詞 on の目的語",
+        "children": [
+         {
+          "role": "接",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "insurers and governments",
+          "ja": "保険会社と政府が"
+         },
+         {
+          "role": "V",
+          "en": "decide to pay for",
+          "ja": "支払うと決める"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Whether 節が主語、depend on の後が how 節。名詞節2つがこの文の骨組み。",
+    "ja": "この方式が広く普及するかどうかは、保険会社と政府がその費用の支払い方をどう決めるかに大きくかかっている。",
+    "points": [
+     {
+      "label": "whether 節が主語",
+      "text": "「〜かどうか」。三人称単数扱い。whether 節の中の spreads は未来でも現在形ではなく、ここは will depend が未来を担う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "depend on + 疑問詞節",
+      "text": "on の目的語に how の節をとる",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

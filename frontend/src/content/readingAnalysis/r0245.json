@@ -1,0 +1,1636 @@
+{
+ "id": "r0245",
+ "paragraphs": [
+  [
+   {
+    "en": "In the past, embarrassing information about a person, such as an old newspaper report of a minor crime, would gradually be forgotten as the paper copies were thrown away.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the past,",
+      "ja": "かつては、"
+     },
+     {
+      "role": "S",
+      "en": "embarrassing information about a person,",
+      "ja": "ある人についての恥ずかしい情報は",
+      "children": [
+       {
+        "role": "M",
+        "en": "about a person",
+        "ja": "個人に関する"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "such as an old newspaper report of a minor crime,",
+      "ja": "軽い犯罪を報じた古い新聞記事のような",
+      "note": "information の具体例",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a minor crime",
+        "ja": "軽微な犯罪の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "would gradually be forgotten",
+      "ja": "次第に忘れられていったものだ"
+     },
+     {
+      "role": "M",
+      "en": "as the paper copies were thrown away.",
+      "ja": "紙の新聞が捨てられるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "the paper copies",
+        "ja": "紙の現物が"
+       },
+       {
+        "role": "V",
+        "en": "were thrown away",
+        "ja": "捨てられた"
+       }
+      ]
+     }
+    ],
+    "structure": "主語と動詞の間に such as の例が入る。would は「過去にはよく〜したものだ」の意味。",
+    "ja": "かつては、軽犯罪を報じた古い新聞記事のような、ある人にとって恥ずかしい情報は、紙面が捨てられるとともに次第に忘れられていった。",
+    "points": [
+     {
+      "label": "過去の習慣の would",
+      "text": "used to に近く、昔はそういうことが繰り返し起こった",
+      "chapter": "modal"
+     },
+     {
+      "label": "句動詞の受動態",
+      "text": "throw away の受動態でも away は残る",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "The internet has changed this.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The internet",
+      "ja": "インターネットが"
+     },
+     {
+      "role": "V",
+      "en": "has changed",
+      "ja": "変えた"
+     },
+     {
+      "role": "O",
+      "en": "this.",
+      "ja": "この状況を"
+     }
+    ],
+    "structure": "this は前文の「自然に忘れられる」仕組み全体。短い1文で段落の転換点を作る。",
+    "ja": "インターネットがこれを一変させた。",
+    "points": [
+     {
+      "label": "this の指すもの",
+      "text": "単語ではなく直前の文の内容全体を受ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "現在完了の結果",
+      "text": "変化が起こり、今もその状態だという意味",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Today, a simple online search can bring up articles and photos from many years ago, and this information can affect a person's chances of finding a job or renting an apartment.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "a simple online search",
+      "ja": "ちょっとしたネット検索で"
+     },
+     {
+      "role": "V",
+      "en": "can bring up",
+      "ja": "表示することができる"
+     },
+     {
+      "role": "O",
+      "en": "articles and photos from many years ago,",
+      "ja": "何年も前の記事や写真を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from many years ago",
+        "ja": "何年も昔の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "this information",
+      "ja": "こうした情報は"
+     },
+     {
+      "role": "V",
+      "en": "can affect",
+      "ja": "影響しうる"
+     },
+     {
+      "role": "O",
+      "en": "a person's chances of finding a job or renting an apartment.",
+      "ja": "仕事を見つけたり部屋を借りたりできる見込みに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of finding a job or renting an apartment",
+        "ja": "就職や部屋を借りることの",
+        "children": [
+         {
+          "role": "V",
+          "en": "finding",
+          "ja": "見つけること"
+         },
+         {
+          "role": "O",
+          "en": "a job",
+          "ja": "職を"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "renting",
+          "ja": "借りること"
+         },
+         {
+          "role": "O",
+          "en": "an apartment",
+          "ja": "アパートを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は検索ができること、後半はそれが生活に及ぼす影響。chances of の後に動名詞2つ。",
+    "ja": "今では簡単な検索で何年も前の記事や写真が出てきて、その情報が就職や住居を借りる可能性に影響することもある。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "「検索は〜を持ち出せる」は「検索すれば〜が出てくる」と訳す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "chances of -ing",
+      "text": "「〜する見込み」。複数形の chances がよく使われる",
+      "chapter": "noun"
+     },
+     {
+      "label": "bring up",
+      "text": "「(画面に)呼び出す」。子を育てる意味の bring up と区別",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In response, some people have argued that individuals should have a \"right to be forgotten\"—that is, the right to ask search engines to remove links to outdated or irrelevant information about them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対し、"
+     },
+     {
+      "role": "S",
+      "en": "some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "have argued",
+      "ja": "主張してきた"
+     },
+     {
+      "role": "O",
+      "en": "that individuals should have a \"right to be forgotten\"—that is, the right to ask search engines to remove links to outdated or irrelevant information about them.",
+      "ja": "個人は「忘れられる権利」、つまり自分に関する古くなった情報や無関係な情報へのリンクの削除を検索エンジンに求める権利を持つべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "individuals",
+        "ja": "個人は"
+       },
+       {
+        "role": "V",
+        "en": "should have",
+        "ja": "持つべきだ"
+       },
+       {
+        "role": "O",
+        "en": "a \"right to be forgotten\"",
+        "ja": "「忘れられる権利」を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to be forgotten",
+          "ja": "忘れてもらうという",
+          "note": "right の内容を示す不定詞(受動態)"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "—that is, the right to ask search engines to remove links to outdated or irrelevant information about them",
+        "ja": "すなわち、検索エンジンにリンク削除を求める権利",
+        "note": "直前の用語の定義",
+        "children": [
+         {
+          "role": "M",
+          "en": "to ask search engines to remove links to outdated or irrelevant information about them",
+          "ja": "検索会社にリンクを消すよう頼む",
+          "note": "right の内容",
+          "children": [
+           {
+            "role": "V",
+            "en": "to ask",
+            "ja": "依頼する"
+           },
+           {
+            "role": "O",
+            "en": "search engines",
+            "ja": "検索エンジンに"
+           },
+           {
+            "role": "C",
+            "en": "to remove links",
+            "ja": "リンクを削除するように"
+           },
+           {
+            "role": "M",
+            "en": "to outdated or irrelevant information about them",
+            "ja": "自分についての古いまたは無関係な情報への"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ダッシュ以下の that is が「忘れられる権利」を定義し直す。ask O to do の後の links to ... の to は前置詞。",
+    "ja": "これに対して、個人には「忘れられる権利」、すなわち自分に関する古い情報や関係のない情報へのリンクを削除するよう検索エンジンに求める権利があるべきだと主張する人々がいる。",
+    "points": [
+     {
+      "label": "that is の言い換え",
+      "text": "「すなわち」。難しい用語の直後で定義を与える合図",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "to be forgotten",
+      "text": "不定詞の受動態。「忘れられる」権利",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "links to",
+      "text": "「〜へのリンク」の to は前置詞で、後ろは名詞",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The idea gained legal recognition in 2014, when the highest court of the European Union ruled in a case brought by a Spanish man.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "gained",
+      "ja": "得た"
+     },
+     {
+      "role": "O",
+      "en": "legal recognition",
+      "ja": "法的な承認を"
+     },
+     {
+      "role": "M",
+      "en": "in 2014,",
+      "ja": "2014年に"
+     },
+     {
+      "role": "M",
+      "en": "when the highest court of the European Union ruled in a case brought by a Spanish man.",
+      "ja": "その年、欧州連合の最高裁判所が、あるスペイン人男性が起こした訴訟で判決を下した",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "そのとき",
+        "note": "2014 を補足する関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "the highest court of the European Union",
+        "ja": "EUの最高裁判所が"
+       },
+       {
+        "role": "V",
+        "en": "ruled",
+        "ja": "判決を下した"
+       },
+       {
+        "role": "M",
+        "en": "in a case brought by a Spanish man",
+        "ja": "スペイン人男性が起こした裁判で",
+        "children": [
+         {
+          "role": "M",
+          "en": "brought by a Spanish man",
+          "ja": "スペインの男性が提起した",
+          "note": "case を修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+when が 2014 年の出来事を説明する。brought は ruled より後ろで case を修飾する分詞。",
+    "ja": "この考えは2014年に法的に認められた。この年、欧州連合の最高裁判所が、あるスペイン人男性の起こした訴訟で判決を下したのである。",
+    "points": [
+     {
+      "label": "非制限の関係副詞 when",
+      "text": "「そしてその年に」と前から訳し下ろす",
+      "chapter": "relative"
+     },
+     {
+      "label": "bring a case",
+      "text": "「訴訟を起こす」。brought は過去分詞で後置修飾",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Years earlier, a newspaper had published a notice that his house was being sold to pay his debts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Years earlier,",
+      "ja": "その何年も前に、"
+     },
+     {
+      "role": "S",
+      "en": "a newspaper",
+      "ja": "ある新聞が"
+     },
+     {
+      "role": "V",
+      "en": "had published",
+      "ja": "掲載していた"
+     },
+     {
+      "role": "O",
+      "en": "a notice that his house was being sold to pay his debts.",
+      "ja": "彼の家が借金返済のために売りに出されている、という公告を",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that his house was being sold to pay his debts",
+        "ja": "借金を払うため自宅が売却されるという",
+        "note": "notice の内容(同格の that)",
+        "children": [
+         {
+          "role": "S",
+          "en": "his house",
+          "ja": "彼の家が"
+         },
+         {
+          "role": "V",
+          "en": "was being sold",
+          "ja": "売られようとしていた"
+         },
+         {
+          "role": "M",
+          "en": "to pay his debts",
+          "ja": "負債を返すために",
+          "children": [
+           {
+            "role": "V",
+            "en": "to pay",
+            "ja": "支払う"
+           },
+           {
+            "role": "O",
+            "en": "his debts",
+            "ja": "彼の借金を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "notice の後の that は同格。had published は前文の2014年の判決よりも前の出来事。",
+    "ja": "その何年も前に、ある新聞が、借金の返済のために彼の自宅が売りに出されているという公告を掲載していた。",
+    "points": [
+     {
+      "label": "過去完了",
+      "text": "基準の過去(判決)よりさらに前の出来事を had + 過去分詞で表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "進行形の受動態",
+      "text": "was being sold は「売却の手続き中だった」",
+      "chapter": "voice"
+     },
+     {
+      "label": "notice",
+      "text": "「注意する」ではなく名詞の「公告」",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "Although he had long since repaid the money, the notice still appeared whenever someone searched for his name.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although he had long since repaid the money,",
+      "ja": "彼はとうの昔にその金を返していたのに、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "he",
+        "ja": "彼は"
+       },
+       {
+        "role": "V",
+        "en": "had long since repaid",
+        "ja": "とうに返済し終えていた",
+        "note": "long since が had と過去分詞の間に入る"
+       },
+       {
+        "role": "O",
+        "en": "the money",
+        "ja": "その金を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the notice",
+      "ja": "その公告は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "依然として"
+     },
+     {
+      "role": "V",
+      "en": "appeared",
+      "ja": "表示された"
+     },
+     {
+      "role": "M",
+      "en": "whenever someone searched for his name.",
+      "ja": "誰かが彼の名前を検索するたびに",
+      "children": [
+       {
+        "role": "接",
+        "en": "whenever",
+        "ja": "〜するときはいつでも"
+       },
+       {
+        "role": "S",
+        "en": "someone",
+        "ja": "誰かが"
+       },
+       {
+        "role": "V",
+        "en": "searched for",
+        "ja": "検索した"
+       },
+       {
+        "role": "O",
+        "en": "his name",
+        "ja": "彼の名前を"
+       }
+      ]
+     }
+    ],
+    "structure": "譲歩節(過去完了)と主節(過去形)の時間差に注意。still が「返済後もなお」を強調する。",
+    "ja": "彼はとっくにその借金を返し終えていたにもかかわらず、誰かが彼の名前を検索するたびに、その公告はなお表示された。",
+    "points": [
+     {
+      "label": "long since",
+      "text": "「ずっと以前に」。had とともに、返済が昔の話だと示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "whenever",
+      "text": "every time と同じ「〜するたびに」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "search for",
+      "text": "「〜を探す」。search O(Oの中を探す)と区別する",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The court decided that search engines could be required to remove such links when the information was no longer relevant, as long as there was no strong public interest in keeping it available.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The court",
+      "ja": "裁判所は"
+     },
+     {
+      "role": "V",
+      "en": "decided",
+      "ja": "判断した"
+     },
+     {
+      "role": "O",
+      "en": "that search engines could be required to remove such links when the information was no longer relevant, as long as there was no strong public interest in keeping it available.",
+      "ja": "その情報がもはや関連性を持たず、公開し続ける強い公益がない限り、検索エンジンはそのリンクの削除を義務づけられうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "search engines",
+        "ja": "検索エンジンは"
+       },
+       {
+        "role": "V",
+        "en": "could be required",
+        "ja": "求められうる"
+       },
+       {
+        "role": "M",
+        "en": "to remove such links",
+        "ja": "そうしたリンクを削除するよう",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remove",
+          "ja": "削除する"
+         },
+         {
+          "role": "O",
+          "en": "such links",
+          "ja": "そのようなリンクを"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "when the information was no longer relevant",
+        "ja": "情報がもう適切でなくなった場合には",
+        "children": [
+         {
+          "role": "S",
+          "en": "the information",
+          "ja": "その情報が"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "だった"
+         },
+         {
+          "role": "C",
+          "en": "no longer relevant",
+          "ja": "もはや関連がない"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "as long as there was no strong public interest in keeping it available",
+        "ja": "公開を続ける大きな公益がない限り",
+        "children": [
+         {
+          "role": "接",
+          "en": "as long as",
+          "ja": "〜である限り"
+         },
+         {
+          "role": "V",
+          "en": "there was",
+          "ja": "存在した"
+         },
+         {
+          "role": "S",
+          "en": "no strong public interest",
+          "ja": "強い公共の利益が(ない)"
+         },
+         {
+          "role": "M",
+          "en": "in keeping it available",
+          "ja": "それを閲覧可能にしておくことに",
+          "children": [
+           {
+            "role": "V",
+            "en": "keeping",
+            "ja": "保つこと"
+           },
+           {
+            "role": "O",
+            "en": "it",
+            "ja": "それを"
+           },
+           {
+            "role": "C",
+            "en": "available",
+            "ja": "利用可能に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節に when の条件と as long as の制限が続く。2つの条件がそろって初めて削除義務が生じる。",
+    "ja": "裁判所は、情報がもはや適切でなく、公開し続ける強い公益がなければ、検索エンジンはそうしたリンクの削除を義務づけられうると判断した。",
+    "points": [
+     {
+      "label": "as long as",
+      "text": "「〜である限り」という条件。ただし書きとして重要",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "interest の意味",
+      "text": "「興味」ではなく「利益」。public interest は公益",
+      "chapter": "noun"
+     },
+     {
+      "label": "keep O C",
+      "text": "keep it available は「それを見られる状態にしておく」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Since then, search companies have received millions of removal requests from people in Europe.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Since then,",
+      "ja": "それ以来、"
+     },
+     {
+      "role": "S",
+      "en": "search companies",
+      "ja": "検索会社は"
+     },
+     {
+      "role": "V",
+      "en": "have received",
+      "ja": "受け取ってきた"
+     },
+     {
+      "role": "O",
+      "en": "millions of removal requests from people in Europe.",
+      "ja": "ヨーロッパの人々から何百万件もの削除要請を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from people in Europe",
+        "ja": "欧州の人々からの"
+       }
+      ]
+     }
+    ],
+    "structure": "Since then は現在完了とセット。then は2014年の判決の時。",
+    "ja": "それ以来、検索会社はヨーロッパの人々から何百万件もの削除依頼を受けてきた。",
+    "points": [
+     {
+      "label": "since then と現在完了",
+      "text": "過去のある時点から今まで続く",
+      "chapter": "tense"
+     },
+     {
+      "label": "removal requests",
+      "text": "「削除の要請」。名詞2つを重ねて前の名詞が内容を表す",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters see the ruling as an important protection of privacy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見ている"
+     },
+     {
+      "role": "O",
+      "en": "the ruling",
+      "ja": "その判決を"
+     },
+     {
+      "role": "M",
+      "en": "as an important protection of privacy.",
+      "ja": "重要なプライバシー保護として",
+      "children": [
+       {
+        "role": "M",
+        "en": "of privacy",
+        "ja": "プライバシーの"
+       }
+      ]
+     }
+    ],
+    "structure": "see A as B。第3段落の主題文で、賛成側の立場が始まる。",
+    "ja": "支持者は、この判決をプライバシーを守る重要な手立てとみている。",
+    "points": [
+     {
+      "label": "see A as B",
+      "text": "「AをBとみなす」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "ruling",
+      "text": "rule(判決を下す)の名詞形で「判決・裁定」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They argue that people change over time and deserve the opportunity to move on from past mistakes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that people change over time and deserve the opportunity to move on from past mistakes.",
+      "ja": "人は時とともに変わるもので、過去の過ちから先へ進む機会を与えられるべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人は"
+       },
+       {
+        "role": "V",
+        "en": "change",
+        "ja": "変わる"
+       },
+       {
+        "role": "M",
+        "en": "over time",
+        "ja": "時とともに"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "deserve",
+        "ja": "値する"
+       },
+       {
+        "role": "O",
+        "en": "the opportunity to move on from past mistakes",
+        "ja": "過去の失敗を乗り越えて進む機会に",
+        "children": [
+         {
+          "role": "M",
+          "en": "to move on from past mistakes",
+          "ja": "過去の過ちから前に進む",
+          "note": "opportunity を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語 people に change と deserve の2つの動詞。opportunity の内容を不定詞が示す。",
+    "ja": "人は時とともに変わるのであり、過去の過ちを乗り越えて前に進む機会を得るに値する、というのが彼らの主張だ。",
+    "points": [
+     {
+      "label": "deserve",
+      "text": "「〜を受けるに値する」。目的語に名詞や to 不定詞をとる",
+      "chapter": "verb"
+     },
+     {
+      "label": "move on",
+      "text": "「先に進む」。from で離れる対象を示す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Without such a right, they say, a single error could follow a person for the rest of his or her life, even after the person has paid for it in full.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Without such a right,",
+      "ja": "そのような権利がなければ、",
+      "children": [
+       {
+        "role": "M",
+        "en": "such a right",
+        "ja": "そのような権利",
+        "note": "such a + 名詞の語順"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they say,",
+      "ja": "彼らによれば"
+     },
+     {
+      "role": "S",
+      "en": "a single error",
+      "ja": "たった1つの過ちが"
+     },
+     {
+      "role": "V",
+      "en": "could follow",
+      "ja": "つきまといかねない"
+     },
+     {
+      "role": "O",
+      "en": "a person",
+      "ja": "人に"
+     },
+     {
+      "role": "M",
+      "en": "for the rest of his or her life,",
+      "ja": "残りの一生の間"
+     },
+     {
+      "role": "M",
+      "en": "even after the person has paid for it in full.",
+      "ja": "その人が十分に償った後でさえ",
+      "children": [
+       {
+        "role": "接",
+        "en": "even after",
+        "ja": "〜した後でさえ"
+       },
+       {
+        "role": "S",
+        "en": "the person",
+        "ja": "その人が"
+       },
+       {
+        "role": "V",
+        "en": "has paid for",
+        "ja": "償った"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それ(過ち)を"
+       },
+       {
+        "role": "M",
+        "en": "in full",
+        "ja": "完全に"
+       }
+      ]
+     }
+    ],
+    "structure": "Without が「もしなければ」の条件を表し、主節は could。they say は挿入で、意見の持ち主を示す。",
+    "ja": "そうした権利がなければ、本人が十分に償った後でさえ、たった一度の過ちが一生つきまとうことになりかねない、と彼らは言う。",
+    "points": [
+     {
+      "label": "without の仮定",
+      "text": "if there were no such right と同じ意味で、後ろに could",
+      "chapter": "mood"
+     },
+     {
+      "label": "pay for",
+      "text": "「代価を払う・償う」。in full は「全額・完全に」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "his or her",
+      "text": "a person を性別を限らず受ける形",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics, however, worry about the effects on freedom of expression.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics,",
+      "ja": "批判者は"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "M",
+      "en": "about the effects on freedom of expression.",
+      "ja": "表現の自由への影響を",
+      "children": [
+       {
+        "role": "M",
+        "en": "on freedom of expression",
+        "ja": "表現の自由に対する"
+       }
+      ]
+     }
+    ],
+    "structure": "第4段落の主題文。worry は自動詞で、about が対象を示す。",
+    "ja": "しかし批判する側は、表現の自由への影響を懸念している。",
+    "points": [
+     {
+      "label": "effect on",
+      "text": "「〜への影響」。on が影響を受ける側を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "however の位置",
+      "text": "主語の後に置き、支持者(第3段落)との対比を際立たせる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Journalists and historians argue that allowing individuals to hide information could make it easier for powerful people, such as politicians or business leaders, to conceal their past wrongdoing.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Journalists and historians",
+      "ja": "ジャーナリストや歴史家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that allowing individuals to hide information could make it easier for powerful people, such as politicians or business leaders, to conceal their past wrongdoing.",
+      "ja": "個人に情報を隠すのを認めると、政治家や経営者のような有力者が過去の不正を隠しやすくなりうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "allowing individuals to hide information",
+        "ja": "個人が情報を隠すのを認めることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "allowing",
+          "ja": "認めること"
+         },
+         {
+          "role": "O",
+          "en": "individuals",
+          "ja": "個人が"
+         },
+         {
+          "role": "C",
+          "en": "to hide information",
+          "ja": "情報を伏せるのを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could make",
+        "ja": "するかもしれない"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(以下のことを)"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より容易に"
+       },
+       {
+        "role": "M",
+        "en": "for powerful people, such as politicians or business leaders,",
+        "ja": "政治家や企業幹部などの有力者にとって",
+        "note": "to conceal の意味上の主語",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as politicians or business leaders",
+          "ja": "政治家や財界の指導者のような"
+         }
+        ]
+       },
+       {
+        "role": "真O",
+        "en": "to conceal their past wrongdoing",
+        "ja": "過去の不正行為を隠すことを"
+       }
+      ]
+     }
+    ],
+    "structure": "節の主語は動名詞 allowing。make it easier for A to do の A の後に such as が割り込んでいる。",
+    "ja": "ジャーナリストや歴史家は、個人が情報を隠すことを認めると、政治家や企業の指導者といった権力者が過去の不正を隠しやすくなりかねないと主張する。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "make it easier の it は to conceal 以下を指す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "for A to do",
+      "text": "不定詞の動作主。A が長いときは to の位置を探す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "動名詞主語",
+      "text": "「〜を認めること」が原因となって次の結果が起きる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Others point out that private companies, rather than courts, now make most decisions about which links to remove.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの人々は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that private companies, rather than courts, now make most decisions about which links to remove.",
+      "ja": "どのリンクを削除するかの判断の大半は、今では裁判所ではなく民間企業が下している、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "private companies",
+        "ja": "民間の会社が"
+       },
+       {
+        "role": "挿入",
+        "en": "rather than courts",
+        "ja": "裁判所ではなく"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今では"
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "下す"
+       },
+       {
+        "role": "O",
+        "en": "most decisions about which links to remove",
+        "ja": "どのリンクを消すかの大部分の決定を",
+        "children": [
+         {
+          "role": "M",
+          "en": "about which links to remove",
+          "ja": "どのリンクを削除すべきかについての",
+          "children": [
+           {
+            "role": "O",
+            "en": "which links",
+            "ja": "どのリンクを",
+            "note": "to remove の目的語"
+           },
+           {
+            "role": "V",
+            "en": "to remove",
+            "ja": "削除すべきか",
+            "note": "疑問詞+不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rather than courts の挿入で主語と動詞が離れる。about の後は「疑問詞+名詞+to do」。",
+    "ja": "また、どのリンクを削除するかの判断は、今やほとんどが裁判所ではなく民間企業によって行われていると指摘する人もいる。",
+    "points": [
+     {
+      "label": "which + 名詞 + to do",
+      "text": "「どの〜を…すべきか」という名詞のかたまり",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "rather than",
+      "text": "「〜ではなく」。対比される courts を挿入して本来の担当を意識させる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Because these companies may prefer to avoid legal trouble, they might remove information too readily, without fully considering the public's right to know.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because these companies may prefer to avoid legal trouble,",
+      "ja": "こうした企業は法的トラブルを避けたがるかもしれないので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "these companies",
+        "ja": "これらの会社は"
+       },
+       {
+        "role": "V",
+        "en": "may prefer",
+        "ja": "好むかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "to avoid legal trouble",
+        "ja": "法的な面倒を避けることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to avoid",
+          "ja": "避ける"
+         },
+         {
+          "role": "O",
+          "en": "legal trouble",
+          "ja": "法律上の問題を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "might remove",
+      "ja": "削除するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "information",
+      "ja": "情報を"
+     },
+     {
+      "role": "M",
+      "en": "too readily,",
+      "ja": "あまりに安易に"
+     },
+     {
+      "role": "M",
+      "en": "without fully considering the public's right to know.",
+      "ja": "国民の知る権利を十分に考えずに",
+      "children": [
+       {
+        "role": "V",
+        "en": "without fully considering",
+        "ja": "十分に考えることなく"
+       },
+       {
+        "role": "O",
+        "en": "the public's right to know",
+        "ja": "公衆の知る権利を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to know",
+          "ja": "知るという",
+          "note": "right の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節の may と主節の might で、推測であることを示し続ける。without の後は動名詞。",
+    "ja": "こうした企業は法的な揉め事を避けたがる可能性があるため、国民の知る権利を十分に考慮せず、安易に情報を削除してしまうおそれがある。",
+    "points": [
+     {
+      "label": "too readily",
+      "text": "「あっさり〜しすぎる」。readily は「簡単に・進んで」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "without -ing",
+      "text": "「〜せずに」。fully が挟まり「十分には考えずに」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "might",
+      "text": "may より控えめな推量",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The debate has become more complicated as other countries consider their own versions of the right.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "この議論は"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "more complicated",
+      "ja": "より複雑に"
+     },
+     {
+      "role": "M",
+      "en": "as other countries consider their own versions of the right.",
+      "ja": "ほかの国々が独自の形の権利を検討するにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "other countries",
+        "ja": "他の国々が"
+       },
+       {
+        "role": "V",
+        "en": "consider",
+        "ja": "検討する"
+       },
+       {
+        "role": "O",
+        "en": "their own versions of the right",
+        "ja": "この権利の自国版を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the right",
+          "ja": "その権利の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第5段落の主題文。as 節が複雑化の背景。",
+    "ja": "ほかの国々が独自の形でこの権利を検討するにつれ、議論はいっそう複雑になっている。",
+    "points": [
+     {
+      "label": "the right の the",
+      "text": "ここまで述べた「忘れられる権利」を指す",
+      "chapter": "article"
+     },
+     {
+      "label": "version of",
+      "text": "「〜の一形態」。国ごとの違いがある制度に使う",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some have adopted similar rules, while others, most notably the United States, have placed greater emphasis on free speech and have been reluctant to follow Europe's example.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある国々は"
+     },
+     {
+      "role": "V",
+      "en": "have adopted",
+      "ja": "採用した"
+     },
+     {
+      "role": "O",
+      "en": "similar rules,",
+      "ja": "同様の規則を"
+     },
+     {
+      "role": "M",
+      "en": "while others, most notably the United States, have placed greater emphasis on free speech and have been reluctant to follow Europe's example.",
+      "ja": "一方、とりわけ米国をはじめとする他の国々は言論の自由をより重視し、欧州にならうのをためらってきた",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で",
+        "note": "対比"
+       },
+       {
+        "role": "S",
+        "en": "others",
+        "ja": "ほかの国々は"
+       },
+       {
+        "role": "挿入",
+        "en": "most notably the United States",
+        "ja": "最も顕著なのはアメリカである"
+       },
+       {
+        "role": "V",
+        "en": "have placed",
+        "ja": "置いてきた"
+       },
+       {
+        "role": "O",
+        "en": "greater emphasis",
+        "ja": "より大きな重点を"
+       },
+       {
+        "role": "M",
+        "en": "on free speech",
+        "ja": "言論の自由に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "have been",
+        "ja": "ずっと〜だった"
+       },
+       {
+        "role": "C",
+        "en": "reluctant to follow Europe's example",
+        "ja": "欧州の例に従うことに消極的な",
+        "children": [
+         {
+          "role": "M",
+          "en": "to follow Europe's example",
+          "ja": "ヨーロッパの先例にならうことを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Some と others が対で、while が対比を作る。others の後の挿入を飛ばすと others have placed ...。",
+    "ja": "同じような規則を取り入れた国もある一方、特に米国のように、言論の自由をより重視し、欧州の例にならうことに消極的な国もある。",
+    "points": [
+     {
+      "label": "some ... while others",
+      "text": "「〜もあれば…もある」という対比の型",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "be reluctant to do",
+      "text": "「〜するのを渋る」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "place emphasis on",
+      "text": "「〜を重視する」。put でもよい",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "As a result, information that is hidden in one country may remain easily available in another, raising difficult questions about whether any single country's laws can effectively control the global internet.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "information that is hidden in one country",
+      "ja": "ある国で隠されている情報は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that is hidden in one country",
+        "ja": "一国では非表示になっている",
+        "note": "information を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "is hidden",
+          "ja": "隠されている"
+         },
+         {
+          "role": "M",
+          "en": "in one country",
+          "ja": "ある国で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may remain",
+      "ja": "〜のままかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "easily available in another,",
+      "ja": "別の国では簡単に入手できる"
+     },
+     {
+      "role": "M",
+      "en": "raising difficult questions about whether any single country's laws can effectively control the global internet.",
+      "ja": "ある一国の法律が世界的なインターネットを実効的に管理できるのかという難問を生む",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "raising",
+        "ja": "提起して"
+       },
+       {
+        "role": "O",
+        "en": "difficult questions",
+        "ja": "難しい問いを"
+       },
+       {
+        "role": "M",
+        "en": "about whether any single country's laws can effectively control the global internet",
+        "ja": "一国の法が世界のネットを有効に統制できるかについて",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "any single country's laws",
+          "ja": "どの一国の法律も"
+         },
+         {
+          "role": "V",
+          "en": "can effectively control",
+          "ja": "効果的に管理できる"
+         },
+         {
+          "role": "O",
+          "en": "the global internet",
+          "ja": "世界規模のインターネットを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は that 節付きで長く、動詞は may remain。another は another country。raising は前の状況全体を受ける。",
+    "ja": "その結果、ある国では隠されている情報が別の国では容易に見られる状態のままになり、一国の法律で世界規模のインターネットを実効的に管理できるのかという難しい問題が生じている。",
+    "points": [
+     {
+      "label": "remain + 形容詞",
+      "text": "「〜のままである」。available が C",
+      "chapter": "sentence"
+     },
+     {
+      "label": "any single",
+      "text": "「どんな一国の〜であれ」。否定的な見通しを含む強調",
+      "chapter": "adjective"
+     },
+     {
+      "label": "結果の分詞構文",
+      "text": ", raising は and this raises と同じ",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "id": "r0123",
+ "paragraphs": [
+  [
+   {
+    "en": "Many teenagers find it difficult to fall asleep early at night and wake up early in the morning.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many teenagers",
+      "ja": "多くの10代の若者は"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "〜だと感じる"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(後ろの不定詞を受ける)",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to fall asleep early at night and wake up early in the morning.",
+      "ja": "夜早く寝つき、朝早く起きることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to fall asleep",
+        "ja": "寝入ること",
+        "note": "asleep は補語の形容詞"
+       },
+       {
+        "role": "M",
+        "en": "early at night",
+        "ja": "夜の早い時間に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "wake up",
+        "ja": "起きること",
+        "note": "to は省略され、fall と並ぶ"
+       },
+       {
+        "role": "M",
+        "en": "early in the morning",
+        "ja": "朝早く"
+       }
+      ]
+     }
+    ],
+    "structure": "find it C to do の形。it は仮の目的語で、本当の目的語は to 以下全部。it を「それ」と訳さない。",
+    "ja": "多くの10代は、夜早く寝つき、朝早く起きるのが難しいと感じている。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "長い不定詞を後ろに回し、O の位置に it を置く。find it difficult to do は定型",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "fall asleep",
+      "text": "「眠りに落ちる」という変化。asleep は名詞の前には置かない形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Parents often blame smartphones, but scientists say that biology also plays an important role.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents",
+      "ja": "親は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "blame",
+      "ja": "〜のせいにする"
+     },
+     {
+      "role": "O",
+      "en": "smartphones,",
+      "ja": "スマートフォンを"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that biology also plays an important role.",
+      "ja": "生物学的な要因も重要な役割を果たしていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "biology",
+        "ja": "体の仕組みは"
+       },
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "〜もまた",
+        "note": "スマホだけではないという含み"
+       },
+       {
+        "role": "V",
+        "en": "plays",
+        "ja": "果たす"
+       },
+       {
+        "role": "O",
+        "en": "an important role",
+        "ja": "重要な役割を"
+       }
+      ]
+     }
+    ],
+    "structure": "but の前後で親の見方と科学者の見方を対比する。also により、スマホの影響を否定せず「それに加えて」と述べている。",
+    "ja": "親はスマートフォンのせいにしがちだが、科学者は、生物学的な要因も大きく関わっていると言う。",
+    "points": [
+     {
+      "label": "play a role",
+      "text": "「役割を果たす」。important を付けて「重要な要因である」の意味",
+      "chapter": "verb"
+     },
+     {
+      "label": "blame の目的語",
+      "text": "blame + 原因で「〜のせいにする」。blame A for B(B のことで A を責める)の形もある",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "During adolescence, the body's internal clock shifts, so teenagers naturally feel sleepy later at night.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "During adolescence,",
+      "ja": "思春期の間は、"
+     },
+     {
+      "role": "S",
+      "en": "the body's internal clock",
+      "ja": "体内時計が",
+      "children": [
+       {
+        "role": "M",
+        "en": "the body's internal",
+        "ja": "体の内部の",
+        "note": "clock を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "shifts,",
+      "ja": "ずれる、",
+      "note": "自動詞"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため",
+      "note": "結果を導く接続詞"
+     },
+     {
+      "role": "S",
+      "en": "teenagers",
+      "ja": "10代は"
+     },
+     {
+      "role": "M",
+      "en": "naturally",
+      "ja": "自然と"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "C",
+      "en": "sleepy",
+      "ja": "眠いと"
+     },
+     {
+      "role": "M",
+      "en": "later at night.",
+      "ja": "夜のより遅い時間に"
+     }
+    ],
+    "structure": "原因(体内時計がずれる), so 結果(眠くなるのが遅くなる)。feel + 形容詞は第2文型。later は「以前より遅く」の比較級。",
+    "ja": "思春期には体内時計が後ろにずれるため、10代は自然と夜遅くにならないと眠くならない。",
+    "points": [
+     {
+      "label": "結果の so",
+      "text": "「〜、だから…」。前に原因、後に結果が来る",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "feel + 形容詞",
+      "text": "feel sleepy は「眠く感じる」。sleepy は補語で、副詞にしない",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Because most schools start early in the morning, many teenagers do not get enough sleep.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because most schools start early in the morning,",
+      "ja": "ほとんどの学校は朝早く始まるので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "most schools",
+        "ja": "大半の学校は"
+       },
+       {
+        "role": "V",
+        "en": "start",
+        "ja": "始まる"
+       },
+       {
+        "role": "M",
+        "en": "early in the morning",
+        "ja": "朝早くに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many teenagers",
+      "ja": "多くの10代は"
+     },
+     {
+      "role": "V",
+      "en": "do not get",
+      "ja": "得ていない"
+     },
+     {
+      "role": "O",
+      "en": "enough sleep.",
+      "ja": "十分な睡眠を"
+     }
+    ],
+    "structure": "Because 節 + 主節。前の段落の「眠くなる時間が遅い」に、「始業が早い」が加わって睡眠不足になる流れ。",
+    "ja": "ほとんどの学校は始業が早いため、多くの10代は睡眠が足りていない。",
+    "points": [
+     {
+      "label": "enough + 名詞",
+      "text": "enough は名詞の前に置く(形容詞・副詞を修飾するときは後ろ)",
+      "chapter": "adjective"
+     },
+     {
+      "label": "most + 複数名詞",
+      "text": "most schools は「たいていの学校」。the most of とは言わない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Lack of sleep has been linked to poor concentration, lower grades, and mental health problems.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lack of sleep",
+      "ja": "睡眠不足は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of sleep",
+        "ja": "睡眠の",
+        "note": "何が欠けているか"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been linked",
+      "ja": "関連づけられてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "to poor concentration, lower grades, and mental health problems.",
+      "ja": "集中力の低下、成績の低下、心の健康の問題と",
+      "children": [
+       {
+        "role": "M",
+        "en": "poor concentration",
+        "ja": "集中力の不足"
+       },
+       {
+        "role": "M",
+        "en": "lower grades",
+        "ja": "より低い成績"
+       },
+       {
+        "role": "M",
+        "en": "mental health problems",
+        "ja": "精神的な健康の問題"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。be linked to の to の後に A, B, and C の3つの悪影響が並ぶ。",
+    "ja": "睡眠不足は、集中力の低下や成績の下降、心の不調と関連があるとされてきた。",
+    "points": [
+     {
+      "label": "be linked to",
+      "text": "「〜と関連がある」。因果を断定せず関係を述べる研究の言い方",
+      "chapter": "voice"
+     },
+     {
+      "label": "無冠詞の lack of",
+      "text": "Lack of sleep のように、主語では The を省いて一般論にできる",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some school districts have experimented with later start times.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "some school districts",
+      "ja": "一部の学区は"
+     },
+     {
+      "role": "V",
+      "en": "have experimented with",
+      "ja": "〜を試してきた",
+      "note": "自動詞+前置詞"
+     },
+     {
+      "role": "O",
+      "en": "later start times.",
+      "ja": "より遅い始業時刻を",
+      "children": [
+       {
+        "role": "M",
+        "en": "later",
+        "ja": "より遅い",
+        "note": "late の比較級(時刻)"
+       }
+      ]
+     }
+    ],
+    "structure": "experiment with を1つの動詞とみて SVO。For this reason は前の文の悪影響を理由として受ける。",
+    "ja": "こうした理由から、始業時刻を遅らせる試みを行っている学区もある。",
+    "points": [
+     {
+      "label": "experiment with",
+      "text": "「〜を試験的にやってみる」。名詞 experiment と同じ形の動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "later と latter",
+      "text": "時間が「より遅い」は later。latter は「後者の」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The results have been encouraging.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The results",
+      "ja": "その結果は"
+     },
+     {
+      "role": "V",
+      "en": "have been",
+      "ja": "ずっと〜である"
+     },
+     {
+      "role": "C",
+      "en": "encouraging.",
+      "ja": "励みになるもので(期待できる)"
+     }
+    ],
+    "structure": "短い文で、次の文の具体例への前置き。The results は前の文の「試み」の結果。",
+    "ja": "その結果は期待の持てるものだった。",
+    "points": [
+     {
+      "label": "-ing 形容詞",
+      "text": "encouraging は「(人を)勇気づける」側。人が感じる側なら encouraged",
+      "chapter": "participle"
+     },
+     {
+      "label": "現在完了",
+      "text": "これまでに出た結果が今も有効であることを示す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In one study, when a high school moved its start time from 7:50 to 8:45 a.m., students slept longer, their attendance improved, and their grades rose slightly.",
+    "pattern": "SV + SV + SV(3つの文の並列)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one study,",
+      "ja": "ある研究では、"
+     },
+     {
+      "role": "M",
+      "en": "when a high school moved its start time from 7:50 to 8:45 a.m.,",
+      "ja": "ある高校が始業を午前7時50分から8時45分に移したところ、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜したとき"
+       },
+       {
+        "role": "S",
+        "en": "a high school",
+        "ja": "ある高校が"
+       },
+       {
+        "role": "V",
+        "en": "moved",
+        "ja": "移した"
+       },
+       {
+        "role": "O",
+        "en": "its start time",
+        "ja": "始業時刻を"
+       },
+       {
+        "role": "M",
+        "en": "from 7:50 to 8:45 a.m.",
+        "ja": "7時50分から8時45分へ",
+        "note": "from A to B"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "students",
+      "ja": "生徒は"
+     },
+     {
+      "role": "V",
+      "en": "slept",
+      "ja": "眠った"
+     },
+     {
+      "role": "M",
+      "en": "longer,",
+      "ja": "より長く、"
+     },
+     {
+      "role": "S",
+      "en": "their attendance",
+      "ja": "出席状況は"
+     },
+     {
+      "role": "V",
+      "en": "improved,",
+      "ja": "改善し、"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "their grades",
+      "ja": "成績は"
+     },
+     {
+      "role": "V",
+      "en": "rose",
+      "ja": "上がった"
+     },
+     {
+      "role": "M",
+      "en": "slightly.",
+      "ja": "わずかに"
+     }
+    ],
+    "structure": "when 節の後に、S V が3組 A, B, and C の形で並ぶ。どれも自動詞で目的語は無い。slightly は成績の上昇だけを限定する。",
+    "ja": "ある研究では、ある高校が始業時刻を午前7時50分から8時45分に変えたところ、生徒の睡眠時間が延び、出席率が改善し、成績もやや上がった。",
+    "points": [
+     {
+      "label": "rise と raise",
+      "text": "rise は自動詞「上がる」(rose)、raise は他動詞「上げる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "文の3つの並列",
+      "text": "コンマで区切った S V が並び、最後の前に and を置く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "However, changing school hours is not always easy, as it can affect many other things, such as bus schedules, after-school sports, and parents' work hours.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "changing school hours",
+      "ja": "学校の時間を変えることは",
+      "note": "動名詞句が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "changing",
+        "ja": "変えること"
+       },
+       {
+        "role": "O",
+        "en": "school hours",
+        "ja": "授業時間を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "not always",
+      "ja": "必ずしも〜ない",
+      "note": "部分否定"
+     },
+     {
+      "role": "C",
+      "en": "easy,",
+      "ja": "簡単で"
+     },
+     {
+      "role": "M",
+      "en": "as it can affect many other things, such as bus schedules, after-school sports, and parents' work hours.",
+      "ja": "それはバスの時刻表、放課後のスポーツ、親の勤務時間など、他の多くのことに影響しうるからである",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "時間の変更"
+       },
+       {
+        "role": "V",
+        "en": "can affect",
+        "ja": "影響することがある"
+       },
+       {
+        "role": "O",
+        "en": "many other things",
+        "ja": "他の多くのことに"
+       },
+       {
+        "role": "M",
+        "en": "such as bus schedules, after-school sports, and parents' work hours",
+        "ja": "たとえばバスの時刻、放課後の運動、親の労働時間",
+        "note": "things の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞の主語 + is not always C に、理由の as 節が続く。such as の後は3つの例の並列。",
+    "ja": "しかし、学校の時間割を変えるのはいつも簡単とは限らない。バスの時刻表や放課後のスポーツ活動、保護者の勤務時間など、ほかの多くのことに影響しうるからだ。",
+    "points": [
+     {
+      "label": "動名詞の主語",
+      "text": "changing ... 全体で1つの事柄なので単数扱い(is)",
+      "chapter": "gerund"
+     },
+     {
+      "label": "not always",
+      "text": "「簡単な場合もあるが、そうでないこともある」という部分否定",
+      "chapter": "adverb"
+     },
+     {
+      "label": "理由の as",
+      "text": "後ろに置いて、簡単でない理由を説明する",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

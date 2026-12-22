@@ -1,0 +1,747 @@
+{
+ "id": "r0108",
+ "paragraphs": [
+  [
+   {
+    "en": "Since the first satellite was launched in 1957, thousands of objects have been sent into orbit around the Earth.",
+    "pattern": "第1文型(SV)・現在完了の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Since the first satellite was launched in 1957,",
+      "ja": "1957年に最初の人工衛星が打ち上げられて以来",
+      "children": [
+       {
+        "role": "接",
+        "en": "Since",
+        "ja": "〜して以来",
+        "note": "時の起点"
+       },
+       {
+        "role": "S",
+        "en": "the first satellite",
+        "ja": "最初の衛星が"
+       },
+       {
+        "role": "V",
+        "en": "was launched",
+        "ja": "打ち上げられた"
+       },
+       {
+        "role": "M",
+        "en": "in 1957",
+        "ja": "1957年に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "thousands of objects",
+      "ja": "何千もの物体が"
+     },
+     {
+      "role": "V",
+      "en": "have been sent",
+      "ja": "送られてきた"
+     },
+     {
+      "role": "M",
+      "en": "into orbit around the Earth.",
+      "ja": "地球を回る軌道へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the Earth",
+        "ja": "地球の周りの",
+        "note": "orbit を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "Since 節は過去形、主節は現在完了。この組み合わせで「起点から今まで」を表す。",
+    "ja": "1957年に最初の人工衛星が打ち上げられて以来、何千もの物体が地球周回軌道に送り込まれてきた。",
+    "points": [
+     {
+      "label": "since + 過去形と現在完了",
+      "text": "since 節が起点、主節が今までの継続・積み重ね",
+      "chapter": "tense"
+     },
+     {
+      "label": "have been + 過去分詞",
+      "text": "現在完了の受動態",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Many of them are no longer in use, and they remain in orbit as space junk.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of them",
+      "ja": "それらの多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of them",
+        "ja": "それらのうちの",
+        "note": "Many を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "no longer in use,",
+      "ja": "もはや使われていない状態"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "remain",
+      "ja": "残っている"
+     },
+     {
+      "role": "M",
+      "en": "in orbit",
+      "ja": "軌道に"
+     },
+     {
+      "role": "M",
+      "en": "as space junk.",
+      "ja": "宇宙ごみとして"
+     }
+    ],
+    "structure": "in use は形容詞の働きで C。as 以下は「どんな状態で残るか」を示す。",
+    "ja": "その多くはもう使われておらず、宇宙ごみとして軌道上に残っている。",
+    "points": [
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」。以前は使われていたという含み",
+      "chapter": "adverb"
+     },
+     {
+      "label": "in use",
+      "text": "「使用中」。前置詞句が補語になる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Today, scientists estimate that there are more than one million pieces of debris larger than one centimeter traveling at extremely high speeds.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "現在"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "estimate",
+      "ja": "推定する"
+     },
+     {
+      "role": "O",
+      "en": "that there are more than one million pieces of debris larger than one centimeter traveling at extremely high speeds.",
+      "ja": "1センチより大きく超高速で移動している破片が100万個以上あると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "there",
+        "ja": "(〜がある)"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "ある"
+       },
+       {
+        "role": "S",
+        "en": "more than one million pieces of debris larger than one centimeter traveling at extremely high speeds",
+        "ja": "100万個以上の破片が",
+        "children": [
+         {
+          "role": "M",
+          "en": "larger than one centimeter",
+          "ja": "1センチより大きい",
+          "note": "debris の大きさを後ろから限定"
+         },
+         {
+          "role": "M",
+          "en": "traveling at extremely high speeds",
+          "ja": "非常に高速で移動している",
+          "note": "現在分詞が pieces を修飾",
+          "children": [
+           {
+            "role": "V",
+            "en": "traveling",
+            "ja": "移動している"
+           },
+           {
+            "role": "M",
+            "en": "at extremely high speeds",
+            "ja": "非常に速い速度で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "there are の主語に、larger than… と traveling … の2つの後置修飾が重なる。",
+    "ja": "現在、科学者は、超高速で飛び交う1センチより大きい破片が100万個を超えると推定している。",
+    "points": [
+     {
+      "label": "形容詞句の後置修飾",
+      "text": "larger than … は比較の相手を伴うので名詞の後ろに置く",
+      "chapter": "adjective"
+     },
+     {
+      "label": "at + 速度",
+      "text": "「〜の速さで」は at を使う",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Even small pieces of debris can cause serious damage.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even small pieces of debris",
+      "ja": "小さな破片でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "〜でさえ",
+        "note": "small pieces を強調"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can cause",
+      "ja": "引き起こしうる"
+     },
+     {
+      "role": "O",
+      "en": "serious damage.",
+      "ja": "深刻な損傷を"
+     }
+    ],
+    "structure": "Even が主語全体にかかる。can は「起こりうる」の意味。",
+    "ja": "小さな破片でも深刻な損傷を与えることがある。",
+    "points": [
+     {
+      "label": "主語を強調する even",
+      "text": "意外性を加えて「小さくてさえ」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "damage は不可算",
+      "text": "a や -s を付けない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "A collision with a fragment the size of a coin could destroy a working satellite.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A collision with a fragment the size of a coin",
+      "ja": "硬貨ほどの大きさの破片との衝突は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with a fragment the size of a coin",
+        "ja": "硬貨大の破片との",
+        "note": "collision を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "the size of a coin",
+          "ja": "硬貨の大きさの",
+          "note": "of を使わず fragment を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could destroy",
+      "ja": "破壊しかねない"
+     },
+     {
+      "role": "O",
+      "en": "a working satellite.",
+      "ja": "稼働中の衛星を"
+     }
+    ],
+    "structure": "the size of a coin は前置詞なしで a fragment を説明する名詞句。could destroy は「そうなれば壊しうる」という仮定の含み。",
+    "ja": "硬貨ほどの大きさの破片とぶつかるだけで、稼働中の衛星が破壊されるおそれがある。",
+    "points": [
+     {
+      "label": "the size of …",
+      "text": "名詞句が形容詞のように後ろから修飾する(a fragment which is the size of …)",
+      "chapter": "noun"
+     },
+     {
+      "label": "仮定の could",
+      "text": "衝突が起これば、という条件が主語の名詞に含まれる",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "The International Space Station has had to change its position several times to avoid debris.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The International Space Station",
+      "ja": "国際宇宙ステーションは"
+     },
+     {
+      "role": "V",
+      "en": "has had to change",
+      "ja": "変えなければならなかった"
+     },
+     {
+      "role": "O",
+      "en": "its position",
+      "ja": "位置を"
+     },
+     {
+      "role": "M",
+      "en": "several times",
+      "ja": "何度か"
+     },
+     {
+      "role": "M",
+      "en": "to avoid debris.",
+      "ja": "破片を避けるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to avoid",
+        "ja": "避けるために"
+       },
+       {
+        "role": "O",
+        "en": "debris",
+        "ja": "破片を"
+       }
+      ]
+     }
+    ],
+    "structure": "have to の現在完了 has had to。times は「回」。",
+    "ja": "国際宇宙ステーションはこれまでに何度も、破片を避けるために位置を変えなければならなかった。",
+    "points": [
+     {
+      "label": "has had to",
+      "text": "現在完了 + have to で「これまで〜せざるを得なかった」",
+      "chapter": "modal"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "to avoid が何のための変更かを示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Worse still, each collision creates even more fragments, increasing the risk of further accidents.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Worse still,",
+      "ja": "さらに悪いことに"
+     },
+     {
+      "role": "S",
+      "en": "each collision",
+      "ja": "各衝突は"
+     },
+     {
+      "role": "V",
+      "en": "creates",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "even more fragments,",
+      "ja": "さらに多くの破片を",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "いっそう",
+        "note": "more を強調"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "increasing the risk of further accidents.",
+      "ja": "それによって次の事故の危険が高まる",
+      "note": "結果を表す分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "increasing",
+        "ja": "高めて"
+       },
+       {
+        "role": "O",
+        "en": "the risk of further accidents",
+        "ja": "さらなる事故の危険を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of further accidents",
+          "ja": "さらなる事故の",
+          "note": "risk の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": ", increasing は主節の出来事全体を受けて「その結果〜する」と続ける分詞構文。",
+    "ja": "さらに悪いことに、衝突のたびに破片が増え、次の事故の危険が高まる。",
+    "points": [
+     {
+      "label": "結果を表す分詞構文",
+      "text": "and so increases と読み替えられる",
+      "chapter": "participle"
+     },
+     {
+      "label": "even + 比較級",
+      "text": "「さらにいっそう」。even は比較級の強調",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To deal with the problem, several companies are developing technologies to remove debris, such as nets and magnetic devices that capture old satellites.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To deal with the problem,",
+      "ja": "この問題に対処するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "To deal with",
+        "ja": "対処するために"
+       },
+       {
+        "role": "O",
+        "en": "the problem",
+        "ja": "その問題に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "several companies",
+      "ja": "いくつかの企業は"
+     },
+     {
+      "role": "V",
+      "en": "are developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "technologies to remove debris,",
+      "ja": "破片を除去する技術を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to remove debris",
+        "ja": "破片を取り除くための",
+        "note": "technologies を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remove",
+          "ja": "除去する"
+         },
+         {
+          "role": "O",
+          "en": "debris",
+          "ja": "破片を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as nets and magnetic devices that capture old satellites.",
+      "ja": "たとえば古い衛星を捕まえる網や磁気装置など",
+      "note": "technologies の例",
+      "children": [
+       {
+        "role": "M",
+        "en": "that capture old satellites",
+        "ja": "古い衛星を捕獲する",
+        "note": "nets and devices を限定する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "capture",
+          "ja": "捕らえる"
+         },
+         {
+          "role": "O",
+          "en": "old satellites",
+          "ja": "古い衛星を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の不定詞は目的、technologies の後の to remove は形容詞的用法。such as 以下の that 節は網と装置の両方にかかると読める。",
+    "ja": "この問題に対処するため、複数の企業が、古い衛星を捕らえる網や磁気装置など、破片を除去する技術を開発している。",
+    "points": [
+     {
+      "label": "2種類の不定詞",
+      "text": "文頭は副詞的(目的)、技術の後は形容詞的(何の技術か)",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "capture の形",
+      "text": "先行詞が複数なので that capture",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "International guidelines also now recommend that satellites be designed to return to Earth and burn up in the atmosphere after their missions end.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "International guidelines",
+      "ja": "国際指針は"
+     },
+     {
+      "role": "M",
+      "en": "also now",
+      "ja": "現在はまた"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧告している"
+     },
+     {
+      "role": "O",
+      "en": "that satellites be designed to return to Earth and burn up in the atmosphere after their missions end.",
+      "ja": "衛星は任務終了後に地球に戻って大気圏で燃え尽きるように設計されるべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "satellites",
+        "ja": "衛星は"
+       },
+       {
+        "role": "V",
+        "en": "be designed",
+        "ja": "設計される",
+        "note": "should を省いた原形の受動態"
+       },
+       {
+        "role": "M",
+        "en": "to return to Earth and burn up in the atmosphere",
+        "ja": "地球に戻り大気圏で燃え尽きるように",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to return",
+          "ja": "戻る"
+         },
+         {
+          "role": "M",
+          "en": "to Earth",
+          "ja": "地球へ"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "burn up",
+          "ja": "燃え尽きる"
+         },
+         {
+          "role": "M",
+          "en": "in the atmosphere",
+          "ja": "大気の中で"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "after their missions end",
+        "ja": "任務が終わった後で",
+        "children": [
+         {
+          "role": "接",
+          "en": "after",
+          "ja": "〜の後"
+         },
+         {
+          "role": "S",
+          "en": "their missions",
+          "ja": "その任務が"
+         },
+         {
+          "role": "V",
+          "en": "end",
+          "ja": "終わる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend that の節は are designed ではなく原形 be designed。return と burn up が to を共有する。",
+    "ja": "国際的な指針でも現在、衛星は任務終了後に地球へ戻り大気圏で燃え尽きるように設計すべきだと勧告されている。",
+    "points": [
+     {
+      "label": "仮定法現在",
+      "text": "recommend の後の that 節では原形(be)を使う",
+      "chapter": "mood"
+     },
+     {
+      "label": "burn up",
+      "text": "「燃え尽きる」。up が完全に、の意味を添える",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "However, these guidelines are not legally binding, so some experts are calling for stricter international rules.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "these guidelines",
+      "ja": "これらの指針は"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "ではない"
+     },
+     {
+      "role": "C",
+      "en": "legally binding,",
+      "ja": "法的拘束力がある状態では",
+      "children": [
+       {
+        "role": "M",
+        "en": "legally",
+        "ja": "法的に",
+        "note": "binding を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "are calling for",
+      "ja": "求めている"
+     },
+     {
+      "role": "O",
+      "en": "stricter international rules.",
+      "ja": "より厳しい国際ルールを"
+     }
+    ],
+    "structure": "so で「拘束力がない→だから要求がある」と因果をつなぐ。call for は1つの他動詞として読む。",
+    "ja": "しかしこれらの指針に法的拘束力はないため、より厳しい国際的な規則を求める専門家もいる。",
+    "points": [
+     {
+      "label": "binding(形容詞)",
+      "text": "「拘束力がある」。分詞の形をした形容詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "call for",
+      "text": "「〜を要求する」。電話をかける意味ではない",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useExamLock } from "../dictionary/examLock";
 import { useNavigate } from "react-router-dom";
 import { fetchSpeakingSet, scoreSpeakingAnswer, type SpeakingScoreResult, type SpeakingSet } from "../../api/client";
 import Header from "../../shared/components/Header";
@@ -48,6 +49,7 @@ const CRITERIA: { key: "content" | "structure" | "vocabulary" | "grammar"; label
 export default function InterviewMock() {
   const navigate = useNavigate();
   const [stage, setStage] = useState<Stage>("intro");
+  useExamLock(stage !== "intro" && stage !== "result");
   const [set, setSet] = useState<SpeakingSet | null>(null);
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);

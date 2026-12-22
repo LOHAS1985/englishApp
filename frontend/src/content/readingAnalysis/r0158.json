@@ -1,0 +1,758 @@
+{
+ "id": "r0158",
+ "paragraphs": [
+  [
+   {
+    "en": "Microplastics, tiny pieces of plastic less than five millimeters long, have been found in oceans, rivers, and even in drinking water.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Microplastics,",
+      "ja": "マイクロプラスチックは、"
+     },
+     {
+      "role": "同格",
+      "en": "tiny pieces of plastic less than five millimeters long,",
+      "ja": "つまり長さ5ミリ未満の小さなプラスチック片は、",
+      "note": "主語を言い換えて定義する",
+      "children": [
+       {
+        "role": "M",
+        "en": "of plastic",
+        "ja": "プラスチックの"
+       },
+       {
+        "role": "M",
+        "en": "less than five millimeters long",
+        "ja": "長さ5ミリ未満の",
+        "note": "pieces を後ろから修飾する形容詞句"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have been found",
+      "ja": "見つかっている",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "in oceans, rivers, and even in drinking water.",
+      "ja": "海や川、さらには飲み水の中でも",
+      "children": [
+       {
+        "role": "M",
+        "en": "even in drinking water",
+        "ja": "飲料水の中にさえ"
+       }
+      ]
+     }
+    ],
+    "structure": "主語の直後の同格(コンマからコンマまで)を飛ばすと Microplastics have been found。in の句が3つ並ぶ。",
+    "ja": "長さ5ミリ未満の小さなプラスチック片であるマイクロプラスチックは、海や川、さらには飲料水からも見つかっている。",
+    "points": [
+     {
+      "label": "同格の挿入",
+      "text": "コンマではさまれた名詞句が、直前の語の意味を説明する",
+      "chapter": "sentence"
+     },
+     {
+      "label": "数値 + long の形容詞句",
+      "text": "five millimeters long は「長さ5ミリ」。less than を付けて名詞の後ろから修飾",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Recently, scientists have discovered that microplastics are also floating in the air.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently,",
+      "ja": "最近、"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have discovered",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that microplastics are also floating in the air.",
+      "ja": "マイクロプラスチックが空気中にも漂っていることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "microplastics",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "are also floating",
+        "ja": "〜も漂っている",
+        "note": "現在進行形"
+       },
+       {
+        "role": "M",
+        "en": "in the air",
+        "ja": "空中に"
+       }
+      ]
+     }
+    ],
+    "structure": "also が「水の中だけでなく空気にも」と前の文に情報を足し、本文の話題を示す。",
+    "ja": "最近、科学者はマイクロプラスチックが大気中にも浮遊していることを発見した。",
+    "points": [
+     {
+      "label": "recently と現在完了",
+      "text": "最近の発見で今も意味を持つことを表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "進行形 are floating",
+      "text": "空中を漂い続けている状態",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have detected them in the air of large cities and even in remote mountain areas far from any source of pollution.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have detected",
+      "ja": "検出した"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを"
+     },
+     {
+      "role": "M",
+      "en": "in the air of large cities",
+      "ja": "大都市の空気の中で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of large cities",
+        "ja": "大都市の",
+        "note": "air を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "even in remote mountain areas far from any source of pollution.",
+      "ja": "どんな汚染源からも遠く離れた山岳地帯でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "remote mountain areas",
+        "ja": "人里離れた山の地域"
+       },
+       {
+        "role": "M",
+        "en": "far from any source of pollution",
+        "ja": "あらゆる汚染源から遠い",
+        "note": "形容詞句が areas を後ろから修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "of pollution",
+          "ja": "汚染の",
+          "note": "source を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の後に場所の句が2つ and で並ぶ。far from ... は直前の mountain areas を説明する。",
+    "ja": "研究者は、大都市の大気だけでなく、汚染源から遠く離れた山間部でもそれを検出している。",
+    "points": [
+     {
+      "label": "far from の後置修飾",
+      "text": "areas (that are) far from ... と補って読む",
+      "chapter": "adjective"
+     },
+     {
+      "label": "any",
+      "text": "肯定文の any は「どんな〜からも」と強調する",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Much of this airborne plastic comes from car tires, which gradually wear down as vehicles drive on roads, and from synthetic clothing, which releases fibers when it is worn or washed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Much of this airborne plastic",
+      "ja": "この空中のプラスチックの多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this airborne plastic",
+        "ja": "この空気中を漂うプラスチックの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "comes from",
+      "ja": "〜に由来する"
+     },
+     {
+      "role": "O",
+      "en": "car tires,",
+      "ja": "自動車のタイヤに、"
+     },
+     {
+      "role": "M",
+      "en": "which gradually wear down as vehicles drive on roads,",
+      "ja": "それは車が道路を走るにつれて徐々にすり減る",
+      "note": "car tires を補足する非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのタイヤは"
+       },
+       {
+        "role": "M",
+        "en": "gradually",
+        "ja": "次第に"
+       },
+       {
+        "role": "V",
+        "en": "wear down",
+        "ja": "すり減る"
+       },
+       {
+        "role": "M",
+        "en": "as vehicles drive on roads",
+        "ja": "車両が道路を走るにつれて",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜するにつれ"
+         },
+         {
+          "role": "S",
+          "en": "vehicles",
+          "ja": "車が"
+         },
+         {
+          "role": "V",
+          "en": "drive",
+          "ja": "走る"
+         },
+         {
+          "role": "M",
+          "en": "on roads",
+          "ja": "道路上を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "from synthetic clothing,",
+      "ja": "合成繊維の衣類にも由来し、",
+      "note": "comes につながる2つ目の from"
+     },
+     {
+      "role": "M",
+      "en": "which releases fibers when it is worn or washed.",
+      "ja": "それは着たり洗ったりするときに繊維を放出する",
+      "note": "clothing を補足する非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その衣類は"
+       },
+       {
+        "role": "V",
+        "en": "releases",
+        "ja": "放出する"
+       },
+       {
+        "role": "O",
+        "en": "fibers",
+        "ja": "繊維を"
+       },
+       {
+        "role": "M",
+        "en": "when it is worn or washed",
+        "ja": "着用や洗濯のときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが",
+          "note": "clothing"
+         },
+         {
+          "role": "V",
+          "en": "is worn or washed",
+          "ja": "着られる、または洗われる",
+          "note": "受動態"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "comes from A, which ..., and from B, which ... の対称形。and の後の from が comes にかかることに気づくのが要点。2つの which はそれぞれ直前の名詞を説明する。",
+    "ja": "空気中のこうしたプラスチックの多くは、車の走行に伴って徐々にすり減るタイヤと、着用や洗濯の際に繊維を放出する合成繊維の衣類から出たものである。",
+    "points": [
+     {
+      "label": "非制限用法の which",
+      "text": "先行詞に情報を足し、「そしてそれは」と読み下す。tires は複数なので wear、clothing は単数扱いで releases",
+      "chapter": "relative"
+     },
+     {
+      "label": "from A and from B",
+      "text": "前置詞を繰り返して、並列の相手をはっきりさせる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "much of",
+      "text": "不可算の plastic の「多く」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Because the particles are so light, they can be carried long distances by the wind.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the particles are so light,",
+      "ja": "その粒子はとても軽いので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the particles",
+        "ja": "その粒子は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "so light",
+        "ja": "とても軽い"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "can be carried",
+      "ja": "運ばれることがある"
+     },
+     {
+      "role": "M",
+      "en": "long distances",
+      "ja": "長い距離を",
+      "note": "前置詞なしで副詞的に働く名詞句"
+     },
+     {
+      "role": "M",
+      "en": "by the wind.",
+      "ja": "風によって"
+     }
+    ],
+    "structure": "Because 節 + can be carried(助動詞+受動態)。long distances は目的語ではなく距離を表す副詞的な句。",
+    "ja": "粒子は非常に軽いため、風で遠くまで運ばれることがある。",
+    "points": [
+     {
+      "label": "距離を表す名詞句",
+      "text": "long distances は for long distances の for が無い形",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "can の受動態",
+      "text": "can be + 過去分詞で「〜されうる」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "This means that the problem cannot be solved by any single country.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは",
+      "note": "風で遠くへ運ばれること"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "that the problem cannot be solved by any single country.",
+      "ja": "この問題はどの1国だけでも解決できないということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the problem",
+        "ja": "この問題は"
+       },
+       {
+        "role": "V",
+        "en": "cannot be solved",
+        "ja": "解決されえない"
+       },
+       {
+        "role": "M",
+        "en": "by any single country",
+        "ja": "どの単独の国によっても"
+       }
+      ]
+     }
+    ],
+    "structure": "not ... any は全否定。「どの1つの国にも解決できない」。",
+    "ja": "つまり、この問題は1つの国だけでは解決できないということである。",
+    "points": [
+     {
+      "label": "not + any",
+      "text": "cannot ... by any ... は「どの〜にも…できない」という全否定",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "single",
+      "text": "any を強めて「たった1つの」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists still know little about how breathing in microplastics affects human health.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "まだ"
+     },
+     {
+      "role": "V",
+      "en": "know",
+      "ja": "知っている"
+     },
+     {
+      "role": "O",
+      "en": "little",
+      "ja": "ほとんど何も(知らない)",
+      "note": "否定的な代名詞"
+     },
+     {
+      "role": "M",
+      "en": "about how breathing in microplastics affects human health.",
+      "ja": "マイクロプラスチックを吸い込むことが健康にどう影響するかについて",
+      "children": [
+       {
+        "role": "接",
+        "en": "about",
+        "ja": "〜について",
+        "note": "前置詞の後に疑問詞節"
+       },
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "breathing in microplastics",
+        "ja": "マイクロプラスチックを吸い込むことが",
+        "children": [
+         {
+          "role": "V",
+          "en": "breathing in",
+          "ja": "吸い込むこと",
+          "note": "句動詞の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "microplastics",
+          "ja": "それを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "affects",
+        "ja": "影響する"
+       },
+       {
+        "role": "O",
+        "en": "human health",
+        "ja": "人の健康に"
+       }
+      ]
+     }
+    ],
+    "structure": "know little about how S V O。breathing in は「吸い込む」という句動詞で、in は前置詞「〜の中で」ではない。動名詞が主語なので affects。",
+    "ja": "マイクロプラスチックを吸い込むことが人の健康にどう影響するのか、科学者はまだほとんど分かっていない。",
+    "points": [
+     {
+      "label": "little の否定",
+      "text": "know little は「ほとんど知らない」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "句動詞 breathe in",
+      "text": "breathe in + 目的語で「〜を吸い込む」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "前置詞 + 疑問詞節",
+      "text": "about how ... は「どう〜かについて」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Some studies suggest that the particles may cause inflammation in the lungs, but more research is needed.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that the particles may cause inflammation in the lungs,",
+      "ja": "その粒子が肺に炎症を起こすかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the particles",
+        "ja": "その粒子は"
+       },
+       {
+        "role": "V",
+        "en": "may cause",
+        "ja": "引き起こすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "inflammation",
+        "ja": "炎症を"
+       },
+       {
+        "role": "M",
+        "en": "in the lungs",
+        "ja": "肺の中に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "more research",
+      "ja": "さらなる研究が"
+     },
+     {
+      "role": "V",
+      "en": "is needed.",
+      "ja": "必要とされている"
+     }
+    ],
+    "structure": "but の前は示唆、後は「まだ確かではない」という留保。but 以下は that 節の外にある。",
+    "ja": "粒子が肺の炎症を引き起こす可能性を示す研究もあるが、さらに研究が必要である。",
+    "points": [
+     {
+      "label": "suggest と may の重ね",
+      "text": "二重に控えめにして、断定を避けている",
+      "chapter": "modal"
+     },
+     {
+      "label": "more research is needed",
+      "text": "research は不可算なので単数の is",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Even so, experts recommend reducing the use of synthetic materials and developing tires that produce fewer particles.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Even so,",
+      "ja": "それでも、"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "reducing the use of synthetic materials and developing tires that produce fewer particles.",
+      "ja": "合成素材の使用を減らし、粒子の出にくいタイヤを開発することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "reducing",
+        "ja": "減らすこと"
+       },
+       {
+        "role": "O",
+        "en": "the use of synthetic materials",
+        "ja": "合成素材の使用を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "developing",
+        "ja": "開発すること"
+       },
+       {
+        "role": "O",
+        "en": "tires that produce fewer particles",
+        "ja": "より粒子を出さないタイヤを",
+        "children": [
+         {
+          "role": "M",
+          "en": "that produce fewer particles",
+          "ja": "粒子の発生が少ない",
+          "note": "tires を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(そのタイヤは)"
+           },
+           {
+            "role": "V",
+            "en": "produce",
+            "ja": "出す"
+           },
+           {
+            "role": "O",
+            "en": "fewer particles",
+            "ja": "より少ない粒子を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend doing A and doing B。2つの動名詞が並ぶ。Even so は「証拠はまだ十分でないが、それでも」。",
+    "ja": "それでも専門家は、合成素材の使用を減らすことと、粒子の発生が少ないタイヤを開発することを勧めている。",
+    "points": [
+     {
+      "label": "recommend + 動名詞",
+      "text": "2つの対策を reducing と developing でそろえる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "even so",
+      "text": "「そうであっても」。前の留保を認めたうえで行動を勧める",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

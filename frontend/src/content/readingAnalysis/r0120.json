@@ -1,0 +1,683 @@
+{
+ "id": "r0120",
+ "paragraphs": [
+  [
+   {
+    "en": "In many countries, debates about school uniforms continue.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many countries,",
+      "ja": "多くの国で、"
+     },
+     {
+      "role": "S",
+      "en": "debates about school uniforms",
+      "ja": "学校の制服をめぐる議論は",
+      "children": [
+       {
+        "role": "M",
+        "en": "about school uniforms",
+        "ja": "制服についての",
+        "note": "debates の話題を示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "continue.",
+      "ja": "続いている",
+      "note": "自動詞"
+     }
+    ],
+    "structure": "場所の M + S + V だけの短い単文。主語の中心は debates(複数)なので動詞は continue。",
+    "ja": "多くの国で、学校の制服をめぐる議論が続いている。",
+    "points": [
+     {
+      "label": "主語と動詞の一致",
+      "text": "about school uniforms を除くと主語は debates。直前の uniforms ではなく debates に合わせる",
+      "chapter": "agreement"
+     },
+     {
+      "label": "現在形",
+      "text": "今も繰り返し起きている一般的な状況を述べる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Supporters argue that uniforms promote equality among students.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that uniforms promote equality among students.",
+      "ja": "制服は生徒間の平等を促すと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "uniforms",
+        "ja": "制服は"
+       },
+       {
+        "role": "V",
+        "en": "promote",
+        "ja": "促進する"
+       },
+       {
+        "role": "O",
+        "en": "equality",
+        "ja": "平等を"
+       },
+       {
+        "role": "M",
+        "en": "among students",
+        "ja": "生徒の間の",
+        "note": "equality を修飾。3者以上の「間」なので among"
+       }
+      ]
+     }
+    ],
+    "structure": "Supporters argue [that S V O] の基本形。この文が段落の主張で、次の文が理由を述べる。",
+    "ja": "支持する人は、制服が生徒の間の平等を促すと主張する。",
+    "points": [
+     {
+      "label": "argue that",
+      "text": "「〜だと(根拠をもって)主張する」。賛成派・反対派の意見を紹介する長文の定番",
+      "chapter": "verb"
+     },
+     {
+      "label": "among と between",
+      "text": "多数の生徒の集団内の平等なので among",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When all students wear the same clothes, differences in family income are less visible, which may reduce bullying and peer pressure to buy expensive brands.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When all students wear the same clothes,",
+      "ja": "全生徒が同じ服を着れば、",
+      "note": "時・条件の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "all students",
+        "ja": "すべての生徒が"
+       },
+       {
+        "role": "V",
+        "en": "wear",
+        "ja": "着る"
+       },
+       {
+        "role": "O",
+        "en": "the same clothes",
+        "ja": "同じ服を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "differences in family income",
+      "ja": "家庭の収入の差は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in family income",
+        "ja": "家庭の収入における",
+        "note": "differences の中身"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜になる"
+     },
+     {
+      "role": "C",
+      "en": "less visible,",
+      "ja": "目立ちにくく、"
+     },
+     {
+      "role": "M",
+      "en": "which may reduce bullying and peer pressure to buy expensive brands.",
+      "ja": "そのことがいじめや、高いブランドを買えという仲間からの圧力を減らすかもしれない",
+      "note": "前の内容全体を受ける非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそのことは",
+        "note": "先行詞は「収入差が見えにくくなること」"
+       },
+       {
+        "role": "V",
+        "en": "may reduce",
+        "ja": "減らす可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "bullying and peer pressure to buy expensive brands",
+        "ja": "いじめと、高価なブランドを買わせる仲間の圧力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to buy expensive brands",
+          "ja": "高いブランド品を買うようにという",
+          "note": "peer pressure の内容を説明する不定詞の形容詞的用法"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + 主節(differences are less visible)+ , which 節。which の指すのは直前の income という名詞ではなく、前の「差が目立たなくなる」という事柄全体。to buy ... は pressure だけにかかり、bullying にはかからない。",
+    "ja": "全員が同じ服を着れば家庭の経済格差は目につきにくくなり、それがいじめや、高価なブランドを買わなければという友人間のプレッシャーを減らすかもしれない。",
+    "points": [
+     {
+      "label": "前文全体を受ける which",
+      "text": "コンマ+which が前の節の内容を指し、「そしてそれが」と読み下す",
+      "chapter": "relative"
+     },
+     {
+      "label": "less + 形容詞",
+      "text": "「前ほど〜でない」という劣等比較。比較相手(制服がない場合)は省略されている",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Opponents, however, say that uniforms limit students' freedom of expression.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Opponents,",
+      "ja": "反対派は、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし、",
+      "note": "主語の後に置いて話の向きを変える"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that uniforms limit students' freedom of expression.",
+      "ja": "制服は生徒の表現の自由を制限すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "uniforms",
+        "ja": "制服は"
+       },
+       {
+        "role": "V",
+        "en": "limit",
+        "ja": "制限する"
+       },
+       {
+        "role": "O",
+        "en": "students' freedom of expression",
+        "ja": "生徒の表現の自由を",
+        "children": [
+         {
+          "role": "M",
+          "en": "students'",
+          "ja": "生徒の",
+          "note": "複数形の所有格なのでアポストロフィは s の後"
+         },
+         {
+          "role": "M",
+          "en": "of expression",
+          "ja": "表現の",
+          "note": "freedom の種類"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Opponents(前段落の Supporters と対になる語)が主語。however は割り込みで、say の目的語が that 節。",
+    "ja": "しかし反対派は、制服は生徒の自己表現の自由を制限すると言う。",
+    "points": [
+     {
+      "label": "複数名詞の所有格",
+      "text": "students' は students のもつ、という意味。student's なら1人の生徒になる",
+      "chapter": "noun"
+     },
+     {
+      "label": "however の位置",
+      "text": "文頭だけでなく主語の後にも置ける。コンマではさむ",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "They also point out that uniforms are not always cheap.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "反対派"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また",
+      "note": "反対理由を追加する"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する",
+      "note": "句動詞"
+     },
+     {
+      "role": "O",
+      "en": "that uniforms are not always cheap.",
+      "ja": "制服がいつも安いとは限らないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "uniforms",
+        "ja": "制服は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "M",
+        "en": "not always",
+        "ja": "いつも〜とは限らない",
+        "note": "部分否定"
+       },
+       {
+        "role": "C",
+        "en": "cheap",
+        "ja": "安い"
+       }
+      ]
+     }
+    ],
+    "structure": "point out を1つの他動詞とみて S V O。that 節の not always は「すべて安くないわけではない」という部分否定。",
+    "ja": "彼らはまた、制服が必ずしも安いわけではないとも指摘する。",
+    "points": [
+     {
+      "label": "部分否定 not always",
+      "text": "「いつも〜というわけではない」。全否定の never cheap とは違う",
+      "chapter": "adverb"
+     },
+     {
+      "label": "point out that",
+      "text": "「(見落とされがちな点を)指摘する」。新しい論点を出すときの表現",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In fact, families often have to buy several sets, as well as special shoes and bags, which can be costly for parents with more than one child.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In fact,",
+      "ja": "実際、",
+      "note": "前の文を具体例で裏づける"
+     },
+     {
+      "role": "S",
+      "en": "families",
+      "ja": "家庭は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "have to buy",
+      "ja": "買わなければならない"
+     },
+     {
+      "role": "O",
+      "en": "several sets, as well as special shoes and bags,",
+      "ja": "数着に加えて、指定の靴やかばんも",
+      "children": [
+       {
+        "role": "O",
+        "en": "several sets",
+        "ja": "数組を"
+       },
+       {
+        "role": "接",
+        "en": "as well as",
+        "ja": "〜に加えて",
+        "note": "前の several sets に情報を足す"
+       },
+       {
+        "role": "O",
+        "en": "special shoes and bags",
+        "ja": "指定の靴とかばん"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can be costly for parents with more than one child.",
+      "ja": "それは子どもが2人以上いる親には高くつく可能性がある",
+      "note": "前の内容全体を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそれは",
+        "note": "「何組も買いそろえること」を指す"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜になりうる"
+       },
+       {
+        "role": "C",
+        "en": "costly",
+        "ja": "高くつく",
+        "note": "costly は -ly で終わるが形容詞"
+       },
+       {
+        "role": "M",
+        "en": "for parents with more than one child",
+        "ja": "2人以上の子を持つ親にとって",
+        "children": [
+         {
+          "role": "M",
+          "en": "with more than one child",
+          "ja": "複数の子がいる",
+          "note": "parents を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O(several sets, as well as ...)の後に , which が続く。which は bags だけではなく「いろいろ買う必要があること」全体を指す。more than one child は「1人より多い」=2人以上で、child は単数形。",
+    "ja": "実際、家庭では指定の靴やかばんだけでなく、制服も何組か買わなければならないことが多く、子どもが2人以上いる親には大きな出費になりうる。",
+    "points": [
+     {
+      "label": "more than one + 単数名詞",
+      "text": "意味は2人以上でも、one に合わせて child が単数になる",
+      "chapter": "agreement"
+     },
+     {
+      "label": "-ly の形容詞",
+      "text": "costly は「費用のかかる」という形容詞で、be の後の補語になる",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research on the effects of uniforms has produced mixed results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research on the effects of uniforms",
+      "ja": "制服の効果に関する研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the effects of uniforms",
+        "ja": "制服の影響についての",
+        "note": "Research の対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "of uniforms",
+          "ja": "制服の",
+          "note": "effects を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has produced",
+      "ja": "生み出してきた"
+     },
+     {
+      "role": "O",
+      "en": "mixed results.",
+      "ja": "まちまちの結果を"
+     }
+    ],
+    "structure": "主語の中心は不可算名詞の Research なので has。mixed results は「良い結果も、差がない結果もある」という意味で、次の文が中身。",
+    "ja": "制服の効果に関する研究では、結果はまちまちである。",
+    "points": [
+     {
+      "label": "不可算名詞 research",
+      "text": "a research や researches とはふつう言わず、単数扱い",
+      "chapter": "noun"
+     },
+     {
+      "label": "mixed",
+      "text": "「混じり合った」=一致しない、賛否両方の。形容詞化した過去分詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have found small improvements in attendance and behavior, while others found no clear difference.",
+    "pattern": "SVO + SVO(while による対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見いだした"
+     },
+     {
+      "role": "O",
+      "en": "small improvements in attendance and behavior,",
+      "ja": "出席率や行動のわずかな改善を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in attendance and behavior",
+        "ja": "出席と行動の面の",
+        "note": "improvements を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で",
+      "note": "対比の接続詞"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "別の研究は",
+      "note": "= other studies"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "見いだした"
+     },
+     {
+      "role": "O",
+      "en": "no clear difference.",
+      "ja": "はっきりした違いはないという結果を"
+     }
+    ],
+    "structure": "Some ..., while others ... は「〜するものもあれば、…するものもある」の型。前半は現在完了、後半は過去形だが、どちらもこれまでの研究結果を述べている。",
+    "ja": "出席状況や生活態度にわずかな改善が見られたとする研究もあれば、明確な差は見られなかったとする研究もある。",
+    "points": [
+     {
+      "label": "some ... others ...",
+      "text": "多数の中の一部と別の一部を対比する。the others(残り全部)とは区別する",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "対比の while",
+      "text": "ここは「〜の間」ではなく「一方で」の意味",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "As a result, some schools have adopted a compromise, such as a flexible dress code, allowing students to choose from a limited range of clothing in certain colors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "some schools",
+      "ja": "一部の学校は"
+     },
+     {
+      "role": "V",
+      "en": "have adopted",
+      "ja": "採用した"
+     },
+     {
+      "role": "O",
+      "en": "a compromise,",
+      "ja": "折衷案を、"
+     },
+     {
+      "role": "M",
+      "en": "such as a flexible dress code,",
+      "ja": "たとえば柔軟な服装規定のような、",
+      "children": [
+       {
+        "role": "M",
+        "en": "a flexible dress code",
+        "ja": "ゆるやかな服装規定",
+        "note": "compromise の具体例"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "allowing students to choose from a limited range of clothing in certain colors.",
+      "ja": "生徒が決められた色の限られた範囲の服から選べるようにする",
+      "note": "現在分詞句が dress code を説明する",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "許して"
+       },
+       {
+        "role": "O",
+        "en": "students",
+        "ja": "生徒が"
+       },
+       {
+        "role": "C",
+        "en": "to choose from a limited range of clothing in certain colors",
+        "ja": "特定の色の限られた服の中から選ぶことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to choose",
+          "ja": "選ぶこと"
+         },
+         {
+          "role": "M",
+          "en": "from a limited range of clothing in certain colors",
+          "ja": "特定の色の限られた種類の衣服から",
+          "children": [
+           {
+            "role": "M",
+            "en": "in certain colors",
+            "ja": "特定の色の",
+            "note": "clothing を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have adopted a compromise, such as ..., allowing ...。allowing は直前の a flexible dress code の中身を説明する分詞で、allow O to do の形をとる。",
+    "ja": "その結果、一部の学校は折衷案として、指定された色の限られた服の中から生徒が自分で選べる、ゆるやかな服装規定などを取り入れている。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜できるようにする」。students が choose の意味上の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "説明を足す現在分詞",
+      "text": "コンマの後の allowing は which allows ... に置き換えて読める",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

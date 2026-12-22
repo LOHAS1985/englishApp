@@ -1,0 +1,1849 @@
+{
+ "id": "r0167",
+ "paragraphs": [
+  [
+   {
+    "en": "For most of history, handwriting was an essential skill for communication.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For most of history,",
+      "ja": "歴史の大部分の期間",
+      "children": [
+       {
+        "role": "M",
+        "en": "of history",
+        "ja": "歴史の",
+        "note": "most の範囲を示す"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "handwriting",
+      "ja": "手書きは"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "〜だった"
+     },
+     {
+      "role": "C",
+      "en": "an essential skill for communication.",
+      "ja": "意思を伝えるのに欠かせない技能",
+      "children": [
+       {
+        "role": "M",
+        "en": "for communication",
+        "ja": "伝達のための",
+        "note": "skill を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "「M(期間)+ S + V + C」。過去形 was は「今は状況が違う」ことを含み、次の文の Today と対比される。",
+    "ja": "歴史上のほとんどの期間、手書きは意思を伝えるために欠かせない技能だった。",
+    "points": [
+     {
+      "label": "most of + 無冠詞の名詞",
+      "text": "most of history は「歴史の大部分」。history のような抽象名詞は the を付けない",
+      "chapter": "noun"
+     },
+     {
+      "label": "過去形が作る対比",
+      "text": "期間が終わっているので過去形。現在完了 has been なら「今も必須」になる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Today, however, people in many countries rarely write by hand.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today, however,",
+      "ja": "しかし今日では"
+     },
+     {
+      "role": "S",
+      "en": "people in many countries",
+      "ja": "多くの国の人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in many countries",
+        "ja": "多くの国の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "rarely",
+      "ja": "めったに〜しない"
+     },
+     {
+      "role": "V",
+      "en": "write",
+      "ja": "書く"
+     },
+     {
+      "role": "M",
+      "en": "by hand.",
+      "ja": "手で"
+     }
+    ],
+    "structure": "単文。rarely という否定の意味の副詞が動詞の前に置かれる。",
+    "ja": "しかし今日では、多くの国で人々が手で文字を書くことはめったにない。",
+    "points": [
+     {
+      "label": "rarely",
+      "text": "「めったに〜ない」という準否定語。not を重ねない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "by hand",
+      "text": "「手で、手作業で」。冠詞も所有格も付けない決まった形",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Messages are typed on smartphones, reports are written on computers, and even shopping lists are often kept on digital devices.",
+    "pattern": "受動態の SV が3つ(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Messages",
+      "ja": "メッセージは"
+     },
+     {
+      "role": "V",
+      "en": "are typed",
+      "ja": "打ち込まれる"
+     },
+     {
+      "role": "M",
+      "en": "on smartphones,",
+      "ja": "スマートフォンで"
+     },
+     {
+      "role": "S",
+      "en": "reports",
+      "ja": "報告書は"
+     },
+     {
+      "role": "V",
+      "en": "are written",
+      "ja": "書かれる"
+     },
+     {
+      "role": "M",
+      "en": "on computers,",
+      "ja": "コンピューターで"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "even shopping lists",
+      "ja": "買い物リストでさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "〜でさえ",
+        "note": "こんな簡単なものまで、という強調"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are often kept",
+      "ja": "しばしば保管される"
+     },
+     {
+      "role": "M",
+      "en": "on digital devices.",
+      "ja": "デジタル機器に"
+     }
+    ],
+    "structure": "A, B, and C の形で、3つの節が並ぶ。どれも「主語+be+過去分詞+on ...」で形をそろえている。",
+    "ja": "メッセージはスマートフォンで打ち、報告書はコンピューターで書き、買い物メモでさえデジタル機器に保存することが多い。",
+    "points": [
+     {
+      "label": "並列する受動態",
+      "text": "行為者より「何がどうされるか」が話題なので受動態。能動態で訳すと日本語では自然",
+      "chapter": "voice"
+     },
+     {
+      "label": "even の位置",
+      "text": "主語の直前に置き、shopping lists を「こんなものまで」と際立たせる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "As a result, some schools have reduced the time spent teaching handwriting, and in some places, teaching cursive writing has been removed from the curriculum altogether.",
+    "pattern": "SVO + 受動態の SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "some schools",
+      "ja": "一部の学校は"
+     },
+     {
+      "role": "V",
+      "en": "have reduced",
+      "ja": "減らしてきた"
+     },
+     {
+      "role": "O",
+      "en": "the time spent teaching handwriting,",
+      "ja": "手書きを教えるのに費やす時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "spent teaching handwriting",
+        "ja": "手書きを教えることに使われる",
+        "note": "time を後ろから修飾する過去分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "teaching",
+          "ja": "教えること",
+          "note": "spend time doing の doing"
+         },
+         {
+          "role": "O",
+          "en": "handwriting",
+          "ja": "手書きを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in some places,",
+      "ja": "一部の地域では"
+     },
+     {
+      "role": "S",
+      "en": "teaching cursive writing",
+      "ja": "筆記体を教えることは",
+      "note": "動名詞が主語"
+     },
+     {
+      "role": "V",
+      "en": "has been removed",
+      "ja": "除かれてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "from the curriculum altogether.",
+      "ja": "教育課程から完全に"
+     }
+    ],
+    "structure": "and で2つの節を結ぶ。前半は「時間を減らした」、後半は「完全になくした」と程度が強まる。",
+    "ja": "その結果、手書きの指導にかける時間を減らす学校が現れ、地域によっては筆記体の指導がカリキュラムから完全になくなった。",
+    "points": [
+     {
+      "label": "spend time doing の受け身",
+      "text": "the time spent teaching は「教えるのに費やされる時間」。teaching の前の in は省略",
+      "chapter": "participle"
+     },
+     {
+      "label": "has been removed",
+      "text": "「取り除かれた(今もない状態)」。altogether が「すっかり」を加える",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "The change has been especially rapid among young people, many of whom now spend far more time typing on keyboards and touchscreens than writing with pens.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The change",
+      "ja": "この変化は"
+     },
+     {
+      "role": "V",
+      "en": "has been",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "especially rapid",
+      "ja": "とりわけ急速"
+     },
+     {
+      "role": "M",
+      "en": "among young people,",
+      "ja": "若者の間で"
+     },
+     {
+      "role": "M",
+      "en": "many of whom now spend far more time typing on keyboards and touchscreens than writing with pens.",
+      "ja": "若者の多くは今、ペンで書くより、キーボードやタッチ画面で打つことにはるかに多くの時間を使っている",
+      "note": "young people を受ける非制限用法の関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "many of whom",
+        "ja": "そのうちの多くは",
+        "note": "whom = young people"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今では"
+       },
+       {
+        "role": "V",
+        "en": "spend",
+        "ja": "費やす"
+       },
+       {
+        "role": "O",
+        "en": "far more time",
+        "ja": "はるかに多くの時間を"
+       },
+       {
+        "role": "M",
+        "en": "typing on keyboards and touchscreens",
+        "ja": "キーボードやタッチ画面で打つことに"
+       },
+       {
+        "role": "M",
+        "en": "than writing with pens",
+        "ja": "ペンで書くことよりも",
+        "children": [
+         {
+          "role": "M",
+          "en": "with pens",
+          "ja": "ペンを使って"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は The change has been rapid. 後半は「, many of whom + V」で、and many of them と同じ働き。",
+    "ja": "この変化は特に若者の間で急速に進んでおり、その多くは今や、ペンで書くよりもキーボードやタッチ画面で入力することにずっと多くの時間を費やしている。",
+    "points": [
+     {
+      "label": "many of whom",
+      "text": "「そしてその多くは」。接続詞と代名詞を兼ねるので them ではなく whom",
+      "chapter": "relative"
+     },
+     {
+      "label": "far + 比較級",
+      "text": "far more time は「はるかに多い時間」。比較級を強める語は much / far",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters of this change argue that schools should focus on skills that students will actually need in the future.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of this change",
+      "ja": "この変化の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this change",
+        "ja": "この変化の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that schools should focus on skills that students will actually need in the future.",
+      "ja": "学校は生徒が将来実際に必要とする技能に力を注ぐべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "schools",
+        "ja": "学校は"
+       },
+       {
+        "role": "V",
+        "en": "should focus on",
+        "ja": "集中すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "skills that students will actually need in the future",
+        "ja": "生徒が将来本当に必要とする技能に",
+        "children": [
+         {
+          "role": "M",
+          "en": "that students will actually need in the future",
+          "ja": "生徒が必要とすることになる",
+          "note": "skills を限定する関係代名詞節(目的格)",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを"
+           },
+           {
+            "role": "S",
+            "en": "students",
+            "ja": "生徒が"
+           },
+           {
+            "role": "V",
+            "en": "will actually need",
+            "ja": "実際に必要とする"
+           },
+           {
+            "role": "M",
+            "en": "in the future",
+            "ja": "将来"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "2つの that は役割が違う。最初は argue の目的語を作る接続詞、2つ目は skills にかかる関係代名詞で、need の目的語が欠けている。",
+    "ja": "この変化を支持する人々は、学校は生徒が将来実際に必要とする技能に重点を置くべきだと主張している。",
+    "points": [
+     {
+      "label": "目的格の関係代名詞 that",
+      "text": "that の後ろが students will need と目的語の抜けた形なので関係代名詞。省略もできる",
+      "chapter": "relative"
+     },
+     {
+      "label": "focus on",
+      "text": "「〜に集中する」。on の後ろに重点を置く対象",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They point out that typing is faster than handwriting for most adults and that digital documents are easier to edit, store, and share.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that typing is faster than handwriting for most adults and that digital documents are easier to edit, store, and share.",
+      "ja": "ほとんどの大人にとってタイピングは手書きより速く、デジタル文書は編集・保存・共有がしやすい、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "typing",
+        "ja": "タイピングは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "faster than handwriting",
+        "ja": "手書きより速い"
+       },
+       {
+        "role": "M",
+        "en": "for most adults",
+        "ja": "たいていの大人にとって"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "digital documents",
+        "ja": "デジタル文書は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "easier to edit, store, and share",
+        "ja": "編集・保存・共有がより簡単",
+        "children": [
+         {
+          "role": "M",
+          "en": "to edit, store, and share",
+          "ja": "編集し、保存し、共有するのが",
+          "note": "easier を限定する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out [that ...] and [that ...]。2つの利点を並べる。",
+    "ja": "彼らは、たいていの大人にとっては手書きよりタイピングのほうが速く、デジタル文書は編集や保存、共有がしやすいと指摘している。",
+    "points": [
+     {
+      "label": "easy to do 構文",
+      "text": "documents are easy to edit は「文書は編集しやすい」。主語は edit の目的語にあたる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "並列の to",
+      "text": "to edit, store, and share は to が3つの動詞すべてにかかる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In their view, time spent practicing handwriting could be better used for subjects such as computer programming.",
+    "pattern": "受動態の第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In their view,",
+      "ja": "彼らの考えでは"
+     },
+     {
+      "role": "S",
+      "en": "time spent practicing handwriting",
+      "ja": "手書きの練習に費やす時間は",
+      "children": [
+       {
+        "role": "M",
+        "en": "spent practicing handwriting",
+        "ja": "手書きの練習に使われる",
+        "note": "time を修飾する過去分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "practicing",
+          "ja": "練習すること"
+         },
+         {
+          "role": "O",
+          "en": "handwriting",
+          "ja": "手書きを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could be better used",
+      "ja": "もっとうまく使えるだろう",
+      "note": "could は仮定の意味"
+     },
+     {
+      "role": "M",
+      "en": "for subjects such as computer programming.",
+      "ja": "プログラミングなどの科目に",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as computer programming",
+        "ja": "コンピュータープログラミングのような",
+        "note": "subjects の例"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は time ... handwriting まで。spent は述語ではなく time を説明し、述語は could be better used。",
+    "ja": "彼らの考えでは、手書きの練習に使う時間は、コンピュータープログラミングなどの学習に回したほうが有効だという。",
+    "points": [
+     {
+      "label": "could の仮定的な意味",
+      "text": "「(そうすれば)もっと有効に使えるだろうに」と、現状への提案を含む",
+      "chapter": "mood"
+     },
+     {
+      "label": "be better used",
+      "text": "used を well の比較級 better が修飾する。「よりよく使われる」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some also argue that many students find handwriting practice boring and that the frustration of producing neat letters can discourage children who struggle with fine motor skills.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "中には〜という人もいる",
+      "note": "Some supporters の意味"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "さらに"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that many students find handwriting practice boring and that the frustration of producing neat letters can discourage children who struggle with fine motor skills.",
+      "ja": "多くの生徒は手書き練習を退屈に感じ、きれいな字を書こうとする苛立ちが、手先の細かい動きが苦手な子どものやる気をそぐことがある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many students",
+        "ja": "多くの生徒は"
+       },
+       {
+        "role": "V",
+        "en": "find",
+        "ja": "感じる"
+       },
+       {
+        "role": "O",
+        "en": "handwriting practice",
+        "ja": "手書きの練習を"
+       },
+       {
+        "role": "C",
+        "en": "boring",
+        "ja": "退屈だと"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the frustration of producing neat letters",
+        "ja": "整った字を書くことのもどかしさは",
+        "children": [
+         {
+          "role": "M",
+          "en": "of producing neat letters",
+          "ja": "きれいな文字を書くことに伴う"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can discourage",
+        "ja": "意欲を失わせることがある"
+       },
+       {
+        "role": "O",
+        "en": "children who struggle with fine motor skills",
+        "ja": "指先の細かな動きに苦労する子どもを",
+        "children": [
+         {
+          "role": "M",
+          "en": "who struggle with fine motor skills",
+          "ja": "微細運動に苦労している",
+          "note": "children を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その子どもたちは"
+           },
+           {
+            "role": "V",
+            "en": "struggle with",
+            "ja": "〜に苦労する"
+           },
+           {
+            "role": "O",
+            "en": "fine motor skills",
+            "ja": "手先の器用さ(微細運動の技能)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue の目的語に that 節が2つ。1つ目は find O C(第5文型)、2つ目は長い主語 the frustration of ... を持つ。",
+    "ja": "また、多くの生徒は手書きの練習を退屈だと感じており、整った字を書く際のもどかしさが、手先の細かい作業が苦手な子どもの意欲を失わせることがあると主張する人もいる。",
+    "points": [
+     {
+      "label": "find O C",
+      "text": "find practice boring は「練習を退屈だと思う」。boring は「退屈させる」側なので -ing 形",
+      "chapter": "sentence"
+     },
+     {
+      "label": "discourage",
+      "text": "「やる気をなくさせる」。discourage O from doing で「〜するのを思いとどまらせる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Typed text is also easier for teachers to read and to check for spelling errors.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Typed text",
+      "ja": "タイプされた文章は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Typed",
+        "ja": "打ち込まれた",
+        "note": "text を前から修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "easier",
+      "ja": "より簡単"
+     },
+     {
+      "role": "M",
+      "en": "for teachers to read and to check for spelling errors.",
+      "ja": "教師が読み、つづりの間違いを確認するのに",
+      "children": [
+       {
+        "role": "S",
+        "en": "for teachers",
+        "ja": "教師が",
+        "note": "不定詞の意味上の主語"
+       },
+       {
+        "role": "V",
+        "en": "to read",
+        "ja": "読むのに"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "to check",
+        "ja": "調べるのに"
+       },
+       {
+        "role": "M",
+        "en": "for spelling errors",
+        "ja": "つづりの誤りがないか"
+       }
+      ]
+     }
+    ],
+    "structure": "A is easy for 人 to do の形。text は read と check の意味上の目的語にあたる。",
+    "ja": "また、入力された文章のほうが、教師にとって読みやすく、つづりの誤りも確認しやすい。",
+    "points": [
+     {
+      "label": "for A to do",
+      "text": "「A が〜するのに」。to の前に for を置いて動作をする人を示す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "check A for B",
+      "text": "「B がないか A を調べる」。ここは A にあたる text が主語に出ている",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, a growing body of research suggests that handwriting may offer benefits that typing does not.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "a growing body of research",
+      "ja": "ますます多くの研究が",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "増えつつある"
+       },
+       {
+        "role": "M",
+        "en": "of research",
+        "ja": "研究の",
+        "note": "a body of は「ひとまとまりの量」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that handwriting may offer benefits that typing does not.",
+      "ja": "手書きにはタイピングにはない利点があるかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "handwriting",
+        "ja": "手書きは"
+       },
+       {
+        "role": "V",
+        "en": "may offer",
+        "ja": "与えるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "benefits that typing does not",
+        "ja": "タイピングが与えない利点を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that typing does not",
+          "ja": "タイピングは与えない",
+          "note": "benefits を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格の関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "typing",
+            "ja": "タイピングが"
+           },
+           {
+            "role": "V",
+            "en": "does not",
+            "ja": "(与え)ない",
+            "note": "does not (offer) の省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落で反対意見に切り替わる。does not の後に offer が省かれている。",
+    "ja": "しかし、手書きにはタイピングにはない利点があるかもしれないことを示す研究が増えている。",
+    "points": [
+     {
+      "label": "代動詞 does",
+      "text": "前の動詞 offer の繰り返しを避ける。does not = does not offer",
+      "chapter": "verb"
+     },
+     {
+      "label": "a body of research",
+      "text": "research は数えないので、まとまりを a body of で表す。動詞は body に合わせて単数の suggests",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "In several studies, students who took notes by hand remembered the content of lectures better than those who typed their notes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In several studies,",
+      "ja": "いくつかの研究では"
+     },
+     {
+      "role": "S",
+      "en": "students who took notes by hand",
+      "ja": "手書きでノートを取った学生は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who took notes by hand",
+        "ja": "手でノートを取った",
+        "note": "students を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その学生たちは)"
+         },
+         {
+          "role": "V",
+          "en": "took",
+          "ja": "とった"
+         },
+         {
+          "role": "O",
+          "en": "notes",
+          "ja": "ノートを"
+         },
+         {
+          "role": "M",
+          "en": "by hand",
+          "ja": "手書きで"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "remembered",
+      "ja": "覚えていた"
+     },
+     {
+      "role": "O",
+      "en": "the content of lectures",
+      "ja": "講義の内容を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of lectures",
+        "ja": "講義の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "better than those who typed their notes.",
+      "ja": "ノートをタイプした学生よりよく",
+      "children": [
+       {
+        "role": "M",
+        "en": "than those who typed their notes",
+        "ja": "ノートを打ち込んだ学生より",
+        "children": [
+         {
+          "role": "M",
+          "en": "who typed their notes",
+          "ja": "ノートを入力した",
+          "note": "those を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "typed",
+            "ja": "打ち込んだ"
+           },
+           {
+            "role": "O",
+            "en": "their notes",
+            "ja": "自分のノートを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の students who ... と比較の相手 those who ... が対。remembered が主節の動詞。",
+    "ja": "いくつかの研究では、手書きでノートを取った学生のほうが、キーボードで入力した学生よりも講義の内容をよく覚えていた。",
+    "points": [
+     {
+      "label": "better than",
+      "text": "well の比較級。「よりよく覚えていた」の程度を表す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "those who",
+      "text": "those は students の代わり。対になる2つの集団を同じ構造で示す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Researchers believe that because writing by hand is slower, students cannot simply copy every word.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that because writing by hand is slower, students cannot simply copy every word.",
+      "ja": "手書きは遅いので、学生は一語一句を単純に書き写すことができない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "because writing by hand is slower",
+        "ja": "手で書くほうが遅いので",
+        "children": [
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "writing by hand",
+          "ja": "手で書くことは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "slower",
+          "ja": "より遅い"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "students",
+        "ja": "学生は"
+       },
+       {
+        "role": "V",
+        "en": "cannot simply copy",
+        "ja": "単に写すことはできない"
+       },
+       {
+        "role": "O",
+        "en": "every word",
+        "ja": "すべての語を"
+       }
+      ]
+     }
+    ],
+    "structure": "that の直後に because 節が入り、その後に that 節の主語 students が来る。",
+    "ja": "研究者は、手で書くほうが時間がかかるため、学生は聞いた言葉をそのまま全部書き写すことができないのだと考えている。",
+    "points": [
+     {
+      "label": "比較の相手の省略",
+      "text": "slower は「タイピングより」遅いという意味",
+      "chapter": "comparison"
+     },
+     {
+      "label": "cannot simply copy",
+      "text": "「ただ写すだけというわけにはいかない」。every との組み合わせで全部の語は写せないと分かる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Instead, they must summarize and process the information, which helps them understand it more deeply.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "その代わりに"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "学生は"
+     },
+     {
+      "role": "V",
+      "en": "must summarize and process",
+      "ja": "要約し、処理しなければならない"
+     },
+     {
+      "role": "O",
+      "en": "the information,",
+      "ja": "その情報を"
+     },
+     {
+      "role": "M",
+      "en": "which helps them understand it more deeply.",
+      "ja": "そしてそのことが、情報をより深く理解する助けになる",
+      "note": "前の内容全体を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "要約して処理すること"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "学生が"
+       },
+       {
+        "role": "C",
+        "en": "understand it more deeply",
+        "ja": "より深く理解するのを",
+        "note": "原形不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "understand",
+          "ja": "理解する"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを",
+          "note": "the information"
+         },
+         {
+          "role": "M",
+          "en": "more deeply",
+          "ja": "より深く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "must は summarize と process の両方にかかる。コンマ + which は直前の名詞ではなく「要約して処理しなければならないこと」を指し、helps は単数扱い。",
+    "ja": "代わりに情報を要約して整理しなければならず、そのことが内容をより深く理解するのに役立つ。",
+    "points": [
+     {
+      "label": "節を先行詞にする which",
+      "text": "which helps の s から、先行詞が複数名詞ではなく出来事全体だと分かる",
+      "chapter": "relative"
+     },
+     {
+      "label": "help O + 原形",
+      "text": "help them understand は「彼らが理解するのを助ける」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Brain scans have also shown that handwriting activates areas of the brain involved in learning more strongly than typing does.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Brain scans",
+      "ja": "脳の画像検査は"
+     },
+     {
+      "role": "V",
+      "en": "have also shown",
+      "ja": "また示している",
+      "note": "現在完了"
+     },
+     {
+      "role": "O",
+      "en": "that handwriting activates areas of the brain involved in learning more strongly than typing does.",
+      "ja": "手書きはタイピングよりも、学習に関わる脳の領域を強く活性化させる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "handwriting",
+        "ja": "手書きは"
+       },
+       {
+        "role": "V",
+        "en": "activates",
+        "ja": "活性化させる"
+       },
+       {
+        "role": "O",
+        "en": "areas of the brain involved in learning",
+        "ja": "学習に関与する脳の領域を",
+        "children": [
+         {
+          "role": "M",
+          "en": "involved in learning",
+          "ja": "学習に関わる",
+          "note": "areas を後ろから修飾する過去分詞"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "more strongly",
+        "ja": "より強く"
+       },
+       {
+        "role": "M",
+        "en": "than typing does",
+        "ja": "タイピングがするよりも",
+        "children": [
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜よりも"
+         },
+         {
+          "role": "S",
+          "en": "typing",
+          "ja": "タイピングが"
+         },
+         {
+          "role": "V",
+          "en": "does",
+          "ja": "する",
+          "note": "does = activates them"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "more strongly は involved ではなく activates を修飾する。文末の typing does とセットで比較になる。",
+    "ja": "脳の画像からも、手書きはタイピングよりも、学習に関わる脳の領域を強く活性化させることが分かっている。",
+    "points": [
+     {
+      "label": "修飾先の見きわめ",
+      "text": "「学習により強く関わる」と読まず、than typing does に注目して「より強く活性化する」と読む",
+      "chapter": "adverb"
+     },
+     {
+      "label": "代動詞 does",
+      "text": "typing does = typing activates those areas",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Other studies have found that people who write a list by hand are more likely to remember its contents later, even if they do not look at the list again.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other studies",
+      "ja": "ほかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that people who write a list by hand are more likely to remember its contents later, even if they do not look at the list again.",
+      "ja": "手でリストを書く人は、後でもう一度見なくても、内容を覚えている可能性が高い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who write a list by hand",
+        "ja": "手でリストを書く人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who write a list by hand",
+          "ja": "リストを手書きする",
+          "note": "people を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その人たちは)"
+           },
+           {
+            "role": "V",
+            "en": "write",
+            "ja": "書く"
+           },
+           {
+            "role": "O",
+            "en": "a list",
+            "ja": "リストを"
+           },
+           {
+            "role": "M",
+            "en": "by hand",
+            "ja": "手で"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "more likely to remember its contents later",
+        "ja": "後でその中身を思い出しやすい",
+        "children": [
+         {
+          "role": "M",
+          "en": "to remember its contents later",
+          "ja": "後で内容を覚えている"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even if they do not look at the list again",
+        "ja": "たとえリストを見直さなくても",
+        "children": [
+         {
+          "role": "接",
+          "en": "even if",
+          "ja": "たとえ〜でも"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "その人たちが"
+         },
+         {
+          "role": "V",
+          "en": "do not look at",
+          "ja": "見ない"
+         },
+         {
+          "role": "O",
+          "en": "the list",
+          "ja": "そのリストを"
+         },
+         {
+          "role": "M",
+          "en": "again",
+          "ja": "もう一度"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語は people who ... hand。are more likely to do の後、even if 節が条件を付ける。",
+    "ja": "別の研究では、リストを手で書いた人は、後でそのリストを見直さなくても、内容を覚えている可能性が高いことが分かっている。",
+    "points": [
+     {
+      "label": "be more likely to do",
+      "text": "「〜する可能性がより高い」。比べる相手はタイプした人など",
+      "chapter": "comparison"
+     },
+     {
+      "label": "its contents",
+      "text": "its は a list を受ける。contents は「中に書かれた項目」で複数形",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For young children, learning to write letters by hand may also help them learn to read.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For young children,",
+      "ja": "幼い子どもにとって"
+     },
+     {
+      "role": "S",
+      "en": "learning to write letters by hand",
+      "ja": "手で文字を書くことを学ぶことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "learning",
+        "ja": "学ぶこと",
+        "note": "動名詞が主語の中心"
+       },
+       {
+        "role": "O",
+        "en": "to write letters by hand",
+        "ja": "手で文字を書くことを"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may also help",
+      "ja": "助けにもなるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "子どもが"
+     },
+     {
+      "role": "C",
+      "en": "learn to read.",
+      "ja": "読めるようになるのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "身につける"
+       },
+       {
+        "role": "O",
+        "en": "to read",
+        "ja": "読むことを"
+       }
+      ]
+     }
+    ],
+    "structure": "長い動名詞主語 learning to write ... の後に help O do。",
+    "ja": "幼い子どもの場合、手で文字を書くことを覚えるのは、読み方を身につける助けにもなるかもしれない。",
+    "points": [
+     {
+      "label": "learn to do",
+      "text": "「〜できるようになる」。learn to write と learn to read が文の前後に対になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "help + O + 原形",
+      "text": "help them learn の learn は原形不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Forming letters with a pencil appears to help children recognize the shapes of letters more quickly.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Forming letters with a pencil",
+      "ja": "鉛筆で文字の形を作ることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Forming",
+        "ja": "形作ること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "letters",
+        "ja": "文字を"
+       },
+       {
+        "role": "M",
+        "en": "with a pencil",
+        "ja": "鉛筆で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "〜らしい"
+     },
+     {
+      "role": "C",
+      "en": "to help children recognize the shapes of letters more quickly.",
+      "ja": "子どもが文字の形をより速く見分ける助けになる(らしい)",
+      "children": [
+       {
+        "role": "V",
+        "en": "to help",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "children",
+        "ja": "子どもが"
+       },
+       {
+        "role": "C",
+        "en": "recognize the shapes of letters more quickly",
+        "ja": "文字の形をより速く認識するのを",
+        "children": [
+         {
+          "role": "V",
+          "en": "recognize",
+          "ja": "認識する"
+         },
+         {
+          "role": "O",
+          "en": "the shapes of letters",
+          "ja": "文字の形を"
+         },
+         {
+          "role": "M",
+          "en": "more quickly",
+          "ja": "より速く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "appear to help O do の形。動名詞句が主語なので appears に s が付く。",
+    "ja": "鉛筆で文字を書くことは、子どもが文字の形をより速く見分けるのに役立つようだ。",
+    "points": [
+     {
+      "label": "form の意味",
+      "text": "「形作る」。ここは字を一画ずつ書いて形にすること",
+      "chapter": "verb"
+     },
+     {
+      "label": "appear to do",
+      "text": "研究結果を断定せずに伝える言い方",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, many educators believe that handwriting should not be abandoned completely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため"
+     },
+     {
+      "role": "S",
+      "en": "many educators",
+      "ja": "多くの教育者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that handwriting should not be abandoned completely.",
+      "ja": "手書きを完全にやめるべきではない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "handwriting",
+        "ja": "手書きは"
+       },
+       {
+        "role": "V",
+        "en": "should not be abandoned",
+        "ja": "捨て去られるべきではない"
+       },
+       {
+        "role": "M",
+        "en": "completely",
+        "ja": "完全に"
+       }
+      ]
+     }
+    ],
+    "structure": "For this reason は前の研究結果を理由として結論へ進むつなぎ言葉。",
+    "ja": "このため、多くの教育者は、手書きを完全に捨ててしまうべきではないと考えている。",
+    "points": [
+     {
+      "label": "部分否定に近い completely",
+      "text": "not ... completely は「全部はやめない」。減らすことは認める言い方",
+      "chapter": "adverb"
+     },
+     {
+      "label": "should not be p.p.",
+      "text": "「〜されるべきではない」という受け身の意見",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "They suggest a balanced approach in which students learn both to type efficiently and to write by hand, with teachers choosing the method that best suits each task.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案している"
+     },
+     {
+      "role": "O",
+      "en": "a balanced approach in which students learn both to type efficiently and to write by hand, with teachers choosing the method that best suits each task.",
+      "ja": "生徒が効率的なタイピングと手書きの両方を身につけ、教師がそれぞれの課題に最も合う方法を選ぶ、バランスの取れた方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in which students learn both to type efficiently and to write by hand",
+        "ja": "その中で生徒が両方を学ぶ",
+        "note": "approach を限定する「前置詞+関係代名詞」節",
+        "children": [
+         {
+          "role": "S",
+          "en": "students",
+          "ja": "生徒は"
+         },
+         {
+          "role": "V",
+          "en": "learn",
+          "ja": "学ぶ"
+         },
+         {
+          "role": "O",
+          "en": "both to type efficiently and to write by hand",
+          "ja": "効率よく打つことと手で書くことの両方を",
+          "note": "both A and B"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "with teachers choosing the method that best suits each task",
+        "ja": "教師が方法を選びながら",
+        "note": "with + O + 現在分詞(付帯状況)",
+        "children": [
+         {
+          "role": "S",
+          "en": "teachers",
+          "ja": "教師が"
+         },
+         {
+          "role": "V",
+          "en": "choosing",
+          "ja": "選ぶ"
+         },
+         {
+          "role": "O",
+          "en": "the method that best suits each task",
+          "ja": "各課題に最も適した方法を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that best suits each task",
+            "ja": "各課題に一番合う",
+            "note": "method を限定する主格の関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "目的語の a balanced approach に in which 節が付き、その後ろの with 節が状況を加える。文の長さのほとんどは approach の説明。",
+    "ja": "彼らは、生徒が効率的な入力と手書きの両方を学び、教師が課題ごとに最も適した方法を選ぶという、バランスの取れたやり方を提案している。",
+    "points": [
+     {
+      "label": "in which",
+      "text": "in the approach「その方法では」が in which になる。後ろは欠けのない完全な文",
+      "chapter": "relative"
+     },
+     {
+      "label": "with O doing",
+      "text": "「O が〜する状態で」。teachers が choosing の意味上の主語",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some educators also point out that handwriting remains necessary in certain situations, such as many school examinations, filling in forms, and writing personal cards and letters.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some educators",
+      "ja": "教育者の中には"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する人もいる"
+     },
+     {
+      "role": "O",
+      "en": "that handwriting remains necessary in certain situations, such as many school examinations, filling in forms, and writing personal cards and letters.",
+      "ja": "手書きは、多くの学校の試験、書類への記入、個人的なカードや手紙を書くことなど、ある種の場面では依然必要だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "handwriting",
+        "ja": "手書きは"
+       },
+       {
+        "role": "V",
+        "en": "remains",
+        "ja": "〜のままである"
+       },
+       {
+        "role": "C",
+        "en": "necessary",
+        "ja": "必要な"
+       },
+       {
+        "role": "M",
+        "en": "in certain situations,",
+        "ja": "特定の場面では"
+       },
+       {
+        "role": "M",
+        "en": "such as many school examinations, filling in forms, and writing personal cards and letters",
+        "ja": "たとえば〜のような",
+        "note": "situations の具体例が3つ",
+        "children": [
+         {
+          "role": "M",
+          "en": "many school examinations",
+          "ja": "多くの学校の試験",
+          "note": "名詞"
+         },
+         {
+          "role": "M",
+          "en": "filling in forms",
+          "ja": "用紙に記入すること",
+          "note": "動名詞句"
+         },
+         {
+          "role": "M",
+          "en": "writing personal cards and letters",
+          "ja": "私的なカードや手紙を書くこと",
+          "note": "動名詞句"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節は S remain C。such as 以下は A(名詞), B(動名詞), and C(動名詞)の3つの例。",
+    "ja": "さらに、多くの学校の試験、書類の記入、個人的なカードや手紙を書くときなど、手書きが今も必要な場面があると指摘する教育者もいる。",
+    "points": [
+     {
+      "label": "remain + 形容詞",
+      "text": "「〜のままである」。still be necessary とほぼ同じ",
+      "chapter": "sentence"
+     },
+     {
+      "label": "fill in",
+      "text": "「(用紙に)記入する」。such as の後ろなので filling と動名詞になる",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

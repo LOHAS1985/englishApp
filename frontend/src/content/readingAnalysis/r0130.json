@@ -1,0 +1,1948 @@
+{
+ "id": "r0130",
+ "paragraphs": [
+  [
+   {
+    "en": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Coral reefs",
+      "ja": "サンゴ礁は"
+     },
+     {
+      "role": "V",
+      "en": "cover",
+      "ja": "覆っている"
+     },
+     {
+      "role": "O",
+      "en": "less than one percent of the ocean floor,",
+      "ja": "海底の1%未満を",
+      "children": [
+       {
+        "role": "M",
+        "en": "less than",
+        "ja": "〜より少ない",
+        "note": "one percent にかかる"
+       },
+       {
+        "role": "M",
+        "en": "of the ocean floor",
+        "ja": "海の底のうちの"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "それにもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "サンゴ礁は"
+     },
+     {
+      "role": "V",
+      "en": "support",
+      "ja": "支えている"
+     },
+     {
+      "role": "O",
+      "en": "about a quarter of all marine species.",
+      "ja": "全海洋生物種の約4分の1を",
+      "children": [
+       {
+        "role": "M",
+        "en": "about",
+        "ja": "およそ"
+       },
+       {
+        "role": "M",
+        "en": "of all marine species",
+        "ja": "すべての海の生物種の"
+       }
+      ]
+     }
+    ],
+    "structure": "yet で「面積はごくわずか」と「支える生物は非常に多い」を対比する。冒頭の段落の驚きを作る文。",
+    "ja": "サンゴ礁が覆うのは海底の1%にも満たないが、そこは全海洋生物種の約4分の1の暮らしを支えている。",
+    "points": [
+     {
+      "label": "接続詞の yet",
+      "text": "but より意外さが強い「それなのに」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a quarter",
+      "text": "「4分の1」。分数は a quarter, a third のように表す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They also protect coastlines from storms and provide food and income for hundreds of millions of people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "サンゴ礁は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "protect",
+      "ja": "守る"
+     },
+     {
+      "role": "O",
+      "en": "coastlines",
+      "ja": "海岸線を"
+     },
+     {
+      "role": "M",
+      "en": "from storms",
+      "ja": "嵐から"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "food and income",
+      "ja": "食料と収入を"
+     },
+     {
+      "role": "M",
+      "en": "for hundreds of millions of people.",
+      "ja": "何億もの人々に",
+      "children": [
+       {
+        "role": "M",
+        "en": "hundreds of millions of",
+        "ja": "何億もの",
+        "note": "people にかかる数量表現"
+       }
+      ]
+     }
+    ],
+    "structure": "1つの主語 They に protect と provide の2つの動詞。",
+    "ja": "サンゴ礁はまた、嵐から海岸線を守り、何億人もの人々に食料と収入をもたらしている。",
+    "points": [
+     {
+      "label": "protect A from B",
+      "text": "「A を B から守る」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "provide A for B",
+      "text": "「A を B に与える」。provide B with A とも言える",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "However, reefs around the world are under serious threat from rising ocean temperatures.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "reefs around the world",
+      "ja": "世界中のサンゴ礁は",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界各地の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are under",
+      "ja": "〜にさらされている",
+      "note": "under は「〜の下にある」→「〜を受けている」"
+     },
+     {
+      "role": "O",
+      "en": "serious threat",
+      "ja": "深刻な脅威を"
+     },
+     {
+      "role": "M",
+      "en": "from rising ocean temperatures.",
+      "ja": "上昇する海水温からの",
+      "children": [
+       {
+        "role": "M",
+        "en": "rising",
+        "ja": "上がりつつある",
+        "note": "現在分詞が temperatures を前から修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "be under threat from で「〜に脅かされている」というまとまり。価値の説明から危機の話へ移る。",
+    "ja": "しかし、世界中のサンゴ礁は、海水温の上昇によって深刻な危機にさらされている。",
+    "points": [
+     {
+      "label": "under threat",
+      "text": "「脅威にさらされて」。under construction(工事中)と同じ使い方の under",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在分詞の前置修飾",
+      "text": "rising は「上昇中の」。自動詞なので「進行」の意味になる",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Reefs are also an important source of new medicines.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Reefs",
+      "ja": "サンゴ礁は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "an important source of new medicines.",
+      "ja": "新しい薬の重要な供給源",
+      "children": [
+       {
+        "role": "M",
+        "en": "of new medicines",
+        "ja": "新薬の"
+       }
+      ]
+     }
+    ],
+    "structure": "also で価値の説明を1つ追加する文。次の文がその具体的な内容。",
+    "ja": "サンゴ礁は、新しい薬の重要な源でもある。",
+    "points": [
+     {
+      "label": "source",
+      "text": "「源・供給元」。a source of A で「A を生み出すもと」",
+      "chapter": "noun"
+     },
+     {
+      "label": "also の位置",
+      "text": "be 動詞の後に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Chemicals produced by reef organisms have been used to develop treatments for cancer, pain, and infections, and scientists believe many more remain to be discovered.",
+    "pattern": "SV(受動態)+ SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Chemicals produced by reef organisms",
+      "ja": "サンゴ礁の生物が作る化学物質は",
+      "children": [
+       {
+        "role": "M",
+        "en": "produced by reef organisms",
+        "ja": "礁の生き物が生み出す",
+        "note": "過去分詞が Chemicals を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have been used",
+      "ja": "使われてきた"
+     },
+     {
+      "role": "M",
+      "en": "to develop treatments for cancer, pain, and infections,",
+      "ja": "がん、痛み、感染症の治療法を開発するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to develop",
+        "ja": "開発するため",
+        "note": "目的の副詞的用法"
+       },
+       {
+        "role": "O",
+        "en": "treatments for cancer, pain, and infections",
+        "ja": "がんや痛みや感染症の治療法を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for cancer, pain, and infections",
+          "ja": "がん・痛み・感染に対する"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "many more remain to be discovered.",
+      "ja": "さらに多くがまだ発見されずに残っている、と",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "many more",
+        "ja": "さらに多くの物質が"
+       },
+       {
+        "role": "V",
+        "en": "remain",
+        "ja": "残っている"
+       },
+       {
+        "role": "C",
+        "en": "to be discovered",
+        "ja": "発見されるべき状態で"
+       }
+      ]
+     }
+    ],
+    "structure": "and の後は「科学者は(that) many more remain ...と考える」。remain to be done は「まだ〜されていない」。",
+    "ja": "サンゴ礁の生物が作り出す化学物質は、がんや痛み、感染症の治療薬の開発に利用されてきた。科学者は、まだ発見されていないものがさらに多くあると考えている。",
+    "points": [
+     {
+      "label": "remain to be+過去分詞",
+      "text": "「これから〜される余地がある」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "many more",
+      "text": "「さらに多くの(chemicals)」。名詞を省いて代名詞のように使う",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Corals are animals that live in a close relationship with tiny algae.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Corals",
+      "ja": "サンゴは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "animals that live in a close relationship with tiny algae.",
+      "ja": "小さな藻と密接な関係をもって生きる動物",
+      "children": [
+       {
+        "role": "M",
+        "en": "that live in a close relationship with tiny algae",
+        "ja": "微小な藻類と緊密に結びついて暮らす",
+        "note": "animals を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その動物は"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "暮らす"
+         },
+         {
+          "role": "M",
+          "en": "in a close relationship with tiny algae",
+          "ja": "小さな藻類との密接な関係の中で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Corals are animals that ... という定義の文。algae は alga の複数形。",
+    "ja": "サンゴは、ごく小さな藻と密接な関係を築いて生きる動物である。",
+    "points": [
+     {
+      "label": "主格の that",
+      "text": "that live の that は animals を受け、動詞は複数の live",
+      "chapter": "relative"
+     },
+     {
+      "label": "relationship with",
+      "text": "「〜との関係」。相手は with で示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The algae live inside the coral's tissues and produce food through photosynthesis, which gives the coral most of its energy as well as its bright colors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The algae",
+      "ja": "その藻は"
+     },
+     {
+      "role": "V",
+      "en": "live",
+      "ja": "住んでいる"
+     },
+     {
+      "role": "M",
+      "en": "inside the coral's tissues",
+      "ja": "サンゴの組織の中に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "produce",
+      "ja": "作り出す"
+     },
+     {
+      "role": "O",
+      "en": "food",
+      "ja": "栄養を"
+     },
+     {
+      "role": "M",
+      "en": "through photosynthesis, which gives the coral most of its energy as well as its bright colors.",
+      "ja": "光合成によって(それがサンゴにエネルギーの大半と鮮やかな色を与える)",
+      "children": [
+       {
+        "role": "M",
+        "en": "which gives the coral most of its energy as well as its bright colors",
+        "ja": "それがサンゴに力の大部分と色も与える",
+        "note": "photosynthesis を先行詞とする非制限用法(「藻が作ること」全体とも読める)",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "その働きは"
+         },
+         {
+          "role": "V",
+          "en": "gives",
+          "ja": "与える"
+         },
+         {
+          "role": "O1",
+          "en": "the coral",
+          "ja": "サンゴに"
+         },
+         {
+          "role": "O2",
+          "en": "most of its energy as well as its bright colors",
+          "ja": "そのエネルギーの大部分と鮮やかな色を",
+          "children": [
+           {
+            "role": "接",
+            "en": "as well as",
+            "ja": "〜に加えて"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The algae を主語に live と produce が並ぶ。which 節は give+人+物の第4文型。",
+    "ja": "藻はサンゴの組織の中に住み、光合成で栄養を作り出す。その働きによって、サンゴはエネルギーの大半と鮮やかな色を得ている。",
+    "points": [
+     {
+      "label": "A as well as B",
+      "text": "「B だけでなく A も」。重点は A(エネルギー)にある",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "「そしてそれが〜」と前から読み下す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "When water temperatures rise even one or two degrees above normal for several weeks, the corals become stressed and expel the algae.",
+    "pattern": "SVC + SVO",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When water temperatures rise even one or two degrees above normal for several weeks,",
+      "ja": "水温が数週間、平年より1、2度上がるだけでも、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "water temperatures",
+        "ja": "水温が"
+       },
+       {
+        "role": "V",
+        "en": "rise",
+        "ja": "上がる"
+       },
+       {
+        "role": "M",
+        "en": "even one or two degrees",
+        "ja": "たった1、2度でも",
+        "note": "上がる幅を表す",
+        "children": [
+         {
+          "role": "M",
+          "en": "even",
+          "ja": "〜でさえ",
+          "note": "「わずか1、2度でも」"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "above normal",
+        "ja": "平常より上に"
+       },
+       {
+        "role": "M",
+        "en": "for several weeks",
+        "ja": "数週間にわたって"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the corals",
+      "ja": "サンゴは"
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "stressed",
+      "ja": "ストレスを受けた状態に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "expel",
+      "ja": "追い出す"
+     },
+     {
+      "role": "O",
+      "en": "the algae.",
+      "ja": "藻を"
+     }
+    ],
+    "structure": "長い when 節の後に主節。the corals を主語に become と expel が並ぶ。",
+    "ja": "水温が数週間にわたって平年よりわずか1、2度高くなるだけで、サンゴはストレスを受け、藻を追い出してしまう。",
+    "points": [
+     {
+      "label": "差を表す名詞句",
+      "text": "one or two degrees above normal は「平年より1、2度上に」。差は前置詞なしで置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "一般の事実の現在形",
+      "text": "When ... rise, ... become は「〜するといつも」の法則",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "This process, known as bleaching, leaves the corals white.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This process,",
+      "ja": "この過程は、"
+     },
+     {
+      "role": "M",
+      "en": "known as bleaching,",
+      "ja": "白化現象として知られる",
+      "note": "過去分詞の挿入",
+      "children": [
+       {
+        "role": "M",
+        "en": "as bleaching",
+        "ja": "白化として"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "leaves",
+      "ja": "〜のままにする"
+     },
+     {
+      "role": "O",
+      "en": "the corals",
+      "ja": "サンゴを"
+     },
+     {
+      "role": "C",
+      "en": "white.",
+      "ja": "白く"
+     }
+    ],
+    "structure": "主語 This process と動詞 leaves の間に known as ... が割り込んでいる。leave O C は「O を C の状態にする」。",
+    "ja": "「白化」と呼ばれるこの現象によって、サンゴは白くなってしまう。",
+    "points": [
+     {
+      "label": "known as",
+      "text": "「〜として知られる」。known for(〜で有名)と区別する",
+      "chapter": "participle"
+     },
+     {
+      "label": "leave O C",
+      "text": "変化の結果をそのまま残すという意味の第5文型",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "If temperatures return to normal quickly, the corals can recover, but if the heat continues, they may starve and die.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If temperatures return to normal quickly,",
+      "ja": "水温がすぐ平常に戻れば、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "temperatures",
+        "ja": "水温が"
+       },
+       {
+        "role": "V",
+        "en": "return",
+        "ja": "戻る"
+       },
+       {
+        "role": "M",
+        "en": "to normal",
+        "ja": "平常に"
+       },
+       {
+        "role": "M",
+        "en": "quickly",
+        "ja": "速やかに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the corals",
+      "ja": "サンゴは"
+     },
+     {
+      "role": "V",
+      "en": "can recover,",
+      "ja": "回復できる"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "if the heat continues,",
+      "ja": "高温が続けば、",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "the heat",
+        "ja": "暑さが"
+       },
+       {
+        "role": "V",
+        "en": "continues",
+        "ja": "続く"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "サンゴは"
+     },
+     {
+      "role": "V",
+      "en": "may starve and die.",
+      "ja": "飢えて死ぬかもしれない"
+     }
+    ],
+    "structure": "if 節+主節の形を but で2組並べ、2つの結末を対比する。",
+    "ja": "水温がすぐに平年並みに戻ればサンゴは回復できるが、高温が続けば、栄養を失って死んでしまうおそれがある。",
+    "points": [
+     {
+      "label": "can と may",
+      "text": "can は「回復する力がある」、may は「そうなるかもしれない」",
+      "chapter": "modal"
+     },
+     {
+      "label": "条件節の現在形",
+      "text": "未来のことでも if の中は return, continues",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Even corals that survive bleaching are often weakened.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even corals that survive bleaching",
+      "ja": "白化を生き延びたサンゴでさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "〜でさえ",
+        "note": "corals を強調"
+       },
+       {
+        "role": "M",
+        "en": "that survive bleaching",
+        "ja": "白化を乗り越える",
+        "note": "corals を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "そのサンゴは"
+         },
+         {
+          "role": "V",
+          "en": "survive",
+          "ja": "生き延びる"
+         },
+         {
+          "role": "O",
+          "en": "bleaching",
+          "ja": "白化を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are often weakened.",
+      "ja": "しばしば弱っている"
+     }
+    ],
+    "structure": "主語は Even から bleaching まで。本動詞は survive ではなく are weakened。",
+    "ja": "白化を生き延びたサンゴでさえ、多くは弱ってしまう。",
+    "points": [
+     {
+      "label": "Even+主語",
+      "text": "「〜でさえ」。死ななければ安心というわけではないという含み",
+      "chapter": "adverb"
+     },
+     {
+      "label": "受動態の状態",
+      "text": "are weakened は「弱められた状態になる」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "They may grow more slowly, reproduce less successfully, and become more vulnerable to disease for months or even years afterward.",
+    "pattern": "第1文型 + 第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "may grow",
+      "ja": "成長するかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "more slowly,",
+      "ja": "よりゆっくりと"
+     },
+     {
+      "role": "V",
+      "en": "reproduce",
+      "ja": "繁殖する"
+     },
+     {
+      "role": "M",
+      "en": "less successfully,",
+      "ja": "あまりうまくいかずに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "more vulnerable to disease",
+      "ja": "病気にかかりやすく",
+      "children": [
+       {
+        "role": "M",
+        "en": "to disease",
+        "ja": "病気に対して"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for months or even years afterward.",
+      "ja": "その後何か月も、あるいは何年も",
+      "children": [
+       {
+        "role": "接",
+        "en": "or even",
+        "ja": "あるいは〜さえ"
+       },
+       {
+        "role": "M",
+        "en": "afterward",
+        "ja": "その後で"
+       }
+      ]
+     }
+    ],
+    "structure": "may の後に grow, reproduce, become の3つの原形が「A, B, and C」で並ぶ。",
+    "ja": "その後何か月、ときには何年にもわたって、成長が遅くなり、繁殖がうまくいかなくなり、病気にもかかりやすくなることがある。",
+    "points": [
+     {
+      "label": "less+副詞",
+      "text": "「以前ほど〜でなく」という下向きの比較",
+      "chapter": "comparison"
+     },
+     {
+      "label": "be vulnerable to",
+      "text": "「〜の影響を受けやすい」。to は前置詞",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Mass bleaching events have become much more frequent.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Mass bleaching events",
+      "ja": "大規模な白化は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "much more frequent.",
+      "ja": "ずっと頻繁に",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "はるかに",
+        "note": "比較級を強める"
+       }
+      ]
+     }
+    ],
+    "structure": "短い文で段落の主題を示す。以下の2文が「昔」と「今」の比較。",
+    "ja": "大規模な白化は、以前よりずっと頻繁に起こるようになった。",
+    "points": [
+     {
+      "label": "比較級の強調",
+      "text": "very ではなく much を使う",
+      "chapter": "comparison"
+     },
+     {
+      "label": "mass",
+      "text": "「大量の・大規模な」という形容詞的な使い方",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "In the past, they occurred perhaps once every few decades, giving reefs time to recover.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the past,",
+      "ja": "かつては、"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "白化は"
+     },
+     {
+      "role": "V",
+      "en": "occurred",
+      "ja": "起こった"
+     },
+     {
+      "role": "M",
+      "en": "perhaps once every few decades,",
+      "ja": "おそらく数十年に1度",
+      "children": [
+       {
+        "role": "M",
+        "en": "every few decades",
+        "ja": "数十年ごとに"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "giving reefs time to recover.",
+      "ja": "サンゴ礁に回復する時間を与えていた",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "giving",
+        "ja": "与えていた"
+       },
+       {
+        "role": "O1",
+        "en": "reefs",
+        "ja": "サンゴ礁に"
+       },
+       {
+        "role": "O2",
+        "en": "time to recover",
+        "ja": "回復する時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to recover",
+          "ja": "回復するための",
+          "note": "time を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後の giving は「そのため〜を与えた」という結果。give+人+物の形。",
+    "ja": "以前は数十年に1度ほどしか起こらなかったため、サンゴ礁には回復する時間があった。",
+    "points": [
+     {
+      "label": "once every ...",
+      "text": "「…に1回」。every few decades は「数十年ごと」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "結果を表す分詞構文",
+      "text": ", giving は which gave に近い",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Now they happen every few years on many reefs.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Now",
+      "ja": "現在では"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "happen",
+      "ja": "起こる"
+     },
+     {
+      "role": "M",
+      "en": "every few years",
+      "ja": "数年ごとに"
+     },
+     {
+      "role": "M",
+      "en": "on many reefs.",
+      "ja": "多くの礁で"
+     }
+    ],
+    "structure": "前の文の In the past と Now が対になっている。happen は自動詞。",
+    "ja": "今では多くのサンゴ礁で、数年おきに起こっている。",
+    "points": [
+     {
+      "label": "every few years",
+      "text": "「数年ごとに」。few の後は複数形",
+      "chapter": "adjective"
+     },
+     {
+      "label": "自動詞 happen",
+      "text": "受け身にしない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Australia's Great Barrier Reef has experienced several major bleaching events since 2016, affecting large parts of the reef.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Australia's Great Barrier Reef",
+      "ja": "オーストラリアのグレートバリアリーフは"
+     },
+     {
+      "role": "V",
+      "en": "has experienced",
+      "ja": "経験してきた"
+     },
+     {
+      "role": "O",
+      "en": "several major bleaching events",
+      "ja": "数回の大きな白化を"
+     },
+     {
+      "role": "M",
+      "en": "since 2016,",
+      "ja": "2016年以降"
+     },
+     {
+      "role": "M",
+      "en": "affecting large parts of the reef.",
+      "ja": "礁の広い範囲に影響を与えた",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "affecting",
+        "ja": "影響して"
+       },
+       {
+        "role": "O",
+        "en": "large parts of the reef",
+        "ja": "礁の大部分に"
+       }
+      ]
+     }
+    ],
+    "structure": "現在完了+since で期間を示し、コンマ以下の affecting が白化の影響を補う。",
+    "ja": "オーストラリアのグレートバリアリーフでは、2016年以降、何度か大規模な白化が起こり、広い範囲が被害を受けた。",
+    "points": [
+     {
+      "label": "since+過去の時点",
+      "text": "現在完了と組んで「〜以来」",
+      "chapter": "tense"
+     },
+     {
+      "label": "affect",
+      "text": "「〜に影響する」という他動詞。about や to は不要",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A reef that has lost much of its coral can also change in other ways.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A reef that has lost much of its coral",
+      "ja": "サンゴの多くを失った礁は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that has lost much of its coral",
+        "ja": "大部分のサンゴを失った",
+        "note": "A reef を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その礁は"
+         },
+         {
+          "role": "V",
+          "en": "has lost",
+          "ja": "失った"
+         },
+         {
+          "role": "O",
+          "en": "much of its coral",
+          "ja": "サンゴの多くを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also change",
+      "ja": "変化することもある"
+     },
+     {
+      "role": "M",
+      "en": "in other ways.",
+      "ja": "ほかの形でも"
+     }
+    ],
+    "structure": "主語は coral まで。change は自動詞で「変化する」。次の文で other ways の中身が語られる。",
+    "ja": "サンゴの多くを失った礁は、ほかの面でも変わってしまうことがある。",
+    "points": [
+     {
+      "label": "much of",
+      "text": "coral はここでは不可算の扱いなので many ではなく much",
+      "chapter": "noun"
+     },
+     {
+      "label": "in ... ways",
+      "text": "「〜の点で・〜の形で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Seaweed may spread over the dead coral, making it difficult for young corals to settle, and the fish that depend on living coral for food and shelter often disappear.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Seaweed",
+      "ja": "海藻が"
+     },
+     {
+      "role": "V",
+      "en": "may spread",
+      "ja": "広がることがある"
+     },
+     {
+      "role": "M",
+      "en": "over the dead coral,",
+      "ja": "死んだサンゴの上に"
+     },
+     {
+      "role": "M",
+      "en": "making it difficult for young corals to settle,",
+      "ja": "若いサンゴが定着するのを難しくする",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "making",
+        "ja": "〜にする"
+       },
+       {
+        "role": "仮O",
+        "en": "it",
+        "ja": "(to settle を指す)"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "困難に"
+       },
+       {
+        "role": "M",
+        "en": "for young corals",
+        "ja": "若いサンゴが",
+        "note": "不定詞の意味上の主語"
+       },
+       {
+        "role": "真O",
+        "en": "to settle",
+        "ja": "定着すること"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the fish that depend on living coral for food and shelter",
+      "ja": "餌と隠れ家を生きたサンゴに頼る魚は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that depend on living coral for food and shelter",
+        "ja": "食べ物と住みかを生きたサンゴに依存する",
+        "note": "fish を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その魚は"
+         },
+         {
+          "role": "V",
+          "en": "depend on",
+          "ja": "頼る"
+         },
+         {
+          "role": "O",
+          "en": "living coral",
+          "ja": "生きているサンゴに",
+          "children": [
+           {
+            "role": "M",
+            "en": "living",
+            "ja": "生きている",
+            "note": "現在分詞が coral を前から修飾"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "for food and shelter",
+          "ja": "食料と避難場所を求めて"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "often disappear.",
+      "ja": "しばしば姿を消す"
+     }
+    ],
+    "structure": "and の後の主語は the fish から shelter まで長く、本動詞は disappear。fish は複数扱い(depend)。",
+    "ja": "死んだサンゴを海藻が覆うと、若いサンゴが定着しにくくなる。また、餌や隠れ場所を生きたサンゴに頼っている魚は、姿を消すことが多い。",
+    "points": [
+     {
+      "label": "make it C for A to do",
+      "text": "it は形式目的語、for A が to 以下の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "depend on A for B",
+      "text": "「B を A に頼る」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Fishing communities nearby can lose an important source of food and income as a result.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Fishing communities nearby",
+      "ja": "近くの漁村は",
+      "children": [
+       {
+        "role": "M",
+        "en": "nearby",
+        "ja": "近くの",
+        "note": "communities を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can lose",
+      "ja": "失うことがある"
+     },
+     {
+      "role": "O",
+      "en": "an important source of food and income",
+      "ja": "食料と収入の重要な源を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of food and income",
+        "ja": "食べ物と稼ぎの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "as a result.",
+      "ja": "その結果"
+     }
+    ],
+    "structure": "文末の as a result が、前の文の「魚が消える」ことを原因として受ける。",
+    "ja": "その結果、近くの漁業の町や村は、食料と収入の大切な源を失いかねない。",
+    "points": [
+     {
+      "label": "nearby の位置",
+      "text": "名詞の後ろから修飾できる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "as a result",
+      "text": "文末に置いて因果をまとめる",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists are searching for ways to help reefs survive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are searching for",
+      "ja": "探し求めている"
+     },
+     {
+      "role": "O",
+      "en": "ways to help reefs survive.",
+      "ja": "サンゴ礁が生き延びるのを助ける方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to help reefs survive",
+        "ja": "礁の生存を助ける",
+        "note": "ways を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to help",
+          "ja": "助ける"
+         },
+         {
+          "role": "O",
+          "en": "reefs",
+          "ja": "サンゴ礁が"
+         },
+         {
+          "role": "C",
+          "en": "survive",
+          "ja": "生き残るのを",
+          "note": "help O+原形"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "search for は「〜を探す」という1まとまり。ways を to 以下が説明する。",
+    "ja": "科学者たちは、サンゴ礁が生き残るのを助ける方法を探している。",
+    "points": [
+     {
+      "label": "help O+原形",
+      "text": "「O が〜するのを手伝う」。to help O to do とも言える",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "進行形",
+      "text": "are searching は「今まさに取り組んでいる」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some are breeding corals that can tolerate higher temperatures and planting them on damaged reefs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の科学者は",
+      "note": "Some scientists の意味"
+     },
+     {
+      "role": "V",
+      "en": "are breeding",
+      "ja": "繁殖させている"
+     },
+     {
+      "role": "O",
+      "en": "corals that can tolerate higher temperatures",
+      "ja": "より高温に耐えられるサンゴを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that can tolerate higher temperatures",
+        "ja": "高めの水温に耐える",
+        "note": "corals を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "そのサンゴは"
+         },
+         {
+          "role": "V",
+          "en": "can tolerate",
+          "ja": "耐えられる"
+         },
+         {
+          "role": "O",
+          "en": "higher temperatures",
+          "ja": "より高い温度に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "planting",
+      "ja": "移植している",
+      "note": "are planting の are が省略"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを"
+     },
+     {
+      "role": "M",
+      "en": "on damaged reefs.",
+      "ja": "傷ついた礁に",
+      "children": [
+       {
+        "role": "M",
+        "en": "damaged",
+        "ja": "損傷した",
+        "note": "過去分詞が reefs を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "are breeding and planting と、進行形の2つの動詞が are を共有する。them は耐熱性のサンゴ。",
+    "ja": "高い水温に耐えられるサンゴを育て、傷んだ礁に植えつけている研究者もいる。",
+    "points": [
+     {
+      "label": "Some ... Others ...",
+      "text": "次の文の Others と組で「〜する人もいれば、〜する人もいる」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "過去分詞と現在分詞",
+      "text": "damaged は「傷つけられた」。damaging なら「害を与える」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Others are experimenting with methods to shade reefs from strong sunlight.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are experimenting with",
+      "ja": "試している"
+     },
+     {
+      "role": "O",
+      "en": "methods to shade reefs from strong sunlight.",
+      "ja": "強い日光から礁を陰にする方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to shade reefs from strong sunlight",
+        "ja": "強烈な日差しから礁を遮る",
+        "note": "methods の内容を示す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to shade",
+          "ja": "日陰にする"
+         },
+         {
+          "role": "O",
+          "en": "reefs",
+          "ja": "サンゴ礁を"
+         },
+         {
+          "role": "M",
+          "en": "from strong sunlight",
+          "ja": "強い日光から"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "experiment with は「〜を実験的に試す」。shade は動詞。",
+    "ja": "強い日差しを遮ってサンゴ礁を守る方法を試している研究者もいる。",
+    "points": [
+     {
+      "label": "shade の品詞",
+      "text": "名詞「日陰」ではなく、ここは動詞「陰にする」",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "others",
+      "text": "some と対になる「ほかの一部」。残り全部なら the others",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "While these projects offer some hope, most researchers agree that they can only buy time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "While these projects offer some hope,",
+      "ja": "これらの取り組みはある程度の希望をもたらすものの、",
+      "children": [
+       {
+        "role": "接",
+        "en": "While",
+        "ja": "〜ではあるが",
+        "note": "譲歩の while"
+       },
+       {
+        "role": "S",
+        "en": "these projects",
+        "ja": "これらの計画は"
+       },
+       {
+        "role": "V",
+        "en": "offer",
+        "ja": "与える"
+       },
+       {
+        "role": "O",
+        "en": "some hope",
+        "ja": "いくらかの望みを"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "most researchers",
+      "ja": "ほとんどの研究者は"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "意見が一致している"
+     },
+     {
+      "role": "O",
+      "en": "that they can only buy time.",
+      "ja": "それらは時間を稼げるだけだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらの計画は"
+       },
+       {
+        "role": "V",
+        "en": "can only buy",
+        "ja": "稼げるにすぎない"
+       },
+       {
+        "role": "O",
+        "en": "time",
+        "ja": "時間を"
+       }
+      ]
+     }
+    ],
+    "structure": "譲歩の While 節+主節。they は these projects を指す。",
+    "ja": "こうした取り組みには希望もあるが、時間稼ぎにしかならないという点で、ほとんどの研究者の見方は一致している。",
+    "points": [
+     {
+      "label": "譲歩の while",
+      "text": "「〜の間」ではなく「〜だが」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "buy time",
+      "text": "「時間を稼ぐ」。根本の解決ではないという意味",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The long-term survival of coral reefs, they say, depends on reducing the greenhouse gas emissions that are causing the oceans to warm.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The long-term survival of coral reefs,",
+      "ja": "サンゴ礁の長期的な生存は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "long-term",
+        "ja": "長期にわたる"
+       },
+       {
+        "role": "M",
+        "en": "of coral reefs",
+        "ja": "サンゴの礁の"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they say,",
+      "ja": "彼らによると、",
+      "note": "発言者を示す挿入",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "研究者は"
+       },
+       {
+        "role": "V",
+        "en": "say",
+        "ja": "言う"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "〜にかかっている"
+     },
+     {
+      "role": "O",
+      "en": "reducing the greenhouse gas emissions that are causing the oceans to warm.",
+      "ja": "海を温暖化させている温室効果ガスの排出を減らすことに",
+      "children": [
+       {
+        "role": "V",
+        "en": "reducing",
+        "ja": "減らすこと",
+        "note": "on の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "the greenhouse gas emissions that are causing the oceans to warm",
+        "ja": "海の水温を上げている温室効果ガスの排出を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are causing the oceans to warm",
+          "ja": "海を温めている原因である",
+          "note": "emissions を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その排出が"
+           },
+           {
+            "role": "V",
+            "en": "are causing",
+            "ja": "引き起こしている"
+           },
+           {
+            "role": "O",
+            "en": "the oceans",
+            "ja": "海が"
+           },
+           {
+            "role": "C",
+            "en": "to warm",
+            "ja": "温まることを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "挿入の they say を外すと、The survival depends on reducing ... となる。that 節の中は cause O to do。",
+    "ja": "研究者によれば、サンゴ礁が長く生き残れるかどうかは、海水温を上げている温室効果ガスの排出を減らせるかにかかっている。",
+    "points": [
+     {
+      "label": "挿入の they say",
+      "text": "文の途中に置いて「〜だそうだ」と情報源を示す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "cause O to do",
+      "text": "「O が〜する原因となる」。warm は「温まる」という自動詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Local measures can also make reefs more resilient.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Local measures",
+      "ja": "地域の対策も"
+     },
+     {
+      "role": "V",
+      "en": "can also make",
+      "ja": "することができる"
+     },
+     {
+      "role": "O",
+      "en": "reefs",
+      "ja": "サンゴ礁を"
+     },
+     {
+      "role": "C",
+      "en": "more resilient.",
+      "ja": "より回復力のあるものに"
+     }
+    ],
+    "structure": "make O C の短い文。前の文の地球規模の対策に対し、Local で身近な対策へ話を移す。",
+    "ja": "地域ごとの対策でも、サンゴ礁の回復力を高めることができる。",
+    "points": [
+     {
+      "label": "make O+比較級",
+      "text": "「O をより〜にする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "resilient",
+      "text": "「打撃から立ち直る力がある」という形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Reducing pollution from farms and cities and limiting overfishing allow corals to recover more quickly after bleaching events, giving them a better chance of surviving future heat waves.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Reducing pollution from farms and cities and limiting overfishing",
+      "ja": "農地や都市からの汚染を減らし、乱獲を制限することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Reducing",
+        "ja": "減らすこと",
+        "note": "主語の動名詞(1つ目)"
+       },
+       {
+        "role": "O",
+        "en": "pollution from farms and cities",
+        "ja": "農場と都市から出る汚染を",
+        "children": [
+         {
+          "role": "M",
+          "en": "from farms and cities",
+          "ja": "農地や町からの"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "limiting",
+        "ja": "制限すること",
+        "note": "主語の動名詞(2つ目)"
+       },
+       {
+        "role": "O",
+        "en": "overfishing",
+        "ja": "魚の取りすぎを"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "corals",
+      "ja": "サンゴが"
+     },
+     {
+      "role": "C",
+      "en": "to recover more quickly after bleaching events,",
+      "ja": "白化の後により早く回復することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to recover",
+        "ja": "回復すること"
+       },
+       {
+        "role": "M",
+        "en": "more quickly",
+        "ja": "より早く"
+       },
+       {
+        "role": "M",
+        "en": "after bleaching events",
+        "ja": "白化現象の後で"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "giving them a better chance of surviving future heat waves.",
+      "ja": "将来の熱波を生き延びる可能性を高める",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "giving",
+        "ja": "与えて"
+       },
+       {
+        "role": "O1",
+        "en": "them",
+        "ja": "サンゴに"
+       },
+       {
+        "role": "O2",
+        "en": "a better chance of surviving future heat waves",
+        "ja": "今後の熱波を乗り切るより大きな見込みを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of surviving future heat waves",
+          "ja": "将来の熱波に耐えるという"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は2つの動名詞を and で結んだ長いかたまり(and が2回出るので、farms and cities の and と区別する)。2つあるので動詞は allow。",
+    "ja": "農地や都市から出る汚染を減らし、乱獲を制限すれば、サンゴは白化の後に早く回復できるようになり、今後の熱波を乗り越える可能性も高まる。",
+    "points": [
+     {
+      "label": "動名詞2つの主語は複数扱い",
+      "text": "Reducing ... and limiting ... allow(s を付けない)",
+      "chapter": "agreement"
+     },
+     {
+      "label": "chance of doing",
+      "text": "「〜できる見込み」。of の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

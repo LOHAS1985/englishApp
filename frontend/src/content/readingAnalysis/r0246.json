@@ -1,0 +1,1812 @@
+{
+ "id": "r0246",
+ "paragraphs": [
+  [
+   {
+    "en": "For thousands of years, people in dry regions have prayed for rain.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For thousands of years,",
+      "ja": "何千年もの間、"
+     },
+     {
+      "role": "S",
+      "en": "people in dry regions",
+      "ja": "乾燥地域の人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in dry regions",
+        "ja": "雨の少ない土地の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have prayed",
+      "ja": "祈ってきた"
+     },
+     {
+      "role": "M",
+      "en": "for rain.",
+      "ja": "雨を求めて"
+     }
+    ],
+    "structure": "For+期間と現在完了の組み合わせで、長い歴史を示す導入。pray for は「〜を求めて祈る」。",
+    "ja": "何千年もの間、乾燥地域の人々は雨乞いをしてきた。",
+    "points": [
+     {
+      "label": "現在完了の継続",
+      "text": "昔から今まで続いている習慣を表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "thousands of",
+      "text": "漠然と「何千もの」。thousand に s が付く",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Since the 1940s, however, some have tried a more scientific approach known as cloud seeding.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Since the 1940s,",
+      "ja": "1940年代以降、"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部の人々は"
+     },
+     {
+      "role": "V",
+      "en": "have tried",
+      "ja": "試みてきた"
+     },
+     {
+      "role": "O",
+      "en": "a more scientific approach known as cloud seeding.",
+      "ja": "クラウドシーディング(人工降雨)として知られる、より科学的な方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as cloud seeding",
+        "ja": "「雲の種まき」と呼ばれる",
+        "note": "approach を修飾する過去分詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "however が祈りから科学へという対比を示す。known as の句で用語を導入する。",
+    "ja": "しかし1940年代以降は、クラウドシーディングと呼ばれる、より科学的な方法を試みる人々も現れた。",
+    "points": [
+     {
+      "label": "since と現在完了",
+      "text": "開始時点を since で示し、今も続く",
+      "chapter": "tense"
+     },
+     {
+      "label": "some の代名詞用法",
+      "text": "some (people) の people が省略",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "The technique involves releasing tiny particles, usually silver iodide or salt, into clouds from aircraft or ground-based machines.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The technique",
+      "ja": "この技術は"
+     },
+     {
+      "role": "V",
+      "en": "involves",
+      "ja": "伴う"
+     },
+     {
+      "role": "O",
+      "en": "releasing tiny particles, usually silver iodide or salt, into clouds from aircraft or ground-based machines.",
+      "ja": "航空機や地上の装置から、ふつうはヨウ化銀や塩の微粒子を雲の中に放出することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "releasing",
+        "ja": "放出すること",
+        "note": "involve は動名詞を目的語にとる"
+       },
+       {
+        "role": "O",
+        "en": "tiny particles",
+        "ja": "小さな粒子を"
+       },
+       {
+        "role": "挿入",
+        "en": "usually silver iodide or salt",
+        "ja": "たいていヨウ化銀か塩",
+        "note": "particles の具体的な中身"
+       },
+       {
+        "role": "M",
+        "en": "into clouds",
+        "ja": "雲の中へ"
+       },
+       {
+        "role": "M",
+        "en": "from aircraft or ground-based machines",
+        "ja": "飛行機または地上の機械から",
+        "children": [
+         {
+          "role": "M",
+          "en": "ground-based",
+          "ja": "地上に置かれた"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "releasing A into B from C の形。A の後の言い換えの挿入を飛ばして into を見つける。",
+    "ja": "この技術は、航空機や地上の装置から、ふつうはヨウ化銀か塩の微粒子を雲の中に放出するというものだ。",
+    "points": [
+     {
+      "label": "involve + -ing",
+      "text": "「〜することを含む・伴う」。to 不定詞はとらない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "aircraft",
+      "text": "単数形と複数形が同じ形の名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In theory, water droplets in the clouds gather around these particles and grow heavy enough to fall as rain or snow.",
+    "pattern": "第1文型 + 第2文型(主語は共通)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In theory,",
+      "ja": "理論上は、"
+     },
+     {
+      "role": "S",
+      "en": "water droplets in the clouds",
+      "ja": "雲の中の水滴は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the clouds",
+        "ja": "雲の内部の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "gather",
+      "ja": "集まる"
+     },
+     {
+      "role": "M",
+      "en": "around these particles",
+      "ja": "こうした粒子の周りに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "成長する"
+     },
+     {
+      "role": "C",
+      "en": "heavy enough to fall as rain or snow.",
+      "ja": "雨や雪として落ちるほど重く",
+      "children": [
+       {
+        "role": "M",
+        "en": "enough",
+        "ja": "十分に",
+        "note": "形容詞の後ろに置く"
+       },
+       {
+        "role": "M",
+        "en": "to fall as rain or snow",
+        "ja": "雨や雪になって降るのに",
+        "children": [
+         {
+          "role": "V",
+          "en": "to fall",
+          "ja": "落ちる"
+         },
+         {
+          "role": "M",
+          "en": "as rain or snow",
+          "ja": "雨か雪として"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "gather の後の grow は「〜になる」で、heavy enough to fall が補語。In theory が実証は別という含みを持つ。",
+    "ja": "理論上は、雲の中の水滴がこれらの粒子の周りに集まり、雨や雪となって落ちるほど重くなる。",
+    "points": [
+     {
+      "label": "形容詞 + enough to do",
+      "text": "「〜するのに十分なほど…」。enough の位置は形容詞の後",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "grow + 形容詞",
+      "text": "「次第に〜になる」という変化",
+      "chapter": "verb"
+     },
+     {
+      "label": "in theory",
+      "text": "「理屈の上では」。後で難点が述べられる伏線",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Today, more than fifty countries have carried out cloud-seeding programs, with goals ranging from increasing water supplies to reducing damage from hail.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "現在では、"
+     },
+     {
+      "role": "S",
+      "en": "more than fifty countries",
+      "ja": "50を超える国が"
+     },
+     {
+      "role": "V",
+      "en": "have carried out",
+      "ja": "実施してきた"
+     },
+     {
+      "role": "O",
+      "en": "cloud-seeding programs,",
+      "ja": "人工降雨の事業を"
+     },
+     {
+      "role": "M",
+      "en": "with goals ranging from increasing water supplies to reducing damage from hail.",
+      "ja": "水の供給を増やすことからひょうの被害を減らすことまで、さまざまな目的で",
+      "children": [
+       {
+        "role": "接",
+        "en": "with",
+        "ja": "〜を伴って"
+       },
+       {
+        "role": "S",
+        "en": "goals",
+        "ja": "目的が"
+       },
+       {
+        "role": "V",
+        "en": "ranging",
+        "ja": "(範囲が)及んで"
+       },
+       {
+        "role": "M",
+        "en": "from increasing water supplies",
+        "ja": "給水量を増やすことから",
+        "children": [
+         {
+          "role": "V",
+          "en": "increasing",
+          "ja": "増やすこと"
+         },
+         {
+          "role": "O",
+          "en": "water supplies",
+          "ja": "水の供給を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "to reducing damage from hail",
+        "ja": "ひょう害を減らすことまで",
+        "children": [
+         {
+          "role": "V",
+          "en": "reducing",
+          "ja": "減らすこと"
+         },
+         {
+          "role": "O",
+          "en": "damage from hail",
+          "ja": "ひょうによる被害を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "with + 名詞 + -ing の付帯状況。range from A to B の A と B は動名詞。",
+    "ja": "現在では50を超える国がクラウドシーディングを実施しており、その目的は水の供給の増加から、ひょうによる被害の軽減までさまざまだ。",
+    "points": [
+     {
+      "label": "range from A to B",
+      "text": "「AからBまで幅がある」。2つの両端を示して多様さを表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "carry out",
+      "text": "「実行する」という句動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "付帯状況の with",
+      "text": "goals が ranging している、という状況を添える",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite its long history, the effectiveness of cloud seeding has been surprisingly difficult to prove.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite its long history,",
+      "ja": "長い歴史があるにもかかわらず、"
+     },
+     {
+      "role": "S",
+      "en": "the effectiveness of cloud seeding",
+      "ja": "人工降雨の効果は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of cloud seeding",
+        "ja": "雲の種まきの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been",
+      "ja": "ずっと〜だった"
+     },
+     {
+      "role": "C",
+      "en": "surprisingly difficult to prove.",
+      "ja": "驚くほど証明が難しい",
+      "children": [
+       {
+        "role": "M",
+        "en": "surprisingly",
+        "ja": "意外なほど"
+       },
+       {
+        "role": "M",
+        "en": "to prove",
+        "ja": "証明するのが",
+        "note": "difficult を限定する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "Despite + 名詞で譲歩し、主語は「効果」。to prove の目的語は主語の effectiveness。",
+    "ja": "長い歴史があるにもかかわらず、クラウドシーディングの効果を証明するのは意外なほど難しい。",
+    "points": [
+     {
+      "label": "S is difficult to do",
+      "text": "主語が to の後の動詞の目的語になる。It is difficult to prove the effectiveness と同じ",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "despite",
+      "text": "in spite of と同じ前置詞。後ろに節は置けない",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The main problem is that no one can know for certain how much rain a cloud would have produced if it had not been seeded.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The main problem",
+      "ja": "主な問題は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that no one can know for certain how much rain a cloud would have produced if it had not been seeded.",
+      "ja": "種をまかなければその雲がどれだけの雨を降らせたか、誰も確実には分からない、ということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語の名詞節"
+       },
+       {
+        "role": "S",
+        "en": "no one",
+        "ja": "誰も〜ない"
+       },
+       {
+        "role": "V",
+        "en": "can know",
+        "ja": "分かる"
+       },
+       {
+        "role": "M",
+        "en": "for certain",
+        "ja": "確実に"
+       },
+       {
+        "role": "O",
+        "en": "how much rain a cloud would have produced if it had not been seeded",
+        "ja": "まかなければ雲がどれほど雨を降らせたか",
+        "children": [
+         {
+          "role": "O",
+          "en": "how much rain",
+          "ja": "どれほどの雨を",
+          "note": "produced の目的語"
+         },
+         {
+          "role": "S",
+          "en": "a cloud",
+          "ja": "ある雲が"
+         },
+         {
+          "role": "V",
+          "en": "would have produced",
+          "ja": "生み出していただろう"
+         },
+         {
+          "role": "M",
+          "en": "if it had not been seeded",
+          "ja": "もし種をまかれていなかったら",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それ(雲)が"
+           },
+           {
+            "role": "V",
+            "en": "had not been seeded",
+            "ja": "まかれていなかった"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の that 節の中に間接疑問、さらに if 節。if ... had been と would have で過去の事実の反対を仮定している。",
+    "ja": "最大の問題は、種まきをしなかったら雲がどれほどの雨を降らせたかを、誰も確実には知りえないことだ。",
+    "points": [
+     {
+      "label": "仮定法過去完了",
+      "text": "if S had 過去分詞, S would have 過去分詞。実際には種をまいたという事実の反対を考える",
+      "chapter": "mood"
+     },
+     {
+      "label": "for certain",
+      "text": "「確かに・確実に」。know とよく使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "比較できない実験",
+      "text": "1つの雲は「まく場合」と「まかない場合」を同時に試せない、という論理を読み取る"
+     }
+    ]
+   },
+   {
+    "en": "Weather varies so much from day to day that even a large increase in rainfall might simply be the result of natural conditions.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Weather",
+      "ja": "天気は"
+     },
+     {
+      "role": "V",
+      "en": "varies",
+      "ja": "変動する"
+     },
+     {
+      "role": "M",
+      "en": "so much",
+      "ja": "非常に大きく"
+     },
+     {
+      "role": "M",
+      "en": "from day to day",
+      "ja": "日ごとに"
+     },
+     {
+      "role": "M",
+      "en": "that even a large increase in rainfall might simply be the result of natural conditions.",
+      "ja": "そのため、降雨が大きく増えても単に自然条件の結果かもしれない",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "その結果〜",
+        "note": "so ... that の後半"
+       },
+       {
+        "role": "S",
+        "en": "even a large increase in rainfall",
+        "ja": "雨量の大幅な増加でさえ",
+        "children": [
+         {
+          "role": "M",
+          "en": "in rainfall",
+          "ja": "雨量の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "might simply be",
+        "ja": "単に〜かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "the result of natural conditions",
+        "ja": "自然の条件がもたらしたもの"
+       }
+      ]
+     }
+    ],
+    "structure": "so much ... that で「非常に変動するので〜だ」。even が「大きな増加」でも証拠にならないと強調。",
+    "ja": "天気は日ごとの変化がとても大きいため、降水量が大きく増えたとしても、単に自然のめぐり合わせかもしれない。",
+    "points": [
+     {
+      "label": "so ... that",
+      "text": "程度と結果を表す。so の後に much が入り、動詞 varies を修飾",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "might simply",
+      "text": "「ただの〜かもしれない」という控えめな推量",
+      "chapter": "modal"
+     },
+     {
+      "label": "from day to day",
+      "text": "「日ごとに」。無冠詞の day が対で使われる",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "For decades, many scientists therefore regarded claims about cloud seeding with suspicion.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For decades,",
+      "ja": "何十年もの間、"
+     },
+     {
+      "role": "S",
+      "en": "many scientists",
+      "ja": "多くの科学者は"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "そのため"
+     },
+     {
+      "role": "V",
+      "en": "regarded",
+      "ja": "見なしていた"
+     },
+     {
+      "role": "O",
+      "en": "claims about cloud seeding",
+      "ja": "人工降雨に関する主張を",
+      "children": [
+       {
+        "role": "M",
+        "en": "about cloud seeding",
+        "ja": "雲の種まきについての"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "with suspicion.",
+      "ja": "疑いの目で"
+     }
+    ],
+    "structure": "regard O with suspicion(Oを疑いの目で見る)。therefore は前文の難しさを理由として受ける。",
+    "ja": "そのため何十年もの間、多くの科学者はクラウドシーディングの効果についての主張を疑いの目で見ていた。",
+    "points": [
+     {
+      "label": "regard A with + 感情",
+      "text": "「Aを〜の気持ちで見る」。regard A as B とは別の形",
+      "chapter": "preposition"
+     },
+     {
+      "label": "for decades と過去形",
+      "text": "期間の表現でも、今は変わり始めているので現在完了ではなく過去形",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Recent research has begun to change this view.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Recent research",
+      "ja": "最近の研究は"
+     },
+     {
+      "role": "V",
+      "en": "has begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to change this view.",
+      "ja": "この見方を変えることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to change",
+        "ja": "変える"
+       },
+       {
+        "role": "O",
+        "en": "this view",
+        "ja": "この見解を"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の主題文。this view は前段落の懐疑的な見方。",
+    "ja": "最近の研究は、こうした見方を変えつつある。",
+    "points": [
+     {
+      "label": "has begun to do",
+      "text": "「〜し始めた」。変化が始まったばかりであることを示す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "view",
+      "text": "「眺め」ではなく「意見・見方」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In a study conducted in the mountains of the western United States, scientists used radar to track seeded clouds in detail.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a study conducted in the mountains of the western United States,",
+      "ja": "米国西部の山地で行われた研究では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "conducted in the mountains of the western United States",
+        "ja": "アメリカ西部の山で実施された",
+        "note": "study を修飾する過去分詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the western United States",
+          "ja": "アメリカ西部の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者たちは"
+     },
+     {
+      "role": "V",
+      "en": "used",
+      "ja": "使った"
+     },
+     {
+      "role": "O",
+      "en": "radar",
+      "ja": "レーダーを"
+     },
+     {
+      "role": "M",
+      "en": "to track seeded clouds in detail.",
+      "ja": "種をまいた雲を詳しく追跡するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to track",
+        "ja": "追跡する"
+       },
+       {
+        "role": "O",
+        "en": "seeded clouds",
+        "ja": "粒子をまかれた雲を",
+        "children": [
+         {
+          "role": "M",
+          "en": "seeded",
+          "ja": "種をまかれた"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "in detail",
+        "ja": "詳細に"
+       }
+      ]
+     }
+    ],
+    "structure": "In a study の後の conducted は過去形ではなく分詞。主節は scientists used から。",
+    "ja": "アメリカ西部の山岳地帯で行われた研究では、科学者がレーダーを使い、種まきをした雲を詳しく追跡した。",
+    "points": [
+     {
+      "label": "use A to do",
+      "text": "「〜するためにAを使う」。to track は目的",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "conducted の後置修飾",
+      "text": "「行われた研究」。study が行う側ではなく行われる側",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "They were able to observe snow forming in exactly the areas where particles had been released, providing some of the clearest evidence yet that the technique can work.",
+    "pattern": "第5文型(SVOC、知覚動詞)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "were able to observe",
+      "ja": "観察することができた"
+     },
+     {
+      "role": "O",
+      "en": "snow forming in exactly the areas where particles had been released,",
+      "ja": "粒子が放出されたまさにその区域で雪ができていくのを",
+      "children": [
+       {
+        "role": "S",
+        "en": "snow",
+        "ja": "雪が"
+       },
+       {
+        "role": "C",
+        "en": "forming in exactly the areas where particles had been released",
+        "ja": "粒子が放出されたまさにその場所で形成されつつある",
+        "note": "知覚動詞の後の現在分詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "exactly",
+          "ja": "まさに"
+         },
+         {
+          "role": "M",
+          "en": "where particles had been released",
+          "ja": "粒子がまかれた",
+          "note": "areas を修飾する関係副詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "particles",
+            "ja": "粒子が"
+           },
+           {
+            "role": "V",
+            "en": "had been released",
+            "ja": "放出されていた"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "providing some of the clearest evidence yet that the technique can work.",
+      "ja": "この技術が有効だという、これまでで最も明確な証拠の一部を与えた",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "providing",
+        "ja": "提供して"
+       },
+       {
+        "role": "O",
+        "en": "some of the clearest evidence yet",
+        "ja": "これまでで最も明白な証拠のいくらかを",
+        "children": [
+         {
+          "role": "M",
+          "en": "yet",
+          "ja": "これまでのところ",
+          "note": "最上級を強める"
+         }
+        ]
+       },
+       {
+        "role": "同格",
+        "en": "that the technique can work",
+        "ja": "この手法は効果を出せるという",
+        "note": "evidence の内容",
+        "children": [
+         {
+          "role": "S",
+          "en": "the technique",
+          "ja": "その技術は"
+         },
+         {
+          "role": "V",
+          "en": "can work",
+          "ja": "うまくいく"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "observe O doing で「Oが〜しているのを観察する」。that は evidence の同格で、yet が挟まっていても evidence につながる。",
+    "ja": "彼らは、粒子がまかれたまさにその区域で雪ができていく様子を観察することができ、この技術が実際に機能するというこれまでで最も明確な証拠の一つを得た。",
+    "points": [
+     {
+      "label": "observe O -ing",
+      "text": "進行中の様子を見る知覚動詞の型",
+      "chapter": "participle"
+     },
+     {
+      "label": "最上級 + yet",
+      "text": "「これまでのところ最も〜」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "同格の that が離れる場合",
+      "text": "evidence と that の間に yet が入っても同格。節内は完全な文",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "過去完了",
+      "text": "放出は観察よりも前に起きた",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Other studies suggest that cloud seeding may increase precipitation by around five to fifteen percent under the right conditions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other studies",
+      "ja": "ほかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that cloud seeding may increase precipitation by around five to fifteen percent under the right conditions.",
+      "ja": "条件がそろえば人工降雨で降水量が約5〜15%増えうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cloud seeding",
+        "ja": "種まきは"
+       },
+       {
+        "role": "V",
+        "en": "may increase",
+        "ja": "増やすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "precipitation",
+        "ja": "降水量を"
+       },
+       {
+        "role": "M",
+        "en": "by around five to fifteen percent",
+        "ja": "約5から15パーセント分"
+       },
+       {
+        "role": "M",
+        "en": "under the right conditions",
+        "ja": "適した条件のもとで"
+       }
+      ]
+     }
+    ],
+    "structure": "by が増加の幅を示す。under the right conditions は「条件がよければ」という限定。",
+    "ja": "適切な条件の下では、クラウドシーディングで降水量が5〜15%ほど増える可能性があるとする研究もある。",
+    "points": [
+     {
+      "label": "increase O by ~",
+      "text": "「〜の分だけ増やす」。by は差を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "precipitation",
+      "text": "雨や雪などの「降水」をまとめた語",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "However, researchers emphasize that seeding cannot create clouds; it can only help clouds that already contain enough moisture to release it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that seeding cannot create clouds; it can only help clouds that already contain enough moisture to release it.",
+      "ja": "種まきは雲を作れず、すでに十分な水分を含む雲がそれを放出するのを助けるだけだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "seeding",
+        "ja": "種まきは"
+       },
+       {
+        "role": "V",
+        "en": "cannot create",
+        "ja": "作り出せない"
+       },
+       {
+        "role": "O",
+        "en": "clouds",
+        "ja": "雲を"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "セミコロンで続く2つ目の節"
+       },
+       {
+        "role": "V",
+        "en": "can only help",
+        "ja": "助けることしかできない"
+       },
+       {
+        "role": "O",
+        "en": "clouds that already contain enough moisture",
+        "ja": "十分な湿気をすでに持つ雲が",
+        "children": [
+         {
+          "role": "M",
+          "en": "that already contain enough moisture",
+          "ja": "すでに水分を十分含む",
+          "note": "clouds を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは"
+           },
+           {
+            "role": "V",
+            "en": "contain",
+            "ja": "含む"
+           },
+           {
+            "role": "O",
+            "en": "enough moisture",
+            "ja": "十分な水分を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "C",
+        "en": "to release it",
+        "ja": "それを放出するのを",
+        "note": "help O to do"
+       }
+      ]
+     }
+    ],
+    "structure": "セミコロンで2つの節を並べ、否定と限定を対にしている。help clouds ... to release it の O が長く、it は moisture。",
+    "ja": "ただし研究者は、種まきで雲を作ることはできず、すでに十分な水分を含む雲がその水分を放出するのを手助けできるだけだと強調している。",
+    "points": [
+     {
+      "label": "セミコロン",
+      "text": "接続詞なしで関係の深い2文をつなぐ。ここは「〜ではなく、ただ…」の関係",
+      "chapter": "sentence"
+     },
+     {
+      "label": "help O to do",
+      "text": "help O do と同じ。O が長いと to があると区切りがわかりやすい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "only の限定",
+      "text": "can only help は「助けるだけ」で、能力の限界を示す",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This limitation means that cloud seeding is unlikely to end droughts, since dry periods are often caused by a lack of suitable clouds in the first place.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This limitation",
+      "ja": "この限界は"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "that cloud seeding is unlikely to end droughts, since dry periods are often caused by a lack of suitable clouds in the first place.",
+      "ja": "人工降雨で干ばつが終わる可能性は低い、なぜなら乾燥期はそもそも適した雲の不足が原因のことが多いから、ということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cloud seeding",
+        "ja": "人工降雨は"
+       },
+       {
+        "role": "V",
+        "en": "is unlikely to end",
+        "ja": "終わらせそうにない"
+       },
+       {
+        "role": "O",
+        "en": "droughts",
+        "ja": "干ばつを"
+       },
+       {
+        "role": "M",
+        "en": "since dry periods are often caused by a lack of suitable clouds in the first place",
+        "ja": "というのも乾期はそもそも適した雲がないことで起きることが多いからだ",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "dry periods",
+          "ja": "雨の降らない期間は"
+         },
+         {
+          "role": "V",
+          "en": "are often caused",
+          "ja": "しばしば引き起こされる"
+         },
+         {
+          "role": "M",
+          "en": "by a lack of suitable clouds",
+          "ja": "適した雲の不足によって"
+         },
+         {
+          "role": "M",
+          "en": "in the first place",
+          "ja": "そもそも"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "無生物主語 This limitation は前文の内容。that 節の中に理由の since 節がある。",
+    "ja": "この限界があるため、干ばつはそもそも適した雲がないことで起きる場合が多いので、クラウドシーディングで干ばつを終わらせられる見込みは薄い。",
+    "points": [
+     {
+      "label": "be unlikely to do",
+      "text": "「〜しそうにない」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in the first place",
+      "text": "「そもそも」。根本の原因を指摘する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "This limitation means",
+      "text": "「この限界があるということは〜」と訳すと自然",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some experts also worry about possible side effects.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している"
+     },
+     {
+      "role": "M",
+      "en": "about possible side effects.",
+      "ja": "起こりうる副作用について"
+     }
+    ],
+    "structure": "次の2文で副作用の内容(蓄積と他地域の雨の「横取り」)が述べられる。",
+    "ja": "副作用の可能性を心配する専門家もいる。",
+    "points": [
+     {
+      "label": "side effect",
+      "text": "「副作用」。薬に限らず意図しない影響全般を指す",
+      "chapter": "noun"
+     },
+     {
+      "label": "also の働き",
+      "text": "効果の限界に加えて別の問題点を出す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Although silver iodide is used in only very small amounts, there are questions about whether it could build up in soil and water over many years.",
+    "pattern": "There is 構文(第1文型)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although silver iodide is used in only very small amounts,",
+      "ja": "ヨウ化銀はごく少量しか使われないが、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "silver iodide",
+        "ja": "ヨウ化銀は"
+       },
+       {
+        "role": "V",
+        "en": "is used",
+        "ja": "使われる"
+       },
+       {
+        "role": "M",
+        "en": "in only very small amounts",
+        "ja": "ほんのわずかな量で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "there",
+      "ja": "(存在を表す there)"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "ある"
+     },
+     {
+      "role": "C",
+      "en": "questions about whether it could build up in soil and water over many years.",
+      "ja": "長年の間に土や水に蓄積しないかという疑問が",
+      "children": [
+       {
+        "role": "M",
+        "en": "about whether it could build up in soil and water over many years",
+        "ja": "長い年月で土壌や水にたまらないかについての",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "= silver iodide"
+         },
+         {
+          "role": "V",
+          "en": "could build up",
+          "ja": "蓄積しうる"
+         },
+         {
+          "role": "M",
+          "en": "in soil and water",
+          "ja": "土と水の中に"
+         },
+         {
+          "role": "M",
+          "en": "over many years",
+          "ja": "何年もかけて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "There are questions about whether ... の形。実際の主語は questions。it はヨウ化銀。",
+    "ja": "ヨウ化銀はごく少量しか使われないとはいえ、長年のうちに土壌や水に蓄積するのではないかという疑問がある。",
+    "points": [
+     {
+      "label": "in ... amounts",
+      "text": "「〜の量で」。amount の複数形と in の組み合わせ",
+      "chapter": "preposition"
+     },
+     {
+      "label": "build up",
+      "text": "「次第にたまる」という自動詞の句動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "question + about whether",
+      "text": "「〜かどうかという疑問」。about の後には whether 節が来られる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In addition, neighboring regions sometimes complain that seeding \"steals\" rain that would otherwise have fallen on their land, although scientists say there is little evidence that this happens.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "neighboring regions",
+      "ja": "近隣の地域は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "時々"
+     },
+     {
+      "role": "V",
+      "en": "complain",
+      "ja": "不満を言う"
+     },
+     {
+      "role": "O",
+      "en": "that seeding \"steals\" rain that would otherwise have fallen on their land,",
+      "ja": "種まきが、そうでなければ自分たちの土地に降ったはずの雨を「盗む」と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "seeding",
+        "ja": "種まきが"
+       },
+       {
+        "role": "V",
+        "en": "\"steals\"",
+        "ja": "「盗んでいる」"
+       },
+       {
+        "role": "O",
+        "en": "rain that would otherwise have fallen on their land",
+        "ja": "まかなければ自分たちの土地に降ったはずの雨を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that would otherwise have fallen on their land",
+          "ja": "そうでなければ自分の土地に落ちていた",
+          "note": "rain を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それは",
+            "note": "主格"
+           },
+           {
+            "role": "V",
+            "en": "would otherwise have fallen",
+            "ja": "そうでなければ降っていただろう",
+            "note": "otherwise が仮定の条件を表す"
+           },
+           {
+            "role": "M",
+            "en": "on their land",
+            "ja": "彼らの土地に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "although scientists say there is little evidence that this happens.",
+      "ja": "ただし科学者は、そんなことが起きる証拠はほとんどないと言う",
+      "children": [
+       {
+        "role": "接",
+        "en": "although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "scientists",
+        "ja": "科学者は"
+       },
+       {
+        "role": "V",
+        "en": "say",
+        "ja": "述べる"
+       },
+       {
+        "role": "O",
+        "en": "there is little evidence that this happens",
+        "ja": "そうした事実を示す証拠はほぼないと",
+        "note": "that 省略",
+        "children": [
+         {
+          "role": "V",
+          "en": "there is",
+          "ja": "ある"
+         },
+         {
+          "role": "S",
+          "en": "little evidence",
+          "ja": "ほとんどない証拠が"
+         },
+         {
+          "role": "同格",
+          "en": "that this happens",
+          "ja": "これが起こるという",
+          "note": "evidence の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "otherwise が「種まきをしなければ」という仮定を1語で表す。最後の although 節が苦情への反論。",
+    "ja": "さらに、近隣の地域から、本来なら自分たちの土地に降るはずの雨を種まきが「奪う」という苦情が出ることもあるが、科学者はそうしたことが起きている証拠はほとんどないと言う。",
+    "points": [
+     {
+      "label": "otherwise と仮定法",
+      "text": "would have 過去分詞と組み、「そうでなかったら〜していただろう」",
+      "chapter": "mood"
+     },
+     {
+      "label": "little + 不可算名詞",
+      "text": "evidence が数えられないので little。「ほとんどない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "引用符の \"steals\"",
+      "text": "比喩的な言い方、または相手の表現をそのまま引いて距離を置いている"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As climate change makes water shortages more common, interest in cloud seeding is likely to grow.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As climate change makes water shortages more common,",
+      "ja": "気候変動で水不足がより頻繁になるにつれ、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "climate change",
+        "ja": "気候変動が"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "する"
+       },
+       {
+        "role": "O",
+        "en": "water shortages",
+        "ja": "水不足を"
+       },
+       {
+        "role": "C",
+        "en": "more common",
+        "ja": "より頻繁なものに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "interest in cloud seeding",
+      "ja": "人工降雨への関心は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in cloud seeding",
+        "ja": "雲の種まきへの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is likely to grow.",
+      "ja": "高まる可能性が高い"
+     }
+    ],
+    "structure": "第5段落の主題文。As 節は make O C、主節は be likely to do。",
+    "ja": "気候変動で水不足が起こりやすくなるにつれ、クラウドシーディングへの関心は高まりそうだ。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「OをCにする」。more common が shortages の状態",
+      "chapter": "sentence"
+     },
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」。unlikely(15文目)と対の表現",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Several countries in the Middle East and Asia have recently expanded their programs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several countries in the Middle East and Asia",
+      "ja": "中東やアジアのいくつかの国は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the Middle East and Asia",
+        "ja": "中東とアジアの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have recently expanded",
+      "ja": "最近拡大した"
+     },
+     {
+      "role": "O",
+      "en": "their programs.",
+      "ja": "自国の事業を"
+     }
+    ],
+    "structure": "前文の予測を裏づける現状の事実。their programs は人工降雨の事業。",
+    "ja": "中東やアジアのいくつかの国は、最近その事業を拡大している。",
+    "points": [
+     {
+      "label": "recently と現在完了",
+      "text": "最近起きて今も影響がある出来事",
+      "chapter": "tense"
+     },
+     {
+      "label": "program",
+      "text": "放送番組ではなく「事業・計画」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Most scientists, though, caution that cloud seeding should be seen as one small tool among many.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most scientists,",
+      "ja": "ほとんどの科学者は"
+     },
+     {
+      "role": "挿入",
+      "en": "though,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "caution",
+      "ja": "注意を促す"
+     },
+     {
+      "role": "O",
+      "en": "that cloud seeding should be seen as one small tool among many.",
+      "ja": "人工降雨は数ある手段の中の小さな1つと見るべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cloud seeding",
+        "ja": "雲の種まきは"
+       },
+       {
+        "role": "V",
+        "en": "should be seen",
+        "ja": "見られるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "as one small tool among many",
+        "ja": "多くの中の小さな1つの道具として",
+        "children": [
+         {
+          "role": "M",
+          "en": "among many",
+          "ja": "数多くの中の",
+          "note": "many (tools)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "though が文中で副詞「しかし」として使われる。see A as B の受動態。",
+    "ja": "ただし、ほとんどの科学者は、クラウドシーディングは数ある手段の中のささやかな1つと考えるべきだと注意を促している。",
+    "points": [
+     {
+      "label": "副詞の though",
+      "text": "接続詞ではなく、however のように文中や文末に置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "caution that",
+      "text": "「〜だと警告する」。名詞の「注意」が動詞になった",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "many の代名詞用法",
+      "text": "many tools の tools を省略",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Saving water, repairing leaking pipes, and recycling wastewater, they argue, are far more reliable ways to make sure that communities have enough water in the future.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Saving water, repairing leaking pipes, and recycling wastewater,",
+      "ja": "節水し、漏水管を直し、廃水を再利用することは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Saving",
+        "ja": "節約すること"
+       },
+       {
+        "role": "O",
+        "en": "water",
+        "ja": "水を"
+       },
+       {
+        "role": "V",
+        "en": "repairing",
+        "ja": "修理すること"
+       },
+       {
+        "role": "O",
+        "en": "leaking pipes",
+        "ja": "漏れる管を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "recycling",
+        "ja": "再利用すること"
+       },
+       {
+        "role": "O",
+        "en": "wastewater",
+        "ja": "使用済みの水を"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they argue,",
+      "ja": "彼らの主張では"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "far more reliable ways to make sure that communities have enough water in the future.",
+      "ja": "地域が将来十分な水を確保する、はるかに確実な方法",
+      "children": [
+       {
+        "role": "M",
+        "en": "far",
+        "ja": "はるかに"
+       },
+       {
+        "role": "M",
+        "en": "to make sure that communities have enough water in the future",
+        "ja": "地域が将来足りる水を持てるようにする",
+        "note": "ways を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "to make sure",
+          "ja": "確実にする"
+         },
+         {
+          "role": "O",
+          "en": "that communities have enough water in the future",
+          "ja": "将来、地域に十分な水があること",
+          "children": [
+           {
+            "role": "S",
+            "en": "communities",
+            "ja": "地域社会が"
+           },
+           {
+            "role": "V",
+            "en": "have",
+            "ja": "持つ"
+           },
+           {
+            "role": "O",
+            "en": "enough water",
+            "ja": "十分な水を"
+           },
+           {
+            "role": "M",
+            "en": "in the future",
+            "ja": "将来に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞3つの並列主語に、they argue が挿入されて、V は are。比べる相手は人工降雨。",
+    "ja": "水を節約し、水漏れする配管を修理し、廃水を再利用することのほうが、地域が将来にわたって十分な水を確保するためのはるかに確実な方法だ、と彼らは主張する。",
+    "points": [
+     {
+      "label": "挿入の they argue",
+      "text": "主語と動詞の間に割り込むので、外して Saving ... are とつなぐ",
+      "chapter": "sentence"
+     },
+     {
+      "label": "far more",
+      "text": "比較級の強調。very は使えない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "make sure that",
+      "text": "「必ず〜となるようにする」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

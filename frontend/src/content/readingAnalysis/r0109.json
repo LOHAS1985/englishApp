@@ -1,0 +1,717 @@
+{
+ "id": "r0109",
+ "paragraphs": [
+  [
+   {
+    "en": "Microplastics are tiny pieces of plastic less than five millimeters long.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Microplastics",
+      "ja": "マイクロプラスチックは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "tiny pieces of plastic less than five millimeters long.",
+      "ja": "長さ5ミリ未満の小さなプラスチック片",
+      "children": [
+       {
+        "role": "M",
+        "en": "of plastic",
+        "ja": "プラスチックの",
+        "note": "pieces を修飾"
+       },
+       {
+        "role": "M",
+        "en": "less than five millimeters long",
+        "ja": "長さが5ミリ未満の",
+        "note": "pieces を後ろから限定",
+        "children": [
+         {
+          "role": "M",
+          "en": "less than five millimeters",
+          "ja": "5ミリ未満",
+          "note": "long の程度"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "定義文。long が後置の形容詞句になるのは、長さの数値が前に付くため。",
+    "ja": "マイクロプラスチックとは、長さ5ミリ未満の小さなプラスチック片である。",
+    "points": [
+     {
+      "label": "数値 + long",
+      "text": "five millimeters long で「長さ5ミリ」。数値は形容詞の前",
+      "chapter": "adjective"
+     },
+     {
+      "label": "less than",
+      "text": "「〜未満」で、5ミリちょうどは含まない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "They are created when larger plastic items break down or are released directly from products such as synthetic clothing.",
+    "pattern": "第1文型(SV)・受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それら(マイクロプラスチック)は"
+     },
+     {
+      "role": "V",
+      "en": "are created",
+      "ja": "生じる"
+     },
+     {
+      "role": "M",
+      "en": "when larger plastic items break down",
+      "ja": "大きなプラスチック製品が分解するときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "larger plastic items",
+        "ja": "大きなプラスチック製品が"
+       },
+       {
+        "role": "V",
+        "en": "break down",
+        "ja": "分解する"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは",
+      "note": "are created と are released を結ぶ"
+     },
+     {
+      "role": "V",
+      "en": "are released",
+      "ja": "放出される"
+     },
+     {
+      "role": "M",
+      "en": "directly from products such as synthetic clothing.",
+      "ja": "合成繊維の衣類などの製品から直接",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as synthetic clothing",
+        "ja": "たとえば合成繊維の衣類",
+        "note": "products の例"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 They に are created と are released の2つの述語がつく。when 節がかかるのは are created だけで、or の後は「製品から直接出る」という別の発生経路。",
+    "ja": "マイクロプラスチックは、大きめのプラスチック製品が分解されて生じるか、合成繊維の衣類などの製品から直接放出される。",
+    "points": [
+     {
+      "label": "or で結ぶ2つの受動態",
+      "text": "or の後の are released の主語は直前の items ではなく文頭の They。製品から出るのは微粒子なので意味からも分かる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "break down",
+      "text": "「分解する、壊れて細かくなる」。ここでは自動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, scientists have found microplastics almost everywhere, from the deepest parts of the ocean to mountain snow.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年"
+     },
+     {
+      "role": "S",
+      "en": "scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見つけてきた"
+     },
+     {
+      "role": "O",
+      "en": "microplastics",
+      "ja": "マイクロプラスチックを"
+     },
+     {
+      "role": "M",
+      "en": "almost everywhere,",
+      "ja": "ほぼあらゆる場所で"
+     },
+     {
+      "role": "M",
+      "en": "from the deepest parts of the ocean to mountain snow.",
+      "ja": "海の最も深い所から山の雪まで",
+      "note": "everywhere の範囲",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the ocean",
+        "ja": "海の",
+        "note": "parts を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "from A to B が everywhere の範囲の両端を示す。",
+    "ja": "近年、科学者は、海の最深部から山の雪に至るまで、ほぼあらゆる場所でマイクロプラスチックを発見している。",
+    "points": [
+     {
+      "label": "from A to B",
+      "text": "対極の例を挙げて「どこにでも」を強調",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the deepest",
+      "text": "最上級なので the が付く",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Of particular concern is the discovery of microplastics in food and drinking water.",
+    "pattern": "第2文型(SVC)の倒置(CVS)",
+    "chunks": [
+     {
+      "role": "C",
+      "en": "Of particular concern",
+      "ja": "特に心配なのは",
+      "note": "of + 抽象名詞 = particularly concerning"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "S",
+      "en": "the discovery of microplastics in food and drinking water.",
+      "ja": "食べ物や飲み水でのマイクロプラスチックの発見",
+      "children": [
+       {
+        "role": "M",
+        "en": "of microplastics in food and drinking water",
+        "ja": "食品と飲料水の中のマイクロプラスチックの",
+        "note": "discovery の内容",
+        "children": [
+         {
+          "role": "M",
+          "en": "in food and drinking water",
+          "ja": "食品と飲料水の中の",
+          "note": "microplastics を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "補語 Of particular concern を文頭に出し、長い主語を後ろに回した形。主語は the discovery で、is は単数。",
+    "ja": "とりわけ懸念されるのは、食品や飲料水からマイクロプラスチックが検出されたことである。",
+    "points": [
+     {
+      "label": "倒置 CVS",
+      "text": "長い主語を文末に置き、前の話題から自然につなぐ",
+      "chapter": "inversion"
+     },
+     {
+      "label": "of + 抽象名詞",
+      "text": "of concern = concerning(心配な)",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Studies have detected them in seafood, salt, and bottled water.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have detected",
+      "ja": "検出してきた"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを"
+     },
+     {
+      "role": "M",
+      "en": "in seafood, salt, and bottled water.",
+      "ja": "魚介類、塩、ボトル入りの水で"
+     }
+    ],
+    "structure": "them は microplastics。in の後は A, B, and C の並列。",
+    "ja": "研究では、魚介類や塩、ペットボトルの水から検出されている。",
+    "points": [
+     {
+      "label": "bottled water",
+      "text": "過去分詞が名詞の前に付き「瓶詰めされた水」",
+      "chapter": "participle"
+     },
+     {
+      "label": "無生物主語",
+      "text": "「研究によって〜が検出された」と訳すと自然",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Although humans appear to consume large amounts of microplastics, their effects on health are still not well understood.",
+    "pattern": "受動態(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although humans appear to consume large amounts of microplastics,",
+      "ja": "人間は大量のマイクロプラスチックを摂取しているようだが",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だが"
+       },
+       {
+        "role": "S",
+        "en": "humans",
+        "ja": "人間は"
+       },
+       {
+        "role": "V",
+        "en": "appear",
+        "ja": "〜のようだ"
+       },
+       {
+        "role": "C",
+        "en": "to consume large amounts of microplastics",
+        "ja": "大量に摂取している",
+        "children": [
+         {
+          "role": "V",
+          "en": "to consume",
+          "ja": "摂取する"
+         },
+         {
+          "role": "O",
+          "en": "large amounts of microplastics",
+          "ja": "大量のマイクロプラスチックを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "their effects on health",
+      "ja": "その健康への影響は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on health",
+        "ja": "健康への",
+        "note": "effects を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are still not well understood.",
+      "ja": "まだよく分かっていない"
+     }
+    ],
+    "structure": "[Although節] + S + V(受動)。their は microplastics を指し、humans ではない。",
+    "ja": "人は大量のマイクロプラスチックを口にしているようだが、健康への影響はまだよく分かっていない。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜のようだ」と断定を避ける",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "not well understood",
+      "text": "否定の受動態。well は understood を修飾",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Some laboratory studies suggest that the particles could cause inflammation, but researchers stress that more research is needed.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some laboratory studies",
+      "ja": "いくつかの実験室の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that the particles could cause inflammation,",
+      "ja": "粒子が炎症を引き起こすかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the particles",
+        "ja": "その粒子は"
+       },
+       {
+        "role": "V",
+        "en": "could cause",
+        "ja": "引き起こすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "inflammation",
+        "ja": "炎症を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "stress",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that more research is needed.",
+      "ja": "さらに研究が必要だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "more research",
+        "ja": "さらなる研究が"
+       },
+       {
+        "role": "V",
+        "en": "is needed",
+        "ja": "必要とされる"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that と stress that を but で対比。前半は could で控えめ、後半は慎重さの念押し。",
+    "ja": "一部の実験研究では、こうした粒子が炎症を起こす可能性が示されているが、研究者はさらなる研究が必要だと強調している。",
+    "points": [
+     {
+      "label": "stress that",
+      "text": "stress はここでは名詞の「ストレス」ではなく「強調する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "research は不可算",
+      "text": "more research と -es を付けない",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Meanwhile, governments and companies are taking steps to reduce plastic pollution.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Meanwhile,",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "governments and companies",
+      "ja": "政府と企業は"
+     },
+     {
+      "role": "V",
+      "en": "are taking",
+      "ja": "講じている"
+     },
+     {
+      "role": "O",
+      "en": "steps to reduce plastic pollution.",
+      "ja": "プラスチック汚染を減らす対策を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to reduce plastic pollution",
+        "ja": "プラスチック汚染を減らすための",
+        "note": "steps を修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "to reduce",
+          "ja": "減らす"
+         },
+         {
+          "role": "O",
+          "en": "plastic pollution",
+          "ja": "プラスチック汚染を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "take steps to do が「〜するための措置を取る」。",
+    "ja": "その一方で、政府や企業はプラスチック汚染を減らすための対策を進めている。",
+    "points": [
+     {
+      "label": "take steps",
+      "text": "step は「一歩」から「対策」の意味",
+      "chapter": "noun"
+     },
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "steps の目的を説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some countries have banned microbeads in cosmetics, and washing machine makers are testing filters that catch fibers from clothing.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have banned",
+      "ja": "禁止した"
+     },
+     {
+      "role": "O",
+      "en": "microbeads in cosmetics,",
+      "ja": "化粧品中の微小な粒を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in cosmetics",
+        "ja": "化粧品に含まれる",
+        "note": "microbeads を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "washing machine makers",
+      "ja": "洗濯機メーカーは"
+     },
+     {
+      "role": "V",
+      "en": "are testing",
+      "ja": "試験している"
+     },
+     {
+      "role": "O",
+      "en": "filters that catch fibers from clothing.",
+      "ja": "衣類から出る繊維を捕らえるフィルターを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that catch fibers from clothing",
+        "ja": "衣服の繊維を捕らえる",
+        "note": "filters を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "catch",
+          "ja": "捕らえる"
+         },
+         {
+          "role": "O",
+          "en": "fibers from clothing",
+          "ja": "衣類由来の繊維を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "国の取り組み(完了)と企業の取り組み(進行中)を and で並べる。",
+    "ja": "化粧品のマイクロビーズを禁止した国もあり、洗濯機メーカーは衣類から出る繊維を捕らえるフィルターを試験している。",
+    "points": [
+     {
+      "label": "時制の使い分け",
+      "text": "済んだ措置は現在完了、試行中は現在進行形",
+      "chapter": "tense"
+     },
+     {
+      "label": "主格の関係代名詞 that",
+      "text": "filters that catch は節の主語",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Experts say, however, that the most effective solution is to produce less plastic in the first place, since recycling alone cannot deal with the huge amounts of plastic produced every year.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say,",
+      "ja": "言う"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "O",
+      "en": "that the most effective solution is to produce less plastic in the first place, since recycling alone cannot deal with the huge amounts of plastic produced every year.",
+      "ja": "最も効果的な解決策はそもそもプラスチックの生産を減らすことだ、リサイクルだけでは毎年の大量のプラスチックに対処できないから、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the most effective solution",
+        "ja": "最も効果的な解決策は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "to produce less plastic",
+        "ja": "プラスチックの生産を減らすこと",
+        "note": "名詞的用法の不定詞"
+       },
+       {
+        "role": "M",
+        "en": "in the first place",
+        "ja": "そもそも"
+       },
+       {
+        "role": "M",
+        "en": "since recycling alone cannot deal with the huge amounts of plastic produced every year",
+        "ja": "というのもリサイクルだけでは対処できないからだ",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "recycling alone",
+          "ja": "リサイクルだけでは"
+         },
+         {
+          "role": "V",
+          "en": "cannot deal with",
+          "ja": "対処できない"
+         },
+         {
+          "role": "O",
+          "en": "the huge amounts of plastic produced every year",
+          "ja": "毎年生産される膨大な量のプラスチックに",
+          "children": [
+           {
+            "role": "M",
+            "en": "produced every year",
+            "ja": "毎年生産される",
+            "note": "過去分詞が plastic を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that 節は however で離れている。is to produce は「〜することだ」、since 節が理由。",
+    "ja": "しかし専門家は、リサイクルだけでは毎年生産される膨大な量のプラスチックに対応できないため、最も効果的な解決策はそもそも生産量を減らすことだと述べている。",
+    "points": [
+     {
+      "label": "in the first place",
+      "text": "「そもそも、最初の段階で」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "名詞 + alone",
+      "text": "「〜だけでは」。alone は後ろから主語を限定する",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

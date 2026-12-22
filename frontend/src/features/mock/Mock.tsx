@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useExamLock } from "../dictionary/examLock";
 import {
   startMockExam,
   submitMockExam,
@@ -30,6 +31,7 @@ const WARN_SECONDS = 5 * 60;
  */
 export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
   const [phase, setPhase] = useState<Phase>("intro");
+  useExamLock(phase !== "intro" && phase !== "result");
   const [exam, setExam] = useState<MockExamView | null>(null);
   /** 問題(文章・音声)ごとの答え。キーは itemKey、値は設問ごとの記号(未解答は空) */
   const [answers, setAnswers] = useState<Record<string, string[]>>({});

@@ -1,0 +1,1802 @@
+{
+ "id": "r0150",
+ "paragraphs": [
+  [
+   {
+    "en": "Homework has long been a standard part of school life, but in recent years, some educators have begun to question its value.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Homework",
+      "ja": "宿題は"
+     },
+     {
+      "role": "V",
+      "en": "has long been",
+      "ja": "長い間〜であり続けてきた",
+      "note": "現在完了。long は has と been の間に入る"
+     },
+     {
+      "role": "C",
+      "en": "a standard part of school life,",
+      "ja": "学校生活の当たり前の一部",
+      "children": [
+       {
+        "role": "M",
+        "en": "of school life",
+        "ja": "学校生活の",
+        "note": "part を後ろから修飾(何の一部か)"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし",
+      "note": "2つの文をつなぐ等位接続詞"
+     },
+     {
+      "role": "M",
+      "en": "in recent years,",
+      "ja": "近年は"
+     },
+     {
+      "role": "S",
+      "en": "some educators",
+      "ja": "一部の教育者が"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to question its value.",
+      "ja": "その価値を疑問視することを",
+      "note": "不定詞の名詞的用法",
+      "children": [
+       {
+        "role": "V",
+        "en": "to question",
+        "ja": "疑うことを",
+        "note": "question はここでは動詞"
+       },
+       {
+        "role": "O",
+        "en": "its value",
+        "ja": "その価値を",
+        "note": "its = homework の"
+       }
+      ]
+     }
+    ],
+    "structure": "but で2つの文をつなぐ。前半は「昔からこうだった」、後半は「最近は違う動きがある」という対比で、筆者が本当に話題にしたいのは後半。",
+    "ja": "宿題は長い間、学校生活の当たり前の一部だったが、近年、その価値を疑問視し始めた教育者もいる。",
+    "points": [
+     {
+      "label": "現在完了(継続)と long",
+      "text": "has long been は「ずっと〜だった」。for a long time の意味の long は、肯定文では助動詞と過去分詞の間に置くのが普通",
+      "chapter": "tense"
+     },
+     {
+      "label": "begin to do",
+      "text": "「〜し始める」。question は「質問する」ではなく「〜に疑いを持つ」という他動詞で使われている",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "A number of schools, particularly at the elementary level, have reduced or eliminated homework altogether.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A number of schools,",
+      "ja": "多くの学校が",
+      "note": "a number of は「いくつもの」。複数扱い"
+     },
+     {
+      "role": "M",
+      "en": "particularly at the elementary level,",
+      "ja": "とりわけ小学校の段階で",
+      "note": "schools を限定する挿入的な句",
+      "children": [
+       {
+        "role": "M",
+        "en": "particularly",
+        "ja": "とりわけ",
+        "note": "at 以下を強調する副詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have reduced or eliminated",
+      "ja": "減らした、あるいは廃止した",
+      "note": "have は2つの過去分詞に共通"
+     },
+     {
+      "role": "O",
+      "en": "homework",
+      "ja": "宿題を"
+     },
+     {
+      "role": "M",
+      "en": "altogether.",
+      "ja": "全面的に",
+      "note": "eliminated の意味を強める"
+     }
+    ],
+    "structure": "A number of schools が主語で、コンマで挟まれた particularly ... が割り込んでから動詞が来る。have reduced or (have) eliminated と読む。",
+    "ja": "とりわけ小学校を中心に、多くの学校が宿題を減らすか、完全に廃止している。",
+    "points": [
+     {
+      "label": "a number of と the number of",
+      "text": "a number of schools は「多くの学校」で、中心は schools なので動詞は複数形の have。the number of なら「数」が主語で単数扱い",
+      "chapter": "agreement"
+     },
+     {
+      "label": "eliminated ... altogether",
+      "text": "altogether は eliminate に結びついて「完全になくした」。reduced(減らした)との段階の差が出る",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Supporters of this change argue that young children need time to play, rest, and spend with their families, and that too much homework can cause stress and reduce their enjoyment of learning.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of this change",
+      "ja": "この変化の支持者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this change",
+        "ja": "この変化の",
+        "note": "Supporters を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that young children need time to play, rest, and spend with their families,",
+      "ja": "幼い子どもには遊び、休み、家族と過ごす時間が必要だ、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "argue の目的語を作る接続詞"
+       },
+       {
+        "role": "S",
+        "en": "young children",
+        "ja": "幼い子どもは"
+       },
+       {
+        "role": "V",
+        "en": "need",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "time to play, rest, and spend with their families",
+        "ja": "遊び、休み、家族と過ごすための時間を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to play, rest, and spend with their families",
+          "ja": "遊び、休み、家族と過ごすための",
+          "note": "time を修飾する形容詞的用法の不定詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの that 節を並べる"
+     },
+     {
+      "role": "O",
+      "en": "that too much homework can cause stress and reduce their enjoyment of learning.",
+      "ja": "宿題が多すぎるとストレスの原因になり、学ぶ楽しさを減らしうる、と",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "2つ目の名詞節の始まり"
+       },
+       {
+        "role": "S",
+        "en": "too much homework",
+        "ja": "多すぎる宿題は",
+        "note": "無生物主語"
+       },
+       {
+        "role": "V",
+        "en": "can cause",
+        "ja": "引き起こすことがある"
+       },
+       {
+        "role": "O",
+        "en": "stress",
+        "ja": "ストレスを"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "また",
+        "note": "cause と reduce を並べる"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす",
+        "note": "can は reduce にもかかる"
+       },
+       {
+        "role": "O",
+        "en": "their enjoyment of learning",
+        "ja": "子どもたちの学ぶ喜びを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of learning",
+          "ja": "学ぶことの",
+          "note": "enjoyment の中身"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S argue [that ...] and [that ...]。and の直後に that があるので、そこから2つ目の主張が始まると分かる。time to play, rest, and spend with their families は to が3つの動詞すべてにかかる。",
+    "ja": "この変化を支持する人々は、幼い子どもには遊んだり休んだり家族と過ごしたりする時間が必要であり、宿題が多すぎるとストレスになって学ぶ楽しみが損なわれかねないと主張している。",
+    "points": [
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "time to do は「〜する時間」。spend with their families は「家族と(その時間を)過ごす」で、spend の目的語にあたるのが前の time",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "that 節を2つ並べる",
+      "text": "後ろの that を繰り返すことで、and reduce の and(節の中の並列)と、節どうしを結ぶ and が区別できる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The debate is not new.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The debate",
+      "ja": "この議論は",
+      "note": "宿題の是非をめぐる論争"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not new.",
+      "ja": "新しいものではない"
+     }
+    ],
+    "structure": "短い単文。次の文で「昔から同じ議論があった」という具体例が続くことを予告する。",
+    "ja": "この議論は、今に始まったことではない。",
+    "points": [
+     {
+      "label": "定冠詞の the",
+      "text": "The debate は直前で述べた「宿題を減らすべきか」という議論を指す。前の内容を名詞で言い直してつなぐ",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "In the early twentieth century, some educators and doctors in the United States campaigned against homework, claiming that it harmed children's health, and several school districts banned it for young students.",
+    "pattern": "第1文型(SV) + 第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the early twentieth century,",
+      "ja": "20世紀の初めに"
+     },
+     {
+      "role": "S",
+      "en": "some educators and doctors in the United States",
+      "ja": "アメリカの一部の教育者や医師が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the United States",
+        "ja": "アメリカの",
+        "note": "educators and doctors を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "campaigned",
+      "ja": "運動した",
+      "note": "自動詞"
+     },
+     {
+      "role": "M",
+      "en": "against homework,",
+      "ja": "宿題に反対して"
+     },
+     {
+      "role": "M",
+      "en": "claiming that it harmed children's health,",
+      "ja": "それは子どもの健康を害すると主張して",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "claiming",
+        "ja": "主張しながら",
+        "note": "意味上の主語は educators and doctors"
+       },
+       {
+        "role": "O",
+        "en": "that it harmed children's health",
+        "ja": "それが子どもの健康を害していると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "homework を指す"
+         },
+         {
+          "role": "V",
+          "en": "harmed",
+          "ja": "害していた",
+          "note": "主節に合わせた過去形"
+         },
+         {
+          "role": "O",
+          "en": "children's health",
+          "ja": "子どもの健康を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "several school districts",
+      "ja": "いくつかの学区が"
+     },
+     {
+      "role": "V",
+      "en": "banned",
+      "ja": "禁止した"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを",
+      "note": "宿題"
+     },
+     {
+      "role": "M",
+      "en": "for young students.",
+      "ja": "低学年の児童には"
+     }
+    ],
+    "structure": "and で2つの文をつなぐ重文。前半の「, claiming that ...」は分詞構文で、運動の際の言い分を付け足している。",
+    "ja": "20世紀初頭、アメリカの一部の教育者や医師は、宿題は子どもの健康に害があると訴えて反対運動を行い、いくつかの学区では低学年の児童への宿題が禁止された。",
+    "points": [
+     {
+      "label": "分詞構文(付帯状況)",
+      "text": ", claiming ... は「そして〜と主張して」。and they claimed と言い換えられる",
+      "chapter": "participle"
+     },
+     {
+      "label": "campaign against",
+      "text": "against は「〜に反対して」。反対に「〜のために運動する」は campaign for",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research on the effects of homework has produced mixed results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research on the effects of homework",
+      "ja": "宿題の効果に関する研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the effects of homework",
+        "ja": "宿題の効果についての",
+        "note": "Research を修飾"
+       },
+       {
+        "role": "M",
+        "en": "of homework",
+        "ja": "宿題の",
+        "note": "effects を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has produced",
+      "ja": "生み出してきた"
+     },
+     {
+      "role": "O",
+      "en": "mixed results.",
+      "ja": "まちまちな結果を",
+      "note": "mixed は「良い面と悪い面が入り混じった」"
+     }
+    ],
+    "structure": "主語の Research に前置詞句が2重に付く(効果についての → 宿題の)。動詞は has produced で、中心の主語 Research(不可算)に合わせて単数。",
+    "ja": "宿題の効果に関する研究の結果は、一様ではない。",
+    "points": [
+     {
+      "label": "research は不可算名詞",
+      "text": "a research や researches とは普通言わず、数えるときは a study を使う。動詞は has",
+      "chapter": "noun"
+     },
+     {
+      "label": "無生物主語",
+      "text": "「研究はまちまちな結果を生んだ」は「研究結果はまちまちだ」と訳すと自然",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "A well-known review of studies found that homework has a positive relationship with academic achievement for high school students, but little measurable effect for children in elementary school.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A well-known review of studies",
+      "ja": "研究を総括した有名な分析は",
+      "note": "review は「複数の研究をまとめて検討したもの」",
+      "children": [
+       {
+        "role": "M",
+        "en": "of studies",
+        "ja": "多くの研究の",
+        "note": "review の対象"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that homework has a positive relationship with academic achievement for high school students, but little measurable effect for children in elementary school.",
+      "ja": "宿題は高校生では学力と正の関係があるが、小学生では測れるほどの効果がほとんどない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "found の目的語を作る"
+       },
+       {
+        "role": "S",
+        "en": "homework",
+        "ja": "宿題は"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持っている",
+        "note": "2つの目的語に共通"
+       },
+       {
+        "role": "O",
+        "en": "a positive relationship with academic achievement",
+        "ja": "学業成績との正の関係を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with academic achievement",
+          "ja": "学業成績との",
+          "note": "relationship の相手"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "for high school students",
+        "ja": "高校生の場合は"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "O",
+        "en": "little measurable effect",
+        "ja": "測定できる効果はほとんどないものを",
+        "note": "has の2つ目の目的語"
+       },
+       {
+        "role": "M",
+        "en": "for children in elementary school",
+        "ja": "小学校の子どもの場合は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in elementary school",
+          "ja": "小学校にいる",
+          "note": "children を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中は homework has [A for 高校生], but [B for 小学生] の対比。but の後には has が省かれていて、little measurable effect が目的語。",
+    "ja": "多くの研究を検討した有名な分析によると、宿題は高校生の場合は学業成績と正の相関があるが、小学生の場合は目に見える効果がほとんどない。",
+    "points": [
+     {
+      "label": "little と a little",
+      "text": "little measurable effect は「効果はほとんどない」という否定の意味。a little なら「少しはある」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "現在形の has",
+      "text": "研究で分かった一般的な事実なので、主節が過去形 found でも時制の一致をさせず現在形のままにしている",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers suggest that young children may not yet have the study skills needed to benefit from working independently at home.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that young children may not yet have the study skills needed to benefit from working independently at home.",
+      "ja": "幼い子どもは、家で一人で学習して効果を得るのに必要な学習の力をまだ持っていないのかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "young children",
+        "ja": "幼い子どもは"
+       },
+       {
+        "role": "V",
+        "en": "may not yet have",
+        "ja": "まだ持っていないかもしれない",
+        "note": "may は控えめな推量"
+       },
+       {
+        "role": "O",
+        "en": "the study skills needed to benefit from working independently at home",
+        "ja": "家で自力で取り組んで得をするのに必要な学習技能を",
+        "children": [
+         {
+          "role": "M",
+          "en": "needed to benefit from working independently at home",
+          "ja": "〜するのに必要とされる",
+          "note": "過去分詞が skills を後ろから修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "to benefit from working independently at home",
+            "ja": "家で自力で学ぶことから利益を得るために",
+            "note": "目的を表す副詞的用法の不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の目的語が長い。the study skills ← needed(必要とされる)← to benefit(得るために)← from working(取り組むことから)と後ろへ順に説明が足される。",
+    "ja": "幼い子どもは、家で一人で勉強して効果を上げるのに必要な学習の力が、まだ身についていないのではないかと考える研究者もいる。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "needed は過去形の動詞ではなく「必要とされる」という意味で skills にかかる。この節の述語はすでに may not yet have",
+      "chapter": "participle"
+     },
+     {
+      "label": "benefit from doing",
+      "text": "「〜することで得をする」。from の後ろなので動名詞 working になる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The amount of homework also seems to matter.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The amount of homework",
+      "ja": "宿題の量",
+      "children": [
+       {
+        "role": "M",
+        "en": "of homework",
+        "ja": "宿題の",
+        "note": "amount の中身"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "〜らしい"
+     },
+     {
+      "role": "C",
+      "en": "to matter.",
+      "ja": "重要である(らしい)",
+      "note": "matter はここでは動詞"
+     }
+    ],
+    "structure": "単文。seem to do で「〜するようだ」。新しい論点(量)を示す文で、次の文が中身を説明する。",
+    "ja": "宿題の量も重要であるようだ。",
+    "points": [
+     {
+      "label": "自動詞の matter",
+      "text": "「問題になる、重要である」。名詞の「事柄」とは別の使い方",
+      "chapter": "verb"
+     },
+     {
+      "label": "seem to do",
+      "text": "断定を避けて「〜らしい」と述べる形。It seems that the amount matters. と言い換えられる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some studies suggest that the benefits for older students decrease after about two hours a night, and that very large amounts may even be linked to lower performance and increased stress.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "一部の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the benefits for older students decrease after about two hours a night,",
+      "ja": "年長の生徒への利点は一晩約2時間を超えると小さくなる、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the benefits for older students",
+        "ja": "年長の生徒にとっての利点は",
+        "children": [
+         {
+          "role": "M",
+          "en": "for older students",
+          "ja": "年長の生徒にとっての",
+          "note": "benefits を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "decrease",
+        "ja": "減る"
+       },
+       {
+        "role": "M",
+        "en": "after about two hours a night",
+        "ja": "一晩およそ2時間を超えると"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that very large amounts may even be linked to lower performance and increased stress.",
+      "ja": "非常に多い量は、成績の低下やストレス増加と結びつくことさえある、と",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "very large amounts",
+        "ja": "非常に多い量は",
+        "note": "amounts of homework のこと"
+       },
+       {
+        "role": "V",
+        "en": "may even be linked",
+        "ja": "結びついている可能性さえある",
+        "note": "助動詞+受動態"
+       },
+       {
+        "role": "M",
+        "en": "to lower performance and increased stress",
+        "ja": "成績の低下とストレスの増加に"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest の目的語に that 節が2つ。前半は「効果が減る」、後半は「害になるかもしれない」と、度合いが一段強くなる(even がその合図)。",
+    "ja": "いくつかの研究によると、年長の生徒の場合、宿題の利点は一晩2時間ほどを超えると小さくなり、量が非常に多いと成績の低下やストレスの増加につながることさえあるという。",
+    "points": [
+     {
+      "label": "a night の a",
+      "text": "two hours a night の a は「〜につき」で、per night と同じ",
+      "chapter": "article"
+     },
+     {
+      "label": "increased stress",
+      "text": "increased は「増えた」という意味の過去分詞で、前から stress を修飾する。lower performance と対になっている",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Others argue that the type of homework matters more than the amount.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの研究者は",
+      "note": "Other people の意味の代名詞"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the type of homework matters more than the amount.",
+      "ja": "宿題の種類は量よりも重要だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the type of homework",
+        "ja": "宿題の種類は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of homework",
+          "ja": "宿題の",
+          "note": "type を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "matters",
+        "ja": "重要である",
+        "note": "主語が the type なので三単現の s"
+       },
+       {
+        "role": "M",
+        "en": "more than the amount",
+        "ja": "量よりも"
+       }
+      ]
+     }
+    ],
+    "structure": "Others argue [that S V]。前の2文の「量が大事」という見方に対して、別の見方を並べる。",
+    "ja": "量よりも宿題の内容の種類のほうが重要だと主張する人もいる。",
+    "points": [
+     {
+      "label": "Others",
+      "text": "9〜10文目の Some studies と対になって「また別の人たちは」。others は other + 複数名詞を1語で表す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "matter more than A",
+      "text": "「A よりも重要だ」。比べるのは the type と the amount",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Homework may also increase inequality between students.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Homework",
+      "ja": "宿題は"
+     },
+     {
+      "role": "V",
+      "en": "may also increase",
+      "ja": "さらに広げるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "inequality between students.",
+      "ja": "生徒間の格差を",
+      "children": [
+       {
+        "role": "M",
+        "en": "between students",
+        "ja": "生徒の間の",
+        "note": "inequality を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の主題文。also は「効果がはっきりしないという問題に加えて」の意味。この後に理由と具体例が続く。",
+    "ja": "宿題は、生徒の間の格差を広げる可能性もある。",
+    "points": [
+     {
+      "label": "推量の may",
+      "text": "「〜かもしれない」。段落の最初に控えめな主張を置き、後で根拠を示す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Children from wealthier families often have quiet places to study, access to computers, and parents who can help them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Children from wealthier families",
+      "ja": "より裕福な家庭の子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "from wealthier families",
+        "ja": "裕福な家庭の出の",
+        "note": "Children を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "often have",
+      "ja": "たいてい持っている"
+     },
+     {
+      "role": "O",
+      "en": "quiet places to study, access to computers, and parents who can help them.",
+      "ja": "勉強できる静かな場所、コンピューターを使える環境、手伝ってくれる親を",
+      "children": [
+       {
+        "role": "O",
+        "en": "quiet places to study",
+        "ja": "勉強するための静かな場所",
+        "note": "並列の1つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "to study",
+          "ja": "勉強するための",
+          "note": "places を修飾する不定詞"
+         }
+        ]
+       },
+       {
+        "role": "O",
+        "en": "access to computers",
+        "ja": "コンピューターを利用できること",
+        "note": "並列の2つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "to computers",
+          "ja": "コンピューターへの",
+          "note": "access の後は前置詞 to"
+         }
+        ]
+       },
+       {
+        "role": "O",
+        "en": "parents who can help them",
+        "ja": "手伝ってくれる親",
+        "note": "並列の3つ目",
+        "children": [
+         {
+          "role": "M",
+          "en": "who can help them",
+          "ja": "子どもを助けられる",
+          "note": "parents を修飾する主格の関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その親が)",
+            "note": "先行詞は parents"
+           },
+           {
+            "role": "V",
+            "en": "can help",
+            "ja": "助けることができる"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "子どもたちを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have の目的語が A, B, and C の3つ。それぞれに「不定詞」「前置詞句」「関係詞節」という違う形の修飾が付いている。",
+    "ja": "裕福な家庭の子どもは、静かに勉強できる場所があり、コンピューターが使え、勉強を見てくれる親がいることが多い。",
+    "points": [
+     {
+      "label": "比較級 wealthier",
+      "text": "比べる相手(than 以下)は書かれていないが、「そうでない家庭より」の意味。次の文の lower-income families と対になる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "access to",
+      "text": "access は名詞で「利用できること」。後ろは to。動詞の access は前置詞なしで目的語を取る",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In contrast, children from lower-income families may have to care for younger siblings or work part-time, leaving less time and support for homework.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In contrast,",
+      "ja": "これに対して",
+      "note": "前の文との対比を示すつなぎ言葉"
+     },
+     {
+      "role": "S",
+      "en": "children from lower-income families",
+      "ja": "低所得の家庭の子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "from lower-income families",
+        "ja": "低所得家庭の",
+        "note": "children を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may have to care for younger siblings or work part-time,",
+      "ja": "弟や妹の世話をしたり、アルバイトをしたりしなければならないこともある",
+      "children": [
+       {
+        "role": "V",
+        "en": "may have to",
+        "ja": "〜しなければならないかもしれない",
+        "note": "may と have to の組み合わせ"
+       },
+       {
+        "role": "V",
+        "en": "care for",
+        "ja": "世話をする"
+       },
+       {
+        "role": "O",
+        "en": "younger siblings",
+        "ja": "年下のきょうだいを"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "働く",
+        "note": "have to は work にもかかる"
+       },
+       {
+        "role": "M",
+        "en": "part-time",
+        "ja": "パートで"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leaving less time and support for homework.",
+      "ja": "その結果、宿題に使える時間や支援が少なくなる",
+      "note": "分詞構文(結果)",
+      "children": [
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "残すことになる"
+       },
+       {
+        "role": "O",
+        "en": "less time and support for homework",
+        "ja": "宿題のためのより少ない時間と支援を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for homework",
+          "ja": "宿題のための",
+          "note": "time and support の両方を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は children may have to care for ... or work。コンマの後の leaving ... は前の内容全体を受けて「その結果〜になる」と続ける。",
+    "ja": "一方、低所得の家庭の子どもは、弟や妹の世話やアルバイトをしなければならないことがあり、宿題に充てる時間も受けられる支援も少なくなる。",
+    "points": [
+     {
+      "label": "結果を表す分詞構文",
+      "text": ", leaving ... は「そしてそれが〜を残す」。意味上の主語は前の文の状況全体で、which leaves に言い換えられる",
+      "chapter": "participle"
+     },
+     {
+      "label": "may have to",
+      "text": "助動詞は2つ並べられないので、「しなければならない」は have to を使って may に続ける",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "As a result, homework can sometimes widen the gap between students rather than help those who are struggling.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "homework",
+      "ja": "宿題は"
+     },
+     {
+      "role": "V",
+      "en": "can sometimes widen",
+      "ja": "ときに広げることがある"
+     },
+     {
+      "role": "O",
+      "en": "the gap between students",
+      "ja": "生徒間の差を",
+      "children": [
+       {
+        "role": "M",
+        "en": "between students",
+        "ja": "生徒の間の",
+        "note": "gap を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "rather than help those who are struggling.",
+      "ja": "苦労している生徒を助けるどころか",
+      "note": "help の前には can が隠れている",
+      "children": [
+       {
+        "role": "V",
+        "en": "help",
+        "ja": "助ける",
+        "note": "widen と並ぶ原形"
+       },
+       {
+        "role": "O",
+        "en": "those who are struggling",
+        "ja": "苦労している人たちを",
+        "children": [
+         {
+          "role": "M",
+          "en": "who are struggling",
+          "ja": "苦しんでいる",
+          "note": "those を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちは"
+           },
+           {
+            "role": "V",
+            "en": "are struggling",
+            "ja": "苦労している",
+            "note": "進行形"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "can widen A rather than help B で「B を助けるのではなく、A を広げる」。rather than の後は widen と形をそろえた原形 help。",
+    "ja": "その結果、宿題は、苦戦している生徒の助けになるどころか、生徒間の差をかえって広げてしまうことがある。",
+    "points": [
+     {
+      "label": "rather than + 原形",
+      "text": "比べる2つの動詞の形をそろえる。「〜ではなくむしろ」で、本来期待される働き(help)が否定される",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "those who",
+      "text": "「〜する人々」。those は people の意味で、who 以下で限定する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some schools have tried to reduce this problem by offering supervised study rooms after classes, where students can complete their assignments with access to computers and help from teachers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some schools",
+      "ja": "いくつかの学校は"
+     },
+     {
+      "role": "V",
+      "en": "have tried",
+      "ja": "試みてきた"
+     },
+     {
+      "role": "O",
+      "en": "to reduce this problem",
+      "ja": "この問題を和らげることを",
+      "note": "名詞的用法の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to reduce",
+        "ja": "減らすことを"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題を",
+        "note": "家庭環境による格差"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by offering supervised study rooms after classes, where students can complete their assignments with access to computers and help from teachers.",
+      "ja": "放課後に指導員のいる学習室を設けることで(そこでは…)",
+      "children": [
+       {
+        "role": "V",
+        "en": "by offering",
+        "ja": "提供することによって",
+        "note": "by + 動名詞で手段"
+       },
+       {
+        "role": "O",
+        "en": "supervised study rooms",
+        "ja": "監督者のいる学習室を",
+        "note": "supervised は前から修飾する過去分詞"
+       },
+       {
+        "role": "M",
+        "en": "after classes",
+        "ja": "放課後に"
+       },
+       {
+        "role": "M",
+        "en": "where students can complete their assignments with access to computers and help from teachers",
+        "ja": "そこで生徒は課題を仕上げられる",
+        "note": "study rooms を補足する非制限用法の関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "students",
+          "ja": "生徒は"
+         },
+         {
+          "role": "V",
+          "en": "can complete",
+          "ja": "仕上げることができる"
+         },
+         {
+          "role": "O",
+          "en": "their assignments",
+          "ja": "自分の課題を"
+         },
+         {
+          "role": "M",
+          "en": "with access to computers and help from teachers",
+          "ja": "コンピューターを使え、教師の助けを得ながら",
+          "note": "with の目的語は access と help の2つ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "tried to reduce(試みた内容)+ by offering(その手段)+ , where(学習室の説明)の順に読む。where は直前の classes ではなく、study rooms を指す。",
+    "ja": "放課後に指導者つきの学習室を開き、生徒がコンピューターを使い、先生に助けてもらいながら課題を終えられるようにすることで、この問題を緩和しようとしている学校もある。",
+    "points": [
+     {
+      "label": "try to do と try doing",
+      "text": "tried to reduce は「減らそうと努力してきた」(成功したかは分からない)。try doing なら「試しに〜してみる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "離れた先行詞を持つ where",
+      "text": "where の先行詞は直前の語とは限らない。「そこで課題を仕上げる」場所は何かを意味で判断する",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Not everyone agrees that homework should be abolished, however.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Not everyone",
+      "ja": "全員が〜というわけではない",
+      "note": "部分否定"
+     },
+     {
+      "role": "V",
+      "en": "agrees",
+      "ja": "賛成する"
+     },
+     {
+      "role": "O",
+      "en": "that homework should be abolished,",
+      "ja": "宿題は廃止されるべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "homework",
+        "ja": "宿題は"
+       },
+       {
+        "role": "V",
+        "en": "should be abolished",
+        "ja": "廃止されるべきだ",
+        "note": "助動詞+受動態"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however.",
+      "ja": "しかしながら",
+      "note": "文末に置かれた接続副詞"
+     }
+    ],
+    "structure": "Not everyone agrees [that ...]。文末の however は前の段落までの「宿題の問題点」に対する反対意見へ話を切り替える合図。",
+    "ja": "しかし、宿題を廃止すべきだという意見に誰もが賛成しているわけではない。",
+    "points": [
+     {
+      "label": "部分否定",
+      "text": "not + every は「すべてが〜とは限らない」。「誰も賛成しない」は no one agrees",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "文末の however",
+      "text": "however は文頭・文中・文末のどこにも置ける。文末でも意味は文全体にかかる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Many teachers and parents believe that homework helps students develop responsibility and time-management skills, and that it allows parents to see what their children are learning.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many teachers and parents",
+      "ja": "多くの教師や親は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that homework helps students develop responsibility and time-management skills,",
+      "ja": "宿題は生徒が責任感や時間管理の力を伸ばすのに役立つ、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "homework",
+        "ja": "宿題は"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "students",
+        "ja": "生徒が"
+       },
+       {
+        "role": "C",
+        "en": "develop responsibility and time-management skills",
+        "ja": "責任感と時間管理の力を伸ばすのを",
+        "note": "help O の後の原形不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "develop",
+          "ja": "伸ばす"
+         },
+         {
+          "role": "O",
+          "en": "responsibility and time-management skills",
+          "ja": "責任感と時間管理能力を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that it allows parents to see what their children are learning.",
+      "ja": "それは親が子どもの学んでいることを知るのを可能にする、と",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "homework"
+       },
+       {
+        "role": "V",
+        "en": "allows",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "parents",
+        "ja": "親が"
+       },
+       {
+        "role": "C",
+        "en": "to see what their children are learning",
+        "ja": "子どもが何を学んでいるかを分かることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to see",
+          "ja": "知ることを"
+         },
+         {
+          "role": "O",
+          "en": "what their children are learning",
+          "ja": "子どもが何を学んでいるか",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "O",
+            "en": "what",
+            "ja": "何を",
+            "note": "learning の目的語"
+           },
+           {
+            "role": "S",
+            "en": "their children",
+            "ja": "子どもたちが"
+           },
+           {
+            "role": "V",
+            "en": "are learning",
+            "ja": "学んでいる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe の目的語に that 節が2つ。どちらも中身は「S + help/allow + 人 + 動詞」の第5文型で、homework が人に何かをさせる形。",
+    "ja": "多くの教師や保護者は、宿題は生徒の責任感や時間を管理する力を育て、また親にとっては子どもが何を学んでいるかを知る手がかりになると考えている。",
+    "points": [
+     {
+      "label": "help O do と allow O to do",
+      "text": "help の後は原形(to do も可)、allow の後は必ず to do。似た意味でも後ろの形が違う",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "間接疑問の語順",
+      "text": "what their children are learning は疑問文の語順にせず、what + S + V になる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Many experts suggest a middle path: rather than eliminating homework entirely, schools should assign smaller amounts of meaningful work, such as reading, and adjust the amount according to students' ages.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many experts",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案している"
+     },
+     {
+      "role": "O",
+      "en": "a middle path:",
+      "ja": "中間の道を",
+      "note": "コロン以下が中身を説明する"
+     },
+     {
+      "role": "同格",
+      "en": "rather than eliminating homework entirely, schools should assign smaller amounts of meaningful work, such as reading, and adjust the amount according to students' ages.",
+      "ja": "宿題を完全になくすのではなく、学校は読書のような意義ある課題を少なめに出し、生徒の年齢に応じて量を調整すべきだ、という道",
+      "note": "a middle path の具体的な内容",
+      "children": [
+       {
+        "role": "M",
+        "en": "rather than eliminating homework entirely",
+        "ja": "宿題を全面的になくすのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "eliminating",
+          "ja": "なくすこと",
+          "note": "rather than の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "homework",
+          "ja": "宿題を"
+         },
+         {
+          "role": "M",
+          "en": "entirely",
+          "ja": "完全に"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "schools",
+        "ja": "学校は"
+       },
+       {
+        "role": "V",
+        "en": "should assign",
+        "ja": "課すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "smaller amounts of meaningful work",
+        "ja": "より少ない量の意味のある課題を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of meaningful work",
+          "ja": "意義のある学習の",
+          "note": "amounts の中身"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "such as reading",
+        "ja": "たとえば読書のような",
+        "note": "meaningful work の例"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "assign と adjust を並べる"
+       },
+       {
+        "role": "V",
+        "en": "adjust",
+        "ja": "調整する",
+        "note": "should が adjust にもかかる"
+       },
+       {
+        "role": "O",
+        "en": "the amount",
+        "ja": "その量を"
+       },
+       {
+        "role": "M",
+        "en": "according to students' ages",
+        "ja": "生徒の年齢に応じて"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は Many experts suggest a middle path で終わり、コロンの後が「その中間案とは何か」。コロン以下の中心は schools should assign ... and adjust ...。",
+    "ja": "多くの専門家は中間的な方法を勧めている。宿題を全廃するのではなく、学校は読書などの意味のある課題を少量出し、その量を生徒の年齢に合わせて調整すべきだというものだ。",
+    "points": [
+     {
+      "label": "コロンによる言い換え",
+      "text": "コロンの後ろは、前の抽象的な名詞(a middle path)の中身。ここを読めば「中間」が何と何の間かが分かる",
+      "chapter": "sentence"
+     },
+     {
+      "label": "rather than doing",
+      "text": "文頭では rather than + 動名詞がよく使われる。後ろの主節がとるべき案",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some schools have also introduced optional homework, allowing students to choose whether to complete extra practice, and teachers report that many students still choose to do it when the tasks are interesting.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some schools",
+      "ja": "一部の学校は"
+     },
+     {
+      "role": "V",
+      "en": "have also introduced",
+      "ja": "導入もしている"
+     },
+     {
+      "role": "O",
+      "en": "optional homework,",
+      "ja": "任意の宿題を"
+     },
+     {
+      "role": "M",
+      "en": "allowing students to choose whether to complete extra practice,",
+      "ja": "それによって生徒が追加の練習をするかどうか選べるようにして",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "可能にして"
+       },
+       {
+        "role": "O",
+        "en": "students",
+        "ja": "生徒が"
+       },
+       {
+        "role": "C",
+        "en": "to choose whether to complete extra practice",
+        "ja": "追加の練習をやるかを選ぶことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to choose",
+          "ja": "選ぶことを"
+         },
+         {
+          "role": "O",
+          "en": "whether to complete extra practice",
+          "ja": "追加の練習問題を仕上げるかどうか",
+          "note": "whether to do"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "teachers",
+      "ja": "教師は"
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告している"
+     },
+     {
+      "role": "O",
+      "en": "that many students still choose to do it when the tasks are interesting.",
+      "ja": "課題が面白ければ多くの生徒がそれでもやることを選ぶ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many students",
+        "ja": "多くの生徒は"
+       },
+       {
+        "role": "V",
+        "en": "still choose",
+        "ja": "それでも選ぶ",
+        "note": "still は「任意であっても」"
+       },
+       {
+        "role": "O",
+        "en": "to do it",
+        "ja": "それをすることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to do",
+          "ja": "すること"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを",
+          "note": "extra practice"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "when the tasks are interesting",
+        "ja": "課題が面白いときには",
+        "note": "時を表す副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜とき"
+         },
+         {
+          "role": "S",
+          "en": "the tasks",
+          "ja": "課題が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "interesting",
+          "ja": "面白い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で2つの文をつなぐ。前半の「, allowing ...」は任意の宿題の仕組みを補う分詞構文。後半の that 節の中にはさらに when 節がある。",
+    "ja": "宿題を任意にして、追加の練習に取り組むかどうかを生徒が選べるようにした学校もあり、教師によれば、課題が面白ければ多くの生徒がそれでも取り組むことを選ぶという。",
+    "points": [
+     {
+      "label": "whether to do",
+      "text": "「〜すべきかどうか、〜するかどうか」。whether they will complete ... を短くした形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "allow O to do の分詞",
+      "text": ", allowing students to choose は「そして生徒に選ばせる」と、導入の結果を付け加える",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

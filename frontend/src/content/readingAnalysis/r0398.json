@@ -1,0 +1,1902 @@
+{
+ "id": "r0398",
+ "paragraphs": [
+  [
+   {
+    "en": "Parents are often told to read to their young children, and researchers largely agree with the advice.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents",
+      "ja": "親は"
+     },
+     {
+      "role": "V",
+      "en": "are often told",
+      "ja": "よく言われる"
+     },
+     {
+      "role": "O",
+      "en": "to read to their young children,",
+      "ja": "幼い子に読み聞かせるようにと",
+      "children": [
+       {
+        "role": "V",
+        "en": "to read",
+        "ja": "読むこと"
+       },
+       {
+        "role": "M",
+        "en": "to their young children",
+        "ja": "幼い子どもに向けて"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "M",
+      "en": "largely",
+      "ja": "おおむね"
+     },
+     {
+      "role": "V",
+      "en": "agree with",
+      "ja": "賛成している"
+     },
+     {
+      "role": "O",
+      "en": "the advice.",
+      "ja": "その助言に"
+     }
+    ],
+    "structure": "前半は tell O to do の受動態(be told to do)。後半は別の主語で、the advice は前半の「読み聞かせよ」を指す。",
+    "ja": "親は幼い子どもに本を読んであげるようによく言われ、研究者もおおむねその助言に賛成している。",
+    "points": [
+     {
+      "label": "be told to do",
+      "text": "「〜するように言われる」。tell 人 to do の受動態",
+      "chapter": "voice"
+     },
+     {
+      "label": "read to 人",
+      "text": "「人に読んで聞かせる」。read a book to my child と同じ",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They have discovered, however, that the benefits of reading aloud depend greatly on how it is done, and that the activity is more than a pleasant way to end the day.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "researchers を指す"
+     },
+     {
+      "role": "V",
+      "en": "have discovered,",
+      "ja": "発見してきた"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "O",
+      "en": "that the benefits of reading aloud depend greatly on how it is done,",
+      "ja": "読み聞かせの効果はそのやり方に大きく左右されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the benefits of reading aloud",
+        "ja": "読み聞かせの利点は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of reading aloud",
+          "ja": "声に出して読むことの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "depend",
+        "ja": "左右される"
+       },
+       {
+        "role": "M",
+        "en": "greatly",
+        "ja": "大きく"
+       },
+       {
+        "role": "M",
+        "en": "on how it is done",
+        "ja": "それがどう行われるかに",
+        "children": [
+         {
+          "role": "O",
+          "en": "how it is done",
+          "ja": "どのように行われるか",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "is done",
+            "ja": "なされる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that the activity is more than a pleasant way to end the day.",
+      "ja": "その活動は1日を締めくくる楽しい方法以上のものだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the activity",
+        "ja": "その活動は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more than a pleasant way to end the day",
+        "ja": "1日の終わりの楽しい過ごし方にとどまらないもの",
+        "children": [
+         {
+          "role": "M",
+          "en": "to end the day",
+          "ja": "1日を終える",
+          "note": "way を修飾する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have discovered の目的語に that 節が2つ、however を挟んで and で並ぶ。1つ目の節の on の後は how 節。",
+    "ja": "しかし研究者は、読み聞かせの効果はやり方に大きく左右されること、そしてそれが単に一日を楽しく締めくくる手段以上のものであることを見出した。",
+    "points": [
+     {
+      "label": "depend on how",
+      "text": "前置詞の後に疑問詞節を置いて「どう〜するかに」",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "more than a way to do",
+      "text": "「〜する方法にすぎないのではない」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "For many families, the evening story is also one of the few moments in the day when adults and children sit together without other distractions.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many families,",
+      "ja": "多くの家庭にとって"
+     },
+     {
+      "role": "S",
+      "en": "the evening story",
+      "ja": "夜の読み聞かせは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "one of the few moments in the day when adults and children sit together without other distractions.",
+      "ja": "大人と子どもがほかに気を取られず一緒に座る、一日でも数少ない時間の1つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the few moments in the day",
+        "ja": "一日のうち数少ない時間の",
+        "note": "one の母体"
+       },
+       {
+        "role": "M",
+        "en": "when adults and children sit together without other distractions",
+        "ja": "大人と子どもが集中して一緒に座る",
+        "note": "moments を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜する時"
+         },
+         {
+          "role": "S",
+          "en": "adults and children",
+          "ja": "大人と子どもが"
+         },
+         {
+          "role": "V",
+          "en": "sit",
+          "ja": "座る"
+         },
+         {
+          "role": "M",
+          "en": "together",
+          "ja": "一緒に"
+         },
+         {
+          "role": "M",
+          "en": "without other distractions",
+          "ja": "ほかの気の散るものなしで"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is also one of the few ... when ...。when 節は moments にかかり、「〜する時間」とまとめる。",
+    "ja": "多くの家庭にとって夜の読み聞かせは、大人と子どもがほかのことに気を取られず一緒に座る、一日の中でも数少ない時間の1つでもある。",
+    "points": [
+     {
+      "label": "one of the + 複数名詞",
+      "text": "「〜の1つ」。few は「少ししかない」の否定寄り",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "関係副詞 when",
+      "text": "時を表す名詞 moments を先行詞にする",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason for its value is vocabulary.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason for its value",
+      "ja": "その価値の理由の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for its value",
+        "ja": "読み聞かせの価値の",
+        "note": "reason にかかる"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "vocabulary.",
+      "ja": "語彙"
+     }
+    ],
+    "structure": "短い文で次の段落の話題を示す。its は読み聞かせを指す。",
+    "ja": "読み聞かせに価値がある理由の1つは語彙である。",
+    "points": [
+     {
+      "label": "reason for",
+      "text": "「〜の理由」。前置詞は for",
+      "chapter": "preposition"
+     },
+     {
+      "label": "無冠詞の vocabulary",
+      "text": "語彙という概念を言うので冠詞が付かない",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Children's picture books contain many more uncommon words than the everyday conversation between adults and children.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Children's picture books",
+      "ja": "子ども向けの絵本は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Children's",
+        "ja": "子ども向けの",
+        "note": "所有格が books を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "contain",
+      "ja": "含んでいる"
+     },
+     {
+      "role": "O",
+      "en": "many more uncommon words",
+      "ja": "はるかに多くの珍しい単語を",
+      "children": [
+       {
+        "role": "M",
+        "en": "many more",
+        "ja": "ずっと多くの",
+        "note": "more + 複数名詞を many で強める"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "than the everyday conversation between adults and children.",
+      "ja": "大人と子どもの日常会話よりも",
+      "children": [
+       {
+        "role": "M",
+        "en": "between adults and children",
+        "ja": "大人と子どもの間の",
+        "note": "conversation を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "SVO + than の比較。many more は「ずっと多くの」で、uncommon words の量を強めている。",
+    "ja": "子ども向けの絵本には、大人と子どもの日常の会話よりもはるかに多くの珍しい語が含まれている。",
+    "points": [
+     {
+      "label": "比較級の強調 many more",
+      "text": "複数名詞を比較するときは much ではなく many で強める",
+      "chapter": "comparison"
+     },
+     {
+      "label": "uncommon",
+      "text": "un- が打ち消しで「あまり使われない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A parent reading about a \"gigantic\" whale or a \"mysterious\" cave introduces words that a child might not hear for months in ordinary talk.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A parent reading about a \"gigantic\" whale or a \"mysterious\" cave",
+      "ja": "「巨大な」クジラや「神秘的な」洞窟について読んでいる親は",
+      "children": [
+       {
+        "role": "M",
+        "en": "reading about a \"gigantic\" whale or a \"mysterious\" cave",
+        "ja": "〜を読み聞かせている",
+        "note": "parent を後ろから修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "reading",
+          "ja": "読んでいる"
+         },
+         {
+          "role": "M",
+          "en": "about a \"gigantic\" whale or a \"mysterious\" cave",
+          "ja": "巨大なクジラや謎めいた洞窟について"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "introduces",
+      "ja": "紹介する"
+     },
+     {
+      "role": "O",
+      "en": "words that a child might not hear for months in ordinary talk.",
+      "ja": "子どもが普段の会話では何か月も耳にしないかもしれない言葉を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that a child might not hear for months in ordinary talk",
+        "ja": "日常会話では何か月も聞かないような",
+        "note": "words を修飾",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その言葉を",
+          "note": "目的格の関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "a child",
+          "ja": "子どもが"
+         },
+         {
+          "role": "V",
+          "en": "might not hear",
+          "ja": "聞かないかもしれない"
+         },
+         {
+          "role": "M",
+          "en": "for months",
+          "ja": "何か月もの間"
+         },
+         {
+          "role": "M",
+          "en": "in ordinary talk",
+          "ja": "ふだんの話の中で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は A parent で reading 以下が説明。述語は introduces。words の後の that は hear の目的語が欠けた関係代名詞。",
+    "ja": "「巨大な」クジラや「神秘的な」洞窟の話を読み聞かせる親は、子どもがふだんの会話では何か月も耳にしないかもしれない言葉に触れさせている。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "A parent (who is) reading。名詞の後の -ing が「〜している」と限定する",
+      "chapter": "participle"
+     },
+     {
+      "label": "might not の控えめな推量",
+      "text": "may より可能性を弱めて「〜ないかもしれない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Studies have found that children who are read to regularly start school with larger vocabularies, and that this advantage often continues through the early years of reading instruction.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見出した"
+     },
+     {
+      "role": "O",
+      "en": "that children who are read to regularly start school with larger vocabularies,",
+      "ja": "定期的に読み聞かせをされる子は、より豊かな語彙で学校生活を始めると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "children who are read to regularly",
+        "ja": "定期的に読み聞かせを受ける子は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who are read to regularly",
+          "ja": "いつも読んでもらっている",
+          "note": "children を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その子が"
+           },
+           {
+            "role": "V",
+            "en": "are read to",
+            "ja": "読んで聞かせてもらう",
+            "note": "read to の受動態で to が残る"
+           },
+           {
+            "role": "M",
+            "en": "regularly",
+            "ja": "定期的に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "start",
+        "ja": "始める"
+       },
+       {
+        "role": "O",
+        "en": "school",
+        "ja": "学校を"
+       },
+       {
+        "role": "M",
+        "en": "with larger vocabularies",
+        "ja": "より多くの語彙を持って"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that this advantage often continues through the early years of reading instruction.",
+      "ja": "この優位は読み方を習う初期の年月を通して続くことが多いと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this advantage",
+        "ja": "この優位は"
+       },
+       {
+        "role": "V",
+        "en": "continues",
+        "ja": "続く"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "M",
+        "en": "through the early years of reading instruction",
+        "ja": "読みの指導の初期の数年にわたって",
+        "children": [
+         {
+          "role": "M",
+          "en": "of reading instruction",
+          "ja": "読み方の指導の",
+          "note": "years の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have found の目的語が that 節2つ。1つ目は who の節があり、are read to の to が残る形に注意。start が節の述語。",
+    "ja": "定期的に読み聞かせをしてもらう子どもは、より豊富な語彙を持って学校に上がり、その優位は読み方を学ぶ初期の間も続くことが多い、と研究は示している。",
+    "points": [
+     {
+      "label": "句動詞の受動態",
+      "text": "read to 人 → 人 is read to。前置詞 to が後ろに残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "larger の比較",
+      "text": "読み聞かせをされない子と比べている",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Hearing the same book many times also helps, because children begin to recognize and use the new words they have heard before.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hearing the same book many times",
+      "ja": "同じ本を何度も聞くことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Hearing",
+        "ja": "聞くこと",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "the same book",
+        "ja": "同じ本を"
+       },
+       {
+        "role": "M",
+        "en": "many times",
+        "ja": "何回も"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "helps,",
+      "ja": "役立つ"
+     },
+     {
+      "role": "M",
+      "en": "because children begin to recognize and use the new words they have heard before.",
+      "ja": "子どもが前に聞いた新しい言葉を認識して使い始めるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "children",
+        "ja": "子どもは"
+       },
+       {
+        "role": "V",
+        "en": "begin to recognize and use",
+        "ja": "認識し使い始める"
+       },
+       {
+        "role": "O",
+        "en": "the new words they have heard before",
+        "ja": "以前聞いた新しい言葉を",
+        "children": [
+         {
+          "role": "M",
+          "en": "they have heard before",
+          "ja": "前に聞いたことのある",
+          "note": "words を修飾(関係代名詞の省略)",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "子どもが"
+           },
+           {
+            "role": "V",
+            "en": "have heard",
+            "ja": "聞いたことがある"
+           },
+           {
+            "role": "M",
+            "en": "before",
+            "ja": "前に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞句が主語で、help は自動詞「役に立つ」。because 節の中の words は関係代名詞を省いた節に修飾される。",
+    "ja": "同じ本を何度も聞くことも役に立つ。子どもが以前に聞いた新しい言葉に気づき、使い始めるからである。",
+    "points": [
+     {
+      "label": "自動詞の help",
+      "text": "目的語なしで「助けになる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "経験の現在完了",
+      "text": "have heard before は「これまでに聞いたことがある」",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Experts also stress that how an adult reads makes a difference.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "stress",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that how an adult reads makes a difference.",
+      "ja": "大人がどう読むかが違いを生むと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "how an adult reads",
+        "ja": "大人の読み方が",
+        "note": "how 節が主語",
+        "children": [
+         {
+          "role": "接",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "an adult",
+          "ja": "大人が"
+         },
+         {
+          "role": "V",
+          "en": "reads",
+          "ja": "読む"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "生む"
+       },
+       {
+        "role": "O",
+        "en": "a difference",
+        "ja": "違いを"
+       }
+      ]
+     }
+    ],
+    "structure": "stress that の節の中で、さらに how 節が主語になる。that how と続くので区切りに注意。",
+    "ja": "専門家はまた、大人の読み方が重要な違いを生むと強調している。",
+    "points": [
+     {
+      "label": "make a difference",
+      "text": "「影響がある・違いが出る」",
+      "chapter": "verb"
+     },
+     {
+      "label": "節の中の節",
+      "text": "that + how 節 + makes。how 節は単数扱い",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "In an approach called \"dialogic reading,\" the adult does not simply read the text from beginning to end.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In an approach called \"dialogic reading,\"",
+      "ja": "「対話的読み聞かせ」と呼ばれる方法では",
+      "children": [
+       {
+        "role": "M",
+        "en": "called \"dialogic reading,\"",
+        "ja": "〜と呼ばれる",
+        "note": "approach を修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the adult",
+      "ja": "大人は"
+     },
+     {
+      "role": "V",
+      "en": "does not simply read",
+      "ja": "ただ読むだけではない"
+     },
+     {
+      "role": "O",
+      "en": "the text",
+      "ja": "本文を"
+     },
+     {
+      "role": "M",
+      "en": "from beginning to end.",
+      "ja": "最初から最後まで"
+     }
+    ],
+    "structure": "手段を示す In 句 + SVO。not simply は「ただ〜だけではない」で、次の文の Instead につながる。",
+    "ja": "「対話的読み聞かせ」と呼ばれる方法では、大人は本文を最初から最後までただ読み通すわけではない。",
+    "points": [
+     {
+      "label": "call O C の受動態が後置",
+      "text": "an approach (which is) called X の形",
+      "chapter": "participle"
+     },
+     {
+      "label": "from beginning to end",
+      "text": "対になる語は無冠詞で使う",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Instead, the adult pauses to ask questions, such as \"What do you think will happen next?\" or \"Why is the bear sad?\" and encourages the child to retell parts of the story in his or her own words.",
+    "pattern": "SV + SVOC",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "その代わりに"
+     },
+     {
+      "role": "S",
+      "en": "the adult",
+      "ja": "大人は"
+     },
+     {
+      "role": "V",
+      "en": "pauses",
+      "ja": "中断する"
+     },
+     {
+      "role": "M",
+      "en": "to ask questions,",
+      "ja": "質問をするために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to ask",
+        "ja": "尋ねるために",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "questions",
+        "ja": "質問を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as \"What do you think will happen next?\" or \"Why is the bear sad?\"",
+      "ja": "「次はどうなると思う?」や「なぜクマは悲しいの?」などの",
+      "children": [
+       {
+        "role": "M",
+        "en": "\"What do you think will happen next?\"",
+        "ja": "「次に何が起こると思う?」",
+        "note": "questions の例",
+        "children": [
+         {
+          "role": "O",
+          "en": "What",
+          "ja": "何が",
+          "note": "will happen の主語にあたる疑問詞"
+         },
+         {
+          "role": "挿入",
+          "en": "do you think",
+          "ja": "と思う?",
+          "note": "疑問詞の後に割り込む"
+         },
+         {
+          "role": "V",
+          "en": "will happen",
+          "ja": "起こるだろう"
+         },
+         {
+          "role": "M",
+          "en": "next",
+          "ja": "次に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "\"Why is the bear sad?\"",
+        "ja": "「なぜクマは悲しいの?」",
+        "children": [
+         {
+          "role": "M",
+          "en": "Why",
+          "ja": "なぜ"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "S",
+          "en": "the bear",
+          "ja": "クマは"
+         },
+         {
+          "role": "C",
+          "en": "sad",
+          "ja": "悲しい"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "encourages",
+      "ja": "促す"
+     },
+     {
+      "role": "O",
+      "en": "the child",
+      "ja": "子どもに"
+     },
+     {
+      "role": "C",
+      "en": "to retell parts of the story in his or her own words.",
+      "ja": "物語の一部を自分の言葉で言い直すよう",
+      "children": [
+       {
+        "role": "V",
+        "en": "to retell",
+        "ja": "語り直す"
+       },
+       {
+        "role": "O",
+        "en": "parts of the story",
+        "ja": "物語の部分を"
+       },
+       {
+        "role": "M",
+        "en": "in his or her own words",
+        "ja": "子ども自身の言葉で"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 the adult は pauses と encourages の2つの動詞をとる。引用の質問文は例として挿入されている。encourage O to do の形。",
+    "ja": "大人は代わりに、「次はどうなると思う?」や「クマはなぜ悲しいの?」といった質問をするために読むのを止め、子どもに話の一部を自分の言葉で語り直すよう促す。",
+    "points": [
+     {
+      "label": "What do you think will happen?",
+      "text": "think を使う疑問文では疑問詞が文頭に出て do you think が割り込む",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "his or her",
+      "text": "性別を限定しない言い方",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "In experiments, children who took part in this kind of reading gained more language skills over several months than children who were only read to without discussion.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In experiments,",
+      "ja": "実験では"
+     },
+     {
+      "role": "S",
+      "en": "children who took part in this kind of reading",
+      "ja": "この種の読み聞かせに参加した子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who took part in this kind of reading",
+        "ja": "この読み方に参加した",
+        "note": "children を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その子が"
+         },
+         {
+          "role": "V",
+          "en": "took part in",
+          "ja": "参加した"
+         },
+         {
+          "role": "O",
+          "en": "this kind of reading",
+          "ja": "この種の読み聞かせに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "gained",
+      "ja": "得た"
+     },
+     {
+      "role": "O",
+      "en": "more language skills",
+      "ja": "より多くの言語能力を"
+     },
+     {
+      "role": "M",
+      "en": "over several months",
+      "ja": "数か月にわたって"
+     },
+     {
+      "role": "M",
+      "en": "than children who were only read to without discussion.",
+      "ja": "話し合いなしに読んでもらうだけの子より",
+      "children": [
+       {
+        "role": "接",
+        "en": "than",
+        "ja": "〜より"
+       },
+       {
+        "role": "S",
+        "en": "children who were only read to without discussion",
+        "ja": "話し合いなしで読み聞かせるだけだった子",
+        "children": [
+         {
+          "role": "M",
+          "en": "who were only read to without discussion",
+          "ja": "ただ読んでもらっただけの",
+          "note": "children を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その子が"
+           },
+           {
+            "role": "V",
+            "en": "were only read to",
+            "ja": "読んでもらうだけだった"
+           },
+           {
+            "role": "M",
+            "en": "without discussion",
+            "ja": "対話なしに"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "比較の than の後にも関係代名詞節がある。2つの children をそれぞれ who の節が限定し、比較している。",
+    "ja": "実験では、この種の読み聞かせを受けた子どもは、話し合いなしにただ読んでもらった子どもよりも、数か月の間に多くの言語能力を身につけた。",
+    "points": [
+     {
+      "label": "than の後の節",
+      "text": "than children (did) の省略形。動詞は gained と同じなので省かれる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "only の位置",
+      "text": "were only read to は「読んでもらうだけ」と read to を限定する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The adult gradually asks harder questions as the child grows more confident.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The adult",
+      "ja": "大人は"
+     },
+     {
+      "role": "M",
+      "en": "gradually",
+      "ja": "だんだん"
+     },
+     {
+      "role": "V",
+      "en": "asks",
+      "ja": "出す"
+     },
+     {
+      "role": "O",
+      "en": "harder questions",
+      "ja": "より難しい質問を"
+     },
+     {
+      "role": "M",
+      "en": "as the child grows more confident.",
+      "ja": "子どもが自信をつけるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するにつれて"
+       },
+       {
+        "role": "S",
+        "en": "the child",
+        "ja": "子どもが"
+       },
+       {
+        "role": "V",
+        "en": "grows",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "more confident",
+        "ja": "より自信のある状態に"
+       }
+      ]
+     }
+    ],
+    "structure": "SVO + as 節(比例)。gradually と as ... grows が連動して、段階的な変化を示す。",
+    "ja": "子どもに自信がついてくるにつれて、大人は次第に難しい質問をしていく。",
+    "points": [
+     {
+      "label": "as の比例",
+      "text": "比較級とともに「〜につれて」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "grow + 形容詞",
+      "text": "become と同じく「〜になる」",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "There are limits to what reading aloud can do.",
+    "pattern": "第1文型(SV)(There is 構文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "There",
+      "ja": "(〜がある)"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "ある"
+     },
+     {
+      "role": "C",
+      "en": "limits to what reading aloud can do.",
+      "ja": "読み聞かせにできることには限界がある",
+      "children": [
+       {
+        "role": "S",
+        "en": "limits",
+        "ja": "限界が",
+        "note": "意味の上の主語"
+       },
+       {
+        "role": "M",
+        "en": "to what reading aloud can do",
+        "ja": "読み聞かせができることに対する",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "こと",
+          "note": "関係代名詞。do の目的語"
+         },
+         {
+          "role": "S",
+          "en": "reading aloud",
+          "ja": "読み聞かせが"
+         },
+         {
+          "role": "V",
+          "en": "can do",
+          "ja": "できる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "There are limits to ... で「〜には限界がある」。to の後は what 節で、reading aloud がその主語。",
+    "ja": "読み聞かせにできることには限界がある。",
+    "points": [
+     {
+      "label": "There is / are 構文",
+      "text": "本当の主語は後ろの limits で、複数なので are",
+      "chapter": "agreement"
+     },
+     {
+      "label": "limit to",
+      "text": "「〜の限度」。前置詞は to",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some families lack the time, or the books, for daily reading, and public libraries that offer story hours try to fill the gap.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some families",
+      "ja": "一部の家庭は"
+     },
+     {
+      "role": "V",
+      "en": "lack",
+      "ja": "欠いている"
+     },
+     {
+      "role": "O",
+      "en": "the time, or the books, for daily reading,",
+      "ja": "毎日の読み聞かせのための時間や本を",
+      "children": [
+       {
+        "role": "挿入",
+        "en": "or the books",
+        "ja": "あるいは本を",
+        "note": "時間の代わりに足りないもの"
+       },
+       {
+        "role": "M",
+        "en": "for daily reading",
+        "ja": "毎日の読書のための",
+        "note": "time と books を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "public libraries that offer story hours",
+      "ja": "お話の会を開く公共図書館は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that offer story hours",
+        "ja": "読み聞かせの時間を設ける",
+        "note": "libraries を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その図書館が"
+         },
+         {
+          "role": "V",
+          "en": "offer",
+          "ja": "提供する"
+         },
+         {
+          "role": "O",
+          "en": "story hours",
+          "ja": "お話の時間を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "try to fill",
+      "ja": "埋めようとする"
+     },
+     {
+      "role": "O",
+      "en": "the gap.",
+      "ja": "その隙間を"
+     }
+    ],
+    "structure": "前半はコンマで挟まれた or the books が挿入。後半の主語は that の節で長く、述語は try to fill。",
+    "ja": "毎日の読み聞かせをする時間や本がない家庭もあり、お話の会を開く公共図書館がその隙間を埋めようとしている。",
+    "points": [
+     {
+      "label": "lack の他動詞",
+      "text": "「〜を欠く」。lack of は名詞の形",
+      "chapter": "verb"
+     },
+     {
+      "label": "コンマ + or の挿入",
+      "text": "「あるいは本」を言い添えて足りないものの候補を示す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Digital storybooks that read aloud to children are sometimes proposed as a substitute.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Digital storybooks that read aloud to children",
+      "ja": "子どもに読み上げるデジタル絵本は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that read aloud to children",
+        "ja": "読み聞かせをしてくれる",
+        "note": "storybooks を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その絵本が"
+         },
+         {
+          "role": "V",
+          "en": "read",
+          "ja": "読む"
+         },
+         {
+          "role": "M",
+          "en": "aloud",
+          "ja": "声に出して"
+         },
+         {
+          "role": "M",
+          "en": "to children",
+          "ja": "子どもに"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are sometimes proposed",
+      "ja": "時に提案される"
+     },
+     {
+      "role": "C",
+      "en": "as a substitute.",
+      "ja": "代わりとして"
+     }
+    ],
+    "structure": "propose A as B の受動態。A にあたる主語が長く、as a substitute が役割を示す。",
+    "ja": "子どもに読み上げてくれるデジタル絵本が、代わりの手段として提案されることもある。",
+    "points": [
+     {
+      "label": "propose A as B の受動態",
+      "text": "A is proposed as B で「A は B として提案される」",
+      "chapter": "voice"
+     },
+     {
+      "label": "substitute",
+      "text": "「代用品」。substitute for の形でも使う",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "However, one study found that parents using such books talked less with their children than parents using paper books, suggesting that the screen may reduce the conversation that makes the activity valuable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "one study",
+      "ja": "ある研究は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "見出した"
+     },
+     {
+      "role": "O",
+      "en": "that parents using such books talked less with their children than parents using paper books,",
+      "ja": "そうした本を使う親は紙の本を使う親より子どもと話すことが少なかったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "parents using such books",
+        "ja": "そうした本を使う親は",
+        "children": [
+         {
+          "role": "M",
+          "en": "using such books",
+          "ja": "電子絵本を使っている",
+          "note": "parents を後ろから修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "talked",
+        "ja": "話した"
+       },
+       {
+        "role": "M",
+        "en": "less",
+        "ja": "より少なく"
+       },
+       {
+        "role": "M",
+        "en": "with their children",
+        "ja": "子どもと"
+       },
+       {
+        "role": "M",
+        "en": "than parents using paper books",
+        "ja": "紙の本を使う親より",
+        "children": [
+         {
+          "role": "M",
+          "en": "using paper books",
+          "ja": "紙の本を使っている",
+          "note": "parents を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "suggesting that the screen may reduce the conversation that makes the activity valuable.",
+      "ja": "このことは画面がその活動を価値あるものにする会話を減らすかもしれないと示唆している",
+      "children": [
+       {
+        "role": "V",
+        "en": "suggesting",
+        "ja": "示唆している",
+        "note": "分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "that the screen may reduce the conversation that makes the activity valuable",
+        "ja": "画面が大事な会話を減らしうると",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "the screen",
+          "ja": "画面は"
+         },
+         {
+          "role": "V",
+          "en": "may reduce",
+          "ja": "減らすかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "the conversation that makes the activity valuable",
+          "ja": "活動に価値を与える会話を",
+          "children": [
+           {
+            "role": "M",
+            "en": "that makes the activity valuable",
+            "ja": "読み聞かせを価値あるものにする",
+            "note": "conversation を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "found that の文の後にコンマ + suggesting の分詞構文が付き、結果から言えることを加える。that が3つあり、役割は接続詞・接続詞・関係代名詞。",
+    "ja": "しかしある研究では、そうした本を使う親は紙の本を使う親より子どもと話す量が少なかった。これは、画面がこの活動の価値を生む会話を減らす可能性を示唆している。",
+    "points": [
+     {
+      "label": "分詞構文(結果・付加)",
+      "text": ", suggesting は「そしてそれは〜を示唆する」。前の内容全体が主語にあたる",
+      "chapter": "participle"
+     },
+     {
+      "label": "make O C",
+      "text": "makes the activity valuable は「活動を価値あるものにする」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Libraries and community groups often lend books free of charge and train volunteers to read in this interactive way.",
+    "pattern": "SVO + SVOC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Libraries and community groups",
+      "ja": "図書館や地域の団体は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "lend",
+      "ja": "貸し出す"
+     },
+     {
+      "role": "O",
+      "en": "books",
+      "ja": "本を"
+     },
+     {
+      "role": "M",
+      "en": "free of charge",
+      "ja": "無料で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of charge",
+        "ja": "料金の",
+        "note": "free of charge で「料金なしで」"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "train",
+      "ja": "訓練する"
+     },
+     {
+      "role": "O",
+      "en": "volunteers",
+      "ja": "ボランティアを"
+     },
+     {
+      "role": "C",
+      "en": "to read in this interactive way.",
+      "ja": "このやり取りのある方法で読めるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to read",
+        "ja": "読むように"
+       },
+       {
+        "role": "M",
+        "en": "in this interactive way",
+        "ja": "この双方向的な方法で"
+       }
+      ]
+     }
+    ],
+    "structure": "lend と train の2つの動詞が and で並ぶ。train O to do は「O が〜できるように訓練する」。",
+    "ja": "図書館や地域団体は本を無料で貸し出し、ボランティアがこの対話的な方法で読み聞かせできるよう訓練していることが多い。",
+    "points": [
+     {
+      "label": "free of charge",
+      "text": "「無料で」。free 単独でもよいが、この形は公的な案内でよく使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "train O to do",
+      "text": "「O を〜できるように教える」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The lesson, then, is not simply to read more, but to talk about what is read.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The lesson,",
+      "ja": "教訓は"
+     },
+     {
+      "role": "M",
+      "en": "then,",
+      "ja": "そうすると"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not simply to read more, but to talk about what is read.",
+      "ja": "ただ多く読むことではなく、読んだことについて話すこと",
+      "children": [
+       {
+        "role": "M",
+        "en": "not simply",
+        "ja": "単に〜ではなく",
+        "note": "but と対になる"
+       },
+       {
+        "role": "V",
+        "en": "to read",
+        "ja": "読むこと"
+       },
+       {
+        "role": "M",
+        "en": "more",
+        "ja": "もっと"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "むしろ"
+       },
+       {
+        "role": "V",
+        "en": "to talk about",
+        "ja": "〜について話すこと"
+       },
+       {
+        "role": "O",
+        "en": "what is read",
+        "ja": "読まれたこと",
+        "children": [
+         {
+          "role": "S",
+          "en": "what",
+          "ja": "こと",
+          "note": "関係代名詞で主語"
+         },
+         {
+          "role": "V",
+          "en": "is read",
+          "ja": "読まれる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is not A but B の形で、A と B がともに to 不定詞。then は文中に入って「したがって」と結論を示す。",
+    "ja": "つまり教訓は、ただたくさん読むことではなく、読んだ内容について話し合うことだ。",
+    "points": [
+     {
+      "label": "not simply A but B",
+      "text": "「A だけでなく B」よりも「A ではなく B(こそ)」と強調する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "then の位置",
+      "text": "コンマで挟むと「それでは」とまとめの合図になる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The book may start the experience, but the conversation around it is what helps a child's language to grow.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The book",
+      "ja": "本は"
+     },
+     {
+      "role": "V",
+      "en": "may start",
+      "ja": "始めるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the experience,",
+      "ja": "体験を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the conversation around it",
+      "ja": "その周りの会話こそが",
+      "children": [
+       {
+        "role": "M",
+        "en": "around it",
+        "ja": "本をめぐる",
+        "note": "it は本(体験)を指す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "what helps a child's language to grow.",
+      "ja": "子どもの言葉を伸ばすもの",
+      "children": [
+       {
+        "role": "S",
+        "en": "what",
+        "ja": "もの",
+        "note": "関係代名詞で主語"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "a child's language",
+        "ja": "子どもの言語が"
+       },
+       {
+        "role": "C",
+        "en": "to grow",
+        "ja": "成長するように"
+       }
+      ]
+     }
+    ],
+    "structure": "may ... but で譲歩と主張の形。後半の what 節が補語で、what は helps の主語。help O to do。",
+    "ja": "本が体験の出発点になるかもしれないが、子どもの言葉を育てるのは、その本をめぐる会話である。",
+    "points": [
+     {
+      "label": "may A but B",
+      "text": "「A かもしれないが B」。may で譲歩してから本当の主張を述べる",
+      "chapter": "modal"
+     },
+     {
+      "label": "関係代名詞 what",
+      "text": "「〜するもの」。what helps で名詞のかたまり",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Teachers, too, find that a short daily reading session with discussion improves attention in the classroom.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teachers,",
+      "ja": "教師も"
+     },
+     {
+      "role": "M",
+      "en": "too,",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "気づいている"
+     },
+     {
+      "role": "O",
+      "en": "that a short daily reading session with discussion improves attention in the classroom.",
+      "ja": "話し合いを伴う短い毎日の読み聞かせが教室の集中力を高めると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a short daily reading session with discussion",
+        "ja": "話し合いのある毎日の短い読書の時間は",
+        "children": [
+         {
+          "role": "M",
+          "en": "with discussion",
+          "ja": "話し合いを伴う",
+          "note": "session を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "improves",
+        "ja": "高める"
+       },
+       {
+        "role": "O",
+        "en": "attention",
+        "ja": "注意力を"
+       },
+       {
+        "role": "M",
+        "en": "in the classroom",
+        "ja": "教室での"
+       }
+      ]
+     }
+    ],
+    "structure": "find that S V O。too が主語の直後に挟まり、家庭だけでなく教室でも効果があると加える。",
+    "ja": "教師もまた、話し合いを交えた毎日の短い読み聞かせが、授業中の集中力を高めると実感している。",
+    "points": [
+     {
+      "label": "find that",
+      "text": "「(経験して)〜だとわかる」。発見というより実感",
+      "chapter": "verb"
+     },
+     {
+      "label": "主語の直後の too",
+      "text": "「教師も同じく」と主語を追加する",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

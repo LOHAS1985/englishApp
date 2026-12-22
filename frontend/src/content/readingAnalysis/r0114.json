@@ -1,0 +1,597 @@
+{
+ "id": "r0114",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent years, millions of people have started working in the so-called gig economy, taking on short-term jobs such as food delivery or ride-sharing through smartphone apps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年"
+     },
+     {
+      "role": "S",
+      "en": "millions of people",
+      "ja": "何百万もの人が"
+     },
+     {
+      "role": "V",
+      "en": "have started",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "working in the so-called gig economy,",
+      "ja": "いわゆるギグ経済で働くことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "working",
+        "ja": "働くこと",
+        "note": "start -ing"
+       },
+       {
+        "role": "M",
+        "en": "in the so-called gig economy",
+        "ja": "いわゆるギグ・エコノミーで"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "taking on short-term jobs such as food delivery or ride-sharing through smartphone apps.",
+      "ja": "スマホのアプリを通じて料理の配達や相乗りなどの短期の仕事を引き受けて",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "taking on",
+        "ja": "引き受けて"
+       },
+       {
+        "role": "O",
+        "en": "short-term jobs such as food delivery or ride-sharing",
+        "ja": "短期の仕事を",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as food delivery or ride-sharing",
+          "ja": "料理配達や配車など",
+          "note": "jobs の例"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "through smartphone apps",
+        "ja": "スマホのアプリを通じて"
+       }
+      ]
+     }
+    ],
+    "structure": "start -ing の後、, taking on 以下が働き方の中身を具体的に説明する。",
+    "ja": "近年、何百万人もの人が、スマートフォンのアプリで料理の配達やライドシェアといった単発の仕事を請け負う、いわゆるギグ・エコノミーで働き始めている。",
+    "points": [
+     {
+      "label": "take on",
+      "text": "「(仕事を)引き受ける」。「雇う」の意味もある",
+      "chapter": "verb"
+     },
+     {
+      "label": "so-called",
+      "text": "「いわゆる」。名前をそのまま紹介する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "For many workers, the main attraction is flexibility.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many workers,",
+      "ja": "多くの働き手にとって"
+     },
+     {
+      "role": "S",
+      "en": "the main attraction",
+      "ja": "一番の魅力は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "flexibility.",
+      "ja": "柔軟さ"
+     }
+    ],
+    "structure": "For A が「誰にとって」を示し、主語と補語は抽象名詞。",
+    "ja": "多くの働き手にとって最大の魅力は、柔軟に働けることである。",
+    "points": [
+     {
+      "label": "flexibility",
+      "text": "flexible の名詞。次の文が中身の説明",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They can choose when and how much they work, which allows them to combine gig work with studying or caring for family members.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "can choose",
+      "ja": "選べる"
+     },
+     {
+      "role": "O",
+      "en": "when and how much they work,",
+      "ja": "いつ、どれだけ働くかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "when and how much",
+        "ja": "いつ、どれだけ",
+        "note": "2つの疑問詞"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "働く"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which allows them to combine gig work with studying or caring for family members.",
+      "ja": "そのことによって、学業や家族の世話とギグの仕事を両立できる",
+      "note": "前の内容を受ける",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "allows",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "彼らが"
+       },
+       {
+        "role": "C",
+        "en": "to combine gig work with studying or caring for family members",
+        "ja": "ギグの仕事を学業や介護と組み合わせることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to combine",
+          "ja": "組み合わせること"
+         },
+         {
+          "role": "O",
+          "en": "gig work",
+          "ja": "単発の仕事を"
+         },
+         {
+          "role": "M",
+          "en": "with studying or caring for family members",
+          "ja": "勉強や家族の世話と"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "choose の目的語は間接疑問 when and how much they work。, which は「自分で選べること」全体を受ける。",
+    "ja": "働く時間と量を自分で選べるので、勉強や家族の世話と両立させることができる。",
+    "points": [
+     {
+      "label": "前の内容を受ける which",
+      "text": "単数扱いで allows",
+      "chapter": "relative"
+     },
+     {
+      "label": "間接疑問の共有",
+      "text": "when と how much が同じ they work につく",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, critics point out that gig workers are usually classified as independent contractors rather than employees.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that gig workers are usually classified as independent contractors rather than employees.",
+      "ja": "ギグの働き手は通常、従業員ではなく独立した請負業者に分類されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "gig workers",
+        "ja": "ギグの働き手は"
+       },
+       {
+        "role": "V",
+        "en": "are usually classified",
+        "ja": "通常分類される"
+       },
+       {
+        "role": "M",
+        "en": "as independent contractors rather than employees",
+        "ja": "従業員でなく個人請負として"
+       }
+      ]
+     }
+    ],
+    "structure": "point out that の節は classify A as B の受動態。rather than で対比。",
+    "ja": "しかし批判する人々は、ギグワーカーは通常、従業員ではなく個人事業主として扱われていると指摘する。",
+    "points": [
+     {
+      "label": "be classified as",
+      "text": "「〜に分類される」。as の後が区分",
+      "chapter": "voice"
+     },
+     {
+      "label": "rather than の対比",
+      "text": "employees ではなく contractors。冠詞なしの複数でそろえる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "As a result, they do not receive benefits such as paid holidays, health insurance, or a minimum wage.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "do not receive",
+      "ja": "受けられない"
+     },
+     {
+      "role": "O",
+      "en": "benefits such as paid holidays, health insurance, or a minimum wage.",
+      "ja": "有給休暇、健康保険、最低賃金などの待遇を",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as paid holidays, health insurance, or a minimum wage",
+        "ja": "有給、健保、最低賃金など",
+        "note": "benefits の例"
+       }
+      ]
+     }
+    ],
+    "structure": "否定文の中の例の列挙は or でつなぎ、「どれも受けない」の意味。",
+    "ja": "そのため、有給休暇や健康保険、最低賃金の保証といった待遇を受けられない。",
+    "points": [
+     {
+      "label": "否定 + or",
+      "text": "not A or B は「A も B も〜ない」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "benefits",
+      "text": "「利益」ではなく「福利厚生」の意味",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Their income can also vary greatly from week to week.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their income",
+      "ja": "彼らの収入は"
+     },
+     {
+      "role": "V",
+      "en": "can also vary",
+      "ja": "また変動しうる"
+     },
+     {
+      "role": "M",
+      "en": "greatly",
+      "ja": "大きく"
+     },
+     {
+      "role": "M",
+      "en": "from week to week.",
+      "ja": "週ごとに"
+     }
+    ],
+    "structure": "vary は自動詞「変わる」。from week to week で週による違い。",
+    "ja": "また、収入は週によって大きく変わることもある。",
+    "points": [
+     {
+      "label": "from A to A",
+      "text": "「〜ごとに」。名詞は無冠詞",
+      "chapter": "article"
+     },
+     {
+      "label": "also",
+      "text": "前の不利益に、もう1つの不利益を足す",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, some governments have begun to introduce new rules.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これを受けて"
+     },
+     {
+      "role": "S",
+      "en": "some governments",
+      "ja": "いくつかの政府は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to introduce new rules.",
+      "ja": "新しい規則を導入することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to introduce",
+        "ja": "導入すること"
+       },
+       {
+        "role": "O",
+        "en": "new rules",
+        "ja": "新しい規則を"
+       }
+      ]
+     }
+    ],
+    "structure": "begin to do の現在完了。In response が問題への対応であることを示す。",
+    "ja": "これを受けて、一部の政府は新たな規則を導入し始めている。",
+    "points": [
+     {
+      "label": "begin to do",
+      "text": "「〜し始める」。start -ing と同じような意味",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "A few countries now require app companies to provide accident insurance or guarantee a minimum hourly payment.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A few countries",
+      "ja": "少数の国は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "義務づけている"
+     },
+     {
+      "role": "O",
+      "en": "app companies",
+      "ja": "アプリ会社に"
+     },
+     {
+      "role": "C",
+      "en": "to provide accident insurance or guarantee a minimum hourly payment.",
+      "ja": "事故の保険を提供するか、時間あたりの最低の支払いを保証するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to provide",
+        "ja": "提供すること"
+       },
+       {
+        "role": "O",
+        "en": "accident insurance",
+        "ja": "傷害保険を"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "V",
+        "en": "guarantee",
+        "ja": "保証する",
+        "note": "to を共有"
+       },
+       {
+        "role": "O",
+        "en": "a minimum hourly payment",
+        "ja": "最低の時給を"
+       }
+      ]
+     }
+    ],
+    "structure": "require O to do。or で provide と guarantee が to を共有する。",
+    "ja": "今では、アプリ運営会社に傷害保険の提供や時間あたりの最低報酬の保証を義務づける国もいくつかある。",
+    "points": [
+     {
+      "label": "a few",
+      "text": "「いくつかの」という肯定の意味。few だと「ほとんどない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "require O to do",
+      "text": "法律上の義務を表す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Companies argue that such rules could end up hurting workers, since they may have to raise prices or hire fewer workers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that such rules could end up hurting workers, since they may have to raise prices or hire fewer workers.",
+      "ja": "そうした規則は結局働き手に不利益になりうる、値上げや採用減をせざるを得ないかもしれないから、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such rules",
+        "ja": "そのような規則は"
+       },
+       {
+        "role": "V",
+        "en": "could end up hurting",
+        "ja": "結局傷つけることになりうる"
+       },
+       {
+        "role": "O",
+        "en": "workers",
+        "ja": "働き手を"
+       },
+       {
+        "role": "M",
+        "en": "since they may have to raise prices or hire fewer workers",
+        "ja": "会社は値上げするか雇用を減らす必要があるかもしれないので",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それら(企業)は"
+         },
+         {
+          "role": "V",
+          "en": "may have to raise",
+          "ja": "上げなければならないかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "prices",
+          "ja": "価格を"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "hire",
+          "ja": "雇う"
+         },
+         {
+          "role": "O",
+          "en": "fewer workers",
+          "ja": "より少ない労働者を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の中に since の理由節。they は rules ではなく companies を指す(raise prices するのは企業)。",
+    "ja": "企業側は、こうした規則のせいで値上げや採用の削減を迫られれば、かえって働き手が損をすることになりかねないと主張している。",
+    "points": [
+     {
+      "label": "end up -ing",
+      "text": "「結局〜することになる」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "they の指す先",
+      "text": "直前の主語 such rules ではなく、内容から Companies",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,6 +1,7 @@
 import PracticeSetPage from "../../shared/components/PracticeSetPage";
 import { READING_SECONDS_PER_QUESTION } from "../../shared/timedPractice";
 import WordCapture from "../wordbook/WordCapture";
+import SentenceAnalysis from "./SentenceAnalysis";
 
 const TYPES = ["toeic-part6", "toeic-part7", "eiken-cloze", "eiken-long"];
 
@@ -24,6 +25,12 @@ export default function ReadingPractice() {
               <p className="text-xs font-semibold text-slate-500 mb-2">和訳</p>
               {result.translation}
             </div>
+          )}
+          {/* 解説の中の語も選んで辞書を引けるようにする */}
+          {result && (
+            <WordCapture>
+              <SentenceAnalysis passageId={set.id} />
+            </WordCapture>
           )}
         </>
       )}

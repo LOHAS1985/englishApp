@@ -1,0 +1,603 @@
+{
+ "id": "r0003",
+ "paragraphs": [
+  [
+   {
+    "en": "In recent years, beekeeping has become surprisingly popular in large cities.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年、"
+     },
+     {
+      "role": "S",
+      "en": "beekeeping",
+      "ja": "養蜂は"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なってきた",
+      "note": "現在完了形"
+     },
+     {
+      "role": "C",
+      "en": "surprisingly popular",
+      "ja": "驚くほど人気に",
+      "children": [
+       {
+        "role": "M",
+        "en": "surprisingly",
+        "ja": "驚くほど",
+        "note": "形容詞 popular を修飾する副詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in large cities.",
+      "ja": "大都市で"
+     }
+    ],
+    "structure": "「M(時)+ S + V + C + M(場所)」の単文。文頭の In recent years が時の範囲を示し、動詞は become+形容詞で「〜になる」という変化を表す。",
+    "ja": "近年、大都市では養蜂が驚くほど盛んになっている。",
+    "points": [
+     {
+      "label": "現在完了(変化の結果)",
+      "text": "has become は「人気になって、今もそうである」という現在につながる変化。in recent years は現在完了とよく一緒に使う",
+      "chapter": "tense"
+     },
+     {
+      "label": "動名詞が主語",
+      "text": "beekeeping(養蜂)は「ハチを飼うこと」を表す名詞で、単数扱いなので has",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Rooftop hives can now be found on office buildings, hotels, and even schools.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rooftop hives",
+      "ja": "屋上の巣箱は"
+     },
+     {
+      "role": "V",
+      "en": "can now be found",
+      "ja": "今では見られる"
+     },
+     {
+      "role": "M",
+      "en": "on office buildings, hotels, and even schools.",
+      "ja": "オフィスビルやホテル、さらには学校にも",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "さらには",
+        "note": "schools を強調し、「学校にまで」という意外さを表す"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。can+be+過去分詞の間に now が入っている。on 以下は「A, B, and even C」の3つの並列。",
+    "ja": "今では、オフィスビルやホテル、さらには学校の屋上にも巣箱が見られる。",
+    "points": [
+     {
+      "label": "助動詞を含む受動態",
+      "text": "can be found で「見つけられる=見られる」。行為者は一般の人なので by は省かれる",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Supporters argue that urban bees benefit from the wide variety of flowers in parks and gardens, and that city honey is often more varied than that produced in the countryside, where large farms may grow only a single crop.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that urban bees benefit from the wide variety of flowers in parks and gardens,",
+      "ja": "都会のハチは公園や庭の多様な花の恩恵を受ける、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "名詞節を作る接続詞"
+       },
+       {
+        "role": "S",
+        "en": "urban bees",
+        "ja": "都会のハチは"
+       },
+       {
+        "role": "V",
+        "en": "benefit from",
+        "ja": "恩恵を受ける",
+        "note": "自動詞+前置詞"
+       },
+       {
+        "role": "O",
+        "en": "the wide variety of flowers in parks and gardens",
+        "ja": "公園や庭にある多様な花から",
+        "children": [
+         {
+          "role": "M",
+          "en": "in parks and gardens",
+          "ja": "公園や庭にある",
+          "note": "flowers を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの that 節を並べる"
+     },
+     {
+      "role": "O",
+      "en": "that city honey is often more varied than that produced in the countryside, where large farms may grow only a single crop.",
+      "ja": "都会の蜂蜜はしばしば田舎産より変化に富む、と(田舎では大農場が1種類しか育てないこともある)",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "argue の2つ目の目的語を作る"
+       },
+       {
+        "role": "S",
+        "en": "city honey",
+        "ja": "都会の蜂蜜は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "often more varied than that produced in the countryside,",
+        "ja": "しばしば田舎で生産されたものより変化に富む",
+        "children": [
+         {
+          "role": "M",
+          "en": "than that produced in the countryside",
+          "ja": "田舎で作られた蜂蜜より",
+          "note": "比較の対象",
+          "children": [
+           {
+            "role": "M",
+            "en": "produced in the countryside",
+            "ja": "田舎で生産された",
+            "note": "過去分詞が that を後ろから修飾"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "where large farms may grow only a single crop.",
+        "ja": "そこでは大農場が1種類の作物しか育てないかもしれない",
+        "note": "the countryside を補足する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "large farms",
+          "ja": "大農場は"
+         },
+         {
+          "role": "V",
+          "en": "may grow",
+          "ja": "育てるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "only a single crop",
+          "ja": "ただ1種類の作物を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Supporters argue [that ...] and [that ...] の形で、argue の目的語に that 節が2つ並ぶ。and の後の that を見落とさないのがポイント。2つ目の節の最後に、the countryside を説明する「, where ...」が付く。",
+    "ja": "支持者は、都会のハチは公園や庭のさまざまな花の恩恵を受けており、都会の蜂蜜は、大農場が単一の作物しか育てないこともある田舎で作られたものより、風味が多彩であることが多いと主張している。",
+    "points": [
+     {
+      "label": "代名詞の that",
+      "text": "more varied than that の that は honey の繰り返しを避ける代名詞。比べる対象をそろえている",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "関係副詞の非制限用法",
+      "text": ", where は「そしてそこでは」と、先行詞に情報を足す",
+      "chapter": "relative"
+     },
+     {
+      "label": "that 節の並列",
+      "text": "A and B の B にも that が付くことで、どこまでが主張の内容かがはっきりする",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, some scientists have expressed concern about this trend.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、",
+      "note": "前の段落の利点に対する反論の合図"
+     },
+     {
+      "role": "S",
+      "en": "some scientists",
+      "ja": "一部の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "have expressed",
+      "ja": "表明してきた"
+     },
+     {
+      "role": "O",
+      "en": "concern",
+      "ja": "懸念を"
+     },
+     {
+      "role": "M",
+      "en": "about this trend.",
+      "ja": "この流行について",
+      "note": "concern にかかる前置詞句"
+     }
+    ],
+    "structure": "単文。However の後から、話の流れが「利点」から「問題点」に変わる。",
+    "ja": "しかし、一部の科学者はこの流行に懸念を示している。",
+    "points": [
+     {
+      "label": "接続副詞 however",
+      "text": "前の内容と対立する内容を導く。接続詞ではないので、文と文をコンマだけではつなげない",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Honeybees compete with wild bees for the same limited supply of flowers, and as a result, a rapid increase in hives could actually harm local biodiversity.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Honeybees",
+      "ja": "ミツバチは"
+     },
+     {
+      "role": "V",
+      "en": "compete",
+      "ja": "競い合う"
+     },
+     {
+      "role": "M",
+      "en": "with wild bees",
+      "ja": "野生のハチと"
+     },
+     {
+      "role": "M",
+      "en": "for the same limited supply of flowers,",
+      "ja": "同じ限られた花の供給を求めて"
+     },
+     {
+      "role": "接",
+      "en": "and as a result,",
+      "ja": "そしてその結果、"
+     },
+     {
+      "role": "S",
+      "en": "a rapid increase in hives",
+      "ja": "巣箱の急増は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in hives",
+        "ja": "巣箱の",
+        "note": "increase を修飾(何が増えるか)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "could actually harm",
+      "ja": "実際に害を与えるおそれがある"
+     },
+     {
+      "role": "O",
+      "en": "local biodiversity.",
+      "ja": "地域の生物多様性に"
+     }
+    ],
+    "structure": "and で2つの文をつなぐ。前半は compete with A for B(B を求めて A と競う)、後半は名詞 a rapid increase を主語にした「無生物主語」の文。",
+    "ja": "ミツバチは限られた花を野生のハチと奪い合うため、巣箱が急に増えると、地域の生物多様性がかえって損なわれるおそれがある。",
+    "points": [
+     {
+      "label": "compete with A for B",
+      "text": "with は競う相手、for は求めるもの",
+      "chapter": "preposition"
+     },
+     {
+      "label": "可能性の could",
+      "text": "「〜する可能性がある」。仮定や推量を控えめに述べる",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Researchers in several European cities have found that areas with many hives tend to have fewer species of wild bees.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers in several European cities",
+      "ja": "ヨーロッパのいくつかの都市の研究者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several European cities",
+        "ja": "いくつかのヨーロッパの都市の",
+        "note": "Researchers を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that areas with many hives tend to have fewer species of wild bees.",
+      "ja": "巣箱の多い地域は野生のハチの種が少ない傾向にあると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "areas with many hives",
+        "ja": "巣箱の多い地域は",
+        "children": [
+         {
+          "role": "M",
+          "en": "with many hives",
+          "ja": "多くの巣箱がある",
+          "note": "areas を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "tend to have",
+        "ja": "持つ傾向がある"
+       },
+       {
+        "role": "O",
+        "en": "fewer species of wild bees",
+        "ja": "より少ない種類の野生のハチを"
+       }
+      ]
+     }
+    ],
+    "structure": "S have found [that S tend to V O]。主語が長いので、V の have found までを一気に見つける。",
+    "ja": "ヨーロッパのいくつかの都市の研究者は、巣箱が多い地域ほど野生のハチの種類が少ない傾向にあることを突き止めた。",
+    "points": [
+     {
+      "label": "fewer(few の比較級)",
+      "text": "species は単数と複数が同じ形の数えられる名詞なので、less ではなく fewer",
+      "chapter": "comparison"
+     },
+     {
+      "label": "tend to do",
+      "text": "「〜する傾向がある」。断定を避ける言い方",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, some city governments have begun to regulate the number of hives allowed in each district.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "some city governments",
+      "ja": "いくつかの市当局は"
+     },
+     {
+      "role": "V",
+      "en": "have begun",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to regulate the number of hives allowed in each district.",
+      "ja": "各地区で認める巣箱の数を規制することを",
+      "note": "不定詞の名詞的用法",
+      "children": [
+       {
+        "role": "V",
+        "en": "to regulate",
+        "ja": "規制することを"
+       },
+       {
+        "role": "O",
+        "en": "the number of hives allowed in each district",
+        "ja": "各地区で許可される巣箱の数を",
+        "children": [
+         {
+          "role": "M",
+          "en": "allowed in each district",
+          "ja": "各地区で許可される",
+          "note": "過去分詞が hives を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "begin to do の文。regulate の目的語 the number of hives に、過去分詞のかたまりが後ろから付く。",
+    "ja": "その結果、一部の市当局は、各地区で認める巣箱の数を規制し始めた。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "hives (which are) allowed …「許可されている巣箱」。allowed を述語動詞と読み違えない",
+      "chapter": "participle"
+     },
+     {
+      "label": "the number of",
+      "text": "「〜の数」。a number of(多くの〜)と区別する",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Experts suggest that people who want to help pollinators should consider other approaches, such as planting native flowers or leaving parts of their gardens uncut.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案している"
+     },
+     {
+      "role": "O",
+      "en": "that people who want to help pollinators should consider other approaches, such as planting native flowers or leaving parts of their gardens uncut.",
+      "ja": "花粉を運ぶ生き物を助けたい人は、ほかの方法を考えるべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who want to help pollinators",
+        "ja": "花粉を運ぶ生き物を助けたい人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "who want to help pollinators",
+          "ja": "花粉媒介者を助けたい",
+          "note": "people を修飾する関係代名詞節"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "should consider",
+        "ja": "検討すべきだ"
+       },
+       {
+        "role": "O",
+        "en": "other approaches,",
+        "ja": "ほかの取り組みを"
+       },
+       {
+        "role": "M",
+        "en": "such as planting native flowers or leaving parts of their gardens uncut",
+        "ja": "たとえば在来の花を植えることや、庭の一部を刈らずに残すことなど",
+        "note": "other approaches の具体例",
+        "children": [
+         {
+          "role": "V",
+          "en": "planting",
+          "ja": "植えること",
+          "note": "such as の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "native flowers",
+          "ja": "在来の花を"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "leaving",
+          "ja": "〜のままにしておくこと"
+         },
+         {
+          "role": "O",
+          "en": "parts of their gardens",
+          "ja": "庭の一部を"
+         },
+         {
+          "role": "C",
+          "en": "uncut",
+          "ja": "刈らないままに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S suggest [that S(people who ...)should V O]。that 節の主語は関係詞節が付いて長い。最後の leaving parts of their gardens uncut は leave O C(O を C のままにする)の形。",
+    "ja": "専門家は、花粉を運ぶ生き物を助けたい人は、在来の花を植えたり、庭の一部を刈らずに残したりするなど、別の方法を検討するとよいと勧めている。",
+    "points": [
+     {
+      "label": "suggest that S should V",
+      "text": "提案を表す動詞の後の that 節では should を使う(省いて原形にすることもある)",
+      "chapter": "mood"
+     },
+     {
+      "label": "leave O C",
+      "text": "leave + 目的語 + 形容詞・分詞で「〜を…のままにする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "主格の関係代名詞 who",
+      "text": "people who want … の who は節の中で主語の働き",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

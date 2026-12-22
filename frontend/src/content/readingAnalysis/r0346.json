@@ -1,0 +1,1860 @@
+{
+ "id": "r0346",
+ "paragraphs": [
+  [
+   {
+    "en": "For many people, losing some hearing seems like a small inconvenience, something to be solved by turning up the television.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many people,",
+      "ja": "多くの人にとって、"
+     },
+     {
+      "role": "S",
+      "en": "losing some hearing",
+      "ja": "聴力がいくらか落ちることは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "losing",
+        "ja": "失うこと"
+       },
+       {
+        "role": "O",
+        "en": "some hearing",
+        "ja": "聴力の一部を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "seems like",
+      "ja": "〜のように思える"
+     },
+     {
+      "role": "C",
+      "en": "a small inconvenience,",
+      "ja": "ちょっとした不便"
+     },
+     {
+      "role": "同格",
+      "en": "something to be solved by turning up the television.",
+      "ja": "テレビの音を上げれば解決できるもの",
+      "note": "inconvenience を言い換える",
+      "children": [
+       {
+        "role": "M",
+        "en": "to be solved by turning up the television.",
+        "ja": "テレビの音量を上げることで解決される",
+        "note": "something を修飾する受け身の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to be solved",
+          "ja": "解決されるべき"
+         },
+         {
+          "role": "M",
+          "en": "by turning up the television.",
+          "ja": "テレビの音を大きくすることで",
+          "children": [
+           {
+            "role": "V",
+            "en": "turning up",
+            "ja": "上げること",
+            "note": "動名詞"
+           },
+           {
+            "role": "O",
+            "en": "the television.",
+            "ja": "テレビ(の音量)を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "seem like + 名詞。コンマの後の something ... は C の a small inconvenience の言い換え。",
+    "ja": "多くの人には、耳が少し聞こえにくくなることは、テレビの音量を上げれば済むような、ささいな不便に思える。",
+    "points": [
+     {
+      "label": "seem like + 名詞",
+      "text": "名詞を続けるときは like を添えることが多い",
+      "chapter": "verb"
+     },
+     {
+      "label": "to be + 過去分詞",
+      "text": "something to be solved は「解決されるもの」。受け身の形容詞的用法",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Yet a growing body of research suggests that untreated hearing loss may affect far more than the ears.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし",
+      "note": "前の軽い見方を否定する"
+     },
+     {
+      "role": "S",
+      "en": "a growing body of research",
+      "ja": "増えつつある研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of research",
+        "ja": "研究の",
+        "note": "a body of で「まとまった量の」"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that untreated hearing loss may affect far more than the ears.",
+      "ja": "治療されない難聴は耳よりはるかに多くのものに影響しうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "untreated hearing loss",
+        "ja": "放置された聴力低下は",
+        "children": [
+         {
+          "role": "M",
+          "en": "untreated",
+          "ja": "治療されていない",
+          "note": "過去分詞由来の形容詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may affect",
+        "ja": "影響を及ぼすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "far more than the ears.",
+        "ja": "耳だけよりずっと多くのものに",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "more を強調"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語の核は body(単数)なので suggests。affect far more than A で「A にとどまらず広く影響する」。",
+    "ja": "しかし、難聴を放置すると耳だけにとどまらない大きな影響が出る可能性を示す研究が増えている。",
+    "points": [
+     {
+      "label": "a growing body of research",
+      "text": "「蓄積しつつある研究」。research は不可算",
+      "chapter": "noun"
+     },
+     {
+      "label": "more than の意味",
+      "text": "「〜をはるかに超えるもの」に影響する、と範囲の広さを述べる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "People who struggle to follow conversations must spend extra effort decoding sounds, and that effort can leave less capacity for remembering what they hear.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People who struggle to follow conversations",
+      "ja": "会話についていくのに苦労する人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who struggle to follow conversations",
+        "ja": "話を聞き取るのに苦心する",
+        "note": "People を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "struggle to follow",
+          "ja": "ついていこうと苦労する"
+         },
+         {
+          "role": "O",
+          "en": "conversations",
+          "ja": "会話に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "must spend",
+      "ja": "費やさねばならない"
+     },
+     {
+      "role": "O",
+      "en": "extra effort decoding sounds,",
+      "ja": "音を解読することに余分な労力を",
+      "children": [
+       {
+        "role": "M",
+        "en": "decoding sounds,",
+        "ja": "音を読み解くのに",
+        "note": "spend + O + doing の形",
+        "children": [
+         {
+          "role": "V",
+          "en": "decoding",
+          "ja": "解読して"
+         },
+         {
+          "role": "O",
+          "en": "sounds,",
+          "ja": "音を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "that effort",
+      "ja": "その労力は"
+     },
+     {
+      "role": "V",
+      "en": "can leave",
+      "ja": "残すことがある"
+     },
+     {
+      "role": "O",
+      "en": "less capacity for remembering what they hear.",
+      "ja": "聞いたことを覚える余力をより少なく",
+      "children": [
+       {
+        "role": "M",
+        "en": "for remembering what they hear.",
+        "ja": "耳にした内容を記憶するための",
+        "children": [
+         {
+          "role": "V",
+          "en": "remembering",
+          "ja": "覚える",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "what they hear.",
+          "ja": "聞くことを",
+          "children": [
+           {
+            "role": "O",
+            "en": "what",
+            "ja": "〜こと",
+            "note": "hear の目的語にあたる関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "その人々が"
+           },
+           {
+            "role": "V",
+            "en": "hear.",
+            "ja": "聞く"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "前半は長い主語 + must spend effort doing。後半の leave less capacity は「余力を少ししか残さない」。",
+    "ja": "会話を追うのに苦労する人は、音を聞き分けることに余計な労力を使わねばならず、そのぶん、聞いた内容を覚える余力が減ってしまうことがある。",
+    "points": [
+     {
+      "label": "spend effort doing",
+      "text": "時間や労力を「〜することに」使うとき、後ろは -ing",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係代名詞 what",
+      "text": "what they hear は「聞いたこと」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Over years, this strain may contribute to social withdrawal and a faster decline in thinking skills.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over years,",
+      "ja": "何年もの間に、"
+     },
+     {
+      "role": "S",
+      "en": "this strain",
+      "ja": "この負担は"
+     },
+     {
+      "role": "V",
+      "en": "may contribute to",
+      "ja": "一因となるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "social withdrawal and a faster decline in thinking skills.",
+      "ja": "社会からの引きこもりと、思考力の低下の加速に",
+      "children": [
+       {
+        "role": "M",
+        "en": "in thinking skills.",
+        "ja": "考える力における",
+        "note": "decline の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "contribute to の to は前置詞で、後ろに名詞が2つ並ぶ。",
+    "ja": "何年も続けば、この負担が社会的な孤立や、思考力の衰えを早める一因になるかもしれない。",
+    "points": [
+     {
+      "label": "contribute to",
+      "text": "「〜の一因となる」。よい事にも悪い事にも使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "控えめな may",
+      "text": "断定を避けて可能性を示す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Researchers are still trying to pin down the exact links, but the pattern appears consistently enough to draw the attention of doctors.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "are still trying to pin down",
+      "ja": "まだ突き止めようとしている"
+     },
+     {
+      "role": "O",
+      "en": "the exact links,",
+      "ja": "正確な関連を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the pattern",
+      "ja": "その傾向は"
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "現れる"
+     },
+     {
+      "role": "M",
+      "en": "consistently enough to draw the attention of doctors.",
+      "ja": "医師の関心を引くほど一貫して",
+      "children": [
+       {
+        "role": "M",
+        "en": "enough to draw the attention of doctors.",
+        "ja": "医者の注目を集めるのに十分なほど",
+        "children": [
+         {
+          "role": "V",
+          "en": "to draw",
+          "ja": "引きつけるほど"
+         },
+         {
+          "role": "O",
+          "en": "the attention of doctors.",
+          "ja": "医師の注意を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "pin down は「はっきり特定する」という句動詞。後半は副詞 + enough to do(〜するほど十分に…)。",
+    "ja": "研究者はまだ正確な因果関係を特定しようとしている段階だが、この傾向は医師の注目を集めるほど繰り返し現れている。",
+    "points": [
+     {
+      "label": "副詞 + enough to do",
+      "text": "consistently enough to draw。enough は修飾する語の後に置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "進行形と still",
+      "text": "「今もなお〜している最中」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "The effect seems to grow with the length of time that hearing is left untreated.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The effect",
+      "ja": "その影響は"
+     },
+     {
+      "role": "V",
+      "en": "seems to grow",
+      "ja": "大きくなるように思える"
+     },
+     {
+      "role": "M",
+      "en": "with the length of time that hearing is left untreated.",
+      "ja": "難聴が治療されずに置かれる期間の長さとともに",
+      "children": [
+       {
+        "role": "M",
+        "en": "that hearing is left untreated.",
+        "ja": "聴力が放置される",
+        "note": "time を修飾する節。that は関係副詞の働き",
+        "children": [
+         {
+          "role": "S",
+          "en": "hearing",
+          "ja": "聴力(の問題)が"
+         },
+         {
+          "role": "V",
+          "en": "is left",
+          "ja": "置かれる"
+         },
+         {
+          "role": "C",
+          "en": "untreated.",
+          "ja": "治療されないままに",
+          "note": "leave O C の受動態"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "seem to grow + with(〜につれて)。the length of time that S V で「〜している期間の長さ」。that は「その期間の間」という副詞の働き。",
+    "ja": "この影響は、聞こえの問題を治療せずにいる期間が長いほど大きくなるようだ。",
+    "points": [
+     {
+      "label": "比例の with",
+      "text": "「〜とともに、〜に応じて」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "time that S V",
+      "text": "時を表す名詞の後の that は関係副詞 when の代わりになる",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One explanation is known as cognitive load.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One explanation",
+      "ja": "1つの説明は"
+     },
+     {
+      "role": "V",
+      "en": "is known",
+      "ja": "知られている"
+     },
+     {
+      "role": "M",
+      "en": "as cognitive load.",
+      "ja": "認知負荷として"
+     }
+    ],
+    "structure": "be known as A(A として知られる・呼ばれる)。One は後の Another と対になる。",
+    "ja": "説明の一つは、「認知負荷」と呼ばれるものである。",
+    "points": [
+     {
+      "label": "known as / known for / known to",
+      "text": "as は呼び名、for は理由、to は知っている人を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "One ... Another",
+      "text": "複数ある説を順に挙げる型",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "When the brain receives incomplete sound, it fills in the gaps by drawing on memory and context, which takes energy and attention.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When the brain receives incomplete sound,",
+      "ja": "脳が不完全な音を受け取ると、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "the brain",
+        "ja": "脳が"
+       },
+       {
+        "role": "V",
+        "en": "receives",
+        "ja": "受け取る"
+       },
+       {
+        "role": "O",
+        "en": "incomplete sound,",
+        "ja": "欠けた音を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "脳は"
+     },
+     {
+      "role": "V",
+      "en": "fills in",
+      "ja": "埋める"
+     },
+     {
+      "role": "O",
+      "en": "the gaps",
+      "ja": "抜けた部分を"
+     },
+     {
+      "role": "M",
+      "en": "by drawing on memory and context,",
+      "ja": "記憶と文脈を利用することで",
+      "children": [
+       {
+        "role": "V",
+        "en": "drawing on",
+        "ja": "頼る",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "memory and context,",
+        "ja": "記憶と前後関係に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which takes energy and attention.",
+      "ja": "そのことにはエネルギーと注意力が要る",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その作業は"
+       },
+       {
+        "role": "V",
+        "en": "takes",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "energy and attention.",
+        "ja": "労力と集中力を"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + it fills in the gaps by doing, which ...。which は「記憶や文脈で補うこと」全体を指し、単数扱い。",
+    "ja": "不完全な音が届くと、脳は記憶や文脈を手がかりに欠けた部分を補うが、この作業には労力と注意力が使われる。",
+    "points": [
+     {
+      "label": "by drawing on",
+      "text": "draw on は「〜を引き出して利用する」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "内容を受ける which",
+      "text": "コンマの後で前の行為をまとめて受ける",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Those resources are then unavailable for storing new information.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those resources",
+      "ja": "そうした資源は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "そうなると"
+     },
+     {
+      "role": "C",
+      "en": "unavailable for storing new information.",
+      "ja": "新しい情報を蓄えるのに使えない",
+      "children": [
+       {
+        "role": "M",
+        "en": "for storing new information.",
+        "ja": "新情報を記憶するためには",
+        "children": [
+         {
+          "role": "V",
+          "en": "storing",
+          "ja": "保存する",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "new information.",
+          "ja": "新しい情報を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Those resources は前の energy and attention。be unavailable for doing で「〜には回せない」。",
+    "ja": "すると、その分の力は新しい情報を記憶するためには使えなくなる。",
+    "points": [
+     {
+      "label": "言い換えの指示語",
+      "text": "Those resources が前文の2語をまとめる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "for + 動名詞",
+      "text": "用途を表す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "This explanation is consistent with the observation that people often feel more tired after a long day of listening.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This explanation",
+      "ja": "この説明は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "consistent with the observation that people often feel more tired after a long day of listening.",
+      "ja": "一日中聞き続けた後は人がしばしばいっそう疲れを感じるという観察と一致する",
+      "children": [
+       {
+        "role": "M",
+        "en": "with the observation",
+        "ja": "その観察結果と"
+       },
+       {
+        "role": "M",
+        "en": "that people often feel more tired after a long day of listening.",
+        "ja": "長時間聞いた後には疲れが増すことが多いという",
+        "note": "observation と同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々は"
+         },
+         {
+          "role": "V",
+          "en": "often feel",
+          "ja": "しばしば感じる"
+         },
+         {
+          "role": "C",
+          "en": "more tired",
+          "ja": "より疲れたと"
+         },
+         {
+          "role": "M",
+          "en": "after a long day of listening.",
+          "ja": "長い一日の聞き取りの後に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be consistent with A(A と矛盾しない)。the observation の後の that 節は欠けのない文なので同格。",
+    "ja": "この説明は、長い一日ずっと耳を傾けた後には疲れが増すことが多い、という観察とも合っている。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "observation の中身を述べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "feel + 形容詞",
+      "text": "「〜と感じる」。SVC を作る",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Another explanation concerns the brain itself.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another explanation",
+      "ja": "もう1つの説明は"
+     },
+     {
+      "role": "V",
+      "en": "concerns",
+      "ja": "関係する"
+     },
+     {
+      "role": "O",
+      "en": "the brain itself.",
+      "ja": "脳そのものに",
+      "children": [
+       {
+        "role": "M",
+        "en": "itself.",
+        "ja": "そのもの",
+        "note": "brain を強調する"
+       }
+      ]
+     }
+    ],
+    "structure": "最初の One explanation に対応する Another explanation。itself で「負担ではなく脳の構造の話」と強調する。",
+    "ja": "もう一つの説明は、脳そのものに関わるものである。",
+    "points": [
+     {
+      "label": "強調の再帰代名詞",
+      "text": "the brain itself は「脳自体」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "concern",
+      "text": "ここは「〜に関するものだ」という動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have found that parts of the auditory cortex shrink in people with long-term hearing loss, since they receive less stimulation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見出した"
+     },
+     {
+      "role": "O",
+      "en": "that parts of the auditory cortex shrink in people with long-term hearing loss, since they receive less stimulation.",
+      "ja": "長年難聴の人では、刺激が減るために聴覚野の一部が縮むことを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "parts of the auditory cortex",
+        "ja": "聴覚皮質の一部が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the auditory cortex",
+          "ja": "脳の聴覚をつかさどる部分の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "shrink",
+        "ja": "縮小する"
+       },
+       {
+        "role": "M",
+        "en": "in people with long-term hearing loss,",
+        "ja": "長期の難聴を持つ人において",
+        "children": [
+         {
+          "role": "M",
+          "en": "with long-term hearing loss,",
+          "ja": "長く聴力低下を抱える",
+          "note": "people を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "since they receive less stimulation.",
+        "ja": "受ける刺激が少なくなるので",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらの部分は"
+         },
+         {
+          "role": "V",
+          "en": "receive",
+          "ja": "受ける"
+         },
+         {
+          "role": "O",
+          "en": "less stimulation.",
+          "ja": "より少ない刺激を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have found that S V。that 節の後ろに理由の since 節が付き、they は parts を指す。",
+    "ja": "長期間の難聴がある人では、刺激が減るために聴覚野の一部が萎縮していることを見出した研究もある。",
+    "points": [
+     {
+      "label": "less + 不可算名詞",
+      "text": "stimulation は数えないので fewer ではなく less",
+      "chapter": "comparison"
+     },
+     {
+      "label": "理由の since",
+      "text": "現在形の節が続くので「〜以来」ではなく理由",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Such changes may weaken the connections that support memory and language.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such changes",
+      "ja": "このような変化は"
+     },
+     {
+      "role": "V",
+      "en": "may weaken",
+      "ja": "弱めるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the connections that support memory and language.",
+      "ja": "記憶と言語を支えるつながりを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that support memory and language.",
+        "ja": "記憶や言語機能を支える",
+        "note": "connections を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その結びつきは"
+         },
+         {
+          "role": "V",
+          "en": "support",
+          "ja": "支える"
+         },
+         {
+          "role": "O",
+          "en": "memory and language.",
+          "ja": "記憶と言語を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S V O の単文に、O を説明する that 節が付く。",
+    "ja": "こうした変化は、記憶や言語を支える神経のつながりを弱める可能性がある。",
+    "points": [
+     {
+      "label": "weaken",
+      "text": "weak(弱い)に -en が付いた「弱める」という動詞",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "主格の that",
+      "text": "that の直後が動詞なので、that が節の主語",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Hearing aids are often seen as a remedy, but many people wait years before getting one.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hearing aids",
+      "ja": "補聴器は"
+     },
+     {
+      "role": "V",
+      "en": "are often seen",
+      "ja": "しばしば見なされる"
+     },
+     {
+      "role": "C",
+      "en": "as a remedy,",
+      "ja": "解決策として"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "wait",
+      "ja": "待つ"
+     },
+     {
+      "role": "M",
+      "en": "years",
+      "ja": "何年も"
+     },
+     {
+      "role": "M",
+      "en": "before getting one.",
+      "ja": "1つ手に入れるまで",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "V",
+        "en": "getting",
+        "ja": "手に入れる",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "one.",
+        "ja": "補聴器を1つ",
+        "note": "a hearing aid の代わり"
+       }
+      ]
+     }
+    ],
+    "structure": "see A as B の受動態。後半の years は前置詞なしで期間を表す副詞的な名詞。",
+    "ja": "補聴器は解決策と見なされることが多いが、多くの人は何年もたってからようやく手に入れる。",
+    "points": [
+     {
+      "label": "代名詞の one",
+      "text": "前の複数名詞 hearing aids のうちの1つ",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "before + -ing",
+      "text": "前置詞の before の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Common reasons include cost, embarrassment, and the belief that hearing loss is a normal part of aging.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Common reasons",
+      "ja": "よくある理由には"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "含まれる"
+     },
+     {
+      "role": "O",
+      "en": "cost, embarrassment, and the belief that hearing loss is a normal part of aging.",
+      "ja": "費用、恥ずかしさ、そして難聴は老化の普通の一部だという思い込みが",
+      "children": [
+       {
+        "role": "M",
+        "en": "that hearing loss is a normal part of aging.",
+        "ja": "聞こえが悪くなるのは加齢の自然な現象だという",
+        "note": "belief と同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "hearing loss",
+          "ja": "聴力の低下は"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "a normal part of aging.",
+          "ja": "年を取ることの当たり前の一部"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "include の目的語が3つ(A, B, and C)。C の the belief にだけ同格の that 節が付く。",
+    "ja": "よくある理由として、費用、恥ずかしさ、そして難聴は年を取れば当然起きることだという思い込みがある。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the belief that S V で「〜という考え」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "include",
+      "text": "一部を挙げるときに使い、ほかにもあることを含意する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In a number of countries, the devices are not covered by public health insurance, which leaves many older adults to pay out of pocket.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a number of countries,",
+      "ja": "いくつもの国では、"
+     },
+     {
+      "role": "S",
+      "en": "the devices",
+      "ja": "その機器は"
+     },
+     {
+      "role": "V",
+      "en": "are not covered",
+      "ja": "対象になっていない"
+     },
+     {
+      "role": "M",
+      "en": "by public health insurance,",
+      "ja": "公的医療保険の"
+     },
+     {
+      "role": "M",
+      "en": "which leaves many older adults to pay out of pocket.",
+      "ja": "そのため多くの高齢者は自腹で払うことになる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "保険がきかないこと"
+       },
+       {
+        "role": "V",
+        "en": "leaves",
+        "ja": "〜の状態にする"
+       },
+       {
+        "role": "O",
+        "en": "many older adults",
+        "ja": "多くの年配者を"
+       },
+       {
+        "role": "C",
+        "en": "to pay out of pocket.",
+        "ja": "自費で支払わざるをえない状態に",
+        "note": "leave O to do"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ + which は前の節全体を受ける。leave O to do は「O が〜するに任せる(〜せざるをえなくする)」。",
+    "ja": "多くの国で補聴器は公的医療保険の適用外であり、そのため多くの高齢者が自費で支払わなければならない。",
+    "points": [
+     {
+      "label": "a number of",
+      "text": "「いくつかの、かなりの数の」。後ろは複数名詞",
+      "chapter": "noun"
+     },
+     {
+      "label": "out of pocket",
+      "text": "「自腹で」という決まった言い方",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some clinicians now recommend screening for hearing problems during routine checkups, so that treatment begins earlier.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some clinicians",
+      "ja": "一部の臨床医は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "screening for hearing problems during routine checkups,",
+      "ja": "定期健診で聞こえの問題を検査することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "screening for",
+        "ja": "検査すること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "hearing problems",
+        "ja": "聴覚の問題を"
+       },
+       {
+        "role": "M",
+        "en": "during routine checkups,",
+        "ja": "通常の健診の際に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that treatment begins earlier.",
+      "ja": "治療がより早く始まるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "treatment",
+        "ja": "治療が"
+       },
+       {
+        "role": "V",
+        "en": "begins",
+        "ja": "始まる"
+       },
+       {
+        "role": "M",
+        "en": "earlier.",
+        "ja": "より早い時期に"
+       }
+      ]
+     }
+    ],
+    "structure": "recommend + 動名詞。so that 節は目的。",
+    "ja": "今では、治療を早く始められるように、定期健診で聞こえの検査を行うことを勧める臨床医もいる。",
+    "points": [
+     {
+      "label": "recommend doing",
+      "text": "recommend は to 不定詞ではなく動名詞を目的語にする",
+      "chapter": "gerund"
+     },
+     {
+      "label": "比較級 earlier",
+      "text": "今の一般的な開始時期と比べて早く",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Early screening may be especially helpful for people who already show signs of memory problems, because it allows the two problems to be considered together.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early screening",
+      "ja": "早期の検査は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "であるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "especially helpful for people who already show signs of memory problems,",
+      "ja": "すでに記憶に問題の兆しがある人には特に役立つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "for people who already show signs of memory problems,",
+        "ja": "そうした人々にとって",
+        "children": [
+         {
+          "role": "M",
+          "en": "who already show signs of memory problems,",
+          "ja": "もう物忘れの兆候が出ている",
+          "note": "people を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人々は"
+           },
+           {
+            "role": "V",
+            "en": "already show",
+            "ja": "すでに示している"
+           },
+           {
+            "role": "O",
+            "en": "signs of memory problems,",
+            "ja": "記憶障害の兆しを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because it allows the two problems to be considered together.",
+      "ja": "2つの問題を一緒に検討できるようになるから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "早期検査は"
+       },
+       {
+        "role": "V",
+        "en": "allows",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "the two problems",
+        "ja": "2つの問題が"
+       },
+       {
+        "role": "C",
+        "en": "to be considered together.",
+        "ja": "まとめて考えられることを",
+        "note": "allow O to be done"
+       }
+      ]
+     }
+    ],
+    "structure": "may be helpful for + 人 + who 節 + because 節。allow O to do の to 以下が受け身になっている。",
+    "ja": "すでに記憶力の問題の兆しがある人には、早期の検査がとりわけ有益かもしれない。2つの問題を併せて考えられるからである。",
+    "points": [
+     {
+      "label": "allow O to be done",
+      "text": "「O が〜されるのを可能にする」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "the two problems",
+      "text": "聞こえと記憶の2つを指すので the が付く",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The findings carry a practical message.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The findings",
+      "ja": "これらの研究結果は"
+     },
+     {
+      "role": "V",
+      "en": "carry",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "a practical message.",
+      "ja": "実用的な教訓を"
+     }
+    ],
+    "structure": "結論の段落の主題文。carry a message で「意味合いを持つ」。",
+    "ja": "こうした研究結果には、実生活に役立つメッセージがある。",
+    "points": [
+     {
+      "label": "findings",
+      "text": "「調査で分かったこと」という意味では複数形が普通",
+      "chapter": "noun"
+     },
+     {
+      "label": "carry の比喩的用法",
+      "text": "「(意味や重みを)持つ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Wearing hearing aids may not guarantee a sharp mind, but it can reduce the mental effort of daily conversation and help people stay connected with others.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wearing hearing aids",
+      "ja": "補聴器を着けることは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Wearing",
+        "ja": "装着すること"
+       },
+       {
+        "role": "O",
+        "en": "hearing aids",
+        "ja": "補聴器を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may not guarantee",
+      "ja": "保証しないかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a sharp mind,",
+      "ja": "鋭い頭脳を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "減らすことができる"
+     },
+     {
+      "role": "O",
+      "en": "the mental effort of daily conversation",
+      "ja": "日常会話の精神的負担を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of daily conversation",
+        "ja": "毎日の会話に伴う"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "help",
+      "ja": "助ける"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人が"
+     },
+     {
+      "role": "C",
+      "en": "stay connected with others.",
+      "ja": "他者とつながり続けるのを",
+      "note": "help + O + 原形",
+      "children": [
+       {
+        "role": "V",
+        "en": "stay",
+        "ja": "〜のままでいる"
+       },
+       {
+        "role": "C",
+        "en": "connected with others.",
+        "ja": "周りとつながった状態で"
+       }
+      ]
+     }
+    ],
+    "structure": "may not A, but it can B で「A とは限らないが B はできる」。can は reduce と help の両方にかかる。",
+    "ja": "補聴器を着けても頭の冴えが保証されるわけではないかもしれないが、日々の会話に要する精神的な負担を減らし、人とのつながりを保つ助けにはなる。",
+    "points": [
+     {
+      "label": "may not ... but",
+      "text": "一部を譲歩してから利点を述べる型",
+      "chapter": "modal"
+     },
+     {
+      "label": "help O do",
+      "text": "help の後の原形不定詞",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Social contact itself appears to protect cognitive health, so a person who withdraws from conversation may lose two things at once.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Social contact itself",
+      "ja": "人との交流そのものが"
+     },
+     {
+      "role": "V",
+      "en": "appears to protect",
+      "ja": "守っているように見える"
+     },
+     {
+      "role": "O",
+      "en": "cognitive health,",
+      "ja": "認知の健康を"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "a person who withdraws from conversation",
+      "ja": "会話から遠ざかる人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who withdraws from conversation",
+        "ja": "話の輪から身を引く",
+        "note": "person を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "withdraws",
+          "ja": "退く"
+         },
+         {
+          "role": "M",
+          "en": "from conversation",
+          "ja": "会話から"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may lose",
+      "ja": "失うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "two things",
+      "ja": "2つのものを"
+     },
+     {
+      "role": "M",
+      "en": "at once.",
+      "ja": "同時に"
+     }
+    ],
+    "structure": "appear to do + so による結果。two things は聴力の問題に加えて交流による保護も失う、という意味合い。",
+    "ja": "人との交流そのものが認知の健康を守っているらしいので、会話を避けるようになった人は、一度に2つのものを失うかもしれない。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜するようである」と断定を避ける",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "at once",
+      "text": "ここは「同時に」。「ただちに」の意味もある",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Hence, a person who gets help for hearing loss may be protecting not only their ears but also their ability to remember and to engage with others.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Hence,",
+      "ja": "したがって、"
+     },
+     {
+      "role": "S",
+      "en": "a person who gets help for hearing loss",
+      "ja": "難聴の支援を受ける人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who gets help for hearing loss",
+        "ja": "聞こえの低下に対処してもらう",
+        "note": "person を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "gets",
+          "ja": "受ける"
+         },
+         {
+          "role": "O",
+          "en": "help for hearing loss",
+          "ja": "難聴への援助を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be protecting",
+      "ja": "守っているのかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "not only their ears but also their ability to remember and to engage with others.",
+      "ja": "耳だけでなく、記憶し他者と関わる能力も",
+      "children": [
+       {
+        "role": "O",
+        "en": "not only their ears",
+        "ja": "耳だけでなく"
+       },
+       {
+        "role": "接",
+        "en": "but also",
+        "ja": "〜もまた"
+       },
+       {
+        "role": "O",
+        "en": "their ability to remember and to engage with others.",
+        "ja": "覚え、人と交わる力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to remember and to engage with others.",
+          "ja": "記憶し、他人と関わるという",
+          "note": "ability を修飾する2つの不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "not only A but also B が目的語。B の ability に to remember と to engage がかかる。a person を their で受けている。",
+    "ja": "したがって、難聴への支援を受ける人は、耳だけでなく、記憶する力や人と関わる力も守っていることになるのかもしれない。",
+    "points": [
+     {
+      "label": "単数の their",
+      "text": "a person を性別を限定せずに their で受ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "may be -ing",
+      "text": "「今〜しているのかもしれない」という進行形の推量",
+      "chapter": "modal"
+     },
+     {
+      "label": "not only A but also B",
+      "text": "B に重点がある",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Not every hearing aid user benefits in the same way, so trial periods can be useful.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Not every hearing aid user",
+      "ja": "補聴器の利用者全員が〜わけではない",
+      "note": "Not every で部分否定",
+      "children": [
+       {
+        "role": "M",
+        "en": "Not every",
+        "ja": "すべての〜とは限らない"
+       },
+       {
+        "role": "M",
+        "en": "hearing aid",
+        "ja": "補聴器の",
+        "note": "user を修飾する複合名詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "benefits",
+      "ja": "恩恵を受ける"
+     },
+     {
+      "role": "M",
+      "en": "in the same way,",
+      "ja": "同じように"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "trial periods",
+      "ja": "お試し期間が"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "になりうる"
+     },
+     {
+      "role": "C",
+      "en": "useful.",
+      "ja": "役立つもの"
+     }
+    ],
+    "structure": "主語の前の Not every が部分否定を作る。benefit はここでは自動詞。",
+    "ja": "補聴器を使う人がみな同じように効果を得るわけではないので、試用期間が役に立つことがある。",
+    "points": [
+     {
+      "label": "部分否定 not every",
+      "text": "「全員が〜というわけではない」。全否定ではない",
+      "chapter": "adjective"
+     },
+     {
+      "label": "自動詞の benefit",
+      "text": "「得をする、恩恵を受ける」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Policymakers, families, and doctors all have a role in making that help easier to reach.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Policymakers, families, and doctors all",
+      "ja": "政策立案者も家族も医師もみな",
+      "children": [
+       {
+        "role": "同格",
+        "en": "all",
+        "ja": "全員が",
+        "note": "直前の3者をまとめて強調"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "a role in making that help easier to reach.",
+      "ja": "その支援を手に入れやすくするうえでの役割を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in making that help easier to reach.",
+        "ja": "そうした援助を届きやすくすることにおける",
+        "children": [
+         {
+          "role": "V",
+          "en": "making",
+          "ja": "〜にする",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "that help",
+          "ja": "その支援を"
+         },
+         {
+          "role": "C",
+          "en": "easier to reach.",
+          "ja": "より利用しやすく",
+          "children": [
+           {
+            "role": "M",
+            "en": "to reach.",
+            "ja": "手が届くのが",
+            "note": "easier を限定する不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "A, B, and C all have a role in doing。making の後は make O C の形。",
+    "ja": "政策を立てる人も、家族も、医師も、こうした支援をより受けやすくするために、それぞれ果たせる役割がある。",
+    "points": [
+     {
+      "label": "同格の all",
+      "text": "主語の後に置いて「〜はみな」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "have a role in doing",
+      "text": "「〜において役割がある」。in の後は動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "make O C",
+      "text": "that help を easier to reach にする",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

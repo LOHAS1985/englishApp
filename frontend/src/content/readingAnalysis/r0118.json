@@ -1,0 +1,764 @@
+{
+ "id": "r0118",
+ "paragraphs": [
+  [
+   {
+    "en": "When cities propose replacing parking spaces with bicycle lanes, local shop owners often oppose the plans.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When cities propose replacing parking spaces with bicycle lanes,",
+      "ja": "市が駐車スペースを自転車レーンに置き換えようと提案すると、",
+      "note": "時の副詞節。コンマまでが「前置き」",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜するとき",
+        "note": "副詞節を作る従属接続詞。ここでは「そういう提案が出るたびに」という一般的な場面"
+       },
+       {
+        "role": "S",
+        "en": "cities",
+        "ja": "市が"
+       },
+       {
+        "role": "V",
+        "en": "propose",
+        "ja": "提案する"
+       },
+       {
+        "role": "O",
+        "en": "replacing parking spaces with bicycle lanes",
+        "ja": "駐車スペースを自転車レーンに置き換えることを",
+        "note": "動名詞句が propose の目的語",
+        "children": [
+         {
+          "role": "V",
+          "en": "replacing",
+          "ja": "置き換えること",
+          "note": "replace A with B の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "parking spaces",
+          "ja": "駐車スペースを",
+          "note": "取り除かれる側(A)"
+         },
+         {
+          "role": "M",
+          "en": "with bicycle lanes",
+          "ja": "自転車レーンに",
+          "note": "代わりに入る側(B)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "local shop owners",
+      "ja": "地元の商店主は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば",
+      "note": "頻度の副詞。一般動詞の前に置く"
+     },
+     {
+      "role": "V",
+      "en": "oppose",
+      "ja": "反対する",
+      "note": "他動詞なので to や against は付かない"
+     },
+     {
+      "role": "O",
+      "en": "the plans.",
+      "ja": "その計画に"
+     }
+    ],
+    "structure": "「When 節 + S + V + O」の複文。前半の when 節の中は cities(S)propose(V)replacing ...(O)で、主節はコンマの後の local shop owners から始まる。the plans は when 節の提案内容を言い直したもの。",
+    "ja": "市が駐車スペースを自転車レーンに変える案を出すと、地元の商店主はその計画に反対することが多い。",
+    "points": [
+     {
+      "label": "propose doing",
+      "text": "「〜することを提案する」。propose の後に動名詞を置き、何を提案するのかをひとまとまりで示している",
+      "chapter": "gerund"
+     },
+     {
+      "label": "replace A with B",
+      "text": "「A を B に置き換える」。A が無くなり B が入る。順番を逆に読むと意味が反対になる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They worry that customers who drive will no longer be able to park nearby and will therefore shop elsewhere.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "前の文の local shop owners を指す"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配している",
+      "note": "目的語に that 節をとる"
+     },
+     {
+      "role": "O",
+      "en": "that customers who drive will no longer be able to park nearby and will therefore shop elsewhere.",
+      "ja": "車で来る客がもう近くに駐車できなくなり、そのため別の場所で買い物をするのではないかと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "worry の内容を示す名詞節の接続詞"
+       },
+       {
+        "role": "S",
+        "en": "customers who drive",
+        "ja": "車を運転して来る客が",
+        "children": [
+         {
+          "role": "M",
+          "en": "who drive",
+          "ja": "車で来る",
+          "note": "customers を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その客は)",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "drive",
+            "ja": "運転する",
+            "note": "自動詞"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "will no longer be able to park",
+        "ja": "もう駐車できなくなる"
+       },
+       {
+        "role": "M",
+        "en": "nearby",
+        "ja": "近くに",
+        "note": "park を修飾する副詞"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "will therefore shop",
+        "ja": "そのため買い物をするだろう",
+        "note": "therefore が前後を因果関係で結ぶ"
+       },
+       {
+        "role": "M",
+        "en": "elsewhere.",
+        "ja": "よそで",
+        "note": "shop を修飾する副詞"
+       }
+      ]
+     }
+    ],
+    "structure": "They worry [that S(customers who drive)V1 and V2]。that 節の主語は共通で、will no longer be able to park と will therefore shop の2つの述語が and で並ぶ。who drive は customers だけを説明し、drive の直後の will が節の本動詞になる。",
+    "ja": "商店主は、車で来る客が近くに車を停められなくなり、その結果よそで買い物をするようになるのではないかと心配している。",
+    "points": [
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」。今はできる駐車が、将来はできなくなるという変化を表す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "will be able to",
+      "text": "助動詞は2つ重ねられないので、can の未来の形は will be able to になる",
+      "chapter": "modal"
+     },
+     {
+      "label": "主格の関係代名詞 who",
+      "text": "who drive が「どの客か」を絞る。車で来ない客は心配の対象に含まれない",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Studies in several cities, however, suggest that these fears may be exaggerated.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies in several cities,",
+      "ja": "いくつかの都市の研究は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several cities",
+        "ja": "いくつかの都市での",
+        "note": "Studies を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら、",
+      "note": "文中に割り込む接続副詞。前の段落の懸念に反論する合図"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that these fears may be exaggerated.",
+      "ja": "こうした不安は大げさかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "suggest の目的語を作る"
+       },
+       {
+        "role": "S",
+        "en": "these fears",
+        "ja": "こうした不安は",
+        "note": "前の段落の「客が減る」という心配"
+       },
+       {
+        "role": "V",
+        "en": "may be exaggerated.",
+        "ja": "誇張されているのかもしれない",
+        "note": "may+受動態"
+       }
+      ]
+     }
+    ],
+    "structure": "S(Studies in several cities)の後に however がはさまり、V は suggest。主語と動詞がコンマと副詞で離れているので、Studies ... suggest の対応を取る。",
+    "ja": "しかし、いくつかの都市で行われた研究からは、こうした不安は行き過ぎかもしれないことがうかがえる。",
+    "points": [
+     {
+      "label": "suggest that(示唆する)",
+      "text": "ここの suggest は「提案する」ではなく「(データが)示している」の意味なので、that 節に should は使わず、ふつうの形(may be)になる",
+      "chapter": "verb"
+     },
+     {
+      "label": "may を含む受動態",
+      "text": "may be exaggerated で「誇張されているかもしれない」。断定を避けた研究らしい言い方",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Researchers found that shop owners tend to overestimate how many of their customers arrive by car.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "突き止めた"
+     },
+     {
+      "role": "O",
+      "en": "that shop owners tend to overestimate how many of their customers arrive by car.",
+      "ja": "商店主は、客のうち何人が車で来るかを多く見積もりがちだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "found の目的語となる名詞節"
+       },
+       {
+        "role": "S",
+        "en": "shop owners",
+        "ja": "商店主は"
+       },
+       {
+        "role": "V",
+        "en": "tend to overestimate",
+        "ja": "過大に見積もる傾向がある"
+       },
+       {
+        "role": "O",
+        "en": "how many of their customers arrive by car.",
+        "ja": "自分の客のうち何人が車で来るかを",
+        "note": "間接疑問(名詞節)",
+        "children": [
+         {
+          "role": "S",
+          "en": "how many of their customers",
+          "ja": "客のうち何人が",
+          "note": "how many of ... 全体が節の主語"
+         },
+         {
+          "role": "V",
+          "en": "arrive",
+          "ja": "到着する"
+         },
+         {
+          "role": "M",
+          "en": "by car",
+          "ja": "車で",
+          "note": "交通手段の by。冠詞は付けない"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "入れ子の節。found の目的語が that 節、その中の overestimate の目的語がさらに how many の節。how many の節は疑問文の語順にせず「S + V」になる(ここでは疑問詞を含む語句自体が S)。",
+    "ja": "研究者たちは、商店主は客のうち車で来る人の割合を実際より多く見積もる傾向があることを突き止めた。",
+    "points": [
+     {
+      "label": "間接疑問",
+      "text": "how many of their customers arrive は「何人の客が来るか」という名詞のかたまりで、overestimate の目的語になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "overestimate",
+      "text": "over-(過剰に)+ estimate(見積もる)。実際の数は商店主の想像より少ない、という意味が文全体の要点",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Furthermore, people who walk or cycle visit shops more frequently than drivers, even though they may spend less on each visit.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Furthermore,",
+      "ja": "さらに、",
+      "note": "商店主の不安に反する事実を追加する合図"
+     },
+     {
+      "role": "S",
+      "en": "people who walk or cycle",
+      "ja": "徒歩や自転車の人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who walk or cycle",
+        "ja": "歩く、または自転車に乗る",
+        "note": "people を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その人々は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "walk or cycle",
+          "ja": "歩く、または自転車に乗る",
+          "note": "2つの自動詞が or で並ぶ"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "visit",
+      "ja": "訪れる"
+     },
+     {
+      "role": "O",
+      "en": "shops",
+      "ja": "店を"
+     },
+     {
+      "role": "M",
+      "en": "more frequently than drivers,",
+      "ja": "車の人よりも頻繁に、",
+      "children": [
+       {
+        "role": "M",
+        "en": "than drivers",
+        "ja": "車を運転する人より",
+        "note": "比較の相手。than drivers (do) の省略"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even though they may spend less on each visit.",
+      "ja": "たとえ1回の来店で使う額は少ないかもしれないとしても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even though",
+        "ja": "〜ではあるが",
+        "note": "譲歩の副詞節を作る"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは",
+        "note": "徒歩・自転車の人々"
+       },
+       {
+        "role": "V",
+        "en": "may spend",
+        "ja": "使うかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "less",
+        "ja": "より少ない額を",
+        "note": "little の比較級を代名詞的に使っている"
+       },
+       {
+        "role": "M",
+        "en": "on each visit",
+        "ja": "1回の来店につき"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 S + V + O + M の後に、even though の譲歩節が続く。主語は walk or cycle まで含めて1かたまりで、本動詞は visit。「来る回数は多い。ただし1回の額は少ないかもしれない」という対比を読む。",
+    "ja": "さらに、徒歩や自転車で来る人は、1回あたりの支出は少ないかもしれないが、車で来る人より頻繁に店を訪れる。",
+    "points": [
+     {
+      "label": "more frequently than",
+      "text": "frequently の比較級は more を付ける。回数を比べていて、金額の比較ではない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "even though",
+      "text": "although より強い「〜なのに」。後ろは事実に基づく内容を置く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Over a month, they often spend as much as or more than customers who drive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over a month,",
+      "ja": "1か月で見ると、",
+      "note": "over は「〜の期間を通して」"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは",
+      "note": "徒歩・自転車の人々"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "spend",
+      "ja": "お金を使う"
+     },
+     {
+      "role": "O",
+      "en": "as much as or more than customers who drive.",
+      "ja": "車で来る客と同じかそれ以上の額を",
+      "children": [
+       {
+        "role": "M",
+        "en": "as much as",
+        "ja": "〜と同じくらい",
+        "note": "原級の比較。後ろの比較対象は more than と共有する"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "M",
+        "en": "more than",
+        "ja": "〜より多く"
+       },
+       {
+        "role": "O",
+        "en": "customers who drive",
+        "ja": "車で来る客(と比べて)",
+        "note": "as と than の両方に共通する比較対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "who drive",
+          "ja": "運転する",
+          "note": "customers を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その客は)"
+           },
+           {
+            "role": "V",
+            "en": "drive",
+            "ja": "運転する"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as much as と more than が、後ろの customers who drive を共有している。「as much as (customers) or more than customers who drive」と補うと分かりやすい。",
+    "ja": "1か月単位で見ると、こうした人々は車で来る客と同じか、それ以上のお金を使うことが多い。",
+    "points": [
+     {
+      "label": "as much as or more than",
+      "text": "2つの比較をまとめて1つの相手につなぐ形。「少なくとも車の客に負けない」という意味になる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "over + 期間",
+      "text": "1回ごとではなく1か月の合計で比べる、という視点の切り替えを示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "As a result, some cities that have built bike lanes have seen local businesses increase their sales.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "some cities that have built bike lanes",
+      "ja": "自転車レーンを作った都市の中には",
+      "children": [
+       {
+        "role": "M",
+        "en": "that have built bike lanes",
+        "ja": "自転車レーンを整備した",
+        "note": "cities を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その都市は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "have built",
+          "ja": "整備してきた"
+         },
+         {
+          "role": "O",
+          "en": "bike lanes",
+          "ja": "自転車レーンを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have seen",
+      "ja": "目にしてきた",
+      "note": "知覚動詞 see の現在完了"
+     },
+     {
+      "role": "O",
+      "en": "local businesses",
+      "ja": "地元の店が"
+     },
+     {
+      "role": "C",
+      "en": "increase their sales.",
+      "ja": "売り上げを伸ばすのを",
+      "note": "原形不定詞が目的格補語",
+      "children": [
+       {
+        "role": "V",
+        "en": "increase",
+        "ja": "増やす"
+       },
+       {
+        "role": "O",
+        "en": "their sales",
+        "ja": "自分たちの売り上げを"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は some cities から bike lanes までで、本動詞は have seen。have seen + O(local businesses)+ 原形(increase)の知覚動詞構文で、直訳は「都市が、地元の店が売り上げを増やすのを見てきた」。",
+    "ja": "その結果、自転車レーンを整備した都市の中には、地元の店の売り上げが伸びたところもある。",
+    "points": [
+     {
+      "label": "see O do",
+      "text": "知覚動詞の目的語の後は原形不定詞(to なし)。「O が〜するのを見る」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "場所や時が主語の see",
+      "text": "cities ... have seen は「都市では〜が起きた」と訳すと自然。無生物主語の一種",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, experts recommend that cities consult shop owners early in the planning process and provide loading zones for deliveries, so that the changes are accepted by the community.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでもなお、",
+      "note": "良い結果はあるが注意も必要、という流れ"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "that cities consult shop owners early in the planning process and provide loading zones for deliveries,",
+      "ja": "市が計画の早い段階で商店主に相談し、配達用の荷さばき場を設けることを、",
+      "note": "提案の that 節(原形を使う)",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cities",
+        "ja": "市が"
+       },
+       {
+        "role": "V",
+        "en": "consult",
+        "ja": "相談する",
+        "note": "3人称単数でもないが、ここは仮定法現在の原形"
+       },
+       {
+        "role": "O",
+        "en": "shop owners",
+        "ja": "商店主に",
+        "note": "consult は他動詞で to は不要"
+       },
+       {
+        "role": "M",
+        "en": "early in the planning process",
+        "ja": "計画過程の早い段階で"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "provide",
+        "ja": "設ける",
+        "note": "consult と並ぶ2つ目の原形"
+       },
+       {
+        "role": "O",
+        "en": "loading zones",
+        "ja": "荷さばき場を"
+       },
+       {
+        "role": "M",
+        "en": "for deliveries",
+        "ja": "配達のための",
+        "note": "loading zones を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the changes are accepted by the community.",
+      "ja": "変更が地域に受け入れられるように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するために",
+        "note": "目的を表す副詞節"
+       },
+       {
+        "role": "S",
+        "en": "the changes",
+        "ja": "その変更が"
+       },
+       {
+        "role": "V",
+        "en": "are accepted",
+        "ja": "受け入れられる",
+        "note": "受動態"
+       },
+       {
+        "role": "M",
+        "en": "by the community",
+        "ja": "地域社会によって"
+       }
+      ]
+     }
+    ],
+    "structure": "experts recommend [that cities consult ... and provide ...], so that ...。that 節の中の動詞は consult と provide の2つ。最後の so that 節は、その2つの対策を行う目的を述べる。",
+    "ja": "それでも専門家は、変更が地域に受け入れられるよう、市は計画の早い段階で商店主の意見を聞き、配達用の荷さばきスペースを用意すべきだと勧めている。",
+    "points": [
+     {
+      "label": "recommend that S + 原形",
+      "text": "提案・要求の動詞の後の that 節では、should を入れるか、省いて動詞の原形にする。ここは省いた形",
+      "chapter": "mood"
+     },
+     {
+      "label": "so that 節",
+      "text": "「〜となるように」。助動詞 can や will を使うことが多いが、ここは現在形で目的を表している",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1772 @@
+{
+ "id": "r0400",
+ "paragraphs": [
+  [
+   {
+    "en": "Eyeglasses are so common today that it is easy to forget that, for most of human history, people with poor eyesight had no way to correct it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Eyeglasses",
+      "ja": "眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "so common today",
+      "ja": "今ではあまりにも普及しているので",
+      "children": [
+       {
+        "role": "M",
+        "en": "today",
+        "ja": "今日では"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "that it is easy to forget that, for most of human history, people with poor eyesight had no way to correct it.",
+      "ja": "人類史の大半で、視力の弱い人には矯正手段がなかったことを忘れやすいほど",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ほど・なので",
+        "note": "so ... that の that"
+       },
+       {
+        "role": "仮S",
+        "en": "it",
+        "ja": "それは",
+        "note": "後ろの to forget を指す"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "easy",
+        "ja": "容易な"
+       },
+       {
+        "role": "真S",
+        "en": "to forget that, for most of human history, people with poor eyesight had no way to correct it",
+        "ja": "〜ということを忘れること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to forget",
+          "ja": "忘れること"
+         },
+         {
+          "role": "O",
+          "en": "that, for most of human history, people with poor eyesight had no way to correct it",
+          "ja": "〜ということを",
+          "children": [
+           {
+            "role": "M",
+            "en": "for most of human history",
+            "ja": "人類史の大部分の間"
+           },
+           {
+            "role": "S",
+            "en": "people with poor eyesight",
+            "ja": "視力の悪い人は"
+           },
+           {
+            "role": "V",
+            "en": "had",
+            "ja": "持っていた"
+           },
+           {
+            "role": "O",
+            "en": "no way to correct it",
+            "ja": "矯正する手段を一つも〜ない"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so common that S V(とてもありふれているので〜)の中に、仮主語 it と真主語の to forget があり、forget の目的語がさらに that 節。文末の correct it の it は eyesight を指す。",
+    "ja": "眼鏡は今ではごくありふれたものなので、人類の歴史の大半において、視力の弱い人にはそれを矯正するすべがなかったことを忘れがちだ。",
+    "points": [
+     {
+      "label": "so ... that",
+      "text": "「非常に…なので〜」。程度とその結果を結ぶ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "仮主語 it",
+      "text": "it is easy to do は「〜するのはたやすい」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Reading glasses first appeared in northern Italy at the end of the thirteenth century, probably invented by glassmakers who already knew how to shape clear glass into smooth, curved pieces.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Reading glasses",
+      "ja": "老眼鏡は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Reading",
+        "ja": "読書用の",
+        "note": "動名詞が glasses を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "first",
+      "ja": "最初に"
+     },
+     {
+      "role": "V",
+      "en": "appeared",
+      "ja": "現れた"
+     },
+     {
+      "role": "M",
+      "en": "in northern Italy",
+      "ja": "北イタリアで"
+     },
+     {
+      "role": "M",
+      "en": "at the end of the thirteenth century,",
+      "ja": "13世紀の終わりに"
+     },
+     {
+      "role": "M",
+      "en": "probably invented by glassmakers who already knew how to shape clear glass into smooth, curved pieces.",
+      "ja": "おそらく、透明なガラスをなめらかな曲面に成形する方法をすでに知っていたガラス職人の発明で",
+      "children": [
+       {
+        "role": "M",
+        "en": "probably",
+        "ja": "おそらく",
+        "note": "推測を示す"
+       },
+       {
+        "role": "V",
+        "en": "invented",
+        "ja": "発明されて",
+        "note": "分詞構文(being が省略)"
+       },
+       {
+        "role": "M",
+        "en": "by glassmakers who already knew how to shape clear glass into smooth, curved pieces",
+        "ja": "〜を知っていたガラス職人によって",
+        "children": [
+         {
+          "role": "M",
+          "en": "who already knew how to shape clear glass into smooth, curved pieces",
+          "ja": "〜の作り方を知っていた",
+          "note": "glassmakers を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その職人が"
+           },
+           {
+            "role": "V",
+            "en": "already knew",
+            "ja": "すでに知っていた"
+           },
+           {
+            "role": "O",
+            "en": "how to shape clear glass into smooth, curved pieces",
+            "ja": "透明なガラスを滑らかな曲面の部品に成形する方法を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は Reading glasses first appeared。コンマの後の probably invented 以下は、主語が「発明された」という受け身の分詞構文。",
+    "ja": "老眼鏡は13世紀の終わりに北イタリアで初めて現れた。おそらく、透明なガラスを滑らかに湾曲した形に加工するすべをすでに知っていたガラス職人の手で作られたものだろう。",
+    "points": [
+     {
+      "label": "過去分詞の分詞構文",
+      "text": "invented の前に being を補う。主語は Reading glasses",
+      "chapter": "participle"
+     },
+     {
+      "label": "shape A into B",
+      "text": "「A を B の形に作る」。into は変化の結果",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The earliest makers left few records, and historians still debate exactly who created the first pair.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The earliest makers",
+      "ja": "最初期の作り手は"
+     },
+     {
+      "role": "V",
+      "en": "left",
+      "ja": "残した"
+     },
+     {
+      "role": "O",
+      "en": "few records,",
+      "ja": "記録をほとんど〜ない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "historians",
+      "ja": "歴史家は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "いまなお"
+     },
+     {
+      "role": "V",
+      "en": "debate",
+      "ja": "議論している"
+     },
+     {
+      "role": "O",
+      "en": "exactly who created the first pair.",
+      "ja": "正確に誰が最初の一組を作ったのかを",
+      "children": [
+       {
+        "role": "M",
+        "en": "exactly",
+        "ja": "正確に",
+        "note": "who を強める"
+       },
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "誰が"
+       },
+       {
+        "role": "V",
+        "en": "created",
+        "ja": "作った"
+       },
+       {
+        "role": "O",
+        "en": "the first pair",
+        "ja": "最初の一組を"
+       }
+      ]
+     }
+    ],
+    "structure": "left few records は「記録をほとんど残さなかった」。debate の目的語は who で始まる間接疑問。pair は「眼鏡1本」。",
+    "ja": "最初期の職人は記録をほとんど残しておらず、歴史家はいまも、いったい誰が最初の眼鏡を作ったのかを議論している。",
+    "points": [
+     {
+      "label": "few(否定の意味)",
+      "text": "few records は「ほとんどない」で、否定文のように訳す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "間接疑問",
+      "text": "debate who created で「誰が作ったかを議論する」。about は不要",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Most scholars agree, though, that the idea was practical rather than scientific: the makers worked by trial and error, with little theory of how light travels through a lens.",
+    "pattern": "SVO + SV(コロンで具体化)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most scholars",
+      "ja": "たいていの学者は"
+     },
+     {
+      "role": "V",
+      "en": "agree,",
+      "ja": "同意している"
+     },
+     {
+      "role": "M",
+      "en": "though,",
+      "ja": "ただし"
+     },
+     {
+      "role": "O",
+      "en": "that the idea was practical rather than scientific:",
+      "ja": "その発想は科学的というより実用的なものだったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the idea",
+        "ja": "その発想は"
+       },
+       {
+        "role": "V",
+        "en": "was",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "practical rather than scientific",
+        "ja": "科学的というより実用的"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "the makers worked by trial and error, with little theory of how light travels through a lens.",
+      "ja": "職人は光がレンズを通る仕組みの理論をほとんど持たず、試行錯誤で作業した",
+      "children": [
+       {
+        "role": "S",
+        "en": "the makers",
+        "ja": "作り手は"
+       },
+       {
+        "role": "V",
+        "en": "worked",
+        "ja": "仕事をした"
+       },
+       {
+        "role": "M",
+        "en": "by trial and error",
+        "ja": "試行錯誤で"
+       },
+       {
+        "role": "M",
+        "en": "with little theory of how light travels through a lens",
+        "ja": "光の通り方の理論をほとんど持たずに",
+        "children": [
+         {
+          "role": "M",
+          "en": "of how light travels through a lens",
+          "ja": "光がレンズをどう進むかについての",
+          "note": "theory の内容",
+          "children": [
+           {
+            "role": "接",
+            "en": "how",
+            "ja": "どのように"
+           },
+           {
+            "role": "S",
+            "en": "light",
+            "ja": "光が"
+           },
+           {
+            "role": "V",
+            "en": "travels",
+            "ja": "進む"
+           },
+           {
+            "role": "M",
+            "en": "through a lens",
+            "ja": "レンズの中を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "agree that 節。コロンの後は「実用的」の中身を具体的に述べる。with little ... は「ほとんど〜なしに」という付帯状況。",
+    "ja": "しかしほとんどの学者は、その発想が科学的というより実用的なものだったという点で一致している。職人たちは、光がレンズをどう通るかという理論をほとんど持たないまま、試行錯誤で作っていたのである。",
+    "points": [
+     {
+      "label": "コロン",
+      "text": "直前の内容を言い換えたり具体例で説明したりする",
+      "chapter": "sentence"
+     },
+     {
+      "label": "little + 不可算名詞",
+      "text": "theory は不可算で「理論がほとんどない」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The first glasses used lenses that magnify, which helped people with farsightedness.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The first glasses",
+      "ja": "最初の眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "used",
+      "ja": "使った"
+     },
+     {
+      "role": "O",
+      "en": "lenses that magnify,",
+      "ja": "拡大するレンズを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that magnify",
+        "ja": "拡大する",
+        "note": "lenses を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "そのレンズは"
+         },
+         {
+          "role": "V",
+          "en": "magnify",
+          "ja": "拡大する",
+          "note": "自動詞的に「大きく見せる」"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which helped people with farsightedness.",
+      "ja": "それは遠視の人の助けになった",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "拡大レンズを使ったことを受ける"
+       },
+       {
+        "role": "V",
+        "en": "helped",
+        "ja": "助けた"
+       },
+       {
+        "role": "O",
+        "en": "people with farsightedness",
+        "ja": "遠視の人を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with farsightedness",
+          "ja": "遠視を持つ",
+          "note": "people を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that magnify は限定、コンマの後の which は追加説明。magnify は目的語なしで「物を拡大する」。",
+    "ja": "最初の眼鏡には拡大レンズが使われ、それは遠視の人の役に立った。",
+    "points": [
+     {
+      "label": "2種類の関係代名詞節",
+      "text": "コンマなしの that は限定、コンマありの which は補足",
+      "chapter": "relative"
+     },
+     {
+      "label": "farsightedness",
+      "text": "「遠くは見えるが近くが見えにくい」状態を指す名詞。-ness が抽象名詞を作る",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They were especially valuable to older scholars and monks, who relied on reading and copying to do their work and who would otherwise have had to stop in middle age as their eyes weakened.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは",
+      "note": "初期の眼鏡"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "especially valuable to older scholars and monks,",
+      "ja": "年配の学者や修道士にとって特に貴重な",
+      "children": [
+       {
+        "role": "M",
+        "en": "to older scholars and monks",
+        "ja": "年長の学者や修道士にとって"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "who relied on reading and copying to do their work",
+      "ja": "仕事をするのに読み書き写しに頼っていた",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その人々は",
+        "note": "scholars and monks を受ける"
+       },
+       {
+        "role": "V",
+        "en": "relied on",
+        "ja": "頼っていた"
+       },
+       {
+        "role": "O",
+        "en": "reading and copying",
+        "ja": "読むことと書き写すことに"
+       },
+       {
+        "role": "M",
+        "en": "to do their work",
+        "ja": "仕事をするために"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "who would otherwise have had to stop in middle age as their eyes weakened.",
+      "ja": "そうでなければ目が衰えるにつれて中年で辞めざるをえなかった",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その人々は"
+       },
+       {
+        "role": "V",
+        "en": "would otherwise have had to stop",
+        "ja": "そうでなければやめざるを得なかっただろう"
+       },
+       {
+        "role": "M",
+        "en": "in middle age",
+        "ja": "中年で"
+       },
+       {
+        "role": "M",
+        "en": "as their eyes weakened",
+        "ja": "目が弱まるにつれて",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜するにつれて"
+         },
+         {
+          "role": "S",
+          "en": "their eyes",
+          "ja": "彼らの目が"
+         },
+         {
+          "role": "V",
+          "en": "weakened",
+          "ja": "弱くなった"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "valuable to 人の後に、コンマ + who 節が2つ and で並ぶ。2つ目は仮定法過去完了で、「眼鏡がなければ」という条件が otherwise に含まれる。",
+    "ja": "この眼鏡は、仕事を読書と写本に頼り、眼鏡がなければ目が衰えるにつれて中年で仕事をやめるしかなかった年配の学者や修道士にとって、とりわけ貴重だった。",
+    "points": [
+     {
+      "label": "would have had to",
+      "text": "had to(〜しなければならなかった)の仮定法過去完了。「〜せざるを得なかっただろう」",
+      "chapter": "mood"
+     },
+     {
+      "label": "otherwise",
+      "text": "「もしそうでなければ」。if 節の代わりになる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Early glasses had two lenses joined at the center and were either held in front of the eyes or balanced on the nose.",
+    "pattern": "SVO + SV(主語を共有)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early glasses",
+      "ja": "初期の眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "持っていた"
+     },
+     {
+      "role": "O",
+      "en": "two lenses joined at the center",
+      "ja": "中央でつながれた2枚のレンズを",
+      "children": [
+       {
+        "role": "M",
+        "en": "joined at the center",
+        "ja": "中央で連結された",
+        "note": "lenses を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "were either held in front of the eyes or balanced on the nose.",
+      "ja": "目の前に手で持つか鼻の上に載せるかした",
+      "children": [
+       {
+        "role": "接",
+        "en": "either",
+        "ja": "〜か…か",
+        "note": "or とセットで2つの選択"
+       },
+       {
+        "role": "V",
+        "en": "were either held",
+        "ja": "手で持たれるか",
+        "note": "either は or と対になる"
+       },
+       {
+        "role": "M",
+        "en": "in front of the eyes",
+        "ja": "目の前に"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "V",
+        "en": "balanced",
+        "ja": "載せられた",
+        "note": "were が共有される"
+       },
+       {
+        "role": "M",
+        "en": "on the nose",
+        "ja": "鼻の上に"
+       }
+      ]
+     }
+    ],
+    "structure": "had と were の2つの述語が and で並ぶ。joined は had の目的語を説明する過去分詞。either A or B は held と balanced を選ぶ。",
+    "ja": "初期の眼鏡は、中央で2枚のレンズがつながれており、目の前に手で持つか、鼻の上に載せて使った。",
+    "points": [
+     {
+      "label": "either A or B",
+      "text": "2つのうちどちらか。ここでは過去分詞が2つ並ぶ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "joined は述語ではない",
+      "text": "had が述語で、joined は lenses を修飾する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Lenses for nearsightedness, which make distant objects clearer, appeared later, probably in the fifteenth or sixteenth century.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lenses for nearsightedness,",
+      "ja": "近視用のレンズは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for nearsightedness",
+        "ja": "近視のための"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which make distant objects clearer,",
+      "ja": "それは遠くの物をはっきり見せる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのレンズは"
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "する"
+       },
+       {
+        "role": "O",
+        "en": "distant objects",
+        "ja": "遠くの物を"
+       },
+       {
+        "role": "C",
+        "en": "clearer",
+        "ja": "よりはっきりと"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "appeared",
+      "ja": "現れた"
+     },
+     {
+      "role": "M",
+      "en": "later,",
+      "ja": "後になって"
+     },
+     {
+      "role": "M",
+      "en": "probably in the fifteenth or sixteenth century.",
+      "ja": "おそらく15か16世紀に"
+     }
+    ],
+    "structure": "主語と appeared の間に非制限の which 節が挟まる。which 節は make O C。",
+    "ja": "遠くの物をはっきり見せる近視用のレンズは後になって、おそらく15世紀か16世紀に登場した。",
+    "points": [
+     {
+      "label": "挟み込まれた関係代名詞節",
+      "text": "コンマで囲まれた節を飛ばすと主語と動詞がつながる",
+      "chapter": "relative"
+     },
+     {
+      "label": "distant と far",
+      "text": "名詞の前で「遠くの」は distant が使いやすい",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Because glasses were expensive and made by hand, the earliest ones were owned mainly by wealthy people and members of the church.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because glasses were expensive and made by hand,",
+      "ja": "眼鏡は高価で手作りだったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "glasses",
+        "ja": "眼鏡は"
+       },
+       {
+        "role": "V",
+        "en": "were",
+        "ja": "だった"
+       },
+       {
+        "role": "C",
+        "en": "expensive",
+        "ja": "高価"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "made by hand",
+        "ja": "手で作られていた",
+        "note": "were が共有される受け身"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the earliest ones",
+      "ja": "初期のものは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "ones",
+        "ja": "眼鏡",
+        "note": "glasses の代わり"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were owned",
+      "ja": "所有された"
+     },
+     {
+      "role": "M",
+      "en": "mainly",
+      "ja": "主に"
+     },
+     {
+      "role": "M",
+      "en": "by wealthy people and members of the church.",
+      "ja": "裕福な人々や教会の関係者に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the church",
+        "ja": "教会の",
+        "note": "members の所属"
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節 + 主節。節の were は expensive(形容詞)と made(過去分詞)の両方にかかる。",
+    "ja": "眼鏡は高価で手作りだったため、初期のものは主に裕福な人々や教会関係者が持っていた。",
+    "points": [
+     {
+      "label": "代名詞 ones",
+      "text": "複数名詞 glasses の繰り返しを避ける。眼鏡は常に複数扱い",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "受動態 by + 行為者",
+      "text": "持ち主を by で示す",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The invention spread widely across Europe, and printing helped.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The invention",
+      "ja": "その発明は"
+     },
+     {
+      "role": "V",
+      "en": "spread",
+      "ja": "広まった"
+     },
+     {
+      "role": "M",
+      "en": "widely across Europe,",
+      "ja": "ヨーロッパ中に広く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "printing",
+      "ja": "印刷が"
+     },
+     {
+      "role": "V",
+      "en": "helped.",
+      "ja": "後押しした"
+     }
+    ],
+    "structure": "spread は過去形(形が変わらない)。後半の helped は目的語のない「助けになった」。次の文が理由を説明する。",
+    "ja": "この発明はヨーロッパ中に広まり、印刷術がそれを後押しした。",
+    "points": [
+     {
+      "label": "spread の活用",
+      "text": "spread - spread - spread。時制は文脈で判断する",
+      "chapter": "verb"
+     },
+     {
+      "label": "自動詞の help",
+      "text": "何を助けたかは言わず「役に立った」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "After the printing press appeared in the middle of the fifteenth century, books became cheaper and many more people learned to read, which greatly increased the demand for glasses.",
+    "pattern": "SVC + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the printing press appeared in the middle of the fifteenth century,",
+      "ja": "15世紀半ばに印刷機が現れた後",
+      "children": [
+       {
+        "role": "接",
+        "en": "After",
+        "ja": "〜した後で"
+       },
+       {
+        "role": "S",
+        "en": "the printing press",
+        "ja": "印刷機が"
+       },
+       {
+        "role": "V",
+        "en": "appeared",
+        "ja": "現れた"
+       },
+       {
+        "role": "M",
+        "en": "in the middle of the fifteenth century",
+        "ja": "15世紀の半ばに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "books",
+      "ja": "本は"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "cheaper",
+      "ja": "より安く"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many more people",
+      "ja": "はるかに多くの人が",
+      "children": [
+       {
+        "role": "M",
+        "en": "many more",
+        "ja": "ずっと多くの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "learned to read,",
+      "ja": "読み方を身につけた"
+     },
+     {
+      "role": "M",
+      "en": "which greatly increased the demand for glasses.",
+      "ja": "そのことが眼鏡の需要を大きく増やした",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体"
+       },
+       {
+        "role": "M",
+        "en": "greatly",
+        "ja": "大きく"
+       },
+       {
+        "role": "V",
+        "en": "increased",
+        "ja": "増やした"
+       },
+       {
+        "role": "O",
+        "en": "the demand for glasses",
+        "ja": "眼鏡の需要を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for glasses",
+          "ja": "眼鏡に対する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "After 節の後に books became cheaper と more people learned の2文。コンマ + which は両方を受けて結果を述べる。",
+    "ja": "15世紀半ばに印刷機が現れると本は安くなり、読めるようになる人がずっと増えて、眼鏡の需要が大きく高まった。",
+    "points": [
+     {
+      "label": "learn to do",
+      "text": "「〜できるようになる」。能力を身につけること",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "demand for",
+      "text": "「〜への需要」。前置詞は for",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Workshops in several countries began to produce them in large numbers, and by the seventeenth century, glasses were sold by traveling merchants as well as in shops.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Workshops in several countries",
+      "ja": "いくつかの国の工房が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several countries",
+        "ja": "いくつかの国々の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "began to produce",
+      "ja": "作り始めた"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それらを",
+      "note": "glasses"
+     },
+     {
+      "role": "M",
+      "en": "in large numbers,",
+      "ja": "大量に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "by the seventeenth century,",
+      "ja": "17世紀までには"
+     },
+     {
+      "role": "S",
+      "en": "glasses",
+      "ja": "眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "were sold",
+      "ja": "売られた"
+     },
+     {
+      "role": "M",
+      "en": "by traveling merchants as well as in shops.",
+      "ja": "店だけでなく行商人によっても",
+      "children": [
+       {
+        "role": "M",
+        "en": "by traveling merchants",
+        "ja": "行商人によって",
+        "note": "前が「重点」",
+        "children": [
+         {
+          "role": "M",
+          "en": "traveling",
+          "ja": "旅をする",
+          "note": "現在分詞が merchants を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "as well as in shops",
+        "ja": "店でと同様に"
+       }
+      ]
+     }
+    ],
+    "structure": "前半の them は前の glasses。後半は受動態で、A as well as B は「B だけでなく A でも」。by 行為者と in 場所という形の違う2つが並ぶ。",
+    "ja": "いくつかの国の工房で眼鏡が大量に作られるようになり、17世紀までには店だけでなく行商人も眼鏡を売っていた。",
+    "points": [
+     {
+      "label": "by + 期限",
+      "text": "by the seventeenth century は「17世紀までには」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "A as well as B",
+      "text": "「B はもちろん A も」。重点は A(行商人)",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Spectacle makers in Italy and the Netherlands became known for their skill, and the trade later contributed to the invention of the microscope and the telescope.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Spectacle makers in Italy and the Netherlands",
+      "ja": "イタリアとオランダの眼鏡職人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Spectacle",
+        "ja": "眼鏡の",
+        "note": "makers を修飾"
+       },
+       {
+        "role": "M",
+        "en": "in Italy and the Netherlands",
+        "ja": "イタリアとオランダの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "known for their skill,",
+      "ja": "その技術で有名に",
+      "children": [
+       {
+        "role": "M",
+        "en": "for their skill",
+        "ja": "技術で"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the trade",
+      "ja": "その職業は"
+     },
+     {
+      "role": "M",
+      "en": "later",
+      "ja": "後に"
+     },
+     {
+      "role": "V",
+      "en": "contributed to",
+      "ja": "貢献した"
+     },
+     {
+      "role": "O",
+      "en": "the invention of the microscope and the telescope.",
+      "ja": "顕微鏡と望遠鏡の発明に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the microscope and the telescope",
+        "ja": "顕微鏡と望遠鏡の"
+       }
+      ]
+     }
+    ],
+    "structure": "become known for で「〜で知られるようになる」。the trade は「眼鏡作りという職業」。",
+    "ja": "イタリアとオランダの眼鏡職人は腕の良さで知られるようになり、この仕事は後に顕微鏡や望遠鏡の発明にもつながった。",
+    "points": [
+     {
+      "label": "the trade の意味",
+      "text": "「貿易」ではなく「職業・業界」",
+      "chapter": "noun"
+     },
+     {
+      "label": "contribute to",
+      "text": "「〜に貢献する・〜の一因になる」。to の後は名詞",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some features that seem natural to us arrived surprisingly late.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some features that seem natural to us",
+      "ja": "私たちには当たり前に思える特徴の中には",
+      "children": [
+       {
+        "role": "M",
+        "en": "that seem natural to us",
+        "ja": "私たちにとって自然に見える",
+        "note": "features を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "seem",
+          "ja": "思える"
+         },
+         {
+          "role": "C",
+          "en": "natural to us",
+          "ja": "私たちには当然に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "arrived",
+      "ja": "現れた"
+     },
+     {
+      "role": "M",
+      "en": "surprisingly late.",
+      "ja": "意外に遅く",
+      "children": [
+       {
+        "role": "M",
+        "en": "surprisingly",
+        "ja": "驚くほど",
+        "note": "late を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "主語に関係代名詞節が付く。arrive はここでは「(物が)登場する」。",
+    "ja": "今の私たちには当たり前に思える特徴の中には、意外に遅く登場したものもある。",
+    "points": [
+     {
+      "label": "seem + 形容詞",
+      "text": "that 節の中の seem は「〜に思える」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "late の形",
+      "text": "late は「遅く」の副詞。lately(最近)とは違う",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The side arms that rest on the ears, which keep glasses firmly in place, were not widely used until the eighteenth century.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The side arms that rest on the ears,",
+      "ja": "耳にかける横の部分は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that rest on the ears",
+        "ja": "耳の上に乗る",
+        "note": "arms を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "rest on",
+          "ja": "乗る"
+         },
+         {
+          "role": "O",
+          "en": "the ears",
+          "ja": "耳に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which keep glasses firmly in place,",
+      "ja": "それは眼鏡をしっかり固定する",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それが",
+        "note": "side arms を受ける"
+       },
+       {
+        "role": "V",
+        "en": "keep",
+        "ja": "保つ"
+       },
+       {
+        "role": "O",
+        "en": "glasses",
+        "ja": "眼鏡を"
+       },
+       {
+        "role": "C",
+        "en": "firmly in place",
+        "ja": "しっかり定位置に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were not widely used",
+      "ja": "広く使われなかった"
+     },
+     {
+      "role": "M",
+      "en": "until the eighteenth century.",
+      "ja": "18世紀になるまで"
+     }
+    ],
+    "structure": "主語の後に限定の that と非制限の which が続き、そのあと述語 were not widely used。not ... until で「〜まで…ない」。",
+    "ja": "眼鏡をしっかり固定する、耳にかけるつるは、18世紀になるまで広くは使われなかった。",
+    "points": [
+     {
+      "label": "not ... until",
+      "text": "「〜になって初めて…する」とも訳せる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "keep O in place",
+      "text": "「O を定位置に保つ」。in place が C の働き",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Before then, glasses were often held by hand or tied behind the head, which is one reason they were not worn continuously, as they are today.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Before then,",
+      "ja": "それ以前は"
+     },
+     {
+      "role": "S",
+      "en": "glasses",
+      "ja": "眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "were often held by hand or tied behind the head,",
+      "ja": "手で持つか頭の後ろで結ぶことが多かった",
+      "children": [
+       {
+        "role": "V",
+        "en": "were often held",
+        "ja": "よく手で持たれた"
+       },
+       {
+        "role": "M",
+        "en": "by hand",
+        "ja": "手で"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "または"
+       },
+       {
+        "role": "V",
+        "en": "tied",
+        "ja": "結ばれた",
+        "note": "were が共有される"
+       },
+       {
+        "role": "M",
+        "en": "behind the head",
+        "ja": "頭の後ろに"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which is one reason they were not worn continuously, as they are today.",
+      "ja": "それが、今日のようには常時かけられなかった理由の1つだ",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容を受ける"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "one reason they were not worn continuously",
+        "ja": "常に着用されなかった理由の1つ",
+        "children": [
+         {
+          "role": "M",
+          "en": "they were not worn continuously",
+          "ja": "常にはかけられなかった",
+          "note": "reason を修飾(関係副詞 why の省略)",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "眼鏡は"
+           },
+           {
+            "role": "V",
+            "en": "were not worn",
+            "ja": "着用されなかった"
+           },
+           {
+            "role": "M",
+            "en": "continuously",
+            "ja": "絶えず"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "as they are today",
+        "ja": "今日そうであるように",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "眼鏡は"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "着用されている",
+          "note": "worn の省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "held と tied の2つが were を共有する。which は前の内容全体。reason の後に why が省略されている。文末の as they are today は「今日は常時かけるのとは違い」の対比。",
+    "ja": "それ以前は、眼鏡は手で持つか頭の後ろで結ぶことが多く、それが、今のように一日中かけたままにしなかった理由の1つである。",
+    "points": [
+     {
+      "label": "reason (why) S V",
+      "text": "理由の関係副詞は省略されることが多い",
+      "chapter": "relative"
+     },
+     {
+      "label": "省略された過去分詞",
+      "text": "as they are (worn) today。直前の語を省く",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Glasses were sometimes regarded with suspicion, as a sign of weakness, which slowed their acceptance among the young.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Glasses",
+      "ja": "眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "were sometimes regarded",
+      "ja": "時に見なされた"
+     },
+     {
+      "role": "M",
+      "en": "with suspicion,",
+      "ja": "疑いの目で"
+     },
+     {
+      "role": "M",
+      "en": "as a sign of weakness,",
+      "ja": "弱さのしるしとして",
+      "children": [
+       {
+        "role": "M",
+        "en": "of weakness",
+        "ja": "弱さの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which slowed their acceptance among the young.",
+      "ja": "そのことが若者の間での受け入れを遅らせた",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは"
+       },
+       {
+        "role": "V",
+        "en": "slowed",
+        "ja": "遅らせた"
+       },
+       {
+        "role": "O",
+        "en": "their acceptance among the young",
+        "ja": "若者の間での眼鏡の受容を",
+        "children": [
+         {
+          "role": "M",
+          "en": "among the young",
+          "ja": "若者の間の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "regard A as B の受動態。with suspicion が間に入っている。コンマ + which は「そう見られたこと」全体を受ける。",
+    "ja": "眼鏡は時に弱さのしるしとして疑いの目で見られ、そのせいで若者の間では受け入れが遅れた。",
+    "points": [
+     {
+      "label": "regard A as B の受動態",
+      "text": "A is regarded as B。「A は B と見なされる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "the young",
+      "text": "the + 形容詞で「若者たち」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A simple invention thus changed what people could do with their lives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A simple invention",
+      "ja": "単純な発明が"
+     },
+     {
+      "role": "M",
+      "en": "thus",
+      "ja": "こうして"
+     },
+     {
+      "role": "V",
+      "en": "changed",
+      "ja": "変えた"
+     },
+     {
+      "role": "O",
+      "en": "what people could do with their lives.",
+      "ja": "人々が人生でできることを",
+      "children": [
+       {
+        "role": "O",
+        "en": "what",
+        "ja": "こと",
+        "note": "do の目的語にあたる関係代名詞"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "could do",
+        "ja": "できた"
+       },
+       {
+        "role": "M",
+        "en": "with their lives",
+        "ja": "人生を使って"
+       }
+      ]
+     }
+    ],
+    "structure": "まとめの文。changed の目的語が what 節。do something with one's life は「人生を〜に使う」。",
+    "ja": "こうして、ある単純な発明が、人々が人生でできることを変えたのである。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "「〜すること」。名詞節として目的語になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "thus",
+      "text": "「こうして・したがって」。結論を述べる硬めの副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "By extending the working years of scholars and later opening reading to many others, eyeglasses became one of the quiet tools behind the growth of learning in Europe.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By extending the working years of scholars and later opening reading to many others,",
+      "ja": "学者の現役期間を延ばし、後に多くの人に読書を可能にすることで",
+      "children": [
+       {
+        "role": "V",
+        "en": "extending",
+        "ja": "延ばすこと",
+        "note": "by の目的語"
+       },
+       {
+        "role": "O",
+        "en": "the working years of scholars",
+        "ja": "学者の働ける年月を",
+        "children": [
+         {
+          "role": "M",
+          "en": "working",
+          "ja": "働く",
+          "note": "years を修飾"
+         },
+         {
+          "role": "M",
+          "en": "of scholars",
+          "ja": "学者の"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "M",
+        "en": "later",
+        "ja": "後に"
+       },
+       {
+        "role": "V",
+        "en": "opening",
+        "ja": "開くこと"
+       },
+       {
+        "role": "O",
+        "en": "reading",
+        "ja": "読書を"
+       },
+       {
+        "role": "M",
+        "en": "to many others",
+        "ja": "ほかの多くの人に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "eyeglasses",
+      "ja": "眼鏡は"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "one of the quiet tools behind the growth of learning in Europe.",
+      "ja": "ヨーロッパの学問の発展を支えた目立たない道具の1つに",
+      "children": [
+       {
+        "role": "M",
+        "en": "behind the growth of learning in Europe",
+        "ja": "ヨーロッパの学問の成長の背後の",
+        "note": "tools を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "of learning in Europe",
+          "ja": "ヨーロッパの学問の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の By -ing は「〜することによって」で、extending と opening の2つが並ぶ。主節は become one of the ... 。",
+    "ja": "学者が働ける年月を延ばし、後には多くの人にも読書の道を開いたことで、眼鏡はヨーロッパの学問の発展を陰で支える道具の1つになった。",
+    "points": [
+     {
+      "label": "by + 動名詞の並列",
+      "text": "by extending ... and opening ... と by は1回",
+      "chapter": "gerund"
+     },
+     {
+      "label": "open A to B",
+      "text": "「A を B に開放する・使えるようにする」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

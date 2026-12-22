@@ -1,0 +1,713 @@
+{
+ "id": "r0125",
+ "paragraphs": [
+  [
+   {
+    "en": "In a world full of smartphones and streaming services, it has become easy to avoid boredom completely.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a world full of smartphones and streaming services,",
+      "ja": "スマートフォンや配信サービスにあふれた世界では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "full of smartphones and streaming services",
+        "ja": "スマホと配信サービスでいっぱいの",
+        "note": "形容詞句が world を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(後ろの不定詞を受ける)"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "easy",
+      "ja": "簡単に"
+     },
+     {
+      "role": "真S",
+      "en": "to avoid boredom completely.",
+      "ja": "退屈を完全に避けることが",
+      "children": [
+       {
+        "role": "V",
+        "en": "to avoid",
+        "ja": "避けること"
+       },
+       {
+        "role": "O",
+        "en": "boredom",
+        "ja": "退屈を"
+       },
+       {
+        "role": "M",
+        "en": "completely",
+        "ja": "完全に"
+       }
+      ]
+     }
+    ],
+    "structure": "長い M の後、it has become C to do の形式主語構文。it は「それ」ではなく、to 以下を指す。",
+    "ja": "スマートフォンや動画配信があふれる今の世の中では、退屈を完全に避けることは簡単になった。",
+    "points": [
+     {
+      "label": "形式主語 it",
+      "text": "it ... to do。長い主語を後ろに回して、評価(easy)を先に示す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "full of の後置修飾",
+      "text": "形容詞が語句を伴うと名詞の後ろに置く",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Whenever we have a free moment, we can check messages or watch videos.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Whenever we have a free moment,",
+      "ja": "少しでも空き時間があればいつでも、",
+      "note": "時の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Whenever",
+        "ja": "〜するときはいつでも",
+        "note": "複合関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "we",
+        "ja": "私たちが"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "ある"
+       },
+       {
+        "role": "O",
+        "en": "a free moment",
+        "ja": "ちょっとした暇が"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "we",
+      "ja": "私たちは"
+     },
+     {
+      "role": "V",
+      "en": "can check",
+      "ja": "確認できる"
+     },
+     {
+      "role": "O",
+      "en": "messages",
+      "ja": "メッセージを"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "あるいは"
+     },
+     {
+      "role": "V",
+      "en": "watch",
+      "ja": "見る",
+      "note": "can は共通"
+     },
+     {
+      "role": "O",
+      "en": "videos.",
+      "ja": "動画を"
+     }
+    ],
+    "structure": "Whenever 節 + S can (check O) or (watch O)。can が2つの動詞にかかる。",
+    "ja": "少し暇ができるたびに、メッセージを確認したり動画を見たりできる。",
+    "points": [
+     {
+      "label": "whenever",
+      "text": "「いつ〜しても」= every time。節の中は現在形",
+      "chapter": "relative"
+     },
+     {
+      "label": "動詞の並列",
+      "text": "or の後の watch の前に can が省略されている",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "However, some psychologists believe that boredom may actually be useful.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "some psychologists",
+      "ja": "一部の心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that boredom may actually be useful.",
+      "ja": "退屈は実は役に立つかもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "boredom",
+        "ja": "退屈は"
+       },
+       {
+        "role": "V",
+        "en": "may actually be",
+        "ja": "実際には〜かもしれない"
+       },
+       {
+        "role": "C",
+        "en": "useful",
+        "ja": "役立つ"
+       }
+      ]
+     }
+    ],
+    "structure": "前の段落の「退屈は避けるもの」という流れを、However でひっくり返して本題を出す。",
+    "ja": "しかし心理学者の中には、退屈は実は有益かもしれないと考える人がいる。",
+    "points": [
+     {
+      "label": "actually",
+      "text": "「(意外にも)実は」。常識と反対のことを言う合図",
+      "chapter": "adverb"
+     },
+     {
+      "label": "may",
+      "text": "可能性を控えめに述べる。研究途中の仮説であることを示す",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In one experiment, participants were first asked to do a boring task, such as copying numbers from a phone book.",
+    "pattern": "第1文型(SV)に to 不定詞(ask O to do の受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one experiment,",
+      "ja": "ある実験で、"
+     },
+     {
+      "role": "S",
+      "en": "participants",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "were first asked",
+      "ja": "まず求められた",
+      "note": "ask O to do の受動態"
+     },
+     {
+      "role": "C",
+      "en": "to do a boring task,",
+      "ja": "退屈な作業をするように、",
+      "children": [
+       {
+        "role": "V",
+        "en": "to do",
+        "ja": "すること"
+       },
+       {
+        "role": "O",
+        "en": "a boring task",
+        "ja": "つまらない課題を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as copying numbers from a phone book.",
+      "ja": "電話帳から番号を書き写すといった",
+      "note": "task の具体例",
+      "children": [
+       {
+        "role": "V",
+        "en": "copying",
+        "ja": "書き写すこと",
+        "note": "such as の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "numbers",
+        "ja": "番号を"
+       },
+       {
+        "role": "M",
+        "en": "from a phone book",
+        "ja": "電話帳から"
+       }
+      ]
+     }
+    ],
+    "structure": "能動態なら Researchers first asked participants to do a task. O の participants が主語になり、to do は後ろに残る。",
+    "ja": "ある実験では、参加者はまず、電話帳の番号を書き写すといった退屈な作業をするよう指示された。",
+    "points": [
+     {
+      "label": "be asked to do",
+      "text": "「〜するように言われる」。能動態の目的格補語がそのまま残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "such as + 動名詞",
+      "text": "例として動作を挙げるときは doing の形にする",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Afterwards, they were asked to think of creative uses for everyday objects.",
+    "pattern": "第1文型(SV)に to 不定詞(ask O to do の受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Afterwards,",
+      "ja": "その後、"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "were asked",
+      "ja": "求められた"
+     },
+     {
+      "role": "C",
+      "en": "to think of creative uses for everyday objects.",
+      "ja": "日用品の独創的な使い道を考えるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to think of",
+        "ja": "思いつくこと"
+       },
+       {
+        "role": "O",
+        "en": "creative uses",
+        "ja": "創造的な用途を"
+       },
+       {
+        "role": "M",
+        "en": "for everyday objects",
+        "ja": "日常の物の",
+        "note": "uses の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "前の文の first と Afterwards が手順の順番を示す。think of の目的語が creative uses。",
+    "ja": "その後、身近な物の独創的な使い道を考えるよう求められた。",
+    "points": [
+     {
+      "label": "think of",
+      "text": "ここは「思いつく・考え出す」。think about(じっくり考える)と使い分ける",
+      "chapter": "preposition"
+     },
+     {
+      "label": "everyday(1語)",
+      "text": "形容詞「日常の」。every day(2語)は「毎日」という副詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Those who had done the boring task came up with more ideas than a group that had not.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who had done the boring task",
+      "ja": "退屈な作業をした人たちは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who had done the boring task",
+        "ja": "その退屈な課題をすでに行った",
+        "note": "Those を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "(その人々は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "had done",
+          "ja": "し終えていた",
+          "note": "過去完了"
+         },
+         {
+          "role": "O",
+          "en": "the boring task",
+          "ja": "退屈な作業を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "came up with",
+      "ja": "思いついた",
+      "note": "3語の句動詞"
+     },
+     {
+      "role": "O",
+      "en": "more ideas than a group that had not.",
+      "ja": "そうしなかったグループより多くのアイデアを",
+      "children": [
+       {
+        "role": "O",
+        "en": "more ideas",
+        "ja": "より多くの考えを"
+       },
+       {
+        "role": "M",
+        "en": "than a group that had not",
+        "ja": "していなかったグループより",
+        "note": "比較の相手",
+        "children": [
+         {
+          "role": "M",
+          "en": "that had not",
+          "ja": "そうしていなかった",
+          "note": "group を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "(そのグループは)"
+           },
+           {
+            "role": "V",
+            "en": "had not",
+            "ja": "していなかった",
+            "note": "had not (done the boring task) の省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Those who ...(〜した人々)が主語で、本動詞は came up with。最後の had not の後は done the boring task が省略されている。",
+    "ja": "退屈な作業をした人たちは、しなかったグループより多くのアイデアを思いついた。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」。those は people の意味",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "過去完了 had done",
+      "text": "アイデアを出した(過去)より前に作業を終えていたことを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "動詞句の省略",
+      "text": "had not の後に、前に出た done the boring task を補って読む",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Based on these results, researchers suggest that boredom encourages the mind to wander, which can lead to new ideas.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Based on these results,",
+      "ja": "これらの結果に基づいて、",
+      "note": "分詞で始まる前置詞的な句"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that boredom encourages the mind to wander,",
+      "ja": "退屈は心をさまよわせると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "boredom",
+        "ja": "退屈は"
+       },
+       {
+        "role": "V",
+        "en": "encourages",
+        "ja": "促す"
+       },
+       {
+        "role": "O",
+        "en": "the mind",
+        "ja": "心が"
+       },
+       {
+        "role": "C",
+        "en": "to wander",
+        "ja": "あちこちさまようのを"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can lead to new ideas.",
+      "ja": "そしてそれが新しい考えにつながることがある",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "「心がさまようこと」"
+       },
+       {
+        "role": "V",
+        "en": "can lead to",
+        "ja": "〜につながりうる"
+       },
+       {
+        "role": "O",
+        "en": "new ideas",
+        "ja": "新しい発想に"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that S encourages O to do, which ...。that 節は encourage O to do(O が〜するよう促す)。which は心がさまようことを指す。",
+    "ja": "これらの結果から研究者は、退屈すると心があれこれ自由にさまよい、それが新しい発想につながることがあると指摘している。",
+    "points": [
+     {
+      "label": "based on",
+      "text": "「〜に基づいて」。慣用的に前置詞のように使う",
+      "chapter": "participle"
+     },
+     {
+      "label": "lead to",
+      "text": "「〜につながる」。to は前置詞なので後ろは名詞",
+      "chapter": "preposition"
+     },
+     {
+      "label": "encourage O to do",
+      "text": "「O が〜するのを促す」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This does not mean that people should try to be bored all the time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは",
+      "note": "前の研究結果"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that people should try to be bored all the time.",
+      "ja": "人はいつも退屈するよう努めるべきだということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人は"
+       },
+       {
+        "role": "V",
+        "en": "should try to be",
+        "ja": "〜になろうとすべきだ"
+       },
+       {
+        "role": "C",
+        "en": "bored",
+        "ja": "退屈した状態に",
+        "note": "人が感じる側なので -ed"
+       },
+       {
+        "role": "M",
+        "en": "all the time",
+        "ja": "常に"
+       }
+      ]
+     }
+    ],
+    "structure": "This does not mean that ... は誤解を防ぐ定型。not は mean を否定し、that 節全体の考えを打ち消す。",
+    "ja": "だからといって、常に退屈しているように努めるべきだというわけではない。",
+    "points": [
+     {
+      "label": "bored と boring",
+      "text": "bored は「退屈している(人)」、boring は「退屈させる(物事)」",
+      "chapter": "participle"
+     },
+     {
+      "label": "This does not mean that",
+      "text": "「〜ということではない」。行き過ぎた解釈を打ち消す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists say, however, that allowing ourselves short periods without entertainment — for example, during a walk or a train ride — may help boost our creativity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "say,",
+      "ja": "言う、"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "O",
+      "en": "that allowing ourselves short periods without entertainment — for example, during a walk or a train ride — may help boost our creativity.",
+      "ja": "娯楽なしの短い時間を自分に許すこと、たとえば散歩中や電車の中などでそうすることは、創造性を高める助けになりうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "allowing ourselves short periods without entertainment",
+        "ja": "娯楽のない短い時間を自分に与えること",
+        "note": "動名詞句が that 節の主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "allowing",
+          "ja": "与えること",
+          "note": "allow + 人 + 物の二重目的語"
+         },
+         {
+          "role": "O1",
+          "en": "ourselves",
+          "ja": "自分自身に"
+         },
+         {
+          "role": "O2",
+          "en": "short periods without entertainment",
+          "ja": "娯楽のない短い時間を"
+         }
+        ]
+       },
+       {
+        "role": "挿入",
+        "en": "— for example, during a walk or a train ride —",
+        "ja": "たとえば散歩や電車移動の間に",
+        "note": "ダッシュで具体例を割り込ませる"
+       },
+       {
+        "role": "V",
+        "en": "may help boost",
+        "ja": "高めるのを助けるかもしれない",
+        "note": "help + 原形"
+       },
+       {
+        "role": "O",
+        "en": "our creativity",
+        "ja": "私たちの創造性を"
+       }
+      ]
+     }
+    ],
+    "structure": "say と that の間に however、that 節の主語と動詞の間にダッシュの挿入がある。挿入を飛ばすと allowing ... may help boost our creativity となる。",
+    "ja": "しかし心理学者は、たとえば散歩中や電車に乗っている間など、娯楽に触れない短い時間を自分に持たせることが、創造性を高めるのに役立つかもしれないと言う。",
+    "points": [
+     {
+      "label": "allow + O1 + O2",
+      "text": "「人に(時間などを)与える・許す」の第4文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "動名詞が節の主語",
+      "text": "allowing ... が「〜すること」という主語。may help がその述語",
+      "chapter": "gerund"
+     },
+     {
+      "label": "ダッシュの挿入",
+      "text": "2本のダッシュの間は補足。まず飛ばして主語と動詞をつなぐ"
+     }
+    ]
+   }
+  ]
+ ]
+}

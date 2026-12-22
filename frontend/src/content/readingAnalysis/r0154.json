@@ -1,0 +1,784 @@
+{
+ "id": "r0154",
+ "paragraphs": [
+  [
+   {
+    "en": "The popularity of food delivery apps has led to the rise of so-called ghost kitchens.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The popularity of food delivery apps",
+      "ja": "料理宅配アプリの人気は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of food delivery apps",
+        "ja": "宅配アプリの",
+        "note": "何の人気か"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has led to",
+      "ja": "つながった"
+     },
+     {
+      "role": "O",
+      "en": "the rise of so-called ghost kitchens.",
+      "ja": "いわゆるゴーストキッチンの台頭に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of so-called ghost kitchens",
+        "ja": "いわゆるゴーストキッチンの",
+        "note": "rise の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "A has led to B(A が B を招いた)。主語も目的語も「名詞 + of ...」の形。",
+    "ja": "料理の宅配アプリが人気になったことで、いわゆる「ゴーストキッチン」が増えてきた。",
+    "points": [
+     {
+      "label": "lead to",
+      "text": "原因を主語にして「〜につながる」。「A のおかげで B が起きた」と訳すと自然",
+      "chapter": "verb"
+     },
+     {
+      "label": "rise",
+      "text": "ここは「台頭・増加」という名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "These are restaurants that have no dining area and prepare food only for delivery.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These",
+      "ja": "これらは",
+      "note": "ghost kitchens"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "restaurants that have no dining area and prepare food only for delivery.",
+      "ja": "客席がなく、宅配専用に料理を作る飲食店で",
+      "children": [
+       {
+        "role": "C",
+        "en": "restaurants",
+        "ja": "飲食店"
+       },
+       {
+        "role": "M",
+        "en": "that have no dining area and prepare food only for delivery",
+        "ja": "食事する場所がなく配達用だけを作る",
+        "note": "restaurants を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その店は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "have",
+          "ja": "持つ"
+         },
+         {
+          "role": "O",
+          "en": "no dining area",
+          "ja": "客席を持たない"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "prepare",
+          "ja": "調理する",
+          "note": "主語は that で共通"
+         },
+         {
+          "role": "O",
+          "en": "food",
+          "ja": "料理を"
+         },
+         {
+          "role": "M",
+          "en": "only for delivery",
+          "ja": "配達のためだけに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "定義の文。that 節の中に have と prepare の2つの動詞が並ぶ。",
+    "ja": "これは客席を持たず、宅配用の料理だけを作る飲食店のことである。",
+    "points": [
+     {
+      "label": "no + 名詞",
+      "text": "have no ... は「〜を持たない」。否定が名詞に含まれる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "that 節内の動詞の並列",
+      "text": "and の後の prepare も restaurants の説明",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Because they do not need expensive locations on busy streets, ghost kitchens can keep their operating costs low.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because they do not need expensive locations on busy streets,",
+      "ja": "にぎやかな通りの高価な立地が要らないので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それらは",
+        "note": "後ろの ghost kitchens を先取りする"
+       },
+       {
+        "role": "V",
+        "en": "do not need",
+        "ja": "必要としない"
+       },
+       {
+        "role": "O",
+        "en": "expensive locations on busy streets",
+        "ja": "人通りの多い通りの高い物件を",
+        "children": [
+         {
+          "role": "M",
+          "en": "on busy streets",
+          "ja": "繁華な通りの"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "ghost kitchens",
+      "ja": "ゴーストキッチンは"
+     },
+     {
+      "role": "V",
+      "en": "can keep",
+      "ja": "保てる"
+     },
+     {
+      "role": "O",
+      "en": "their operating costs",
+      "ja": "運営費を"
+     },
+     {
+      "role": "C",
+      "en": "low.",
+      "ja": "低い状態に"
+     }
+    ],
+    "structure": "Because 節の they は、後の主節の主語 ghost kitchens を指す。主節は keep O C(O を C に保つ)。",
+    "ja": "ゴーストキッチンは繁華街の高い物件を必要としないため、運営費を低く抑えられる。",
+    "points": [
+     {
+      "label": "先に出る代名詞",
+      "text": "従属節が前にあるとき、代名詞が後ろの名詞を指すことがある",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "keep O C",
+      "text": "low は costs の状態を説明する補語。副詞 lowly にはしない",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "A single kitchen in an industrial area may operate several different \"restaurants,\" each with its own name and menu on delivery apps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A single kitchen in an industrial area",
+      "ja": "工業地域にある1つの厨房が",
+      "children": [
+       {
+        "role": "M",
+        "en": "in an industrial area",
+        "ja": "工場地帯の",
+        "note": "kitchen を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may operate",
+      "ja": "運営していることがある"
+     },
+     {
+      "role": "O",
+      "en": "several different \"restaurants,\"",
+      "ja": "いくつもの別々の「レストラン」を"
+     },
+     {
+      "role": "M",
+      "en": "each with its own name and menu on delivery apps.",
+      "ja": "それぞれが宅配アプリ上に独自の店名とメニューを持って",
+      "note": "独立分詞構文から being が落ちた形",
+      "children": [
+       {
+        "role": "S",
+        "en": "each",
+        "ja": "それぞれが",
+        "note": "= each restaurant"
+       },
+       {
+        "role": "M",
+        "en": "with its own name and menu",
+        "ja": "固有の名前とメニューを持つ"
+       },
+       {
+        "role": "M",
+        "en": "on delivery apps",
+        "ja": "宅配アプリ上で"
+       }
+      ]
+     }
+    ],
+    "structure": "S may operate O, each with ...。each 以下は「(それぞれが)〜を持った状態で」と前の restaurants に説明を足す。引用符の \"restaurants\" は、本当の店舗ではないという含み。",
+    "ja": "工業地区の1つの厨房が、宅配アプリ上でそれぞれ別の店名とメニューを掲げた複数の「レストラン」を運営していることもある。",
+    "points": [
+     {
+      "label": "each with ...",
+      "text": "「それぞれが〜を持って」。each の後の being が省かれた付帯状況",
+      "chapter": "participle"
+     },
+     {
+      "label": "引用符の使い方",
+      "text": "言葉を文字どおりではない意味で使う合図",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For restaurant owners, the model offers flexibility.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For restaurant owners,",
+      "ja": "飲食店の経営者にとって、"
+     },
+     {
+      "role": "S",
+      "en": "the model",
+      "ja": "この形態は"
+     },
+     {
+      "role": "V",
+      "en": "offers",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "flexibility.",
+      "ja": "柔軟性を"
+     }
+    ],
+    "structure": "短い文で段落の話題(経営側の利点)を示す。",
+    "ja": "経営者にとって、この方式には柔軟に動けるという利点がある。",
+    "points": [
+     {
+      "label": "offer + 抽象名詞",
+      "text": "「〜をもたらす」。flexibility の中身は次の文で説明される",
+      "chapter": "verb"
+     },
+     {
+      "label": "flexibility",
+      "text": "flexible の名詞形で不可算",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They can test a new menu online and quickly drop it if it is not popular.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "経営者"
+     },
+     {
+      "role": "V",
+      "en": "can test",
+      "ja": "試せる"
+     },
+     {
+      "role": "O",
+      "en": "a new menu",
+      "ja": "新しいメニューを"
+     },
+     {
+      "role": "M",
+      "en": "online",
+      "ja": "ネット上で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "すぐに"
+     },
+     {
+      "role": "V",
+      "en": "drop",
+      "ja": "やめる",
+      "note": "can は共通"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "if it is not popular.",
+      "ja": "人気がなければ",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "新メニュー"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not popular",
+        "ja": "人気がない"
+       }
+      ]
+     }
+    ],
+    "structure": "They can (test O) and (quickly drop O) if ...。if 節は drop する条件。",
+    "ja": "新しいメニューをネットで試してみて、人気が出なければすぐに取り下げることができる。",
+    "points": [
+     {
+      "label": "drop",
+      "text": "ここは「(商品などを)打ち切る」",
+      "chapter": "verb"
+     },
+     {
+      "label": "条件の if",
+      "text": "節の中は現在形 is",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "However, customers sometimes feel misled when they discover that a restaurant they thought was a small family business is actually one of many brands run from the same kitchen.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "customers",
+      "ja": "客は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときに"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "C",
+      "en": "misled",
+      "ja": "だまされたと",
+      "note": "過去分詞が補語"
+     },
+     {
+      "role": "M",
+      "en": "when they discover that a restaurant they thought was a small family business is actually one of many brands run from the same kitchen.",
+      "ja": "小さな家族経営だと思っていた店が、実は同じ厨房で運営される多くのブランドの1つだと知ったときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜したとき"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "客が"
+       },
+       {
+        "role": "V",
+        "en": "discover",
+        "ja": "知る"
+       },
+       {
+        "role": "O",
+        "en": "that a restaurant they thought was a small family business is actually one of many brands run from the same kitchen",
+        "ja": "ある店が実は多数のブランドの1つにすぎないということを",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "a restaurant they thought was a small family business",
+          "ja": "小さな家族経営だと思っていた店が",
+          "children": [
+           {
+            "role": "M",
+            "en": "they thought was a small family business",
+            "ja": "彼らが家族経営の小店だと思っていた",
+            "note": "主格の関係代名詞が省略された連鎖関係詞節"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "M",
+          "en": "actually",
+          "ja": "実は"
+         },
+         {
+          "role": "C",
+          "en": "one of many brands run from the same kitchen",
+          "ja": "同じ厨房から運営される多数のブランドの1つ",
+          "children": [
+           {
+            "role": "M",
+            "en": "run from the same kitchen",
+            "ja": "同じ厨房で運営されている",
+            "note": "run の過去分詞が brands を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "a restaurant (that) they thought was ...は「which was a small family business」に they thought が割り込んだ形。thought の後の was の主語は先行詞 a restaurant。that 節の本動詞は後ろの is。run は過去分詞(run-ran-run)。",
+    "ja": "しかし客は、小さな家族経営の店だと思っていたところが、実は同じ厨房が運営する多数のブランドの1つだったと知って、だまされたと感じることもある。",
+    "points": [
+     {
+      "label": "連鎖関係詞節",
+      "text": "名詞 + S + think + V の形では、they thought をいったん外すと修飾関係が見える",
+      "chapter": "relative"
+     },
+     {
+      "label": "過去分詞 run",
+      "text": "run は原形・過去分詞が同じ形。brands run は「運営されるブランド」",
+      "chapter": "participle"
+     },
+     {
+      "label": "feel + 過去分詞",
+      "text": "feel misled は「だまされたと感じる」",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Ghost kitchens have also raised concerns about working conditions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ghost kitchens",
+      "ja": "ゴーストキッチンは"
+     },
+     {
+      "role": "V",
+      "en": "have also raised",
+      "ja": "引き起こしてもいる",
+      "children": [
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "また"
+       }
+      ]
+     },
+     {
+      "role": "O",
+      "en": "concerns",
+      "ja": "懸念を"
+     },
+     {
+      "role": "M",
+      "en": "about working conditions.",
+      "ja": "労働環境についての"
+     }
+    ],
+    "structure": "段落の話題を示す単文。about 以下は concerns の対象。also で、客の不満に続く問題を追加する。",
+    "ja": "ゴーストキッチンをめぐっては、労働環境についての懸念も生じている。",
+    "points": [
+     {
+      "label": "raise と rise",
+      "text": "raise は他動詞「(問題を)提起する・生じさせる」で目的語をとる",
+      "chapter": "verb"
+     },
+     {
+      "label": "working conditions",
+      "text": "「労働条件」の意味では複数形 conditions",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Kitchen staff may work long hours in crowded spaces without windows, and delivery drivers often wait outside in all weather.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Kitchen staff",
+      "ja": "厨房の従業員は"
+     },
+     {
+      "role": "V",
+      "en": "may work",
+      "ja": "働くことがある"
+     },
+     {
+      "role": "M",
+      "en": "long hours",
+      "ja": "長時間",
+      "note": "前置詞なしで副詞の働きをする名詞句"
+     },
+     {
+      "role": "M",
+      "en": "in crowded spaces without windows,",
+      "ja": "窓のない混み合った場所で、",
+      "children": [
+       {
+        "role": "M",
+        "en": "without windows",
+        "ja": "窓のない",
+        "note": "spaces を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "delivery drivers",
+      "ja": "配達員は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "wait",
+      "ja": "待つ"
+     },
+     {
+      "role": "M",
+      "en": "outside",
+      "ja": "屋外で"
+     },
+     {
+      "role": "M",
+      "en": "in all weather.",
+      "ja": "どんな天気でも"
+     }
+    ],
+    "structure": "厨房内のスタッフと外の配達員という2つの立場を and で並べる。",
+    "ja": "厨房の従業員は窓のない狭苦しい空間で長時間働くことがあり、配達員はどんな天候でも屋外で待たされることが多い。",
+    "points": [
+     {
+      "label": "集合名詞 staff",
+      "text": "「職員(全体)」。s を付けずに複数の人を表せる",
+      "chapter": "noun"
+     },
+     {
+      "label": "in all weather",
+      "text": "「天候にかかわらず」。weather は不可算",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some cities are now considering rules that would increase transparency, such as requiring ghost kitchens to clearly display the address where food is prepared.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "are now considering",
+      "ja": "今、検討している"
+     },
+     {
+      "role": "O",
+      "en": "rules that would increase transparency,",
+      "ja": "透明性を高める規則を、",
+      "children": [
+       {
+        "role": "O",
+        "en": "rules",
+        "ja": "規則を"
+       },
+       {
+        "role": "M",
+        "en": "that would increase transparency",
+        "ja": "透明性を高めるような",
+        "note": "rules を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その規則は)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "would increase",
+          "ja": "高めることになる",
+          "note": "まだ実現していないので would"
+         },
+         {
+          "role": "O",
+          "en": "transparency",
+          "ja": "透明性を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as requiring ghost kitchens to clearly display the address where food is prepared.",
+      "ja": "たとえば、料理が作られる住所をはっきり表示するよう義務づけることのような",
+      "children": [
+       {
+        "role": "V",
+        "en": "requiring",
+        "ja": "義務づけること"
+       },
+       {
+        "role": "O",
+        "en": "ghost kitchens",
+        "ja": "ゴーストキッチンに"
+       },
+       {
+        "role": "C",
+        "en": "to clearly display the address where food is prepared",
+        "ja": "調理場所の住所を明示することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to clearly display",
+          "ja": "はっきり示すこと"
+         },
+         {
+          "role": "O",
+          "en": "the address where food is prepared",
+          "ja": "食品が調理される住所を",
+          "children": [
+           {
+            "role": "M",
+            "en": "where food is prepared",
+            "ja": "料理が作られる",
+            "note": "address を修飾する関係副詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S are considering rules that ..., such as requiring O to do。such as 以下は rules の具体例で、require O to do の形。where 節は address を説明する。",
+    "ja": "現在、ゴーストキッチンに調理場所の住所をはっきり表示するよう義務づけるなど、透明性を高める規則を検討している都市もある。",
+    "points": [
+     {
+      "label": "would の仮定",
+      "text": "検討中の規則が「もし導入されれば」高める、という含み",
+      "chapter": "mood"
+     },
+     {
+      "label": "require O to do",
+      "text": "「O に〜することを義務づける」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係副詞 where",
+      "text": "場所を表す先行詞 address の後で、節の中は「S + V」がそろう",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

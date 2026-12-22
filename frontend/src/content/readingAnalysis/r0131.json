@@ -1,0 +1,1476 @@
+{
+ "id": "r0131",
+ "paragraphs": [
+  [
+   {
+    "en": "Competitive video gaming, commonly known as esports, has grown from a small hobby into a global industry worth billions of dollars.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Competitive video gaming,",
+      "ja": "競技としてのビデオゲームは、"
+     },
+     {
+      "role": "M",
+      "en": "commonly known as esports,",
+      "ja": "一般に e スポーツとして知られる",
+      "note": "過去分詞の挿入",
+      "children": [
+       {
+        "role": "M",
+        "en": "commonly",
+        "ja": "一般に"
+       },
+       {
+        "role": "M",
+        "en": "as esports",
+        "ja": "e スポーツという名で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has grown",
+      "ja": "成長してきた"
+     },
+     {
+      "role": "M",
+      "en": "from a small hobby",
+      "ja": "小さな趣味から"
+     },
+     {
+      "role": "M",
+      "en": "into a global industry worth billions of dollars.",
+      "ja": "何十億ドルもの価値がある世界的産業へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "worth billions of dollars",
+        "ja": "数十億ドル規模の",
+        "note": "industry を後ろから修飾する形容詞句"
+       }
+      ]
+     }
+    ],
+    "structure": "grow from A into B で変化を表す。主語と動詞の間の known as esports は言い換え。",
+    "ja": "一般に「e スポーツ」と呼ばれる競技ゲームは、小さな趣味から、何十億ドルもの価値をもつ世界的な産業へと成長した。",
+    "points": [
+     {
+      "label": "worth+金額",
+      "text": "「〜の価値がある」。前置詞のように後ろに名詞をとる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "grow from A into B",
+      "text": "出発点が from、到達点が into",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Major tournaments now fill large stadiums, and millions of fans watch matches online.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Major tournaments",
+      "ja": "主要な大会は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "fill",
+      "ja": "満員にする"
+     },
+     {
+      "role": "O",
+      "en": "large stadiums,",
+      "ja": "大きな競技場を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "millions of fans",
+      "ja": "何百万ものファンが"
+     },
+     {
+      "role": "V",
+      "en": "watch",
+      "ja": "視聴する"
+     },
+     {
+      "role": "O",
+      "en": "matches",
+      "ja": "試合を"
+     },
+     {
+      "role": "M",
+      "en": "online.",
+      "ja": "オンラインで"
+     }
+    ],
+    "structure": "and で会場の観客とネットの視聴者を並べ、規模の大きさを示す。",
+    "ja": "今や主要な大会は大きなスタジアムを満員にし、何百万人ものファンがオンラインで試合を観戦している。",
+    "points": [
+     {
+      "label": "fill の意味",
+      "text": "「(大会が観客を集めて)会場をいっぱいにする」",
+      "chapter": "verb"
+     },
+     {
+      "label": "millions of",
+      "text": "「何百万もの」。具体的な数があるときは two million(s を付けない)",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Top professional players can earn large salaries and attract sponsorship deals from well-known companies.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Top professional players",
+      "ja": "トップのプロ選手は"
+     },
+     {
+      "role": "V",
+      "en": "can earn",
+      "ja": "稼ぐことができる"
+     },
+     {
+      "role": "O",
+      "en": "large salaries",
+      "ja": "高い給料を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "attract",
+      "ja": "獲得する"
+     },
+     {
+      "role": "O",
+      "en": "sponsorship deals from well-known companies.",
+      "ja": "有名企業からのスポンサー契約を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from well-known companies",
+        "ja": "名の知れた企業からの"
+       }
+      ]
+     }
+    ],
+    "structure": "can の後に earn と attract の2つの原形が並ぶ。",
+    "ja": "トップのプロ選手は高額の報酬を得られ、有名企業からスポンサー契約の話も舞い込む。",
+    "points": [
+     {
+      "label": "attract",
+      "text": "「(契約・関心などを)引き寄せる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "well-known",
+      "text": "ハイフンでつないで名詞の前に置く複合形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Much of this growth has been driven by online streaming platforms, which allow fans to watch live matches for free and interact with players and other viewers in real time.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Much of this growth",
+      "ja": "この成長の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this growth",
+        "ja": "この伸びのうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been driven",
+      "ja": "推し進められてきた"
+     },
+     {
+      "role": "M",
+      "en": "by online streaming platforms, which allow fans to watch live matches for free and interact with players and other viewers in real time.",
+      "ja": "ネット配信サービスによって(そこではファンが生の試合を無料で見て、選手やほかの視聴者とその場で交流できる)",
+      "children": [
+       {
+        "role": "M",
+        "en": "which allow fans to watch live matches for free and interact with players and other viewers in real time",
+        "ja": "そのサービスはファンが無料観戦と交流をできるようにする",
+        "note": "platforms を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それらの配信サービスは"
+         },
+         {
+          "role": "V",
+          "en": "allow",
+          "ja": "可能にする"
+         },
+         {
+          "role": "O",
+          "en": "fans",
+          "ja": "ファンが"
+         },
+         {
+          "role": "C",
+          "en": "to watch live matches for free and interact with players and other viewers in real time",
+          "ja": "生中継を無料で見て、選手や他の視聴者と即時にやり取りすることを",
+          "children": [
+           {
+            "role": "V",
+            "en": "to watch",
+            "ja": "見ること"
+           },
+           {
+            "role": "V",
+            "en": "interact with",
+            "ja": "交流すること",
+            "note": "to が省略され watch と並ぶ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "現在完了の受動態 has been driven by ...。which 節は allow O to do A and (to) B。",
+    "ja": "この成長の大部分を支えてきたのはインターネットの配信サービスである。そこではファンが生の試合を無料で観戦し、選手やほかの視聴者とリアルタイムで交流できる。",
+    "points": [
+     {
+      "label": "能動に直して訳す",
+      "text": "「配信サービスがこの成長を引っ張ってきた」とすると自然",
+      "chapter": "voice"
+     },
+     {
+      "label": "for free",
+      "text": "「無料で」。free of charge と同じ",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some schools and universities have even formed their own esports teams.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some schools and universities",
+      "ja": "一部の学校や大学は"
+     },
+     {
+      "role": "V",
+      "en": "have even formed",
+      "ja": "結成さえしている"
+     },
+     {
+      "role": "O",
+      "en": "their own esports teams.",
+      "ja": "独自の e スポーツチームを"
+     }
+    ],
+    "structure": "even が「そこまで広がった」と成長ぶりを強調する単文。",
+    "ja": "独自の e スポーツチームを作った学校や大学まである。",
+    "points": [
+     {
+      "label": "one's own",
+      "text": "「自分自身の」。所有格の後に own を置く",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "even の位置",
+      "text": "完了形では have と過去分詞の間",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The growth of esports has led to debate about whether it should be considered a true sport.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The growth of esports",
+      "ja": "e スポーツの成長は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of esports",
+        "ja": "e スポーツの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has led to",
+      "ja": "引き起こした"
+     },
+     {
+      "role": "O",
+      "en": "debate about whether it should be considered a true sport.",
+      "ja": "それを本物のスポーツと見なすべきかという議論を",
+      "children": [
+       {
+        "role": "M",
+        "en": "about whether it should be considered a true sport",
+        "ja": "真のスポーツと扱うべきかどうかについての",
+        "note": "debate の内容",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか",
+          "note": "前置詞 about の目的語になる名詞節"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "e スポーツは"
+         },
+         {
+          "role": "V",
+          "en": "should be considered",
+          "ja": "見なされるべき"
+         },
+         {
+          "role": "C",
+          "en": "a true sport",
+          "ja": "本当のスポーツだと"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "lead to は「〜をもたらす」。whether 節の中は consider O C を受け身にした形。",
+    "ja": "e スポーツが成長したことで、これを本当のスポーツと見なすべきかという議論が起こっている。",
+    "points": [
+     {
+      "label": "前置詞+whether 節",
+      "text": "前置詞の後では if は使えず whether を使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be considered+名詞",
+      "text": "consider A B(A を B と見なす)の受け身。to be がなくてもよい",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Supporters argue that professional gamers need quick reactions, excellent hand–eye coordination, and the ability to make strategic decisions under pressure.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that professional gamers need quick reactions, excellent hand–eye coordination, and the ability to make strategic decisions under pressure.",
+      "ja": "プロのゲーマーには素早い反応、優れた手と目の連携、重圧下で戦略的判断を下す能力が必要だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "professional gamers",
+        "ja": "プロのゲーム選手は"
+       },
+       {
+        "role": "V",
+        "en": "need",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "quick reactions, excellent hand–eye coordination, and the ability to make strategic decisions under pressure",
+        "ja": "素早い反射、優れた目と手の協調、重圧の中で戦略を決める力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to make strategic decisions under pressure",
+          "ja": "プレッシャー下で戦略的な決定をする",
+          "note": "ability の内容"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "need の目的語が「A, B, and C」の3つ。3つ目の ability に to 不定詞が付く。",
+    "ja": "支持する人々は、プロのゲーマーには素早い反射神経、手と目の優れた連携、重圧の中で戦略的な判断を下す力が必要だと主張する。",
+    "points": [
+     {
+      "label": "ability to do",
+      "text": "「〜する能力」。後ろの不定詞が中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "under pressure",
+      "text": "「重圧を受けて」。under は影響を受けている状態",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "They point out that players often train for more than eight hours a day and work with coaches, nutritionists, and psychologists, just like traditional athletes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that players often train for more than eight hours a day and work with coaches, nutritionists, and psychologists, just like traditional athletes.",
+      "ja": "選手は従来のアスリートと同じように、しばしば1日8時間以上練習し、コーチ、栄養士、心理士と取り組んでいる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "players",
+        "ja": "選手は"
+       },
+       {
+        "role": "V",
+        "en": "often train",
+        "ja": "しばしば練習する"
+       },
+       {
+        "role": "M",
+        "en": "for more than eight hours a day",
+        "ja": "1日8時間を超えて",
+        "children": [
+         {
+          "role": "M",
+          "en": "a day",
+          "ja": "1日につき"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "work with",
+        "ja": "一緒に取り組む"
+       },
+       {
+        "role": "O",
+        "en": "coaches, nutritionists, and psychologists",
+        "ja": "指導者、栄養の専門家、心理の専門家と"
+       },
+       {
+        "role": "M",
+        "en": "just like traditional athletes",
+        "ja": "ちょうど従来の運動選手のように"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語 players に train と work の2つの動詞。文末の just like は両方にかかる。",
+    "ja": "また、選手は伝統的なスポーツの選手と同じように、1日8時間以上練習することも多く、コーチや栄養士、心理の専門家の支援も受けていると指摘する。",
+    "points": [
+     {
+      "label": "a day の a",
+      "text": "「〜につき」の意味の冠詞",
+      "chapter": "article"
+     },
+     {
+      "label": "like は前置詞",
+      "text": "後ろに名詞を置いて「〜のように」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Esports was included as a demonstration event at the Asian Games in 2018 and as an official medal event in 2022.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Esports",
+      "ja": "e スポーツは"
+     },
+     {
+      "role": "V",
+      "en": "was included",
+      "ja": "含まれた"
+     },
+     {
+      "role": "M",
+      "en": "as a demonstration event",
+      "ja": "公開競技として"
+     },
+     {
+      "role": "M",
+      "en": "at the Asian Games in 2018",
+      "ja": "2018年のアジア大会で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "as an official medal event in 2022.",
+      "ja": "2022年には正式なメダル競技として"
+     }
+    ],
+    "structure": "was included を共有して「as A ... in 2018 and as B in 2022」と並べる。2022 の方は at the Asian Games も省略されている。",
+    "ja": "e スポーツは、2018年のアジア大会では公開競技として、2022年には正式なメダル競技として実施された。",
+    "points": [
+     {
+      "label": "並列の形を手がかりにする",
+      "text": "and の後の as ... event が前の as ... event と対応する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "資格の as",
+      "text": "「〜として」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some research has even found that professional players perform hundreds of precise actions per minute during a match, a level of speed and accuracy that few people could achieve without years of practice.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some research",
+      "ja": "ある研究は"
+     },
+     {
+      "role": "V",
+      "en": "has even found",
+      "ja": "明らかにさえした"
+     },
+     {
+      "role": "O",
+      "en": "that professional players perform hundreds of precise actions per minute during a match,",
+      "ja": "プロ選手は試合中、1分間に何百もの正確な操作を行う、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "professional players",
+        "ja": "プロの選手は"
+       },
+       {
+        "role": "V",
+        "en": "perform",
+        "ja": "行う"
+       },
+       {
+        "role": "O",
+        "en": "hundreds of precise actions",
+        "ja": "何百もの精密な動作を"
+       },
+       {
+        "role": "M",
+        "en": "per minute",
+        "ja": "1分あたり"
+       },
+       {
+        "role": "M",
+        "en": "during a match",
+        "ja": "試合の間"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "a level of speed and accuracy that few people could achieve without years of practice.",
+      "ja": "(それは)何年も練習しなければほとんど誰も到達できない水準の速さと正確さ",
+      "note": "前の内容を言い換える同格",
+      "children": [
+       {
+        "role": "M",
+        "en": "of speed and accuracy",
+        "ja": "速度と正確さの"
+       },
+       {
+        "role": "M",
+        "en": "that few people could achieve without years of practice",
+        "ja": "何年もの練習なしにはできる人がまずいない",
+        "note": "level を修飾する目的格の関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その水準を"
+         },
+         {
+          "role": "S",
+          "en": "few people",
+          "ja": "ほとんどの人は〜ない"
+         },
+         {
+          "role": "V",
+          "en": "could achieve",
+          "ja": "到達できるだろう"
+         },
+         {
+          "role": "M",
+          "en": "without years of practice",
+          "ja": "長年の練習なしには"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ以下の a level は、直前の「1分に何百回もの操作」を名詞で言い換えて評価する。that は achieve の目的語。",
+    "ja": "プロ選手は試合中、1分間に何百回もの正確な操作をこなしているという研究さえある。これは、何年も練習しなければまず到達できない速さと正確さである。",
+    "points": [
+     {
+      "label": "few の否定の意味",
+      "text": "few people は「〜できる人はほとんどいない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "仮定の could",
+      "text": "without ... が「もし練習がなければ」という条件になる",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics, however, argue that sports should involve significant physical activity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics,",
+      "ja": "批判する人々は、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that sports should involve significant physical activity.",
+      "ja": "スポーツはかなりの身体活動を伴うべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "sports",
+        "ja": "スポーツは"
+       },
+       {
+        "role": "V",
+        "en": "should involve",
+        "ja": "伴うべきである"
+       },
+       {
+        "role": "O",
+        "en": "significant physical activity",
+        "ja": "相当な体の動きを"
+       }
+      ]
+     }
+    ],
+    "structure": "however が主語の後に入り、前の段落の支持論に対する反論を始める。",
+    "ja": "しかし批判する側は、スポーツにはかなりの身体運動が伴うべきだと主張する。",
+    "points": [
+     {
+      "label": "significant",
+      "text": "「重要な」ではなく「かなりの量の」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "当然の should",
+      "text": "「〜であるはずだ・べきだ」という定義上の条件",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "They also raise concerns about the health of players, who may suffer from eye strain, back pain, and injuries to their wrists from repeated movements.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "raise",
+      "ja": "提起する"
+     },
+     {
+      "role": "O",
+      "en": "concerns about the health of players, who may suffer from eye strain, back pain, and injuries to their wrists from repeated movements.",
+      "ja": "選手の健康への懸念を(選手は眼精疲労、腰痛、反復動作による手首のけがに苦しむかもしれない)",
+      "children": [
+       {
+        "role": "M",
+        "en": "about the health of players",
+        "ja": "選手の健康についての"
+       },
+       {
+        "role": "M",
+        "en": "who may suffer from eye strain, back pain, and injuries to their wrists from repeated movements",
+        "ja": "その選手たちは不調に悩むおそれがある",
+        "note": "players を補足する非制限用法の関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "選手は"
+         },
+         {
+          "role": "V",
+          "en": "may suffer from",
+          "ja": "悩まされるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "eye strain, back pain, and injuries to their wrists from repeated movements",
+          "ja": "目の疲れ、背中や腰の痛み、繰り返しの動きによる手首の故障に",
+          "children": [
+           {
+            "role": "M",
+            "en": "to their wrists",
+            "ja": "手首への"
+           },
+           {
+            "role": "M",
+            "en": "from repeated movements",
+            "ja": "反復動作が原因の"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "raise concerns about ... の後に、who 節が players の状態を付け足す。from が2回あるが、suffer from と原因の from を区別する。",
+    "ja": "また、選手の健康も心配している。選手は目の疲れや腰痛、同じ動きの繰り返しによる手首の故障に悩まされるおそれがあるからだ。",
+    "points": [
+     {
+      "label": "suffer from",
+      "text": "「(病気や症状に)苦しむ」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "raise と rise",
+      "text": "raise は他動詞「提起する」、rise は自動詞「上がる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because careers in esports are often very short, with many players retiring in their mid-twenties, some worry that young people may neglect their education in pursuit of an uncertain future.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because careers in esports are often very short, with many players retiring in their mid-twenties,",
+      "ja": "e スポーツの選手生命はしばしば非常に短く、多くが20代半ばで引退するので、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "careers in esports",
+        "ja": "e スポーツの選手としての経歴は"
+       },
+       {
+        "role": "V",
+        "en": "are often",
+        "ja": "しばしば〜である"
+       },
+       {
+        "role": "C",
+        "en": "very short",
+        "ja": "とても短い"
+       },
+       {
+        "role": "M",
+        "en": "with many players retiring in their mid-twenties",
+        "ja": "多くの選手が20代半ばで引退する状況で",
+        "note": "付帯状況の with+名詞+分詞",
+        "children": [
+         {
+          "role": "S",
+          "en": "many players",
+          "ja": "多くの選手が"
+         },
+         {
+          "role": "V",
+          "en": "retiring",
+          "ja": "引退して"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that young people may neglect their education in pursuit of an uncertain future.",
+      "ja": "若者が不確かな将来を追い求めて学業をおろそかにするかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "young people",
+        "ja": "若い人たちが"
+       },
+       {
+        "role": "V",
+        "en": "may neglect",
+        "ja": "おろそかにするかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "their education",
+        "ja": "学業を"
+       },
+       {
+        "role": "M",
+        "en": "in pursuit of an uncertain future",
+        "ja": "先の見えない将来を追って"
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節+主節 some worry that ...。with 以下は「短い」ことの具体的な説明。some は some people。",
+    "ja": "e スポーツの選手寿命は非常に短いことが多く、20代半ばで引退する選手もたくさんいるため、若者が不確かな将来を追って勉強をおろそかにするのではと心配する声もある。",
+    "points": [
+     {
+      "label": "with+名詞+現在分詞",
+      "text": "「〜が…している状態で」と主節に状況を添える",
+      "chapter": "participle"
+     },
+     {
+      "label": "in pursuit of",
+      "text": "「〜を追い求めて」という熟語の前置詞句",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Others have pointed to the risk of gaming addiction among young fans who hope to become professionals, and some parents worry that the long hours of practice leave little time for physical activity and friendships outside the game.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの人々は"
+     },
+     {
+      "role": "V",
+      "en": "have pointed to",
+      "ja": "指摘してきた"
+     },
+     {
+      "role": "O",
+      "en": "the risk of gaming addiction among young fans who hope to become professionals,",
+      "ja": "プロを目指す若いファンのゲーム依存の危険を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of gaming addiction",
+        "ja": "ゲーム依存の"
+       },
+       {
+        "role": "M",
+        "en": "among young fans who hope to become professionals",
+        "ja": "プロになりたい若いファンの間の",
+        "children": [
+         {
+          "role": "M",
+          "en": "who hope to become professionals",
+          "ja": "プロ入りを夢見る",
+          "note": "fans を修飾",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "そのファンは"
+           },
+           {
+            "role": "V",
+            "en": "hope",
+            "ja": "望む"
+           },
+           {
+            "role": "O",
+            "en": "to become professionals",
+            "ja": "プロになることを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some parents",
+      "ja": "一部の親は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that the long hours of practice leave little time for physical activity and friendships outside the game.",
+      "ja": "長時間の練習でゲーム外の運動や友人関係の時間がほとんどなくなる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the long hours of practice",
+        "ja": "長い練習時間が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of practice",
+          "ja": "練習の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "leave",
+        "ja": "残す"
+       },
+       {
+        "role": "O",
+        "en": "little time for physical activity and friendships outside the game",
+        "ja": "運動やゲーム外の友情のための時間をほとんど〜ない",
+        "children": [
+         {
+          "role": "M",
+          "en": "for physical activity and friendships outside the game",
+          "ja": "体を動かすことやゲーム以外の友人づきあいのための"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and で Others の指摘と parents の心配を並べる。leave little time は「時間をほとんど残さない」。",
+    "ja": "プロを夢見る若いファンがゲーム依存になる危険を指摘する人もいれば、長時間の練習のせいで、運動をしたりゲーム以外の友人と付き合ったりする時間がほとんどなくなると心配する親もいる。",
+    "points": [
+     {
+      "label": "little+不可算名詞",
+      "text": "「ほとんど〜ない」。a がないので否定の意味",
+      "chapter": "adjective"
+     },
+     {
+      "label": "point to",
+      "text": "「(問題として)〜を指し示す」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, some esports organizations have started to take player welfare more seriously.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに応えて、",
+      "note": "前の段落の批判を受ける"
+     },
+     {
+      "role": "S",
+      "en": "some esports organizations",
+      "ja": "一部の e スポーツ団体は"
+     },
+     {
+      "role": "V",
+      "en": "have started",
+      "ja": "始めた"
+     },
+     {
+      "role": "O",
+      "en": "to take player welfare more seriously.",
+      "ja": "選手の健康と福祉をより真剣に考えることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to take",
+        "ja": "受け止めること"
+       },
+       {
+        "role": "O",
+        "en": "player welfare",
+        "ja": "選手の福利を"
+       },
+       {
+        "role": "M",
+        "en": "more seriously",
+        "ja": "より真剣に"
+       }
+      ]
+     }
+    ],
+    "structure": "start to do の単文。take A seriously は「A を真剣に受け止める」。",
+    "ja": "こうした声を受けて、選手の心身の健康にもっと真剣に取り組み始めた e スポーツ団体もある。",
+    "points": [
+     {
+      "label": "welfare",
+      "text": "「福祉」だけでなく「健康と幸福」の意味",
+      "chapter": "noun"
+     },
+     {
+      "label": "start to do",
+      "text": "start doing とほぼ同じ意味",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Teams now include regular physical exercise in training schedules, and some universities offer scholarships to talented gamers, allowing them to compete while earning a degree.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teams",
+      "ja": "チームは"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "include",
+      "ja": "組み込んでいる"
+     },
+     {
+      "role": "O",
+      "en": "regular physical exercise",
+      "ja": "定期的な運動を"
+     },
+     {
+      "role": "M",
+      "en": "in training schedules,",
+      "ja": "練習予定の中に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some universities",
+      "ja": "一部の大学は"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "scholarships to talented gamers,",
+      "ja": "才能あるゲーマーに奨学金を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to talented gamers",
+        "ja": "有望なゲーマーへの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "allowing them to compete while earning a degree.",
+      "ja": "学位を取りながら競技できるようにしている",
+      "note": "分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "allowing",
+        "ja": "可能にして"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "ゲーマーが"
+       },
+       {
+        "role": "C",
+        "en": "to compete while earning a degree",
+        "ja": "学位取得と並行して競技することを",
+        "children": [
+         {
+          "role": "M",
+          "en": "while earning a degree",
+          "ja": "学位を取りながら",
+          "note": "while (they are) earning の省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and でチームと大学の取り組みを並べる。allowing は allow O to do の形で、奨学金の効果を述べる。",
+    "ja": "今ではチームが練習の日程に定期的な運動を組み込んでおり、大学の中には有望なゲーマーに奨学金を出して、学位を目指しながら競技できるようにしているところもある。",
+    "points": [
+     {
+      "label": "while+現在分詞",
+      "text": "接続詞の後の主語と be が省略された形",
+      "chapter": "participle"
+     },
+     {
+      "label": "offer A to B",
+      "text": "「B に A を提供する」。offer B A とも言える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "These developments suggest that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These developments",
+      "ja": "こうした動きは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
+      "ja": "e スポーツ業界は成熟しつつあるが、スポーツとしての地位をめぐる疑問は続きそうだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the esports industry",
+        "ja": "e スポーツ産業は"
+       },
+       {
+        "role": "V",
+        "en": "is maturing",
+        "ja": "成熟しつつある"
+       },
+       {
+        "role": "M",
+        "en": "although questions about its status as a sport are likely to continue",
+        "ja": "スポーツかどうかの議論は続くだろうが",
+        "children": [
+         {
+          "role": "接",
+          "en": "although",
+          "ja": "〜ではあるが"
+         },
+         {
+          "role": "S",
+          "en": "questions about its status as a sport",
+          "ja": "スポーツとしての位置づけについての疑問は",
+          "children": [
+           {
+            "role": "M",
+            "en": "about its status as a sport",
+            "ja": "競技スポーツとしての地位に関する"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "are likely to continue",
+          "ja": "続く可能性が高い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S V, although S V]。although 節の主語は questions から sport まで。",
+    "ja": "こうした変化からは、e スポーツ業界が成熟しつつあることがうかがえる。ただし、スポーツと言えるのかという疑問は今後も残りそうだ。",
+    "points": [
+     {
+      "label": "進行形の変化",
+      "text": "is maturing は「だんだん成熟してきている」",
+      "chapter": "tense"
+     },
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」という見込み",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Leagues have also begun to set limits on the number of hours young players may practice and to require that teams provide access to mental health professionals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Leagues",
+      "ja": "リーグは"
+     },
+     {
+      "role": "V",
+      "en": "have also begun",
+      "ja": "また始めた"
+     },
+     {
+      "role": "O",
+      "en": "to set limits on the number of hours young players may practice and to require that teams provide access to mental health professionals.",
+      "ja": "若い選手が練習できる時間数に上限を設け、チームに心の健康の専門家を利用できるようにすることを義務づけることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to set",
+        "ja": "設けること",
+        "note": "1つ目の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "limits on the number of hours young players may practice",
+        "ja": "若い選手の練習時間数の制限を",
+        "children": [
+         {
+          "role": "M",
+          "en": "on the number of hours young players may practice",
+          "ja": "若手が練習してよい時間数に対する",
+          "children": [
+           {
+            "role": "M",
+            "en": "young players may practice",
+            "ja": "若い選手が練習してよい",
+            "note": "hours を修飾。関係副詞が省略された節"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "to require",
+        "ja": "義務づけること",
+        "note": "2つ目の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "that teams provide access to mental health professionals",
+        "ja": "チームが精神面の専門家を利用できるようにすることを",
+        "children": [
+         {
+          "role": "S",
+          "en": "teams",
+          "ja": "チームが"
+         },
+         {
+          "role": "V",
+          "en": "provide",
+          "ja": "提供する",
+          "note": "require の後の that 節なので原形(仮定法現在)"
+         },
+         {
+          "role": "O",
+          "en": "access to mental health professionals",
+          "ja": "心の健康の専門家への接触の機会を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "have begun の目的語は to set ... and to require ... の2つ。and の後に to があるので並列の相手がわかる。",
+    "ja": "また各リーグは、若い選手の練習時間に上限を定め、選手が心の健康の専門家に相談できる体制をチームに義務づける動きも始めている。",
+    "points": [
+     {
+      "label": "require that S+原形",
+      "text": "要求を表す動詞の後の that 節は原形(または should+原形)",
+      "chapter": "mood"
+     },
+     {
+      "label": "the number of hours (that) S V",
+      "text": "名詞の後に S+V が直接続いて後ろから修飾する",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Such rules are similar to those already found in many traditional sports for young athletes.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such rules",
+      "ja": "そのような規則は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "similar to those already found in many traditional sports for young athletes.",
+      "ja": "多くの従来のスポーツで若い選手向けにすでにあるものと似ている",
+      "children": [
+       {
+        "role": "M",
+        "en": "to those already found in many traditional sports for young athletes",
+        "ja": "伝統的な競技にすでに見られる規則と",
+        "children": [
+         {
+          "role": "M",
+          "en": "already found in many traditional sports",
+          "ja": "多くの従来競技で既に見られる",
+          "note": "過去分詞が those を後ろから修飾"
+         },
+         {
+          "role": "M",
+          "en": "for young athletes",
+          "ja": "若い競技者向けの",
+          "note": "those(rules)を説明"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "be similar to の比較相手が those (= the rules)。found は本動詞ではなく後置修飾。",
+    "ja": "こうした規則は、多くの伝統的なスポーツで若い選手を守るためにすでに設けられているものと似ている。",
+    "points": [
+     {
+      "label": "代名詞 those",
+      "text": "rules の繰り返しを避ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "similar to",
+      "text": "same as と違い to を使う",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

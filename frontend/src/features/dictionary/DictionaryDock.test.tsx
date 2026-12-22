@@ -5,6 +5,7 @@ import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { addWordbookWord } from "../../api/client";
 import DictionaryDock from "./DictionaryDock";
+import { useExamLock } from "./examLock";
 
 vi.mock("../../api/client", () => ({ addWordbookWord: vi.fn() }));
 
@@ -35,6 +36,17 @@ describe("どの画面でも引ける辞書", () => {
     expect(screen.queryByRole("dialog")).toBeNull();
     await user.click(screen.getByRole("button", { name: /辞書/ }));
     expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("abandon");
+  });
+
+  it("模試の実施中はボタンを出さず、終わると戻る", () => {
+    function Exam({ active }: { active: boolean }) {
+      useExamLock(active);
+      return <DictionaryDock />;
+    }
+    const { rerender } = render(<Exam active />, { wrapper: MemoryRouter });
+    expect(screen.queryByRole("button")).toBeNull();
+    rerender(<Exam active={false} />);
+    expect(screen.getByRole("button", { name: /辞書/ })).toBeTruthy();
   });
 
   it("辞書ページではボタンを出さない", () => {

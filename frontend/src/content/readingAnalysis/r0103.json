@@ -1,0 +1,669 @@
+{
+ "id": "r0103",
+ "paragraphs": [
+  [
+   {
+    "en": "In some rural areas of the United States, a growing number of school districts have switched to a four-day school week.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some rural areas of the United States,",
+      "ja": "アメリカの一部の農村地域では",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the United States",
+        "ja": "アメリカ合衆国の",
+        "note": "areas を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a growing number of school districts",
+      "ja": "ますます多くの学区が"
+     },
+     {
+      "role": "V",
+      "en": "have switched",
+      "ja": "切り替えた"
+     },
+     {
+      "role": "M",
+      "en": "to a four-day school week.",
+      "ja": "週4日制の授業に"
+     }
+    ],
+    "structure": "場所の M の後に主語と動詞が来る単文。a growing number of … 全体を「増えつつある数の学区」と複数扱いする。switch to は「〜に切り替える」。",
+    "ja": "アメリカの一部の農村地域では、週4日制に移行する学区が増えている。",
+    "points": [
+     {
+      "label": "a growing number of + 複数名詞",
+      "text": "「ますます多くの〜」。中心は後ろの districts なので動詞は have",
+      "chapter": "agreement"
+     },
+     {
+      "label": "現在完了(現在までの動き)",
+      "text": "have switched は、これまでに移行が起きて今に至ることを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "School days are made longer so that students receive the same total hours of instruction.",
+    "pattern": "第5文型(SVOC)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "School days",
+      "ja": "授業日は"
+     },
+     {
+      "role": "V",
+      "en": "are made",
+      "ja": "される"
+     },
+     {
+      "role": "C",
+      "en": "longer",
+      "ja": "より長く"
+     },
+     {
+      "role": "M",
+      "en": "so that students receive the same total hours of instruction.",
+      "ja": "生徒が受ける授業の総時間が同じになるように",
+      "note": "目的の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "students",
+        "ja": "生徒が"
+       },
+       {
+        "role": "V",
+        "en": "receive",
+        "ja": "受ける"
+       },
+       {
+        "role": "O",
+        "en": "the same total hours of instruction",
+        "ja": "同じ合計時間の授業を"
+       }
+      ]
+     }
+    ],
+    "structure": "make O C(O を C にする)の受動態で S be made C。so that 以下が、なぜ長くするかの目的。",
+    "ja": "生徒が受ける授業の総時間が変わらないように、1日の授業時間は長くされる。",
+    "points": [
+     {
+      "label": "make O C の受動態",
+      "text": "make school days longer を受け身にした形。longer は made の後に補語として残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "so that の目的節",
+      "text": "so that + S + V で「S が〜するように」。結果ではなくねらいを表す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Supporters say the change has practical benefits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "the change has practical benefits.",
+      "ja": "この変更には実際的な利点があると",
+      "note": "that が省略された名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "the change",
+        "ja": "その変更は"
+       },
+       {
+        "role": "V",
+        "en": "has",
+        "ja": "持つ"
+       },
+       {
+        "role": "O",
+        "en": "practical benefits",
+        "ja": "実用的な利点を"
+       }
+      ]
+     }
+    ],
+    "structure": "say の後に that が省かれ、S + V が直接続く。次の文が benefits の具体例になる。",
+    "ja": "支持者は、この変更には現実的な利点があると言う。",
+    "points": [
+     {
+      "label": "that の省略",
+      "text": "say の直後に the change has と続くので、that 節だと判断する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Districts save money on transportation, heating, and meals, and they find it easier to attract teachers, who value the extra day off.",
+    "pattern": "SVO + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Districts",
+      "ja": "学区は"
+     },
+     {
+      "role": "V",
+      "en": "save",
+      "ja": "節約する"
+     },
+     {
+      "role": "O",
+      "en": "money",
+      "ja": "お金を"
+     },
+     {
+      "role": "M",
+      "en": "on transportation, heating, and meals,",
+      "ja": "交通、暖房、給食の費用で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの節を並べる"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "学区は"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "分かる、感じる"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(形式目的語)"
+     },
+     {
+      "role": "C",
+      "en": "easier",
+      "ja": "より簡単だと"
+     },
+     {
+      "role": "真O",
+      "en": "to attract teachers, who value the extra day off.",
+      "ja": "教員を引きつけることが(教員は余分な休みを重視するので)",
+      "children": [
+       {
+        "role": "V",
+        "en": "to attract",
+        "ja": "引きつけること"
+       },
+       {
+        "role": "O",
+        "en": "teachers",
+        "ja": "教員を"
+       },
+       {
+        "role": "M",
+        "en": "who value the extra day off",
+        "ja": "彼らは追加の休日を重んじる",
+        "note": "teachers に理由を足す非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "value",
+          "ja": "重視する"
+         },
+         {
+          "role": "O",
+          "en": "the extra day off",
+          "ja": "余分にある休日を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の後は find it C to do。it は to attract 以下を指す形式目的語。末尾の , who は teachers への補足で、集めやすくなる理由になる。",
+    "ja": "学区は交通費、暖房費、給食費を節約でき、また、余分に1日休めることを魅力と考える教員を集めやすくもなる。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "find it + 形容詞 + to do で「〜するのが…だと分かる」。it を「それ」と訳さない",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "非制限用法の who",
+      "text": "「というのも彼らは〜」のように理由を含んで読むと自然",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, research on the effects of the shorter week has produced mixed results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "research on the effects of the shorter week",
+      "ja": "短い週の影響に関する研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the effects of the shorter week",
+        "ja": "短縮週の影響についての",
+        "note": "research を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the shorter week",
+          "ja": "短い週の",
+          "note": "effects を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has produced",
+      "ja": "出してきた"
+     },
+     {
+      "role": "O",
+      "en": "mixed results.",
+      "ja": "まちまちの結果を"
+     }
+    ],
+    "structure": "主語は research で、on … が長く後ろから付くため has produced まで離れる。",
+    "ja": "しかし、授業日を週4日にした影響についての研究では、結果はまちまちである。",
+    "points": [
+     {
+      "label": "research は不可算",
+      "text": "a や複数の -s を付けず、has で受ける",
+      "chapter": "noun"
+     },
+     {
+      "label": "mixed results",
+      "text": "「良い面も悪い面もあり一致しない結果」の決まった言い方",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some studies suggest that student test scores fall slightly, particularly in mathematics.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that student test scores fall slightly, particularly in mathematics.",
+      "ja": "生徒のテストの点が、特に数学でわずかに下がると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "student test scores",
+        "ja": "生徒のテストの点は"
+       },
+       {
+        "role": "V",
+        "en": "fall",
+        "ja": "下がる"
+       },
+       {
+        "role": "M",
+        "en": "slightly",
+        "ja": "わずかに"
+       },
+       {
+        "role": "M",
+        "en": "particularly in mathematics",
+        "ja": "特に数学で"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest の目的語が that 節。particularly 以下は、点の低下が目立つ分野を追加する。",
+    "ja": "一部の研究は、生徒の成績が、特に数学でわずかに下がることを示している。",
+    "points": [
+     {
+      "label": "suggest の意味",
+      "text": "事実を述べる that 節(直説法 fall)なので「示唆する」。提案の意味なら should や原形になる",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "In addition, working parents may struggle to find childcare on the fifth day, which places an additional burden on low-income families.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "working parents",
+      "ja": "働く親は"
+     },
+     {
+      "role": "V",
+      "en": "may struggle",
+      "ja": "苦労するかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "to find childcare on the fifth day,",
+      "ja": "5日目の子どもの預け先を見つけるのに"
+     },
+     {
+      "role": "M",
+      "en": "which places an additional burden on low-income families.",
+      "ja": "そのことは低所得の家庭にさらなる負担をかける",
+      "note": "前の内容全体を受ける which",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そしてそれは",
+        "note": "前の節の内容が先行詞"
+       },
+       {
+        "role": "V",
+        "en": "places",
+        "ja": "課す"
+       },
+       {
+        "role": "O",
+        "en": "an additional burden",
+        "ja": "追加の負担を"
+       },
+       {
+        "role": "M",
+        "en": "on low-income families",
+        "ja": "低所得の家庭に"
+       }
+      ]
+     }
+    ],
+    "structure": "struggle to do で「〜しようと苦労する」。文末の , which は直前の名詞 day ではなく、預け先探しに苦労するということ全体を指す。",
+    "ja": "さらに、働く親は5日目の子どもの預け先探しに苦労することがあり、これは低所得の家庭にとって追加の負担となる。",
+    "points": [
+     {
+      "label": "前の文全体を受ける , which",
+      "text": "which の後が単数の places なので、「苦労すること」という事柄を指している",
+      "chapter": "relative"
+     },
+     {
+      "label": "place a burden on",
+      "text": "「〜に負担をかける」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To address these concerns, some districts now offer optional programs on the day without regular classes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To address these concerns,",
+      "ja": "こうした懸念に対処するため",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "To address",
+        "ja": "対処するために"
+       },
+       {
+        "role": "O",
+        "en": "these concerns",
+        "ja": "これらの懸念に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some districts",
+      "ja": "一部の学区は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供している"
+     },
+     {
+      "role": "O",
+      "en": "optional programs",
+      "ja": "任意参加の活動を"
+     },
+     {
+      "role": "M",
+      "en": "on the day without regular classes.",
+      "ja": "通常の授業がない日に",
+      "children": [
+       {
+        "role": "M",
+        "en": "without regular classes",
+        "ja": "通常授業のない",
+        "note": "day を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の不定詞が目的を示し、主節は S V O。on the day 以下がいつ行うかを示す。",
+    "ja": "こうした懸念に対応するため、一部の学区では、通常の授業がない日に希望者向けのプログラムを提供している。",
+    "points": [
+     {
+      "label": "文頭の目的の to 不定詞",
+      "text": "「〜するために」。意味上の主語は主節の some districts",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "address a problem",
+      "text": "ここの address は「住所」ではなく「(問題に)取り組む」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "These programs provide supervised activities, extra tutoring, and meals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These programs",
+      "ja": "これらのプログラムは"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "supervised activities, extra tutoring, and meals.",
+      "ja": "監督付きの活動、追加の個別指導、食事を"
+     }
+    ],
+    "structure": "目的語が A, B, and C の3つの並列。前の文の programs の中身。",
+    "ja": "これらのプログラムでは、大人が見守る活動や補習、食事が提供される。",
+    "points": [
+     {
+      "label": "supervised(過去分詞の形容詞)",
+      "text": "「監督された=大人が付き添う」と activities を前から修飾",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Experts say that whether a four-day week succeeds depends largely on how well schools support students and families on the day off.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that whether a four-day week succeeds depends largely on how well schools support students and families on the day off.",
+      "ja": "週4日制が成功するかは、学校が休みの日に生徒と家庭をどれだけ支えるかに大きく左右されると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "whether a four-day week succeeds",
+        "ja": "週4日制がうまくいくかどうかは",
+        "note": "名詞節が主語",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "a four-day week",
+          "ja": "週4日制が"
+         },
+         {
+          "role": "V",
+          "en": "succeeds",
+          "ja": "成功する"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "depends",
+        "ja": "左右される"
+       },
+       {
+        "role": "M",
+        "en": "largely",
+        "ja": "大部分"
+       },
+       {
+        "role": "M",
+        "en": "on how well schools support students and families on the day off",
+        "ja": "学校が休みの日にどれだけうまく生徒と家族を支えるかに",
+        "note": "depend on の相手",
+        "children": [
+         {
+          "role": "M",
+          "en": "how well",
+          "ja": "どれほどうまく",
+          "note": "疑問副詞 + 副詞"
+         },
+         {
+          "role": "S",
+          "en": "schools",
+          "ja": "学校が"
+         },
+         {
+          "role": "V",
+          "en": "support",
+          "ja": "支える"
+         },
+         {
+          "role": "O",
+          "en": "students and families",
+          "ja": "生徒と家庭を"
+         },
+         {
+          "role": "M",
+          "en": "on the day off",
+          "ja": "休みの日に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that [whether節 (S)] depends on [how well節]。that の直後に whether が来て、主語が節になる二重構造。動詞は succeeds ではなく depends が節全体の述語。",
+    "ja": "専門家は、週4日制が成功するかどうかは、休みの日に学校が生徒と家庭をどれだけうまく支えるかに大きくかかっていると述べている。",
+    "points": [
+     {
+      "label": "whether 節が主語",
+      "text": "節は1つのまとまりとして単数扱いで depends",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "how well の間接疑問",
+      "text": "on の目的語で、疑問文ではなく S + V の語順",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

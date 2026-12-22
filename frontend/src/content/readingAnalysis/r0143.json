@@ -1,0 +1,1903 @@
+{
+ "id": "r0143",
+ "paragraphs": [
+  [
+   {
+    "en": "Loneliness has been described by some health officials as a growing public health problem.",
+    "pattern": "第5文型の受動態(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Loneliness",
+      "ja": "孤独感は"
+     },
+     {
+      "role": "V",
+      "en": "has been described",
+      "ja": "表現されてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "by some health officials",
+      "ja": "一部の保健当局者によって"
+     },
+     {
+      "role": "C",
+      "en": "as a growing public health problem.",
+      "ja": "深刻化する公衆衛生上の問題として",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "大きくなりつつある",
+        "note": "problem を前から修飾する現在分詞"
+       }
+      ]
+     }
+    ],
+    "structure": "describe O as C(O を C と表現する)の受動態。O が主語になり、as 以下が補語として残る。by 以下はそう表現した人。",
+    "ja": "一部の保健当局者は、孤独を、深刻さを増す公衆衛生上の問題だと述べている。",
+    "points": [
+     {
+      "label": "have been + 過去分詞",
+      "text": "過去から今まで何度もそう言われてきた、という継続・経験",
+      "chapter": "voice"
+     },
+     {
+      "label": "describe A as B",
+      "text": "「A を B と述べる」。as の後が A の内容",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Surveys in several developed countries suggest that between a quarter and a third of adults often feel lonely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Surveys in several developed countries",
+      "ja": "いくつかの先進国の調査は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in several developed countries",
+        "ja": "いくつかの先進国で行われた",
+        "note": "Surveys を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that between a quarter and a third of adults often feel lonely.",
+      "ja": "成人の4分の1から3分の1がしばしば孤独を感じていると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "between a quarter and a third of adults",
+        "ja": "大人の4分の1から3分の1の人は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of adults",
+          "ja": "成人の",
+          "note": "割合のもとになる集団"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる"
+       },
+       {
+        "role": "C",
+        "en": "lonely",
+        "ja": "孤独に"
+       }
+      ]
+     }
+    ],
+    "structure": "S suggest [that S often feel C]。that 節の主語は between A and B of adults という数の表現で、複数扱いなので feel。",
+    "ja": "いくつかの先進国の調査によると、大人の4分の1から3分の1がたびたび孤独を感じている。",
+    "points": [
+     {
+      "label": "between A and B の分数",
+      "text": "a quarter(4分の1)と a third(3分の1)の間の割合を表し、全体で主語になる",
+      "chapter": "noun"
+     },
+     {
+      "label": "suggest の意味",
+      "text": "ここは「提案する」ではなく「示唆する」。that 節は事実を述べるので現在形 feel",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In 2018, the United Kingdom became the first country to appoint a minister responsible for loneliness, and Japan created a similar position in 2021.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In 2018,",
+      "ja": "2018年、"
+     },
+     {
+      "role": "S",
+      "en": "the United Kingdom",
+      "ja": "イギリスは"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "the first country to appoint a minister responsible for loneliness,",
+      "ja": "孤独を担当する大臣を任命した最初の国に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to appoint a minister responsible for loneliness",
+        "ja": "孤独担当の大臣を任命した",
+        "note": "the first country を修飾する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to appoint",
+          "ja": "任命すること"
+         },
+         {
+          "role": "O",
+          "en": "a minister responsible for loneliness",
+          "ja": "孤独に責任を持つ大臣を",
+          "children": [
+           {
+            "role": "M",
+            "en": "responsible for loneliness",
+            "ja": "孤独を担当する",
+            "note": "minister を後ろから修飾する形容詞句"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "Japan",
+      "ja": "日本は"
+     },
+     {
+      "role": "V",
+      "en": "created",
+      "ja": "設けた"
+     },
+     {
+      "role": "O",
+      "en": "a similar position",
+      "ja": "同様の役職を"
+     },
+     {
+      "role": "M",
+      "en": "in 2021.",
+      "ja": "2021年に"
+     }
+    ],
+    "structure": "and で英国と日本の2つの出来事を並べる。前半の to appoint は the first country を説明し、「初めて〜した国」となる。",
+    "ja": "2018年、イギリスは世界で初めて孤独担当大臣を置いた国となり、日本も2021年に同様の役職を設けた。",
+    "points": [
+     {
+      "label": "the first + 名詞 + to do",
+      "text": "「〜した最初の…」。不定詞が名詞を限定する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "形容詞句の後置修飾",
+      "text": "a minister (who is) responsible for …。責任の対象は for で示す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Loneliness is not the same as being alone.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Loneliness",
+      "ja": "孤独は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "the same as being alone.",
+      "ja": "一人でいることと同じ",
+      "children": [
+       {
+        "role": "M",
+        "en": "as being alone",
+        "ja": "一人でいることと",
+        "note": "same の比較相手",
+        "children": [
+         {
+          "role": "V",
+          "en": "being",
+          "ja": "いること",
+          "note": "前置詞 as の後の動名詞"
+         },
+         {
+          "role": "C",
+          "en": "alone",
+          "ja": "一人で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "A is not the same as B の文。lonely(さびしい感情)と alone(一人という状況)の区別がこの段落の主題。",
+    "ja": "孤独感は、一人でいることと同じではない。",
+    "points": [
+     {
+      "label": "the same as",
+      "text": "「〜と同じ」。same の前には the が付き、相手は as で示す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "being alone",
+      "text": "be 動詞を動名詞にして「一人でいること」という名詞にする",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some people live alone but feel well connected, while others feel lonely even when they are surrounded by family or coworkers.",
+    "pattern": "SV + SVC, SVC(while でつないだ対比)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "ある人々は"
+     },
+     {
+      "role": "V",
+      "en": "live",
+      "ja": "暮らす"
+     },
+     {
+      "role": "M",
+      "en": "alone",
+      "ja": "一人で"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "C",
+      "en": "well connected,",
+      "ja": "人と十分につながっていると"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの人々は"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "C",
+      "en": "lonely",
+      "ja": "孤独に"
+     },
+     {
+      "role": "M",
+      "en": "even when they are surrounded by family or coworkers.",
+      "ja": "家族や同僚に囲まれていても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even when",
+        "ja": "〜の時でさえ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "are surrounded",
+        "ja": "囲まれている",
+        "note": "受動態"
+       },
+       {
+        "role": "M",
+        "en": "by family or coworkers",
+        "ja": "家族や同僚に"
+       }
+      ]
+     }
+    ],
+    "structure": "Some people … while others … の対比。前半は live と feel の2動詞。well connected は「人間関係に恵まれている」という過去分詞の補語。",
+    "ja": "一人暮らしでも人とのつながりを十分に感じる人がいる一方、家族や同僚に囲まれていても孤独を感じる人もいる。",
+    "points": [
+     {
+      "label": "some … others …",
+      "text": "「〜する人もいれば…する人もいる」という対比の型",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "対比の while",
+      "text": "「〜する一方で」。時の「〜の間」ではない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "feel + 形容詞・分詞",
+      "text": "feel well connected は「つながりがあると感じる」。connected は補語",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Research has shown that loneliness can have serious effects on health.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "has shown",
+      "ja": "示してきた"
+     },
+     {
+      "role": "O",
+      "en": "that loneliness can have serious effects on health.",
+      "ja": "孤独が健康に深刻な影響を及ぼしうることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "loneliness",
+        "ja": "孤独は"
+       },
+       {
+        "role": "V",
+        "en": "can have",
+        "ja": "持ちうる"
+       },
+       {
+        "role": "O",
+        "en": "serious effects on health",
+        "ja": "健康への深刻な影響を",
+        "children": [
+         {
+          "role": "M",
+          "en": "on health",
+          "ja": "健康に対する",
+          "note": "effects の及ぶ先"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S has shown [that S can have O]。research は数えない名詞なので has。段落の主題文にあたる。",
+    "ja": "研究により、孤独は健康に深刻な影響を与えうることが分かっている。",
+    "points": [
+     {
+      "label": "不可算名詞 research",
+      "text": "a research や researches とは通常言わず、単数扱い",
+      "chapter": "noun"
+     },
+     {
+      "label": "have an effect on",
+      "text": "「〜に影響を及ぼす」。ここは複数の影響なので effects",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "People who are chronically lonely have a higher risk of heart disease, depression, and dementia.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People who are chronically lonely",
+      "ja": "慢性的に孤独な人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are chronically lonely",
+        "ja": "長く孤独な状態にある",
+        "note": "People を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちは"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "chronically lonely",
+          "ja": "慢性的に孤独"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "a higher risk of heart disease, depression, and dementia.",
+      "ja": "心臓病、うつ病、認知症のより高いリスクを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of heart disease, depression, and dementia",
+        "ja": "心臓病・うつ・認知症の",
+        "note": "risk の中身"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が People who … lonely と長く、述語は have。who 節の中の are と主節の have を区別する。",
+    "ja": "慢性的に孤独を感じている人は、心臓病、うつ病、認知症になるリスクが高い。",
+    "points": [
+     {
+      "label": "主格の関係代名詞 who",
+      "text": "先行詞 People は複数なので who are",
+      "chapter": "relative"
+     },
+     {
+      "label": "a higher risk",
+      "text": "比較の相手(そうでない人より)は省略されている",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "One widely cited study concluded that the health risks of long-term loneliness are comparable to those of smoking fifteen cigarettes a day.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One widely cited study",
+      "ja": "広く引用されているある研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "widely cited",
+        "ja": "広く引用されている",
+        "note": "過去分詞が study を前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "concluded",
+      "ja": "結論づけた"
+     },
+     {
+      "role": "O",
+      "en": "that the health risks of long-term loneliness are comparable to those of smoking fifteen cigarettes a day.",
+      "ja": "長期の孤独の健康リスクは1日15本の喫煙のリスクに匹敵すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the health risks of long-term loneliness",
+        "ja": "長期的な孤独の健康上の危険は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of long-term loneliness",
+          "ja": "長く続く孤独の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "comparable to those of smoking fifteen cigarettes a day",
+        "ja": "1日15本たばこを吸うリスクに匹敵する",
+        "children": [
+         {
+          "role": "M",
+          "en": "to those of smoking fifteen cigarettes a day",
+          "ja": "1日15本の喫煙のリスクに",
+          "children": [
+           {
+            "role": "M",
+            "en": "of smoking fifteen cigarettes a day",
+            "ja": "1日に15本吸うことの",
+            "note": "those にかかる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S concluded [that A are comparable to those of B]。those は the health risks の繰り返しを避ける代名詞で、リスク同士を比べている。a day は「1日につき」。",
+    "ja": "広く引用されているある研究は、長く続く孤独の健康リスクは、1日にたばこを15本吸う場合に匹敵すると結論づけた。",
+    "points": [
+     {
+      "label": "those of …",
+      "text": "前に出た複数名詞 the health risks の代用。比べる対象をそろえる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "a day の a",
+      "text": "「〜につき」を表す冠詞の用法",
+      "chapter": "article"
+     },
+     {
+      "label": "一般論の現在形",
+      "text": "concluded は過去形でも、今も当てはまる内容なので are のまま",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Scientists believe that loneliness causes long-term stress, which can damage the body over time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that loneliness causes long-term stress, which can damage the body over time.",
+      "ja": "孤独が長期のストレスを生み、それがやがて体を傷つけうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "loneliness",
+        "ja": "孤独が"
+       },
+       {
+        "role": "V",
+        "en": "causes",
+        "ja": "引き起こす"
+       },
+       {
+        "role": "O",
+        "en": "long-term stress",
+        "ja": "長く続くストレスを"
+       },
+       {
+        "role": "M",
+        "en": "which can damage the body over time",
+        "ja": "そしてそれが時間とともに体を傷つけうる",
+        "note": "stress を先行詞とする非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それ(ストレス)は"
+         },
+         {
+          "role": "V",
+          "en": "can damage",
+          "ja": "損なうことがある"
+         },
+         {
+          "role": "O",
+          "en": "the body",
+          "ja": "体を"
+         },
+         {
+          "role": "M",
+          "en": "over time",
+          "ja": "時間をかけて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S believe [that S causes O, which V O]。which はコンマの後にあり、stress に説明を足して「孤独→ストレス→体への害」の因果の流れを作る。",
+    "ja": "科学者は、孤独は慢性的なストレスを生み、そのストレスが長い間に体をむしばむと考えている。",
+    "points": [
+     {
+      "label": "非制限用法の which",
+      "text": "「そしてそれは」と前から順に読める",
+      "chapter": "relative"
+     },
+     {
+      "label": "over time",
+      "text": "「時間がたつうちに」。すぐではなく少しずつという含み",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Loneliness also appears to affect behavior in ways that harm health.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Loneliness",
+      "ja": "孤独は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "appears to affect",
+      "ja": "影響するようだ"
+     },
+     {
+      "role": "O",
+      "en": "behavior",
+      "ja": "行動に"
+     },
+     {
+      "role": "M",
+      "en": "in ways that harm health.",
+      "ja": "健康を害するような形で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that harm health",
+        "ja": "健康を損なう",
+        "note": "ways を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それ(そのやり方)が"
+         },
+         {
+          "role": "V",
+          "en": "harm",
+          "ja": "害する"
+         },
+         {
+          "role": "O",
+          "en": "health",
+          "ja": "健康を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "appear to do をまとめて述語と読む。in ways that … は「〜するようなやり方で」。",
+    "ja": "孤独はまた、健康を害する方向に行動にも影響を与えるようである。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜するように見える」。断定を避ける表現",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "in ways that V",
+      "text": "way に関係詞節が付き、影響の仕方を説明する",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Lonely people are more likely to sleep poorly, exercise less, and have unhealthy diets, which can increase their risk of illness.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lonely people",
+      "ja": "孤独な人は"
+     },
+     {
+      "role": "V",
+      "en": "are more likely to sleep poorly, exercise less, and have unhealthy diets,",
+      "ja": "よく眠れず、運動せず、不健康な食事をする傾向が強い",
+      "children": [
+       {
+        "role": "V",
+        "en": "are more likely to",
+        "ja": "〜する可能性がより高い"
+       },
+       {
+        "role": "V",
+        "en": "sleep",
+        "ja": "眠る"
+       },
+       {
+        "role": "M",
+        "en": "poorly",
+        "ja": "質が悪く"
+       },
+       {
+        "role": "V",
+        "en": "exercise",
+        "ja": "運動する"
+       },
+       {
+        "role": "M",
+        "en": "less",
+        "ja": "より少なく"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "(食事を)とる"
+       },
+       {
+        "role": "O",
+        "en": "unhealthy diets",
+        "ja": "不健康な食事を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which can increase their risk of illness.",
+      "ja": "それが病気のリスクを高めうる",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは",
+        "note": "前の内容全体を指す"
+       },
+       {
+        "role": "V",
+        "en": "can increase",
+        "ja": "高めることがある"
+       },
+       {
+        "role": "O",
+        "en": "their risk of illness",
+        "ja": "彼らの病気のリスクを"
+       }
+      ]
+     }
+    ],
+    "structure": "are more likely to の後に sleep / exercise / have の3つの原形が並ぶ。コンマ後の which は直前の名詞ではなく、3つの行動全体を受ける。",
+    "ja": "孤独な人は、睡眠の質が悪く、運動が少なく、食生活が乱れがちで、それが病気のリスクを高めることがある。",
+    "points": [
+     {
+      "label": "be more likely to do",
+      "text": "「〜しやすい」。比べる相手は孤独でない人",
+      "chapter": "comparison"
+     },
+     {
+      "label": "前の節を受ける which",
+      "text": "コンマ+which が文の内容を先行詞にする用法",
+      "chapter": "relative"
+     },
+     {
+      "label": "A, B, and C の原形の並列",
+      "text": "to は最初の sleep の前にだけ置き、後は原形を並べる",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Although loneliness is often associated with elderly people, young adults may actually be at greater risk.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although loneliness is often associated with elderly people,",
+      "ja": "孤独はよく高齢者と結びつけられるが、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Although",
+        "ja": "〜だけれども"
+       },
+       {
+        "role": "S",
+        "en": "loneliness",
+        "ja": "孤独は"
+       },
+       {
+        "role": "V",
+        "en": "is often associated",
+        "ja": "しばしば結びつけられる"
+       },
+       {
+        "role": "M",
+        "en": "with elderly people",
+        "ja": "高齢者と"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "young adults",
+      "ja": "若い成人は"
+     },
+     {
+      "role": "V",
+      "en": "may actually be",
+      "ja": "実は〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "at greater risk.",
+      "ja": "より大きな危険にさらされて"
+     }
+    ],
+    "structure": "Although 節で一般的な見方を認めてから、主節で意外な事実を示す。at greater risk は前置詞句が補語になっている。",
+    "ja": "孤独は高齢者の問題と考えられがちだが、実は若者のほうが危険が大きいかもしれない。",
+    "points": [
+     {
+      "label": "be associated with",
+      "text": "「〜と結びつけて考えられる」",
+      "chapter": "voice"
+     },
+     {
+      "label": "at risk",
+      "text": "「危険にさらされて」。前置詞句が形容詞の働きをする",
+      "chapter": "preposition"
+     },
+     {
+      "label": "actually",
+      "text": "予想に反する内容を示す合図",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Several surveys have found that people in their late teens and twenties report feeling lonely more often than older adults.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several surveys",
+      "ja": "いくつかの調査は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that people in their late teens and twenties report feeling lonely more often than older adults.",
+      "ja": "10代後半と20代の人は、年上の大人より頻繁に孤独を感じると報告すると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people in their late teens and twenties",
+        "ja": "10代後半と20代の人々は",
+        "children": [
+         {
+          "role": "M",
+          "en": "in their late teens and twenties",
+          "ja": "10代後半から20代の",
+          "note": "people を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "report",
+        "ja": "申告する"
+       },
+       {
+        "role": "O",
+        "en": "feeling lonely",
+        "ja": "孤独を感じることを",
+        "note": "report の目的語の動名詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "feeling",
+          "ja": "感じること"
+         },
+         {
+          "role": "C",
+          "en": "lonely",
+          "ja": "孤独に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "more often than older adults",
+        "ja": "年長の大人より頻繁に"
+       }
+      ]
+     }
+    ],
+    "structure": "have found [that S report doing … more often than …]。比較の相手は older adults。",
+    "ja": "いくつかの調査では、10代後半や20代の人は、年長の世代よりも頻繁に孤独を感じると答えていることが分かった。",
+    "points": [
+     {
+      "label": "in one's + 年代の複数形",
+      "text": "in their twenties で「20代の」",
+      "chapter": "noun"
+     },
+     {
+      "label": "report + 動名詞",
+      "text": "「〜したと報告する」。to 不定詞は使わない",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers suggest that social media may play a role, as it can replace face-to-face contact and encourage people to compare themselves with others.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that social media may play a role, as it can replace face-to-face contact and encourage people to compare themselves with others.",
+      "ja": "SNS が対面の交流に取って代わり他人との比較を促すため、一因かもしれないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "social media",
+        "ja": "ソーシャルメディアは"
+       },
+       {
+        "role": "V",
+        "en": "may play",
+        "ja": "果たしているかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "a role",
+        "ja": "一定の役割を"
+       },
+       {
+        "role": "M",
+        "en": "as it can replace face-to-face contact and encourage people to compare themselves with others",
+        "ja": "というのも、それは対面の接触に取って代わり、人に自分を他人と比べさせうるからだ",
+        "note": "理由を表す as 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それ(SNS)は"
+         },
+         {
+          "role": "V",
+          "en": "can replace",
+          "ja": "取って代わることがある"
+         },
+         {
+          "role": "O",
+          "en": "face-to-face contact",
+          "ja": "直接会う交流に"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "encourage",
+          "ja": "促す"
+         },
+         {
+          "role": "O",
+          "en": "people",
+          "ja": "人々に"
+         },
+         {
+          "role": "C",
+          "en": "to compare themselves with others",
+          "ja": "自分を他人と比べるように"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S may play a role, as S can V … and V …]。encourage people to compare は「encourage + O + to do」の形。",
+    "ja": "ソーシャルメディアは直接の交流の代わりになり、他人と自分を比べることを促すため、一因かもしれないと考える研究者もいる。",
+    "points": [
+     {
+      "label": "encourage O to do",
+      "text": "「O が〜するように促す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "compare A with B",
+      "text": "ここの A は themselves。主語が people なので再帰代名詞",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "理由の as",
+      "text": "「〜ので」。「〜するにつれて」の as と区別する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Others point to the fact that young adults frequently move for study or work, leaving their friends and families behind.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "別の研究者は"
+     },
+     {
+      "role": "V",
+      "en": "point to",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "the fact that young adults frequently move for study or work,",
+      "ja": "若者は勉学や仕事のためによく引っ越すという事実を",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that young adults frequently move for study or work",
+        "ja": "若者が学業や仕事で頻繁に転居するという",
+        "note": "the fact の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "S",
+          "en": "young adults",
+          "ja": "若い大人が"
+         },
+         {
+          "role": "M",
+          "en": "frequently",
+          "ja": "頻繁に"
+         },
+         {
+          "role": "V",
+          "en": "move",
+          "ja": "引っ越す"
+         },
+         {
+          "role": "M",
+          "en": "for study or work",
+          "ja": "勉学や仕事のために"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leaving their friends and families behind.",
+      "ja": "友人や家族を後に残して",
+      "note": "付帯状況の分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "残していく"
+       },
+       {
+        "role": "O",
+        "en": "their friends and families",
+        "ja": "友人や家族を"
+       },
+       {
+        "role": "M",
+        "en": "behind",
+        "ja": "後ろに"
+       }
+      ]
+     }
+    ],
+    "structure": "Others は Other researchers のこと。the fact that 節の that は関係代名詞ではなく同格で、節の中に欠けた要素がない。leaving … behind は引っ越しに伴う結果。",
+    "ja": "また、若者は進学や就職でたびたび転居し、友人や家族と離れることになる、という点を指摘する研究者もいる。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "the fact that S V は「S が V するという事実」。that の後が完全な文になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "leave … behind",
+      "text": "「〜を後に残していく」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Changes in the way people work may also contribute.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Changes in the way people work",
+      "ja": "人々の働き方の変化も",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the way people work",
+        "ja": "人の働き方における",
+        "note": "Changes を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "people work",
+          "ja": "人々が働く",
+          "note": "the way を修飾する節(関係副詞の省略)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may also contribute.",
+      "ja": "一因かもしれない"
+     }
+    ],
+    "structure": "主語が Changes in the way people work と長く、述語は may also contribute だけ。contribute の後の to the problem が省かれている。",
+    "ja": "働き方の変化も、その一因かもしれない。",
+    "points": [
+     {
+      "label": "the way S V",
+      "text": "「S が V する仕方」。the way how とは言わない",
+      "chapter": "relative"
+     },
+     {
+      "label": "自動詞の contribute",
+      "text": "何の一因かは文脈(若者の孤独)から補う",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "As more people work from home, some miss the casual conversations that once took place in offices and find it harder to build friendships with colleagues.",
+    "pattern": "SVO + SVOC",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As more people work from home,",
+      "ja": "在宅勤務の人が増えるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "more people",
+        "ja": "より多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "働く"
+       },
+       {
+        "role": "M",
+        "en": "from home",
+        "ja": "自宅から"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "miss",
+      "ja": "恋しく思う(欠いている)"
+     },
+     {
+      "role": "O",
+      "en": "the casual conversations that once took place in offices",
+      "ja": "かつて職場で交わされた気軽な会話を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that once took place in offices",
+        "ja": "以前はオフィスで行われていた",
+        "note": "conversations を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それは"
+         },
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつて"
+         },
+         {
+          "role": "V",
+          "en": "took place",
+          "ja": "行われた"
+         },
+         {
+          "role": "M",
+          "en": "in offices",
+          "ja": "職場で"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "感じる"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを",
+      "note": "後ろの to 以下を指す形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "harder",
+      "ja": "より難しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to build friendships with colleagues.",
+      "ja": "同僚と友情を築くことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to build",
+        "ja": "築くこと"
+       },
+       {
+        "role": "O",
+        "en": "friendships",
+        "ja": "友人関係を"
+       },
+       {
+        "role": "M",
+        "en": "with colleagues",
+        "ja": "同僚との"
+       }
+      ]
+     }
+    ],
+    "structure": "some は some people。miss … と find it harder to … の2つの述語が並ぶ。it は形式目的語で、本当の目的語は文末の to 不定詞。",
+    "ja": "在宅で働く人が増えるにつれ、かつて職場で交わされた何気ない会話を恋しく思い、同僚と親しくなりにくいと感じる人もいる。",
+    "points": [
+     {
+      "label": "find it + 形容詞 + to do",
+      "text": "「〜するのが…だと分かる」。it を「それ」と訳さない",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "比例の as",
+      "text": "「〜するにつれて」。more people と一緒に変化を表す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Rising housing costs have also made it harder for young people to live near friends and family.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Rising housing costs",
+      "ja": "上がり続ける住居費は",
+      "children": [
+       {
+        "role": "M",
+        "en": "Rising",
+        "ja": "上昇する",
+        "note": "costs を修飾する現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have also made",
+      "ja": "また〜にしてきた"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "harder",
+      "ja": "より難しく"
+     },
+     {
+      "role": "M",
+      "en": "for young people",
+      "ja": "若者にとって",
+      "note": "不定詞の意味上の主語"
+     },
+     {
+      "role": "真O",
+      "en": "to live near friends and family.",
+      "ja": "友人や家族の近くに住むことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to live",
+        "ja": "住むこと"
+       },
+       {
+        "role": "M",
+        "en": "near friends and family",
+        "ja": "友人や家族の近くに"
+       }
+      ]
+     }
+    ],
+    "structure": "make it harder for A to do(A が〜するのを難しくする)の形。it は後ろの to live … を先取りし、for young people が「誰が住むのか」を示す。",
+    "ja": "住居費の高騰も、若者が友人や家族の近くに住むことを難しくしている。",
+    "points": [
+     {
+      "label": "make it C for A to do",
+      "text": "形式目的語の代表的な型。for A が to の主語になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "have made(継続)",
+      "text": "以前から今まで難しくなり続けていることを表す",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Governments and communities are trying various approaches.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments and communities",
+      "ja": "政府や地域社会は"
+     },
+     {
+      "role": "V",
+      "en": "are trying",
+      "ja": "試している"
+     },
+     {
+      "role": "O",
+      "en": "various approaches.",
+      "ja": "さまざまな取り組みを"
+     }
+    ],
+    "structure": "第4段落の主題文。以下の文で具体的な取り組みが紹介される。",
+    "ja": "各国の政府や地域社会は、さまざまな対策を試みている。",
+    "points": [
+     {
+      "label": "現在進行形",
+      "text": "取り組みが今まさに続いている途中であることを表す",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Some doctors in the United Kingdom now practice \"social prescribing,\" referring lonely patients to activities such as gardening groups, art classes, or volunteer work rather than prescribing medicine.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some doctors in the United Kingdom",
+      "ja": "英国の一部の医師は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the United Kingdom",
+        "ja": "英国の",
+        "note": "doctors を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "practice",
+      "ja": "実践している"
+     },
+     {
+      "role": "O",
+      "en": "\"social prescribing,\"",
+      "ja": "「社会的処方」を"
+     },
+     {
+      "role": "M",
+      "en": "referring lonely patients to activities such as gardening groups, art classes, or volunteer work rather than prescribing medicine.",
+      "ja": "薬を処方するのではなく、園芸サークルや美術教室、ボランティアなどの活動を孤独な患者に紹介して",
+      "note": "social prescribing の内容を説明する分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "referring",
+        "ja": "紹介する"
+       },
+       {
+        "role": "O",
+        "en": "lonely patients",
+        "ja": "孤独な患者を"
+       },
+       {
+        "role": "M",
+        "en": "to activities such as gardening groups, art classes, or volunteer work",
+        "ja": "園芸の会、美術の授業、ボランティアなどの活動へ",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as gardening groups, art classes, or volunteer work",
+          "ja": "〜のような",
+          "note": "activities の具体例"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than prescribing medicine",
+        "ja": "薬を処方するのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "prescribing",
+          "ja": "処方すること"
+         },
+         {
+          "role": "O",
+          "en": "medicine",
+          "ja": "薬を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S practice O, referring A to B rather than doing。分詞構文以下が「社会的処方とは何か」の説明になっている。",
+    "ja": "イギリスの一部の医師は現在「社会的処方」を行い、孤独な患者に薬を出す代わりに、園芸サークルや美術教室、ボランティアといった活動を紹介している。",
+    "points": [
+     {
+      "label": "refer A to B",
+      "text": "「A(患者)を B に紹介する」。「言及する」の refer to とは形が違う",
+      "chapter": "verb"
+     },
+     {
+      "label": "rather than + 動名詞",
+      "text": "「〜するのではなく」。referring と対になる形で prescribing",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Early evaluations suggest that these programs can improve well-being and reduce visits to doctors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early evaluations",
+      "ja": "初期の評価は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that these programs can improve well-being and reduce visits to doctors.",
+      "ja": "こうした取り組みが幸福感を高め、通院を減らせると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "these programs",
+        "ja": "これらの取り組みは"
+       },
+       {
+        "role": "V",
+        "en": "can improve",
+        "ja": "向上させうる"
+       },
+       {
+        "role": "O",
+        "en": "well-being",
+        "ja": "心身の健康を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "visits to doctors",
+        "ja": "医者への受診を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to doctors",
+          "ja": "医者への",
+          "note": "visits の行き先"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S can V O and V O]。reduce の前の can は省略。",
+    "ja": "初期の評価では、こうした取り組みは心身の健康状態を改善し、通院の回数を減らせることが示唆されている。",
+    "points": [
+     {
+      "label": "Early の意味",
+      "text": "「初期段階の」評価なので、結論はまだ確定ではないという含み",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Experts emphasize, however, that loneliness is about the quality of relationships, not simply the number of people we meet, so programs must help people form meaningful connections.",
+    "pattern": "SVO + SVOC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "emphasize,",
+      "ja": "強調する"
+     },
+     {
+      "role": "挿入",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "O",
+      "en": "that loneliness is about the quality of relationships, not simply the number of people we meet,",
+      "ja": "孤独は単に会う人の数ではなく関係の質の問題だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "loneliness",
+        "ja": "孤独は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "M",
+        "en": "about the quality of relationships",
+        "ja": "人間関係の質に関すること"
+       },
+       {
+        "role": "M",
+        "en": "not simply the number of people we meet",
+        "ja": "単に会う人の数ではなく",
+        "children": [
+         {
+          "role": "M",
+          "en": "we meet",
+          "ja": "私たちが会う",
+          "note": "people を修飾(目的格の関係代名詞の省略)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "programs",
+      "ja": "取り組みは"
+     },
+     {
+      "role": "V",
+      "en": "must help",
+      "ja": "手助けしなければならない"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人々が"
+     },
+     {
+      "role": "C",
+      "en": "form meaningful connections.",
+      "ja": "意味のあるつながりを築くように",
+      "children": [
+       {
+        "role": "V",
+        "en": "form",
+        "ja": "築く"
+       },
+       {
+        "role": "O",
+        "en": "meaningful connections",
+        "ja": "中身のあるつながりを"
+       }
+      ]
+     }
+    ],
+    "structure": "however を挟んで Experts emphasize [that …], so S must help O do と続く。be about A, not B は「A の問題であって B ではない」。",
+    "ja": "しかし専門家は、孤独は単に出会う人の数ではなく人間関係の質の問題であるため、取り組みは人々が意味のあるつながりを作れるよう支援するものでなければならない、と強調している。",
+    "points": [
+     {
+      "label": "help + O + 原形",
+      "text": "help people form は「人々が築くのを助ける」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "people (whom) we meet。名詞の直後に S V が来たら省略を疑う",
+      "chapter": "relative"
+     },
+     {
+      "label": "結果の so",
+      "text": "「だから」。前の理由から必要な対応を導く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some cities have also redesigned public spaces to encourage people to interact, for example by placing benches facing each other and creating shared community gardens.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have also redesigned",
+      "ja": "また設計し直してきた"
+     },
+     {
+      "role": "O",
+      "en": "public spaces",
+      "ja": "公共の空間を"
+     },
+     {
+      "role": "M",
+      "en": "to encourage people to interact,",
+      "ja": "人々の交流を促すために",
+      "note": "目的の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to encourage",
+        "ja": "促すために"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々に"
+       },
+       {
+        "role": "C",
+        "en": "to interact",
+        "ja": "交流するように"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for example by placing benches facing each other and creating shared community gardens.",
+      "ja": "たとえばベンチを向かい合わせに置いたり、共同の庭を作ったりして",
+      "children": [
+       {
+        "role": "M",
+        "en": "for example",
+        "ja": "たとえば"
+       },
+       {
+        "role": "M",
+        "en": "by placing benches facing each other and creating shared community gardens",
+        "ja": "ベンチを向かい合わせに置き、共同菜園を作ることで",
+        "children": [
+         {
+          "role": "V",
+          "en": "placing",
+          "ja": "置くこと"
+         },
+         {
+          "role": "O",
+          "en": "benches",
+          "ja": "ベンチを"
+         },
+         {
+          "role": "C",
+          "en": "facing each other",
+          "ja": "互いに向き合うように"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "creating",
+          "ja": "作ること"
+         },
+         {
+          "role": "O",
+          "en": "shared community gardens",
+          "ja": "共用の地域の庭を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have redesigned O to encourage people to interact が中心。by の後に placing と creating の2つの動名詞が並び、方法を示す。",
+    "ja": "人々の交流を促すために公共の場を作り直した都市もあり、たとえばベンチを向かい合わせに配置したり、共同で使う庭を設けたりしている。",
+    "points": [
+     {
+      "label": "by doing",
+      "text": "「〜することによって」。手段を表す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "place O doing",
+      "text": "benches が facing の状態になるように置く、という形",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

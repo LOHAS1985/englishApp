@@ -1,0 +1,789 @@
+{
+ "id": "r0105",
+ "paragraphs": [
+  [
+   {
+    "en": "For decades, many consumers simply threw away broken electronics and bought new ones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For decades,",
+      "ja": "何十年もの間"
+     },
+     {
+      "role": "S",
+      "en": "many consumers",
+      "ja": "多くの消費者は"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "ただ"
+     },
+     {
+      "role": "V",
+      "en": "threw away",
+      "ja": "捨てた"
+     },
+     {
+      "role": "O",
+      "en": "broken electronics",
+      "ja": "壊れた電子機器を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの動詞を並べる"
+     },
+     {
+      "role": "V",
+      "en": "bought",
+      "ja": "買った"
+     },
+     {
+      "role": "O",
+      "en": "new ones.",
+      "ja": "新しいものを"
+     }
+    ],
+    "structure": "主語を共有する threw away と bought の並列。ones は electronics の代わり。",
+    "ja": "何十年もの間、多くの消費者は壊れた電子機器をただ捨てて、新しいものを買ってきた。",
+    "points": [
+     {
+      "label": "過去の習慣",
+      "text": "For decades + 過去形で「何十年も〜していた(今は変わりつつある)」",
+      "chapter": "tense"
+     },
+     {
+      "label": "代名詞 ones",
+      "text": "同じ種類の複数の名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Repairing an item was often more expensive than replacing it, and manufacturers made products that were difficult to open.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Repairing an item",
+      "ja": "品物を修理することは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Repairing",
+        "ja": "修理すること"
+       },
+       {
+        "role": "O",
+        "en": "an item",
+        "ja": "品物を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was often",
+      "ja": "しばしば〜だった"
+     },
+     {
+      "role": "C",
+      "en": "more expensive than replacing it,",
+      "ja": "買い替えるより高くつく",
+      "children": [
+       {
+        "role": "M",
+        "en": "than replacing it",
+        "ja": "それを取り替えるより",
+        "note": "動名詞同士の比較"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "manufacturers",
+      "ja": "製造業者は"
+     },
+     {
+      "role": "V",
+      "en": "made",
+      "ja": "作った"
+     },
+     {
+      "role": "O",
+      "en": "products that were difficult to open.",
+      "ja": "開けにくい製品を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that were difficult to open",
+        "ja": "開けるのが難しい",
+        "note": "products を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その製品は)"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "〜だった"
+         },
+         {
+          "role": "C",
+          "en": "difficult to open",
+          "ja": "開けるのが難しい"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "比較しているのは Repairing と replacing という動名詞同士。後半の that 節は関係代名詞節。",
+    "ja": "品物は修理するより買い替えるほうが安く済むことが多く、製造業者も開けにくい製品を作っていた。",
+    "points": [
+     {
+      "label": "比較の対象をそろえる",
+      "text": "than の後も同じ形の replacing にする",
+      "chapter": "comparison"
+     },
+     {
+      "label": "difficult to open",
+      "text": "to open の目的語は主語の products(open them)にあたる",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Recently, however, a \"right to repair\" movement has gained momentum.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently,",
+      "ja": "最近は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "a \"right to repair\" movement",
+      "ja": "「修理する権利」の運動が",
+      "children": [
+       {
+        "role": "M",
+        "en": "\"right to repair\"",
+        "ja": "修理する権利の",
+        "note": "movement の内容"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has gained",
+      "ja": "得てきた"
+     },
+     {
+      "role": "O",
+      "en": "momentum.",
+      "ja": "勢いを"
+     }
+    ],
+    "structure": "However が過去の状況との対比を示し、現在完了で新しい流れを述べる。",
+    "ja": "しかし最近、「修理する権利」を求める運動が勢いを増している。",
+    "points": [
+     {
+      "label": "gain momentum",
+      "text": "「勢いがつく」。momentum は不可算で冠詞なし",
+      "chapter": "noun"
+     },
+     {
+      "label": "recently + 現在完了",
+      "text": "最近起きて今も続く動き",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Activists argue that consumers should be able to fix the products they own, and several governments have passed laws requiring manufacturers to sell spare parts and provide repair manuals.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Activists",
+      "ja": "活動家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that consumers should be able to fix the products they own,",
+      "ja": "消費者は自分の持っている製品を直せるべきだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "consumers",
+        "ja": "消費者は"
+       },
+       {
+        "role": "V",
+        "en": "should be able to fix",
+        "ja": "直せるべきだ"
+       },
+       {
+        "role": "O",
+        "en": "the products they own",
+        "ja": "自分が所有する製品を",
+        "children": [
+         {
+          "role": "M",
+          "en": "they own",
+          "ja": "彼らが持っている",
+          "note": "目的格の関係代名詞の省略",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "彼らが"
+           },
+           {
+            "role": "V",
+            "en": "own",
+            "ja": "所有する"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして",
+      "note": "2つの文を並べる"
+     },
+     {
+      "role": "S",
+      "en": "several governments",
+      "ja": "いくつかの政府は"
+     },
+     {
+      "role": "V",
+      "en": "have passed",
+      "ja": "可決した"
+     },
+     {
+      "role": "O",
+      "en": "laws requiring manufacturers to sell spare parts and provide repair manuals.",
+      "ja": "製造業者に予備部品の販売と修理手引書の提供を義務づける法律を",
+      "children": [
+       {
+        "role": "M",
+        "en": "requiring manufacturers to sell spare parts and provide repair manuals",
+        "ja": "製造者に〜を義務づける",
+        "note": "現在分詞が laws を後ろから修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "requiring",
+          "ja": "要求する"
+         },
+         {
+          "role": "O",
+          "en": "manufacturers",
+          "ja": "製造業者に"
+         },
+         {
+          "role": "C",
+          "en": "to sell spare parts and provide repair manuals",
+          "ja": "部品を売り、手引書を提供することを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and は that 節の続きではなく、新しい主語 several governments の文をつなぐ。laws requiring は require O to do が分詞になった形で、sell と provide が to を共有。",
+    "ja": "活動家は、消費者は自分の持ち物を自分で直せるべきだと主張しており、いくつかの国では、製造業者に交換部品の販売と修理マニュアルの提供を義務づける法律が成立している。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "the products (that) they own。名詞の後に S + V が続く",
+      "chapter": "relative"
+     },
+     {
+      "label": "should be able to",
+      "text": "can は助動詞の後に置けないので be able to にする",
+      "chapter": "modal"
+     },
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "laws requiring … は laws that require … と同じ",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters say these laws will reduce electronic waste and save consumers money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "these laws will reduce electronic waste and save consumers money.",
+      "ja": "これらの法律は電子ごみを減らし、消費者のお金を節約すると",
+      "note": "that 省略の名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "these laws",
+        "ja": "これらの法律は"
+       },
+       {
+        "role": "V",
+        "en": "will reduce",
+        "ja": "減らすだろう"
+       },
+       {
+        "role": "O",
+        "en": "electronic waste",
+        "ja": "電子ごみを"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "save",
+        "ja": "節約させる"
+       },
+       {
+        "role": "O1",
+        "en": "consumers",
+        "ja": "消費者に"
+       },
+       {
+        "role": "O2",
+        "en": "money",
+        "ja": "お金を"
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の節では、will が reduce と save の両方にかかる。save は「人 お金」の二重目的語を取る。",
+    "ja": "支持者は、こうした法律は電子ごみを減らし、消費者の出費も抑えると述べている。",
+    "points": [
+     {
+      "label": "save O1 O2",
+      "text": "「人に〜を節約させる」。第4文型で、消費者とお金の順が決まっている",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Manufacturers, on the other hand, have raised concerns.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Manufacturers,",
+      "ja": "製造業者は"
+     },
+     {
+      "role": "M",
+      "en": "on the other hand,",
+      "ja": "一方で"
+     },
+     {
+      "role": "V",
+      "en": "have raised",
+      "ja": "提起している"
+     },
+     {
+      "role": "O",
+      "en": "concerns.",
+      "ja": "懸念を"
+     }
+    ],
+    "structure": "on the other hand が支持者との対比を示す。concerns の中身は次の文。",
+    "ja": "一方、製造業者は懸念を示している。",
+    "points": [
+     {
+      "label": "raise concerns",
+      "text": "「懸念を表明する」。raise は他動詞で、rise(上がる)と区別する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "They argue that unauthorized repairs could damage devices or create safety risks, such as batteries catching fire.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that unauthorized repairs could damage devices or create safety risks, such as batteries catching fire.",
+      "ja": "無認可の修理は機器を壊したり、電池の発火のような安全上の危険を生んだりしかねないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "unauthorized repairs",
+        "ja": "認められていない修理は"
+       },
+       {
+        "role": "V",
+        "en": "could damage",
+        "ja": "壊すかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "devices",
+        "ja": "機器を"
+       },
+       {
+        "role": "接",
+        "en": "or",
+        "ja": "あるいは"
+       },
+       {
+        "role": "V",
+        "en": "create",
+        "ja": "生むかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "safety risks",
+        "ja": "安全上の危険を"
+       },
+       {
+        "role": "M",
+        "en": "such as batteries catching fire",
+        "ja": "たとえば電池が発火することなど",
+        "note": "risks の例",
+        "children": [
+         {
+          "role": "S",
+          "en": "batteries",
+          "ja": "電池が",
+          "note": "動名詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "catching",
+          "ja": "(火が)つくこと"
+         },
+         {
+          "role": "O",
+          "en": "fire",
+          "ja": "火を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "could が damage と create の両方にかかる。such as の後は「名詞 + -ing」で「電池が発火すること」。",
+    "ja": "彼らは、認定を受けていない修理は機器の破損を招いたり、バッテリーの発火などの安全上の危険を生んだりするおそれがあると主張する。",
+    "points": [
+     {
+      "label": "動名詞の意味上の主語",
+      "text": "batteries catching fire は「発火している電池」より「電池が火を出すこと」と読む",
+      "chapter": "gerund"
+     },
+     {
+      "label": "could の控えめな推量",
+      "text": "必ずではないが起こりうるという言い方",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these objections, the movement appears to be growing.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these objections,",
+      "ja": "こうした反対にもかかわらず"
+     },
+     {
+      "role": "S",
+      "en": "the movement",
+      "ja": "その運動は"
+     },
+     {
+      "role": "V",
+      "en": "appears to be growing.",
+      "ja": "拡大しているように見える"
+     }
+    ],
+    "structure": "appear to be -ing で「〜しているようだ」と現在進行中の様子を控えめに述べる。",
+    "ja": "こうした反対があるにもかかわらず、この運動は拡大しているようだ。",
+    "points": [
+     {
+      "label": "despite + 名詞",
+      "text": "前置詞なので後ろは節でなく名詞。although との違い",
+      "chapter": "preposition"
+     },
+     {
+      "label": "進行形の不定詞",
+      "text": "to be growing は「今まさに広がりつつある」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Repair cafés, where volunteers help people fix items for free, have opened in many cities.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Repair cafés,",
+      "ja": "リペアカフェは"
+     },
+     {
+      "role": "M",
+      "en": "where volunteers help people fix items for free,",
+      "ja": "そこではボランティアが無料で修理を手伝う",
+      "note": "cafés を補足する関係副詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "volunteers",
+        "ja": "ボランティアが"
+       },
+       {
+        "role": "V",
+        "en": "help",
+        "ja": "手伝う"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "C",
+        "en": "fix items",
+        "ja": "物を直すのを"
+       },
+       {
+        "role": "M",
+        "en": "for free",
+        "ja": "無料で"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have opened",
+      "ja": "開かれた"
+     },
+     {
+      "role": "M",
+      "en": "in many cities.",
+      "ja": "多くの都市で"
+     }
+    ],
+    "structure": "主語 Repair cafés と述語 have opened の間に where 節が挟まる。節内は help O 原形。",
+    "ja": "ボランティアが無料で物の修理を手伝う「リペアカフェ」が、多くの都市に開かれている。",
+    "points": [
+     {
+      "label": "help O do",
+      "text": "help の後の動詞は to なしの原形でもよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "非制限用法の where",
+      "text": "場所の説明を足すだけで、cafés の範囲は絞らない",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Organizers say that the cafés do more than save money; they also strengthen communities, as participants learn practical skills and share knowledge with their neighbors.",
+    "pattern": "SVO; SVO(セミコロンによる並列)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Organizers",
+      "ja": "主催者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the cafés do more than save money;",
+      "ja": "カフェはお金の節約以上のことをすると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the cafés",
+        "ja": "カフェは"
+       },
+       {
+        "role": "V",
+        "en": "do",
+        "ja": "する"
+       },
+       {
+        "role": "O",
+        "en": "more than save money",
+        "ja": "お金の節約より多くのこと",
+        "children": [
+         {
+          "role": "M",
+          "en": "than save money",
+          "ja": "お金を節約するより",
+          "note": "than の後の原形"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは",
+      "note": "セミコロン以下の独立した節"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "strengthen",
+      "ja": "強める"
+     },
+     {
+      "role": "O",
+      "en": "communities,",
+      "ja": "地域社会を"
+     },
+     {
+      "role": "M",
+      "en": "as participants learn practical skills and share knowledge with their neighbors.",
+      "ja": "参加者が実用的な技能を学び、近所の人と知識を分かち合うので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜するので"
+       },
+       {
+        "role": "S",
+        "en": "participants",
+        "ja": "参加者は"
+       },
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "学ぶ"
+       },
+       {
+        "role": "O",
+        "en": "practical skills",
+        "ja": "実用的な技能を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "share",
+        "ja": "分かち合う"
+       },
+       {
+        "role": "O",
+        "en": "knowledge",
+        "ja": "知識を"
+       },
+       {
+        "role": "M",
+        "en": "with their neighbors",
+        "ja": "近所の人と"
+       }
+      ]
+     }
+    ],
+    "structure": "セミコロンで結んだ2つの文。前半の「お金以上のこと」の内容を後半が説明する。as 節はその理由。",
+    "ja": "主催者によると、こうしたカフェはお金の節約にとどまらず、参加者が実用的な技能を身につけ、近所の人と知識を分かち合うことで、地域のつながりも強めている。",
+    "points": [
+     {
+      "label": "do more than + 原形",
+      "text": "「〜する以上のことをする」。do があるので than の後は原形 save",
+      "chapter": "comparison"
+     },
+     {
+      "label": "セミコロン",
+      "text": "接続詞なしで関係の深い2つの文をつなぐ",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "id": "r0107",
+ "paragraphs": [
+  [
+   {
+    "en": "Plant-based meat products, which are designed to look and taste like real meat, have become widely available in supermarkets and restaurants.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Plant-based meat products,",
+      "ja": "植物由来の代替肉製品は"
+     },
+     {
+      "role": "M",
+      "en": "which are designed to look and taste like real meat,",
+      "ja": "それは本物の肉のような見た目と味になるよう作られているが",
+      "note": "主語に説明を足す非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは",
+        "note": "主格の関係代名詞"
+       },
+       {
+        "role": "V",
+        "en": "are designed",
+        "ja": "設計されている"
+       },
+       {
+        "role": "M",
+        "en": "to look and taste like real meat",
+        "ja": "本物の肉のように見え、味がするように",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to look and taste",
+          "ja": "〜に見え、〜の味がするように"
+         },
+         {
+          "role": "M",
+          "en": "like real meat",
+          "ja": "本物の肉のように",
+          "note": "2つの動詞に共通"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "widely available",
+      "ja": "広く手に入る状態に"
+     },
+     {
+      "role": "M",
+      "en": "in supermarkets and restaurants.",
+      "ja": "スーパーやレストランで"
+     }
+    ],
+    "structure": "主語と述語 have become の間に , which … , の説明が挟まる。挟まりを外すと products have become available。",
+    "ja": "本物の肉のような見た目と味に仕上げた植物由来の代替肉は、今やスーパーやレストランで広く手に入る。",
+    "points": [
+     {
+      "label": "look / taste like + 名詞",
+      "text": "「〜のように見える・〜の味がする」。名詞が後ろなので like が要る",
+      "chapter": "preposition"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "代替肉全体の性質を補足し、種類を絞るものではない",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Companies that make these products claim that they are better for the environment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies that make these products",
+      "ja": "こうした製品を作る企業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that make these products",
+        "ja": "これらの製品を作る",
+        "note": "companies を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(その企業は)"
+         },
+         {
+          "role": "V",
+          "en": "make",
+          "ja": "作る"
+         },
+         {
+          "role": "O",
+          "en": "these products",
+          "ja": "これらの製品を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "claim",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that they are better for the environment.",
+      "ja": "それらは環境にとってより良いと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(製品)は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "better for the environment",
+        "ja": "環境により良い"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が関係詞節で長くなるので、本動詞は make ではなく claim。they は products を指す。",
+    "ja": "こうした製品を作る企業は、環境への影響がより少ないと主張している。",
+    "points": [
+     {
+      "label": "claim that",
+      "text": "「〜だと主張する」。事実かどうかは筆者が保証しないという含みがある",
+      "chapter": "verb"
+     },
+     {
+      "label": "比較対象の省略",
+      "text": "better の相手(本物の肉)は文脈から分かる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Producing them requires far less land and water than raising cattle, and it generates fewer greenhouse gases.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Producing them",
+      "ja": "それらを生産することは",
+      "note": "動名詞が主語",
+      "children": [
+       {
+        "role": "V",
+        "en": "Producing",
+        "ja": "生産すること"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "それらを"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "requires",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "far less land and water than raising cattle,",
+      "ja": "牛を育てるよりはるかに少ない土地と水を",
+      "children": [
+       {
+        "role": "M",
+        "en": "far",
+        "ja": "はるかに",
+        "note": "比較級 less を強調"
+       },
+       {
+        "role": "M",
+        "en": "than raising cattle",
+        "ja": "牛を飼育するより",
+        "note": "動名詞同士の比較"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "代替肉の生産"
+     },
+     {
+      "role": "V",
+      "en": "generates",
+      "ja": "生み出す"
+     },
+     {
+      "role": "O",
+      "en": "fewer greenhouse gases.",
+      "ja": "より少ない温室効果ガスを"
+     }
+    ],
+    "structure": "than の後も raising と動名詞にそろえて比べる。it は Producing them を指す。",
+    "ja": "これらの生産は、牛の飼育に比べて必要な土地も水もずっと少なく、温室効果ガスの排出も少ない。",
+    "points": [
+     {
+      "label": "far less … than",
+      "text": "比較級の強調は very ではなく far や much",
+      "chapter": "comparison"
+     },
+     {
+      "label": "less と fewer",
+      "text": "land・water は不可算で less、gases は可算の複数で fewer",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "After a period of rapid growth, however, sales of plant-based meat have recently slowed in several countries.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After a period of rapid growth,",
+      "ja": "急成長の時期の後で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of rapid growth",
+        "ja": "急速な成長の",
+        "note": "period を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "sales of plant-based meat",
+      "ja": "植物由来の肉の販売は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of plant-based meat",
+        "ja": "代替肉の",
+        "note": "sales を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have recently slowed",
+      "ja": "最近鈍っている"
+     },
+     {
+      "role": "M",
+      "en": "in several countries.",
+      "ja": "いくつかの国で"
+     }
+    ],
+    "structure": "流れを転換する however の後、主語は sales(複数)。slow は「鈍化する」の自動詞。",
+    "ja": "しかし急成長の時期を経て、代替肉の売れ行きは最近、いくつかの国で鈍っている。",
+    "points": [
+     {
+      "label": "自動詞の slow",
+      "text": "ここでは形容詞ではなく「遅くなる」という動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "現在完了 + recently",
+      "text": "最近の変化が今も続いている",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Market researchers point to a number of reasons.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Market researchers",
+      "ja": "市場調査の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "point to",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "a number of reasons.",
+      "ja": "いくつもの理由を"
+     }
+    ],
+    "structure": "point to を1つの他動詞のように読む。次の2文が reasons の中身。",
+    "ja": "市場調査の専門家は、いくつかの理由を挙げている。",
+    "points": [
+     {
+      "label": "a number of",
+      "text": "「いくつもの〜」。the number of(〜の数)と区別する",
+      "chapter": "noun"
+     },
+     {
+      "label": "point to",
+      "text": "「〜を(原因として)指し示す」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many consumers find the products too expensive compared with regular meat.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many consumers",
+      "ja": "多くの消費者は"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "感じる"
+     },
+     {
+      "role": "O",
+      "en": "the products",
+      "ja": "その製品を"
+     },
+     {
+      "role": "C",
+      "en": "too expensive compared with regular meat.",
+      "ja": "普通の肉と比べて高すぎると",
+      "children": [
+       {
+        "role": "M",
+        "en": "too",
+        "ja": "あまりに"
+       },
+       {
+        "role": "M",
+        "en": "compared with regular meat",
+        "ja": "普通の肉と比べると",
+        "note": "分詞で始まる比較の句"
+       }
+      ]
+     }
+    ],
+    "structure": "find O C は「O が C だと分かる・思う」。compared with は「〜と比べて」の慣用句。",
+    "ja": "多くの消費者は、普通の肉と比べて値段が高すぎると感じている。",
+    "points": [
+     {
+      "label": "find O C",
+      "text": "経験してそう感じる、という意味の第5文型",
+      "chapter": "sentence"
+     },
+     {
+      "label": "compared with",
+      "text": "過去分詞で始まる「〜と比べると」。比べられているのは目的語の製品",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "In addition, some people have become concerned that the products are highly processed and contain many additives.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なってきた"
+     },
+     {
+      "role": "C",
+      "en": "concerned that the products are highly processed and contain many additives.",
+      "ja": "製品が高度に加工され、多くの添加物を含んでいることを心配するように",
+      "children": [
+       {
+        "role": "M",
+        "en": "that the products are highly processed and contain many additives",
+        "ja": "〜ということを",
+        "note": "concerned の内容を示す that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "the products",
+          "ja": "その製品は"
+         },
+         {
+          "role": "V",
+          "en": "are highly processed",
+          "ja": "高度に加工されている"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "contain",
+          "ja": "含んでいる"
+         },
+         {
+          "role": "O",
+          "en": "many additives",
+          "ja": "多くの添加物を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "become concerned that …「〜と心配するようになる」。that 節は形容詞 concerned にかかり、述語が2つ並ぶ。",
+    "ja": "また、この製品が高度に加工されていて添加物が多いことを心配するようになった人もいる。",
+    "points": [
+     {
+      "label": "形容詞 + that 節",
+      "text": "concerned that は心配している中身を示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "highly processed",
+      "text": "highly は「高度に」。high(高く)とは意味が違う",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, manufacturers are working to lower prices and simplify their ingredients.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これに対応して"
+     },
+     {
+      "role": "S",
+      "en": "manufacturers",
+      "ja": "製造業者は"
+     },
+     {
+      "role": "V",
+      "en": "are working",
+      "ja": "取り組んでいる"
+     },
+     {
+      "role": "M",
+      "en": "to lower prices and simplify their ingredients.",
+      "ja": "価格を下げ、原料を簡素にするために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to lower",
+        "ja": "下げること",
+        "note": "lower は他動詞"
+       },
+       {
+        "role": "O",
+        "en": "prices",
+        "ja": "価格を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "to を共有して並べる"
+       },
+       {
+        "role": "V",
+        "en": "simplify",
+        "ja": "簡素にする"
+       },
+       {
+        "role": "O",
+        "en": "their ingredients",
+        "ja": "原材料を"
+       }
+      ]
+     }
+    ],
+    "structure": "work to do で「〜しようと努力する」。lower と simplify の2つの不定詞が並ぶ。",
+    "ja": "これに応えて、メーカーは価格の引き下げと原材料の簡素化に取り組んでいる。",
+    "points": [
+     {
+      "label": "lower は動詞",
+      "text": "low の比較級ではなく「下げる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "努力して何を目指すかを示す",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some experts believe that plant-based meat will continue to grow, but more slowly than once predicted.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some experts",
+      "ja": "一部の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考える"
+     },
+     {
+      "role": "O",
+      "en": "that plant-based meat will continue to grow, but more slowly than once predicted.",
+      "ja": "代替肉は成長し続けるが、かつて予想されたよりは遅く、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "plant-based meat",
+        "ja": "代替肉は"
+       },
+       {
+        "role": "V",
+        "en": "will continue",
+        "ja": "続けるだろう"
+       },
+       {
+        "role": "O",
+        "en": "to grow",
+        "ja": "成長することを"
+       },
+       {
+        "role": "M",
+        "en": "but more slowly than once predicted",
+        "ja": "しかしかつて予測されたより遅く",
+        "children": [
+         {
+          "role": "M",
+          "en": "than once predicted",
+          "ja": "かつて予想されたより",
+          "note": "than の後の主語と be の省略"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "than (it was) once predicted の省略形。but は「成長は続くがペースは遅い」と限定を加える。",
+    "ja": "一部の専門家は、代替肉は今後も成長するものの、以前の予測ほど急ではないと考えている。",
+    "points": [
+     {
+      "label": "than 節の省略",
+      "text": "than once predicted は「以前予測されたより」。once は「かつて」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "They argue that rather than completely replacing meat, these products will become one option among many for people who want to reduce, but not eliminate, their meat consumption.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that rather than completely replacing meat, these products will become one option among many for people who want to reduce, but not eliminate, their meat consumption.",
+      "ja": "肉を完全に置き換えるのではなく、肉の消費を減らしたい(なくすわけではない)人向けの選択肢の1つになると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "rather than completely replacing meat",
+        "ja": "肉に完全に取って代わるのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "completely replacing",
+          "ja": "完全に取って代わること"
+         },
+         {
+          "role": "O",
+          "en": "meat",
+          "ja": "肉に"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "these products",
+        "ja": "これらの製品は"
+       },
+       {
+        "role": "V",
+        "en": "will become",
+        "ja": "なるだろう"
+       },
+       {
+        "role": "C",
+        "en": "one option among many",
+        "ja": "多くの中の1つの選択肢に"
+       },
+       {
+        "role": "M",
+        "en": "for people who want to reduce, but not eliminate, their meat consumption",
+        "ja": "肉の消費をゼロにはせず減らしたい人にとっての",
+        "children": [
+         {
+          "role": "M",
+          "en": "who want to reduce, but not eliminate, their meat consumption",
+          "ja": "〜したい",
+          "note": "people を限定する関係詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "(その人は)"
+           },
+           {
+            "role": "V",
+            "en": "want",
+            "ja": "望む"
+           },
+           {
+            "role": "O",
+            "en": "to reduce, but not eliminate, their meat consumption",
+            "ja": "なくすのではなく減らすことを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that の直後に rather than の句が挟まり、主語 these products が後に出る。reduce, but not eliminate, は共通の目的語 their meat consumption を挟み込んで持つ形。",
+    "ja": "彼らは、こうした製品は肉を完全に置き換えるのではなく、肉を食べる量をゼロにはしないまでも減らしたい人にとって、数ある選択肢の1つになるだろうと主張している。",
+    "points": [
+     {
+      "label": "共通の目的語",
+      "text": "reduce と eliminate が同じ their meat consumption を目的語にする",
+      "chapter": "sentence"
+     },
+     {
+      "label": "rather than -ing",
+      "text": "文の否定する側を先に示し、主節で本当の見通しを述べる",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

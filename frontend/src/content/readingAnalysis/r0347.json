@@ -1,0 +1,1908 @@
+{
+ "id": "r0347",
+ "paragraphs": [
+  [
+   {
+    "en": "Most people accept the seven-day week without thinking about it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most people",
+      "ja": "たいていの人は"
+     },
+     {
+      "role": "V",
+      "en": "accept",
+      "ja": "受け入れている"
+     },
+     {
+      "role": "O",
+      "en": "the seven-day week",
+      "ja": "7日で1週間という区切りを",
+      "children": [
+       {
+        "role": "M",
+        "en": "seven-day",
+        "ja": "7日間の",
+        "note": "ハイフンで結んだ複合形容詞。day は単数形のまま"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "without thinking about it.",
+      "ja": "それについて考えることもなく",
+      "children": [
+       {
+        "role": "V",
+        "en": "thinking about",
+        "ja": "〜について考える",
+        "note": "前置詞 without の後なので動名詞"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを",
+        "note": "the seven-day week を指す"
+       }
+      ]
+     }
+    ],
+    "structure": "「S + V + O」の後に without doing(〜せずに)が付く単文。accept を修飾して「どのように受け入れているか」を述べる。文章全体の問題提起になっている。",
+    "ja": "たいていの人は、特に考えることもなく、1週間が7日であることを受け入れている。",
+    "points": [
+     {
+      "label": "without + 動名詞",
+      "text": "without thinking で「考えずに」。否定語 not を使わずに「〜しないで」を表す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "現在形(一般的な事実)",
+      "text": "accept は今の瞬間の行為ではなく、ふだんの習慣的な態度を述べる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Yet the week is not a natural cycle in the way that days and months are.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Yet",
+      "ja": "しかし",
+      "note": "前文の「当たり前に受け入れている」を覆す"
+     },
+     {
+      "role": "S",
+      "en": "the week",
+      "ja": "週は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "ではない"
+     },
+     {
+      "role": "C",
+      "en": "a natural cycle",
+      "ja": "自然の周期"
+     },
+     {
+      "role": "M",
+      "en": "in the way that days and months are.",
+      "ja": "日や月がそうであるという意味では",
+      "children": [
+       {
+        "role": "接",
+        "en": "the way that",
+        "ja": "〜のように",
+        "note": "that は the way に続いて様子の節を導く"
+       },
+       {
+        "role": "S",
+        "en": "days and months",
+        "ja": "日や月は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "そうである",
+        "note": "後ろに natural cycles が省略されている"
+       }
+      ]
+     }
+    ],
+    "structure": "The week is not a natural cycle が骨格。in the way that ... are は「日や月が自然の周期であるのと同じような意味では」という限定。are の後の省略を補って読む。",
+    "ja": "しかし週は、日や月が自然の周期であるのと同じ意味では、自然の周期ではない。",
+    "points": [
+     {
+      "label": "代動詞的な be",
+      "text": "days and months are の後には natural cycles が省かれている。繰り返しを避ける形",
+      "chapter": "verb"
+     },
+     {
+      "label": "the way that S V",
+      "text": "「S が V するように・する意味で」。in the way (that) で1つのまとまりとして読む",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The day comes from the rotation of the Earth, and the month roughly follows the phases of the Moon, but no astronomical event produces a period of exactly seven days.",
+    "pattern": "SVO + SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The day",
+      "ja": "1日は"
+     },
+     {
+      "role": "V",
+      "en": "comes from",
+      "ja": "由来する"
+     },
+     {
+      "role": "O",
+      "en": "the rotation of the Earth,",
+      "ja": "地球の自転に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the Earth",
+        "ja": "地球の",
+        "note": "rotation の主体を示す"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the month",
+      "ja": "1か月は"
+     },
+     {
+      "role": "M",
+      "en": "roughly",
+      "ja": "おおよそ"
+     },
+     {
+      "role": "V",
+      "en": "follows",
+      "ja": "従っている"
+     },
+     {
+      "role": "O",
+      "en": "the phases of the Moon,",
+      "ja": "月の満ち欠けに",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the Moon",
+        "ja": "月の",
+        "note": "phases を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "no astronomical event",
+      "ja": "どんな天文現象も〜ない",
+      "children": [
+       {
+        "role": "M",
+        "en": "astronomical",
+        "ja": "天文学上の",
+        "note": "event を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "produces",
+      "ja": "生み出さない"
+     },
+     {
+      "role": "O",
+      "en": "a period of exactly seven days.",
+      "ja": "ちょうど7日という期間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of exactly seven days",
+        "ja": "ちょうど7日の",
+        "note": "period の長さを表す"
+       }
+      ]
+     }
+    ],
+    "structure": "3つの文が and と but で並ぶ。前の2つは「日」と「月」に天文上の根拠があること、but の後が本題で、7日には根拠がないと対比する。comes from は2語で1つの動詞と考える。",
+    "ja": "1日は地球の自転に由来し、1か月はおおよそ月の満ち欠けに従っているが、ちょうど7日という期間を生む天文現象はない。",
+    "points": [
+     {
+      "label": "no + 名詞を主語にする否定",
+      "text": "no astronomical event produces は「どの天文現象も生み出さない」。動詞は肯定形のまま訳で否定にする",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "phase の複数形",
+      "text": "phases は月の「各段階(新月・満月など)」のまとまりを指す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Instead, the week appears to have been shaped by human customs, particularly religious and social practices that set aside a regular day for rest or worship.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "そうではなく、"
+     },
+     {
+      "role": "S",
+      "en": "the week",
+      "ja": "週は"
+     },
+     {
+      "role": "V",
+      "en": "appears",
+      "ja": "〜らしい"
+     },
+     {
+      "role": "C",
+      "en": "to have been shaped by human customs,",
+      "ja": "人間の慣習によって形づくられたようである",
+      "note": "完了形の受動の不定詞",
+      "children": [
+       {
+        "role": "V",
+        "en": "to have been shaped",
+        "ja": "形づくられてきた"
+       },
+       {
+        "role": "M",
+        "en": "by human customs",
+        "ja": "人間の慣習によって",
+        "note": "受動態の行為者"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "particularly religious and social practices that set aside a regular day for rest or worship.",
+      "ja": "とりわけ、休息や礼拝のために定期的な1日を取り分ける宗教的・社会的な習わし",
+      "note": "human customs の具体例",
+      "children": [
+       {
+        "role": "M",
+        "en": "particularly",
+        "ja": "とりわけ",
+        "note": "後ろの practices を取り立てる副詞"
+       },
+       {
+        "role": "同格",
+        "en": "religious and social practices",
+        "ja": "宗教的・社会的な習わし",
+        "note": "human customs の言い換え"
+       },
+       {
+        "role": "M",
+        "en": "that set aside a regular day for rest or worship",
+        "ja": "休息や礼拝のために決まった日を取り分ける",
+        "note": "practices を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その習わしが",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "set aside",
+          "ja": "取り分ける",
+          "note": "set aside A for B で「B のために A を確保する」"
+         },
+         {
+          "role": "O",
+          "en": "a regular day",
+          "ja": "定期的な1日を"
+         },
+         {
+          "role": "M",
+          "en": "for rest or worship",
+          "ja": "休息や礼拝のために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S appears to have been p.p. が骨格。by human customs の後にコンマがあり、particularly 以下がその customs を具体化する。関係代名詞節は practices にかかり、set aside の主語になる。",
+    "ja": "そうではなく、週は人間の慣習、とりわけ休息や礼拝のために決まった日を設ける宗教的・社会的な習わしによって形づくられたようだ。",
+    "points": [
+     {
+      "label": "appear to have p.p.",
+      "text": "不定詞が完了形なので、「形づくられた」のは appears(今そう見える)より前の出来事",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "set aside",
+      "text": "「わきに置く」から「特定の目的に取っておく」。主語 practices が複数なので set は現在形",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Such customs spread from one society to another over many centuries, long before calendars were standardized.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such customs",
+      "ja": "そうした慣習は"
+     },
+     {
+      "role": "V",
+      "en": "spread",
+      "ja": "広まった",
+      "note": "spread は原形・過去形・過去分詞が同形で、ここは過去形"
+     },
+     {
+      "role": "M",
+      "en": "from one society to another",
+      "ja": "ある社会から別の社会へと"
+     },
+     {
+      "role": "M",
+      "en": "over many centuries,",
+      "ja": "何世紀にもわたって"
+     },
+     {
+      "role": "M",
+      "en": "long before calendars were standardized.",
+      "ja": "暦が統一されるずっと前に",
+      "children": [
+       {
+        "role": "M",
+        "en": "long",
+        "ja": "ずっと",
+        "note": "before 節の時間の隔たりを強める"
+       },
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "calendars",
+        "ja": "暦が"
+       },
+       {
+        "role": "V",
+        "en": "were standardized",
+        "ja": "統一された"
+       }
+      ]
+     }
+    ],
+    "structure": "Such customs spread が骨格で、後は場所(from A to B)・期間(over)・時(long before)の修飾が順に並ぶ。",
+    "ja": "そうした慣習は、暦が統一されるはるか以前に、何世紀もかけてある社会から別の社会へと広まった。",
+    "points": [
+     {
+      "label": "from one A to another",
+      "text": "one と another で「ある〜から別の〜へ」。次々に移っていく様子を表す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "long before",
+      "text": "before の前に long を置くと「〜よりずっと前に」となる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Today, the week remains a social rhythm rather than a scientific one.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では"
+     },
+     {
+      "role": "S",
+      "en": "the week",
+      "ja": "週は"
+     },
+     {
+      "role": "V",
+      "en": "remains",
+      "ja": "〜のままである"
+     },
+     {
+      "role": "C",
+      "en": "a social rhythm rather than a scientific one.",
+      "ja": "科学的というより社会的なリズム",
+      "children": [
+       {
+        "role": "M",
+        "en": "rather than a scientific one",
+        "ja": "科学的なものではなく",
+        "note": "A rather than B の B",
+        "children": [
+         {
+          "role": "M",
+          "en": "scientific",
+          "ja": "科学的な",
+          "note": "one を修飾"
+         },
+         {
+          "role": "同格",
+          "en": "one",
+          "ja": "もの",
+          "note": "rhythm の繰り返しを避ける代名詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "remain + C で「今も C である」。C は a social rhythm rather than a scientific one という対比の形。",
+    "ja": "今日でも週は、科学的なリズムというより社会的なリズムである。",
+    "points": [
+     {
+      "label": "A rather than B",
+      "text": "「B というよりむしろ A」。前の A の方を肯定する",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "代名詞 one",
+      "text": "a scientific one は a scientific rhythm のこと。数えられる名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Different societies have used weeks of four, five, eight, or ten days, which shows how arbitrary the length is.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Different societies",
+      "ja": "さまざまな社会が"
+     },
+     {
+      "role": "V",
+      "en": "have used",
+      "ja": "使ってきた"
+     },
+     {
+      "role": "O",
+      "en": "weeks of four, five, eight, or ten days,",
+      "ja": "4日、5日、8日、10日の週を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of four, five, eight, or ten days",
+        "ja": "4、5、8、10日からなる",
+        "note": "weeks の長さを示す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which shows how arbitrary the length is.",
+      "ja": "このことは、その長さがいかに恣意的かを示している",
+      "note": "前の内容全体を受ける関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "先行詞は前の文全体"
+       },
+       {
+        "role": "V",
+        "en": "shows",
+        "ja": "示している"
+       },
+       {
+        "role": "O",
+        "en": "how arbitrary the length is",
+        "ja": "その長さがどれほど恣意的かを",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "C",
+          "en": "how arbitrary",
+          "ja": "どれほど恣意的か",
+          "note": "how と形容詞が一緒に前に出る"
+         },
+         {
+          "role": "S",
+          "en": "the length",
+          "ja": "その長さは"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は現在完了の SVO。コンマの後の which は直前の名詞ではなく「いろいろな長さの週が使われてきた」という事実を受ける。shows の目的語は how で始まる節。",
+    "ja": "さまざまな社会が4日、5日、8日、10日の週を使ってきた。これは週の長さがいかに恣意的かを示している。",
+    "points": [
+     {
+      "label": "コンマ + which(文全体が先行詞)",
+      "text": "「そしてそのことは」と訳し下ろす。三人称単数扱いなので shows",
+      "chapter": "relative"
+     },
+     {
+      "label": "how + 形容詞 + S V",
+      "text": "間接疑問文では「どれほど〜か」の語順で、疑問文のような倒置はしない",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Historians have traced the seven-day pattern to Mesopotamia, where people observed the Moon and the five visible planets as well as the Sun.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Historians",
+      "ja": "歴史家は"
+     },
+     {
+      "role": "V",
+      "en": "have traced",
+      "ja": "たどってきた"
+     },
+     {
+      "role": "O",
+      "en": "the seven-day pattern",
+      "ja": "7日の型を"
+     },
+     {
+      "role": "M",
+      "en": "to Mesopotamia,",
+      "ja": "メソポタミアまで",
+      "note": "trace A to B の B"
+     },
+     {
+      "role": "M",
+      "en": "where people observed the Moon and the five visible planets as well as the Sun.",
+      "ja": "そこでは人々が太陽だけでなく月と目に見える5つの惑星も観測していた",
+      "note": "Mesopotamia を補足する関係副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "where",
+        "ja": "そしてそこでは",
+        "note": "非制限用法の関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々は"
+       },
+       {
+        "role": "V",
+        "en": "observed",
+        "ja": "観測した"
+       },
+       {
+        "role": "O",
+        "en": "the Moon and the five visible planets",
+        "ja": "月と目に見える5つの惑星を",
+        "children": [
+         {
+          "role": "M",
+          "en": "visible",
+          "ja": "肉眼で見える",
+          "note": "planets を修飾"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "as well as the Sun",
+        "ja": "太陽だけでなく"
+       }
+      ]
+     }
+    ],
+    "structure": "trace A to B(A の起源を B までたどる)の形。Mesopotamia の後の , where 節がその土地の説明を足し、A as well as B で天体を列挙する。",
+    "ja": "歴史家は7日という型の起源をメソポタミアまでたどっている。そこでは人々が太陽に加え、月と肉眼で見える5つの惑星を観測していた。",
+    "points": [
+     {
+      "label": "trace A to B",
+      "text": "to は「起源」の到達点。「〜にさかのぼる」と訳すと自然",
+      "chapter": "preposition"
+     },
+     {
+      "label": "as well as",
+      "text": "A as well as B は「B だけでなく A も」。情報の重点は前の A にある",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Seven celestial bodies, counted in a certain order, produced a cycle that later spread through the Hellenistic world.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Seven celestial bodies, counted in a certain order,",
+      "ja": "7つの天体は、一定の順序で数えられて",
+      "children": [
+       {
+        "role": "M",
+        "en": "celestial",
+        "ja": "天の",
+        "note": "bodies を修飾し「天体」"
+       },
+       {
+        "role": "M",
+        "en": "counted in a certain order",
+        "ja": "ある順序で数えられた",
+        "note": "bodies を後ろから説明する過去分詞句(コンマで挿入)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "produced",
+      "ja": "生み出した"
+     },
+     {
+      "role": "O",
+      "en": "a cycle that later spread through the Hellenistic world.",
+      "ja": "後にヘレニズム世界に広まる周期を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that later spread through the Hellenistic world",
+        "ja": "後にヘレニズム世界に広がった",
+        "note": "cycle を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その周期は",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "M",
+          "en": "later",
+          "ja": "後に"
+         },
+         {
+          "role": "V",
+          "en": "spread",
+          "ja": "広まった"
+         },
+         {
+          "role": "M",
+          "en": "through the Hellenistic world",
+          "ja": "ヘレニズム世界全体に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 Seven celestial bodies と動詞 produced の間に counted ... が割り込んでいる。counted を述語と読まないこと。cycle の後は that 節が説明。",
+    "ja": "7つの天体は一定の順序で数えられ、そこから後にヘレニズム世界に広まる周期が生まれた。",
+    "points": [
+     {
+      "label": "挿入された過去分詞句",
+      "text": "counted は「数えられた(状態で)」の受け身の意味。本当の動詞は produced",
+      "chapter": "participle"
+     },
+     {
+      "label": "celestial body",
+      "text": "body は「体」ではなく「物体・天体」の意味",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Roman writers adopted the arrangement, and it became associated with the names of the planets and the gods they represented.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Roman writers",
+      "ja": "ローマの著述家たちは"
+     },
+     {
+      "role": "V",
+      "en": "adopted",
+      "ja": "採り入れた"
+     },
+     {
+      "role": "O",
+      "en": "the arrangement,",
+      "ja": "その配列を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "the arrangement を指す"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "〜になった"
+     },
+     {
+      "role": "C",
+      "en": "associated with the names of the planets and the gods they represented.",
+      "ja": "惑星とそれが表す神々の名前と結びつけられた",
+      "children": [
+       {
+        "role": "M",
+        "en": "with the names of the planets and the gods they represented",
+        "ja": "惑星の名と、惑星が象徴する神々の名に",
+        "note": "associated の結びつく相手",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the planets and the gods they represented",
+          "ja": "惑星と神々の",
+          "note": "names の持ち主",
+          "children": [
+           {
+            "role": "M",
+            "en": "they represented",
+            "ja": "それらが象徴した",
+            "note": "gods を修飾(関係代名詞の省略)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "and の後の became associated with は「〜と結びつくようになった」。the gods の後に目的格の関係代名詞が省略され、they はその planets を指す。",
+    "ja": "ローマの著述家たちはこの配列を採り入れ、それは惑星の名や、惑星が象徴する神々の名と結びつくようになった。",
+    "points": [
+     {
+      "label": "become + 過去分詞",
+      "text": "be associated は状態、become associated は「結びつくようになる」という変化",
+      "chapter": "voice"
+     },
+     {
+      "label": "目的格の関係代名詞の省略",
+      "text": "the gods (that) they represented。名詞の直後に S V が続くときは省略を疑う",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Such naming helps explain why several modern languages still give the days names that come from these ancient sources.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such naming",
+      "ja": "そのような名づけは"
+     },
+     {
+      "role": "V",
+      "en": "helps explain",
+      "ja": "説明する手がかりになる",
+      "note": "help + 原形不定詞"
+     },
+     {
+      "role": "O",
+      "en": "why several modern languages still give the days names that come from these ancient sources.",
+      "ja": "なぜ現代のいくつかの言語が今も曜日に、これら古代の源に由来する名を付けているのか",
+      "children": [
+       {
+        "role": "接",
+        "en": "why",
+        "ja": "なぜ〜か",
+        "note": "間接疑問を導く"
+       },
+       {
+        "role": "S",
+        "en": "several modern languages",
+        "ja": "いくつかの現代語は"
+       },
+       {
+        "role": "M",
+        "en": "still",
+        "ja": "今もなお"
+       },
+       {
+        "role": "V",
+        "en": "give",
+        "ja": "与えている"
+       },
+       {
+        "role": "O1",
+        "en": "the days",
+        "ja": "曜日に"
+       },
+       {
+        "role": "O2",
+        "en": "names that come from these ancient sources",
+        "ja": "これら古代の源から来る名前を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that come from these ancient sources",
+          "ja": "古代の源に由来する",
+          "note": "names を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その名前は"
+           },
+           {
+            "role": "V",
+            "en": "come from",
+            "ja": "由来する"
+           },
+           {
+            "role": "O",
+            "en": "these ancient sources",
+            "ja": "これらの古代の源に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "helps explain の目的語が why 節全体。why 節の中は give O1 O2(第4文型)で、the days と names を切り分けるのがポイント。",
+    "ja": "こうした名づけは、今もいくつかの現代語で曜日に古代の源に由来する名が使われている理由の説明になる。",
+    "points": [
+     {
+      "label": "help (to) do",
+      "text": "help explain は「説明するのに役立つ」。to は省略されることが多い",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "give the days names",
+      "text": "「曜日に名前を与える」。the days の names ではなく O1 と O2 の2つの名詞が並んでいる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Even the English names of the days preserve traces of this older system.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Even the English names of the days",
+      "ja": "英語の曜日名でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "Even",
+        "ja": "〜でさえ",
+        "note": "主語全体を強調"
+       },
+       {
+        "role": "M",
+        "en": "of the days",
+        "ja": "曜日の",
+        "note": "names を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "preserve",
+      "ja": "保っている"
+     },
+     {
+      "role": "O",
+      "en": "traces of this older system.",
+      "ja": "この古い体系の痕跡を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of this older system",
+        "ja": "この古い体系の",
+        "note": "traces を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "単文。主語は Even から days までで、動詞 preserve は names(複数)に合わせた形。",
+    "ja": "英語の曜日名にさえ、この古い体系の痕跡が残っている。",
+    "points": [
+     {
+      "label": "even の位置",
+      "text": "強めたい語句の直前に置く。「英語の名称までもが」という意味になる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "主語と動詞の一致",
+      "text": "直前の days ではなく中心の名詞 names に一致して preserve",
+      "chapter": "agreement"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Another influence came from Jewish and Christian traditions, which established a day of rest after six days of work.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Another influence",
+      "ja": "もう1つの影響は"
+     },
+     {
+      "role": "V",
+      "en": "came from",
+      "ja": "から来た"
+     },
+     {
+      "role": "O",
+      "en": "Jewish and Christian traditions,",
+      "ja": "ユダヤ教とキリスト教の伝統から"
+     },
+     {
+      "role": "M",
+      "en": "which established a day of rest after six days of work.",
+      "ja": "その伝統は6日働いた後の休息日を定めた",
+      "note": "traditions を補足する関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その伝統は",
+        "note": "非制限用法の主格"
+       },
+       {
+        "role": "V",
+        "en": "established",
+        "ja": "定めた"
+       },
+       {
+        "role": "O",
+        "en": "a day of rest",
+        "ja": "1日の休息日を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of rest",
+          "ja": "休息の",
+          "note": "day の内容"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "after six days of work",
+        "ja": "6日間の労働の後に"
+       }
+      ]
+     }
+    ],
+    "structure": "came from を1つの動詞とみなす。コンマの後の which は traditions を受け、「そしてそれらは」と情報を足す。",
+    "ja": "もう1つの影響はユダヤ教とキリスト教の伝統から来た。それらは6日働いた後に1日の休息日を定めた。",
+    "points": [
+     {
+      "label": "Another + 単数名詞",
+      "text": "7日の型の起源(天体)に加えて「もう1つの」要因を示し、段落の切り替えになる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "コンマがあるので先行詞を限定せず、補足説明をする",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "In many countries, this pattern shaped the rhythm of labor for centuries.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many countries,",
+      "ja": "多くの国で"
+     },
+     {
+      "role": "S",
+      "en": "this pattern",
+      "ja": "この型は"
+     },
+     {
+      "role": "V",
+      "en": "shaped",
+      "ja": "形づくった"
+     },
+     {
+      "role": "O",
+      "en": "the rhythm of labor",
+      "ja": "労働のリズムを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of labor",
+        "ja": "労働の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "for centuries.",
+      "ja": "何世紀もの間"
+     }
+    ],
+    "structure": "「場所 + S + V + O + 期間」の単文。this pattern は前文の「6日働いて1日休む」型を指す。",
+    "ja": "多くの国で、この型が何世紀にもわたって労働のリズムを形づくった。",
+    "points": [
+     {
+      "label": "for + 期間の名詞複数",
+      "text": "for centuries は「何世紀もの間」。具体的な数を言わず長さを強調する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "過去形の意味",
+      "text": "shaped は過去のある時代の出来事。今も続くことを強調する場合は has shaped になる",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Factory owners in the nineteenth century often resisted a day off, since they wanted machines to run continuously.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Factory owners in the nineteenth century",
+      "ja": "19世紀の工場経営者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the nineteenth century",
+        "ja": "19世紀の",
+        "note": "owners を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "resisted",
+      "ja": "抵抗した"
+     },
+     {
+      "role": "O",
+      "en": "a day off,",
+      "ja": "休日に"
+     },
+     {
+      "role": "M",
+      "en": "since they wanted machines to run continuously.",
+      "ja": "機械を絶え間なく動かしたかったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "理由を表す接続詞"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "wanted",
+        "ja": "望んだ"
+       },
+       {
+        "role": "O",
+        "en": "machines",
+        "ja": "機械が"
+       },
+       {
+        "role": "C",
+        "en": "to run continuously",
+        "ja": "連続して動くことを",
+        "note": "want O to do の不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "主節 + since 節。since の節の中は want + O + to do(O に〜してほしい)の第5文型。",
+    "ja": "19世紀の工場経営者は、機械を絶え間なく動かしたかったので、休日に抵抗することが多かった。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "ここは「〜以来」ではなく「〜だから」。過去形と現在完了の組み合わせでないことで判断できる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a day off",
+      "text": "off は「仕事がない」の意味。「休みの日」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Labor movements, however, argued that workers needed regular rest, and over time weekly holidays became a legal right in many nations.",
+    "pattern": "SVO + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Labor movements,",
+      "ja": "労働運動は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "argued",
+      "ja": "主張した"
+     },
+     {
+      "role": "O",
+      "en": "that workers needed regular rest,",
+      "ja": "労働者には定期的な休息が必要だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "workers",
+        "ja": "労働者は"
+       },
+       {
+        "role": "V",
+        "en": "needed",
+        "ja": "必要とした",
+        "note": "主節の過去に合わせた時制の一致"
+       },
+       {
+        "role": "O",
+        "en": "regular rest",
+        "ja": "定期的な休息を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "over time",
+      "ja": "時がたつにつれて"
+     },
+     {
+      "role": "S",
+      "en": "weekly holidays",
+      "ja": "週ごとの休日は"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "a legal right in many nations.",
+      "ja": "多くの国で法的な権利に",
+      "children": [
+       {
+        "role": "M",
+        "en": "legal",
+        "ja": "法律上の",
+        "note": "right を修飾"
+       },
+       {
+        "role": "M",
+        "en": "in many nations",
+        "ja": "多くの国々で"
+       }
+      ]
+     }
+    ],
+    "structure": "however が主語と動詞の間に割り込み、前文の経営者側と対比する。and の後は別の主語 weekly holidays を持つ文。",
+    "ja": "しかし労働運動は、労働者には定期的な休息が必要だと主張し、やがて週の休日は多くの国で法的な権利になった。",
+    "points": [
+     {
+      "label": "時制の一致",
+      "text": "argued に合わせて that 節の need も needed になる。訳は「必要だ」と現在のようにする",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "over time",
+      "text": "「時がたつうちに」。徐々に変化したことを示す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "The modern week is therefore the product of religion, astronomy, and bargaining between workers and employers, rather than a single decision made by any ruler.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The modern week",
+      "ja": "現代の週は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "therefore",
+      "ja": "したがって",
+      "note": "ここまでのまとめを示す"
+     },
+     {
+      "role": "C",
+      "en": "the product of religion, astronomy, and bargaining between workers and employers,",
+      "ja": "宗教、天文学、労使の交渉の産物",
+      "children": [
+       {
+        "role": "M",
+        "en": "of religion, astronomy, and bargaining between workers and employers",
+        "ja": "宗教・天文学・労使交渉の",
+        "note": "product を生んだ3要素",
+        "children": [
+         {
+          "role": "M",
+          "en": "between workers and employers",
+          "ja": "労働者と雇用者の間の",
+          "note": "bargaining を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "rather than a single decision made by any ruler.",
+      "ja": "支配者が下した1回の決定というよりは",
+      "children": [
+       {
+        "role": "同格",
+        "en": "a single decision made by any ruler",
+        "ja": "支配者による単独の決定",
+        "note": "the product と対比される名詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "made by any ruler",
+          "ja": "いかなる支配者によって下された",
+          "note": "decision を後ろから修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S is C rather than B。C の of の後に3つが並び(最後の bargaining に between が付く)、rather than の後が否定される側。",
+    "ja": "したがって現代の週は、支配者による1回の決定ではなく、宗教と天文学、そして労使間の交渉が生んだものである。",
+    "points": [
+     {
+      "label": "bargaining",
+      "text": "「交渉」を表す動名詞由来の名詞。between A and B で当事者を示す",
+      "chapter": "gerund"
+     },
+     {
+      "label": "any + 単数名詞",
+      "text": "否定的な意味合いの文(rather than の後)では「どんな支配者であれ」の意味",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Such agreements were often negotiated in local workshops and then spread through industry.",
+    "pattern": "SV + SV(主語を共有する並列)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such agreements",
+      "ja": "そうした合意は"
+     },
+     {
+      "role": "V",
+      "en": "were often negotiated",
+      "ja": "しばしば交渉された"
+     },
+     {
+      "role": "M",
+      "en": "in local workshops",
+      "ja": "地元の作業場で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "その後"
+     },
+     {
+      "role": "V",
+      "en": "spread",
+      "ja": "広まった",
+      "note": "主語は Such agreements"
+     },
+     {
+      "role": "M",
+      "en": "through industry.",
+      "ja": "産業界全体に"
+     }
+    ],
+    "structure": "were negotiated と spread の2つの動詞が and で並ぶ。前は受動態、後は自動詞の過去形で、spread の前に were を補わない。",
+    "ja": "そうした合意は地元の作業場で交渉されて決まることが多く、その後産業全体に広まった。",
+    "points": [
+     {
+      "label": "受動態と能動態の並列",
+      "text": "spread は自動詞なので「広まった」。同じ主語でも態が変わる",
+      "chapter": "voice"
+     },
+     {
+      "label": "industry の無冠詞",
+      "text": "「ある1つの業界」ではなく「産業全体」を表すので冠詞が付かない",
+      "chapter": "article"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some reformers have tried to change the week altogether.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some reformers",
+      "ja": "改革者の中には"
+     },
+     {
+      "role": "V",
+      "en": "have tried",
+      "ja": "試みた人がいる"
+     },
+     {
+      "role": "O",
+      "en": "to change the week altogether.",
+      "ja": "週そのものをすっかり変えようと",
+      "children": [
+       {
+        "role": "V",
+        "en": "to change",
+        "ja": "変えることを"
+       },
+       {
+        "role": "O",
+        "en": "the week",
+        "ja": "週を"
+       },
+       {
+        "role": "M",
+        "en": "altogether",
+        "ja": "完全に",
+        "note": "「部分的でなく丸ごと」"
+       }
+      ]
+     }
+    ],
+    "structure": "try to do の文。have tried は過去から今までの間の経験を表す。",
+    "ja": "改革者の中には、週の仕組みそのものを変えようとした人たちもいる。",
+    "points": [
+     {
+      "label": "try to do と try doing",
+      "text": "try to do は「努力して〜しようとする」で、実現しなかった場合にも使う",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "altogether",
+      "text": "「全面的に」。all together(全員一緒に)とは別語",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "During the French Revolution, a ten-day week was introduced, but it proved unpopular because it gave workers fewer rest days than before.",
+    "pattern": "SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "During the French Revolution,",
+      "ja": "フランス革命の間に"
+     },
+     {
+      "role": "S",
+      "en": "a ten-day week",
+      "ja": "10日制の週が",
+      "children": [
+       {
+        "role": "M",
+        "en": "ten-day",
+        "ja": "10日の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was introduced,",
+      "ja": "導入された"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "proved",
+      "ja": "〜とわかった"
+     },
+     {
+      "role": "C",
+      "en": "unpopular",
+      "ja": "不人気だと"
+     },
+     {
+      "role": "M",
+      "en": "because it gave workers fewer rest days than before.",
+      "ja": "労働者の休日が以前より少なくなったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その制度は"
+       },
+       {
+        "role": "V",
+        "en": "gave",
+        "ja": "与えた"
+       },
+       {
+        "role": "O1",
+        "en": "workers",
+        "ja": "労働者に"
+       },
+       {
+        "role": "O2",
+        "en": "fewer rest days",
+        "ja": "より少ない休日を"
+       },
+       {
+        "role": "M",
+        "en": "than before",
+        "ja": "以前より",
+        "note": "比較の基準"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は受動態、but の後は prove + 形容詞「〜とわかる」。because 節の中は give O1 O2。",
+    "ja": "フランス革命の時期には10日制の週が導入されたが、労働者の休日が以前より減ったため不評に終わった。",
+    "points": [
+     {
+      "label": "prove + C",
+      "text": "「結果として〜であることがわかる」。proved (to be) unpopular と同じ",
+      "chapter": "verb"
+     },
+     {
+      "label": "fewer + 複数名詞",
+      "text": "rest days は数えられるので less ではなく fewer。10日に1回の休みは7日に1回より少ない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "The Soviet Union later experimented with schedules of five or six days, which also failed to last.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The Soviet Union",
+      "ja": "ソ連は"
+     },
+     {
+      "role": "M",
+      "en": "later",
+      "ja": "後に"
+     },
+     {
+      "role": "V",
+      "en": "experimented with",
+      "ja": "試した"
+     },
+     {
+      "role": "O",
+      "en": "schedules of five or six days,",
+      "ja": "5日や6日の勤務周期を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of five or six days",
+        "ja": "5日または6日の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which also failed to last.",
+      "ja": "それもまた長続きしなかった",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは",
+        "note": "先行詞は schedules"
+       },
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "同じく"
+       },
+       {
+        "role": "V",
+        "en": "failed to last",
+        "ja": "続くことに失敗した"
+       }
+      ]
+     }
+    ],
+    "structure": "experiment with A(A を試験的に導入する)。コンマの後の which は schedules を補足し、also はフランスの例と並べている。",
+    "ja": "後にソ連も5日や6日の周期を試したが、これも定着しなかった。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜できない・〜しない」。否定語を使わずに否定の内容を表す",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "last(動詞)",
+      "text": "ここは「最後の」ではなく「続く・持ちこたえる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "These attempts suggest that the seven-day week is more than a convention that anyone can easily change.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These attempts",
+      "ja": "こうした試みは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the seven-day week is more than a convention that anyone can easily change.",
+      "ja": "7日の週は誰でも簡単に変えられる約束事以上のものだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the seven-day week",
+        "ja": "7日制の週は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more than a convention that anyone can easily change",
+        "ja": "簡単に変えられる慣習を超えたもの",
+        "children": [
+         {
+          "role": "M",
+          "en": "that anyone can easily change",
+          "ja": "誰でも容易に変えられる",
+          "note": "convention を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "その慣習を",
+            "note": "目的格の関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "anyone",
+            "ja": "誰でも"
+           },
+           {
+            "role": "V",
+            "en": "can easily change",
+            "ja": "簡単に変えられる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest の目的語が that 節。節の中の more than a convention ... は「ただの約束事ではない」という意味で、convention の後の that は目的格の関係代名詞(change の目的語が欠けている)。",
+    "ja": "こうした試みからは、7日の週が誰でも簡単に変えられる約束事ではないことがうかがえる。",
+    "points": [
+     {
+      "label": "suggest の意味",
+      "text": "ここは「提案する」ではなく「示唆する」。そのため that 節に should や原形は使わない",
+      "chapter": "verb"
+     },
+     {
+      "label": "more than + 名詞",
+      "text": "「単なる〜ではない」。数量の「以上」ではなく性質の比較",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Its persistence reflects the way that shared calendars help people coordinate their lives with others, so that everyone rests on the same day.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Its persistence",
+      "ja": "それが存続しているのは",
+      "children": [
+       {
+        "role": "M",
+        "en": "Its",
+        "ja": "その(7日制の)"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "reflects",
+      "ja": "反映している"
+     },
+     {
+      "role": "O",
+      "en": "the way that shared calendars help people coordinate their lives with others,",
+      "ja": "共通の暦が、人々が他人と生活を合わせるのを助ける仕組みを",
+      "children": [
+       {
+        "role": "接",
+        "en": "the way that",
+        "ja": "〜する仕方"
+       },
+       {
+        "role": "S",
+        "en": "shared calendars",
+        "ja": "共有された暦は",
+        "children": [
+         {
+          "role": "M",
+          "en": "shared",
+          "ja": "共有された",
+          "note": "calendars を修飾する過去分詞"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "help",
+        "ja": "助ける"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "C",
+        "en": "coordinate their lives with others",
+        "ja": "生活を他人と調整する",
+        "note": "help O do の原形不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "coordinate",
+          "ja": "調整する"
+         },
+         {
+          "role": "O",
+          "en": "their lives",
+          "ja": "自分たちの生活を"
+         },
+         {
+          "role": "M",
+          "en": "with others",
+          "ja": "他の人々と"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that everyone rests on the same day.",
+      "ja": "その結果、全員が同じ日に休む",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "そうして〜する",
+        "note": "結果・目的"
+       },
+       {
+        "role": "S",
+        "en": "everyone",
+        "ja": "誰もが"
+       },
+       {
+        "role": "V",
+        "en": "rests",
+        "ja": "休む"
+       },
+       {
+        "role": "M",
+        "en": "on the same day",
+        "ja": "同じ日に"
+       }
+      ]
+     }
+    ],
+    "structure": "reflects の目的語が the way that ...。その中は help O do。文末の so that 節は、生活を合わせることの結果(目的)を述べる。",
+    "ja": "この制度が続いているのは、共通の暦が人々の生活を他人と合わせるのに役立ち、皆が同じ日に休めるようになる、という事情を反映している。",
+    "points": [
+     {
+      "label": "help O 原形",
+      "text": "help people coordinate は「人々が調整するのを助ける」。to coordinate でもよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "so that S V",
+      "text": "目的「〜するように」と結果「それで〜」の両方に取れる。ここは調整の成果を述べる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Few people would give up a shared day off, even if they disliked the particular calendar.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Few people",
+      "ja": "〜する人はほとんどいないだろう"
+     },
+     {
+      "role": "V",
+      "en": "would give up",
+      "ja": "手放すだろう"
+     },
+     {
+      "role": "O",
+      "en": "a shared day off,",
+      "ja": "皆で共有する休日を",
+      "children": [
+       {
+        "role": "M",
+        "en": "shared",
+        "ja": "共通の",
+        "note": "day off を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even if they disliked the particular calendar.",
+      "ja": "たとえその暦が気に入らなくても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even if",
+        "ja": "たとえ〜でも"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "disliked",
+        "ja": "嫌った",
+        "note": "仮定法過去"
+       },
+       {
+        "role": "O",
+        "en": "the particular calendar",
+        "ja": "その特定の暦を"
+       }
+      ]
+     }
+    ],
+    "structure": "仮定法過去(would + 原形、if 節は過去形)。実際には考えにくい状況を想定して述べている。Few が否定の意味を持つ。",
+    "ja": "たとえその暦そのものが嫌いだったとしても、皆が一緒に休める日を手放そうとする人はほとんどいないだろう。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "disliked は過去の話ではなく「仮に嫌いだとしても」という現在の仮定",
+      "chapter": "mood"
+     },
+     {
+      "label": "few(冠詞なし)",
+      "text": "「ほとんど〜ない」。a few(少しはいる)との違いに注意",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

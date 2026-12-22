@@ -1,0 +1,711 @@
+{
+ "id": "r0157",
+ "paragraphs": [
+  [
+   {
+    "en": "Robot lawn mowers have become a common sight in gardens across Europe.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Robot lawn mowers",
+      "ja": "ロボット芝刈り機は"
+     },
+     {
+      "role": "V",
+      "en": "have become",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "a common sight in gardens across Europe.",
+      "ja": "ヨーロッパ中の庭でよく見かける光景に",
+      "children": [
+       {
+        "role": "M",
+        "en": "in gardens across Europe",
+        "ja": "欧州各地の庭の",
+        "note": "sight を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "across Europe",
+          "ja": "ヨーロッパ全域の",
+          "note": "gardens を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have become C。a common sight は「ありふれた光景」で、主語と同じものを指す。",
+    "ja": "ロボット芝刈り機は、今やヨーロッパ各地の庭でおなじみの光景になった。",
+    "points": [
+     {
+      "label": "a common sight",
+      "text": "「よく見かけるもの」。sight は可算名詞",
+      "chapter": "noun"
+     },
+     {
+      "label": "across",
+      "text": "「〜のあちこちで、全域で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "These small machines move around a lawn automatically and cut the grass while their owners are busy with other things.",
+    "pattern": "SVO(述語が2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These small machines",
+      "ja": "これらの小型機械は"
+     },
+     {
+      "role": "V",
+      "en": "move around",
+      "ja": "動き回り、",
+      "note": "句動詞"
+     },
+     {
+      "role": "O",
+      "en": "a lawn",
+      "ja": "芝生の上を"
+     },
+     {
+      "role": "M",
+      "en": "automatically",
+      "ja": "自動で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "cut",
+      "ja": "刈る"
+     },
+     {
+      "role": "O",
+      "en": "the grass",
+      "ja": "草を"
+     },
+     {
+      "role": "M",
+      "en": "while their owners are busy with other things.",
+      "ja": "持ち主が他のことで忙しくしている間に",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜の間に"
+       },
+       {
+        "role": "S",
+        "en": "their owners",
+        "ja": "持ち主が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "busy with other things",
+        "ja": "別の用事で忙しい"
+       }
+      ]
+     }
+    ],
+    "structure": "S (move around a lawn) and (cut the grass) while ...。ここの while は時間の「〜の間」。",
+    "ja": "この小さな機械は、持ち主がほかのことをしている間に、自動で芝生の上を動き回って草を刈る。",
+    "points": [
+     {
+      "label": "時の while",
+      "text": "同時に起きていることを示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be busy with",
+      "text": "「〜で忙しい」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Many people appreciate the convenience, and sales have risen dramatically over the past decade.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "appreciate",
+      "ja": "ありがたく思う"
+     },
+     {
+      "role": "O",
+      "en": "the convenience,",
+      "ja": "その便利さを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "sales",
+      "ja": "売り上げは"
+     },
+     {
+      "role": "V",
+      "en": "have risen",
+      "ja": "増えてきた"
+     },
+     {
+      "role": "M",
+      "en": "dramatically",
+      "ja": "劇的に"
+     },
+     {
+      "role": "M",
+      "en": "over the past decade.",
+      "ja": "この10年で"
+     }
+    ],
+    "structure": "前半は現在の一般的な評価(現在形)、後半は過去10年の変化(現在完了)。",
+    "ja": "その便利さを喜ぶ人は多く、売り上げはこの10年で急激に伸びた。",
+    "points": [
+     {
+      "label": "over the past + 期間",
+      "text": "「ここ〜の間」。現在完了と一緒に使う",
+      "chapter": "tense"
+     },
+     {
+      "label": "appreciate",
+      "text": "「(価値を認めて)ありがたく思う」。目的語は物事",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, wildlife groups have raised concerns about the machines.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "wildlife groups",
+      "ja": "野生動物の保護団体は"
+     },
+     {
+      "role": "V",
+      "en": "have raised",
+      "ja": "表明してきた"
+     },
+     {
+      "role": "O",
+      "en": "concerns",
+      "ja": "懸念を"
+     },
+     {
+      "role": "M",
+      "en": "about the machines.",
+      "ja": "その機械について"
+     }
+    ],
+    "structure": "利点から問題点へ話が移る単文。",
+    "ja": "しかし、野生動物の保護団体はこの機械に懸念の声を上げている。",
+    "points": [
+     {
+      "label": "raise concerns",
+      "text": "「懸念を示す」という定型の結びつき",
+      "chapter": "verb"
+     },
+     {
+      "label": "wildlife",
+      "text": "「野生生物」を表す不可算名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Many robot mowers operate at night, when hedgehogs and other small animals come out to look for food.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many robot mowers",
+      "ja": "多くのロボット芝刈り機は"
+     },
+     {
+      "role": "V",
+      "en": "operate",
+      "ja": "作動する",
+      "note": "自動詞"
+     },
+     {
+      "role": "M",
+      "en": "at night,",
+      "ja": "夜に、"
+     },
+     {
+      "role": "M",
+      "en": "when hedgehogs and other small animals come out to look for food.",
+      "ja": "その時間帯にはハリネズミなどの小動物がえさを探しに出てくる",
+      "note": "night を補足する関係副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "そしてそのとき",
+        "note": "コンマ付きの関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "hedgehogs and other small animals",
+        "ja": "ハリネズミや他の小さな動物が"
+       },
+       {
+        "role": "V",
+        "en": "come out",
+        "ja": "出てくる"
+       },
+       {
+        "role": "M",
+        "en": "to look for food",
+        "ja": "食べ物を探すために",
+        "note": "目的の不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "at night の後の , when は「夜に。そしてその夜には〜」と情報を追加する非制限用法。",
+    "ja": "多くのロボット芝刈り機は夜間に動くが、夜はハリネズミなどの小動物がえさを探しに出てくる時間でもある。",
+    "points": [
+     {
+      "label": "関係副詞 when の非制限用法",
+      "text": "時を表す語を先行詞にして、「そのときには」と説明を足す",
+      "chapter": "relative"
+     },
+     {
+      "label": "look for",
+      "text": "「探す」(過程)。find は「見つける」(結果)",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Unlike humans, the machines often fail to notice animals, and there have been reports of hedgehogs being injured.",
+    "pattern": "SVO + there is 構文(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Unlike humans,",
+      "ja": "人間とは違って、"
+     },
+     {
+      "role": "S",
+      "en": "the machines",
+      "ja": "その機械は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "fail to notice",
+      "ja": "気づかない"
+     },
+     {
+      "role": "O",
+      "en": "animals,",
+      "ja": "動物に、"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "there",
+      "ja": "(存在を表す)"
+     },
+     {
+      "role": "V",
+      "en": "have been",
+      "ja": "あった"
+     },
+     {
+      "role": "C",
+      "en": "reports of hedgehogs being injured.",
+      "ja": "ハリネズミがけがをしたという報告が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of hedgehogs being injured",
+        "ja": "ハリネズミが傷つけられているという",
+        "note": "reports の内容",
+        "children": [
+         {
+          "role": "S",
+          "en": "hedgehogs",
+          "ja": "ハリネズミが",
+          "note": "動名詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "being injured",
+          "ja": "けがをさせられること",
+          "note": "受動態の動名詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "後半の there have been の本当の主語は reports。of の後は「意味上の主語 + being + 過去分詞」。",
+    "ja": "人間と違って機械は動物に気づかないことが多く、ハリネズミがけがをしたという報告も出ている。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜できない、〜し損なう」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "of + 名詞 + being done",
+      "text": "「名詞が〜されること」。being の前の名詞が意味上の主語",
+      "chapter": "gerund"
+     },
+     {
+      "label": "there have been",
+      "text": "現在完了の存在表現。複数の reports に合わせて have",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Because hedgehog populations are already declining in several countries, conservationists are worried.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because hedgehog populations are already declining in several countries,",
+      "ja": "いくつかの国ではすでにハリネズミの数が減っているため、",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "hedgehog populations",
+        "ja": "ハリネズミの個体数は"
+       },
+       {
+        "role": "V",
+        "en": "are already declining",
+        "ja": "すでに減りつつある"
+       },
+       {
+        "role": "M",
+        "en": "in several countries",
+        "ja": "いくつかの国で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "conservationists",
+      "ja": "自然保護活動家は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "worried.",
+      "ja": "心配して"
+     }
+    ],
+    "structure": "Because 節 + 主節。主節は短く、理由の節が長い。",
+    "ja": "すでに数か国でハリネズミの数が減っているため、自然保護に取り組む人々は心配している。",
+    "points": [
+     {
+      "label": "進行形の declining",
+      "text": "減少が今も進んでいる最中であることを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "population",
+      "text": "動物の「個体数」の意味でも使う",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In response, some manufacturers are developing sensors that can detect animals and stop the blades.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これを受けて、"
+     },
+     {
+      "role": "S",
+      "en": "some manufacturers",
+      "ja": "一部のメーカーは"
+     },
+     {
+      "role": "V",
+      "en": "are developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "sensors that can detect animals and stop the blades.",
+      "ja": "動物を検知して刃を止められるセンサーを",
+      "children": [
+       {
+        "role": "O",
+        "en": "sensors",
+        "ja": "センサーを"
+       },
+       {
+        "role": "M",
+        "en": "that can detect animals and stop the blades",
+        "ja": "動物を感知し刃を止められる",
+        "note": "sensors を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "(そのセンサーは)",
+          "note": "主格の関係代名詞"
+         },
+         {
+          "role": "V",
+          "en": "can detect",
+          "ja": "感知できる"
+         },
+         {
+          "role": "O",
+          "en": "animals",
+          "ja": "動物を"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "stop",
+          "ja": "止める",
+          "note": "can は共通"
+         },
+         {
+          "role": "O",
+          "en": "the blades",
+          "ja": "刃を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S are developing O(that 節つき)。that 節の中で detect と stop が can を共有する。",
+    "ja": "これに対応して、動物を感知して刃を止めるセンサーを開発しているメーカーもある。",
+    "points": [
+     {
+      "label": "主格の that",
+      "text": "can の前に主語が無いので、that が主語の働き",
+      "chapter": "relative"
+     },
+     {
+      "label": "進行形 are developing",
+      "text": "まだ開発の途中で、完成品が普及してはいない",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Wildlife groups also advise owners to use their mowers only during the day.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Wildlife groups",
+      "ja": "保護団体は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "advise",
+      "ja": "助言する"
+     },
+     {
+      "role": "O",
+      "en": "owners",
+      "ja": "持ち主に"
+     },
+     {
+      "role": "C",
+      "en": "to use their mowers only during the day.",
+      "ja": "芝刈り機は日中だけ使うようにと",
+      "children": [
+       {
+        "role": "V",
+        "en": "to use",
+        "ja": "使うこと"
+       },
+       {
+        "role": "O",
+        "en": "their mowers",
+        "ja": "自分の芝刈り機を"
+       },
+       {
+        "role": "M",
+        "en": "only during the day",
+        "ja": "昼間の間だけ"
+       }
+      ]
+     }
+    ],
+    "structure": "advise O to do(O に〜するよう助言する)。only は during the day を限定する。",
+    "ja": "保護団体はまた、芝刈り機を使うのは昼間だけにするよう持ち主に呼びかけている。",
+    "points": [
+     {
+      "label": "advise O to do",
+      "text": "「O に〜するよう勧める」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "only の位置",
+      "text": "限定したい語句の直前に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Furthermore, they suggest leaving some areas of the garden uncut, which provides food and shelter for insects and small animals.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Furthermore,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案する"
+     },
+     {
+      "role": "O",
+      "en": "leaving some areas of the garden uncut,",
+      "ja": "庭の一部を刈らずに残すことを",
+      "note": "動名詞が目的語",
+      "children": [
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "〜のままにすること"
+       },
+       {
+        "role": "O",
+        "en": "some areas of the garden",
+        "ja": "庭のいくつかの場所を"
+       },
+       {
+        "role": "C",
+        "en": "uncut",
+        "ja": "刈らない状態に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which provides food and shelter for insects and small animals.",
+      "ja": "そのことは昆虫や小動物にえさとすみかを与える",
+      "note": "前の内容を受ける非制限用法",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そうすることは"
+       },
+       {
+        "role": "V",
+        "en": "provides",
+        "ja": "提供する"
+       },
+       {
+        "role": "O",
+        "en": "food and shelter",
+        "ja": "食べ物と隠れ場所を"
+       },
+       {
+        "role": "M",
+        "en": "for insects and small animals",
+        "ja": "虫や小さな動物に"
+       }
+      ]
+     }
+    ],
+    "structure": "suggest doing の形で、動名詞の中は leave O C。, which は「刈らずに残すこと」を指すので provides と単数。",
+    "ja": "さらに、庭の一部を刈らずに残しておくことも提案している。そうすれば昆虫や小動物にえさと隠れ場所を与えられる。",
+    "points": [
+     {
+      "label": "suggest doing",
+      "text": "「〜することを提案する」。suggest to do は不可",
+      "chapter": "gerund"
+     },
+     {
+      "label": "leave O C",
+      "text": "uncut は過去分詞由来の形容詞で、areas の状態を表す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "provide A for B",
+      "text": "「B に A を与える」。provide B with A とも言う",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

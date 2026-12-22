@@ -1,0 +1,1738 @@
+{
+ "id": "r0147",
+ "paragraphs": [
+  [
+   {
+    "en": "In many countries, the use of cash is declining rapidly as people pay with cards, smartphones, and other digital methods.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many countries,",
+      "ja": "多くの国で、"
+     },
+     {
+      "role": "S",
+      "en": "the use of cash",
+      "ja": "現金の利用は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of cash",
+        "ja": "現金の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is declining",
+      "ja": "減りつつある",
+      "note": "現在進行形"
+     },
+     {
+      "role": "M",
+      "en": "rapidly",
+      "ja": "急速に"
+     },
+     {
+      "role": "M",
+      "en": "as people pay with cards, smartphones, and other digital methods.",
+      "ja": "人々がカードやスマートフォンなどのデジタル手段で支払うようになるにつれて",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が"
+       },
+       {
+        "role": "V",
+        "en": "pay",
+        "ja": "支払う"
+       },
+       {
+        "role": "M",
+        "en": "with cards, smartphones, and other digital methods",
+        "ja": "カード、スマホ、その他の電子的な方法で"
+       }
+      ]
+     }
+    ],
+    "structure": "主節の進行形に、as 節が変化の背景を加える。",
+    "ja": "多くの国では、人々がカードやスマートフォンなどのデジタル手段で支払うようになり、現金の利用が急速に減っている。",
+    "points": [
+     {
+      "label": "進行形の変化",
+      "text": "is declining は「だんだん減っている」という途中の変化",
+      "chapter": "tense"
+     },
+     {
+      "label": "pay with",
+      "text": "with は支払いの手段",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In Sweden, for example, cash now accounts for less than ten percent of payments in stores, and some shops no longer accept it at all.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Sweden,",
+      "ja": "スウェーデンでは、"
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "S",
+      "en": "cash",
+      "ja": "現金は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "accounts for",
+      "ja": "占める"
+     },
+     {
+      "role": "O",
+      "en": "less than ten percent of payments in stores,",
+      "ja": "店での支払いの10%未満を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of payments in stores",
+        "ja": "店舗での支払いの"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some shops",
+      "ja": "一部の店は"
+     },
+     {
+      "role": "M",
+      "en": "no longer",
+      "ja": "もはや〜ない"
+     },
+     {
+      "role": "V",
+      "en": "accept",
+      "ja": "受け付ける"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "現金を"
+     },
+     {
+      "role": "M",
+      "en": "at all.",
+      "ja": "まったく"
+     }
+    ],
+    "structure": "for example で前の文の具体例を示す。no longer … at all は「もう一切〜しない」と強い否定。",
+    "ja": "たとえばスウェーデンでは、現在、店頭での支払いに現金が占める割合は10%に満たず、現金をまったく受け付けない店もある。",
+    "points": [
+     {
+      "label": "account for",
+      "text": "「(割合を)占める」。「説明する」の意味もある",
+      "chapter": "verb"
+     },
+     {
+      "label": "no longer と at all",
+      "text": "「以前は受け付けていたが今は全然しない」という否定の強調",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Governments and businesses often welcome this trend, as digital payments are faster, reduce the cost of handling cash, and make it harder for criminals to avoid taxes or hide illegal money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments and businesses",
+      "ja": "政府と企業は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "たいてい"
+     },
+     {
+      "role": "V",
+      "en": "welcome",
+      "ja": "歓迎する"
+     },
+     {
+      "role": "O",
+      "en": "this trend,",
+      "ja": "この傾向を"
+     },
+     {
+      "role": "M",
+      "en": "as digital payments are faster, reduce the cost of handling cash, and make it harder for criminals to avoid taxes or hide illegal money.",
+      "ja": "デジタル決済は速く、現金を扱う費用を減らし、犯罪者の脱税や不正資金の隠匿を難しくするので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "digital payments",
+        "ja": "電子決済は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "faster",
+        "ja": "より速い"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "the cost of handling cash",
+        "ja": "現金を扱う費用を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of handling cash",
+          "ja": "現金を処理することの"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "make",
+        "ja": "〜にする"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "harder",
+        "ja": "より難しく"
+       },
+       {
+        "role": "M",
+        "en": "for criminals",
+        "ja": "犯罪者が",
+        "note": "不定詞の意味上の主語"
+       },
+       {
+        "role": "真O",
+        "en": "to avoid taxes or hide illegal money",
+        "ja": "税を逃れたり違法な金を隠したりすることを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to avoid",
+          "ja": "逃れること"
+         },
+         {
+          "role": "O",
+          "en": "taxes",
+          "ja": "税を"
+         },
+         {
+          "role": "V",
+          "en": "hide",
+          "ja": "隠すこと"
+         },
+         {
+          "role": "O",
+          "en": "illegal money",
+          "ja": "違法な金を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "as 節の主語 digital payments に are / reduce / make の3つの述語が並ぶ。make it harder for A to do の it は to 以下を指す。",
+    "ja": "政府や企業はこの傾向を歓迎することが多い。デジタル決済のほうが速く、現金管理の費用が減り、犯罪者が税を逃れたり不正な金を隠したりしにくくなるからだ。",
+    "points": [
+     {
+      "label": "理由の as",
+      "text": "後ろに3つの理由をまとめて述べる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "make it C for A to do",
+      "text": "「A が〜するのを C にする」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "or の後の原形",
+      "text": "to avoid or hide の hide には to が省かれている",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The COVID-19 pandemic accelerated the shift, as many shops encouraged contactless payments to reduce the risk of spreading the virus.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The COVID-19 pandemic",
+      "ja": "新型コロナの世界的流行は"
+     },
+     {
+      "role": "V",
+      "en": "accelerated",
+      "ja": "加速させた"
+     },
+     {
+      "role": "O",
+      "en": "the shift,",
+      "ja": "この移行を"
+     },
+     {
+      "role": "M",
+      "en": "as many shops encouraged contactless payments to reduce the risk of spreading the virus.",
+      "ja": "多くの店がウイルス拡散の危険を減らすために非接触決済を勧めたので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜ので"
+       },
+       {
+        "role": "S",
+        "en": "many shops",
+        "ja": "多くの店が"
+       },
+       {
+        "role": "V",
+        "en": "encouraged",
+        "ja": "勧めた"
+       },
+       {
+        "role": "O",
+        "en": "contactless payments",
+        "ja": "非接触の支払いを"
+       },
+       {
+        "role": "M",
+        "en": "to reduce the risk of spreading the virus",
+        "ja": "ウイルスを広める危険を減らすために",
+        "note": "目的の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to reduce",
+          "ja": "減らすため"
+         },
+         {
+          "role": "O",
+          "en": "the risk of spreading the virus",
+          "ja": "ウイルス拡散のリスクを",
+          "children": [
+           {
+            "role": "M",
+            "en": "of spreading the virus",
+            "ja": "ウイルスを広げるという",
+            "note": "risk の中身"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節は過去形の SVO。as 節は加速した理由で、その中に目的の to 不定詞がある。",
+    "ja": "新型コロナの流行では、多くの店が感染拡大のリスクを抑えるために非接触決済を勧めたため、この移行が一段と早まった。",
+    "points": [
+     {
+      "label": "無生物主語 + accelerate",
+      "text": "「〜をきっかけに…が加速した」と訳すと自然",
+      "chapter": "verb"
+     },
+     {
+      "label": "the risk of doing",
+      "text": "「〜する危険」。of の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the move toward a cashless society has raised concerns.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "the move toward a cashless society",
+      "ja": "現金を使わない社会への動きは",
+      "children": [
+       {
+        "role": "M",
+        "en": "toward a cashless society",
+        "ja": "キャッシュレス社会へ向かう",
+        "note": "move を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has raised",
+      "ja": "引き起こしてきた"
+     },
+     {
+      "role": "O",
+      "en": "concerns.",
+      "ja": "懸念を"
+     }
+    ],
+    "structure": "利点の段落から問題点の段落へ切り替える主題文。move は名詞「動き」で、述語は has raised。",
+    "ja": "しかし、キャッシュレス社会への動きには懸念の声も上がっている。",
+    "points": [
+     {
+      "label": "名詞の move",
+      "text": "「移行、動き」。動詞と取り違えない",
+      "chapter": "parts-of-speech"
+     },
+     {
+      "label": "raise concerns",
+      "text": "「懸念を生む」。rise(自動詞)ではなく raise(他動詞)",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Elderly people, people with disabilities, and those who live in rural areas with poor internet connections may find digital payments difficult to use.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Elderly people, people with disabilities, and those who live in rural areas with poor internet connections",
+      "ja": "高齢者、障害のある人、ネット接続の悪い地方に住む人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with disabilities",
+        "ja": "障害のある",
+        "note": "people を修飾"
+       },
+       {
+        "role": "M",
+        "en": "who live in rural areas with poor internet connections",
+        "ja": "通信環境の悪い田舎に住む",
+        "note": "those を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "live",
+          "ja": "住む"
+         },
+         {
+          "role": "M",
+          "en": "in rural areas with poor internet connections",
+          "ja": "ネットがつながりにくい農村部に",
+          "children": [
+           {
+            "role": "M",
+            "en": "with poor internet connections",
+            "ja": "接続状態の悪い",
+            "note": "areas を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may find",
+      "ja": "感じるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "digital payments",
+      "ja": "デジタル決済を"
+     },
+     {
+      "role": "C",
+      "en": "difficult to use.",
+      "ja": "使うのが難しいと",
+      "children": [
+       {
+        "role": "M",
+        "en": "to use",
+        "ja": "使うには",
+        "note": "difficult を限定する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "3つの主語が並び、長い主語の後の may find が述語。difficult to use の use の意味上の目的語は digital payments。",
+    "ja": "高齢者や障害のある人、インターネット環境の悪い地方に住む人は、デジタル決済を使いにくいと感じるかもしれない。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "find O C",
+      "text": "「O を C だと感じる・思う」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "People on low incomes who do not have bank accounts can also be excluded.",
+    "pattern": "第1文型(SV・受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People on low incomes who do not have bank accounts",
+      "ja": "銀行口座を持たない低所得の人も",
+      "children": [
+       {
+        "role": "M",
+        "en": "on low incomes",
+        "ja": "収入の低い",
+        "note": "People を修飾"
+       },
+       {
+        "role": "M",
+        "en": "who do not have bank accounts",
+        "ja": "口座を持っていない",
+        "note": "People を修飾",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "do not have",
+          "ja": "持っていない"
+         },
+         {
+          "role": "O",
+          "en": "bank accounts",
+          "ja": "銀行口座を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also be excluded.",
+      "ja": "また取り残されることがある"
+     }
+    ],
+    "structure": "People に on low incomes と who 節の2つが重ねてかかる。述語は can also be excluded。",
+    "ja": "銀行口座を持たない低所得者も、締め出される恐れがある。",
+    "points": [
+     {
+      "label": "on a low income",
+      "text": "収入の水準は on で表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "助動詞 + be + 過去分詞",
+      "text": "can be excluded「排除されることがある」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "In Sweden, groups representing elderly people have campaigned to protect the right to pay with cash.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Sweden,",
+      "ja": "スウェーデンでは、"
+     },
+     {
+      "role": "S",
+      "en": "groups representing elderly people",
+      "ja": "高齢者を代表する団体は",
+      "children": [
+       {
+        "role": "M",
+        "en": "representing elderly people",
+        "ja": "高齢者の代表となる",
+        "note": "groups を修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "representing",
+          "ja": "代表する"
+         },
+         {
+          "role": "O",
+          "en": "elderly people",
+          "ja": "高齢者を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have campaigned",
+      "ja": "運動してきた"
+     },
+     {
+      "role": "M",
+      "en": "to protect the right to pay with cash.",
+      "ja": "現金で払う権利を守るために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to protect",
+        "ja": "守るために"
+       },
+       {
+        "role": "O",
+        "en": "the right to pay with cash",
+        "ja": "現金払いの権利を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to pay with cash",
+          "ja": "現金で支払う",
+          "note": "right を修飾する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "groups representing … が主語で、述語は have campaigned。不定詞が2段になっていて、to protect は目的、to pay は right の内容。",
+    "ja": "スウェーデンでは、高齢者団体が現金で支払う権利を守ろうと運動してきた。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "groups (that are) representing …「代表している団体」",
+      "chapter": "participle"
+     },
+     {
+      "label": "the right to do",
+      "text": "「〜する権利」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Small businesses have also raised concerns, since card companies charge a fee for each transaction.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Small businesses",
+      "ja": "小規模な事業者も"
+     },
+     {
+      "role": "M",
+      "en": "have also raised concerns,",
+      "ja": "また懸念を示してきた",
+      "children": [
+       {
+        "role": "V",
+        "en": "have also raised",
+        "ja": "また表明してきた"
+       },
+       {
+        "role": "O",
+        "en": "concerns",
+        "ja": "懸念を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since card companies charge a fee for each transaction.",
+      "ja": "カード会社が取引ごとに手数料を取るからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "card companies",
+        "ja": "カード会社が"
+       },
+       {
+        "role": "V",
+        "en": "charge",
+        "ja": "請求する"
+       },
+       {
+        "role": "O",
+        "en": "a fee",
+        "ja": "手数料を"
+       },
+       {
+        "role": "M",
+        "en": "for each transaction",
+        "ja": "1回の取引ごとに"
+       }
+      ]
+     }
+    ],
+    "structure": "also で、利用者に続き事業者側の懸念を追加する。since 節は理由。",
+    "ja": "カード会社が取引のたびに手数料を取るため、小規模事業者も懸念を示している。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "「〜なので」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "charge a fee",
+      "text": "「料金を請求する」。charge は人と金額の2つの目的語もとれる",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "For shops with small profit margins, these fees can take a significant share of their income.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For shops with small profit margins,",
+      "ja": "利益率の低い店にとって、",
+      "children": [
+       {
+        "role": "M",
+        "en": "with small profit margins",
+        "ja": "利益の幅が小さい",
+        "note": "shops を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "these fees",
+      "ja": "この手数料は"
+     },
+     {
+      "role": "V",
+      "en": "can take",
+      "ja": "奪うことがある"
+     },
+     {
+      "role": "O",
+      "en": "a significant share of their income.",
+      "ja": "収入のかなりの割合を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of their income",
+        "ja": "収入の"
+       }
+      ]
+     }
+    ],
+    "structure": "For … は「〜にとって」。these fees は前の文の手数料で、懸念の理由を具体化する。",
+    "ja": "利益の薄い店にとって、この手数料は収入のかなりの部分を占めかねない。",
+    "points": [
+     {
+      "label": "profit margin",
+      "text": "「利ざや、利益率」",
+      "chapter": "noun"
+     },
+     {
+      "label": "a share of",
+      "text": "「〜のうちの取り分・割合」。significant は「かなりの」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some tourists have also found it difficult to pay in countries where cash is rarely accepted.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some tourists",
+      "ja": "一部の旅行者も"
+     },
+     {
+      "role": "M",
+      "en": "have also found it difficult to pay in countries where cash is rarely accepted.",
+      "ja": "現金がほとんど使えない国では支払いが難しいと感じてきた",
+      "children": [
+       {
+        "role": "V",
+        "en": "have also found",
+        "ja": "また感じてきた"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "形式目的語"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しいと"
+       },
+       {
+        "role": "真O",
+        "en": "to pay in countries where cash is rarely accepted",
+        "ja": "現金がまず受け付けられない国で支払うことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to pay",
+          "ja": "支払うこと"
+         },
+         {
+          "role": "M",
+          "en": "in countries where cash is rarely accepted",
+          "ja": "現金がほぼ使えない国々で",
+          "children": [
+           {
+            "role": "M",
+            "en": "where cash is rarely accepted",
+            "ja": "現金がめったに受け付けられない",
+            "note": "countries を修飾する関係副詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "found it difficult to pay の it は to 以下を指す。where 節は countries を限定する。",
+    "ja": "現金がほとんど受け付けられない国では支払いに苦労した、という旅行者もいる。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "find it + 形容詞 + to do の形",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "rarely",
+      "text": "「めったに〜ない」。not を使わずに否定の意味を持つ",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "There are also concerns about privacy and security.",
+    "pattern": "第1文型(there + V + S)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "There",
+      "ja": "(there 構文の形)"
+     },
+     {
+      "role": "V",
+      "en": "are also",
+      "ja": "もある"
+     },
+     {
+      "role": "S",
+      "en": "concerns about privacy and security.",
+      "ja": "プライバシーと安全性に関する懸念",
+      "children": [
+       {
+        "role": "M",
+        "en": "about privacy and security",
+        "ja": "個人情報と安全についての"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の主題文。以下でプライバシー、システム停止、使いすぎの順に述べる。",
+    "ja": "プライバシーや安全性についての懸念もある。",
+    "points": [
+     {
+      "label": "concerns about",
+      "text": "「〜についての懸念」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Digital payments create detailed records of what people buy and where they go, which could be used by companies or governments in ways that people do not expect.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Digital payments",
+      "ja": "デジタル決済は"
+     },
+     {
+      "role": "V",
+      "en": "create",
+      "ja": "作り出す"
+     },
+     {
+      "role": "O",
+      "en": "detailed records of what people buy and where they go,",
+      "ja": "人が何を買いどこへ行くかの詳しい記録を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of what people buy and where they go",
+        "ja": "購入品や行き先についての",
+        "note": "records の中身",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を",
+          "note": "buy の目的語"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "buy",
+          "ja": "買う"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "M",
+          "en": "where",
+          "ja": "どこへ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "彼らが"
+         },
+         {
+          "role": "V",
+          "en": "go",
+          "ja": "行く"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which could be used by companies or governments in ways that people do not expect.",
+      "ja": "その記録は企業や政府に思いもよらない形で使われかねない",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その記録は"
+       },
+       {
+        "role": "V",
+        "en": "could be used",
+        "ja": "利用される可能性がある"
+       },
+       {
+        "role": "M",
+        "en": "by companies or governments",
+        "ja": "企業や政府によって"
+       },
+       {
+        "role": "M",
+        "en": "in ways that people do not expect",
+        "ja": "人々が予想しないやり方で",
+        "children": [
+         {
+          "role": "M",
+          "en": "that people do not expect",
+          "ja": "人が想定していない",
+          "note": "ways を修飾",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格の関係代名詞"
+           },
+           {
+            "role": "S",
+            "en": "people",
+            "ja": "人々が"
+           },
+           {
+            "role": "V",
+            "en": "do not expect",
+            "ja": "予期しない"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "of の後に what と where の2つの間接疑問が並ぶ。コンマ+which の先行詞は records。",
+    "ja": "デジタル決済では、人が何を買い、どこへ行ったかという詳細な記録が残り、それが企業や政府に思いがけない形で利用される恐れがある。",
+    "points": [
+     {
+      "label": "前置詞 + 間接疑問",
+      "text": "of what S V and where S V",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "受動態の関係詞節",
+      "text": "which could be used by … と行為者を by で示す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "In addition, if digital payment systems fail because of technical problems, cyberattacks, or power outages, people without cash may be unable to buy food or other essentials.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "M",
+      "en": "if digital payment systems fail because of technical problems, cyberattacks, or power outages,",
+      "ja": "技術的な不具合、サイバー攻撃、停電で決済システムが止まると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "if",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "digital payment systems",
+        "ja": "電子決済の仕組みが"
+       },
+       {
+        "role": "V",
+        "en": "fail",
+        "ja": "停止する"
+       },
+       {
+        "role": "M",
+        "en": "because of technical problems, cyberattacks, or power outages",
+        "ja": "技術トラブル、サイバー攻撃、停電が原因で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "people without cash",
+      "ja": "現金を持たない人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "without cash",
+        "ja": "現金のない",
+        "note": "people を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be unable to buy",
+      "ja": "買えないかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "food or other essentials.",
+      "ja": "食料などの必需品を"
+     }
+    ],
+    "structure": "In addition で懸念を追加。if 節の後の主節は people without cash が主語。may be unable to は「〜できないかもしれない」。",
+    "ja": "さらに、技術的な障害やサイバー攻撃、停電で決済システムが使えなくなれば、現金を持たない人は食料などの生活必需品を買えなくなるかもしれない。",
+    "points": [
+     {
+      "label": "be unable to do",
+      "text": "may の後には can を続けられないので be unable to を使う",
+      "chapter": "modal"
+     },
+     {
+      "label": "because of + 名詞",
+      "text": "because の後は節、because of の後は名詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some people also find that it is easier to overspend when paying digitally, because they do not see money leaving their hands.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some people",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that it is easier to overspend when paying digitally,",
+      "ja": "電子的に払うと使いすぎやすいと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "仮S",
+        "en": "it",
+        "ja": "形式主語"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "easier",
+        "ja": "より簡単"
+       },
+       {
+        "role": "真S",
+        "en": "to overspend",
+        "ja": "使いすぎること"
+       },
+       {
+        "role": "M",
+        "en": "when paying digitally",
+        "ja": "デジタルで支払う時は",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜する時"
+         },
+         {
+          "role": "V",
+          "en": "paying",
+          "ja": "支払う",
+          "note": "when (they are) paying の省略"
+         },
+         {
+          "role": "M",
+          "en": "digitally",
+          "ja": "電子的に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because they do not see money leaving their hands.",
+      "ja": "手からお金が出て行くのが見えないからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "do not see",
+        "ja": "目にしない"
+       },
+       {
+        "role": "O",
+        "en": "money",
+        "ja": "お金が"
+       },
+       {
+        "role": "C",
+        "en": "leaving their hands",
+        "ja": "手を離れていくのを"
+       }
+      ]
+     }
+    ],
+    "structure": "find [that it is easier to overspend …] の it は to overspend を指す。because 節は see O doing(O が〜しているのを見る)の形。",
+    "ja": "また、デジタルで支払うとお金が手元から出て行くのが目に見えないため、使いすぎやすいと感じる人もいる。",
+    "points": [
+     {
+      "label": "形式主語 it",
+      "text": "it is + 形容詞 + to do",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "see O doing",
+      "text": "知覚動詞+目的語+現在分詞",
+      "chapter": "participle"
+     },
+     {
+      "label": "over-",
+      "text": "overspend は「使いすぎる」。over- は「過度に」",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "Financial advisers sometimes recommend that people who struggle with budgeting use cash for daily expenses.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Financial advisers",
+      "ja": "家計の相談員は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときに"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "that people who struggle with budgeting use cash for daily expenses.",
+      "ja": "予算管理に苦労する人は日々の支出に現金を使うようにと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "people who struggle with budgeting",
+        "ja": "家計のやりくりに苦労する人が",
+        "children": [
+         {
+          "role": "M",
+          "en": "who struggle with budgeting",
+          "ja": "予算管理が苦手な",
+          "note": "people を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "use",
+        "ja": "使う",
+        "note": "原形(仮定法現在)"
+       },
+       {
+        "role": "O",
+        "en": "cash",
+        "ja": "現金を"
+       },
+       {
+        "role": "M",
+        "en": "for daily expenses",
+        "ja": "日々の出費に"
+       }
+      ]
+     }
+    ],
+    "structure": "recommend that S + 原形の形。use は現在形ではなく「使うように」という原形。",
+    "ja": "お金の専門家は、予算管理が苦手な人には、日常の支出を現金で払うよう勧めることがある。",
+    "points": [
+     {
+      "label": "提案の動詞 + that S 原形",
+      "text": "recommend の後の that 節は should use か原形 use。主語が単数でも -s を付けない",
+      "chapter": "mood"
+     },
+     {
+      "label": "struggle with",
+      "text": "「〜に苦労する」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For these reasons, some countries have taken steps to protect cash.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For these reasons,",
+      "ja": "こうした理由から、"
+     },
+     {
+      "role": "S",
+      "en": "some countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have taken",
+      "ja": "講じてきた"
+     },
+     {
+      "role": "O",
+      "en": "steps to protect cash.",
+      "ja": "現金を守るための措置を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to protect cash",
+        "ja": "現金を保護するための",
+        "note": "steps を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to protect",
+          "ja": "守る"
+         },
+         {
+          "role": "O",
+          "en": "cash",
+          "ja": "現金を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "these reasons は第3段落までの懸念を指す。take steps to do で「〜するための手を打つ」。",
+    "ja": "こうした理由から、現金を守る対策を講じている国もある。",
+    "points": [
+     {
+      "label": "take steps",
+      "text": "「措置を取る」。step は「手段、対策」",
+      "chapter": "verb"
+     },
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "steps to protect は「守るための措置」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Sweden has required major banks to continue providing cash services, and several US cities have banned stores from refusing cash.",
+    "pattern": "SVOC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sweden",
+      "ja": "スウェーデンは"
+     },
+     {
+      "role": "V",
+      "en": "has required",
+      "ja": "義務づけてきた"
+     },
+     {
+      "role": "O",
+      "en": "major banks",
+      "ja": "大手銀行に"
+     },
+     {
+      "role": "C",
+      "en": "to continue providing cash services,",
+      "ja": "現金サービスの提供を続けることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to continue",
+        "ja": "続ける"
+       },
+       {
+        "role": "O",
+        "en": "providing cash services",
+        "ja": "現金の業務を提供することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "providing",
+          "ja": "提供すること"
+         },
+         {
+          "role": "O",
+          "en": "cash services",
+          "ja": "現金サービスを"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "several US cities",
+      "ja": "アメリカのいくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "have banned",
+      "ja": "禁じてきた"
+     },
+     {
+      "role": "O",
+      "en": "stores",
+      "ja": "店が"
+     },
+     {
+      "role": "C",
+      "en": "from refusing cash.",
+      "ja": "現金を拒むことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "refusing",
+        "ja": "断ること"
+       },
+       {
+        "role": "O",
+        "en": "cash",
+        "ja": "現金を"
+       }
+      ]
+     }
+    ],
+    "structure": "require O to do と ban O from doing の2つの型が並ぶ。どちらも「O の行動」を指定する。",
+    "ja": "スウェーデンは大手銀行に現金サービスの継続を義務づけ、アメリカのいくつかの都市は店が現金払いを拒むことを禁じている。",
+    "points": [
+     {
+      "label": "require O to do",
+      "text": "「O に〜するよう義務づける」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "ban O from doing",
+      "text": "「O が〜するのを禁じる」。from の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Many economists suggest that the best approach is not to eliminate cash entirely but to ensure that both digital and physical forms of money remain available, so that no group of people is left behind.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many economists",
+      "ja": "多くの経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案する"
+     },
+     {
+      "role": "O",
+      "en": "that the best approach is not to eliminate cash entirely but to ensure that both digital and physical forms of money remain available, so that no group of people is left behind.",
+      "ja": "最善策は現金を全廃することではなく、誰も取り残されないようにデジタルと現物の両方のお金を使えるようにすることだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the best approach",
+        "ja": "最も良い方法は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "not to eliminate cash entirely but to ensure that both digital and physical forms of money remain available",
+        "ja": "現金を完全になくすことではなく、両方の形のお金を使える状態に保つこと",
+        "children": [
+         {
+          "role": "V",
+          "en": "to eliminate",
+          "ja": "廃止すること"
+         },
+         {
+          "role": "O",
+          "en": "cash",
+          "ja": "現金を"
+         },
+         {
+          "role": "M",
+          "en": "entirely",
+          "ja": "完全に"
+         },
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "(ではなく)"
+         },
+         {
+          "role": "V",
+          "en": "to ensure",
+          "ja": "確実にすること"
+         },
+         {
+          "role": "O",
+          "en": "that both digital and physical forms of money remain available",
+          "ja": "電子と現物の両方のお金が使い続けられることを",
+          "children": [
+           {
+            "role": "S",
+            "en": "both digital and physical forms of money",
+            "ja": "デジタルと現物の両方の形のお金が"
+           },
+           {
+            "role": "V",
+            "en": "remain",
+            "ja": "〜のままである"
+           },
+           {
+            "role": "C",
+            "en": "available",
+            "ja": "利用できる"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "so that no group of people is left behind",
+        "ja": "どの層の人々も取り残されないように",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "〜するように"
+         },
+         {
+          "role": "S",
+          "en": "no group of people",
+          "ja": "どの集団も〜ない"
+         },
+         {
+          "role": "V",
+          "en": "is left",
+          "ja": "残される"
+         },
+         {
+          "role": "M",
+          "en": "behind",
+          "ja": "後ろに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S is not to A but to B, so that …]。not A but B の A と B がどちらも to 不定詞。B の ensure の中にさらに that 節がある。",
+    "ja": "多くの経済学者は、最善の方法は現金を完全に廃止することではなく、誰一人取り残されないように、デジタルと現金の両方を使い続けられるようにすることだと述べている。",
+    "points": [
+     {
+      "label": "not A but B",
+      "text": "「A ではなく B」。not と but の位置で対比を見抜く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "名詞的用法の不定詞",
+      "text": "is の後で「〜すること」という補語になる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "so that no …",
+      "text": "「誰も〜ないように」。no が節全体を否定する",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Several central banks are also studying the possibility of issuing digital currencies of their own, which they say could combine the convenience of digital payments with some of the reliability of cash.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several central banks",
+      "ja": "いくつかの中央銀行は"
+     },
+     {
+      "role": "M",
+      "en": "are also studying the possibility of issuing digital currencies of their own,",
+      "ja": "独自のデジタル通貨を発行する可能性も研究している",
+      "children": [
+       {
+        "role": "V",
+        "en": "are also studying",
+        "ja": "また研究している"
+       },
+       {
+        "role": "O",
+        "en": "the possibility of issuing digital currencies of their own",
+        "ja": "独自のデジタル通貨を出す可能性を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of issuing digital currencies of their own",
+          "ja": "自前の電子通貨を発行するという",
+          "children": [
+           {
+            "role": "M",
+            "en": "of their own",
+            "ja": "自分たち独自の"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which they say could combine the convenience of digital payments with some of the reliability of cash.",
+      "ja": "それは電子決済の便利さと現金の信頼性の一部を兼ね備えうると彼らは言う",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "その通貨は",
+        "note": "could combine の主語"
+       },
+       {
+        "role": "挿入",
+        "en": "they say",
+        "ja": "中央銀行によれば"
+       },
+       {
+        "role": "V",
+        "en": "could combine",
+        "ja": "結びつけられる"
+       },
+       {
+        "role": "O",
+        "en": "the convenience of digital payments",
+        "ja": "デジタル決済の利便性を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of digital payments",
+          "ja": "電子決済の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "with some of the reliability of cash",
+        "ja": "現金の確実さのいくらかと",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the reliability of cash",
+          "ja": "現金の信頼性の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "which の先行詞は digital currencies。they say は関係詞節に割り込んだ挿入で、外すと which could combine … となる。",
+    "ja": "いくつかの中央銀行は独自のデジタル通貨の発行も検討しており、それによって電子決済の便利さに、現金のもつ信頼性をある程度組み合わせられるとしている。",
+    "points": [
+     {
+      "label": "連鎖関係詞節",
+      "text": "which they say could … の which は could の主語",
+      "chapter": "relative"
+     },
+     {
+      "label": "combine A with B",
+      "text": "「A と B を組み合わせる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "of one's own",
+      "text": "「自分自身の」。所有を強調する",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}
