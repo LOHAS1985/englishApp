@@ -1,0 +1,804 @@
+{
+ "id": "r0161",
+ "paragraphs": [
+  [
+   {
+    "en": "In crowded cities, there is often little space for parks.",
+    "pattern": "第1文型(SV)のThere is 構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In crowded cities,",
+      "ja": "人口の密集した都市では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "crowded",
+        "ja": "混み合った",
+        "note": "過去分詞が形容詞化して cities を前から修飾する"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "there",
+      "ja": "(形式的な語で訳さない)",
+      "note": "There is 構文の there。主語ではない"
+     },
+     {
+      "role": "V",
+      "en": "is often",
+      "ja": "しばしば〜がある",
+      "note": "often は be 動詞の直後に置く"
+     },
+     {
+      "role": "S",
+      "en": "little space for parks.",
+      "ja": "公園のための土地がほとんど(ない)",
+      "note": "be 動詞の後ろに置かれた本当の主語",
+      "children": [
+       {
+        "role": "M",
+        "en": "little",
+        "ja": "ほとんどない",
+        "note": "数えられない space を打ち消し気味に修飾する"
+       },
+       {
+        "role": "M",
+        "en": "for parks",
+        "ja": "公園のための",
+        "note": "space を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "In crowded cities(場所)+ there is + 名詞。主語は be 動詞の後ろの little space for parks で、「公園にあてる場所はほとんどないことが多い」と読む。",
+    "ja": "人口の密集した都市では、公園を造る場所がほとんどないことが多い。",
+    "points": [
+     {
+      "label": "little と a little",
+      "text": "a が無い little は「ほとんどない」と否定寄り。a little space なら「少しはある」となり、意味の向きが逆になる",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A method developed by a Japanese botanist, however, allows people to create small but dense forests in areas as small as a tennis court.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A method developed by a Japanese botanist,",
+      "ja": "日本の植物学者が開発した方法は、",
+      "children": [
+       {
+        "role": "M",
+        "en": "developed by a Japanese botanist",
+        "ja": "日本の植物学者によって開発された",
+        "note": "過去分詞句が A method を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかしながら、",
+      "note": "文中に挿入された接続副詞"
+     },
+     {
+      "role": "V",
+      "en": "allows",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人々が"
+     },
+     {
+      "role": "C",
+      "en": "to create small but dense forests in areas as small as a tennis court.",
+      "ja": "テニスコートほど狭い土地に、小さいが密な森を作ることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to create",
+        "ja": "作ること",
+        "note": "people が to create の意味上の主語"
+       },
+       {
+        "role": "O",
+        "en": "small but dense forests",
+        "ja": "小さいけれども木の詰まった森を"
+       },
+       {
+        "role": "M",
+        "en": "in areas as small as a tennis court",
+        "ja": "テニスコートほどの狭い土地に",
+        "children": [
+         {
+          "role": "M",
+          "en": "as small as a tennis court",
+          "ja": "テニスコートと同じくらい小さい",
+          "note": "areas を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は A method から botanist までの長い名詞句で、挿入の however を飛び越えた allows が述語動詞。developed は過去形ではなく過去分詞なので、ここを動詞と取らない。後半は allow O to do「Oが〜できるようにする」。",
+    "ja": "しかし、日本の植物学者が開発した方法を使えば、テニスコートほどの狭い土地にも、小規模ながら密な森を作ることができる。",
+    "points": [
+     {
+      "label": "分詞の後置修飾",
+      "text": "A method developed by … は「〜が開発した方法」。後ろに allows という本当の動詞があることで、developed が修飾語だと分かる",
+      "chapter": "participle"
+     },
+     {
+      "label": "allow + O + to do",
+      "text": "無生物の method が主語なので、「この方法を使えば人々は〜できる」と訳すと自然",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "as + 形容詞 + as",
+      "text": "as small as は「〜ほどの小ささ」。狭さを具体的な物で示している",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In these \"tiny forests,\" many different native trees are planted very close together.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In these \"tiny forests,\"",
+      "ja": "こうした「極小の森」では、",
+      "note": "tiny forests を引用符で囲み、呼び名であることを示す"
+     },
+     {
+      "role": "S",
+      "en": "many different native trees",
+      "ja": "多くの異なる在来種の木が"
+     },
+     {
+      "role": "V",
+      "en": "are planted",
+      "ja": "植えられる"
+     },
+     {
+      "role": "M",
+      "en": "very close together.",
+      "ja": "非常に間隔を詰めて",
+      "children": [
+       {
+        "role": "M",
+        "en": "very",
+        "ja": "非常に",
+        "note": "close を強める"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の単文。誰が植えるかは重要でないので by 以下は無い。close together は「互いに近くに」という副詞のまとまり。",
+    "ja": "こうした「極小の森」には、さまざまな在来種の木がぎっしりと植えられる。",
+    "points": [
+     {
+      "label": "現在形の受動態",
+      "text": "are planted は手順の一般的な説明。「植えられるものだ」という意味合い",
+      "chapter": "voice"
+     },
+     {
+      "label": "close と closely",
+      "text": "close together の close は「近くに」という副詞。closely は「綿密に・密接に」の意味で使うことが多い",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Because the young trees compete for sunlight, they grow much faster than trees in ordinary plantations.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the young trees compete for sunlight,",
+      "ja": "若い木々は日光を奪い合うので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので",
+        "note": "理由の副詞節を作る"
+       },
+       {
+        "role": "S",
+        "en": "the young trees",
+        "ja": "若い木々は"
+       },
+       {
+        "role": "V",
+        "en": "compete for",
+        "ja": "〜を求めて競う"
+       },
+       {
+        "role": "O",
+        "en": "sunlight",
+        "ja": "日光"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは",
+      "note": "the young trees を指す"
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "育つ"
+     },
+     {
+      "role": "M",
+      "en": "much faster than trees in ordinary plantations.",
+      "ja": "通常の植林地の木よりもずっと速く",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "ずっと",
+        "note": "比較級 faster を強める"
+       },
+       {
+        "role": "M",
+        "en": "than trees in ordinary plantations",
+        "ja": "普通の植林地の木と比べて",
+        "children": [
+         {
+          "role": "M",
+          "en": "in ordinary plantations",
+          "ja": "普通の植林地の",
+          "note": "trees を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節(理由)+ 主節。前の文の「密に植える」ことが、なぜ良いのかを説明している。主節の grow は「育つ」という自動詞。",
+    "ja": "若い木々は日光を求めて競い合うため、通常の植林地の木よりもはるかに速く成長する。",
+    "points": [
+     {
+      "label": "比較級の強調",
+      "text": "「ずっと速く」は much faster。very は比較級を直接強められない(far, a lot も使える)",
+      "chapter": "comparison"
+     },
+     {
+      "label": "compete for",
+      "text": "for の後ろには奪い合う対象がくる。ここでは日光",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters say that tiny forests provide many benefits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that tiny forests provide many benefits.",
+      "ja": "極小の森は多くの恩恵をもたらす、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "say の目的語の名詞節を作る"
+       },
+       {
+        "role": "S",
+        "en": "tiny forests",
+        "ja": "極小の森は"
+       },
+       {
+        "role": "V",
+        "en": "provide",
+        "ja": "もたらす"
+       },
+       {
+        "role": "O",
+        "en": "many benefits",
+        "ja": "多くの利点を"
+       }
+      ]
+     }
+    ],
+    "structure": "Supporters say [that ...]。この段落全体の見出しになる文で、次の2文が benefits の中身を並べる。",
+    "ja": "支持者は、極小の森には多くの利点があると言う。",
+    "points": [
+     {
+      "label": "段落の主題文",
+      "text": "many benefits と大きく述べてから具体例に移る流れ。後ろの They は tiny forests を指す",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "They help cool the surrounding area in summer, absorb rainwater, and attract birds and insects.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "それらは",
+      "note": "tiny forests"
+     },
+     {
+      "role": "V",
+      "en": "help cool",
+      "ja": "冷やすのに役立つ",
+      "note": "help + 原形"
+     },
+     {
+      "role": "O",
+      "en": "the surrounding area",
+      "ja": "周辺地域を"
+     },
+     {
+      "role": "M",
+      "en": "in summer,",
+      "ja": "夏に"
+     },
+     {
+      "role": "V",
+      "en": "absorb",
+      "ja": "吸収し、",
+      "note": "help に続く2つ目の原形(現在形の述語とも読める)"
+     },
+     {
+      "role": "O",
+      "en": "rainwater,",
+      "ja": "雨水を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "attract",
+      "ja": "引き寄せる"
+     },
+     {
+      "role": "O",
+      "en": "birds and insects.",
+      "ja": "鳥や昆虫を"
+     }
+    ],
+    "structure": "cool …, absorb …, and attract … の3つの動詞が A, B, and C の形で並ぶ。absorb と attract は They を主語にする述語とも、help に続く原形とも読め、意味はほとんど変わらない。",
+    "ja": "夏には周辺地域の気温を下げるのに役立ち、雨水を吸収し、鳥や昆虫を呼び寄せる。",
+    "points": [
+     {
+      "label": "help + 原形不定詞",
+      "text": "help (to) cool「冷やすのに一役買う」。to はよく省かれる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "3つの並列",
+      "text": "コンマと最後の and を手がかりに、どの動詞が同じ並びにあるかをつかむ",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "What is more, they give local residents, especially children, a chance to experience nature close to home.",
+    "pattern": "第4文型(SVOO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "What is more,",
+      "ja": "さらに、",
+      "note": "利点を追加する決まり文句"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "give",
+      "ja": "与える"
+     },
+     {
+      "role": "O1",
+      "en": "local residents, especially children,",
+      "ja": "地域の住民、とりわけ子どもたちに",
+      "children": [
+       {
+        "role": "同格",
+        "en": "especially children",
+        "ja": "特に子どもたちに",
+        "note": "local residents の中の代表を付け足す挿入"
+       }
+      ]
+     },
+     {
+      "role": "O2",
+      "en": "a chance to experience nature close to home.",
+      "ja": "家の近くで自然を体験する機会を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to experience nature close to home",
+        "ja": "家の近くで自然に触れる",
+        "note": "a chance を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to experience",
+          "ja": "体験する"
+         },
+         {
+          "role": "O",
+          "en": "nature",
+          "ja": "自然を"
+         },
+         {
+          "role": "M",
+          "en": "close to home",
+          "ja": "家の近くで"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "give の後ろに「人(local residents)」と「物(a chance)」が続く。間に especially children が挟まるので、O1 の終わりはコンマの後まで。",
+    "ja": "さらに、地域の住民、とりわけ子どもたちが、家のそばで自然に触れる機会にもなる。",
+    "points": [
+     {
+      "label": "what is more",
+      "text": "「その上」。前に挙げた利点に、より重みのある点を足すときに使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a chance to do",
+      "text": "to 以下が chance の中身を示す形容詞的用法。「〜する機会」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Many projects involve schools, and students help plant and care for the trees.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many projects",
+      "ja": "多くの事業は"
+     },
+     {
+      "role": "V",
+      "en": "involve",
+      "ja": "関わらせる"
+     },
+     {
+      "role": "O",
+      "en": "schools,",
+      "ja": "学校を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "students",
+      "ja": "児童・生徒は"
+     },
+     {
+      "role": "V",
+      "en": "help plant and care for",
+      "ja": "植え、世話をするのを手伝う",
+      "note": "help + 原形2つ"
+     },
+     {
+      "role": "O",
+      "en": "the trees.",
+      "ja": "その木々を"
+     }
+    ],
+    "structure": "and で2文をつなぐ。後半は help (to) plant and (to) care for the trees で、the trees は plant と care for の共通の目的語。",
+    "ja": "多くの事業には学校も参加しており、児童・生徒が木を植えたり世話をしたりするのを手伝っている。",
+    "points": [
+     {
+      "label": "目的語の共有",
+      "text": "plant and care for the trees は「木を植え、その木の世話をする」。care for は2語で1つの他動詞のように働く",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some ecologists, however, question whether tiny forests are as effective as their supporters claim.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some ecologists,",
+      "ja": "一部の生態学者は、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、",
+      "note": "支持派の話から反論へ切り替える"
+     },
+     {
+      "role": "V",
+      "en": "question",
+      "ja": "疑問を呈している",
+      "note": "「質問する」ではなく「疑う」"
+     },
+     {
+      "role": "O",
+      "en": "whether tiny forests are as effective as their supporters claim.",
+      "ja": "極小の森が支持者の主張するほど効果的かどうかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか",
+        "note": "名詞節を作る"
+       },
+       {
+        "role": "S",
+        "en": "tiny forests",
+        "ja": "極小の森が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "as effective as their supporters claim",
+        "ja": "支持者が主張するのと同じほど効果的",
+        "children": [
+         {
+          "role": "M",
+          "en": "as their supporters claim",
+          "ja": "支持者が言うほど",
+          "note": "比較の基準を示す節",
+          "children": [
+           {
+            "role": "S",
+            "en": "their supporters",
+            "ja": "その支持者が"
+           },
+           {
+            "role": "V",
+            "en": "claim",
+            "ja": "主張する"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S question [whether S V C]。whether 節の中に as ~ as の比較があり、claim の後ろには「効果的だと」にあたる部分が省かれている。",
+    "ja": "しかし一部の生態学者は、極小の森に支持者が言うほどの効果があるのか疑問視している。",
+    "points": [
+     {
+      "label": "question whether",
+      "text": "question は動詞で「疑う」。whether 節を目的語にして「〜かどうか怪しいと考える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "as ~ as S claim",
+      "text": "「Sが主張するほど〜」。後ろの重複部分は省略される",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "They point out that such small areas cannot support large animals and that the forests require care for the first few years.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "Some ecologists"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that such small areas cannot support large animals",
+      "ja": "そのような狭い土地では大型の動物は生きられない、と",
+      "note": "1つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such small areas",
+        "ja": "そのような小さな区域は"
+       },
+       {
+        "role": "V",
+        "en": "cannot support",
+        "ja": "養うことができない"
+       },
+       {
+        "role": "O",
+        "en": "large animals",
+        "ja": "大型動物を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that the forests require care for the first few years.",
+      "ja": "森は最初の数年間は手入れを必要とする、と",
+      "note": "2つ目の that 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the forests",
+        "ja": "その森は"
+       },
+       {
+        "role": "V",
+        "en": "require",
+        "ja": "必要とする"
+       },
+       {
+        "role": "O",
+        "en": "care",
+        "ja": "世話を"
+       },
+       {
+        "role": "M",
+        "en": "for the first few years",
+        "ja": "最初の数年間は",
+        "note": "期間を表す for"
+       }
+      ]
+     }
+    ],
+    "structure": "point out [that ...] and [that ...]。指摘が2点あることは、and の直後にもう一度 that があることで分かる。",
+    "ja": "彼らは、これほど狭い土地では大型の動物は生息できず、また植えてから数年間は手入れが必要だと指摘する。",
+    "points": [
+     {
+      "label": "support の意味",
+      "text": "ここの support は「支持する」ではなく「(生物の生存を)支える・養う」",
+      "chapter": "verb"
+     },
+     {
+      "label": "that 節の並列",
+      "text": "2つ目の that を落とさず読めば、後半も彼らの指摘の一部だと分かる",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Still, most agree that tiny forests are a valuable option for cities with limited space.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Still,",
+      "ja": "それでも、",
+      "note": "反論を認めた上で結論を述べる"
+     },
+     {
+      "role": "S",
+      "en": "most",
+      "ja": "大半の人は",
+      "note": "most ecologists の略"
+     },
+     {
+      "role": "V",
+      "en": "agree",
+      "ja": "認める"
+     },
+     {
+      "role": "O",
+      "en": "that tiny forests are a valuable option for cities with limited space.",
+      "ja": "極小の森は土地の限られた都市にとって貴重な選択肢だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "tiny forests",
+        "ja": "極小の森は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "a valuable option for cities with limited space",
+        "ja": "土地の限られた都市にとっての有益な選択肢",
+        "children": [
+         {
+          "role": "M",
+          "en": "for cities with limited space",
+          "ja": "限られた空間の都市にとって",
+          "note": "option を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "with limited space",
+            "ja": "土地の限られた",
+            "note": "cities を修飾"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "most agree [that S V C]。文頭の Still で「欠点はあるが」と譲歩し、全体の結論を示す。",
+    "ja": "それでも、土地の限られた都市にとって極小の森が有益な選択肢であるという点では、ほとんどの人の意見が一致している。",
+    "points": [
+     {
+      "label": "代名詞の most",
+      "text": "後ろに名詞が無い most は、文脈から ecologists を補って読む",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "still(接続副詞)",
+      "text": "文頭の Still, は「まだ」ではなく「それでもやはり」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

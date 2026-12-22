@@ -1,0 +1,899 @@
+{
+ "id": "r0236",
+ "paragraphs": [
+  [
+   {
+    "en": "Advances in genetic technology have made an idea once found only in science fiction seem possible: bringing extinct animals back to life.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Advances in genetic technology",
+      "ja": "遺伝子技術の進歩は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in genetic technology",
+        "ja": "遺伝子工学の分野における",
+        "note": "Advances を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have made",
+      "ja": "〜にした"
+     },
+     {
+      "role": "O",
+      "en": "an idea once found only in science fiction",
+      "ja": "かつてはSFの中にしか無かった考えを",
+      "children": [
+       {
+        "role": "M",
+        "en": "once found only in science fiction",
+        "ja": "かつてはSF小説の中だけに見られた",
+        "note": "過去分詞句が an idea を後ろから修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "once",
+          "ja": "かつては",
+          "note": "「一度」ではない"
+         },
+         {
+          "role": "V",
+          "en": "found",
+          "ja": "見られた",
+          "note": "過去分詞"
+         },
+         {
+          "role": "M",
+          "en": "only in science fiction",
+          "ja": "SFの中だけで"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "C",
+      "en": "seem possible:",
+      "ja": "実現できそうに思えるように",
+      "note": "make O + 原形",
+      "children": [
+       {
+        "role": "V",
+        "en": "seem",
+        "ja": "〜に思える"
+       },
+       {
+        "role": "C",
+        "en": "possible",
+        "ja": "可能な"
+       }
+      ]
+     },
+     {
+      "role": "同格",
+      "en": "bringing extinct animals back to life.",
+      "ja": "すなわち、絶滅した動物をよみがえらせることを",
+      "note": "an idea の中身",
+      "children": [
+       {
+        "role": "V",
+        "en": "bringing",
+        "ja": "連れ戻すこと",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "extinct animals",
+        "ja": "絶滅した動物を"
+       },
+       {
+        "role": "M",
+        "en": "back to life",
+        "ja": "生きた状態に戻して"
+       }
+      ]
+     }
+    ],
+    "structure": "Advances have made [O: an idea once found …] [C: seem possible]。O が長いため made と seem が離れている。コロン以下がその an idea の正体。",
+    "ja": "遺伝子技術の進歩により、かつてはSFの中だけの話だった「絶滅した動物をよみがえらせる」という考えが、実現可能に思えるようになってきた。",
+    "points": [
+     {
+      "label": "make + O + 原形",
+      "text": "have made an idea … seem「ある考えを〜に思えるようにした」。seem が原形であることに注目する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "an idea (which was) once found …。found を主節の動詞と取らない",
+      "chapter": "participle"
+     },
+     {
+      "label": "コロンの後の同格",
+      "text": "an idea の具体的な内容が最後に示され、本文の話題(de-extinction)の導入になる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Several companies and research groups are now working on so-called de-extinction projects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several companies and research groups",
+      "ja": "いくつかの企業と研究グループは"
+     },
+     {
+      "role": "V",
+      "en": "are now working on",
+      "ja": "今、取り組んでいる"
+     },
+     {
+      "role": "O",
+      "en": "so-called de-extinction projects.",
+      "ja": "いわゆる「脱絶滅」の事業に"
+     }
+    ],
+    "structure": "work on を1つの他動詞のように取る単文。",
+    "ja": "現在、いくつかの企業や研究グループが、いわゆる「脱絶滅」プロジェクトに取り組んでいる。",
+    "points": [
+     {
+      "label": "現在進行形",
+      "text": "are now working on は今まさに進行中で、まだ完成していないことを示す",
+      "chapter": "tense"
+     },
+     {
+      "label": "so-called",
+      "text": "「いわゆる」。耳慣れない呼び名を紹介するときに置く",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Rather than reviving an extinct animal exactly, most of them aim to edit the genes of a living relative so that it closely resembles the lost species.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than reviving an extinct animal exactly,",
+      "ja": "絶滅した動物をそっくりそのまま復活させるのではなく、",
+      "children": [
+       {
+        "role": "V",
+        "en": "reviving",
+        "ja": "復活させること"
+       },
+       {
+        "role": "O",
+        "en": "an extinct animal",
+        "ja": "絶滅動物を"
+       },
+       {
+        "role": "M",
+        "en": "exactly",
+        "ja": "正確に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "most of them",
+      "ja": "それらの大部分は",
+      "note": "them は前の文の企業・研究グループ"
+     },
+     {
+      "role": "V",
+      "en": "aim to edit",
+      "ja": "編集することを目指す"
+     },
+     {
+      "role": "O",
+      "en": "the genes of a living relative",
+      "ja": "現存する近縁種の遺伝子を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a living relative",
+        "ja": "生きている仲間の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that it closely resembles the lost species.",
+      "ja": "それが失われた種によく似るように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "編集された近縁種を指す"
+       },
+       {
+        "role": "M",
+        "en": "closely",
+        "ja": "よく似て"
+       },
+       {
+        "role": "V",
+        "en": "resembles",
+        "ja": "似る"
+       },
+       {
+        "role": "O",
+        "en": "the lost species",
+        "ja": "失われた種に"
+       }
+      ]
+     }
+    ],
+    "structure": "Rather than doing(しないこと)+ most of them aim to do(すること)+ so that(狙い)。",
+    "ja": "その多くは、絶滅した動物を完全に再現するのではなく、現存する近縁の動物の遺伝子を書き換えて、失われた種によく似た動物にすることを目指している。",
+    "points": [
+     {
+      "label": "rather than doing",
+      "text": "「〜するよりむしろ」。前半を打ち消して後半を選ぶ",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "resemble は他動詞",
+      "text": "「〜に似ている」に with や to は付けない",
+      "chapter": "verb"
+     },
+     {
+      "label": "aim to do",
+      "text": "「〜することを目指す」。まだ実現していない目標であることを含む",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "One well-known project, for example, hopes to create an elephant with the thick fur and fat needed to survive in the Arctic, much like the woolly mammoth.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One well-known project,",
+      "ja": "ある有名な事業は、"
+     },
+     {
+      "role": "M",
+      "en": "for example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "V",
+      "en": "hopes to create",
+      "ja": "作り出すことを望んでいる"
+     },
+     {
+      "role": "O",
+      "en": "an elephant with the thick fur and fat needed to survive in the Arctic,",
+      "ja": "北極で生き延びるのに必要な厚い毛と脂肪を持つゾウを",
+      "children": [
+       {
+        "role": "M",
+        "en": "with the thick fur and fat needed to survive in the Arctic",
+        "ja": "北極圏で生きるのに必要な毛皮と脂肪を持った",
+        "note": "elephant を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "needed to survive in the Arctic",
+          "ja": "北極で生存するために必要な",
+          "note": "過去分詞句が fur and fat を後ろから修飾",
+          "children": [
+           {
+            "role": "V",
+            "en": "needed",
+            "ja": "必要とされる"
+           },
+           {
+            "role": "M",
+            "en": "to survive in the Arctic",
+            "ja": "北極で生き残るために",
+            "note": "目的の不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "much like the woolly mammoth.",
+      "ja": "ケナガマンモスによく似た",
+      "children": [
+       {
+        "role": "M",
+        "en": "much",
+        "ja": "とても",
+        "note": "like を強める"
+       }
+      ]
+     }
+    ],
+    "structure": "S hopes to create O [with … [needed to …]]。修飾が後ろへ2重に重なる。最後の much like … は、作ろうとするゾウのたとえ。",
+    "ja": "たとえば、ある有名なプロジェクトは、ケナガマンモスのように、北極圏で生きるのに必要な分厚い体毛と脂肪を備えたゾウを作り出そうとしている。",
+    "points": [
+     {
+      "label": "過去分詞 needed",
+      "text": "the fur and fat (which is) needed …「必要とされる毛と脂肪」。過去形の「必要とした」ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "hope to do",
+      "text": "「〜することを望む」。実現するかは分からないという含み",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "much like",
+      "text": "「〜にそっくりの」。like は前置詞で、後ろに名詞がくる",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters claim that such animals could help restore damaged ecosystems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "claim",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that such animals could help restore damaged ecosystems.",
+      "ja": "そうした動物は傷ついた生態系の回復に役立つ可能性がある、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such animals",
+        "ja": "そのような動物は"
+       },
+       {
+        "role": "V",
+        "en": "could help restore",
+        "ja": "回復させるのを助けるかもしれない",
+        "note": "help + 原形"
+       },
+       {
+        "role": "O",
+        "en": "damaged ecosystems",
+        "ja": "損なわれた生態系を",
+        "children": [
+         {
+          "role": "M",
+          "en": "damaged",
+          "ja": "傷ついた",
+          "note": "過去分詞が前から修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Supporters claim [that S could help V O]。claim は「事実かは別として主張する」という距離を置いた動詞。",
+    "ja": "支持者は、そうした動物が、壊れた生態系を立て直す助けになるかもしれないと主張している。",
+    "points": [
+     {
+      "label": "仮定を含む could",
+      "text": "まだ存在しない動物の話なので、will ではなく could で可能性にとどめる",
+      "chapter": "modal"
+     },
+     {
+      "label": "claim",
+      "text": "say より「証明されていないことを言い張る」響きがある",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "They argue that large plant-eating animals once kept northern grasslands healthy, and that bringing similar animals back could slow the melting of frozen ground.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "論じる"
+     },
+     {
+      "role": "O",
+      "en": "that large plant-eating animals once kept northern grasslands healthy,",
+      "ja": "かつて大型の草食動物が北の草原を健全に保っていた、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "large plant-eating animals",
+        "ja": "大型の草食動物が",
+        "children": [
+         {
+          "role": "M",
+          "en": "plant-eating",
+          "ja": "植物を食べる",
+          "note": "名詞 + 現在分詞の複合形容詞"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "once",
+        "ja": "かつて"
+       },
+       {
+        "role": "V",
+        "en": "kept",
+        "ja": "保っていた"
+       },
+       {
+        "role": "O",
+        "en": "northern grasslands",
+        "ja": "北方の草原を"
+       },
+       {
+        "role": "C",
+        "en": "healthy",
+        "ja": "健全な状態に"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that bringing similar animals back could slow the melting of frozen ground.",
+      "ja": "似た動物を呼び戻せば凍った地面の融解を遅らせられる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "bringing similar animals back",
+        "ja": "似た動物を戻すことが",
+        "note": "動名詞の主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "bringing",
+          "ja": "連れてくること"
+         },
+         {
+          "role": "O",
+          "en": "similar animals",
+          "ja": "似た動物を"
+         },
+         {
+          "role": "M",
+          "en": "back",
+          "ja": "元へ"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "could slow",
+        "ja": "遅らせる可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "the melting of frozen ground",
+        "ja": "凍土が溶けるのを",
+        "children": [
+         {
+          "role": "M",
+          "en": "of frozen ground",
+          "ja": "凍った地面の",
+          "note": "melting の意味上の主語"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue [that …] and [that …]。1つ目は過去の事実(kept)、2つ目は将来の可能性(could slow)で、過去の例を根拠に未来を推す形。",
+    "ja": "彼らによれば、かつては大型の草食動物が北方の草原を健全な状態に保っており、似た動物を戻せば凍土の融解を遅らせることができるという。",
+    "points": [
+     {
+      "label": "keep O C",
+      "text": "「OをCのままにしておく」。healthy は grasslands の状態",
+      "chapter": "sentence"
+     },
+     {
+      "label": "動名詞の主語と仮定",
+      "text": "bringing … could slow は「もし戻せば遅らせられる」と条件を含んで訳す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Some also believe that the same techniques could help protect endangered species that are currently losing genetic diversity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の人は",
+      "note": "some supporters"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that the same techniques could help protect endangered species that are currently losing genetic diversity.",
+      "ja": "同じ技術が、今まさに遺伝的多様性を失いつつある絶滅危惧種を守るのに役立つかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the same techniques",
+        "ja": "同じ技術が"
+       },
+       {
+        "role": "V",
+        "en": "could help protect",
+        "ja": "保護に役立つ可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "endangered species that are currently losing genetic diversity",
+        "ja": "現在、遺伝的多様性を失いつつある絶滅危惧種を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are currently losing genetic diversity",
+          "ja": "今、遺伝子の多様性を失っている",
+          "note": "species を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それらは",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "are currently losing",
+            "ja": "現在失いつつある"
+           },
+           {
+            "role": "O",
+            "en": "genetic diversity",
+            "ja": "遺伝的な多様性を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Some believe [that S could help V O + 関係詞節]。関係詞節の動詞が are なので、species は複数。",
+    "ja": "さらに、同じ技術が、現在遺伝的多様性を失いつつある絶滅危惧種の保護にも使えるのではないかと考える人もいる。",
+    "points": [
+     {
+      "label": "代名詞の some",
+      "text": "Some だけで「(支持者の中の)一部の人」。前の文から名詞を補う",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "進行形 are losing",
+      "text": "失われる途中なので、まだ手を打つ余地があるという含み",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Many biologists, however, remain doubtful.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many biologists,",
+      "ja": "多くの生物学者は、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "V",
+      "en": "remain",
+      "ja": "〜のままである"
+     },
+     {
+      "role": "C",
+      "en": "doubtful.",
+      "ja": "疑わしく思っている状態"
+     }
+    ],
+    "structure": "remain + 形容詞で「依然として〜だ」。ここから反対意見の段落になる。",
+    "ja": "しかし、多くの生物学者は依然として懐疑的である。",
+    "points": [
+     {
+      "label": "remain C",
+      "text": "be より「期待の声があっても変わらず」という持続の意味が出る",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "They point out that the projects are extremely expensive and that a single animal created in a laboratory cannot recreate the complex social behavior of a herd.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the projects are extremely expensive",
+      "ja": "その事業は非常に費用がかかる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the projects",
+        "ja": "それらの事業は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "extremely expensive",
+        "ja": "きわめて高額"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that a single animal created in a laboratory cannot recreate the complex social behavior of a herd.",
+      "ja": "実験室で作った1頭だけでは群れの複雑な社会行動は再現できない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a single animal created in a laboratory",
+        "ja": "実験室で生み出された1頭の動物は",
+        "children": [
+         {
+          "role": "M",
+          "en": "created in a laboratory",
+          "ja": "研究室で作られた",
+          "note": "過去分詞句が animal を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "cannot recreate",
+        "ja": "再現できない"
+       },
+       {
+        "role": "O",
+        "en": "the complex social behavior of a herd",
+        "ja": "群れの複雑な社会的行動を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a herd",
+          "ja": "群れが持つ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "point out [that …] and [that …]。費用の問題と、生態の問題の2点を並べている。",
+    "ja": "彼らは、この種の事業には莫大な費用がかかるうえ、研究室で1頭だけ作り出しても、群れならではの複雑な社会行動は再現できないと指摘する。",
+    "points": [
+     {
+      "label": "過去分詞 created",
+      "text": "animal (which is) created …。主節の動詞は cannot recreate の方",
+      "chapter": "participle"
+     },
+     {
+      "label": "a single",
+      "text": "「たった1頭の」。群れ(herd)と対比して、1頭では足りないことを強調する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They worry that the excitement surrounding de-extinction may distract attention from conservation, leading governments to spend less on protecting the species and habitats that still exist.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that the excitement surrounding de-extinction may distract attention from conservation,",
+      "ja": "脱絶滅をめぐる熱狂が、自然保護から関心をそらすかもしれない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the excitement surrounding de-extinction",
+        "ja": "脱絶滅を取り巻く熱狂が",
+        "children": [
+         {
+          "role": "M",
+          "en": "surrounding de-extinction",
+          "ja": "脱絶滅をめぐる",
+          "note": "現在分詞句が excitement を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "may distract",
+        "ja": "そらすかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "attention",
+        "ja": "注目を"
+       },
+       {
+        "role": "M",
+        "en": "from conservation",
+        "ja": "保全活動から"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "leading governments to spend less on protecting the species and habitats that still exist.",
+      "ja": "その結果、政府が今も残る種や生息地の保護にかける金を減らすことになる、と",
+      "children": [
+       {
+        "role": "V",
+        "en": "leading",
+        "ja": "〜させる",
+        "note": "結果を表す分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "governments",
+        "ja": "政府に"
+       },
+       {
+        "role": "C",
+        "en": "to spend less on protecting the species and habitats that still exist",
+        "ja": "現存する種と生息地の保護への支出を減らすように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to spend",
+          "ja": "費やす"
+         },
+         {
+          "role": "O",
+          "en": "less",
+          "ja": "より少なく"
+         },
+         {
+          "role": "M",
+          "en": "on protecting the species and habitats that still exist",
+          "ja": "まだ存在する種や生息地を守ることに",
+          "children": [
+           {
+            "role": "M",
+            "en": "that still exist",
+            "ja": "今も存在している",
+            "note": "the species and habitats を修飾する関係代名詞節"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "worry [that S may V O from A, leading B to do]。コンマ + leading は前の内容の結果。末尾の that still exist は、よみがえらせる種との対比。",
+    "ja": "彼らは、脱絶滅への熱狂が自然保護への関心を奪い、その結果、今現に存在する種や生息地を守るための政府支出が減ることを懸念している。",
+    "points": [
+     {
+      "label": "結果の分詞構文",
+      "text": ", leading … は「そしてそれが〜につながる」。lead O to do は「Oが〜するよう導く」",
+      "chapter": "participle"
+     },
+     {
+      "label": "spend less on doing",
+      "text": "「〜することに使う額を減らす」。less は代名詞で「より少ない額」",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

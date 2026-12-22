@@ -1,0 +1,776 @@
+{
+ "id": "r0163",
+ "paragraphs": [
+  [
+   {
+    "en": "Some restaurants, museums, and online stores have experimented with a pricing system called pay-what-you-want.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some restaurants, museums, and online stores",
+      "ja": "一部の飲食店、博物館、ネット通販店は"
+     },
+     {
+      "role": "V",
+      "en": "have experimented with",
+      "ja": "試してきた"
+     },
+     {
+      "role": "O",
+      "en": "a pricing system called pay-what-you-want.",
+      "ja": "「好きな額を払う」方式と呼ばれる価格の仕組みを",
+      "children": [
+       {
+        "role": "M",
+        "en": "pricing",
+        "ja": "値段を決めるための",
+        "note": "名詞的に system を修飾"
+       },
+       {
+        "role": "M",
+        "en": "called pay-what-you-want",
+        "ja": "pay-what-you-want と呼ばれる",
+        "note": "過去分詞句が system を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "A, B, and C の主語 + have experimented with + 目的語。experiment with は2語で「〜を試験的にやってみる」。",
+    "ja": "一部の飲食店や博物館、ネット通販店は、「支払う額は客が決める」という価格方式を試みてきた。",
+    "points": [
+     {
+      "label": "分詞の後置修飾 called",
+      "text": "a system called X「Xという仕組み」。新しい用語を導入するときの定型",
+      "chapter": "participle"
+     },
+     {
+      "label": "ハイフンでつないだ語",
+      "text": "pay-what-you-want は「払いたい分だけ払う」という節を1つの名前にしたもの",
+      "chapter": "parts-of-speech"
+     }
+    ]
+   },
+   {
+    "en": "Instead of charging a fixed price, they allow customers to decide how much to pay.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of charging a fixed price,",
+      "ja": "決まった値段を請求する代わりに、",
+      "children": [
+       {
+        "role": "V",
+        "en": "charging",
+        "ja": "請求すること",
+        "note": "instead of の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a fixed price",
+        "ja": "固定の価格を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらの店や施設は"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "許す"
+     },
+     {
+      "role": "O",
+      "en": "customers",
+      "ja": "客が"
+     },
+     {
+      "role": "C",
+      "en": "to decide how much to pay.",
+      "ja": "いくら払うかを決めることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to decide",
+        "ja": "決める"
+       },
+       {
+        "role": "O",
+        "en": "how much to pay",
+        "ja": "いくら払うべきかを",
+        "note": "疑問詞 + to 不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "Instead of doing(代わりにやめること)+ SVOC(実際にすること)。how much to pay は decide の目的語になる名詞のかたまり。",
+    "ja": "そこでは定価を設けず、支払う額を客自身に決めてもらう。",
+    "points": [
+     {
+      "label": "疑問詞 + to 不定詞",
+      "text": "how much to pay「いくら払うか」。how much they should pay と言い換えられる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "instead of doing",
+      "text": "前置詞なので後ろは動名詞。「〜する代わりに、〜せずに」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "At first, this might seem like a risky idea, since customers could choose to pay nothing at all.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At first,",
+      "ja": "一見すると、"
+     },
+     {
+      "role": "S",
+      "en": "this",
+      "ja": "これは",
+      "note": "客に値段を決めさせること"
+     },
+     {
+      "role": "V",
+      "en": "might seem like",
+      "ja": "〜のように思えるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "a risky idea,",
+      "ja": "危ない考え"
+     },
+     {
+      "role": "M",
+      "en": "since customers could choose to pay nothing at all.",
+      "ja": "客は一銭も払わないことを選ぶこともできるからだ",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので",
+        "note": "「以来」ではなく理由"
+       },
+       {
+        "role": "S",
+        "en": "customers",
+        "ja": "客は"
+       },
+       {
+        "role": "V",
+        "en": "could choose",
+        "ja": "選ぶこともできる"
+       },
+       {
+        "role": "O",
+        "en": "to pay nothing at all",
+        "ja": "全く何も払わないことを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to pay",
+          "ja": "払うこと"
+         },
+         {
+          "role": "O",
+          "en": "nothing at all",
+          "ja": "全く何も(〜ない)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "seem like + 名詞で「〜のように見える」。At first は「後で覆る」ことを予告する表現で、次の文の Surprisingly, however につながる。",
+    "ja": "客がまったく払わないこともできるのだから、最初は危険な試みに思えるかもしれない。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "読み手も分かるような理由を添える。時の「〜以来」なら多くは主節が完了形になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "might と could",
+      "text": "どちらも可能性の控えめな表現で、過去の話ではない",
+      "chapter": "modal"
+     },
+     {
+      "label": "nothing at all",
+      "text": "at all が否定語を強め、「全く何も」となる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Surprisingly, however, studies have found that most customers pay a reasonable amount.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Surprisingly,",
+      "ja": "驚いたことに、",
+      "note": "文全体を修飾"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that most customers pay a reasonable amount.",
+      "ja": "ほとんどの客は妥当な額を払う、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "most customers",
+        "ja": "大半の客は"
+       },
+       {
+        "role": "V",
+        "en": "pay",
+        "ja": "払う"
+       },
+       {
+        "role": "O",
+        "en": "a reasonable amount",
+        "ja": "適正な金額を"
+       }
+      ]
+     }
+    ],
+    "structure": "studies have found [that S V O]。前の文の予想を however で裏切り、Surprisingly で意外さを強調する。",
+    "ja": "ところが意外にも、ほとんどの客がそれなりの金額を払うことが研究で分かっている。",
+    "points": [
+     {
+      "label": "文修飾の副詞",
+      "text": "Surprisingly, は「驚くほど払う」ではなく「(そうであるのは)驚きだが」と文全体にかかる",
+      "chapter": "adverb"
+     },
+     {
+      "label": "reasonable",
+      "text": "ここでは「理にかなった」から「妥当な・そこそこの」金額",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers believe this is partly because people care about how others see them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "this is partly because people care about how others see them.",
+      "ja": "これは一つには、人が他人の目を気にするからだ、と",
+      "note": "接続詞 that の省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "this",
+        "ja": "これは",
+        "note": "客がきちんと払うこと"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "partly because people care about how others see them",
+        "ja": "一つには人々が他人の見方を気にするから",
+        "note": "because 節が補語",
+        "children": [
+         {
+          "role": "M",
+          "en": "partly",
+          "ja": "部分的には",
+          "note": "理由はほかにもあることを示す"
+         },
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜だから"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人は"
+         },
+         {
+          "role": "V",
+          "en": "care about",
+          "ja": "気にする"
+         },
+         {
+          "role": "O",
+          "en": "how others see them",
+          "ja": "他人が自分をどう見るか",
+          "note": "間接疑問"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe の後ろの that が省かれている。その中は this is because …「これは…だからだ」で、さらに care about の目的語に間接疑問が入る3段構造。",
+    "ja": "研究者は、その理由の一つは、人が他人にどう見られるかを気にすることにあると考えている。",
+    "points": [
+     {
+      "label": "接続詞 that の省略",
+      "text": "believe の直後にすぐ this is と主語・動詞が続くので、that を補って読む",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "間接疑問",
+      "text": "how others see them は疑問文の語順(how do others …)にならず、S V の順になる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "this is because",
+      "text": "前に述べた事実の理由を説明する形。partly で「それだけではない」と含みを残し、次の In addition に続く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Paying too little can make customers feel embarrassed, especially when staff or other customers are watching.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Paying too little",
+      "ja": "少なすぎる額を払うことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Paying",
+        "ja": "払うこと",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "O",
+        "en": "too little",
+        "ja": "少なすぎる額を"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can make",
+      "ja": "〜させることがある"
+     },
+     {
+      "role": "O",
+      "en": "customers",
+      "ja": "客を"
+     },
+     {
+      "role": "C",
+      "en": "feel embarrassed,",
+      "ja": "気まずく感じるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる",
+        "note": "make の後の原形不定詞"
+       },
+       {
+        "role": "C",
+        "en": "embarrassed",
+        "ja": "恥ずかしい"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "especially when staff or other customers are watching.",
+      "ja": "特に店員やほかの客が見ているときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "staff or other customers",
+        "ja": "店員やほかの客が"
+       },
+       {
+        "role": "V",
+        "en": "are watching",
+        "ja": "見ている"
+       }
+      ]
+     }
+    ],
+    "structure": "動名詞の主語 + make O do「Oに〜させる」。feel embarrassed はそれ自体が「SがCと感じる」の形。",
+    "ja": "払う額が少なすぎると、客は、特に店員やほかの客の目があるときには、きまり悪く感じることがある。",
+    "points": [
+     {
+      "label": "使役の make + O + 原形",
+      "text": "to を付けず feel と置く。無生物主語なので「〜すると、客は…する」と訳すとよい",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "embarrassed と embarrassing",
+      "text": "感じる側の人には過去分詞の embarrassed を使う",
+      "chapter": "participle"
+     },
+     {
+      "label": "can の意味",
+      "text": "能力ではなく「〜することがありうる」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In addition, many people want to support businesses that they believe are fair and generous.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "want to support",
+      "ja": "支援したいと思う"
+     },
+     {
+      "role": "O",
+      "en": "businesses that they believe are fair and generous.",
+      "ja": "公正で気前がよいと自分が思う店を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that they believe are fair and generous",
+        "ja": "公正で寛大だと信じる",
+        "note": "businesses を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが",
+          "note": "are の主語となる主格の関係代名詞"
+         },
+         {
+          "role": "挿入",
+          "en": "they believe",
+          "ja": "彼らが思うに",
+          "note": "関係代名詞の直後に入り込んだ S + V"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "fair and generous",
+          "ja": "公正で気前がよい"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "businesses [that (they believe) are fair and generous]。they believe を一度かっこに入れると、that が are の主語だと分かる。believe の目的語と勘違いしない。",
+    "ja": "そのうえ、多くの人は、良心的で気前がよいと思える店を応援したいと考えている。",
+    "points": [
+     {
+      "label": "連鎖関係代名詞",
+      "text": "関係代名詞 + S + believe + V の形。that は主格なので省略できず、後ろの動詞は先行詞 businesses に合わせて are",
+      "chapter": "relative"
+     },
+     {
+      "label": "want to do",
+      "text": "to support は want の目的語になる名詞的用法",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these positive findings, the system does not work for every business.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these positive findings,",
+      "ja": "こうした前向きな研究結果があるにもかかわらず、"
+     },
+     {
+      "role": "S",
+      "en": "the system",
+      "ja": "この方式は"
+     },
+     {
+      "role": "V",
+      "en": "does not work",
+      "ja": "うまくいくわけではない",
+      "note": "work は「機能する」"
+     },
+     {
+      "role": "M",
+      "en": "for every business.",
+      "ja": "すべての事業で"
+     }
+    ],
+    "structure": "Despite + 名詞句(譲歩)+ SV。not … every は部分否定。",
+    "ja": "このような良好な結果が出ているものの、この方式がどの事業にも通用するわけではない。",
+    "points": [
+     {
+      "label": "部分否定 not … every",
+      "text": "「どれもだめ」ではなく「すべてで成功するとは限らない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "despite",
+      "text": "前置詞なので名詞句が続く。節を続けるなら although を使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "It tends to be most successful when the cost of providing the product is low and when customers have an ongoing relationship with the business.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは",
+      "note": "the system"
+     },
+     {
+      "role": "V",
+      "en": "tends to be",
+      "ja": "〜になりやすい"
+     },
+     {
+      "role": "C",
+      "en": "most successful",
+      "ja": "最も成功する"
+     },
+     {
+      "role": "M",
+      "en": "when the cost of providing the product is low",
+      "ja": "商品を提供する費用が低く",
+      "note": "1つ目の when 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のときに"
+       },
+       {
+        "role": "S",
+        "en": "the cost of providing the product",
+        "ja": "商品を提供するための費用が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of providing the product",
+          "ja": "その商品を提供する",
+          "note": "cost を修飾(動名詞)"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "low",
+        "ja": "低い"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "かつ"
+     },
+     {
+      "role": "M",
+      "en": "when customers have an ongoing relationship with the business.",
+      "ja": "客がその店と継続的な付き合いを持つときに",
+      "note": "2つ目の when 節",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のときに"
+       },
+       {
+        "role": "S",
+        "en": "customers",
+        "ja": "客が"
+       },
+       {
+        "role": "V",
+        "en": "have",
+        "ja": "持っている"
+       },
+       {
+        "role": "O",
+        "en": "an ongoing relationship with the business",
+        "ja": "店との継続的な関係を",
+        "children": [
+         {
+          "role": "M",
+          "en": "with the business",
+          "ja": "その事業者との",
+          "note": "relationship を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "It tends to be C + when A and when B。成功の条件が2つあり、when が繰り返されることで区切りが明確になる。",
+    "ja": "最もうまくいきやすいのは、商品の提供にかかる費用が安く、しかも客がその店を継続的に利用する場合である。",
+    "points": [
+     {
+      "label": "the の付かない most + 形容詞",
+      "text": "同じ物を条件どうしで比べる最上級(「どんな時に一番」)では the を付けないことが多い",
+      "chapter": "comparison"
+     },
+     {
+      "label": "ongoing relationship",
+      "text": "「一度きりでない付き合い」。次の文の one-time customers と対比される",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "For businesses with high costs and many one-time customers, such as stores near tourist sites, the risk of losing money is much greater.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For businesses with high costs and many one-time customers,",
+      "ja": "費用が高く一見客の多い事業にとっては、",
+      "children": [
+       {
+        "role": "M",
+        "en": "with high costs and many one-time customers",
+        "ja": "高い費用と多くの一度きりの客を抱える",
+        "note": "businesses を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as stores near tourist sites,",
+      "ja": "たとえば観光地近くの店のような",
+      "note": "businesses の具体例",
+      "children": [
+       {
+        "role": "M",
+        "en": "near tourist sites",
+        "ja": "観光地の近くの",
+        "note": "stores を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the risk of losing money",
+      "ja": "損をするおそれは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of losing money",
+        "ja": "お金を失うという",
+        "note": "risk の中身を示す同格の of",
+        "children": [
+         {
+          "role": "V",
+          "en": "losing",
+          "ja": "失うこと",
+          "note": "動名詞"
+         },
+         {
+          "role": "O",
+          "en": "money",
+          "ja": "金を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "much greater.",
+      "ja": "はるかに大きい"
+     }
+    ],
+    "structure": "文頭の For 句とその例が長く、主語は the risk から。greater は「第9文の条件に合う事業と比べて」の比較級で、than 以下は省かれている。",
+    "ja": "観光地周辺の店のように、費用がかさみ、一度しか来ない客が多い事業では、赤字になる危険がずっと大きくなる。",
+    "points": [
+     {
+      "label": "than の無い比較級",
+      "text": "比べる相手が直前の文脈から明らかなので省かれている。much は比較級の強調",
+      "chapter": "comparison"
+     },
+     {
+      "label": "the risk of doing",
+      "text": "「〜する危険性」。risk to do とは言わず of + 動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}

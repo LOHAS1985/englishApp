@@ -1,0 +1,937 @@
+{
+ "id": "r0238",
+ "paragraphs": [
+  [
+   {
+    "en": "Airlines and hotels have long charged different prices depending on demand, but this practice, known as dynamic pricing, is now spreading to many other industries.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Airlines and hotels",
+      "ja": "航空会社やホテルは"
+     },
+     {
+      "role": "V",
+      "en": "have long charged",
+      "ja": "昔から請求してきた"
+     },
+     {
+      "role": "O",
+      "en": "different prices",
+      "ja": "異なる値段を"
+     },
+     {
+      "role": "M",
+      "en": "depending on demand,",
+      "ja": "需要に応じて"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this practice,",
+      "ja": "この手法は",
+      "children": [
+       {
+        "role": "M",
+        "en": "this",
+        "ja": "この",
+        "note": "直前の「需要で値段を変えること」を指す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "known as dynamic pricing,",
+      "ja": "ダイナミックプライシングとして知られる",
+      "children": [
+       {
+        "role": "V",
+        "en": "known as",
+        "ja": "〜として知られる",
+        "note": "過去分詞句が practice を説明する挿入"
+       },
+       {
+        "role": "M",
+        "en": "dynamic pricing",
+        "ja": "変動料金制"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is now spreading",
+      "ja": "今や広がりつつある"
+     },
+     {
+      "role": "M",
+      "en": "to many other industries.",
+      "ja": "ほかの多くの業界へと"
+     }
+    ],
+    "structure": "but の前は「昔からの事実」(現在完了)、後は「今の変化」(現在進行形)。this practice と is の間に、known as … の説明が挟まる。",
+    "ja": "航空会社やホテルは以前から需要に応じて料金を変えてきたが、「ダイナミックプライシング」と呼ばれるこの手法は、今ではほかの多くの業界にも広がりつつある。",
+    "points": [
+     {
+      "label": "現在完了と long",
+      "text": "have long charged は「ずっと前から〜してきた」。long は have と過去分詞の間に置く",
+      "chapter": "tense"
+     },
+     {
+      "label": "挿入された分詞句",
+      "text": ", known as …, をいったん外すと this practice is spreading という骨組みが見える",
+      "chapter": "participle"
+     },
+     {
+      "label": "depending on",
+      "text": "「〜に応じて」。1つの前置詞のように働く",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Concert tickets, taxi rides, and even items in some supermarkets can change in price several times a day.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Concert tickets, taxi rides, and even items in some supermarkets",
+      "ja": "コンサートのチケット、タクシー料金、さらには一部のスーパーの商品まで",
+      "children": [
+       {
+        "role": "M",
+        "en": "in some supermarkets",
+        "ja": "一部のスーパーの",
+        "note": "items を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can change",
+      "ja": "変わることがある"
+     },
+     {
+      "role": "M",
+      "en": "in price",
+      "ja": "値段の点で"
+     },
+     {
+      "role": "M",
+      "en": "several times a day.",
+      "ja": "1日に何度も",
+      "children": [
+       {
+        "role": "M",
+        "en": "a day",
+        "ja": "1日につき",
+        "note": "a は「〜ごとに」"
+       }
+      ]
+     }
+    ],
+    "structure": "A, B, and even C の長い主語 + can change。change は自動詞で、何が変わるかは in price が示す。",
+    "ja": "コンサートのチケットやタクシー料金はもちろん、一部のスーパーの商品でさえ、価格が1日に何度も変わることがある。",
+    "points": [
+     {
+      "label": "change in price",
+      "text": "「価格の面で変わる」。in は変化する側面を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "回数の表現",
+      "text": "several times a day「1日に数回」。a は per の意味",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Companies argue that the system helps balance supply and demand.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the system helps balance supply and demand.",
+      "ja": "この仕組みは需要と供給のつり合いをとるのに役立つ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the system",
+        "ja": "その仕組みが"
+       },
+       {
+        "role": "V",
+        "en": "helps balance",
+        "ja": "つり合わせるのに役立つ",
+        "note": "help + 原形"
+       },
+       {
+        "role": "O",
+        "en": "supply and demand",
+        "ja": "供給と需要を"
+       }
+      ]
+     }
+    ],
+    "structure": "Companies argue [that S V O]。次の文がこの主張の具体的な中身になる。",
+    "ja": "企業側は、この仕組みは需給の調整に役立つと主張している。",
+    "points": [
+     {
+      "label": "balance",
+      "text": "ここでは動詞「均衡させる」。supply and demand は日本語の「需要と供給」と語順が逆",
+      "chapter": "verb"
+     },
+     {
+      "label": "help + 原形",
+      "text": "helps (to) balance。to の省略が普通",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "When prices rise during busy periods, some customers choose to come at another time, which reduces crowding and allows businesses to serve more people overall.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When prices rise during busy periods,",
+      "ja": "混雑する時間帯に値段が上がると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "prices",
+        "ja": "値段が"
+       },
+       {
+        "role": "V",
+        "en": "rise",
+        "ja": "上がる"
+       },
+       {
+        "role": "M",
+        "en": "during busy periods",
+        "ja": "繁忙期の間に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some customers",
+      "ja": "一部の客は"
+     },
+     {
+      "role": "V",
+      "en": "choose to come",
+      "ja": "来ることを選ぶ"
+     },
+     {
+      "role": "M",
+      "en": "at another time,",
+      "ja": "別の時間に"
+     },
+     {
+      "role": "M",
+      "en": "which reduces crowding and allows businesses to serve more people overall.",
+      "ja": "そしてそれは混雑を和らげ、店が全体でより多くの人に対応できるようにする",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことが",
+        "note": "客が時間をずらすこと全体"
+       },
+       {
+        "role": "V",
+        "en": "reduces",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "crowding",
+        "ja": "混雑を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "allows",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "businesses",
+        "ja": "企業が"
+       },
+       {
+        "role": "C",
+        "en": "to serve more people overall",
+        "ja": "全体としてより多くの人にサービスを提供することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "to serve",
+          "ja": "応対する"
+         },
+         {
+          "role": "O",
+          "en": "more people",
+          "ja": "より多くの人に"
+         },
+         {
+          "role": "M",
+          "en": "overall",
+          "ja": "全体で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S choose to come + , which V1 and V2。which は前の「客が別の時間に来ること」を受けるので、動詞は三人称単数の reduces と allows。",
+    "ja": "混雑時に料金が上がれば、一部の客は別の時間帯に来るようになる。その結果、混雑が緩和され、企業は全体としてより多くの客に対応できる。",
+    "points": [
+     {
+      "label": "前の節を受ける which",
+      "text": "which の直前は time だが、reduces の主語は「時間をずらすという行動」",
+      "chapter": "relative"
+     },
+     {
+      "label": "allow O to do",
+      "text": "無生物主語なので「そのおかげで〜が…できる」と訳すと自然",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Consumers, however, often see things differently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Consumers,",
+      "ja": "消費者は、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "see",
+      "ja": "見る"
+     },
+     {
+      "role": "O",
+      "en": "things",
+      "ja": "物事を"
+     },
+     {
+      "role": "M",
+      "en": "differently.",
+      "ja": "違ったふうに"
+     }
+    ],
+    "structure": "企業側の言い分に対し、消費者側へ視点を切り替える主題文。see things differently は「見方が違う」。",
+    "ja": "しかし、消費者の受け止め方はそれとは異なることが多い。",
+    "points": [
+     {
+      "label": "see の意味",
+      "text": "目で見るのではなく「考える・捉える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "頻度の副詞の位置",
+      "text": "often は一般動詞 see の前に置く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Many feel that it is unfair to pay more for exactly the same product simply because they bought it at a busy moment.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many",
+      "ja": "多くの人は",
+      "note": "many consumers"
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "O",
+      "en": "that it is unfair to pay more for exactly the same product simply because they bought it at a busy moment.",
+      "ja": "混んでいる時に買ったというだけで全く同じ商品に多く払うのは不公平だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "仮S",
+        "en": "it",
+        "ja": "(to 以下を指す)"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "unfair",
+        "ja": "不公平"
+       },
+       {
+        "role": "真S",
+        "en": "to pay more for exactly the same product",
+        "ja": "まったく同じ商品により多く払うことは",
+        "children": [
+         {
+          "role": "V",
+          "en": "to pay",
+          "ja": "払う"
+         },
+         {
+          "role": "O",
+          "en": "more",
+          "ja": "より多くの額を"
+         },
+         {
+          "role": "M",
+          "en": "for exactly the same product",
+          "ja": "寸分違わぬ商品に対して"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "simply because they bought it at a busy moment",
+        "ja": "ただ混雑時に買ったという理由だけで",
+        "children": [
+         {
+          "role": "M",
+          "en": "simply",
+          "ja": "単に",
+          "note": "because 節全体を限定"
+         },
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜だから"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "自分たちが"
+         },
+         {
+          "role": "V",
+          "en": "bought",
+          "ja": "買った"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを"
+         },
+         {
+          "role": "M",
+          "en": "at a busy moment",
+          "ja": "混んでいる時に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Many feel [that it is C to do … simply because …]。that 節の中が形式主語構文で、さらに理由の節が付く3段の形。",
+    "ja": "多くの人は、たまたま混み合うときに買ったというだけで、まったく同じ商品にお金を多く払わされるのは不公平だと感じている。",
+    "points": [
+     {
+      "label": "形式主語 it",
+      "text": "it is unfair to pay …「払うのは不公平だ」。長い不定詞を後ろに回す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "simply because",
+      "text": "「単に〜というだけの理由で」。理由として弱い、納得できないという気持ちが出る",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Anger can be particularly strong when prices rise during emergencies, such as when ride-sharing fares jumped during storms.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Anger",
+      "ja": "怒りは"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になることがある"
+     },
+     {
+      "role": "C",
+      "en": "particularly strong",
+      "ja": "とりわけ強く"
+     },
+     {
+      "role": "M",
+      "en": "when prices rise during emergencies,",
+      "ja": "緊急時に値段が上がるときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "prices",
+        "ja": "値段が"
+       },
+       {
+        "role": "V",
+        "en": "rise",
+        "ja": "上がる"
+       },
+       {
+        "role": "M",
+        "en": "during emergencies",
+        "ja": "非常時の間に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as when ride-sharing fares jumped during storms.",
+      "ja": "たとえば嵐の最中に配車サービスの料金が跳ね上がったときのように",
+      "children": [
+       {
+        "role": "接",
+        "en": "such as when",
+        "ja": "たとえば〜のときのような",
+        "note": "such as の後に when 節を置いて例を示す"
+       },
+       {
+        "role": "S",
+        "en": "ride-sharing fares",
+        "ja": "相乗り配車の料金が"
+       },
+       {
+        "role": "V",
+        "en": "jumped",
+        "ja": "急騰した"
+       },
+       {
+        "role": "M",
+        "en": "during storms",
+        "ja": "嵐の間に"
+       }
+      ]
+     }
+    ],
+    "structure": "S can be C + when 節 + such as when 節(過去の実例)。一般論は現在形、実例は過去形 jumped。",
+    "ja": "特に反発が強くなりうるのは、嵐の際に配車サービスの料金が急騰した事例のように、非常時に値上がりする場合である。",
+    "points": [
+     {
+      "label": "such as when",
+      "text": "「〜したときのように」。名詞の代わりに節で例を挙げる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "emergencies と複数形",
+      "text": "個々の「非常事態」を数えているので複数",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In response, some governments have introduced rules that limit how much prices can increase during natural disasters.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In response,",
+      "ja": "これを受けて、"
+     },
+     {
+      "role": "S",
+      "en": "some governments",
+      "ja": "いくつかの政府は"
+     },
+     {
+      "role": "V",
+      "en": "have introduced",
+      "ja": "導入してきた"
+     },
+     {
+      "role": "O",
+      "en": "rules that limit how much prices can increase during natural disasters.",
+      "ja": "自然災害の間の値上げ幅を制限する規則を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that limit how much prices can increase during natural disasters",
+        "ja": "災害時に価格がどれだけ上がれるかを制限する",
+        "note": "rules を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらが",
+          "note": "主格の関係代名詞(rules)"
+         },
+         {
+          "role": "V",
+          "en": "limit",
+          "ja": "制限する"
+         },
+         {
+          "role": "O",
+          "en": "how much prices can increase",
+          "ja": "価格がどれだけ上がってよいか",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "M",
+            "en": "how much",
+            "ja": "どれだけ"
+           },
+           {
+            "role": "S",
+            "en": "prices",
+            "ja": "価格が"
+           },
+           {
+            "role": "V",
+            "en": "can increase",
+            "ja": "上がることができる"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "during natural disasters",
+          "ja": "自然災害の際に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have introduced O(rules that limit [how much S V])。関係詞節の目的語が間接疑問という2段の構造。",
+    "ja": "これに対応して、自然災害時の値上げ幅に上限を設ける規則を導入した政府もある。",
+    "points": [
+     {
+      "label": "間接疑問 how much",
+      "text": "how much prices can increase は「価格の上がり幅」という名詞のまとまりとして訳せる",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "in response",
+      "text": "「それに応えて」。直前の怒りが原因であることを示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A further concern is that companies now collect large amounts of personal data.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A further concern",
+      "ja": "さらなる懸念は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that companies now collect large amounts of personal data.",
+      "ja": "企業が今や大量の個人データを集めていること",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "補語の名詞節"
+       },
+       {
+        "role": "S",
+        "en": "companies",
+        "ja": "企業が"
+       },
+       {
+        "role": "M",
+        "en": "now",
+        "ja": "今では"
+       },
+       {
+        "role": "V",
+        "en": "collect",
+        "ja": "収集する"
+       },
+       {
+        "role": "O",
+        "en": "large amounts of personal data",
+        "ja": "大量の個人情報を"
+       }
+      ]
+     }
+    ],
+    "structure": "A concern is [that S V O]。that 節が concern の中身。",
+    "ja": "もう1つの懸念は、企業が今では大量の個人データを集めていることである。",
+    "points": [
+     {
+      "label": "further",
+      "text": "距離の「より遠い」ではなく「さらなる・追加の」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "large amounts of",
+      "text": "data のような数えない名詞の量は amount で表す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In theory, a business could use this information to charge each customer the highest price he or she is willing to pay.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In theory,",
+      "ja": "理屈の上では、"
+     },
+     {
+      "role": "S",
+      "en": "a business",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "could use",
+      "ja": "使える可能性がある"
+     },
+     {
+      "role": "O",
+      "en": "this information",
+      "ja": "この情報を"
+     },
+     {
+      "role": "M",
+      "en": "to charge each customer the highest price he or she is willing to pay.",
+      "ja": "各客に、その客が払ってもよいと思う最高額を請求するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to charge",
+        "ja": "請求する",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O1",
+        "en": "each customer",
+        "ja": "それぞれの客に"
+       },
+       {
+        "role": "O2",
+        "en": "the highest price he or she is willing to pay",
+        "ja": "その人が払う気になる最も高い値段を",
+        "children": [
+         {
+          "role": "M",
+          "en": "he or she is willing to pay",
+          "ja": "本人が払ってもよいと思う",
+          "note": "関係代名詞の省略",
+          "children": [
+           {
+            "role": "S",
+            "en": "he or she",
+            "ja": "その客が"
+           },
+           {
+            "role": "V",
+            "en": "is willing to pay",
+            "ja": "払う気がある"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S could use O to do。to charge は charge 人 金額の第4文型。the highest price の後ろに目的格の that が省略され、pay の目的語が欠けている。",
+    "ja": "理論上、企業はこの情報を使って、客一人ひとりに、その人が払ってもよいと考える上限の金額を請求することもできる。",
+    "points": [
+     {
+      "label": "目的格の関係代名詞の省略",
+      "text": "price (that) he or she is willing to pay。名詞の直後に S V が来たら省略を疑う",
+      "chapter": "relative"
+     },
+     {
+      "label": "仮定の could",
+      "text": "In theory と合わせて「実際にやるかは別として、可能ではある」",
+      "chapter": "modal"
+     },
+     {
+      "label": "be willing to do",
+      "text": "「〜する意思がある・〜してもよいと思う」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Consumer groups warn that unless companies are transparent about how prices are set, dynamic pricing could quickly destroy customer trust.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Consumer groups",
+      "ja": "消費者団体は"
+     },
+     {
+      "role": "V",
+      "en": "warn",
+      "ja": "警告している"
+     },
+     {
+      "role": "O",
+      "en": "that unless companies are transparent about how prices are set, dynamic pricing could quickly destroy customer trust.",
+      "ja": "値段の決め方について企業が透明でなければ、変動料金制は客の信頼をすぐに壊しかねない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "unless companies are transparent about how prices are set",
+        "ja": "価格の決まり方を企業が明らかにしない限り",
+        "children": [
+         {
+          "role": "接",
+          "en": "unless",
+          "ja": "〜でない限り"
+         },
+         {
+          "role": "S",
+          "en": "companies",
+          "ja": "企業が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "transparent",
+          "ja": "透明性がある"
+         },
+         {
+          "role": "M",
+          "en": "about how prices are set",
+          "ja": "どのように値段が決められるかについて",
+          "children": [
+           {
+            "role": "S",
+            "en": "prices",
+            "ja": "値段が"
+           },
+           {
+            "role": "V",
+            "en": "are set",
+            "ja": "設定される"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "dynamic pricing",
+        "ja": "変動価格制は"
+       },
+       {
+        "role": "V",
+        "en": "could quickly destroy",
+        "ja": "たちまち損なうおそれがある"
+       },
+       {
+        "role": "O",
+        "en": "customer trust",
+        "ja": "顧客の信頼を"
+       }
+      ]
+     }
+    ],
+    "structure": "warn that の直後に unless 節が割り込み、that 節の本当の主語は dynamic pricing。unless 節の中には how 節が入る。",
+    "ja": "消費者団体は、価格の決め方を企業が透明にしない限り、ダイナミックプライシングは顧客の信頼をあっという間に失わせかねないと警告している。",
+    "points": [
+     {
+      "label": "unless",
+      "text": "「〜でない限り」。節の中に not を重ねない",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "how S V",
+      "text": "how prices are set は「価格がどう決まるか」。前置詞 about の目的語",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

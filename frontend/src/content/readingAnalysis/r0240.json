@@ -1,0 +1,886 @@
+{
+ "id": "r0240",
+ "paragraphs": [
+  [
+   {
+    "en": "In many universities and high schools, the average grade has risen steadily over the past few decades.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many universities and high schools,",
+      "ja": "多くの大学や高校で、"
+     },
+     {
+      "role": "S",
+      "en": "the average grade",
+      "ja": "成績の平均は"
+     },
+     {
+      "role": "V",
+      "en": "has risen",
+      "ja": "上がってきた"
+     },
+     {
+      "role": "M",
+      "en": "steadily",
+      "ja": "着実に"
+     },
+     {
+      "role": "M",
+      "en": "over the past few decades.",
+      "ja": "過去数十年にわたって"
+     }
+    ],
+    "structure": "場所 + SV + 様子 + 期間。over the past … が現在完了と組になる。",
+    "ja": "多くの大学や高校では、ここ数十年で成績の平均が着実に上がり続けている。",
+    "points": [
+     {
+      "label": "現在完了(継続的な変化)",
+      "text": "over the past few decades は現在までの期間なので has risen。過去形にはしない",
+      "chapter": "tense"
+     },
+     {
+      "label": "rise の活用",
+      "text": "rise - rose - risen の自動詞。「上げる」の raise と区別する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "At some institutions, the most common grade is now an A.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At some institutions,",
+      "ja": "一部の教育機関では、"
+     },
+     {
+      "role": "S",
+      "en": "the most common grade",
+      "ja": "最も多い成績は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今や"
+     },
+     {
+      "role": "C",
+      "en": "an A.",
+      "ja": "A",
+      "children": [
+       {
+        "role": "M",
+        "en": "an",
+        "ja": "1つの",
+        "note": "A は母音の音で始まるので an"
+       }
+      ]
+     }
+    ],
+    "structure": "「M(場所)+ S + V + M(時)+ C」の単文。now が is と補語の間に入っている。an A. のピリオドは文の終わり。",
+    "ja": "一部の教育機関では、今や最も多い成績がAになっている。",
+    "points": [
+     {
+      "label": "成績の an A",
+      "text": "評価の A は数えられる名詞。母音の音で始まるので冠詞は an",
+      "chapter": "article"
+     },
+     {
+      "label": "now の位置",
+      "text": "be 動詞の後ろに置き、「以前と違って今は」という変化を示す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "This trend, known as grade inflation, does not necessarily mean that students are learning more.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This trend,",
+      "ja": "この傾向は、"
+     },
+     {
+      "role": "M",
+      "en": "known as grade inflation,",
+      "ja": "成績インフレとして知られる",
+      "children": [
+       {
+        "role": "V",
+        "en": "known",
+        "ja": "知られている",
+        "note": "This trend を後ろから説明する過去分詞"
+       },
+       {
+        "role": "M",
+        "en": "as grade inflation",
+        "ja": "成績インフレとして"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "does not necessarily mean",
+      "ja": "必ずしも意味するわけではない"
+     },
+     {
+      "role": "O",
+      "en": "that students are learning more.",
+      "ja": "学生がより多く学んでいることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "students",
+        "ja": "学生が"
+       },
+       {
+        "role": "V",
+        "en": "are learning",
+        "ja": "学んでいる"
+       },
+       {
+        "role": "O",
+        "en": "more",
+        "ja": "より多くのことを"
+       }
+      ]
+     }
+    ],
+    "structure": "S, known as …, does not necessarily mean that …。コンマで挟まれた分詞句をいったん外すと、骨組みが見える。",
+    "ja": "「成績インフレ」と呼ばれるこの傾向は、学生がより多くを学んでいることを必ずしも意味しない。",
+    "points": [
+     {
+      "label": "部分否定 not necessarily",
+      "text": "「そうである場合もあるが、そうとは限らない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "分詞句の挿入",
+      "text": "known as … は主語への補足説明。This trend と does not の結びつきを見失わない",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Some educators believe that schools feel pressure to give high grades because students and parents increasingly see themselves as customers, and teachers who give low grades may receive poor evaluations.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some educators",
+      "ja": "一部の教育者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that schools feel pressure to give high grades because students and parents increasingly see themselves as customers, and teachers who give low grades may receive poor evaluations.",
+      "ja": "学生や保護者が自分を客と見るようになり、低い点を付ける教師は悪い評価を受けかねないので、学校は高い成績を付ける圧力を感じている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "schools",
+        "ja": "学校は"
+       },
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる"
+       },
+       {
+        "role": "O",
+        "en": "pressure to give high grades",
+        "ja": "高い成績を付けなければという圧力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to give high grades",
+          "ja": "良い点を与えるべきという",
+          "note": "pressure の中身"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "because students and parents increasingly see themselves as customers,",
+        "ja": "学生と親がますます自分を顧客とみなし",
+        "children": [
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "students and parents",
+          "ja": "学生と保護者が"
+         },
+         {
+          "role": "M",
+          "en": "increasingly",
+          "ja": "ますます"
+         },
+         {
+          "role": "V",
+          "en": "see",
+          "ja": "みなす"
+         },
+         {
+          "role": "O",
+          "en": "themselves",
+          "ja": "自分自身を"
+         },
+         {
+          "role": "M",
+          "en": "as customers",
+          "ja": "客として"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして",
+        "note": "because の理由を2つ並べる"
+       },
+       {
+        "role": "M",
+        "en": "teachers who give low grades may receive poor evaluations",
+        "ja": "低い成績を付ける教師は低い評価を受けるかもしれない",
+        "children": [
+         {
+          "role": "S",
+          "en": "teachers who give low grades",
+          "ja": "低い点を付ける教員は",
+          "children": [
+           {
+            "role": "M",
+            "en": "who give low grades",
+            "ja": "厳しい成績を付ける",
+            "note": "teachers を限定する関係代名詞節"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "may receive",
+          "ja": "受けるかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "poor evaluations",
+          "ja": "低い評価を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe that S feel pressure because A, and B。and 以下も because の中の2つ目の理由として読むのが自然。",
+    "ja": "一部の教育関係者は、学生や保護者がますます自分たちを「お客様」と考えるようになり、また厳しい点を付ける教員は低い評価を受けかねないために、学校は高い成績を出さざるをえない圧力を感じていると考えている。",
+    "points": [
+     {
+      "label": "see A as B",
+      "text": "「AをBとみなす」。A が主語と同じなので themselves",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "pressure to do",
+      "text": "「〜せよという圧力」。不定詞が pressure の中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "teachers who … may",
+      "text": "限定用法の who。すべての教師ではなく、低い点を付ける教師の話",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Grade inflation can cause several problems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Grade inflation",
+      "ja": "成績インフレは"
+     },
+     {
+      "role": "V",
+      "en": "can cause",
+      "ja": "引き起こしうる"
+     },
+     {
+      "role": "O",
+      "en": "several problems.",
+      "ja": "いくつかの問題を"
+     }
+    ],
+    "structure": "段落の主題文。問題の中身は次の3文で述べられる。",
+    "ja": "成績インフレは、いくつかの問題を引き起こすおそれがある。",
+    "points": [
+     {
+      "label": "可能性の can",
+      "text": "「〜することがある」。必ず起こるという意味ではない",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "When almost everyone receives top marks, grades become less useful for showing which students have truly mastered a subject.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When almost everyone receives top marks,",
+      "ja": "ほぼ全員が最高点を取ると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "almost everyone",
+        "ja": "ほとんど全員が",
+        "note": "everyone は単数扱いで receives"
+       },
+       {
+        "role": "V",
+        "en": "receives",
+        "ja": "受け取る"
+       },
+       {
+        "role": "O",
+        "en": "top marks",
+        "ja": "最高の成績を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "grades",
+      "ja": "成績は"
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "〜になる"
+     },
+     {
+      "role": "C",
+      "en": "less useful",
+      "ja": "より役立たなく"
+     },
+     {
+      "role": "M",
+      "en": "for showing which students have truly mastered a subject.",
+      "ja": "どの学生が本当に科目を習得したかを示すためには",
+      "children": [
+       {
+        "role": "V",
+        "en": "showing",
+        "ja": "示すこと",
+        "note": "for の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "which students have truly mastered a subject",
+        "ja": "どの学生がその科目を本当に身に付けたのか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "S",
+          "en": "which students",
+          "ja": "どの学生が"
+         },
+         {
+          "role": "V",
+          "en": "have truly mastered",
+          "ja": "本当に習得した"
+         },
+         {
+          "role": "O",
+          "en": "a subject",
+          "ja": "科目を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S become C + for doing [which …]。which 節は「どの学生が〜か」という名詞のかたまり。",
+    "ja": "ほぼ全員が最高評価を取るようになると、どの学生がその科目を本当に習得したのかを示すうえで、成績はあまり役に立たなくなる。",
+    "points": [
+     {
+      "label": "less + 形容詞",
+      "text": "「以前ほど〜でない」。比較の相手は成績インフレ前",
+      "chapter": "comparison"
+     },
+     {
+      "label": "疑問詞が主語の間接疑問",
+      "text": "which students have mastered はそのまま S V の順",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Employers and graduate schools may rely more on other information, such as standardized test scores or work experience, when choosing among applicants.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Employers and graduate schools",
+      "ja": "雇い主や大学院は"
+     },
+     {
+      "role": "V",
+      "en": "may rely",
+      "ja": "頼るようになるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "more",
+      "ja": "より多く"
+     },
+     {
+      "role": "M",
+      "en": "on other information, such as standardized test scores or work experience,",
+      "ja": "標準テストの点や職歴などのほかの情報に",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as standardized test scores or work experience",
+        "ja": "たとえば共通テストの得点や実務経験",
+        "note": "information の具体例"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "when choosing among applicants.",
+      "ja": "志願者の中から選ぶときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜するとき",
+        "note": "主語と be 動詞を省いた形"
+       },
+       {
+        "role": "V",
+        "en": "choosing",
+        "ja": "選ぶ"
+       },
+       {
+        "role": "M",
+        "en": "among applicants",
+        "ja": "応募者の中から"
+       }
+      ]
+     }
+    ],
+    "structure": "rely on A の間に more が入っている。when choosing は when they are choosing の省略。",
+    "ja": "企業や大学院は、応募者を選ぶ際、標準化テストの得点や職務経験といった別の情報をより重視するようになるかもしれない。",
+    "points": [
+     {
+      "label": "rely more on",
+      "text": "more は rely を強め、「以前より〜に頼る」。on 以下が頼る対象",
+      "chapter": "preposition"
+     },
+     {
+      "label": "when doing",
+      "text": "主節と主語が同じなので省略できる。「選ぶ際に」",
+      "chapter": "participle"
+     },
+     {
+      "label": "choose among",
+      "text": "3者以上の中から選ぶので among",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some researchers also suggest that easy grades reduce students' motivation to challenge themselves.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some researchers",
+      "ja": "一部の研究者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that easy grades reduce students' motivation to challenge themselves.",
+      "ja": "簡単に取れる成績は学生の挑戦する意欲を下げる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "easy grades",
+        "ja": "楽に取れる成績が"
+       },
+       {
+        "role": "V",
+        "en": "reduce",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "students' motivation to challenge themselves",
+        "ja": "学生が自分を高めようとする意欲を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to challenge themselves",
+          "ja": "自分に挑戦しようとする",
+          "note": "motivation を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that S V O。ここの suggest は「示唆する」なので、節の動詞は reduce と現在形。",
+    "ja": "また、苦労せずに良い成績が取れると、学生が難しいことに挑む意欲が下がると指摘する研究者もいる。",
+    "points": [
+     {
+      "label": "suggest の2つの意味",
+      "text": "「示唆する」なら直説法、「提案する」なら should や原形。ここは前者",
+      "chapter": "mood"
+     },
+     {
+      "label": "challenge oneself",
+      "text": "「あえて難しいことに挑む」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To deal with the issue, a few universities have tried limiting the percentage of A grades that teachers can award.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To deal with the issue,",
+      "ja": "この問題に対処するために、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To deal with",
+        "ja": "対処する",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "the issue",
+        "ja": "その問題に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a few universities",
+      "ja": "いくつかの大学は"
+     },
+     {
+      "role": "V",
+      "en": "have tried limiting",
+      "ja": "試しに制限してみた"
+     },
+     {
+      "role": "O",
+      "en": "the percentage of A grades that teachers can award.",
+      "ja": "教員が与えられるA評価の割合を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of A grades that teachers can award",
+        "ja": "教員が出せるA評価の",
+        "children": [
+         {
+          "role": "M",
+          "en": "that teachers can award",
+          "ja": "教師が与えることのできる",
+          "note": "A grades を修飾(目的格の関係代名詞)",
+          "children": [
+           {
+            "role": "S",
+            "en": "teachers",
+            "ja": "教員が"
+           },
+           {
+            "role": "V",
+            "en": "can award",
+            "ja": "授与できる"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "To do(目的)+ S have tried doing O。that は award の目的語にあたる関係代名詞。",
+    "ja": "この問題に対処するため、教員が与えてよいA評価の割合に上限を設けてみた大学もいくつかある。",
+    "points": [
+     {
+      "label": "try doing と try to do",
+      "text": "try limiting は「試しに制限してみる」(実際にやった)。try to limit は「制限しようと努める」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "a few",
+      "text": "「少しある」。few だけだと「ほとんど無い」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "However, these policies have often been unpopular, as students worry that they will be at a disadvantage compared with graduates of other schools.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "these policies",
+      "ja": "こうした方針は"
+     },
+     {
+      "role": "V",
+      "en": "have often been",
+      "ja": "しばしば〜であった"
+     },
+     {
+      "role": "C",
+      "en": "unpopular,",
+      "ja": "不人気"
+     },
+     {
+      "role": "M",
+      "en": "as students worry that they will be at a disadvantage compared with graduates of other schools.",
+      "ja": "学生がほかの学校の卒業生と比べて不利になると心配するので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "students",
+        "ja": "学生は"
+       },
+       {
+        "role": "V",
+        "en": "worry",
+        "ja": "心配する"
+       },
+       {
+        "role": "O",
+        "en": "that they will be at a disadvantage compared with graduates of other schools",
+        "ja": "他校の卒業生に比べて不利な立場になるのではないかと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "自分たちは"
+         },
+         {
+          "role": "V",
+          "en": "will be",
+          "ja": "〜になる"
+         },
+         {
+          "role": "C",
+          "en": "at a disadvantage",
+          "ja": "不利な状態に"
+         },
+         {
+          "role": "M",
+          "en": "compared with graduates of other schools",
+          "ja": "他校の卒業生と比べて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have been C + as 節(理由)。as 節の中の worry that … がさらに中身を持つ。",
+    "ja": "しかし、他校の卒業生に比べて不利になるのではないかと学生が心配するため、こうした方針はたいてい評判が悪い。",
+    "points": [
+     {
+      "label": "理由の as",
+      "text": "「〜なので」。because より軽く理由を添える",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "at a disadvantage",
+      "text": "「不利な立場で」。前置詞句が補語になる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "compared with",
+      "text": "「〜と比べると」。過去分詞で始まる決まった形",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Many experts conclude that the problem can only be solved if many schools work together to set standards, rather than by individual institutions acting alone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many experts",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "conclude",
+      "ja": "結論づけている"
+     },
+     {
+      "role": "O",
+      "en": "that the problem can only be solved if many schools work together to set standards, rather than by individual institutions acting alone.",
+      "ja": "この問題は、個々の機関が単独で動くのではなく、多くの学校が協力して基準を作る場合にのみ解決できる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the problem",
+        "ja": "その問題は"
+       },
+       {
+        "role": "V",
+        "en": "can only be solved",
+        "ja": "解決されうるのは〜だけ"
+       },
+       {
+        "role": "M",
+        "en": "if many schools work together to set standards",
+        "ja": "多くの学校が基準作りに協力するなら",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら",
+          "note": "only と組んで「〜の場合に限り」"
+         },
+         {
+          "role": "S",
+          "en": "many schools",
+          "ja": "多数の学校が"
+         },
+         {
+          "role": "V",
+          "en": "work together",
+          "ja": "協力する"
+         },
+         {
+          "role": "M",
+          "en": "to set standards",
+          "ja": "基準を定めるために"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than by individual institutions acting alone",
+        "ja": "個々の学校が単独で行うことによってではなく",
+        "children": [
+         {
+          "role": "接",
+          "en": "rather than",
+          "ja": "〜ではなく"
+         },
+         {
+          "role": "M",
+          "en": "by individual institutions acting alone",
+          "ja": "1校ずつがばらばらに動くことによって",
+          "children": [
+           {
+            "role": "M",
+            "en": "acting alone",
+            "ja": "単独で行動する",
+            "note": "現在分詞句が institutions を修飾(動名詞の意味上の主語とも読める)"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "can only be solved if A, rather than by B。「Aの場合にのみ解決できる(Bによってではなく)」という対比。",
+    "ja": "多くの専門家は、この問題は個々の学校が単独で取り組むのではなく、多くの学校が協力して基準を定めて初めて解決できると結論づけている。",
+    "points": [
+     {
+      "label": "only … if",
+      "text": "「〜して初めて」。only は意味の上で if 節にかかる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "rather than の後の by 句",
+      "text": "前の if 節(方法)と by 句(方法)を対比している",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

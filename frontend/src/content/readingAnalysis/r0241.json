@@ -1,0 +1,953 @@
+{
+ "id": "r0241",
+ "paragraphs": [
+  [
+   {
+    "en": "It is often said that the best way to learn something is to teach it to someone else.",
+    "pattern": "第1文型(SV)の受動態・形式主語構文",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "(that 以下を指す)",
+      "note": "形式主語"
+     },
+     {
+      "role": "V",
+      "en": "is often said",
+      "ja": "しばしば言われる"
+     },
+     {
+      "role": "真S",
+      "en": "that the best way to learn something is to teach it to someone else.",
+      "ja": "何かを学ぶ最良の方法はそれを他人に教えることだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the best way to learn something",
+        "ja": "何かを身に付ける一番の方法は",
+        "children": [
+         {
+          "role": "M",
+          "en": "to learn something",
+          "ja": "何かを学ぶための",
+          "note": "way を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "to teach it to someone else",
+        "ja": "それをほかの誰かに教えること",
+        "children": [
+         {
+          "role": "V",
+          "en": "to teach",
+          "ja": "教えること"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それを"
+         },
+         {
+          "role": "M",
+          "en": "to someone else",
+          "ja": "別の人に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "It is said that …「〜と言われている」。that 節の中は SVC で、C が不定詞。",
+    "ja": "何かを学ぶ一番の方法は、それを人に教えることだとよく言われる。",
+    "points": [
+     {
+      "label": "It is said that",
+      "text": "一般に言われていることを紹介する形。They say that … とも言える",
+      "chapter": "voice"
+     },
+     {
+      "label": "不定詞の2つの用法",
+      "text": "to learn は way を修飾する形容詞的用法、to teach は補語になる名詞的用法",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists have found evidence that this saying contains a great deal of truth.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見つけてきた"
+     },
+     {
+      "role": "O",
+      "en": "evidence that this saying contains a great deal of truth.",
+      "ja": "このことわざに多くの真実が含まれているという証拠を",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that this saying contains a great deal of truth",
+        "ja": "この言葉はかなり正しいという",
+        "note": "evidence の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という",
+          "note": "関係代名詞ではない"
+         },
+         {
+          "role": "S",
+          "en": "this saying",
+          "ja": "この言い習わしは"
+         },
+         {
+          "role": "V",
+          "en": "contains",
+          "ja": "含む"
+         },
+         {
+          "role": "O",
+          "en": "a great deal of truth",
+          "ja": "大いに真理を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have found evidence [that S V O]。that 節は欠けた要素が無いので同格。",
+    "ja": "心理学者は、この言葉が大いに当たっていることを示す証拠を見つけている。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "that の後ろが完全な文なら同格(〜という証拠)。関係代名詞なら主語か目的語が欠ける",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a great deal of",
+      "text": "数えない名詞に使う「多量の」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In one series of experiments, students who were told that they would later have to teach a topic remembered more of the material than students who were told only that they would be tested.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one series of experiments,",
+      "ja": "ある一連の実験では、"
+     },
+     {
+      "role": "S",
+      "en": "students who were told that they would later have to teach a topic",
+      "ja": "後である話題を教えなければならないと言われた学生は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were told that they would later have to teach a topic",
+        "ja": "後で教える役をすると告げられた",
+        "note": "students を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その学生たちが"
+         },
+         {
+          "role": "V",
+          "en": "were told",
+          "ja": "言われた"
+         },
+         {
+          "role": "O",
+          "en": "that they would later have to teach a topic",
+          "ja": "後で1つの話題を教える必要があると",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "自分たちが"
+           },
+           {
+            "role": "V",
+            "en": "would later have to teach",
+            "ja": "後で教えなければならない"
+           },
+           {
+            "role": "O",
+            "en": "a topic",
+            "ja": "ある題材を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "remembered",
+      "ja": "覚えていた"
+     },
+     {
+      "role": "O",
+      "en": "more of the material",
+      "ja": "教材のより多くの部分を"
+     },
+     {
+      "role": "M",
+      "en": "than students who were told only that they would be tested.",
+      "ja": "テストされるとだけ言われた学生よりも",
+      "children": [
+       {
+        "role": "M",
+        "en": "students who were told only that they would be tested",
+        "ja": "試験があるとしか聞かされなかった学生",
+        "children": [
+         {
+          "role": "M",
+          "en": "who were told only that they would be tested",
+          "ja": "試験を受けるとだけ告げられた",
+          "note": "students を限定",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その学生が"
+           },
+           {
+            "role": "V",
+            "en": "were told",
+            "ja": "言われた"
+           },
+           {
+            "role": "M",
+            "en": "only",
+            "ja": "〜だけ",
+            "note": "that 節を限定"
+           },
+           {
+            "role": "O",
+            "en": "that they would be tested",
+            "ja": "自分たちは試験されると"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語が長く(students … topic)、述語は remembered。than の後ろにも同じ形の「students who were told …」が来て、2つの集団を比べている。",
+    "ja": "ある一連の実験では、後でその内容を人に教えることになると言われた学生は、テストがあるとだけ言われた学生より、教材の内容を多く覚えていた。",
+    "points": [
+     {
+      "label": "tell の受動態 + that",
+      "text": "be told that …「〜と言われる」。人が主語になる",
+      "chapter": "voice"
+     },
+     {
+      "label": "時制の一致",
+      "text": "「これから教える・テストする」が過去から見た未来なので would",
+      "chapter": "sequence-narration"
+     },
+     {
+      "label": "more of the + 名詞",
+      "text": "特定の教材のうち、より多くの量",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Researchers believe that expecting to teach encourages effective study habits, such as organizing information clearly and focusing on the main ideas.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that expecting to teach encourages effective study habits, such as organizing information clearly and focusing on the main ideas.",
+      "ja": "教えることを予期すると、情報を分かりやすく整理したり要点に集中したりといった効果的な学習習慣が促される、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "expecting to teach",
+        "ja": "教えるつもりでいることが",
+        "note": "動名詞の主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "expecting",
+          "ja": "予期すること"
+         },
+         {
+          "role": "O",
+          "en": "to teach",
+          "ja": "教えることを"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "encourages",
+        "ja": "促す"
+       },
+       {
+        "role": "O",
+        "en": "effective study habits",
+        "ja": "効果的な勉強の習慣を"
+       },
+       {
+        "role": "M",
+        "en": "such as organizing information clearly and focusing on the main ideas",
+        "ja": "たとえば情報を明確に整理し、要点に注目すること",
+        "note": "habits の具体例",
+        "children": [
+         {
+          "role": "V",
+          "en": "organizing",
+          "ja": "整理すること",
+          "note": "such as の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "information",
+          "ja": "情報を"
+         },
+         {
+          "role": "M",
+          "en": "clearly",
+          "ja": "はっきりと"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "V",
+          "en": "focusing on",
+          "ja": "〜に集中すること"
+         },
+         {
+          "role": "O",
+          "en": "the main ideas",
+          "ja": "主要な考えに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "believe that S(動名詞)V O, such as doing and doing。具体例は2つ。",
+    "ja": "研究者は、人に教えると思っていると、情報をすっきり整理したり、要点に的を絞ったりといった効果的な勉強の仕方が身に付きやすくなると考えている。",
+    "points": [
+     {
+      "label": "expect to do",
+      "text": "「〜することになると思う」。動名詞 expecting がそのまま主語になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "such as + 動名詞",
+      "text": "such as は前置詞の働きなので、行為の例は doing で並べる",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The effect appears to be even stronger when students actually explain the material to others.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The effect",
+      "ja": "その効果は"
+     },
+     {
+      "role": "V",
+      "en": "appears to be",
+      "ja": "〜であるようだ"
+     },
+     {
+      "role": "C",
+      "en": "even stronger",
+      "ja": "さらに強い",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "さらに",
+        "note": "比較級を強める"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "when students actually explain the material to others.",
+      "ja": "学生が実際にほかの人に内容を説明するときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "students",
+        "ja": "学生が"
+       },
+       {
+        "role": "M",
+        "en": "actually",
+        "ja": "実際に",
+        "note": "「教えるつもり」との対比"
+       },
+       {
+        "role": "V",
+        "en": "explain",
+        "ja": "説明する"
+       },
+       {
+        "role": "O",
+        "en": "the material",
+        "ja": "その内容を"
+       },
+       {
+        "role": "M",
+        "en": "to others",
+        "ja": "ほかの人に"
+       }
+      ]
+     }
+    ],
+    "structure": "S appears to be C + when 節。even stronger は「予期するだけでも効果があるが、さらに」の意味。",
+    "ja": "学生が実際に人に説明する場合には、その効果はいっそう高まるようだ。",
+    "points": [
+     {
+      "label": "appear to be",
+      "text": "「〜らしい」。断定を避ける研究紹介の言い方",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "比較級を強める even",
+      "text": "「それよりもなお」。very は使えない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "explain の語順",
+      "text": "explain 物 to 人。explain others the material とは言わない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "To answer questions from a classmate, a student must notice gaps in his or her own understanding.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To answer questions from a classmate,",
+      "ja": "級友の質問に答えるには、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To answer",
+        "ja": "答える",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "questions from a classmate",
+        "ja": "同級生からの問いに"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a student",
+      "ja": "学生は"
+     },
+     {
+      "role": "V",
+      "en": "must notice",
+      "ja": "気づかなければならない"
+     },
+     {
+      "role": "O",
+      "en": "gaps in his or her own understanding.",
+      "ja": "自分自身の理解の抜けに",
+      "children": [
+       {
+        "role": "M",
+        "en": "in his or her own understanding",
+        "ja": "自分の理解における",
+        "note": "gaps の場所"
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の To do は「〜するためには」。主節の must は「そうするしかない」という必然。",
+    "ja": "級友の質問に答えるためには、自分の理解に抜けている部分があることに気づかざるをえない。",
+    "points": [
+     {
+      "label": "文頭の to 不定詞(目的)",
+      "text": "「〜するには」。主節の主語 a student が answer の行為者",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "his or her own",
+      "text": "性別を限定しない単数の受け方。own は「ほかでもない自分の」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, the act of explaining forces learners to put ideas into their own words instead of simply repeating what they have read.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "そのうえ、"
+     },
+     {
+      "role": "S",
+      "en": "the act of explaining",
+      "ja": "説明するという行為は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of explaining",
+        "ja": "説明するという",
+        "note": "act の中身を示す同格の of"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "forces",
+      "ja": "強いる"
+     },
+     {
+      "role": "O",
+      "en": "learners",
+      "ja": "学習者に"
+     },
+     {
+      "role": "C",
+      "en": "to put ideas into their own words instead of simply repeating what they have read.",
+      "ja": "読んだことをただ繰り返すのではなく、考えを自分の言葉にすることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to put",
+        "ja": "表す"
+       },
+       {
+        "role": "O",
+        "en": "ideas",
+        "ja": "考えを"
+       },
+       {
+        "role": "M",
+        "en": "into their own words",
+        "ja": "自分自身の言葉に"
+       },
+       {
+        "role": "M",
+        "en": "instead of simply repeating what they have read",
+        "ja": "読んだ内容をそのまま繰り返すのではなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "repeating",
+          "ja": "繰り返すこと",
+          "note": "instead of の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "what they have read",
+          "ja": "自分が読んだことを",
+          "children": [
+           {
+            "role": "O",
+            "en": "what",
+            "ja": "〜すること",
+            "note": "先行詞を含む関係代名詞で、read の目的語"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "自分が"
+           },
+           {
+            "role": "V",
+            "en": "have read",
+            "ja": "読んだ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "force O to do。to 以下は put A into B と instead of doing の対比。",
+    "ja": "さらに、説明するという行為は、読んだことを単になぞるのではなく、考えを自分の言葉で表現することを学習者に求める。",
+    "points": [
+     {
+      "label": "force O to do",
+      "text": "「Oに〜せざるをえなくさせる」。無生物主語なので「説明しようとすると〜せざるをえない」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "関係代名詞 what",
+      "text": "what they have read = the things that they have read",
+      "chapter": "relative"
+     },
+     {
+      "label": "put … into words",
+      "text": "「言葉にする」という決まった言い方",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some schools have put these findings into practice by having older students tutor younger ones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some schools",
+      "ja": "一部の学校は"
+     },
+     {
+      "role": "V",
+      "en": "have put",
+      "ja": "移してきた"
+     },
+     {
+      "role": "O",
+      "en": "these findings",
+      "ja": "これらの研究結果を"
+     },
+     {
+      "role": "M",
+      "en": "into practice",
+      "ja": "実践に"
+     },
+     {
+      "role": "M",
+      "en": "by having older students tutor younger ones.",
+      "ja": "年上の生徒に年下の生徒を教えさせることで",
+      "children": [
+       {
+        "role": "V",
+        "en": "having",
+        "ja": "〜させること",
+        "note": "使役の have"
+       },
+       {
+        "role": "O",
+        "en": "older students",
+        "ja": "上級生に"
+       },
+       {
+        "role": "C",
+        "en": "tutor younger ones",
+        "ja": "下級生を指導することを",
+        "children": [
+         {
+          "role": "V",
+          "en": "tutor",
+          "ja": "個別に教える",
+          "note": "原形不定詞"
+         },
+         {
+          "role": "O",
+          "en": "younger ones",
+          "ja": "年下の生徒を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "put A into practice「Aを実行に移す」+ by having O do「Oに〜させることで」。ones は students の代わり。",
+    "ja": "年上の生徒に年下の生徒の勉強を見させることで、こうした研究結果を実際に取り入れている学校もある。",
+    "points": [
+     {
+      "label": "have + O + 原形",
+      "text": "「Oに〜してもらう」。役割として頼む使役で、make ほどの強制はない",
+      "chapter": "verb"
+     },
+     {
+      "label": "代名詞 ones",
+      "text": "younger ones = younger students。同じ名詞の繰り返しを避ける",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Both groups seem to benefit, and the tutors often show improved confidence as well as better grades.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Both groups",
+      "ja": "両方の集団は"
+     },
+     {
+      "role": "V",
+      "en": "seem to benefit,",
+      "ja": "得をしているようだ"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the tutors",
+      "ja": "教える側は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "show",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "improved confidence as well as better grades.",
+      "ja": "より良い成績だけでなく高まった自信を",
+      "children": [
+       {
+        "role": "M",
+        "en": "improved",
+        "ja": "向上した",
+        "note": "過去分詞が confidence を修飾"
+       },
+       {
+        "role": "M",
+        "en": "as well as better grades",
+        "ja": "成績の向上に加えて"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文。A as well as B は「BだけでなくAも」で、強調したいのは前の confidence。",
+    "ja": "双方にとってプラスになるようで、教える側の生徒は、成績が上がるだけでなく自信もつくことが多い。",
+    "points": [
+     {
+      "label": "A as well as B",
+      "text": "中心は A。「B はもちろん A も」と後ろから訳すと自然",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "benefit",
+      "text": "ここは自動詞「利益を得る」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "However, educators caution that the method works only when tutors are given proper guidance.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "ただし、"
+     },
+     {
+      "role": "S",
+      "en": "educators",
+      "ja": "教育者は"
+     },
+     {
+      "role": "V",
+      "en": "caution",
+      "ja": "注意を促している"
+     },
+     {
+      "role": "O",
+      "en": "that the method works only when tutors are given proper guidance.",
+      "ja": "この方法は教える側が適切な指導を受けたときにだけ機能する、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the method",
+        "ja": "この方法は"
+       },
+       {
+        "role": "V",
+        "en": "works",
+        "ja": "うまくいく"
+       },
+       {
+        "role": "M",
+        "en": "only when tutors are given proper guidance",
+        "ja": "教え役が適切な手ほどきを受けた場合に限り",
+        "children": [
+         {
+          "role": "接",
+          "en": "only when",
+          "ja": "〜のときに限り"
+         },
+         {
+          "role": "S",
+          "en": "tutors",
+          "ja": "教える生徒が"
+         },
+         {
+          "role": "V",
+          "en": "are given",
+          "ja": "与えられる"
+         },
+         {
+          "role": "O",
+          "en": "proper guidance",
+          "ja": "適切な指導を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "caution that S works only when …。when 節は give 人 物 の受け身で、目的語 guidance が残る。",
+    "ja": "ただし教育者は、この方法が効果を上げるのは、教える側がしっかりした指導を受けている場合だけだと注意を促している。",
+    "points": [
+     {
+      "label": "第4文型の受動態",
+      "text": "tutors are given guidance。人を主語にすると「物」の方が後ろに残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "only when",
+      "text": "条件を1つに絞る。「〜して初めて」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Without training, student tutors may pass on incorrect information, which could confuse the younger learners.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Without training,",
+      "ja": "訓練が無ければ、"
+     },
+     {
+      "role": "S",
+      "en": "student tutors",
+      "ja": "生徒の指導役は"
+     },
+     {
+      "role": "V",
+      "en": "may pass on",
+      "ja": "伝えてしまうかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "incorrect information,",
+      "ja": "誤った情報を"
+     },
+     {
+      "role": "M",
+      "en": "which could confuse the younger learners.",
+      "ja": "そしてそれは年下の学習者を混乱させかねない",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それは",
+        "note": "誤情報(または、それを伝えること)"
+       },
+       {
+        "role": "V",
+        "en": "could confuse",
+        "ja": "混乱させる可能性がある"
+       },
+       {
+        "role": "O",
+        "en": "the younger learners",
+        "ja": "年下の学ぶ側を"
+       }
+      ]
+     }
+    ],
+    "structure": "Without 句が条件(もし訓練しなければ)+ S V O + , which …。",
+    "ja": "研修を受けていないと、教える生徒が誤った情報を伝え、年下の生徒を混乱させてしまうおそれがある。",
+    "points": [
+     {
+      "label": "条件を表す without",
+      "text": "if they do not receive training と同じ内容",
+      "chapter": "preposition"
+     },
+     {
+      "label": "pass on",
+      "text": "「次の人へ伝える」。on が「先へ」の意味を持つ",
+      "chapter": "verb"
+     },
+     {
+      "label": "may と could",
+      "text": "どちらも「起こりうる」。2段階の推量で慎重に述べている",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ]
+ ]
+}

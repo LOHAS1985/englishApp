@@ -1,0 +1,986 @@
+{
+ "id": "r0303",
+ "paragraphs": [
+  [
+   {
+    "en": "Have you noticed that your favorite snack seems smaller than it used to, even though the price has stayed the same?",
+    "pattern": "第3文型(SVO)の疑問文",
+    "chunks": [
+     {
+      "role": "V",
+      "en": "Have",
+      "ja": "〜したことがあるか",
+      "note": "現在完了の疑問文で助動詞が前に出る"
+     },
+     {
+      "role": "S",
+      "en": "you",
+      "ja": "あなたは"
+     },
+     {
+      "role": "V",
+      "en": "noticed",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that your favorite snack seems smaller than it used to, even though the price has stayed the same?",
+      "ja": "値段は同じままなのに、好きなお菓子が以前より小さく見えることに",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "your favorite snack",
+        "ja": "お気に入りのお菓子が"
+       },
+       {
+        "role": "V",
+        "en": "seems",
+        "ja": "〜に見える"
+       },
+       {
+        "role": "C",
+        "en": "smaller than it used to",
+        "ja": "前より小さい",
+        "children": [
+         {
+          "role": "M",
+          "en": "than it used to",
+          "ja": "以前そうだったよりも",
+          "note": "to の後の be が省略されている",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "used to",
+            "ja": "かつて〜だった"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "even though the price has stayed the same",
+        "ja": "値段は据え置きなのに",
+        "children": [
+         {
+          "role": "接",
+          "en": "even though",
+          "ja": "〜にもかかわらず"
+         },
+         {
+          "role": "S",
+          "en": "the price",
+          "ja": "価格は"
+         },
+         {
+          "role": "V",
+          "en": "has stayed",
+          "ja": "〜のままである"
+         },
+         {
+          "role": "C",
+          "en": "the same",
+          "ja": "同じ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Have you noticed [that S seems C than …, even though …]? 読者への問いかけで話題を出す。",
+    "ja": "値段は変わらないのに、お気に入りのお菓子が以前より小さくなったように感じたことはないだろうか。",
+    "points": [
+     {
+      "label": "現在完了の疑問文(経験・完了)",
+      "text": "「今までに気づいたことがありますか」",
+      "chapter": "tense"
+     },
+     {
+      "label": "than it used to",
+      "text": "used to (be) の be が省かれ、「昔の大きさより」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "even though",
+      "text": "though を強めた「〜なのに」。事実を述べる節が続く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Economists call this practice shrinkflation, and it has spread across many product categories in recent years.",
+    "pattern": "SVOC + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "call",
+      "ja": "呼んでいる"
+     },
+     {
+      "role": "O",
+      "en": "this practice",
+      "ja": "このやり方を"
+     },
+     {
+      "role": "C",
+      "en": "shrinkflation,",
+      "ja": "「シュリンクフレーション」と"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "this practice"
+     },
+     {
+      "role": "V",
+      "en": "has spread",
+      "ja": "広がってきた"
+     },
+     {
+      "role": "M",
+      "en": "across many product categories in recent years.",
+      "ja": "近年、多くの商品分野にわたって",
+      "children": [
+       {
+        "role": "M",
+        "en": "across many product categories",
+        "ja": "多数の商品の種類に"
+       },
+       {
+        "role": "M",
+        "en": "in recent years",
+        "ja": "ここ数年で"
+       }
+      ]
+     }
+    ],
+    "structure": "call O C「OをCと呼ぶ」+ and it has spread …。新語の紹介と、その広がり。",
+    "ja": "経済学者はこの手法を「シュリンクフレーション(実質値上げ)」と呼んでおり、近年、さまざまな商品分野に広がっている。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "第5文型。this practice = shrinkflation の関係",
+      "chapter": "sentence"
+     },
+     {
+      "label": "in recent years と現在完了",
+      "text": "近年の変化が今に続いているので has spread",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Few manufacturers announce the change in advance.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Few manufacturers",
+      "ja": "〜するメーカーはほとんどない"
+     },
+     {
+      "role": "V",
+      "en": "announce",
+      "ja": "発表する"
+     },
+     {
+      "role": "O",
+      "en": "the change",
+      "ja": "その変更を"
+     },
+     {
+      "role": "M",
+      "en": "in advance.",
+      "ja": "前もって"
+     }
+    ],
+    "structure": "few が主語に付き、肯定の形の動詞で「ほとんど〜ない」という否定になる。",
+    "ja": "事前にこの変更を知らせるメーカーは、ほとんどない。",
+    "points": [
+     {
+      "label": "few と a few",
+      "text": "a の無い few は「ほとんどいない」。a few manufacturers なら「数社はする」になる",
+      "chapter": "adjective"
+     },
+     {
+      "label": "in advance",
+      "text": "「前もって」。消費者が気づかない原因につながる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Companies defend it as a practical response to rising production costs.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "defend",
+      "ja": "弁護する"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "as a practical response to rising production costs.",
+      "ja": "生産コストの上昇への現実的な対応だとして",
+      "children": [
+       {
+        "role": "M",
+        "en": "to rising production costs",
+        "ja": "上がる製造費への",
+        "note": "response の対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "rising",
+          "ja": "上昇中の",
+          "note": "現在分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "defend A as B「AをBとして擁護する」。it は shrinkflation のこと。",
+    "ja": "企業は、これは生産コストの上昇に対する現実的な対応だと弁明している。",
+    "points": [
+     {
+      "label": "defend A as B",
+      "text": "as 以下が弁護の理屈。「〜だとして正当化する」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "response to",
+      "text": "「〜への対応」。reply や reaction と同じく to を取る",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "They argue that raising prices openly would drive away customers who are already careful with their money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは",
+      "note": "Companies"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that raising prices openly would drive away customers who are already careful with their money.",
+      "ja": "表立って値上げすれば、すでにお金に慎重になっている客を遠ざけてしまう、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "raising prices openly",
+        "ja": "堂々と値段を上げることは",
+        "children": [
+         {
+          "role": "V",
+          "en": "raising",
+          "ja": "上げること",
+          "note": "動名詞の主語"
+         },
+         {
+          "role": "O",
+          "en": "prices",
+          "ja": "価格を"
+         },
+         {
+          "role": "M",
+          "en": "openly",
+          "ja": "公然と"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "would drive away",
+        "ja": "追い払ってしまうだろう"
+       },
+       {
+        "role": "O",
+        "en": "customers who are already careful with their money",
+        "ja": "すでに財布のひもを締めている客を",
+        "children": [
+         {
+          "role": "M",
+          "en": "who are already careful with their money",
+          "ja": "もう出費に気をつけている",
+          "note": "customers を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その客が"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "〜である"
+           },
+           {
+            "role": "C",
+            "en": "already careful with their money",
+            "ja": "すでに金づかいに慎重"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that + 動名詞の主語 + would V O。would には「もし値上げすれば」という仮定が含まれる。",
+    "ja": "企業の言い分は、はっきり値上げをすれば、ただでさえ出費に慎重な客が離れてしまうというものだ。",
+    "points": [
+     {
+      "label": "仮定を含む主語と would",
+      "text": "raising prices openly が「もし〜すれば」の役をする",
+      "chapter": "mood"
+     },
+     {
+      "label": "drive away",
+      "text": "「追い払う」。目的語が長いので away を動詞の直後に置いている",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "But this defense ignores what happens at the shelf.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "But",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this defense",
+      "ja": "この弁明は"
+     },
+     {
+      "role": "V",
+      "en": "ignores",
+      "ja": "無視している"
+     },
+     {
+      "role": "O",
+      "en": "what happens at the shelf.",
+      "ja": "売り場の棚で起きていることを",
+      "children": [
+       {
+        "role": "S",
+        "en": "what",
+        "ja": "〜すること",
+        "note": "関係代名詞で happens の主語"
+       },
+       {
+        "role": "V",
+        "en": "happens",
+        "ja": "起こる"
+       },
+       {
+        "role": "M",
+        "en": "at the shelf",
+        "ja": "商品棚の前で"
+       }
+      ]
+     }
+    ],
+    "structure": "ignores の目的語が what 節。ここから筆者の反論が始まる。",
+    "ja": "しかし、この弁明は、実際の売り場で何が起きているかを見落としている。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "what happens = the thing that happens",
+      "chapter": "relative"
+     },
+     {
+      "label": "defense の意味",
+      "text": "「防衛」ではなく「弁護・言い分」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Most shoppers compare prices by looking at the tag, which shows the price of the package, not the price per gram.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most shoppers",
+      "ja": "ほとんどの買い物客は"
+     },
+     {
+      "role": "V",
+      "en": "compare",
+      "ja": "比べる"
+     },
+     {
+      "role": "O",
+      "en": "prices",
+      "ja": "値段を"
+     },
+     {
+      "role": "M",
+      "en": "by looking at the tag, which shows the price of the package, not the price per gram.",
+      "ja": "値札を見ることによって。値札が示すのは1袋の値段で、1グラム当たりの値段ではない",
+      "children": [
+       {
+        "role": "V",
+        "en": "looking at",
+        "ja": "〜を見ること",
+        "note": "by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "the tag",
+        "ja": "値札を"
+       },
+       {
+        "role": "M",
+        "en": "which shows the price of the package, not the price per gram",
+        "ja": "それは容器1つの値段を示し、グラム単価は示さない",
+        "note": "tag を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは",
+          "note": "値札"
+         },
+         {
+          "role": "V",
+          "en": "shows",
+          "ja": "表示する"
+         },
+         {
+          "role": "O",
+          "en": "the price of the package",
+          "ja": "1包みの価格を"
+         },
+         {
+          "role": "M",
+          "en": "not the price per gram",
+          "ja": "1グラム当たりの価格ではなく",
+          "children": [
+           {
+            "role": "M",
+            "en": "per gram",
+            "ja": "1グラムにつき"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by doing(手段)の後ろに、非制限の which 節が tag の限界を説明する。A, not B は「BではなくA」。",
+    "ja": "ほとんどの買い物客は値札を見て値段を比べるが、値札に書かれているのは商品1個の価格であって、1グラムあたりの価格ではない。",
+    "points": [
+     {
+      "label": "A, not B",
+      "text": "the price of the package, not the price per gram。対比をコンマと not だけで示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "per",
+      "text": "「〜につき」。単位の後は無冠詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "When the package shrinks, the price per gram rises, and few people calculate it, so shoppers pay more without noticing.",
+    "pattern": "SV + SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When the package shrinks,",
+      "ja": "中身の容量が減ると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "the package",
+        "ja": "包みが"
+       },
+       {
+        "role": "V",
+        "en": "shrinks",
+        "ja": "縮む"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the price per gram",
+      "ja": "1グラム当たりの値段は",
+      "children": [
+       {
+        "role": "M",
+        "en": "per gram",
+        "ja": "グラムごとの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "rises,",
+      "ja": "上がる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "しかも"
+     },
+     {
+      "role": "S",
+      "en": "few people",
+      "ja": "〜する人はほとんどいない"
+     },
+     {
+      "role": "V",
+      "en": "calculate",
+      "ja": "計算する"
+     },
+     {
+      "role": "O",
+      "en": "it,",
+      "ja": "それを"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "shoppers",
+      "ja": "客は"
+     },
+     {
+      "role": "V",
+      "en": "pay",
+      "ja": "払う"
+     },
+     {
+      "role": "O",
+      "en": "more",
+      "ja": "より多くを"
+     },
+     {
+      "role": "M",
+      "en": "without noticing.",
+      "ja": "気づかずに",
+      "children": [
+       {
+        "role": "V",
+        "en": "noticing",
+        "ja": "気づくこと",
+        "note": "without の後の動名詞"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 → 単価が上がる → 誰も計算しない → 気づかず多く払う、と and と so で因果が連なる。",
+    "ja": "中身が小さくなれば1グラムあたりの単価は上がるが、それを計算する人はほとんどいないので、買い物客は気づかないまま余分に払うことになる。",
+    "points": [
+     {
+      "label": "結果の so",
+      "text": "「だから」。直前の「誰も計算しない」が原因",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜せずに」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "few people",
+      "text": "「ほとんど誰も〜ない」。動詞は肯定形",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The change is so gradual that it rarely triggers complaints.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The change",
+      "ja": "その変化は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "so gradual that it rarely triggers complaints.",
+      "ja": "とてもゆるやかなので、苦情を引き起こすことはめったにない",
+      "children": [
+       {
+        "role": "M",
+        "en": "so",
+        "ja": "それほど",
+        "note": "that と組む"
+       },
+       {
+        "role": "C",
+        "en": "gradual",
+        "ja": "少しずつの"
+       },
+       {
+        "role": "M",
+        "en": "that it rarely triggers complaints",
+        "ja": "その結果めったに苦情が出ない",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "その結果"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "The change"
+         },
+         {
+          "role": "M",
+          "en": "rarely",
+          "ja": "めったに〜ない"
+         },
+         {
+          "role": "V",
+          "en": "triggers",
+          "ja": "引き起こす"
+         },
+         {
+          "role": "O",
+          "en": "complaints",
+          "ja": "苦情を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so + 形容詞 + that S V「とても〜なので…」。",
+    "ja": "変化はごくわずかずつ進むため、苦情につながることはめったにない。",
+    "points": [
+     {
+      "label": "so ~ that",
+      "text": "程度と結果。that の後ろから訳し下ろすと自然",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "rarely",
+      "text": "それ自体が否定の意味を持つので not は付けない",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Defenders point out that the new weight is printed on every package, so the change is legally honest.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Defenders",
+      "ja": "擁護する人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the new weight is printed on every package, so the change is legally honest.",
+      "ja": "新しい重量はすべての包装に印刷されているので、この変更は法的には偽りがない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the new weight",
+        "ja": "変更後の重さは"
+       },
+       {
+        "role": "V",
+        "en": "is printed",
+        "ja": "印刷されている"
+       },
+       {
+        "role": "M",
+        "en": "on every package",
+        "ja": "どの袋にも"
+       },
+       {
+        "role": "接",
+        "en": "so",
+        "ja": "だから"
+       },
+       {
+        "role": "S",
+        "en": "the change",
+        "ja": "その変更は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "legally honest",
+        "ja": "法律上は正直"
+       }
+      ]
+     }
+    ],
+    "structure": "point out that S V, so S V C。so 以下も擁護側の指摘の中に含まれる。",
+    "ja": "擁護する側は、新しい内容量はどの包装にも表示されているのだから、この変更は法的には誠実なものだと指摘する。",
+    "points": [
+     {
+      "label": "受動態 is printed",
+      "text": "誰が印刷するかは明らかなので by は無い",
+      "chapter": "voice"
+     },
+     {
+      "label": "文修飾に近い legally",
+      "text": "「法律の面では」。道義の面は別、という含みが次の反論につながる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "This is true, but the printed weight is rarely noticed, and legal honesty is not the same as fair treatment of customers.",
+    "pattern": "SVC + SV + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "それは",
+      "note": "擁護側の指摘"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "true,",
+      "ja": "本当"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the printed weight",
+      "ja": "印刷された重さは",
+      "children": [
+       {
+        "role": "M",
+        "en": "printed",
+        "ja": "印字された",
+        "note": "過去分詞が前から修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is rarely noticed,",
+      "ja": "めったに気づかれない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "legal honesty",
+      "ja": "法的な正直さは"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "the same as fair treatment of customers.",
+      "ja": "客を公平に扱うことと同じ",
+      "children": [
+       {
+        "role": "M",
+        "en": "as fair treatment of customers",
+        "ja": "顧客への公正な対応と",
+        "children": [
+         {
+          "role": "M",
+          "en": "of customers",
+          "ja": "客に対する"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "いったん認めて(This is true)、but 以下の2点で反論する。the same as A「Aと同じ」。",
+    "ja": "それは事実だが、印刷された重量に目が留まることはめったになく、また、法的に嘘がないことと客を公正に扱うこととは同じではない。",
+    "points": [
+     {
+      "label": "the same as",
+      "text": "「〜と同じもの」。same の前には the が付く",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "rarely の受動態",
+      "text": "is rarely noticed は「ほとんど気づかれない」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "A better approach would be to require unit prices to be displayed clearly beside the shelf price.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A better approach",
+      "ja": "よりよい方法は"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "〜だろう"
+     },
+     {
+      "role": "C",
+      "en": "to require unit prices to be displayed clearly beside the shelf price.",
+      "ja": "棚の値段の横に単価をはっきり表示するよう義務づけること",
+      "children": [
+       {
+        "role": "V",
+        "en": "to require",
+        "ja": "義務づけること"
+       },
+       {
+        "role": "O",
+        "en": "unit prices",
+        "ja": "単位当たりの価格が"
+       },
+       {
+        "role": "C",
+        "en": "to be displayed clearly beside the shelf price",
+        "ja": "売価の隣に明示されるように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to be displayed",
+          "ja": "表示されること",
+          "note": "受動態の不定詞"
+         },
+         {
+          "role": "M",
+          "en": "clearly",
+          "ja": "分かりやすく"
+         },
+         {
+          "role": "M",
+          "en": "beside the shelf price",
+          "ja": "棚の価格のそばに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S would be to require O to be done。require O to do の do が受け身になっている。",
+    "ja": "より良い方法は、棚の値段のすぐ横に単価をはっきり表示することを義務づけることだろう。",
+    "points": [
+     {
+      "label": "提案の would",
+      "text": "「そうすれば良くなるだろう」と控えめに示す仮定の表現",
+      "chapter": "mood"
+     },
+     {
+      "label": "require O to be done",
+      "text": "「Oが〜されることを義務づける」。誰が表示するかを言わずに済む",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "beside と besides",
+      "text": "beside は「そばに」。besides は「その上」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1065 @@
+{
+ "id": "r0360",
+ "paragraphs": [
+  [
+   {
+    "en": "For centuries, laws have been written in a style that ordinary readers find almost impossible to follow.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For centuries,",
+      "ja": "何世紀もの間、",
+      "note": "現在完了(継続)と組む期間の表現"
+     },
+     {
+      "role": "S",
+      "en": "laws",
+      "ja": "法律は"
+     },
+     {
+      "role": "V",
+      "en": "have been written",
+      "ja": "書かれてきた"
+     },
+     {
+      "role": "M",
+      "en": "in a style that ordinary readers find almost impossible to follow.",
+      "ja": "一般の読者にはほとんど理解不可能だと感じられる文体で",
+      "children": [
+       {
+        "role": "M",
+        "en": "that ordinary readers find almost impossible to follow",
+        "ja": "普通の読者がついていくのはほぼ無理だと感じる",
+        "note": "style を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その文体を",
+          "note": "目的格の関係代名詞。to follow の目的語にあたる"
+         },
+         {
+          "role": "S",
+          "en": "ordinary readers",
+          "ja": "普通の読者が"
+         },
+         {
+          "role": "V",
+          "en": "find",
+          "ja": "〜だと感じる"
+         },
+         {
+          "role": "C",
+          "en": "almost impossible to follow",
+          "ja": "理解するのがほぼ不可能だと",
+          "children": [
+           {
+            "role": "M",
+            "en": "to follow",
+            "ja": "理解するには",
+            "note": "impossible の内容を限定する不定詞"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "骨組みは laws have been written in a style。that 以下は find O C の O が関係代名詞になって前に出た形で、follow の後ろに目的語がないのはそのため。",
+    "ja": "何世紀もの間、法律は、一般の人にはほとんど読み解けないような文体で書かれてきた。",
+    "points": [
+     {
+      "label": "find O C の O が先行詞",
+      "text": "find the style impossible to follow が下敷き。「理解できないと感じる文体」",
+      "chapter": "relative"
+     },
+     {
+      "label": "現在完了の受動態(継続)",
+      "text": "have been written で「ずっと書かれてきて、今も同じ」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Long sentences, Latin phrases, and endless cross-references are often defended on the grounds that they preserve legal precision.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Long sentences, Latin phrases, and endless cross-references",
+      "ja": "長い文、ラテン語の表現、果てしない相互参照は"
+     },
+     {
+      "role": "V",
+      "en": "are often defended",
+      "ja": "しばしば擁護される"
+     },
+     {
+      "role": "M",
+      "en": "on the grounds that they preserve legal precision.",
+      "ja": "法的な正確さを保つという理由で",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the grounds",
+        "ja": "理由で",
+        "note": "on the grounds that で「〜という理由で」"
+       },
+       {
+        "role": "同格",
+        "en": "that they preserve legal precision",
+        "ja": "それらが法的な正確さを保つという",
+        "note": "grounds の中身を示す同格の that 節",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それらは",
+          "note": "長文やラテン語など"
+         },
+         {
+          "role": "V",
+          "en": "preserve",
+          "ja": "保つ"
+         },
+         {
+          "role": "O",
+          "en": "legal precision",
+          "ja": "法律上の厳密さを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は A, B, and C の3つの並列。that 節の中は欠けがないので、関係代名詞ではなく同格。",
+    "ja": "長い文やラテン語の言い回し、際限のない相互参照は、法的な正確さを保つためだという理由でしばしば擁護される。",
+    "points": [
+     {
+      "label": "on the grounds that",
+      "text": "「〜という理由(根拠)で」。grounds は複数形で使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "3つ以上の並列",
+      "text": "A, B, and C。最後の前にだけ and を置く",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Lawyers argue that a familiar formula, tested in court over many decades, leaves less room for dispute than a fresh sentence written in everyday English.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lawyers",
+      "ja": "法律家は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a familiar formula, tested in court over many decades, leaves less room for dispute than a fresh sentence written in everyday English.",
+      "ja": "何十年も法廷で試されてきたおなじみの定型句は、日常英語で新たに書いた文より争いの余地が少ないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a familiar formula, tested in court over many decades,",
+        "ja": "何十年にもわたり法廷で吟味されてきた定型句は",
+        "children": [
+         {
+          "role": "M",
+          "en": "tested in court over many decades",
+          "ja": "長年法廷で試されてきた",
+          "note": "formula を補足する過去分詞句",
+          "children": [
+           {
+            "role": "M",
+            "en": "in court",
+            "ja": "法廷で"
+           },
+           {
+            "role": "M",
+            "en": "over many decades",
+            "ja": "何十年にもわたって"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "leaves",
+        "ja": "残す"
+       },
+       {
+        "role": "O",
+        "en": "less room for dispute",
+        "ja": "より少ない争いの余地を",
+        "children": [
+         {
+          "role": "M",
+          "en": "for dispute",
+          "ja": "争いの",
+          "note": "room の用途"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "than a fresh sentence written in everyday English",
+        "ja": "日常の英語で新しく書いた文よりも",
+        "note": "less の比較対象",
+        "children": [
+         {
+          "role": "M",
+          "en": "written in everyday English",
+          "ja": "日常的な英語で書かれた",
+          "note": "sentence を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の主語 a familiar formula の後にコンマで挟んだ分詞句が入り、動詞 leaves が離れる。tested は過去形ではなく過去分詞。",
+    "ja": "法律家は、何十年にもわたって法廷で吟味されてきた定型句のほうが、平易な英語で新たに書いた文よりも争いの余地が少ないと主張する。",
+    "points": [
+     {
+      "label": "挿入された分詞句",
+      "text": "コンマで囲まれた tested ~ は「〜されてきた(定型句)」と補足する。主節の動詞は leaves",
+      "chapter": "participle"
+     },
+     {
+      "label": "room(不可算)",
+      "text": "「余地」の意味では数えられないので less room",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Simpler wording, they warn, might introduce new ambiguities that judges would then have to resolve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Simpler wording,",
+      "ja": "より平易な言い回しは"
+     },
+     {
+      "role": "挿入",
+      "en": "they warn,",
+      "ja": "と彼らは警告するが",
+      "note": "発言者を文中に挿入。they は Lawyers"
+     },
+     {
+      "role": "V",
+      "en": "might introduce",
+      "ja": "生み出すかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "new ambiguities that judges would then have to resolve.",
+      "ja": "裁判官がその後解決しなければならなくなる新たな曖昧さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "that judges would then have to resolve",
+        "ja": "今度は裁判官が解きほぐす必要が出てくる",
+        "note": "ambiguities を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "O",
+          "en": "that",
+          "ja": "その曖昧さを",
+          "note": "目的格。resolve の目的語"
+         },
+         {
+          "role": "S",
+          "en": "judges",
+          "ja": "裁判官が"
+         },
+         {
+          "role": "V",
+          "en": "would then have to resolve",
+          "ja": "そうなれば解決しなければならなくなる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "正しい読み方は「Simpler wording (S) might introduce (V) new ambiguities (O)」。they warn は挿入で、元は They warn that simpler wording might ...。",
+    "ja": "平易な言い回しにすると、後で裁判官が解決を迫られる新たな曖昧さが生じかねない、と彼らは警告する。",
+    "points": [
+     {
+      "label": "S, they warn, V の挿入",
+      "text": "「〜と彼らは警告する」が主語と動詞の間に入る。挿入を外すと文の骨組みが見える",
+      "chapter": "sentence"
+     },
+     {
+      "label": "might と would",
+      "text": "どちらも「もしそうしたら」という仮定の上の推量",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Several countries have nonetheless put the lawyers' fears to the test.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "〜してきた",
+      "note": "put と組んで現在完了"
+     },
+     {
+      "role": "M",
+      "en": "nonetheless",
+      "ja": "それでもなお",
+      "note": "have と put の間に入る副詞"
+     },
+     {
+      "role": "V",
+      "en": "put",
+      "ja": "置いた・かけた"
+     },
+     {
+      "role": "O",
+      "en": "the lawyers' fears",
+      "ja": "法律家の懸念を"
+     },
+     {
+      "role": "M",
+      "en": "to the test.",
+      "ja": "試験に",
+      "note": "put A to the test で「Aを試す」"
+     }
+    ],
+    "structure": "have nonetheless put は現在完了の間に副詞が挟まった形。put ~ to the test が1つの熟語。",
+    "ja": "それでもいくつかの国は、法律家の懸念が本当かどうかを実際に検証してきた。",
+    "points": [
+     {
+      "label": "nonetheless",
+      "text": "「それにもかかわらず」。前の段落の警告を受けて逆の行動を示す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "put A to the test",
+      "text": "「Aを試す・検証する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When parts of a national tax code were rewritten in plain language, researchers compared the number of disputes before and after the change.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When parts of a national tax code were rewritten in plain language,",
+      "ja": "国の税法の一部が平易な言葉で書き直されたとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のときに"
+       },
+       {
+        "role": "S",
+        "en": "parts of a national tax code",
+        "ja": "国の税法のいくつかの部分が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a national tax code",
+          "ja": "国の税法の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "were rewritten",
+        "ja": "書き直された"
+       },
+       {
+        "role": "M",
+        "en": "in plain language",
+        "ja": "平易な言葉で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "compared",
+      "ja": "比べた"
+     },
+     {
+      "role": "O",
+      "en": "the number of disputes before and after the change.",
+      "ja": "変更の前後の紛争件数を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of disputes",
+        "ja": "争いの",
+        "note": "number を修飾"
+       },
+       {
+        "role": "M",
+        "en": "before and after the change",
+        "ja": "変更の前後の",
+        "note": "number を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節(受動態)が前置きになり、主節は researchers compared ~。before and after the change は the change を共通の目的語にする。",
+    "ja": "ある国の税法の一部が平易な言葉に書き改められた際、研究者は変更前後の紛争件数を比較した。",
+    "points": [
+     {
+      "label": "before and after A",
+      "text": "2つの前置詞が目的語 A を共有する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "過去の受動態",
+      "text": "書き直した人が重要でないので by がない",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Contrary to expectations, the rewritten sections produced no increase in court cases, and in some areas the number actually fell.",
+    "pattern": "SVO + SV の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Contrary to expectations,",
+      "ja": "予想に反して、"
+     },
+     {
+      "role": "S",
+      "en": "the rewritten sections",
+      "ja": "書き直された条文は",
+      "children": [
+       {
+        "role": "M",
+        "en": "rewritten",
+        "ja": "書き直された",
+        "note": "過去分詞1語なので名詞の前に置く"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "produced",
+      "ja": "生み出した"
+     },
+     {
+      "role": "O",
+      "en": "no increase in court cases,",
+      "ja": "訴訟の増加をまったく〜ない",
+      "children": [
+       {
+        "role": "M",
+        "en": "in court cases",
+        "ja": "訴訟件数の",
+        "note": "increase の内容"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in some areas",
+      "ja": "一部の分野では"
+     },
+     {
+      "role": "S",
+      "en": "the number",
+      "ja": "その件数は"
+     },
+     {
+      "role": "V",
+      "en": "actually fell.",
+      "ja": "実際に減少した"
+     }
+    ],
+    "structure": "no increase は「増加が全くない」と否定を名詞に含める形。the number は訴訟件数のこと。",
+    "ja": "予想に反して、書き直した部分で訴訟が増えることはなく、分野によってはむしろ件数が減った。",
+    "points": [
+     {
+      "label": "contrary to",
+      "text": "「〜に反して」。文頭で予想と結果の対比を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "fall-fell-fallen",
+      "text": "fall は自動詞「下がる」。fell を feel の過去形 felt と混同しない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Officials also reported that citizens made fewer mistakes when filling in tax forms.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Officials",
+      "ja": "当局者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "reported",
+      "ja": "報告した"
+     },
+     {
+      "role": "O",
+      "en": "that citizens made fewer mistakes when filling in tax forms.",
+      "ja": "国民が納税申告書に記入する際の間違いが減ったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "citizens",
+        "ja": "国民が"
+       },
+       {
+        "role": "V",
+        "en": "made",
+        "ja": "犯した"
+       },
+       {
+        "role": "O",
+        "en": "fewer mistakes",
+        "ja": "より少ない間違いを"
+       },
+       {
+        "role": "M",
+        "en": "when filling in tax forms",
+        "ja": "税の書類に記入するときに",
+        "note": "when (they were) filling in の省略",
+        "children": [
+         {
+          "role": "V",
+          "en": "filling in",
+          "ja": "記入する"
+         },
+         {
+          "role": "O",
+          "en": "tax forms",
+          "ja": "納税の用紙に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "when の後の「主語+be動詞」が省略され、接続詞+現在分詞になっている。省略された主語は citizens。",
+    "ja": "当局者はまた、国民が納税書類に記入する際のミスが減ったとも報告した。",
+    "points": [
+     {
+      "label": "接続詞+分詞",
+      "text": "when filling in は when they were filling in の省略形",
+      "chapter": "participle"
+     },
+     {
+      "label": "fewer",
+      "text": "mistakes は数えられるので less ではなく fewer",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "These findings suggest that traditional legal drafting is less essential than its defenders claim.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These findings",
+      "ja": "これらの結果は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that traditional legal drafting is less essential than its defenders claim.",
+      "ja": "従来の法文の書き方は擁護派が主張するほど不可欠ではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "traditional legal drafting",
+        "ja": "伝統的な法文作成は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "less essential than its defenders claim",
+        "ja": "支持者が言うより必要性が低い",
+        "children": [
+         {
+          "role": "M",
+          "en": "than its defenders claim",
+          "ja": "その擁護者が主張するよりも",
+          "note": "than の後ろは claim の目的語(それがどれほど不可欠か)が省かれる",
+          "children": [
+           {
+            "role": "S",
+            "en": "its defenders",
+            "ja": "それを擁護する人々が"
+           },
+           {
+            "role": "V",
+            "en": "claim",
+            "ja": "主張する"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "less ~ than S V の比較。than 節は claim で終わり、目的語を補わない。",
+    "ja": "これらの結果は、従来型の法文の書き方が、その擁護者の言うほど欠かせないものではないことを示唆している。",
+    "points": [
+     {
+      "label": "less + 形容詞 + than S V",
+      "text": "「SがVするほど〜ではない」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "suggest that",
+      "text": "「〜を示唆する」の意味では that 節に直説法を使う(提案の意味の should とは違う)",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This does not mean that plain language is effortless.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "このことは",
+      "note": "前の段落の結果"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that plain language is effortless.",
+      "ja": "平易な言葉は手間がかからないということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "plain language",
+        "ja": "平易な言葉は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "effortless",
+        "ja": "労力のいらない"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の最初の文。This does not mean that ~ は、読み手の早合点を先回りして打ち消す言い方。",
+    "ja": "とはいえ、平易な言葉で書くのが楽だというわけではない。",
+    "points": [
+     {
+      "label": "This does not mean that",
+      "text": "「だからといって〜というわけではない」。議論の範囲を限定する",
+      "chapter": "sentence"
+     },
+     {
+      "label": "-less の形容詞",
+      "text": "effort(努力)+less(〜がない)=「努力のいらない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Writing a clear rule often takes longer than copying an old formula, because the drafter must decide exactly what the rule is meant to achieve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Writing a clear rule",
+      "ja": "明快な規則を書くことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "Writing",
+        "ja": "書くこと",
+        "note": "主語になる動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a clear rule",
+        "ja": "明確な規則を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "takes",
+      "ja": "(時間が)かかる"
+     },
+     {
+      "role": "O",
+      "en": "longer than copying an old formula,",
+      "ja": "古い定型句を写すより長く",
+      "children": [
+       {
+        "role": "M",
+        "en": "than copying an old formula",
+        "ja": "昔の定型句を写すことよりも",
+        "note": "動名詞どうしの比較",
+        "children": [
+         {
+          "role": "V",
+          "en": "copying",
+          "ja": "写すこと"
+         },
+         {
+          "role": "O",
+          "en": "an old formula",
+          "ja": "古い決まり文句を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because the drafter must decide exactly what the rule is meant to achieve.",
+      "ja": "起草者はその規則が何を達成するためのものかを正確に決めなければならないので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "the drafter",
+        "ja": "起草者は"
+       },
+       {
+        "role": "V",
+        "en": "must decide",
+        "ja": "決めなければならない"
+       },
+       {
+        "role": "M",
+        "en": "exactly",
+        "ja": "正確に"
+       },
+       {
+        "role": "O",
+        "en": "what the rule is meant to achieve",
+        "ja": "その規則は何を実現すべきなのかを",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "何を",
+          "note": "achieve の目的語が前に出たもの"
+         },
+         {
+          "role": "S",
+          "en": "the rule",
+          "ja": "その規則が"
+         },
+         {
+          "role": "V",
+          "en": "is meant to achieve",
+          "ja": "達成することを意図されている"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は動名詞句。比べているのは writing と copying の2つの行為。because 節内の what は achieve の目的語。",
+    "ja": "明快な規則を書くには、古い定型句を書き写すよりも時間がかかることが多い。その規則で何を実現したいのかを起草者が正確に決めなければならないからである。",
+    "points": [
+     {
+      "label": "be meant to do",
+      "text": "「〜することになっている・〜するためのものだ」",
+      "chapter": "voice"
+     },
+     {
+      "label": "比較の対象をそろえる",
+      "text": "longer than の後も copying と動名詞にして、writing と比べる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Some reformers regard this extra work as an unfortunate cost of the approach.",
+    "pattern": "第5文型(SVOC)に相当(regard O as C)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some reformers",
+      "ja": "一部の改革派は"
+     },
+     {
+      "role": "V",
+      "en": "regard",
+      "ja": "見なしている"
+     },
+     {
+      "role": "O",
+      "en": "this extra work",
+      "ja": "この追加の手間を"
+     },
+     {
+      "role": "C",
+      "en": "as an unfortunate cost of the approach.",
+      "ja": "この方法の残念な代償だと",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the approach",
+        "ja": "そのやり方の",
+        "note": "cost を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "regard A as B で「AをBとみなす」。this extra work は前の文の「明確に決める手間」。",
+    "ja": "改革派の中には、この余分な手間を、このやり方の残念な代償だとみなす人もいる。",
+    "points": [
+     {
+      "label": "regard A as B",
+      "text": "consider と違い as が必要。「AをBと考える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "cost",
+      "text": "お金だけでなく「払うべき代償・負担」も表す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Yet it may be its greatest benefit: by forcing lawmakers to state their intentions clearly, plain language can expose weaknesses in a policy before it ever reaches the courts.",
+    "pattern": "SVC + SVO(コロンでつないだ2文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それ(その手間)は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "its greatest benefit:",
+      "ja": "その最大の利点"
+     },
+     {
+      "role": "M",
+      "en": "by forcing lawmakers to state their intentions clearly,",
+      "ja": "立法者に意図を明確に述べさせることによって",
+      "children": [
+       {
+        "role": "M",
+        "en": "forcing lawmakers to state their intentions clearly",
+        "ja": "立法者に意図をはっきり言わせること",
+        "note": "by の目的語の動名詞。force O to do",
+        "children": [
+         {
+          "role": "V",
+          "en": "forcing",
+          "ja": "強いること"
+         },
+         {
+          "role": "O",
+          "en": "lawmakers",
+          "ja": "立法者に"
+         },
+         {
+          "role": "C",
+          "en": "to state their intentions clearly",
+          "ja": "自分の意図を明確に述べるように",
+          "children": [
+           {
+            "role": "V",
+            "en": "to state",
+            "ja": "述べること"
+           },
+           {
+            "role": "O",
+            "en": "their intentions",
+            "ja": "自分たちの意図を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "plain language",
+      "ja": "平易な言葉は"
+     },
+     {
+      "role": "V",
+      "en": "can expose",
+      "ja": "明らかにできる"
+     },
+     {
+      "role": "O",
+      "en": "weaknesses in a policy",
+      "ja": "政策の弱点を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in a policy",
+        "ja": "政策の中の"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "before it ever reaches the courts.",
+      "ja": "それが裁判所に持ち込まれる前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それ(政策)が"
+       },
+       {
+        "role": "M",
+        "en": "ever",
+        "ja": "そもそも",
+        "note": "before と組んで「〜に至るより前に」を強める"
+       },
+       {
+        "role": "V",
+        "en": "reaches",
+        "ja": "届く"
+       },
+       {
+        "role": "O",
+        "en": "the courts",
+        "ja": "裁判所に"
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後が「なぜ最大の利点なのか」の説明。it は this extra work、its は the approach を指す。",
+    "ja": "だが、その手間こそがこの方法の最大の利点かもしれない。立法者に意図を明確に述べさせることで、平易な言葉は、政策が裁判所に持ち込まれるはるか前にその弱点をあぶり出せるからだ。",
+    "points": [
+     {
+      "label": "force O to do",
+      "text": "「Oに無理やり〜させる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "before 節の現在形",
+      "text": "時の節は未来や一般論でも現在形 reaches",
+      "chapter": "tense"
+     },
+     {
+      "label": "コロンの働き",
+      "text": "直前の主張の理由や中身を続けて示す",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

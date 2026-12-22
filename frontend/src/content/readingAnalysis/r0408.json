@@ -1,0 +1,877 @@
+{
+ "id": "r0408",
+ "paragraphs": [
+  [
+   {
+    "en": "When a person is vaccinated, the body learns to recognize a disease without actually suffering from it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a person is vaccinated,",
+      "ja": "人が予防接種を受けると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "a person",
+        "ja": "人が"
+       },
+       {
+        "role": "V",
+        "en": "is vaccinated",
+        "ja": "接種を受ける"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the body",
+      "ja": "体は"
+     },
+     {
+      "role": "V",
+      "en": "learns",
+      "ja": "学ぶ"
+     },
+     {
+      "role": "O",
+      "en": "to recognize a disease without actually suffering from it.",
+      "ja": "実際にはかからずに病気を見分けることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to recognize",
+        "ja": "見分けること"
+       },
+       {
+        "role": "O",
+        "en": "a disease",
+        "ja": "ある病気を"
+       },
+       {
+        "role": "M",
+        "en": "without actually suffering from it",
+        "ja": "実際にそれにかかることなく",
+        "children": [
+         {
+          "role": "V",
+          "en": "suffering from",
+          "ja": "かかること",
+          "note": "without の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "その病気に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "When 節(受動態)+主節。learn to do は「〜できるようになる」。",
+    "ja": "予防接種を受けると、体は実際に病気にかかることなく、その病気を見分けられるようになる。",
+    "points": [
+     {
+      "label": "learn to do",
+      "text": "「〜できるようになる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "without doing",
+      "text": "「〜せずに」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The immune system produces antibodies and, more importantly, memory cells that can react quickly if the real germ appears.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The immune system",
+      "ja": "免疫系は"
+     },
+     {
+      "role": "V",
+      "en": "produces",
+      "ja": "作り出す"
+     },
+     {
+      "role": "O",
+      "en": "antibodies and, more importantly, memory cells that can react quickly if the real germ appears.",
+      "ja": "抗体と、さらに重要なことに、本物の病原体が現れたらすぐに反応できる記憶細胞を",
+      "children": [
+       {
+        "role": "O",
+        "en": "antibodies",
+        "ja": "抗体"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "挿入",
+        "en": "more importantly",
+        "ja": "もっと重要なことに"
+       },
+       {
+        "role": "O",
+        "en": "memory cells that can react quickly if the real germ appears",
+        "ja": "本物の菌が現れればすぐ反応できる記憶細胞を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that can react quickly if the real germ appears",
+          "ja": "素早く反応できる",
+          "note": "cells を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その細胞が"
+           },
+           {
+            "role": "V",
+            "en": "can react",
+            "ja": "反応できる"
+           },
+           {
+            "role": "M",
+            "en": "quickly",
+            "ja": "素早く"
+           },
+           {
+            "role": "M",
+            "en": "if the real germ appears",
+            "ja": "本物の病原体が現れたら"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "目的語は antibodies と memory cells の2つ。間に more importantly が挿入されている。if 節は that 節の中。",
+    "ja": "免疫系は抗体に加え、さらに重要なことに、本物の病原体が現れたときに素早く反応できる記憶細胞を作り出す。",
+    "points": [
+     {
+      "label": "more importantly",
+      "text": "文や語句に「さらに重要なことに」と重みを付ける",
+      "chapter": "adverb"
+     },
+     {
+      "label": "if 節の現在形",
+      "text": "条件を表す節では未来のことでも appears",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "For some vaccines, one or two doses give protection that lasts for many years, so that repeated vaccination is rarely necessary.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For some vaccines,",
+      "ja": "一部のワクチンでは"
+     },
+     {
+      "role": "S",
+      "en": "one or two doses",
+      "ja": "1回か2回の接種で"
+     },
+     {
+      "role": "V",
+      "en": "give",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "protection that lasts for many years,",
+      "ja": "何年も続く防御を",
+      "children": [
+       {
+        "role": "M",
+        "en": "that lasts for many years",
+        "ja": "長年持続する",
+        "note": "protection を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その防御が"
+         },
+         {
+          "role": "V",
+          "en": "lasts",
+          "ja": "続く"
+         },
+         {
+          "role": "M",
+          "en": "for many years",
+          "ja": "何年も"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that repeated vaccination is rarely necessary.",
+      "ja": "その結果、繰り返しの接種はほとんど必要ない",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "その結果〜"
+       },
+       {
+        "role": "S",
+        "en": "repeated vaccination",
+        "ja": "繰り返し接種することは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "M",
+        "en": "rarely",
+        "ja": "めったに〜ない"
+       },
+       {
+        "role": "C",
+        "en": "necessary",
+        "ja": "必要"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+so that は「その結果」を表す(目的ではない)。",
+    "ja": "ワクチンによっては、1回か2回の接種で何年も続く予防効果が得られるため、繰り返し接種する必要はめったにない。",
+    "points": [
+     {
+      "label": "結果の so that",
+      "text": "コンマがあると「それで〜」と結果を表すことが多い",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "dose",
+      "text": "薬の「1回分の量」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For others, however, protection gradually declines, and a \"booster\" dose is needed to restore it.",
+    "pattern": "SV + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For others,",
+      "ja": "ほかのワクチンでは"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "protection",
+      "ja": "防御は"
+     },
+     {
+      "role": "V",
+      "en": "gradually declines,",
+      "ja": "徐々に下がる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a \"booster\" dose",
+      "ja": "「追加」の接種が"
+     },
+     {
+      "role": "V",
+      "en": "is needed",
+      "ja": "必要となる"
+     },
+     {
+      "role": "M",
+      "en": "to restore it.",
+      "ja": "それを回復させるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to restore",
+        "ja": "回復させる"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "防御を"
+       }
+      ]
+     }
+    ],
+    "structure": "others = other vaccines。前の文の some と対になる。",
+    "ja": "しかし、ほかのワクチンでは効果がしだいに弱まるため、回復させるには追加接種(ブースター)が必要になる。",
+    "points": [
+     {
+      "label": "some ... others ...",
+      "text": "「あるものは…、ほかのものは…」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "to restore は「回復させるために」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Scientists explain the difference in several ways.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scientists",
+      "ja": "科学者は"
+     },
+     {
+      "role": "V",
+      "en": "explain",
+      "ja": "説明する"
+     },
+     {
+      "role": "O",
+      "en": "the difference",
+      "ja": "その違いを"
+     },
+     {
+      "role": "M",
+      "en": "in several ways.",
+      "ja": "いくつかの方法で"
+     }
+    ],
+    "structure": "第2段落の導入。the difference は効果の持続期間の違い。",
+    "ja": "科学者はこの違いをいくつかの理由で説明している。",
+    "points": [
+     {
+      "label": "in ~ ways",
+      "text": "「〜通りに」。方法や観点を表す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "explain の語順",
+      "text": "explain A to B の形で、explain B A とは言わない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some germs change their shape over time, so that earlier vaccines may recognize the new form less easily.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some germs",
+      "ja": "一部の病原体は"
+     },
+     {
+      "role": "V",
+      "en": "change",
+      "ja": "変える"
+     },
+     {
+      "role": "O",
+      "en": "their shape",
+      "ja": "自らの形を"
+     },
+     {
+      "role": "M",
+      "en": "over time,",
+      "ja": "時がたつにつれ"
+     },
+     {
+      "role": "M",
+      "en": "so that earlier vaccines may recognize the new form less easily.",
+      "ja": "その結果、以前のワクチンは新しい形を見分けにくくなることがある",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "その結果"
+       },
+       {
+        "role": "S",
+        "en": "earlier vaccines",
+        "ja": "以前のワクチンは"
+       },
+       {
+        "role": "V",
+        "en": "may recognize",
+        "ja": "見分けるかもしれない"
+       },
+       {
+        "role": "O",
+        "en": "the new form",
+        "ja": "新しい形を"
+       },
+       {
+        "role": "M",
+        "en": "less easily",
+        "ja": "より容易でなく"
+       }
+      ]
+     }
+    ],
+    "structure": "so that は結果。less easily は「見分けにくくなる」。",
+    "ja": "病原体の中には時とともに形を変えるものがあり、以前のワクチンでは新しい型を認識しにくくなることがある。",
+    "points": [
+     {
+      "label": "less + 副詞",
+      "text": "「〜しにくく」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "over time",
+      "text": "「時がたつうちに」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A vaccine designed for last year's version of the germ may therefore work less well against this year's.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A vaccine designed for last year's version of the germ",
+      "ja": "昨年の型の病原体向けに作られたワクチンは",
+      "children": [
+       {
+        "role": "M",
+        "en": "designed for last year's version of the germ",
+        "ja": "昨年版の菌に合わせて設計された",
+        "note": "vaccine を後ろから修飾する過去分詞",
+        "children": [
+         {
+          "role": "M",
+          "en": "for last year's version",
+          "ja": "昨年の型向けに"
+         },
+         {
+          "role": "M",
+          "en": "of the germ",
+          "ja": "病原体の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may therefore work",
+      "ja": "そのため効くかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "less well",
+      "ja": "それほどよくなく"
+     },
+     {
+      "role": "M",
+      "en": "against this year's.",
+      "ja": "今年の型に対しては",
+      "children": [
+       {
+        "role": "M",
+        "en": "this year's",
+        "ja": "今年のもの",
+        "note": "this year's version of the germ の省略"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は germ まで。designed を動詞と読まない。this year's の後は version が省略されている。",
+    "ja": "そのため、昨年の型の病原体向けに作ったワクチンは、今年の型にはあまり効かないことがある。",
+    "points": [
+     {
+      "label": "所有格の後の省略",
+      "text": "this year's (version) と繰り返しを省く",
+      "chapter": "noun"
+     },
+     {
+      "label": "work",
+      "text": "薬などが「効く」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In other cases, the germ stays the same but the immune response simply fades, so that the body's memory needs to be refreshed.",
+    "pattern": "SVC + SV の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In other cases,",
+      "ja": "ほかの場合では"
+     },
+     {
+      "role": "S",
+      "en": "the germ",
+      "ja": "病原体は"
+     },
+     {
+      "role": "V",
+      "en": "stays",
+      "ja": "〜のままである"
+     },
+     {
+      "role": "C",
+      "en": "the same",
+      "ja": "同じ"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the immune response",
+      "ja": "免疫反応は"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "ただ単に"
+     },
+     {
+      "role": "V",
+      "en": "fades,",
+      "ja": "弱まる"
+     },
+     {
+      "role": "M",
+      "en": "so that the body's memory needs to be refreshed.",
+      "ja": "その結果、体の記憶は更新する必要がある",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "その結果"
+       },
+       {
+        "role": "S",
+        "en": "the body's memory",
+        "ja": "体の記憶は"
+       },
+       {
+        "role": "V",
+        "en": "needs to be refreshed",
+        "ja": "呼び起こされる必要がある"
+       }
+      ]
+     }
+    ],
+    "structure": "stays the same と simply fades の対比。need to be done は「〜される必要がある」。",
+    "ja": "また、病原体は変わらないのに免疫反応が単に薄れ、体の記憶を呼び覚ます必要が出てくる場合もある。",
+    "points": [
+     {
+      "label": "need to be + 過去分詞",
+      "text": "「〜される必要がある」",
+      "chapter": "voice"
+     },
+     {
+      "label": "stay the same",
+      "text": "「同じままでいる」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Booster schedules are decided by studying how long protection lasts in large groups of people.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Booster schedules",
+      "ja": "追加接種の計画は"
+     },
+     {
+      "role": "V",
+      "en": "are decided",
+      "ja": "決められる"
+     },
+     {
+      "role": "M",
+      "en": "by studying how long protection lasts in large groups of people.",
+      "ja": "大勢の人々で防御がどれだけ続くかを調べることによって",
+      "children": [
+       {
+        "role": "V",
+        "en": "studying",
+        "ja": "調べること",
+        "note": "by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "how long protection lasts in large groups of people",
+        "ja": "多くの人の集団で効果がどれくらい持つか",
+        "children": [
+         {
+          "role": "M",
+          "en": "how long",
+          "ja": "どれくらい長く"
+         },
+         {
+          "role": "S",
+          "en": "protection",
+          "ja": "防御が"
+         },
+         {
+          "role": "V",
+          "en": "lasts",
+          "ja": "続く"
+         },
+         {
+          "role": "M",
+          "en": "in large groups of people",
+          "ja": "大きな集団で"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by studying の目的語が how long の間接疑問。",
+    "ja": "追加接種の日程は、大勢の人を対象に予防効果がどのくらい続くかを調べて決められる。",
+    "points": [
+     {
+      "label": "how long + S + V",
+      "text": "「どれくらいの間〜か」の間接疑問",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "by doing",
+      "text": "手段を表す",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Doctors recommend boosters only when the evidence shows a clear benefit, and not simply for everyone who asks for one.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "boosters",
+      "ja": "追加接種を"
+     },
+     {
+      "role": "M",
+      "en": "only when the evidence shows a clear benefit,",
+      "ja": "証拠が明らかな利益を示す場合にだけ",
+      "children": [
+       {
+        "role": "接",
+        "en": "only when",
+        "ja": "〜のときにだけ"
+       },
+       {
+        "role": "S",
+        "en": "the evidence",
+        "ja": "根拠となるデータが"
+       },
+       {
+        "role": "V",
+        "en": "shows",
+        "ja": "示す"
+       },
+       {
+        "role": "O",
+        "en": "a clear benefit",
+        "ja": "はっきりした利益を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "and not simply for everyone who asks for one.",
+      "ja": "そして単に希望する人全員に対してではない",
+      "children": [
+       {
+        "role": "M",
+        "en": "simply",
+        "ja": "単に"
+       },
+       {
+        "role": "M",
+        "en": "for everyone who asks for one",
+        "ja": "求める人全員に",
+        "children": [
+         {
+          "role": "M",
+          "en": "who asks for one",
+          "ja": "1回分を求める",
+          "note": "everyone を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人が"
+           },
+           {
+            "role": "V",
+            "en": "asks for",
+            "ja": "求める"
+           },
+           {
+            "role": "O",
+            "en": "one",
+            "ja": "追加接種を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "only when と not for everyone を and で並べ、勧める条件を限定する。one は a booster。",
+    "ja": "医師が追加接種を勧めるのは、はっきりした利益がデータで示されるときだけで、希望者全員に単に勧めるわけではない。",
+    "points": [
+     {
+      "label": "A and not B",
+      "text": "「AであってBではない」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "everyone who asks",
+      "text": "everyone は単数扱いなので asks",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Because each dose carries a small risk of side effects, extra injections that add little protection are not considered worthwhile.",
+    "pattern": "第5文型の受動態(consider O C)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because each dose carries a small risk of side effects,",
+      "ja": "1回の接種ごとに副作用のわずかな危険があるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "each dose",
+        "ja": "1回分ごとに"
+       },
+       {
+        "role": "V",
+        "en": "carries",
+        "ja": "伴う"
+       },
+       {
+        "role": "O",
+        "en": "a small risk of side effects",
+        "ja": "副作用のわずかな危険を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "extra injections that add little protection",
+      "ja": "防御をほとんど増やさない余分な注射は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that add little protection",
+        "ja": "予防効果をほとんど上乗せしない",
+        "note": "injections を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その注射が"
+         },
+         {
+          "role": "V",
+          "en": "add",
+          "ja": "加える"
+         },
+         {
+          "role": "O",
+          "en": "little protection",
+          "ja": "ほとんどない防御を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are not considered",
+      "ja": "考えられていない"
+     },
+     {
+      "role": "C",
+      "en": "worthwhile.",
+      "ja": "価値がある"
+     }
+    ],
+    "structure": "Because 節の後、主語は protection まで。consider O worthwhile の受動態。",
+    "ja": "1回の接種ごとに副作用のわずかな危険があるため、予防効果がほとんど上がらない追加の注射は、打つ価値がないと考えられている。",
+    "points": [
+     {
+      "label": "consider O C の受動態",
+      "text": "be not considered C で「Cとはみなされない」",
+      "chapter": "voice"
+     },
+     {
+      "label": "little の否定",
+      "text": "little protection は「ほとんど防御がない」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

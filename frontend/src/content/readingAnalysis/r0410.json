@@ -1,0 +1,908 @@
+{
+ "id": "r0410",
+ "paragraphs": [
+  [
+   {
+    "en": "When e-books and search engines became widespread, many people predicted that public libraries would disappear.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When e-books and search engines became widespread,",
+      "ja": "電子書籍と検索エンジンが普及したとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "e-books and search engines",
+        "ja": "電子書籍と検索エンジンが"
+       },
+       {
+        "role": "V",
+        "en": "became",
+        "ja": "なった"
+       },
+       {
+        "role": "C",
+        "en": "widespread",
+        "ja": "広く行き渡った"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人が"
+     },
+     {
+      "role": "V",
+      "en": "predicted",
+      "ja": "予測した"
+     },
+     {
+      "role": "O",
+      "en": "that public libraries would disappear.",
+      "ja": "公共図書館は消えるだろうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "public libraries",
+        "ja": "公共の図書館は"
+       },
+       {
+        "role": "V",
+        "en": "would disappear",
+        "ja": "消えるだろう",
+        "note": "will の過去形(時制の一致)"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の後に主節。predicted に合わせて would。",
+    "ja": "電子書籍や検索エンジンが広まったとき、多くの人が公共図書館はなくなるだろうと予測した。",
+    "points": [
+     {
+      "label": "時制の一致の would",
+      "text": "過去から見た未来",
+      "chapter": "agreement"
+     },
+     {
+      "label": "widespread",
+      "text": "「広く普及した」。wide+spread の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Why visit a building to borrow a book, they asked, when so much information is available online?",
+    "pattern": "疑問文(Why + 動詞の原形)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Why visit a building to borrow a book,",
+      "ja": "本を借りるためになぜ建物を訪れるのか",
+      "children": [
+       {
+        "role": "M",
+        "en": "Why visit a building",
+        "ja": "なぜ建物に行くのか",
+        "note": "Why + 原形の疑問文。「行く必要などない」の含み"
+       },
+       {
+        "role": "M",
+        "en": "to borrow a book",
+        "ja": "本を借りるために",
+        "note": "目的の不定詞"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "they asked,",
+      "ja": "と彼らは問うた"
+     },
+     {
+      "role": "M",
+      "en": "when so much information is available online?",
+      "ja": "ネットでこれほど多くの情報が手に入るというのに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のに・〜というときに"
+       },
+       {
+        "role": "S",
+        "en": "so much information",
+        "ja": "これほど多くの情報が"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "available online",
+        "ja": "ネットで入手できる"
+       }
+      ]
+     }
+    ],
+    "structure": "主語も助動詞もない Why visit ~? の形。they asked が挿入され、when 節が理由を添える。",
+    "ja": "「これほど多くの情報がネットで手に入るのに、なぜ本を借りにわざわざ建物まで行くのか」と彼らは問いかけた。",
+    "points": [
+     {
+      "label": "Why + 原形",
+      "text": "「なぜ〜するのか(する必要はないのに)」という修辞疑問",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "when の逆接的な用法",
+      "text": "「〜なのに」と状況を示して疑問を強める",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Yet in many cities, libraries remain busy, which suggests that those predictions were mistaken.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "in many cities,",
+      "ja": "多くの都市では"
+     },
+     {
+      "role": "S",
+      "en": "libraries",
+      "ja": "図書館は"
+     },
+     {
+      "role": "V",
+      "en": "remain",
+      "ja": "〜のままである"
+     },
+     {
+      "role": "C",
+      "en": "busy,",
+      "ja": "にぎわった状態"
+     },
+     {
+      "role": "M",
+      "en": "which suggests that those predictions were mistaken.",
+      "ja": "そしてそれは、その予測が誤っていたことを示している",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体"
+       },
+       {
+        "role": "V",
+        "en": "suggests",
+        "ja": "示唆する"
+       },
+       {
+        "role": "O",
+        "en": "that those predictions were mistaken",
+        "ja": "その予測は間違っていたということ",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "those predictions",
+          "ja": "それらの予測が"
+         },
+         {
+          "role": "V",
+          "en": "were",
+          "ja": "だった"
+         },
+         {
+          "role": "C",
+          "en": "mistaken",
+          "ja": "誤って"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は「図書館がにぎわっていること」を受ける。",
+    "ja": "ところが多くの都市で図書館は今もにぎわっており、あの予測が外れたことを物語っている。",
+    "points": [
+     {
+      "label": "remain + 形容詞",
+      "text": "「〜のままである」",
+      "chapter": "verb"
+     },
+     {
+      "label": "内容を受ける which",
+      "text": "先行詞は名詞ではなく前の節全体",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "They have adapted by offering services that go well beyond lending books.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "図書館は"
+     },
+     {
+      "role": "V",
+      "en": "have adapted",
+      "ja": "適応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by offering services that go well beyond lending books.",
+      "ja": "本の貸し出しをはるかに超えるサービスを提供することによって",
+      "children": [
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供すること",
+        "note": "by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "services that go well beyond lending books",
+        "ja": "本の貸し出しを大きく超えるサービスを",
+        "children": [
+         {
+          "role": "M",
+          "en": "that go well beyond lending books",
+          "ja": "貸し出しの枠をはるかに超える",
+          "note": "services を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "そのサービスが"
+           },
+           {
+            "role": "V",
+            "en": "go",
+            "ja": "及ぶ"
+           },
+           {
+            "role": "M",
+            "en": "well",
+            "ja": "はるかに",
+            "note": "beyond を強調"
+           },
+           {
+            "role": "M",
+            "en": "beyond lending books",
+            "ja": "本を貸すことを超えて"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "adapt はここでは自動詞。by 以下が適応の方法。",
+    "ja": "図書館は、本の貸し出しにとどまらないサービスを提供することで時代に適応してきた。",
+    "points": [
+     {
+      "label": "well beyond",
+      "text": "well は「はるかに」と前置詞句を強める",
+      "chapter": "adverb"
+     },
+     {
+      "label": "lend と borrow",
+      "text": "lend は「貸す」、borrow は「借りる」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Many libraries now provide free internet access and computers, which are especially important for people who cannot afford them at home.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many libraries",
+      "ja": "多くの図書館は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "free internet access and computers,",
+      "ja": "無料のネット接続とコンピューターを"
+     },
+     {
+      "role": "M",
+      "en": "which are especially important for people who cannot afford them at home.",
+      "ja": "それらは自宅で持つ余裕のない人々にとって特に重要である",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは",
+        "note": "access and computers"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "M",
+        "en": "especially",
+        "ja": "特に"
+       },
+       {
+        "role": "C",
+        "en": "important",
+        "ja": "重要"
+       },
+       {
+        "role": "M",
+        "en": "for people who cannot afford them at home",
+        "ja": "家で用意できない人にとって",
+        "children": [
+         {
+          "role": "M",
+          "en": "who cannot afford them at home",
+          "ja": "自宅で持つ余裕のない",
+          "note": "people を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人は"
+           },
+           {
+            "role": "V",
+            "en": "cannot afford",
+            "ja": "持つ余裕がない"
+           },
+           {
+            "role": "O",
+            "en": "them",
+            "ja": "それらを"
+           },
+           {
+            "role": "M",
+            "en": "at home",
+            "ja": "自宅で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は access と computers の両方を指す(複数の are)。",
+    "ja": "今では多くの図書館が無料のインターネット接続やパソコンを提供しており、それは自宅で用意できない人にとってとりわけ重要である。",
+    "points": [
+     {
+      "label": "afford",
+      "text": "「〜を持つ・買う余裕がある」。can とともに使う",
+      "chapter": "verb"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "「そしてそれらは」と情報を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Some run classes in job skills and languages, and others offer quiet rooms where students can study, and people who do not borrow books are also welcome.",
+    "pattern": "SVO + SVO + SVC の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある図書館は",
+      "note": "Some libraries"
+     },
+     {
+      "role": "V",
+      "en": "run",
+      "ja": "開いている"
+     },
+     {
+      "role": "O",
+      "en": "classes in job skills and languages,",
+      "ja": "職業技能や語学の講座を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in job skills and languages",
+        "ja": "仕事の技能と語学の",
+        "note": "classes の分野"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの図書館は"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "quiet rooms where students can study,",
+      "ja": "学生が勉強できる静かな部屋を",
+      "children": [
+       {
+        "role": "M",
+        "en": "where students can study",
+        "ja": "学生が勉強できる",
+        "note": "rooms を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "students",
+          "ja": "学生が"
+         },
+         {
+          "role": "V",
+          "en": "can study",
+          "ja": "勉強できる"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "people who do not borrow books",
+      "ja": "本を借りない人も",
+      "children": [
+       {
+        "role": "M",
+        "en": "who do not borrow books",
+        "ja": "本を借りない",
+        "note": "people を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "do not borrow",
+          "ja": "借りない"
+         },
+         {
+          "role": "O",
+          "en": "books",
+          "ja": "本を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "welcome.",
+      "ja": "歓迎される"
+     }
+    ],
+    "structure": "and が2回出て3つの文をつなぐ。Some ... others ... で図書館ごとの違いを示す。",
+    "ja": "職業技能や語学の講座を開く図書館もあれば、学生が勉強できる静かな部屋を設けるところもあり、本を借りない人も歓迎される。",
+    "points": [
+     {
+      "label": "Some ... others ...",
+      "text": "「〜するものもあれば…するものもある」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "welcome(形容詞)",
+      "text": "be welcome で「歓迎される」。受動態ではない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In this way, the library has become a kind of community center.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In this way,",
+      "ja": "こうして"
+     },
+     {
+      "role": "S",
+      "en": "the library",
+      "ja": "図書館は"
+     },
+     {
+      "role": "V",
+      "en": "has become",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "a kind of community center.",
+      "ja": "一種の地域の拠点"
+     }
+    ],
+    "structure": "第2段落のまとめ。the library は図書館全般を指す。",
+    "ja": "こうして図書館は、一種の地域の交流拠点になった。",
+    "points": [
+     {
+      "label": "総称の the",
+      "text": "the library で「図書館というもの」全体を表す",
+      "chapter": "article"
+     },
+     {
+      "label": "a kind of",
+      "text": "「一種の〜」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters argue that this role is more important than ever, since it helps to reduce inequality in access to information.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that this role is more important than ever,",
+      "ja": "この役割はこれまで以上に重要だと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this role",
+        "ja": "この役割は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more important than ever",
+        "ja": "かつてないほど重要"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since it helps to reduce inequality in access to information.",
+      "ja": "情報へのアクセスの不平等を減らすのに役立つので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "this role"
+       },
+       {
+        "role": "V",
+        "en": "helps to reduce",
+        "ja": "減らすのに役立つ"
+       },
+       {
+        "role": "O",
+        "en": "inequality in access to information",
+        "ja": "情報を得る機会の格差を",
+        "children": [
+         {
+          "role": "M",
+          "en": "in access",
+          "ja": "利用機会における"
+         },
+         {
+          "role": "M",
+          "en": "to information",
+          "ja": "情報への",
+          "note": "access の対象"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "since 節は this role が重要な理由。inequality in access to information と前置詞句が重なる。",
+    "ja": "支持者は、この役割は情報を得る機会の格差を縮めるのに役立つため、かつてないほど重要だと主張する。",
+    "points": [
+     {
+      "label": "than ever",
+      "text": "「以前のどの時よりも」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "access to",
+      "text": "access は名詞では to を伴う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Critics, however, question whether public money should be spent on services that private companies could provide, and the view on this point differs from person to person.",
+    "pattern": "SVO + SV の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics,",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "question",
+      "ja": "疑問を呈する"
+     },
+     {
+      "role": "O",
+      "en": "whether public money should be spent on services that private companies could provide,",
+      "ja": "民間企業が提供できるサービスに公金を使うべきかどうかを",
+      "children": [
+       {
+        "role": "接",
+        "en": "whether",
+        "ja": "〜かどうか"
+       },
+       {
+        "role": "S",
+        "en": "public money",
+        "ja": "公のお金は"
+       },
+       {
+        "role": "V",
+        "en": "should be spent",
+        "ja": "使われるべき"
+       },
+       {
+        "role": "M",
+        "en": "on services that private companies could provide",
+        "ja": "民間企業が提供できるサービスに",
+        "children": [
+         {
+          "role": "M",
+          "en": "that private companies could provide",
+          "ja": "民間が提供できそうな",
+          "note": "services を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格"
+           },
+           {
+            "role": "S",
+            "en": "private companies",
+            "ja": "民間企業が"
+           },
+           {
+            "role": "V",
+            "en": "could provide",
+            "ja": "提供できるだろう"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the view on this point",
+      "ja": "この点についての見方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on this point",
+        "ja": "この点に関する"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "differs",
+      "ja": "異なる"
+     },
+     {
+      "role": "M",
+      "en": "from person to person.",
+      "ja": "人によって"
+     }
+    ],
+    "structure": "question は「疑問視する」という他動詞で、目的語が whether 節。and の後は別の主語の文。",
+    "ja": "一方、批判派は民間企業でも提供できるサービスに公費を使うべきかどうかを疑問視しており、この点の見方は人によって異なる。",
+    "points": [
+     {
+      "label": "question whether",
+      "text": "「〜かどうか疑わしいとする」",
+      "chapter": "verb"
+     },
+     {
+      "label": "from person to person",
+      "text": "「人から人へ=人によって」。対になる名詞は冠詞なし",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The answer, they say, depends on how a community values spaces that are open to everyone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The answer,",
+      "ja": "その答えは"
+     },
+     {
+      "role": "M",
+      "en": "they say,",
+      "ja": "と彼らは言う"
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "〜次第である"
+     },
+     {
+      "role": "O",
+      "en": "how a community values spaces that are open to everyone.",
+      "ja": "地域社会が誰にでも開かれた場をどう評価するか",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どのように"
+       },
+       {
+        "role": "S",
+        "en": "a community",
+        "ja": "地域社会が"
+       },
+       {
+        "role": "V",
+        "en": "values",
+        "ja": "重んじる"
+       },
+       {
+        "role": "O",
+        "en": "spaces that are open to everyone",
+        "ja": "すべての人に開かれた場所を",
+        "children": [
+         {
+          "role": "M",
+          "en": "that are open to everyone",
+          "ja": "誰でも利用できる",
+          "note": "spaces を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その場が"
+           },
+           {
+            "role": "V",
+            "en": "are",
+            "ja": "である"
+           },
+           {
+            "role": "C",
+            "en": "open to everyone",
+            "ja": "全員に開かれて"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "they say は挿入。depend on の目的語が how の節。",
+    "ja": "その答えは、誰にでも開かれた場を地域社会がどれほど大切にするかによる、と彼らは言う。",
+    "points": [
+     {
+      "label": "depend on how",
+      "text": "「どのように〜するか次第だ」",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "value(動詞)",
+      "text": "「重んじる・価値を認める」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

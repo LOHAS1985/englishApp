@@ -1,0 +1,878 @@
+{
+ "id": "r0235",
+ "paragraphs": [
+  [
+   {
+    "en": "As populations shrink in many parts of Japan and Europe, local governments face a difficult question: how can they continue to provide services such as buses, water pipes, and hospitals when fewer people are spread over the same large area?",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As populations shrink in many parts of Japan and Europe,",
+      "ja": "日本やヨーロッパの多くの地域で人口が減るにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜するにつれて",
+        "note": "変化が並行して進むことを表す"
+       },
+       {
+        "role": "S",
+        "en": "populations",
+        "ja": "人口が"
+       },
+       {
+        "role": "V",
+        "en": "shrink",
+        "ja": "縮む"
+       },
+       {
+        "role": "M",
+        "en": "in many parts of Japan and Europe",
+        "ja": "日本とヨーロッパの多くの地域で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "local governments",
+      "ja": "地方自治体は"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面している"
+     },
+     {
+      "role": "O",
+      "en": "a difficult question:",
+      "ja": "難しい問いに"
+     },
+     {
+      "role": "同格",
+      "en": "how can they continue to provide services such as buses, water pipes, and hospitals when fewer people are spread over the same large area?",
+      "ja": "すなわち、同じ広い区域に散らばる人が減る中で、バスや水道管や病院といったサービスをどうやって提供し続けられるのか",
+      "note": "question の中身をコロンの後で示す",
+      "children": [
+       {
+        "role": "M",
+        "en": "how",
+        "ja": "どうやって",
+        "note": "手段をたずねる疑問詞"
+       },
+       {
+        "role": "V",
+        "en": "can",
+        "ja": "〜できる",
+        "note": "疑問文なので主語の前に出る"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自治体は"
+       },
+       {
+        "role": "V",
+        "en": "continue to provide",
+        "ja": "提供し続ける"
+       },
+       {
+        "role": "O",
+        "en": "services such as buses, water pipes, and hospitals",
+        "ja": "バス・水道管・病院などのサービスを",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as buses, water pipes, and hospitals",
+          "ja": "たとえばバス、水道管、病院",
+          "note": "services の具体例"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "when fewer people are spread over the same large area",
+        "ja": "より少ない人が同じ広い地域に散らばるときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のときに"
+         },
+         {
+          "role": "S",
+          "en": "fewer people",
+          "ja": "より少ない人が"
+         },
+         {
+          "role": "V",
+          "en": "are spread over",
+          "ja": "〜にわたって散らばっている",
+          "note": "受動の形で状態を表す"
+         },
+         {
+          "role": "O",
+          "en": "the same large area",
+          "ja": "同じ広大な区域に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "As 節(背景)+ 主節 S face O + コロン以下の直接疑問文。コロンの後は「難しい問い」の中身そのものなので、疑問文の語順(how can they …)のまま。",
+    "ja": "日本やヨーロッパの多くの地域で人口が減るなか、地方自治体は難問に直面している。住む人の範囲は広いままなのに人数が減っていくとき、バスや水道、病院といったサービスをどう維持すればよいのか、という問題である。",
+    "points": [
+     {
+      "label": "比例の as",
+      "text": "「人口が減るにつれて」。shrink と問題の深刻化が同時に進むことを表す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "コロン",
+      "text": "直前の名詞 a difficult question を具体化する。「つまり」と補って読む",
+      "chapter": "sentence"
+     },
+     {
+      "label": "直接疑問の語順",
+      "text": "how can they …? と助動詞が主語の前に出る。間接疑問なら how they can … になる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "One answer is the compact city.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One answer",
+      "ja": "1つの答えは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "the compact city.",
+      "ja": "コンパクトシティ"
+     }
+    ],
+    "structure": "前の文の問いを受けて答えを示す短い文。One が「ほかにも答えはありうる」ことを含む。",
+    "ja": "その答えの1つが「コンパクトシティ」である。",
+    "points": [
+     {
+      "label": "one と the",
+      "text": "One answer は「数ある答えの1つ」。the compact city は都市政策の型を総称して指す",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Under this policy, towns encourage residents and businesses to gradually move toward a central area.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Under this policy,",
+      "ja": "この政策の下では、",
+      "note": "under は「方針・制度のもとで」"
+     },
+     {
+      "role": "S",
+      "en": "towns",
+      "ja": "町は"
+     },
+     {
+      "role": "V",
+      "en": "encourage",
+      "ja": "促す"
+     },
+     {
+      "role": "O",
+      "en": "residents and businesses",
+      "ja": "住民と事業者に"
+     },
+     {
+      "role": "C",
+      "en": "to gradually move toward a central area.",
+      "ja": "中心部へ少しずつ移るように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to gradually move",
+        "ja": "少しずつ移ること",
+        "note": "to と原形の間に副詞が入る形"
+       },
+       {
+        "role": "M",
+        "en": "toward a central area",
+        "ja": "中心の区域に向かって"
+       }
+      ]
+     }
+    ],
+    "structure": "encourage O to do「Oに〜するよう促す」。O は residents and businesses の2つ。",
+    "ja": "この政策では、住民や事業者に、町の中心部へ徐々に移るよう促していく。",
+    "points": [
+     {
+      "label": "分離不定詞",
+      "text": "to gradually move のように副詞を挟むと、gradually が move だけにかかることがはっきりする",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "toward",
+      "text": "「〜の方へ」。到着点より方向を表すので、徐々に寄っていく感じに合う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "By concentrating people in this way, a town can reduce infrastructure costs while keeping public transportation and shops within walking distance.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By concentrating people in this way,",
+      "ja": "このように人を集めることで、",
+      "children": [
+       {
+        "role": "V",
+        "en": "concentrating",
+        "ja": "集中させること",
+        "note": "by の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々を"
+       },
+       {
+        "role": "M",
+        "en": "in this way",
+        "ja": "このやり方で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a town",
+      "ja": "町は"
+     },
+     {
+      "role": "V",
+      "en": "can reduce",
+      "ja": "減らせる"
+     },
+     {
+      "role": "O",
+      "en": "infrastructure costs",
+      "ja": "インフラの費用を"
+     },
+     {
+      "role": "M",
+      "en": "while keeping public transportation and shops within walking distance.",
+      "ja": "公共交通と店を歩いて行ける範囲に保ちながら",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜しながら",
+        "note": "後ろの主語と be 動詞の無い分詞の形"
+       },
+       {
+        "role": "V",
+        "en": "keeping",
+        "ja": "保つ"
+       },
+       {
+        "role": "O",
+        "en": "public transportation and shops",
+        "ja": "公共交通機関と店を"
+       },
+       {
+        "role": "C",
+        "en": "within walking distance",
+        "ja": "徒歩圏内に"
+       }
+      ]
+     }
+    ],
+    "structure": "By doing(手段)+ S V O + while doing(同時に得られる利点)。while の中は keep O C「OをCの状態に保つ」。",
+    "ja": "こうして人を集めて住んでもらえば、町は公共交通や店を徒歩圏内に残しながら、インフラの費用を抑えることができる。",
+    "points": [
+     {
+      "label": "by doing",
+      "text": "「〜することによって」。手段を表し、文の主語 a town が concentrating の行為者",
+      "chapter": "gerund"
+     },
+     {
+      "label": "while doing",
+      "text": "while it keeps … の it を省いた形。2つの利点が両立することを示す",
+      "chapter": "participle"
+     },
+     {
+      "label": "within walking distance",
+      "text": "「歩ける距離の内側に」。まとまりで覚える表現",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The city of Toyama is often cited as a successful example.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The city of Toyama",
+      "ja": "富山市は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of Toyama",
+        "ja": "富山という",
+        "note": "city を説明する同格の of"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is often cited",
+      "ja": "しばしば引き合いに出される"
+     },
+     {
+      "role": "M",
+      "en": "as a successful example.",
+      "ja": "成功例として"
+     }
+    ],
+    "structure": "cite A as B「AをBの例として挙げる」の受け身。",
+    "ja": "富山市は、その成功例としてよく挙げられる。",
+    "points": [
+     {
+      "label": "cite A as B の受動態",
+      "text": "be cited as …「〜として紹介される」。誰が挙げるかは一般の人なので by は無い",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Instead of forcing people to relocate, it improved its tram network and offered subsidies to residents who bought homes near stations.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of forcing people to relocate,",
+      "ja": "人々を無理に移住させる代わりに、",
+      "children": [
+       {
+        "role": "V",
+        "en": "forcing",
+        "ja": "強制すること"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々に"
+       },
+       {
+        "role": "C",
+        "en": "to relocate",
+        "ja": "引っ越すように"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "同市は",
+      "note": "The city of Toyama"
+     },
+     {
+      "role": "V",
+      "en": "improved",
+      "ja": "改善した"
+     },
+     {
+      "role": "O",
+      "en": "its tram network",
+      "ja": "路面電車の路線網を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "offered",
+      "ja": "提供した"
+     },
+     {
+      "role": "O",
+      "en": "subsidies",
+      "ja": "補助金を"
+     },
+     {
+      "role": "M",
+      "en": "to residents who bought homes near stations.",
+      "ja": "駅の近くに家を買った住民に対して",
+      "children": [
+       {
+        "role": "M",
+        "en": "who bought homes near stations",
+        "ja": "駅の近くに住宅を購入した",
+        "note": "residents を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人たちが"
+         },
+         {
+          "role": "V",
+          "en": "bought",
+          "ja": "買った"
+         },
+         {
+          "role": "O",
+          "en": "homes",
+          "ja": "住宅を"
+         },
+         {
+          "role": "M",
+          "en": "near stations",
+          "ja": "駅の近くに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Instead of doing + it improved A and offered B to C。動詞が and で2つ並ぶ。補助金の対象は who 節で限られる。",
+    "ja": "同市は住民を強制的に移すのではなく、路面電車の路線網を整え、駅の近くに住宅を購入した住民には補助金を出した。",
+    "points": [
+     {
+      "label": "force O to do",
+      "text": "「Oに無理やり〜させる」。encourage(促す)との違いが段落の要点",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "制限用法の who",
+      "text": "全住民ではなく、駅近くに家を買った人だけが補助を受ける",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Over time, the number of people living in the city center increased, and elderly residents in particular found it easier to get around without a car.",
+    "pattern": "SV + SVOC(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over time,",
+      "ja": "時がたつにつれて、"
+     },
+     {
+      "role": "S",
+      "en": "the number of people living in the city center",
+      "ja": "中心市街地に住む人の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of people living in the city center",
+        "ja": "市の中心に住む人々の",
+        "children": [
+         {
+          "role": "M",
+          "en": "living in the city center",
+          "ja": "中心部に住んでいる",
+          "note": "現在分詞句が people を後ろから修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "increased,",
+      "ja": "増えた"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "elderly residents",
+      "ja": "高齢の住民は"
+     },
+     {
+      "role": "M",
+      "en": "in particular",
+      "ja": "とりわけ"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "分かった・実感した"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(to 以下を指す)",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "easier",
+      "ja": "より容易だと"
+     },
+     {
+      "role": "真O",
+      "en": "to get around without a car.",
+      "ja": "車なしで動き回ることが",
+      "children": [
+       {
+        "role": "V",
+        "en": "to get around",
+        "ja": "あちこち移動する"
+       },
+       {
+        "role": "M",
+        "en": "without a car",
+        "ja": "車が無くても"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は the number … increased(主語は number)。後半は find it C to do「〜することがCだと分かる」で、it は後ろの to get around without a car を指す。",
+    "ja": "やがて中心部の住民は増え、特に高齢者は、車がなくても出かけやすくなったと感じるようになった。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "find の直後に長い不定詞を置かず、it を仮に置いて後ろに回す",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "people living in …「…に住んでいる人々」。living は述語ではない",
+      "chapter": "participle"
+     },
+     {
+      "label": "the number of",
+      "text": "中心語は number なので単数扱い",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In addition, land prices near tram stops rose, which helped the city's tax revenue.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "land prices near tram stops",
+      "ja": "路面電車の停留所付近の地価が",
+      "children": [
+       {
+        "role": "M",
+        "en": "near tram stops",
+        "ja": "電停の近くの",
+        "note": "prices を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "rose,",
+      "ja": "上がった",
+      "note": "rise の過去形"
+     },
+     {
+      "role": "M",
+      "en": "which helped the city's tax revenue.",
+      "ja": "そしてそれは市の税収を支えた",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "「地価が上がったこと」全体を指す"
+       },
+       {
+        "role": "V",
+        "en": "helped",
+        "ja": "助けた"
+       },
+       {
+        "role": "O",
+        "en": "the city's tax revenue",
+        "ja": "市の税収を"
+       }
+      ]
+     }
+    ],
+    "structure": "S rose, which …。コンマ + which は前の節の内容(地価の上昇)を受け、その結果を述べる。",
+    "ja": "さらに、電停周辺の地価が上がり、それが市の税収を増やす助けにもなった。",
+    "points": [
+     {
+      "label": "rise と raise",
+      "text": "rise は「上がる」(自動詞、rose - risen)。「上げる」は他動詞の raise",
+      "chapter": "verb"
+     },
+     {
+      "label": "前の文全体を受ける which",
+      "text": "上がったのが税収に効いた、という因果を and this と同じ働きでつなぐ",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Still, the policy is not without problems.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Still,",
+      "ja": "それでもなお、"
+     },
+     {
+      "role": "S",
+      "en": "the policy",
+      "ja": "この政策は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "without problems.",
+      "ja": "問題が無い状態"
+     }
+    ],
+    "structure": "not without …「…が無いわけではない」という二重の否定。",
+    "ja": "とはいえ、この政策に問題がないわけではない。",
+    "points": [
+     {
+      "label": "二重否定",
+      "text": "not without problems は「問題もある」を控えめに言う形",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some residents of outlying areas feel that they are being abandoned, especially when local schools or clinics close.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some residents of outlying areas",
+      "ja": "郊外の住民の中には",
+      "children": [
+       {
+        "role": "M",
+        "en": "of outlying areas",
+        "ja": "中心から離れた地域の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "feel",
+      "ja": "感じる"
+     },
+     {
+      "role": "O",
+      "en": "that they are being abandoned, especially when local schools or clinics close.",
+      "ja": "自分たちは見捨てられようとしている、特に地元の学校や診療所が閉まるとき、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "自分たちは"
+       },
+       {
+        "role": "V",
+        "en": "are being abandoned",
+        "ja": "見捨てられつつある",
+        "note": "現在進行形の受動態"
+       },
+       {
+        "role": "M",
+        "en": "especially when local schools or clinics close",
+        "ja": "とりわけ地域の学校や診療所が閉鎖されるときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "local schools or clinics",
+          "ja": "地元の学校や診療所が"
+         },
+         {
+          "role": "V",
+          "en": "close",
+          "ja": "閉まる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "residents feel [that S are being done, especially when …]。when 節は「見捨てられる」と感じる具体的な場面。",
+    "ja": "周辺地域の住民の中には、とりわけ地元の学校や診療所が閉鎖されると、自分たちは切り捨てられていくと感じる人もいる。",
+    "points": [
+     {
+      "label": "進行形の受動態",
+      "text": "be being + 過去分詞で「今〜されつつある」。徐々に進む不安を表す",
+      "chapter": "voice"
+     },
+     {
+      "label": "自動詞の close",
+      "text": "ここは「閉める」ではなく「閉まる・廃止される」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Planners therefore stress that compact city policies should be introduced gradually and carefully, so that people who choose to stay in rural districts are not left without basic services.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Planners",
+      "ja": "都市計画の担当者は"
+     },
+     {
+      "role": "接",
+      "en": "therefore",
+      "ja": "それゆえ"
+     },
+     {
+      "role": "V",
+      "en": "stress",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that compact city policies should be introduced gradually and carefully,",
+      "ja": "コンパクトシティの政策は段階的かつ慎重に導入すべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "compact city policies",
+        "ja": "コンパクトシティ政策は"
+       },
+       {
+        "role": "V",
+        "en": "should be introduced",
+        "ja": "導入されるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "gradually and carefully",
+        "ja": "少しずつ、注意深く"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that people who choose to stay in rural districts are not left without basic services.",
+      "ja": "農村部に残ることを選ぶ人が基本的なサービスの無いまま取り残されないように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "people who choose to stay in rural districts",
+        "ja": "地方の地区にとどまることを選ぶ人々が",
+        "children": [
+         {
+          "role": "M",
+          "en": "who choose to stay in rural districts",
+          "ja": "田園地域に残る道を選ぶ",
+          "note": "people を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "choose to stay",
+            "ja": "残ることを選ぶ"
+           },
+           {
+            "role": "M",
+            "en": "in rural districts",
+            "ja": "農村地区に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are not left",
+        "ja": "放置されない"
+       },
+       {
+        "role": "C",
+        "en": "without basic services",
+        "ja": "基本的なサービスの無い状態に"
+       }
+      ]
+     }
+    ],
+    "structure": "Planners stress [that …] + so that …(目的)。so that 節の主語は who 節で長くなっていて、述語は are not left。leave O C の受け身。",
+    "ja": "そのため計画担当者は、地方の地区に住み続けることを選んだ人が基本的なサービスを失ったまま取り残されないよう、コンパクトシティ政策は段階的に、慎重に進めるべきだと強調している。",
+    "points": [
+     {
+      "label": "so that の目的節",
+      "text": "「〜するように」。節の中が否定なら「〜しないように」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be left without",
+      "text": "leave O without …「Oを…の無いままにする」の受動態",
+      "chapter": "voice"
+     },
+     {
+      "label": "should be done",
+      "text": "主張の内容なので「〜されるべきだ」。助動詞の後は be + 過去分詞",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,801 @@
+{
+ "id": "r0237",
+ "paragraphs": [
+  [
+   {
+    "en": "Earthquakes cannot yet be predicted, but they can be detected the moment they begin.",
+    "pattern": "SV + SV(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Earthquakes",
+      "ja": "地震は"
+     },
+     {
+      "role": "V",
+      "en": "cannot yet be predicted,",
+      "ja": "まだ予知できない"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "地震は"
+     },
+     {
+      "role": "V",
+      "en": "can be detected",
+      "ja": "検知することはできる"
+     },
+     {
+      "role": "M",
+      "en": "the moment they begin.",
+      "ja": "始まったその瞬間に",
+      "children": [
+       {
+        "role": "接",
+        "en": "the moment",
+        "ja": "〜した瞬間に",
+        "note": "名詞句が接続詞のように働く"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それが"
+       },
+       {
+        "role": "V",
+        "en": "begin",
+        "ja": "始まる"
+       }
+      ]
+     }
+    ],
+    "structure": "but で「予知はできない」と「検知はできる」を対比する。the moment 以下は時を表す副詞節。",
+    "ja": "地震はまだ予知できないが、発生したその瞬間に検知することはできる。",
+    "points": [
+     {
+      "label": "助動詞の受動態",
+      "text": "cannot be predicted / can be detected。yet は否定文で「まだ」",
+      "chapter": "voice"
+     },
+     {
+      "label": "the moment S V",
+      "text": "as soon as と同じ「〜するとすぐに」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "predict と detect",
+      "text": "起こる前に言い当てるのが predict、起きたことを捉えるのが detect。この違いが本文の土台",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because the most damaging shaking travels more slowly than the first, weaker waves, sensors near the source of an earthquake can send out an alert before the strong shaking arrives elsewhere.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the most damaging shaking travels more slowly than the first, weaker waves,",
+      "ja": "最も被害をもたらす揺れは、最初に来る弱い波よりも遅く伝わるので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the most damaging shaking",
+        "ja": "最も破壊的な揺れは"
+       },
+       {
+        "role": "V",
+        "en": "travels",
+        "ja": "伝わる"
+       },
+       {
+        "role": "M",
+        "en": "more slowly than the first, weaker waves",
+        "ja": "最初の弱い波より遅い速度で",
+        "children": [
+         {
+          "role": "M",
+          "en": "than the first, weaker waves",
+          "ja": "先に届く弱めの波と比べて"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "sensors near the source of an earthquake",
+      "ja": "震源近くのセンサーは",
+      "children": [
+       {
+        "role": "M",
+        "en": "near the source of an earthquake",
+        "ja": "地震の発生源に近い",
+        "note": "sensors を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can send out",
+      "ja": "発することができる"
+     },
+     {
+      "role": "O",
+      "en": "an alert",
+      "ja": "警報を"
+     },
+     {
+      "role": "M",
+      "en": "before the strong shaking arrives elsewhere.",
+      "ja": "強い揺れがほかの場所に届く前に",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜より前に"
+       },
+       {
+        "role": "S",
+        "en": "the strong shaking",
+        "ja": "強い揺れが"
+       },
+       {
+        "role": "V",
+        "en": "arrives",
+        "ja": "到達する"
+       },
+       {
+        "role": "M",
+        "en": "elsewhere",
+        "ja": "よその場所に"
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節(仕組みの理由)+ S V O + before 節。波の速度差があるから、警報が揺れを追い越せる。",
+    "ja": "大きな被害を出す揺れは、先に届く弱い波より伝わるのが遅いため、震源付近のセンサーは、強い揺れがほかの地域に達する前に警報を出すことができる。",
+    "points": [
+     {
+      "label": "the first, weaker waves",
+      "text": "first と weaker が別々に waves を修飾する。「最初に来る、比較的弱い波」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "before 節の現在形",
+      "text": "この先起こる到達でも、時の副詞節の中は現在形を使う",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Countries such as Japan and Mexico have used such systems for years.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Countries such as Japan and Mexico",
+      "ja": "日本やメキシコなどの国は",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as Japan and Mexico",
+        "ja": "たとえば日本とメキシコのような"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have used",
+      "ja": "使ってきた"
+     },
+     {
+      "role": "O",
+      "en": "such systems",
+      "ja": "そうした仕組みを"
+     },
+     {
+      "role": "M",
+      "en": "for years.",
+      "ja": "何年も前から"
+     }
+    ],
+    "structure": "単文。such systems は前の文の警報の仕組みを指す。",
+    "ja": "日本やメキシコのような国は、何年も前からこうした仕組みを使っている。",
+    "points": [
+     {
+      "label": "現在完了(継続)",
+      "text": "have used … for years「何年も使い続けている」。for は期間の長さ",
+      "chapter": "tense"
+     },
+     {
+      "label": "such の2つの用法",
+      "text": "such as は例示、such systems は「そのような」と前を指す",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Recently, technology companies have found a way to extend early warnings to more areas by using the motion sensors built into ordinary smartphones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently,",
+      "ja": "最近、"
+     },
+     {
+      "role": "S",
+      "en": "technology companies",
+      "ja": "テクノロジー企業は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見つけた"
+     },
+     {
+      "role": "O",
+      "en": "a way to extend early warnings to more areas",
+      "ja": "早期警報をより多くの地域に広げる方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to extend early warnings to more areas",
+        "ja": "早期警報の範囲を広げる",
+        "note": "way を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to extend",
+          "ja": "広げる"
+         },
+         {
+          "role": "O",
+          "en": "early warnings",
+          "ja": "早期の警報を"
+         },
+         {
+          "role": "M",
+          "en": "to more areas",
+          "ja": "より多くの地域へ"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by using the motion sensors built into ordinary smartphones.",
+      "ja": "普通のスマートフォンに組み込まれた動作センサーを使うことで",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使うこと"
+       },
+       {
+        "role": "O",
+        "en": "the motion sensors built into ordinary smartphones",
+        "ja": "ごく普通のスマホに内蔵された動きのセンサーを",
+        "children": [
+         {
+          "role": "M",
+          "en": "built into ordinary smartphones",
+          "ja": "一般のスマホに組み込まれた",
+          "note": "過去分詞句が sensors を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S have found a way to do + by doing(手段)。built は過去形ではなく過去分詞で、sensors を後ろから説明する。",
+    "ja": "最近、テクノロジー企業は、ごく普通のスマートフォンに内蔵されている動作センサーを利用して、早期警報をより広い地域に届ける方法を見いだした。",
+    "points": [
+     {
+      "label": "a way to do",
+      "text": "「〜する方法」。不定詞が way の中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "build into の過去分詞",
+      "text": "build A into B「AをBに組み込む」。built into …「…に内蔵された」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "When many phones in one area detect the same sudden movement at the same time, a central computer can conclude that an earthquake has started and send warnings to phones farther away.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When many phones in one area detect the same sudden movement at the same time,",
+      "ja": "ある地域の多くの電話が同じ急な動きを同時に感知すると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "many phones in one area",
+        "ja": "1つの地域の多数の端末が",
+        "children": [
+         {
+          "role": "M",
+          "en": "in one area",
+          "ja": "ある地域にある"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "detect",
+        "ja": "検知する"
+       },
+       {
+        "role": "O",
+        "en": "the same sudden movement",
+        "ja": "同じ突然の動きを"
+       },
+       {
+        "role": "M",
+        "en": "at the same time",
+        "ja": "同時に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a central computer",
+      "ja": "中央のコンピューターは"
+     },
+     {
+      "role": "V",
+      "en": "can conclude",
+      "ja": "判断できる"
+     },
+     {
+      "role": "O",
+      "en": "that an earthquake has started",
+      "ja": "地震が始まったと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜と"
+       },
+       {
+        "role": "S",
+        "en": "an earthquake",
+        "ja": "地震が"
+       },
+       {
+        "role": "V",
+        "en": "has started",
+        "ja": "始まった"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送ることができる",
+      "note": "can に続く2つ目の原形"
+     },
+     {
+      "role": "O",
+      "en": "warnings",
+      "ja": "警報を"
+     },
+     {
+      "role": "M",
+      "en": "to phones farther away.",
+      "ja": "より遠くの電話に",
+      "children": [
+       {
+        "role": "M",
+        "en": "farther away",
+        "ja": "もっと離れた所にある",
+        "note": "phones を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S can conclude [that …] and send O to A。send は that 節の中ではなく、can に続く conclude と並ぶ動詞(主語が単数なのに send に s が無いことが目印)。",
+    "ja": "ある地域の多数のスマートフォンが同時に同じ急な揺れを感知すると、中央のコンピューターは地震が発生したと判断し、離れた場所のスマートフォンに警報を送ることができる。",
+    "points": [
+     {
+      "label": "助動詞の後の並列",
+      "text": "can conclude … and send …。2つ目の動詞も原形",
+      "chapter": "modal"
+     },
+     {
+      "label": "farther",
+      "text": "far の比較級で、実際の距離が「より遠い」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "This is especially valuable in countries that cannot afford networks of expensive seismic stations.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは",
+      "note": "前の文の仕組み"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "M",
+      "en": "especially",
+      "ja": "とりわけ"
+     },
+     {
+      "role": "C",
+      "en": "valuable",
+      "ja": "価値がある"
+     },
+     {
+      "role": "M",
+      "en": "in countries that cannot afford networks of expensive seismic stations.",
+      "ja": "高価な地震観測所の網を持つ余裕の無い国々では",
+      "children": [
+       {
+        "role": "M",
+        "en": "that cannot afford networks of expensive seismic stations",
+        "ja": "費用のかかる観測網を整えられない",
+        "note": "countries を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それらの国が"
+         },
+         {
+          "role": "V",
+          "en": "cannot afford",
+          "ja": "持つ余裕がない"
+         },
+         {
+          "role": "O",
+          "en": "networks of expensive seismic stations",
+          "ja": "高額な地震観測点のネットワークを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "This is C + in countries [that …]。どんな国で特に役立つかを関係詞節が限定している。",
+    "ja": "この仕組みは、高価な地震観測網を整備する余裕のない国で特に役立つ。",
+    "points": [
+     {
+      "label": "afford",
+      "text": "cannot afford + 名詞で「〜を買う・持つ余裕がない」。金銭面の制約を表す",
+      "chapter": "verb"
+     },
+     {
+      "label": "主格の関係代名詞 that",
+      "text": "that の直後が動詞なので、先行詞 countries が節の主語",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "With just a few seconds of warning, people can take cover under a table, and surgeons can stop delicate operations.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "With just a few seconds of warning,",
+      "ja": "警報がほんの数秒でもあれば、",
+      "children": [
+       {
+        "role": "M",
+        "en": "of warning",
+        "ja": "警告の",
+        "note": "a few seconds の中身"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "can take cover",
+      "ja": "身を守ることができる"
+     },
+     {
+      "role": "M",
+      "en": "under a table,",
+      "ja": "机の下に入って"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "surgeons",
+      "ja": "外科医は"
+     },
+     {
+      "role": "V",
+      "en": "can stop",
+      "ja": "中断できる"
+     },
+     {
+      "role": "O",
+      "en": "delicate operations.",
+      "ja": "繊細な手術を"
+     }
+    ],
+    "structure": "文頭の With 句が「〜があれば」という条件を表し、and の前後の両方にかかる。",
+    "ja": "ほんの数秒前に警報があれば、人々は机の下に身を隠すことができ、外科医は細心の注意を要する手術を止めることができる。",
+    "points": [
+     {
+      "label": "条件を表す with",
+      "text": "With … は if there is … に近い。「〜があれば」と訳す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "take cover",
+      "text": "「避難する・身を隠す」。cover は無冠詞",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The technology still has weaknesses, however.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The technology",
+      "ja": "この技術は"
+     },
+     {
+      "role": "V",
+      "en": "still has",
+      "ja": "まだ抱えている"
+     },
+     {
+      "role": "O",
+      "en": "weaknesses,",
+      "ja": "弱点を"
+     },
+     {
+      "role": "接",
+      "en": "however.",
+      "ja": "しかしながら"
+     }
+    ],
+    "structure": "単文。however が文末にあり、ここから短所の段落になる。",
+    "ja": "ただし、この技術にはまだ弱点もある。",
+    "points": [
+     {
+      "label": "文末の however",
+      "text": "文頭・文中・文末のどこにも置ける。文末でも「しかし」と先に訳すと流れがよい",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In one case, a phone-based system underestimated the strength of a major earthquake and sent only a mild alert, so many people did not react.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one case,",
+      "ja": "ある事例では、"
+     },
+     {
+      "role": "S",
+      "en": "a phone-based system",
+      "ja": "電話を使った仕組みが",
+      "children": [
+       {
+        "role": "M",
+        "en": "phone-based",
+        "ja": "電話を基盤とする",
+        "note": "名詞 + 過去分詞の複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "underestimated",
+      "ja": "低く見積もった"
+     },
+     {
+      "role": "O",
+      "en": "the strength of a major earthquake",
+      "ja": "大地震の強さを",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a major earthquake",
+        "ja": "大きな地震の"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "sent",
+      "ja": "送った"
+     },
+     {
+      "role": "O",
+      "en": "only a mild alert,",
+      "ja": "弱い警告だけを"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "それで"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人が"
+     },
+     {
+      "role": "V",
+      "en": "did not react.",
+      "ja": "行動しなかった"
+     }
+    ],
+    "structure": "a system underestimated A and sent B, so C did not react。過小評価 → 弱い警告 → 人が動かない、という因果の順。",
+    "ja": "ある事例では、スマートフォンを使ったシステムが大地震の強さを過小に見積もって軽い注意喚起しか送らなかったため、多くの人が避難行動をとらなかった。",
+    "points": [
+     {
+      "label": "結果の so",
+      "text": "コンマ + so は「それで・その結果」。理由ではなく結果が後にくる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "接頭辞 under-",
+      "text": "underestimate は「実際より低く見積もる」。反対は overestimate",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Experts say that smartphone systems are a useful addition but should support rather than replace official warning networks run by national governments.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that smartphone systems are a useful addition but should support rather than replace official warning networks run by national governments.",
+      "ja": "スマホの仕組みは有用な追加手段だが、国が運営する公式の警報網に取って代わるのではなく支えるべきだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "smartphone systems",
+        "ja": "スマホを使う仕組みは"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "a useful addition",
+        "ja": "役に立つ補助手段"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "V",
+        "en": "should support rather than replace",
+        "ja": "置き換えるのではなく補うべきだ",
+        "children": [
+         {
+          "role": "V",
+          "en": "support",
+          "ja": "支える"
+         },
+         {
+          "role": "接",
+          "en": "rather than",
+          "ja": "〜ではなくむしろ"
+         },
+         {
+          "role": "V",
+          "en": "replace",
+          "ja": "取って代わる"
+         }
+        ]
+       },
+       {
+        "role": "O",
+        "en": "official warning networks run by national governments",
+        "ja": "各国政府が運営する公式の警報網を",
+        "children": [
+         {
+          "role": "M",
+          "en": "run by national governments",
+          "ja": "国の政府によって運営される",
+          "note": "過去分詞句が networks を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say [that S are C but should V1 rather than V2 O]。support と replace が O(official warning networks …)を共有するのが読みのつまずきどころ。",
+    "ja": "専門家は、スマートフォンのシステムは有益な補完手段ではあるが、国が運営する公式の警報網の代わりにするのではなく、それを支える形で使うべきだと言う。",
+    "points": [
+     {
+      "label": "A rather than B",
+      "text": "「BではなくA」。ここでは2つの動詞の原形を並べ、目的語を1つで済ませている",
+      "chapter": "comparison"
+     },
+     {
+      "label": "run は過去分詞",
+      "text": "run - ran - run。networks (which are) run by …「〜が運営する網」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1048 @@
+{
+ "id": "r0361",
+ "paragraphs": [
+  [
+   {
+    "en": "It seems obvious that finding a disease early must be better than finding it late.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "(後ろの that 節を指す)"
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "思われる"
+     },
+     {
+      "role": "C",
+      "en": "obvious",
+      "ja": "明らかに"
+     },
+     {
+      "role": "真S",
+      "en": "that finding a disease early must be better than finding it late.",
+      "ja": "病気を早く見つけるほうが遅く見つけるより良いに違いないということは",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "finding a disease early",
+        "ja": "病気を早期に発見することは",
+        "children": [
+         {
+          "role": "V",
+          "en": "finding",
+          "ja": "見つけること",
+          "note": "主語の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "a disease",
+          "ja": "病気を"
+         },
+         {
+          "role": "M",
+          "en": "early",
+          "ja": "早く"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "must be",
+        "ja": "〜に違いない"
+       },
+       {
+        "role": "C",
+        "en": "better than finding it late",
+        "ja": "遅く見つけるより良い",
+        "children": [
+         {
+          "role": "M",
+          "en": "than finding it late",
+          "ja": "それを遅く見つけるよりも",
+          "note": "動名詞どうしの比較"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "It seems C that ~ の形式主語構文。that 節の中は finding A early と finding it late の対比。",
+    "ja": "病気は遅く見つかるより早く見つかるほうが良いに決まっている、と思える。",
+    "points": [
+     {
+      "label": "形式主語 it",
+      "text": "長い that 節を後ろに回し、文頭に it を置く",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "推量の must",
+      "text": "「〜に違いない」。義務の意味ではない",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, many health systems encourage healthy adults to undergo regular screening for conditions such as thyroid cancer.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "many health systems",
+      "ja": "多くの医療制度は"
+     },
+     {
+      "role": "V",
+      "en": "encourage",
+      "ja": "勧めている"
+     },
+     {
+      "role": "O",
+      "en": "healthy adults",
+      "ja": "健康な成人に"
+     },
+     {
+      "role": "C",
+      "en": "to undergo regular screening for conditions such as thyroid cancer.",
+      "ja": "甲状腺がんなどの病気の定期検診を受けるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to undergo",
+        "ja": "受けること"
+       },
+       {
+        "role": "O",
+        "en": "regular screening",
+        "ja": "定期的な検査を"
+       },
+       {
+        "role": "M",
+        "en": "for conditions such as thyroid cancer",
+        "ja": "甲状腺がんのような病気を対象とした",
+        "children": [
+         {
+          "role": "M",
+          "en": "such as thyroid cancer",
+          "ja": "たとえば甲状腺がんのような",
+          "note": "conditions の例"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "encourage O to do の形。this reason は前の文の考え。",
+    "ja": "そのため多くの医療制度は、健康な大人に甲状腺がんなどの定期的な検診を受けるよう勧めている。",
+    "points": [
+     {
+      "label": "encourage O to do",
+      "text": "「Oに〜するよう勧める・促す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "condition",
+      "text": "ここでは「状態」ではなく「病気・疾患」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In one country that introduced widespread ultrasound checks, the number of diagnosed cases rose more than tenfold within a decade.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one country that introduced widespread ultrasound checks,",
+      "ja": "超音波検査を広く導入したある国では",
+      "children": [
+       {
+        "role": "M",
+        "en": "that introduced widespread ultrasound checks",
+        "ja": "大規模な超音波検査を始めた",
+        "note": "country を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その国が",
+          "note": "主格"
+         },
+         {
+          "role": "V",
+          "en": "introduced",
+          "ja": "導入した"
+         },
+         {
+          "role": "O",
+          "en": "widespread ultrasound checks",
+          "ja": "広範な超音波検査を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the number of diagnosed cases",
+      "ja": "診断された症例の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of diagnosed cases",
+        "ja": "診断された症例の",
+        "children": [
+         {
+          "role": "M",
+          "en": "diagnosed",
+          "ja": "診断された",
+          "note": "名詞の前の過去分詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "rose",
+      "ja": "増えた"
+     },
+     {
+      "role": "M",
+      "en": "more than tenfold",
+      "ja": "10倍以上に"
+     },
+     {
+      "role": "M",
+      "en": "within a decade.",
+      "ja": "10年以内に"
+     }
+    ],
+    "structure": "長い前置きの後、主節は the number ... rose。rose は自動詞 rise の過去形。",
+    "ja": "超音波による検査を広く導入したある国では、診断される患者の数が10年もたたないうちに10倍以上に増えた。",
+    "points": [
+     {
+      "label": "rise と raise",
+      "text": "rise(自動詞、rose-risen)は「上がる」、raise(他動詞)は「上げる」",
+      "chapter": "verb"
+     },
+     {
+      "label": "tenfold",
+      "text": "「10倍に」。-fold は「〜倍」を作る",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "At first glance, this looks like a triumph of modern medicine.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At first glance,",
+      "ja": "一見すると、"
+     },
+     {
+      "role": "S",
+      "en": "this",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "looks like",
+      "ja": "〜のように見える"
+     },
+     {
+      "role": "C",
+      "en": "a triumph of modern medicine.",
+      "ja": "現代医学の勝利",
+      "children": [
+       {
+        "role": "M",
+        "en": "of modern medicine",
+        "ja": "現代医療の",
+        "note": "triumph を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "At first glance は、次の Yet で覆される見方を示す合図。",
+    "ja": "一見すると、これは現代医学の大勝利のように見える。",
+    "points": [
+     {
+      "label": "look like + 名詞",
+      "text": "「〜のように見える」。形容詞なら look + 形容詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "at first glance",
+      "text": "「ちらっと見た限りでは」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Yet the death rate from the disease barely changed over the same period.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the death rate from the disease",
+      "ja": "その病気による死亡率は",
+      "children": [
+       {
+        "role": "M",
+        "en": "from the disease",
+        "ja": "その病気が原因の",
+        "note": "rate を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "barely changed",
+      "ja": "ほとんど変わらなかった"
+     },
+     {
+      "role": "M",
+      "en": "over the same period.",
+      "ja": "同じ期間に"
+     }
+    ],
+    "structure": "barely は「ほとんど〜ない」の意味で、否定文のように読む。",
+    "ja": "ところが、同じ期間にこの病気による死亡率はほとんど変わらなかった。",
+    "points": [
+     {
+      "label": "barely",
+      "text": "hardly と近い準否定の副詞。「かろうじて」から「ほとんど〜ない」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "接続詞 yet",
+      "text": "but より意外さが強い「それなのに」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The extra diagnoses, in other words, were not saving lives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The extra diagnoses,",
+      "ja": "増えた分の診断は"
+     },
+     {
+      "role": "挿入",
+      "en": "in other words,",
+      "ja": "言い換えれば"
+     },
+     {
+      "role": "V",
+      "en": "were not saving",
+      "ja": "救っていなかった"
+     },
+     {
+      "role": "O",
+      "en": "lives.",
+      "ja": "命を"
+     }
+    ],
+    "structure": "in other words が主語と動詞の間に挿入されている。無生物主語で「診断が命を救う」。",
+    "ja": "言い換えれば、余分に見つかった分の診断は、命を救ってはいなかったのだ。",
+    "points": [
+     {
+      "label": "過去進行形の否定",
+      "text": "were not saving はその期間を通じて「(結果として)救っていなかった」という様子",
+      "chapter": "tense"
+     },
+     {
+      "label": "diagnosis の複数形",
+      "text": "diagnosis → diagnoses(-is は -es になる)",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The explanation lies in what doctors call overdiagnosis.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The explanation",
+      "ja": "その説明は"
+     },
+     {
+      "role": "V",
+      "en": "lies",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "in what doctors call overdiagnosis.",
+      "ja": "医師が「過剰診断」と呼ぶものの中に",
+      "children": [
+       {
+        "role": "O",
+        "en": "what doctors call overdiagnosis",
+        "ja": "医者が過剰診断と呼んでいるもの",
+        "note": "前置詞 in の目的語になる what 節",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "〜するもの",
+          "note": "call の目的語を兼ねる関係代名詞"
+         },
+         {
+          "role": "S",
+          "en": "doctors",
+          "ja": "医師が"
+         },
+         {
+          "role": "V",
+          "en": "call",
+          "ja": "呼ぶ"
+         },
+         {
+          "role": "C",
+          "en": "overdiagnosis",
+          "ja": "過剰診断と"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "what doctors call ~ は「いわゆる〜」。what が call O C の O になっている。",
+    "ja": "その理由は、医師が「過剰診断」と呼ぶ現象にある。",
+    "points": [
+     {
+      "label": "what S call C",
+      "text": "「Sが C と呼ぶもの」→「いわゆる C」",
+      "chapter": "relative"
+     },
+     {
+      "label": "lie in",
+      "text": "「(原因・説明が)〜にある」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many of the small tumors found by screening grow so slowly that they would never have caused symptoms during a patient's lifetime.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of the small tumors found by screening",
+      "ja": "検診で見つかる小さな腫瘍の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the small tumors",
+        "ja": "小さな腫瘍のうちの"
+       },
+       {
+        "role": "M",
+        "en": "found by screening",
+        "ja": "検診によって見つかった",
+        "note": "tumors を後ろから修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "成長する"
+     },
+     {
+      "role": "M",
+      "en": "so slowly that they would never have caused symptoms during a patient's lifetime.",
+      "ja": "とてもゆっくりなので、患者の生涯の間に症状を起こすことはなかっただろう",
+      "children": [
+       {
+        "role": "M",
+        "en": "so slowly",
+        "ja": "とても遅く",
+        "note": "so ... that の so"
+       },
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "その結果〜",
+        "note": "so ... that の that"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(腫瘍)は"
+       },
+       {
+        "role": "V",
+        "en": "would never have caused",
+        "ja": "決して引き起こさなかっただろう",
+        "note": "仮定法過去完了の帰結"
+       },
+       {
+        "role": "O",
+        "en": "symptoms",
+        "ja": "症状を"
+       },
+       {
+        "role": "M",
+        "en": "during a patient's lifetime",
+        "ja": "患者が生きている間に"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は screening まで。found を述語動詞と読まず、本当の動詞 grow を見つける。so ~ that ... は「とても〜なので…」。",
+    "ja": "検診で見つかる小さな腫瘍の多くは成長が非常に遅く、患者が生きている間に症状を起こすことは決してなかったはずのものである。",
+    "points": [
+     {
+      "label": "so ... that",
+      "text": "程度と結果を表す。「〜なので…だ」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "would have + 過去分詞",
+      "text": "「(見つけなくても)〜しなかっただろう」という事実と違う想像",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Once detected, however, they are usually treated, and treatment carries real risks, from complications during surgery to the need for medication for the rest of the patient's life.",
+    "pattern": "SV(受動態)+ SVO の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Once detected,",
+      "ja": "いったん発見されると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Once",
+        "ja": "いったん〜すると"
+       },
+       {
+        "role": "V",
+        "en": "detected",
+        "ja": "発見される",
+        "note": "once (they are) detected の省略"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "are usually treated,",
+      "ja": "通常は治療される"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "treatment",
+      "ja": "治療には"
+     },
+     {
+      "role": "V",
+      "en": "carries",
+      "ja": "伴う"
+     },
+     {
+      "role": "O",
+      "en": "real risks,",
+      "ja": "現実の危険が"
+     },
+     {
+      "role": "M",
+      "en": "from complications during surgery to the need for medication for the rest of the patient's life.",
+      "ja": "手術中の合併症から、患者が残りの生涯ずっと薬を必要とすることまで",
+      "children": [
+       {
+        "role": "M",
+        "en": "from complications during surgery",
+        "ja": "手術中の合併症から",
+        "note": "risks の範囲の始まり"
+       },
+       {
+        "role": "M",
+        "en": "to the need for medication for the rest of the patient's life",
+        "ja": "残りの人生ずっと薬が必要になることまで",
+        "note": "範囲の終わり",
+        "children": [
+         {
+          "role": "M",
+          "en": "for medication",
+          "ja": "薬の",
+          "note": "need の内容"
+         },
+         {
+          "role": "M",
+          "en": "for the rest of the patient's life",
+          "ja": "患者の残りの生涯の間",
+          "note": "medication の期間"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "from A to B は risks の具体例の幅を示す。2つの for は「薬の必要」と「残りの生涯の間」で役割が違う。",
+    "ja": "しかし、いったん見つかればたいてい治療され、治療には、手術の合併症から、残りの生涯にわたって薬を飲み続けなければならなくなることまで、実際の危険が伴う。",
+    "points": [
+     {
+      "label": "Once + 過去分詞",
+      "text": "接続詞の後の「主語+be」が省略された形",
+      "chapter": "participle"
+     },
+     {
+      "label": "from A to B",
+      "text": "「AからBまで」と幅を示して例を挙げる",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "For these patients, early detection brought harm without any benefit.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For these patients,",
+      "ja": "こうした患者にとって、"
+     },
+     {
+      "role": "S",
+      "en": "early detection",
+      "ja": "早期発見は"
+     },
+     {
+      "role": "V",
+      "en": "brought",
+      "ja": "もたらした"
+     },
+     {
+      "role": "O",
+      "en": "harm",
+      "ja": "害を"
+     },
+     {
+      "role": "M",
+      "en": "without any benefit.",
+      "ja": "何の利益もなしに"
+     }
+    ],
+    "structure": "第2段落のまとめの短い文。without any で「少しの〜もなく」。",
+    "ja": "こうした患者にとって、早期発見は何の得にもならず、害だけをもたらしたのである。",
+    "points": [
+     {
+      "label": "without any",
+      "text": "否定の意味をもつ without の後の any は「少しの〜も」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "harm(不可算)",
+      "text": "「害」は数えないので冠詞がつかない",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "None of this means that screening is worthless.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "None of this",
+      "ja": "このことのどれも"
+     },
+     {
+      "role": "V",
+      "en": "means",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that screening is worthless.",
+      "ja": "検診が無価値だということを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "screening",
+        "ja": "検診は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "worthless",
+        "ja": "価値がない"
+       }
+      ]
+     }
+    ],
+    "structure": "None of this が主語に否定を含むので、訳では「〜というわけではない」と文全体の否定にする。",
+    "ja": "だからといって、検診に価値がないというわけではまったくない。",
+    "points": [
+     {
+      "label": "否定の主語 none",
+      "text": "「どれ1つ〜ない」。動詞に not を付けない",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "worth と -less",
+      "text": "worthless は「価値がない」。priceless(非常に貴重)と混同しない",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "For some cancers, such as those of the colon, regular checks have clearly reduced the number of deaths, because they allow doctors to remove growths before they become dangerous.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For some cancers,",
+      "ja": "一部のがんについては"
+     },
+     {
+      "role": "挿入",
+      "en": "such as those of the colon,",
+      "ja": "たとえば大腸のがんのように",
+      "children": [
+       {
+        "role": "M",
+        "en": "those of the colon",
+        "ja": "大腸のそれ(がん)",
+        "note": "those = cancers"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "regular checks",
+      "ja": "定期検査は"
+     },
+     {
+      "role": "V",
+      "en": "have clearly reduced",
+      "ja": "はっきりと減らしてきた"
+     },
+     {
+      "role": "O",
+      "en": "the number of deaths,",
+      "ja": "死者の数を"
+     },
+     {
+      "role": "M",
+      "en": "because they allow doctors to remove growths before they become dangerous.",
+      "ja": "医師が危険になる前に腫瘤を取り除けるようにするので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜だから"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "それら(定期検査)は"
+       },
+       {
+        "role": "V",
+        "en": "allow",
+        "ja": "可能にする"
+       },
+       {
+        "role": "O",
+        "en": "doctors",
+        "ja": "医師が"
+       },
+       {
+        "role": "C",
+        "en": "to remove growths",
+        "ja": "腫瘤を切除できるように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to remove",
+          "ja": "取り除くこと"
+         },
+         {
+          "role": "O",
+          "en": "growths",
+          "ja": "できもの(ポリープなど)を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "before they become dangerous",
+        "ja": "それが危険なものになる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜の前に"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "それら(growths)が"
+         },
+         {
+          "role": "V",
+          "en": "become",
+          "ja": "なる"
+         },
+         {
+          "role": "C",
+          "en": "dangerous",
+          "ja": "危険に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "最初の they は regular checks、2つ目の they は growths を指す。指すものの切り替わりに注意。",
+    "ja": "大腸がんなど一部のがんでは、定期検査が死亡者数を明らかに減らしてきた。腫瘍が危険になる前に、医師が切除できるからである。",
+    "points": [
+     {
+      "label": "those of",
+      "text": "繰り返しを避ける those(=cancers)。単数なら that of",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "allow O to do",
+      "text": "「Oが〜するのを可能にする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Critics of screening are therefore not calling for it to be abandoned altogether.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics of screening",
+      "ja": "検診に批判的な人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of screening",
+        "ja": "検診の",
+        "note": "Critics を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are therefore not calling for",
+      "ja": "したがって求めているわけではない",
+      "note": "therefore は are と not の間に入った副詞"
+     },
+     {
+      "role": "O",
+      "en": "it to be abandoned altogether.",
+      "ja": "それが完全にやめられることを",
+      "children": [
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それが",
+        "note": "to be abandoned の意味上の主語"
+       },
+       {
+        "role": "V",
+        "en": "to be abandoned",
+        "ja": "廃止されること",
+        "note": "不定詞の受動態"
+       },
+       {
+        "role": "M",
+        "en": "altogether",
+        "ja": "まったく・すっかり"
+       }
+      ]
+     }
+    ],
+    "structure": "call for A to do で「Aが〜することを求める」。not ... altogether は「全面的に〜というわけではない」。",
+    "ja": "したがって、検診を批判する人々も、検診を全面的にやめろと求めているわけではない。",
+    "points": [
+     {
+      "label": "call for O to do",
+      "text": "call for(〜を求める)の目的語 it に不定詞がつく",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "不定詞の受動態",
+      "text": "to be + 過去分詞「〜されること」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Their point is that each program should be judged by whether it extends lives, not simply by how many new cases it manages to uncover.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their point",
+      "ja": "彼らの主張の要点は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that each program should be judged by whether it extends lives, not simply by how many new cases it manages to uncover.",
+      "ja": "各プログラムは、単に何件の新しい症例を掘り出せるかではなく、命を延ばすかどうかで評価されるべきだということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "each program",
+        "ja": "それぞれの検診プログラムは"
+       },
+       {
+        "role": "V",
+        "en": "should be judged",
+        "ja": "評価されるべきだ"
+       },
+       {
+        "role": "M",
+        "en": "by whether it extends lives",
+        "ja": "それが寿命を延ばすかどうかで",
+        "children": [
+         {
+          "role": "O",
+          "en": "whether it extends lives",
+          "ja": "それが命を延ばすかどうか",
+          "note": "by の目的語の名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "extends",
+            "ja": "延ばす"
+           },
+           {
+            "role": "O",
+            "en": "lives",
+            "ja": "命を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "not simply by how many new cases it manages to uncover",
+        "ja": "何件の新しい症例をうまく見つけるかだけによってではなく",
+        "children": [
+         {
+          "role": "O",
+          "en": "how many new cases it manages to uncover",
+          "ja": "どれだけ多くの新症例を発見できるか",
+          "note": "by の目的語の間接疑問",
+          "children": [
+           {
+            "role": "O",
+            "en": "how many new cases",
+            "ja": "いくつの新しい症例を",
+            "note": "uncover の目的語が前に出たもの"
+           },
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それ(プログラム)が"
+           },
+           {
+            "role": "V",
+            "en": "manages to uncover",
+            "ja": "なんとか発見する"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "by A, not simply by B の対比。A は whether 節、B は how many 節。どちらも by の目的語。",
+    "ja": "彼らが言いたいのは、各検診は、新たな症例をどれだけ多く見つけられるかだけではなく、寿命を延ばすかどうかで評価すべきだ、ということである。",
+    "points": [
+     {
+      "label": "whether 節が前置詞の目的語",
+      "text": "if は前置詞の後には置けないので whether を使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "manage to do",
+      "text": "「なんとか〜する」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

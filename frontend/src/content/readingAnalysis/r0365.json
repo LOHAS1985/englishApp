@@ -1,0 +1,1161 @@
+{
+ "id": "r0365",
+ "paragraphs": [
+  [
+   {
+    "en": "When a historic building is destroyed by fire or war, a difficult question follows: should it be rebuilt exactly as it was?",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a historic building is destroyed by fire or war,",
+      "ja": "歴史的建造物が火事や戦争で破壊されたとき",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "a historic building",
+        "ja": "歴史的な建物が"
+       },
+       {
+        "role": "V",
+        "en": "is destroyed",
+        "ja": "破壊される"
+       },
+       {
+        "role": "M",
+        "en": "by fire or war",
+        "ja": "火災や戦争によって"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a difficult question",
+      "ja": "難しい問いが"
+     },
+     {
+      "role": "V",
+      "en": "follows:",
+      "ja": "後に続く"
+     },
+     {
+      "role": "同格",
+      "en": "should it be rebuilt exactly as it was?",
+      "ja": "それは元どおりに再建されるべきか、という問い",
+      "note": "question の中身",
+      "children": [
+       {
+        "role": "V",
+        "en": "should",
+        "ja": "〜すべきか"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは"
+       },
+       {
+        "role": "V",
+        "en": "be rebuilt",
+        "ja": "再建される"
+       },
+       {
+        "role": "M",
+        "en": "exactly as it was",
+        "ja": "元のとおりそっくりに",
+        "children": [
+         {
+          "role": "M",
+          "en": "exactly",
+          "ja": "正確に"
+         },
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜のように"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "was",
+          "ja": "(以前)あった"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後の疑問文が a difficult question の内容。疑問文なので should が主語の前に出る。",
+    "ja": "歴史的建造物が火災や戦争で失われると、難しい問題が持ち上がる。元の姿そのままに再建すべきか、という問題である。",
+    "points": [
+     {
+      "label": "as S was",
+      "text": "「Sがそうであったとおりに」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "受動態の疑問文",
+      "text": "should + S + be + 過去分詞",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "For much of the twentieth century, many conservation experts answered no.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For much of the twentieth century,",
+      "ja": "20世紀の大部分を通じて",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the twentieth century",
+        "ja": "20世紀の"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many conservation experts",
+      "ja": "多くの保存の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "answered",
+      "ja": "答えた"
+     },
+     {
+      "role": "O",
+      "en": "no.",
+      "ja": "いいえと"
+     }
+    ],
+    "structure": "前の文の問いに対する答え。answer no で「ノーと答える」。",
+    "ja": "20世紀の大半、多くの保存の専門家はこの問いに「否」と答えた。",
+    "points": [
+     {
+      "label": "much of",
+      "text": "「〜の大部分」。期間の長さを表す",
+      "chapter": "adjective"
+     },
+     {
+      "label": "過去形の期間",
+      "text": "For much of the 20th century は終わった期間なので現在完了にしない",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Influenced by international charters that stressed respect for original material, they argued that a copy, however faithful, would have no real claim to authenticity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Influenced by international charters that stressed respect for original material,",
+      "ja": "元の材料の尊重を強調した国際憲章の影響を受けて",
+      "children": [
+       {
+        "role": "V",
+        "en": "Influenced",
+        "ja": "影響されて",
+        "note": "過去分詞で始まる分詞構文。主語は they"
+       },
+       {
+        "role": "M",
+        "en": "by international charters that stressed respect for original material",
+        "ja": "元の材料の尊重を強調した国際憲章によって",
+        "children": [
+         {
+          "role": "M",
+          "en": "that stressed respect for original material",
+          "ja": "元々の素材を大切にすることを重視した",
+          "note": "charters を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "その憲章が"
+           },
+           {
+            "role": "V",
+            "en": "stressed",
+            "ja": "強調した"
+           },
+           {
+            "role": "O",
+            "en": "respect for original material",
+            "ja": "オリジナルの材料への敬意を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argued",
+      "ja": "主張した"
+     },
+     {
+      "role": "O",
+      "en": "that a copy, however faithful, would have no real claim to authenticity.",
+      "ja": "複製はどんなに忠実でも本物であると主張する資格はまったくないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a copy, however faithful,",
+        "ja": "複製は、どれほど忠実であっても",
+        "children": [
+         {
+          "role": "M",
+          "en": "however faithful",
+          "ja": "どんなに忠実でも",
+          "note": "however (it may be) faithful の省略"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "would have",
+        "ja": "持たないだろう"
+       },
+       {
+        "role": "O",
+        "en": "no real claim to authenticity",
+        "ja": "本物と称する正当な資格を一切",
+        "children": [
+         {
+          "role": "M",
+          "en": "to authenticity",
+          "ja": "本物であることへの",
+          "note": "claim の対象"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "文頭の Influenced は分詞構文で、主語 they が影響を受ける側。that 節内の however faithful は挿入された譲歩。",
+    "ja": "当初の材料の尊重を重視した国際憲章の影響を受けて、彼らは、複製はどれほど忠実に作っても本物を名乗る資格はないと主張した。",
+    "points": [
+     {
+      "label": "過去分詞の分詞構文",
+      "text": "(Being) influenced by ~ で「〜に影響されて」",
+      "chapter": "participle"
+     },
+     {
+      "label": "however + 形容詞",
+      "text": "「どれほど〜でも」と譲歩を表す",
+      "chapter": "adverb"
+     },
+     {
+      "label": "claim to",
+      "text": "「〜だと主張する資格」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In their view, a reconstructed cathedral is merely a modern building wearing a historical costume, and presenting it as the original would mislead visitors.",
+    "pattern": "SVC + SVO の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In their view,",
+      "ja": "彼らの考えでは"
+     },
+     {
+      "role": "S",
+      "en": "a reconstructed cathedral",
+      "ja": "再建された大聖堂は",
+      "children": [
+       {
+        "role": "M",
+        "en": "reconstructed",
+        "ja": "再建された",
+        "note": "名詞の前の過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "merely",
+      "ja": "単に"
+     },
+     {
+      "role": "C",
+      "en": "a modern building wearing a historical costume,",
+      "ja": "歴史的な衣装をまとった現代の建物",
+      "children": [
+       {
+        "role": "M",
+        "en": "wearing a historical costume",
+        "ja": "昔の衣装を着た",
+        "note": "building を後ろから修飾する現在分詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "wearing",
+          "ja": "身に着けている"
+         },
+         {
+          "role": "O",
+          "en": "a historical costume",
+          "ja": "時代衣装を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "presenting it as the original",
+      "ja": "それを本物として見せることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "presenting",
+        "ja": "提示すること",
+        "note": "主語の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それを"
+       },
+       {
+        "role": "M",
+        "en": "as the original",
+        "ja": "元の建物として"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "would mislead",
+      "ja": "誤解させるだろう"
+     },
+     {
+      "role": "O",
+      "en": "visitors.",
+      "ja": "訪れる人を"
+     }
+    ],
+    "structure": "In their view の後は前の段落の考えの続き。presenting it as the original は全体で主語。",
+    "ja": "彼らから見れば、再建された大聖堂は時代がかった衣装を着た現代の建物にすぎず、それを本物として示せば来訪者を欺くことになる。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "building wearing ~ は「〜を着た建物」。(which is) wearing",
+      "chapter": "participle"
+     },
+     {
+      "label": "would の仮定",
+      "text": "「もし本物として示せば」という条件を主語が含む",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Yet this position has been challenged by cases from several parts of the world.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "this position",
+      "ja": "この立場は"
+     },
+     {
+      "role": "V",
+      "en": "has been challenged",
+      "ja": "異議を唱えられてきた"
+     },
+     {
+      "role": "M",
+      "en": "by cases from several parts of the world.",
+      "ja": "世界のいくつかの地域の事例によって",
+      "children": [
+       {
+        "role": "M",
+        "en": "from several parts of the world",
+        "ja": "世界各地の",
+        "note": "cases を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の導入。position は「立場・見解」。",
+    "ja": "しかし、この立場は世界各地の事例によって揺さぶられてきた。",
+    "points": [
+     {
+      "label": "challenge",
+      "text": "「挑戦する」だけでなく「異議を唱える」",
+      "chapter": "verb"
+     },
+     {
+      "label": "現在完了の受動態",
+      "text": "これまで何度も反論されてきた、という経緯を表す",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "After the old town of Warsaw was almost completely destroyed in the Second World War, residents rebuilt it using paintings and photographs, and it was later added to the World Heritage List.",
+    "pattern": "SVO + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After the old town of Warsaw was almost completely destroyed in the Second World War,",
+      "ja": "ワルシャワの旧市街が第二次世界大戦でほぼ完全に破壊された後",
+      "children": [
+       {
+        "role": "接",
+        "en": "After",
+        "ja": "〜の後で"
+       },
+       {
+        "role": "S",
+        "en": "the old town of Warsaw",
+        "ja": "ワルシャワの旧市街が"
+       },
+       {
+        "role": "V",
+        "en": "was almost completely destroyed",
+        "ja": "ほぼ完全に破壊された"
+       },
+       {
+        "role": "M",
+        "en": "in the Second World War",
+        "ja": "第二次大戦で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "residents",
+      "ja": "住民は"
+     },
+     {
+      "role": "V",
+      "en": "rebuilt",
+      "ja": "再建した"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "using paintings and photographs,",
+      "ja": "絵画や写真を使って",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使いながら",
+        "note": "分詞構文。主語は residents"
+       },
+       {
+        "role": "O",
+        "en": "paintings and photographs",
+        "ja": "絵や写真を"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "was later added",
+      "ja": "後に追加された"
+     },
+     {
+      "role": "M",
+      "en": "to the World Heritage List.",
+      "ja": "世界遺産リストに"
+     }
+    ],
+    "structure": "After 節の後に主節が2つ and で並ぶ。using ~ は「どうやって」を示す分詞構文。",
+    "ja": "第二次世界大戦でワルシャワの旧市街はほぼ全壊したが、住民は絵画や写真をもとにそれを建て直し、後に世界遺産に登録された。",
+    "points": [
+     {
+      "label": "分詞構文(手段)",
+      "text": "using ~ は「〜を使って」と主節の動作の方法を表す",
+      "chapter": "participle"
+     },
+     {
+      "label": "add A to B",
+      "text": "「AをBに加える」の受動態",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "At Ise Shrine in Japan, the main buildings are taken down and rebuilt every twenty years, a tradition more than a thousand years old.",
+    "pattern": "第1文型(SV)(受動態)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "At Ise Shrine in Japan,",
+      "ja": "日本の伊勢神宮では",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Japan",
+        "ja": "日本の",
+        "note": "Ise Shrine を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the main buildings",
+      "ja": "主要な建物は"
+     },
+     {
+      "role": "V",
+      "en": "are taken down and rebuilt",
+      "ja": "解体され再建される"
+     },
+     {
+      "role": "M",
+      "en": "every twenty years,",
+      "ja": "20年ごとに"
+     },
+     {
+      "role": "同格",
+      "en": "a tradition more than a thousand years old.",
+      "ja": "これは1000年以上続く伝統である",
+      "note": "前の内容全体を言い換える",
+      "children": [
+       {
+        "role": "M",
+        "en": "more than a thousand years old",
+        "ja": "1000年を超える歴史を持つ",
+        "note": "tradition を後ろから修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "more than a thousand years",
+          "ja": "1000年以上",
+          "note": "old の長さ"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+a tradition は、建て替えるという行為全体を言い換える同格。形容詞 old は長さを伴って名詞の後ろに置く。",
+    "ja": "日本の伊勢神宮では20年ごとに主な社殿を解体して建て直しており、これは1000年以上続く伝統である。",
+    "points": [
+     {
+      "label": "長さ + old",
+      "text": "「〜年の歴史がある」。a tradition (that is) a thousand years old",
+      "chapter": "adjective"
+     },
+     {
+      "label": "take down",
+      "text": "「取り壊す・解体する」。受動態でも down は離れない",
+      "chapter": "verb"
+     },
+     {
+      "label": "文の内容の同格",
+      "text": "名詞を置いて直前の事柄全体を「こういう伝統」と言い換える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Some argue that such examples show that authenticity can reside in tradition rather than material.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある人々は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that such examples show that authenticity can reside in tradition rather than material.",
+      "ja": "こうした例は本物らしさが材料ではなく伝統に宿りうることを示していると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such examples",
+        "ja": "こうした例は"
+       },
+       {
+        "role": "V",
+        "en": "show",
+        "ja": "示す"
+       },
+       {
+        "role": "O",
+        "en": "that authenticity can reside in tradition rather than material",
+        "ja": "真正性は素材よりも伝統の中にありうるということ",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "authenticity",
+          "ja": "本物であること"
+         },
+         {
+          "role": "V",
+          "en": "can reside",
+          "ja": "存在しうる"
+         },
+         {
+          "role": "M",
+          "en": "in tradition rather than material",
+          "ja": "材料ではなく伝統の中に",
+          "children": [
+           {
+            "role": "M",
+            "en": "rather than material",
+            "ja": "材料よりむしろ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that [S show that S V] と that 節が二重になる。",
+    "ja": "こうした例は、建物の本物らしさは材料ではなく伝統に宿りうることを示している、と主張する人もいる。",
+    "points": [
+     {
+      "label": "reside in",
+      "text": "「〜に存在する・宿る」。lie in の硬い言い方",
+      "chapter": "verb"
+     },
+     {
+      "label": "that 節の入れ子",
+      "text": "argue の目的語の中にさらに show の目的語の that 節",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The argument is persuasive, though it does not settle every case.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The argument",
+      "ja": "その主張は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "persuasive,",
+      "ja": "説得力がある"
+     },
+     {
+      "role": "M",
+      "en": "though it does not settle every case.",
+      "ja": "すべての事例に決着をつけるわけではないが",
+      "children": [
+       {
+        "role": "接",
+        "en": "though",
+        "ja": "〜ではあるが"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その主張は"
+       },
+       {
+        "role": "V",
+        "en": "does not settle",
+        "ja": "解決しない"
+       },
+       {
+        "role": "O",
+        "en": "every case",
+        "ja": "すべての場合を"
+       }
+      ]
+     }
+    ],
+    "structure": "コンマの後の though 節で譲歩を付け足す。not every は部分否定。",
+    "ja": "この主張には説得力があるが、すべての場合に当てはまって決着がつくわけではない。",
+    "points": [
+     {
+      "label": "not ... every",
+      "text": "部分否定。「すべてを解決するわけではない」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "後置の though 節",
+      "text": "主張の後に「ただし」と限定する",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The difficulty is that reconstruction can also serve less admirable ends.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The difficulty",
+      "ja": "難しい点は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that reconstruction can also serve less admirable ends.",
+      "ja": "再建はあまり感心できない目的にも役立ちうるということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "reconstruction",
+        "ja": "再建は"
+       },
+       {
+        "role": "V",
+        "en": "can also serve",
+        "ja": "役立ちうる"
+       },
+       {
+        "role": "O",
+        "en": "less admirable ends",
+        "ja": "感心しない目的に",
+        "children": [
+         {
+          "role": "M",
+          "en": "less admirable",
+          "ja": "あまりほめられない",
+          "note": "ends を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の導入。ends は「終わり」ではなく「目的」。",
+    "ja": "厄介なのは、再建があまりほめられない目的に使われることもある点だ。",
+    "points": [
+     {
+      "label": "end(目的)",
+      "text": "a means to an end(目的のための手段)の end",
+      "chapter": "noun"
+     },
+     {
+      "label": "serve + 目的",
+      "text": "「〜の目的に役立つ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Governments have sometimes rebuilt monuments to promote a selective version of national history, quietly removing evidence of later events they would rather forget.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "have sometimes rebuilt",
+      "ja": "時に再建してきた"
+     },
+     {
+      "role": "O",
+      "en": "monuments",
+      "ja": "記念建造物を"
+     },
+     {
+      "role": "M",
+      "en": "to promote a selective version of national history,",
+      "ja": "都合よく選んだ国の歴史を広めるために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to promote",
+        "ja": "広めること",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "a selective version of national history",
+        "ja": "国の歴史の取捨選択した版を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of national history",
+          "ja": "国の歴史の"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "quietly removing evidence of later events they would rather forget.",
+      "ja": "忘れたい後の出来事の痕跡をひそかに取り除きながら",
+      "children": [
+       {
+        "role": "V",
+        "en": "removing",
+        "ja": "取り除きながら",
+        "note": "付帯状況の分詞構文"
+       },
+       {
+        "role": "O",
+        "en": "evidence of later events they would rather forget",
+        "ja": "忘れてしまいたい後の出来事の痕跡を",
+        "children": [
+         {
+          "role": "M",
+          "en": "they would rather forget",
+          "ja": "彼らがむしろ忘れたい",
+          "note": "events を修飾。目的格の関係代名詞の省略",
+          "children": [
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "政府が"
+           },
+           {
+            "role": "V",
+            "en": "would rather forget",
+            "ja": "むしろ忘れたいと思う"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "to promote は目的、removing は同時に行っている行為。they would rather forget は events にかかる(forget の目的語が欠けている)。",
+    "ja": "政府は時に、国の歴史の都合のよい面だけを広めるために記念建造物を再建し、忘れてしまいたい後の時代の出来事の痕跡をひそかに消し去ってきた。",
+    "points": [
+     {
+      "label": "would rather do",
+      "text": "「むしろ〜したい」。後ろは動詞の原形",
+      "chapter": "modal"
+     },
+     {
+      "label": "付帯状況の分詞構文",
+      "text": "コンマ+doing で「〜しながら」",
+      "chapter": "participle"
+     },
+     {
+      "label": "関係代名詞の省略",
+      "text": "events (that) they would rather forget",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "In such cases, rebuilding undermines the very purpose of preservation: instead of keeping memory alive, it replaces a complex past with a simpler and more flattering one.",
+    "pattern": "SVO + SVO(コロンでつないだ2文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In such cases,",
+      "ja": "そうした場合には"
+     },
+     {
+      "role": "S",
+      "en": "rebuilding",
+      "ja": "再建は"
+     },
+     {
+      "role": "V",
+      "en": "undermines",
+      "ja": "損なう"
+     },
+     {
+      "role": "O",
+      "en": "the very purpose of preservation:",
+      "ja": "保存のまさに目的を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of preservation",
+        "ja": "保存することの"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "instead of keeping memory alive,",
+      "ja": "記憶を生かし続ける代わりに",
+      "children": [
+       {
+        "role": "V",
+        "en": "keeping",
+        "ja": "保つこと",
+        "note": "前置詞 of の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "memory",
+        "ja": "記憶を"
+       },
+       {
+        "role": "C",
+        "en": "alive",
+        "ja": "生きた状態に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "rebuilding"
+     },
+     {
+      "role": "V",
+      "en": "replaces",
+      "ja": "置き換える"
+     },
+     {
+      "role": "O",
+      "en": "a complex past",
+      "ja": "複雑な過去を"
+     },
+     {
+      "role": "M",
+      "en": "with a simpler and more flattering one.",
+      "ja": "より単純でより自分に都合のよいものに",
+      "children": [
+       {
+        "role": "M",
+        "en": "simpler and more flattering",
+        "ja": "より単純でより聞こえのよい",
+        "note": "one を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後が「目的を損なう」の具体的な説明。replace A with B で「AをBに置き換える」。one は past の代わり。",
+    "ja": "そうした場合、再建は保存の目的そのものを損なう。記憶を生かし続けるどころか、複雑な過去を、より単純で耳に心地よい過去にすり替えてしまうのだ。",
+    "points": [
+     {
+      "label": "replace A with B",
+      "text": "「AをBと取り替える」。A が取り除かれる側",
+      "chapter": "preposition"
+     },
+     {
+      "label": "keep O C",
+      "text": "alive は補語専用の形容詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "flattering",
+      "text": "「お世辞を言うような、実際よりよく見せる」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "What matters, perhaps, is not whether a building is a copy but whose story it is being used to tell.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "What matters,",
+      "ja": "重要なのは",
+      "children": [
+       {
+        "role": "S",
+        "en": "What",
+        "ja": "〜であること",
+        "note": "主語を兼ねる関係代名詞"
+       },
+       {
+        "role": "V",
+        "en": "matters",
+        "ja": "重要である"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "perhaps,",
+      "ja": "おそらく"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not whether a building is a copy but whose story it is being used to tell.",
+      "ja": "建物が複製かどうかではなく、誰の物語を語るために使われているかである",
+      "children": [
+       {
+        "role": "C",
+        "en": "not whether a building is a copy",
+        "ja": "建物が模造品かどうかではなく",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "a building",
+          "ja": "建物が"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "a copy",
+          "ja": "複製"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "そうではなく"
+       },
+       {
+        "role": "C",
+        "en": "whose story it is being used to tell",
+        "ja": "それがどんな人の物語を語るために使われているか",
+        "children": [
+         {
+          "role": "O",
+          "en": "whose story",
+          "ja": "誰の物語を",
+          "note": "tell の目的語が前に出たもの"
+         },
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それ(建物)が"
+         },
+         {
+          "role": "V",
+          "en": "is being used",
+          "ja": "使われている",
+          "note": "現在進行形の受動態"
+         },
+         {
+          "role": "M",
+          "en": "to tell",
+          "ja": "語るために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は What matters。not A but B の A は whether 節、B は whose 節。whose story は tell の目的語。",
+    "ja": "おそらく重要なのは、建物が複製かどうかではなく、それが誰の物語を語るために使われているかである。",
+    "points": [
+     {
+      "label": "関係代名詞 what が主語",
+      "text": "What matters is ~ で「大切なのは〜だ」",
+      "chapter": "relative"
+     },
+     {
+      "label": "現在進行形の受動態",
+      "text": "is being used で「今まさに使われている」",
+      "chapter": "voice"
+     },
+     {
+      "label": "疑問詞 whose",
+      "text": "whose story で1かたまり。節の中は平叙文の語順",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,921 @@
+{
+ "id": "r0243",
+ "paragraphs": [
+  [
+   {
+    "en": "Public bathhouses, known as sento, were once an essential part of daily life in Japanese cities.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Public bathhouses,",
+      "ja": "公衆浴場は、"
+     },
+     {
+      "role": "M",
+      "en": "known as sento,",
+      "ja": "銭湯として知られる",
+      "children": [
+       {
+        "role": "V",
+        "en": "known as",
+        "ja": "〜と呼ばれる",
+        "note": "過去分詞句の挿入"
+       },
+       {
+        "role": "M",
+        "en": "sento",
+        "ja": "銭湯"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were once",
+      "ja": "かつては〜だった"
+     },
+     {
+      "role": "C",
+      "en": "an essential part of daily life in Japanese cities.",
+      "ja": "日本の都市の日常生活に欠かせない一部",
+      "children": [
+       {
+        "role": "M",
+        "en": "of daily life in Japanese cities",
+        "ja": "日本の町の暮らしの",
+        "children": [
+         {
+          "role": "M",
+          "en": "in Japanese cities",
+          "ja": "日本の都市における",
+          "note": "daily life を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S, known as …, were C。once が「今は違う」ことを予告する。",
+    "ja": "「銭湯」として知られる公衆浴場は、かつて日本の都市の暮らしに欠かせない存在だった。",
+    "points": [
+     {
+      "label": "once の意味",
+      "text": "過去形と使い「かつては」。「一度」ではない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "分詞句の挿入",
+      "text": "known as sento は主語の言い換え。動詞は were",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "In the 1960s, when many homes had no bath of their own, there were more than 20,000 sento across the country.",
+    "pattern": "第1文型(SV)のThere is 構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the 1960s,",
+      "ja": "1960年代、"
+     },
+     {
+      "role": "M",
+      "en": "when many homes had no bath of their own,",
+      "ja": "多くの家に自分の風呂がなかった頃、",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜の頃",
+        "note": "1960s を説明する関係副詞"
+       },
+       {
+        "role": "S",
+        "en": "many homes",
+        "ja": "多くの家庭には"
+       },
+       {
+        "role": "V",
+        "en": "had",
+        "ja": "あった"
+       },
+       {
+        "role": "O",
+        "en": "no bath of their own",
+        "ja": "専用の風呂が(無かった)",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their own",
+          "ja": "自分たち専用の",
+          "note": "bath を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "there",
+      "ja": "(形式的な語で訳さない)",
+      "note": "There is 構文の there。主語ではない"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "あった"
+     },
+     {
+      "role": "S",
+      "en": "more than 20,000 sento",
+      "ja": "2万軒を超える銭湯が",
+      "note": "be 動詞の後ろに置かれた本当の主語"
+     },
+     {
+      "role": "M",
+      "en": "across the country.",
+      "ja": "全国に"
+     }
+    ],
+    "structure": "年代 + , when 節(その時代の説明)+ there were + 名詞。主語は be 動詞の後ろの more than 20,000 sento。",
+    "ja": "自宅に風呂のない家が多かった1960年代には、全国に2万軒を超える銭湯があった。",
+    "points": [
+     {
+      "label": "非制限用法の関係副詞 when",
+      "text": "In the 1960s, when …「1960年代、その頃は」と情報を足す",
+      "chapter": "relative"
+     },
+     {
+      "label": "of one's own",
+      "text": "「自分専用の」。no bath of their own は「内風呂が無い」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "more than",
+      "text": "厳密には「〜より多い」で、ちょうど2万は含まない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "As private bathrooms became standard, however, the number of bathhouses fell sharply, and many neighborhoods lost their local bathhouses.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As private bathrooms became standard,",
+      "ja": "自宅の浴室が当たり前になるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて"
+       },
+       {
+        "role": "S",
+        "en": "private bathrooms",
+        "ja": "個人の浴室が"
+       },
+       {
+        "role": "V",
+        "en": "became",
+        "ja": "〜になった"
+       },
+       {
+        "role": "C",
+        "en": "standard",
+        "ja": "標準的"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "the number of bathhouses",
+      "ja": "銭湯の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of bathhouses",
+        "ja": "浴場の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "fell",
+      "ja": "減った"
+     },
+     {
+      "role": "M",
+      "en": "sharply,",
+      "ja": "急激に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many neighborhoods",
+      "ja": "多くの地域が"
+     },
+     {
+      "role": "V",
+      "en": "lost",
+      "ja": "失った"
+     },
+     {
+      "role": "O",
+      "en": "their local bathhouses.",
+      "ja": "地元の銭湯を"
+     }
+    ],
+    "structure": "As 節(変化の背景)+ the number fell, and neighborhoods lost。however は前の文の「多かった」との対比。",
+    "ja": "しかし、自宅に浴室があるのが普通になるにつれて銭湯の数は急減し、多くの地域から地元の銭湯が姿を消した。",
+    "points": [
+     {
+      "label": "比例の as",
+      "text": "2つの変化が同時に進むことを表す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "the number of は単数",
+      "text": "中心語が number。many neighborhoods は複数",
+      "chapter": "agreement"
+     },
+     {
+      "label": "fall sharply",
+      "text": "「急に落ち込む」。統計の変化を述べる定型",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Today, fewer than 2,000 remain, and owners struggle with rising fuel costs and a lack of successors.",
+    "pattern": "SV + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "fewer than 2,000",
+      "ja": "2000軒未満しか",
+      "note": "後に sento を補う"
+     },
+     {
+      "role": "V",
+      "en": "remain,",
+      "ja": "残っていない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "owners",
+      "ja": "経営者は"
+     },
+     {
+      "role": "V",
+      "en": "struggle with",
+      "ja": "〜に苦しんでいる"
+     },
+     {
+      "role": "O",
+      "en": "rising fuel costs and a lack of successors.",
+      "ja": "上がる燃料費と後継者不足に",
+      "children": [
+       {
+        "role": "M",
+        "en": "rising",
+        "ja": "上昇する",
+        "note": "現在分詞が costs を修飾"
+       },
+       {
+        "role": "M",
+        "en": "of successors",
+        "ja": "跡継ぎの",
+        "note": "lack の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "fewer than 2,000 は名詞が省かれた主語で、remain は自動詞。",
+    "ja": "現在残っているのは2000軒にも満たず、経営者は燃料費の高騰と後継者不足に悩まされている。",
+    "points": [
+     {
+      "label": "fewer than",
+      "text": "数えられる名詞の「〜未満」。less than ではない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "rise と現在分詞",
+      "text": "rising costs は「上がり続けている費用」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Recently, though, some bathhouses have found new ways to attract customers.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Recently,",
+      "ja": "最近は、"
+     },
+     {
+      "role": "接",
+      "en": "though,",
+      "ja": "とはいえ、"
+     },
+     {
+      "role": "S",
+      "en": "some bathhouses",
+      "ja": "一部の銭湯は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "見つけてきた"
+     },
+     {
+      "role": "O",
+      "en": "new ways to attract customers.",
+      "ja": "客を引き寄せる新しい方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to attract customers",
+        "ja": "客を呼び込む",
+        "note": "ways を修飾する不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to attract",
+          "ja": "引きつける"
+         },
+         {
+          "role": "O",
+          "en": "customers",
+          "ja": "客を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "段落の主題文。though が暗い話から明るい話への転換を示す。",
+    "ja": "とはいえ最近では、客を呼び込む新しい方法を見つけた銭湯もある。",
+    "points": [
+     {
+      "label": "副詞の though",
+      "text": "文中にコンマで挟むと「しかし」。although には置き換えられない",
+      "chapter": "adverb"
+     },
+     {
+      "label": "ways to do",
+      "text": "「〜する方法」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Younger owners have redesigned old buildings with modern art, added cafés, and organized events such as concerts and craft markets.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Younger owners",
+      "ja": "若い世代の経営者は"
+     },
+     {
+      "role": "V",
+      "en": "have redesigned",
+      "ja": "改装してきた"
+     },
+     {
+      "role": "O",
+      "en": "old buildings",
+      "ja": "古い建物を"
+     },
+     {
+      "role": "M",
+      "en": "with modern art,",
+      "ja": "現代アートを使って"
+     },
+     {
+      "role": "V",
+      "en": "added",
+      "ja": "加えた"
+     },
+     {
+      "role": "O",
+      "en": "cafés,",
+      "ja": "カフェを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "organized",
+      "ja": "企画してきた"
+     },
+     {
+      "role": "O",
+      "en": "events such as concerts and craft markets.",
+      "ja": "コンサートや手作り市のような催しを",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as concerts and craft markets",
+        "ja": "たとえば演奏会や工芸品の市",
+        "note": "events の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "have redesigned …, (have) added …, and (have) organized … の3つが A, B, and C で並ぶ。",
+    "ja": "若い経営者は、古い建物を現代アートで装い直したり、カフェを併設したり、コンサートやクラフト市などのイベントを開いたりしてきた。",
+    "points": [
+     {
+      "label": "have の共有",
+      "text": "added と organized は過去形ではなく、have に続く過去分詞",
+      "chapter": "tense"
+     },
+     {
+      "label": "younger の比較級",
+      "text": "「これまでより若い世代の」。はっきりした比較相手は置かない",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Rather than simply offering a place to bathe, these sento present themselves as places where people can relax and meet their neighbors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than simply offering a place to bathe,",
+      "ja": "単に入浴の場を提供するのではなく、",
+      "children": [
+       {
+        "role": "V",
+        "en": "offering",
+        "ja": "提供すること"
+       },
+       {
+        "role": "O",
+        "en": "a place to bathe",
+        "ja": "風呂に入る場所を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to bathe",
+          "ja": "入浴するための",
+          "note": "place を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "these sento",
+      "ja": "こうした銭湯は"
+     },
+     {
+      "role": "V",
+      "en": "present",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "themselves",
+      "ja": "自らを"
+     },
+     {
+      "role": "M",
+      "en": "as places where people can relax and meet their neighbors.",
+      "ja": "人々がくつろいで近所の人と会える場所として",
+      "children": [
+       {
+        "role": "M",
+        "en": "where people can relax and meet their neighbors",
+        "ja": "くつろいだり隣人と交流したりできる",
+        "note": "places を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "can relax and meet",
+          "ja": "くつろぎ、会うことができる"
+         },
+         {
+          "role": "O",
+          "en": "their neighbors",
+          "ja": "近所の人に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Rather than doing + S present themselves as places where …。sento は単複同形で、these が付くので複数。",
+    "ja": "こうした銭湯は、ただ体を洗う場所であるだけでなく、人々がくつろぎ、近所の人と触れ合える場として自らを打ち出している。",
+    "points": [
+     {
+      "label": "present oneself as",
+      "text": "「自分を〜として見せる・位置づける」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "関係副詞 where",
+      "text": "where の後ろは完全な文。場所を表す名詞を説明する",
+      "chapter": "relative"
+     },
+     {
+      "label": "bathe の発音と意味",
+      "text": "動詞 bathe(入浴する)と名詞 bath を区別する",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Social media has also helped, as photos of their colorful wall paintings attract visitors from abroad.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Social media",
+      "ja": "ソーシャルメディアも"
+     },
+     {
+      "role": "V",
+      "en": "has also helped,",
+      "ja": "また役立ってきた"
+     },
+     {
+      "role": "M",
+      "en": "as photos of their colorful wall paintings attract visitors from abroad.",
+      "ja": "色鮮やかな壁画の写真が海外からの客を引き寄せるので",
+      "children": [
+       {
+        "role": "接",
+        "en": "as",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "photos of their colorful wall paintings",
+        "ja": "鮮やかな壁の絵を写した写真が",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their colorful wall paintings",
+          "ja": "銭湯の色彩豊かな壁画の"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "attract",
+        "ja": "引きつける"
+       },
+       {
+        "role": "O",
+        "en": "visitors from abroad",
+        "ja": "外国からの訪問者を"
+       }
+      ]
+     }
+    ],
+    "structure": "S has helped(自動詞)+ as 節(どう役立ったかの説明)。",
+    "ja": "SNSも一役買っており、銭湯の色鮮やかな壁画の写真が海外からの来訪者を引き寄せている。",
+    "points": [
+     {
+      "label": "自動詞の help",
+      "text": "目的語なしで「役に立つ」",
+      "chapter": "verb"
+     },
+     {
+      "label": "from abroad",
+      "text": "abroad は本来副詞だが、from の後ろに置ける",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters say that bathhouses serve an important social role, especially for elderly residents who live alone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that bathhouses serve an important social role, especially for elderly residents who live alone.",
+      "ja": "銭湯は、特に一人暮らしの高齢者にとって、大切な社会的役割を果たしている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "bathhouses",
+        "ja": "公衆浴場は"
+       },
+       {
+        "role": "V",
+        "en": "serve",
+        "ja": "果たす"
+       },
+       {
+        "role": "O",
+        "en": "an important social role",
+        "ja": "重要な社会的役割を"
+       },
+       {
+        "role": "M",
+        "en": "especially for elderly residents who live alone",
+        "ja": "とりわけ独居の高齢住民にとって",
+        "children": [
+         {
+          "role": "M",
+          "en": "who live alone",
+          "ja": "1人で暮らしている",
+          "note": "residents を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "who",
+            "ja": "その人たちが"
+           },
+           {
+            "role": "V",
+            "en": "live",
+            "ja": "暮らす"
+           },
+           {
+            "role": "M",
+            "en": "alone",
+            "ja": "1人で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that S V O + especially for A who …。役割が特に大きい相手を後ろに付け足す。",
+    "ja": "支持者は、銭湯は、とりわけ一人暮らしの高齢者にとって、社会的に重要な役割を担っていると言う。",
+    "points": [
+     {
+      "label": "serve a role",
+      "text": "「役割を果たす」。play a role とも言う",
+      "chapter": "verb"
+     },
+     {
+      "label": "alone",
+      "text": "「1人で」という事実。lonely(寂しい)とは違う",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "A regular visit to the local sento can give them a chance to talk with others and allows staff to notice if someone stops coming.",
+    "pattern": "第4文型(SVOO)と第5文型(SVOC)の並列",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A regular visit to the local sento",
+      "ja": "地元の銭湯への定期的な訪問は",
+      "children": [
+       {
+        "role": "M",
+        "en": "to the local sento",
+        "ja": "近所の銭湯への",
+        "note": "visit の行き先"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can give",
+      "ja": "与えることができる"
+     },
+     {
+      "role": "O1",
+      "en": "them",
+      "ja": "彼らに",
+      "note": "elderly residents"
+     },
+     {
+      "role": "O2",
+      "en": "a chance to talk with others",
+      "ja": "人と話す機会を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to talk with others",
+        "ja": "ほかの人と会話する",
+        "note": "chance を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "allows",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "staff",
+      "ja": "従業員が"
+     },
+     {
+      "role": "C",
+      "en": "to notice if someone stops coming.",
+      "ja": "誰かが来なくなったら気づくことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to notice",
+        "ja": "気づく"
+       },
+       {
+        "role": "M",
+        "en": "if someone stops coming",
+        "ja": "誰かが来なくなった場合に",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら",
+          "note": "「〜かどうか」とも読める"
+         },
+         {
+          "role": "S",
+          "en": "someone",
+          "ja": "誰かが"
+         },
+         {
+          "role": "V",
+          "en": "stops coming",
+          "ja": "来るのをやめる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 A regular visit が can give と allows の2つの動詞を持つ。allows は can の後ではなく直接主語につながるので -s が付く。",
+    "ja": "地元の銭湯に定期的に通えば、高齢者には人と話す機会ができ、また従業員は、誰かが姿を見せなくなれば気づくことができる。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "visit を主語にした文は「通うことで〜できる」と訳す",
+      "chapter": "sentence"
+     },
+     {
+      "label": "stop doing",
+      "text": "「〜するのをやめる」。stop to do(〜するために立ち止まる)と区別する",
+      "chapter": "gerund"
+     },
+     {
+      "label": "staff は集合名詞",
+      "text": "従業員全体を指し、a staff(1人の従業員)とは通常言わない",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some local governments now offer subsidies to renovate bathhouses, in the hope of keeping them open for future generations.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "some local governments",
+      "ja": "一部の自治体は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "出している"
+     },
+     {
+      "role": "O",
+      "en": "subsidies to renovate bathhouses,",
+      "ja": "銭湯を改修するための補助金を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to renovate bathhouses",
+        "ja": "浴場を改装するための",
+        "note": "subsidies の目的"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "in the hope of keeping them open for future generations.",
+      "ja": "将来の世代のために営業を続けてもらうことを期待して",
+      "children": [
+       {
+        "role": "M",
+        "en": "of keeping them open for future generations",
+        "ja": "次の世代にも開けておくという",
+        "note": "hope の中身",
+        "children": [
+         {
+          "role": "V",
+          "en": "keeping",
+          "ja": "保つこと",
+          "note": "前置詞の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "銭湯を"
+         },
+         {
+          "role": "C",
+          "en": "open",
+          "ja": "営業している状態に"
+         },
+         {
+          "role": "M",
+          "en": "for future generations",
+          "ja": "未来の世代のために"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "offer subsidies to do + in the hope of doing。keep O C「OをCのまま保つ」が中に入る。",
+    "ja": "そのため現在、銭湯を将来の世代まで残せるようにと、改修費の補助金を出す自治体もある。",
+    "points": [
+     {
+      "label": "in the hope of doing",
+      "text": "「〜することを期待して」。of の後ろは動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "keep O open",
+      "text": "open は形容詞「開いている」。「営業を続けさせる」",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ]
+ ]
+}

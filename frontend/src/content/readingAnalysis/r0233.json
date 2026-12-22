@@ -1,0 +1,914 @@
+{
+ "id": "r0233",
+ "paragraphs": [
+  [
+   {
+    "en": "When governments face divisive issues, they sometimes turn to an unusual group of advisers: randomly selected citizens.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When governments face divisive issues,",
+      "ja": "政府が意見の割れる問題に直面すると、",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "governments",
+        "ja": "政府が"
+       },
+       {
+        "role": "V",
+        "en": "face",
+        "ja": "直面する"
+       },
+       {
+        "role": "O",
+        "en": "divisive issues",
+        "ja": "対立を招く争点に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "政府は"
+     },
+     {
+      "role": "M",
+      "en": "sometimes",
+      "ja": "ときに"
+     },
+     {
+      "role": "V",
+      "en": "turn to",
+      "ja": "頼る"
+     },
+     {
+      "role": "O",
+      "en": "an unusual group of advisers:",
+      "ja": "一風変わった助言者の集まりに"
+     },
+     {
+      "role": "同格",
+      "en": "randomly selected citizens.",
+      "ja": "すなわち、無作為に選ばれた市民",
+      "note": "コロン以下が助言者の正体",
+      "children": [
+       {
+        "role": "M",
+        "en": "randomly selected",
+        "ja": "無作為に選ばれた",
+        "note": "過去分詞が citizens を前から修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節 + S turn to O: 同格。コロンで「一風変わった」の中身を明かす。",
+    "ja": "政府は、国民の意見を二分する問題に直面すると、時に変わった顔ぶれの助言者に頼る。くじで選ばれた一般市民である。",
+    "points": [
+     {
+      "label": "turn to",
+      "text": "「〜に助けを求める」。2語で1つの他動詞のように働く",
+      "chapter": "verb"
+     },
+     {
+      "label": "コロンの同格",
+      "text": "「それは何かというと」と後ろを読む",
+      "chapter": "sentence"
+     },
+     {
+      "label": "divisive",
+      "text": "divide(分ける)の形容詞形で「賛否を分ける」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "In a citizens' assembly, around one hundred people are chosen by lottery to reflect the population in terms of age, gender, and region.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a citizens' assembly,",
+      "ja": "市民議会では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "citizens'",
+        "ja": "市民の",
+        "note": "複数形の所有格はアポストロフィだけ"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "around one hundred people",
+      "ja": "約100人が"
+     },
+     {
+      "role": "V",
+      "en": "are chosen",
+      "ja": "選ばれる"
+     },
+     {
+      "role": "M",
+      "en": "by lottery",
+      "ja": "くじで"
+     },
+     {
+      "role": "M",
+      "en": "to reflect the population in terms of age, gender, and region.",
+      "ja": "年齢・性別・地域の点で国民の構成を反映するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to reflect",
+        "ja": "反映する",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "the population",
+        "ja": "人口の構成を"
+       },
+       {
+        "role": "M",
+        "en": "in terms of age, gender, and region",
+        "ja": "年齢、性、地域という点で"
+       }
+      ]
+     }
+    ],
+    "structure": "受動態の文。by lottery が方法、to reflect … が目的。",
+    "ja": "市民議会では、年齢、性別、地域の面で国民全体の縮図となるように、およそ100人がくじ引きで選ばれる。",
+    "points": [
+     {
+      "label": "in terms of",
+      "text": "「〜の観点で」。何について反映するかを限定する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "by lottery",
+      "text": "手段の by。無冠詞で「抽選で」",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Over several weekends, members hear from experts, discuss the evidence in small groups, and finally make recommendations.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over several weekends,",
+      "ja": "何回かの週末をかけて、"
+     },
+     {
+      "role": "S",
+      "en": "members",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "hear from",
+      "ja": "話を聞き"
+     },
+     {
+      "role": "O",
+      "en": "experts,",
+      "ja": "専門家から"
+     },
+     {
+      "role": "V",
+      "en": "discuss",
+      "ja": "議論し"
+     },
+     {
+      "role": "O",
+      "en": "the evidence",
+      "ja": "根拠となる資料を"
+     },
+     {
+      "role": "M",
+      "en": "in small groups,",
+      "ja": "少人数のグループで"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "finally",
+      "ja": "最後に"
+     },
+     {
+      "role": "V",
+      "en": "make",
+      "ja": "行う"
+     },
+     {
+      "role": "O",
+      "en": "recommendations.",
+      "ja": "提言を"
+     }
+    ],
+    "structure": "hear from …, discuss …, and finally make … の3つの動詞が手順の順に並ぶ。",
+    "ja": "参加者は数回の週末にわたって専門家の話を聞き、少人数に分かれて根拠を検討し、最後に提言をまとめる。",
+    "points": [
+     {
+      "label": "hear from",
+      "text": "「〜から話を聞く」。hear of(〜のことを耳にする)と区別する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "3つの動詞の並列",
+      "text": "A, B, and C の形が手順を示す",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "over",
+      "text": "「〜にわたって」。期間全体を使う",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Because members are not politicians, they do not need to worry about re-election and can focus on the issue itself.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because members are not politicians,",
+      "ja": "参加者は政治家ではないので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "members",
+        "ja": "参加者は"
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "〜ではない"
+       },
+       {
+        "role": "C",
+        "en": "politicians",
+        "ja": "政治家"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "do not need to worry about",
+      "ja": "心配する必要がない"
+     },
+     {
+      "role": "O",
+      "en": "re-election",
+      "ja": "再選を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "can focus on",
+      "ja": "集中できる"
+     },
+     {
+      "role": "O",
+      "en": "the issue itself.",
+      "ja": "問題そのものに",
+      "children": [
+       {
+        "role": "同格",
+        "en": "itself",
+        "ja": "それ自体",
+        "note": "issue を強調"
+       }
+      ]
+     }
+    ],
+    "structure": "Because 節 + they do not need to … and can …。2つの述語は否定と肯定の組。",
+    "ja": "参加者は政治家ではないので、次の選挙で当選できるかを気にする必要がなく、問題そのものに集中できる。",
+    "points": [
+     {
+      "label": "do not need to",
+      "text": "「〜しなくてよい」。don't have to と同じ",
+      "chapter": "modal"
+     },
+     {
+      "label": "強調の itself",
+      "text": "「選挙の思惑ではなく問題そのもの」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Several countries have used this approach with notable results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have used",
+      "ja": "使ってきた"
+     },
+     {
+      "role": "O",
+      "en": "this approach",
+      "ja": "この方法を"
+     },
+     {
+      "role": "M",
+      "en": "with notable results.",
+      "ja": "目立った成果をあげて"
+     }
+    ],
+    "structure": "段落の導入文。with 以下は「結果を伴って」という付帯の意味。",
+    "ja": "いくつかの国はこの手法を取り入れ、注目すべき成果をあげている。",
+    "points": [
+     {
+      "label": "with + 結果",
+      "text": "with notable results は「そして顕著な結果が出た」と訳し下ろせる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在完了(経験)",
+      "text": "これまでに使った例がある、という言い方",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In Ireland, for example, assemblies made recommendations on topics that politicians had long avoided, and some of these were later approved by voters in national referendums.",
+    "pattern": "SVO + SV(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Ireland,",
+      "ja": "アイルランドでは、"
+     },
+     {
+      "role": "接",
+      "en": "for example,",
+      "ja": "たとえば、"
+     },
+     {
+      "role": "S",
+      "en": "assemblies",
+      "ja": "市民議会は"
+     },
+     {
+      "role": "V",
+      "en": "made",
+      "ja": "行った"
+     },
+     {
+      "role": "O",
+      "en": "recommendations",
+      "ja": "提言を"
+     },
+     {
+      "role": "M",
+      "en": "on topics that politicians had long avoided,",
+      "ja": "政治家が長く避けてきた話題について",
+      "children": [
+       {
+        "role": "M",
+        "en": "that politicians had long avoided",
+        "ja": "政治家がずっと避けてきた",
+        "note": "topics を修飾(目的格の関係代名詞)",
+        "children": [
+         {
+          "role": "S",
+          "en": "politicians",
+          "ja": "政治家が"
+         },
+         {
+          "role": "V",
+          "en": "had long avoided",
+          "ja": "長らく避けてきた",
+          "note": "過去完了"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some of these",
+      "ja": "これらの一部は"
+     },
+     {
+      "role": "V",
+      "en": "were later approved",
+      "ja": "後に承認された"
+     },
+     {
+      "role": "M",
+      "en": "by voters in national referendums.",
+      "ja": "国民投票で有権者によって",
+      "children": [
+       {
+        "role": "M",
+        "en": "in national referendums",
+        "ja": "全国的な住民投票で"
+       }
+      ]
+     }
+    ],
+    "structure": "made recommendations on topics [that …] , and some of these were approved。these は recommendations を指す。",
+    "ja": "たとえばアイルランドでは、市民議会が、政治家が長年避けてきた問題について提言を行い、その一部は後に国民投票で有権者の承認を得た。",
+    "points": [
+     {
+      "label": "過去完了(継続)",
+      "text": "had long avoided は、議会が提言する時点までずっと避けていたこと",
+      "chapter": "tense"
+     },
+     {
+      "label": "受動態と by",
+      "text": "approved by voters。誰が認めたかが重要なので by を示す",
+      "chapter": "voice"
+     },
+     {
+      "label": "referendum の複数形",
+      "text": "referendums または referenda",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Observers were surprised that people with very different views were often able to find common ground after spending time listening to one another.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Observers",
+      "ja": "観察した人々は"
+     },
+     {
+      "role": "V",
+      "en": "were surprised",
+      "ja": "驚いた"
+     },
+     {
+      "role": "M",
+      "en": "that people with very different views were often able to find common ground after spending time listening to one another.",
+      "ja": "考えの大きく異なる人々が、互いの話に耳を傾ける時間を持った後では、しばしば共通点を見つけられたことに",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということに",
+        "note": "感情の原因を示す"
+       },
+       {
+        "role": "S",
+        "en": "people with very different views",
+        "ja": "考えが大きく違う人たちが",
+        "children": [
+         {
+          "role": "M",
+          "en": "with very different views",
+          "ja": "非常に異なる意見を持つ",
+          "note": "people を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "were often able to find",
+        "ja": "しばしば見つけることができた"
+       },
+       {
+        "role": "O",
+        "en": "common ground",
+        "ja": "合意できる点を"
+       },
+       {
+        "role": "M",
+        "en": "after spending time listening to one another",
+        "ja": "互いに耳を傾けて時間を過ごした後で",
+        "children": [
+         {
+          "role": "V",
+          "en": "spending",
+          "ja": "費やすこと",
+          "note": "after の後の動名詞"
+         },
+         {
+          "role": "O",
+          "en": "time",
+          "ja": "時間を"
+         },
+         {
+          "role": "M",
+          "en": "listening to one another",
+          "ja": "互いの話を聞くことに",
+          "note": "spend time doing"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S were surprised + that 節(驚きの原因)。surprised を補語の形容詞と見て、were surprised を述語にまとめている。that 節の中は after 以下が長い。",
+    "ja": "意見の大きく違う人どうしでも、時間をかけて互いの話を聞いた後には、歩み寄れる点を見いだせることが多く、観察者たちはこれに驚いた。",
+    "points": [
+     {
+      "label": "感情の形容詞 + that",
+      "text": "be surprised that …「〜ということに驚く」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "spend time doing",
+      "text": "「〜して時間を過ごす」。to listen ではなく listening",
+      "chapter": "participle"
+     },
+     {
+      "label": "one another",
+      "text": "3人以上の「お互い」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Nevertheless, citizens' assemblies have their limits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Nevertheless,",
+      "ja": "とはいえ、"
+     },
+     {
+      "role": "S",
+      "en": "citizens' assemblies",
+      "ja": "市民議会には"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "their limits.",
+      "ja": "それなりの限界が"
+     }
+    ],
+    "structure": "主題文。have their limits は「限界がある」という決まった言い方。",
+    "ja": "それでも、市民議会には限界もある。",
+    "points": [
+     {
+      "label": "have one's limits",
+      "text": "one's は主語に合わせる。ここは their",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "nevertheless",
+      "text": "成果を認めた上で反対の内容を出す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Their recommendations are usually not legally binding, so governments can simply ignore them.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their recommendations",
+      "ja": "その提言は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "usually not legally binding,",
+      "ja": "通常、法的拘束力がない",
+      "children": [
+       {
+        "role": "M",
+        "en": "legally",
+        "ja": "法的に"
+       },
+       {
+        "role": "C",
+        "en": "binding",
+        "ja": "拘束力のある",
+        "note": "形容詞化した現在分詞"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "can simply ignore",
+      "ja": "単に無視できる"
+     },
+     {
+      "role": "O",
+      "en": "them.",
+      "ja": "それらを"
+     }
+    ],
+    "structure": "so は結果。them は recommendations を指す。",
+    "ja": "提言にはふつう法的な拘束力がないため、政府はあっさり無視することもできる。",
+    "points": [
+     {
+      "label": "binding",
+      "text": "bind(縛る)から「守る義務を生じさせる」",
+      "chapter": "participle"
+     },
+     {
+      "label": "simply",
+      "text": "「ただそのまま」。何の手続きもなく無視できるという強調",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some critics also argue that a small group, however carefully chosen, should not shape policy for millions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some critics",
+      "ja": "一部の批判者は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that a small group, however carefully chosen, should not shape policy for millions.",
+      "ja": "少人数の集団は、どれほど慎重に選ばれても、何百万人もの政策を形づくるべきではない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a small group",
+        "ja": "小さな集団は"
+       },
+       {
+        "role": "M",
+        "en": "however carefully chosen",
+        "ja": "どれほど念入りに選ばれたとしても",
+        "note": "譲歩の挿入",
+        "children": [
+         {
+          "role": "M",
+          "en": "however carefully",
+          "ja": "どれほど慎重に"
+         },
+         {
+          "role": "V",
+          "en": "chosen",
+          "ja": "選ばれた",
+          "note": "it is が省略された形"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "should not shape",
+        "ja": "形作るべきではない"
+       },
+       {
+        "role": "O",
+        "en": "policy",
+        "ja": "政策を"
+       },
+       {
+        "role": "M",
+        "en": "for millions",
+        "ja": "何百万人のための"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の S と V の間に however … chosen(= however carefully it is chosen)が割り込む。",
+    "ja": "また、どれほど慎重に選んだとしても、少人数の集団が何百万人もの人に関わる政策を左右すべきではないと主張する批判者もいる。",
+    "points": [
+     {
+      "label": "however + 副詞",
+      "text": "「どんなに〜でも」。however の直後に形容詞・副詞を置く",
+      "chapter": "relative"
+     },
+     {
+      "label": "分詞の省略節",
+      "text": "however carefully chosen は it is が省かれている",
+      "chapter": "participle"
+     },
+     {
+      "label": "millions",
+      "text": "後ろの people を省いて「何百万もの人々」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For these reasons, experts suggest that assemblies work best when governments commit in advance to how they will respond to the recommendations before the process begins.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For these reasons,",
+      "ja": "これらの理由から、"
+     },
+     {
+      "role": "S",
+      "en": "experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提言している"
+     },
+     {
+      "role": "O",
+      "en": "that assemblies work best when governments commit in advance to how they will respond to the recommendations before the process begins.",
+      "ja": "市民議会は、手続きが始まる前に政府が提言への対応の仕方を前もって約束するときに最もうまくいく、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "assemblies",
+        "ja": "市民議会は"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "機能する"
+       },
+       {
+        "role": "M",
+        "en": "best",
+        "ja": "最もよく"
+       },
+       {
+        "role": "M",
+        "en": "when governments commit in advance to how they will respond to the recommendations",
+        "ja": "政府が提言にどう応じるかを事前に約束するときに",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "〜のとき"
+         },
+         {
+          "role": "S",
+          "en": "governments",
+          "ja": "政府が"
+         },
+         {
+          "role": "V",
+          "en": "commit",
+          "ja": "約束する"
+         },
+         {
+          "role": "M",
+          "en": "in advance",
+          "ja": "前もって"
+         },
+         {
+          "role": "O",
+          "en": "to how they will respond to the recommendations",
+          "ja": "提言にどう対応するかについて",
+          "note": "commit to + 間接疑問",
+          "children": [
+           {
+            "role": "M",
+            "en": "how",
+            "ja": "どのように"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "政府が"
+           },
+           {
+            "role": "V",
+            "en": "will respond to",
+            "ja": "応じる"
+           },
+           {
+            "role": "O",
+            "en": "the recommendations",
+            "ja": "勧告に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "before the process begins",
+        "ja": "手続きが始まる前に",
+        "children": [
+         {
+          "role": "接",
+          "en": "before",
+          "ja": "〜する前に"
+         },
+         {
+          "role": "S",
+          "en": "the process",
+          "ja": "手続きが"
+         },
+         {
+          "role": "V",
+          "en": "begins",
+          "ja": "始まる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest that S work best when S commit to how …, before …。suggest はここでは「示唆する」なので work は直説法。",
+    "ja": "こうした理由から専門家は、市民議会が最も力を発揮するのは、手続きが始まる前に、提言にどう対応するかを政府があらかじめ約束している場合だとしている。",
+    "points": [
+     {
+      "label": "suggest の意味と法",
+      "text": "「〜だろうと示す」の意味なら that 節は現在形",
+      "chapter": "mood"
+     },
+     {
+      "label": "commit to",
+      "text": "to は前置詞で、後ろに how 節という名詞のかたまりがくる",
+      "chapter": "preposition"
+     },
+     {
+      "label": "when 節の will",
+      "text": "how they will respond は「どう対応するつもりか」という間接疑問なので will が使える",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ]
+ ]
+}

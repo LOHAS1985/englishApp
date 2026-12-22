@@ -1,0 +1,680 @@
+{
+ "id": "r0341",
+ "paragraphs": [
+  [
+   {
+    "en": "Tea is now one of the most popular drinks in the world, but in Europe it was once a rare luxury.",
+    "pattern": "SVC + SVC の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tea",
+      "ja": "お茶は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "C",
+      "en": "one of the most popular drinks in the world,",
+      "ja": "世界で最も人気のある飲み物の1つ",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the most popular drinks in the world",
+        "ja": "世界で最も人気のある飲み物のうちの",
+        "note": "one を修飾"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "M",
+      "en": "in Europe",
+      "ja": "ヨーロッパでは"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "tea を指す"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "M",
+      "en": "once",
+      "ja": "かつては"
+     },
+     {
+      "role": "C",
+      "en": "a rare luxury.",
+      "ja": "めったに手に入らないぜいたく品"
+     }
+    ],
+    "structure": "now(今)と once(昔)が対比の目印。but の前後で現在形と過去形が切り替わる。",
+    "ja": "お茶は今でこそ世界有数の人気の飲み物だが、かつてヨーロッパではめったに手に入らないぜいたく品だった。",
+    "points": [
+     {
+      "label": "one of the + 最上級 + 複数名詞",
+      "text": "「最も〜なものの1つ」。drinks は必ず複数形",
+      "chapter": "comparison"
+     },
+     {
+      "label": "once",
+      "text": "ここでは「一度」ではなく「かつて」。過去形と一緒に使う",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Merchants first brought tea leaves to England in the 1600s, and teapots and cups made of fine porcelain were sold at high prices.",
+    "pattern": "SVO + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Merchants",
+      "ja": "商人が"
+     },
+     {
+      "role": "M",
+      "en": "first",
+      "ja": "初めて"
+     },
+     {
+      "role": "V",
+      "en": "brought",
+      "ja": "持ち込んだ"
+     },
+     {
+      "role": "O",
+      "en": "tea leaves",
+      "ja": "茶葉を"
+     },
+     {
+      "role": "M",
+      "en": "to England",
+      "ja": "イングランドへ"
+     },
+     {
+      "role": "M",
+      "en": "in the 1600s,",
+      "ja": "1600年代に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "teapots and cups made of fine porcelain",
+      "ja": "上質な磁器製のティーポットやカップは",
+      "children": [
+       {
+        "role": "M",
+        "en": "made of fine porcelain",
+        "ja": "上質な磁器で作られた",
+        "note": "teapots and cups を後ろから修飾する過去分詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were sold",
+      "ja": "売られた"
+     },
+     {
+      "role": "M",
+      "en": "at high prices.",
+      "ja": "高い値段で"
+     }
+    ],
+    "structure": "後半の主語は made of ... まで。made を述語動詞と読まず、本当の動詞 were sold を見つける。",
+    "ja": "1600年代に商人が初めて茶葉をイングランドに持ち込み、上質な磁器のティーポットやカップは高値で売られた。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "cups made of ~ は「〜でできたカップ」。(which were) made と補える",
+      "chapter": "participle"
+     },
+     {
+      "label": "at a price",
+      "text": "値段を表すときは at。at high prices で「高値で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Only wealthy households could afford them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Only wealthy households",
+      "ja": "裕福な家庭だけが"
+     },
+     {
+      "role": "V",
+      "en": "could afford",
+      "ja": "買う余裕があった"
+     },
+     {
+      "role": "O",
+      "en": "them.",
+      "ja": "それらを"
+     }
+    ],
+    "structure": "Only が主語にかかる短い文。them は前の文の茶葉や茶器。",
+    "ja": "それらを買えるのは裕福な家庭だけだった。",
+    "points": [
+     {
+      "label": "can afford",
+      "text": "「(金銭的に)〜する余裕がある」。否定や only とともによく使う",
+      "chapter": "modal"
+     },
+     {
+      "label": "主語につく only",
+      "text": "only A で「Aだけが」。語順は肯定文のままで倒置しない",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Over time, tea became cheaper and more common, and many people gave up coffee and took up tea instead.",
+    "pattern": "SVC + SVO の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Over time,",
+      "ja": "時がたつにつれて、"
+     },
+     {
+      "role": "S",
+      "en": "tea",
+      "ja": "お茶は"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "cheaper and more common,",
+      "ja": "より安く、より身近に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人が"
+     },
+     {
+      "role": "V",
+      "en": "gave up",
+      "ja": "やめた"
+     },
+     {
+      "role": "O",
+      "en": "coffee",
+      "ja": "コーヒーを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "took up",
+      "ja": "始めた・取り入れた"
+     },
+     {
+      "role": "O",
+      "en": "tea",
+      "ja": "お茶を"
+     },
+     {
+      "role": "M",
+      "en": "instead.",
+      "ja": "代わりに"
+     }
+    ],
+    "structure": "後半は many people を共通の主語にして gave up と took up の2つの動詞が並ぶ。",
+    "ja": "時とともにお茶は安く身近になり、多くの人がコーヒーをやめてお茶を飲むようになった。",
+    "points": [
+     {
+      "label": "give up と take up",
+      "text": "give up は「やめる」、take up は「(習慣や趣味を)始める」。対になる句動詞",
+      "chapter": "verb"
+     },
+     {
+      "label": "比較級の並列",
+      "text": "cheaper(-er 型)と more common(more 型)を and でつなぐ",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "For many years, the East India Company was in charge of the trade between Asia and Britain.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For many years,",
+      "ja": "長年の間、"
+     },
+     {
+      "role": "S",
+      "en": "the East India Company",
+      "ja": "東インド会社が"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "in charge of the trade between Asia and Britain.",
+      "ja": "アジアと英国の間の貿易を担当して",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the trade",
+        "ja": "貿易を",
+        "note": "in charge of の目的語"
+       },
+       {
+        "role": "M",
+        "en": "between Asia and Britain",
+        "ja": "アジアと英国の間の",
+        "note": "trade を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "in charge of ~ がまとまって補語の働き。between A and B は trade にかかる。",
+    "ja": "長い間、アジアと英国との貿易は東インド会社が取り仕切っていた。",
+    "points": [
+     {
+      "label": "in charge of",
+      "text": "「〜を担当して・管理して」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "固有名詞と the",
+      "text": "the East India Company のような会社・組織名には the がつくことがある",
+      "chapter": "article"
+     }
+    ]
+   },
+   {
+    "en": "Tea houses in London also became popular places where people met to talk about news and business.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tea houses in London",
+      "ja": "ロンドンの喫茶店は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in London",
+        "ja": "ロンドンにある",
+        "note": "Tea houses を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "became",
+      "ja": "なった"
+     },
+     {
+      "role": "C",
+      "en": "popular places where people met to talk about news and business.",
+      "ja": "人々がニュースや商売の話をするために集まる人気の場所に",
+      "children": [
+       {
+        "role": "M",
+        "en": "where people met to talk about news and business",
+        "ja": "人々が情報や仕事の話をしに集まった",
+        "note": "places を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "M",
+          "en": "where",
+          "ja": "そこで"
+         },
+         {
+          "role": "S",
+          "en": "people",
+          "ja": "人々が"
+         },
+         {
+          "role": "V",
+          "en": "met",
+          "ja": "集まった"
+         },
+         {
+          "role": "M",
+          "en": "to talk about news and business",
+          "ja": "ニュースや商売について話すために",
+          "note": "目的の不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の popular places に where 節が後ろからかかる。met は「会った・集まった」(目的語なし)。",
+    "ja": "ロンドンの喫茶店も、人々が集まってニュースや商売の話をする人気の場所になった。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "場所を表す先行詞を修飾し、節の中は文として欠けがない",
+      "chapter": "relative"
+     },
+     {
+      "label": "目的を表す不定詞",
+      "text": "to talk about は「話すために」と met を修飾する",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Today, afternoon tea is a famous custom in Britain.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Today,",
+      "ja": "今日では、"
+     },
+     {
+      "role": "S",
+      "en": "afternoon tea",
+      "ja": "アフタヌーンティーは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a famous custom in Britain.",
+      "ja": "英国の有名な習慣",
+      "children": [
+       {
+        "role": "M",
+        "en": "in Britain",
+        "ja": "英国の",
+        "note": "custom を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "第3段落の話題を示す単文。文頭の Today が過去の話から現在への切り替え。",
+    "ja": "今日、アフタヌーンティーは英国の有名な習慣となっている。",
+    "points": [
+     {
+      "label": "現在形(現在の習慣・事実)",
+      "text": "is は今も変わらず成り立つ事実",
+      "chapter": "tense"
+     },
+     {
+      "label": "custom",
+      "text": "社会の「習慣・慣習」。個人の癖は habit",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Many hotels serve small sandwiches and cakes with a pot of tea, and visitors from around the world enjoy it.",
+    "pattern": "SVO + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many hotels",
+      "ja": "多くのホテルが"
+     },
+     {
+      "role": "V",
+      "en": "serve",
+      "ja": "出している"
+     },
+     {
+      "role": "O",
+      "en": "small sandwiches and cakes",
+      "ja": "小さなサンドイッチとケーキを"
+     },
+     {
+      "role": "M",
+      "en": "with a pot of tea,",
+      "ja": "ポット1杯のお茶と一緒に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of tea",
+        "ja": "お茶の",
+        "note": "a pot of で数え方を示す"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "visitors from around the world",
+      "ja": "世界中からの訪問者が",
+      "children": [
+       {
+        "role": "M",
+        "en": "from around the world",
+        "ja": "世界各地から来た",
+        "note": "visitors を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "enjoy",
+      "ja": "楽しむ"
+     },
+     {
+      "role": "O",
+      "en": "it.",
+      "ja": "それを",
+      "note": "afternoon tea を指す"
+     }
+    ],
+    "structure": "and の後で主語が visitors に変わる。it は個々の食べ物ではなくアフタヌーンティー全体。",
+    "ja": "多くのホテルがお茶のポットに小さなサンドイッチやケーキを添えて出し、世界中の観光客がそれを楽しんでいる。",
+    "points": [
+     {
+      "label": "from around the world",
+      "text": "前置詞 from の後ろに around the world という句が続き「世界各地から」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "a pot of",
+      "text": "tea は不可算名詞なので容器を使って数える",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Tea is also an important part of British culture, which shows how a foreign drink can become a national tradition.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tea",
+      "ja": "お茶は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "an important part of British culture,",
+      "ja": "英国文化の重要な一部",
+      "children": [
+       {
+        "role": "M",
+        "en": "of British culture",
+        "ja": "英国文化の",
+        "note": "part を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which shows how a foreign drink can become a national tradition.",
+      "ja": "そしてそれは、外国の飲み物がいかに国の伝統になりうるかを示している",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体を受ける"
+       },
+       {
+        "role": "V",
+        "en": "shows",
+        "ja": "示している"
+       },
+       {
+        "role": "O",
+        "en": "how a foreign drink can become a national tradition",
+        "ja": "外国の飲み物がどうやって国の伝統になれるか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "a foreign drink",
+          "ja": "外国の飲み物が"
+         },
+         {
+          "role": "V",
+          "en": "can become",
+          "ja": "なりうる"
+         },
+         {
+          "role": "C",
+          "en": "a national tradition",
+          "ja": "国民的な伝統に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は culture だけでなく「お茶が英国文化の一部であること」全体を受ける。shows の目的語は how の節。",
+    "ja": "お茶は英国文化の大切な一部でもあり、外国の飲み物が国の伝統にまでなりうることを物語っている。",
+    "points": [
+     {
+      "label": "前の内容を指す which",
+      "text": "「そしてそのことは」と訳す。非制限用法でのみ可能",
+      "chapter": "relative"
+     },
+     {
+      "label": "how + S + V",
+      "text": "「どのようにSがVするか」または「SがVする様子」。疑問文の語順にしない",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Some families still follow this custom at weekends.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some families",
+      "ja": "一部の家庭は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "今でも"
+     },
+     {
+      "role": "V",
+      "en": "follow",
+      "ja": "守っている"
+     },
+     {
+      "role": "O",
+      "en": "this custom",
+      "ja": "この習慣を"
+     },
+     {
+      "role": "M",
+      "en": "at weekends.",
+      "ja": "週末に"
+     }
+    ],
+    "structure": "単文。this custom は afternoon tea を指す。",
+    "ja": "今でも週末にはこの習慣を守っている家庭もある。",
+    "points": [
+     {
+      "label": "follow a custom",
+      "text": "follow は「ついて行く」から広がって「(習慣や規則に)従う」",
+      "chapter": "verb"
+     },
+     {
+      "label": "at weekends",
+      "text": "英国式の言い方。米国式では on weekends",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

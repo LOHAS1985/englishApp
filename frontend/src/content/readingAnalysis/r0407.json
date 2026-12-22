@@ -1,0 +1,874 @@
+{
+ "id": "r0407",
+ "paragraphs": [
+  [
+   {
+    "en": "For much of their history, museums were places where valuable objects were stored and shown to the public in glass cases.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For much of their history,",
+      "ja": "その歴史の大部分で"
+     },
+     {
+      "role": "S",
+      "en": "museums",
+      "ja": "博物館は"
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "だった"
+     },
+     {
+      "role": "C",
+      "en": "places where valuable objects were stored and shown to the public in glass cases.",
+      "ja": "貴重な品がガラスケースに保管され一般に展示される場所",
+      "children": [
+       {
+        "role": "M",
+        "en": "where valuable objects were stored and shown to the public in glass cases",
+        "ja": "貴重な品がしまわれ見せられていた",
+        "note": "places を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "M",
+          "en": "where",
+          "ja": "そこで"
+         },
+         {
+          "role": "S",
+          "en": "valuable objects",
+          "ja": "貴重な品々が"
+         },
+         {
+          "role": "V",
+          "en": "were stored and shown",
+          "ja": "保管され展示されていた",
+          "note": "were が2つの過去分詞にかかる"
+         },
+         {
+          "role": "M",
+          "en": "to the public",
+          "ja": "一般の人々に"
+         },
+         {
+          "role": "M",
+          "en": "in glass cases",
+          "ja": "ガラスケースに入れて"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の places に where 節がかかる。stored and shown は were を共有する。",
+    "ja": "博物館は長い歴史の大半において、貴重な品をガラスケースに入れて保管し、人々に見せる場所だった。",
+    "points": [
+     {
+      "label": "関係副詞 where",
+      "text": "places を先行詞にし、節の中は完全な受動態の文",
+      "chapter": "relative"
+     },
+     {
+      "label": "much of",
+      "text": "「〜の大部分」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Visitors were expected to look quietly and learn from the labels.",
+    "pattern": "第2文型(SVC)(expect O to do の受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Visitors",
+      "ja": "来館者は"
+     },
+     {
+      "role": "V",
+      "en": "were expected",
+      "ja": "期待されていた"
+     },
+     {
+      "role": "C",
+      "en": "to look quietly and learn from the labels.",
+      "ja": "静かに見て、説明書きから学ぶことを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to look",
+        "ja": "見ること"
+       },
+       {
+        "role": "M",
+        "en": "quietly",
+        "ja": "静かに"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "学ぶこと",
+        "note": "to が省略された2つ目の不定詞"
+       },
+       {
+        "role": "M",
+        "en": "from the labels",
+        "ja": "説明札から"
+       }
+      ]
+     }
+    ],
+    "structure": "to look ... and (to) learn と不定詞が並ぶ。",
+    "ja": "来館者は静かに眺め、説明の札から学ぶものとされていた。",
+    "points": [
+     {
+      "label": "be expected to do",
+      "text": "「〜することになっている」。暗黙の決まりを表す",
+      "chapter": "voice"
+     },
+     {
+      "label": "label",
+      "text": "展示品の「説明の札」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In recent decades, however, many museums have rethought this role, shifting from places to look at objects to places to experience and discuss them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent decades,",
+      "ja": "ここ数十年で"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "many museums",
+      "ja": "多くの博物館は"
+     },
+     {
+      "role": "V",
+      "en": "have rethought",
+      "ja": "考え直してきた"
+     },
+     {
+      "role": "O",
+      "en": "this role,",
+      "ja": "この役割を"
+     },
+     {
+      "role": "M",
+      "en": "shifting from places to look at objects to places to experience and discuss them.",
+      "ja": "物を見る場所から、体験し語り合う場所へと移りながら",
+      "children": [
+       {
+        "role": "V",
+        "en": "shifting",
+        "ja": "移りながら",
+        "note": "付帯状況の分詞構文"
+       },
+       {
+        "role": "M",
+        "en": "from places to look at objects",
+        "ja": "物を見るための場所から",
+        "children": [
+         {
+          "role": "M",
+          "en": "to look at objects",
+          "ja": "展示品を見るための",
+          "note": "places を修飾する不定詞"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "to places to experience and discuss them",
+        "ja": "体験し議論するための場所へ",
+        "children": [
+         {
+          "role": "M",
+          "en": "to experience and discuss them",
+          "ja": "それらを体験し話し合うための",
+          "note": "places を修飾。them = objects"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "shift from A to B の A・B がどちらも「places to do」。to が前置詞と不定詞で何度も出るので、from と組む to を見分ける。",
+    "ja": "しかしここ数十年で、多くの博物館はこの役割を見直し、品を見る場所から、品を体験し、語り合う場所へと変わってきた。",
+    "points": [
+     {
+      "label": "shift from A to B",
+      "text": "「AからBへ移る」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "形容詞的用法の不定詞",
+      "text": "places to do は「〜するための場所」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "rethink",
+      "text": "re-(再び)+think。過去分詞は rethought",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Instead of presenting a single authoritative story, they now invite visitors to take part.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of presenting a single authoritative story,",
+      "ja": "唯一の権威ある物語を示す代わりに",
+      "children": [
+       {
+        "role": "接",
+        "en": "Instead of",
+        "ja": "〜の代わりに"
+       },
+       {
+        "role": "V",
+        "en": "presenting",
+        "ja": "提示すること"
+       },
+       {
+        "role": "O",
+        "en": "a single authoritative story",
+        "ja": "1つの権威ある説明を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "博物館は"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "invite",
+      "ja": "促す"
+     },
+     {
+      "role": "O",
+      "en": "visitors",
+      "ja": "来館者に"
+     },
+     {
+      "role": "C",
+      "en": "to take part.",
+      "ja": "参加するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to take part",
+        "ja": "参加すること"
+       }
+      ]
+     }
+    ],
+    "structure": "Instead of ~ の前置き+invite O to do。",
+    "ja": "今では、権威ある唯一の解説を示すのではなく、来館者に参加を呼びかけている。",
+    "points": [
+     {
+      "label": "invite O to do",
+      "text": "「Oに〜するよう誘う・促す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "take part",
+      "text": "「参加する」。in を付けると参加先を示せる",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One example is the growing use of interactive displays.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One example",
+      "ja": "その一例は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "the growing use of interactive displays.",
+      "ja": "体験型展示の利用が増えていること",
+      "children": [
+       {
+        "role": "M",
+        "en": "growing",
+        "ja": "増えつつある",
+        "note": "use を前から修飾する現在分詞"
+       },
+       {
+        "role": "M",
+        "en": "of interactive displays",
+        "ja": "対話型の展示の",
+        "note": "use の目的語"
+       }
+      ]
+     }
+    ],
+    "structure": "第2段落の導入の短い文。",
+    "ja": "その一例が、体験型展示がますます使われるようになっていることだ。",
+    "points": [
+     {
+      "label": "growing",
+      "text": "「増えている」という意味の現在分詞が名詞を修飾する",
+      "chapter": "participle"
+     },
+     {
+      "label": "interactive",
+      "text": "inter-(相互)+active。見る人の操作に反応する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A visitor to a science museum may be encouraged to touch a model rather than simply look at it, so that the idea may stay in memory longer.",
+    "pattern": "第2文型(SVC)(encourage O to do の受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A visitor to a science museum",
+      "ja": "科学博物館の来館者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "to a science museum",
+        "ja": "科学館を訪れる",
+        "note": "visitor の訪問先は to で示す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may be encouraged",
+      "ja": "勧められることがある"
+     },
+     {
+      "role": "C",
+      "en": "to touch a model rather than simply look at it,",
+      "ja": "ただ見るのではなく模型に触るように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to touch",
+        "ja": "触ること"
+       },
+       {
+        "role": "O",
+        "en": "a model",
+        "ja": "模型を"
+       },
+       {
+        "role": "M",
+        "en": "rather than simply look at it",
+        "ja": "単に眺めるのではなく",
+        "note": "look は to を省いた原形"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the idea may stay in memory longer.",
+      "ja": "内容がより長く記憶に残るように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように",
+        "note": "目的を表す"
+       },
+       {
+        "role": "S",
+        "en": "the idea",
+        "ja": "その考えが"
+       },
+       {
+        "role": "V",
+        "en": "may stay",
+        "ja": "残る"
+       },
+       {
+        "role": "M",
+        "en": "in memory",
+        "ja": "記憶の中に"
+       },
+       {
+        "role": "M",
+        "en": "longer",
+        "ja": "より長く"
+       }
+      ]
+     }
+    ],
+    "structure": "be encouraged to A rather than B の形。so that ... may は目的。",
+    "ja": "科学博物館の来館者は、内容がより長く記憶に残るように、模型をただ眺めるのではなく触ってみるよう促されることがある。",
+    "points": [
+     {
+      "label": "rather than + 原形",
+      "text": "不定詞と比べるときは to を省いた動詞を続けることが多い",
+      "chapter": "comparison"
+     },
+     {
+      "label": "so that ... may",
+      "text": "「〜するように」。目的の節で may や can を使う",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a visitor to",
+      "text": "「〜への訪問者」は of ではなく to",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Other museums ask local residents to contribute stories or photographs, so that the exhibition reflects the community it serves.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other museums",
+      "ja": "ほかの博物館は"
+     },
+     {
+      "role": "V",
+      "en": "ask",
+      "ja": "依頼する"
+     },
+     {
+      "role": "O",
+      "en": "local residents",
+      "ja": "地元の住民に"
+     },
+     {
+      "role": "C",
+      "en": "to contribute stories or photographs,",
+      "ja": "話や写真を提供するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to contribute",
+        "ja": "寄せること"
+       },
+       {
+        "role": "O",
+        "en": "stories or photographs",
+        "ja": "思い出話や写真を"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "so that the exhibition reflects the community it serves.",
+      "ja": "展示がその地域社会を映し出すように",
+      "children": [
+       {
+        "role": "接",
+        "en": "so that",
+        "ja": "〜するように"
+       },
+       {
+        "role": "S",
+        "en": "the exhibition",
+        "ja": "展示が"
+       },
+       {
+        "role": "V",
+        "en": "reflects",
+        "ja": "反映する"
+       },
+       {
+        "role": "O",
+        "en": "the community it serves",
+        "ja": "博物館が役立っている地域社会を",
+        "children": [
+         {
+          "role": "M",
+          "en": "it serves",
+          "ja": "それが奉仕する",
+          "note": "community を修飾。目的格の関係代名詞の省略",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "博物館が"
+           },
+           {
+            "role": "V",
+            "en": "serves",
+            "ja": "役に立つ"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "ask O to do に so that の目的の節。the community の後ろに関係代名詞が省略されている。",
+    "ja": "ほかの博物館では、展示が自分たちの地域の姿を映し出すように、地元の住民に思い出話や写真の提供を依頼している。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "the community (that) it serves",
+      "chapter": "relative"
+     },
+     {
+      "label": "serve",
+      "text": "「(地域の人々の)ために働く・役立つ」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics worry that this trend could turn museums into entertainment centers and weaken their educational mission.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "V",
+      "en": "worry",
+      "ja": "心配する"
+     },
+     {
+      "role": "O",
+      "en": "that this trend could turn museums into entertainment centers and weaken their educational mission.",
+      "ja": "この傾向が博物館を娯楽施設に変え、教育の使命を弱めうると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this trend",
+        "ja": "この流れは"
+       },
+       {
+        "role": "V",
+        "en": "could turn",
+        "ja": "変えるおそれがある"
+       },
+       {
+        "role": "O",
+        "en": "museums",
+        "ja": "博物館を"
+       },
+       {
+        "role": "M",
+        "en": "into entertainment centers",
+        "ja": "娯楽の場に"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "weaken",
+        "ja": "弱める",
+        "note": "could が共通にかかる"
+       },
+       {
+        "role": "O",
+        "en": "their educational mission",
+        "ja": "その教育的な使命を"
+       }
+      ]
+     }
+    ],
+    "structure": "that 節の could は turn と weaken の両方にかかる。",
+    "ja": "批判派は、この流れによって博物館が娯楽施設になり、教育という使命が薄れるのではないかと懸念している。",
+    "points": [
+     {
+      "label": "turn A into B",
+      "text": "「AをBに変える」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "懸念の could",
+      "text": "「〜しかねない」と可能性を心配する",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Supporters reply that engagement and learning are not opposites.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "reply",
+      "ja": "反論する"
+     },
+     {
+      "role": "O",
+      "en": "that engagement and learning are not opposites.",
+      "ja": "参加と学びは対立するものではないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "engagement and learning",
+        "ja": "関わることと学ぶことは"
+       },
+       {
+        "role": "V",
+        "en": "are not",
+        "ja": "ではない"
+       },
+       {
+        "role": "C",
+        "en": "opposites",
+        "ja": "正反対のもの"
+       }
+      ]
+     }
+    ],
+    "structure": "reply that ~ で「〜と答える」。",
+    "ja": "これに対して支持者は、夢中になって参加することと学ぶことは相反しないと答える。",
+    "points": [
+     {
+      "label": "engagement",
+      "text": "「関わり・熱心な参加」。婚約の意味もある",
+      "chapter": "noun"
+     },
+     {
+      "label": "opposite(名詞)",
+      "text": "「正反対のもの」。可算名詞",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Visitors who are interested are more likely to remember what they see, and so they are more likely to take away what they learn.",
+    "pattern": "SVO + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Visitors who are interested",
+      "ja": "興味を持った来館者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are interested",
+        "ja": "関心を持った",
+        "note": "Visitors を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人は"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "interested",
+          "ja": "興味がある"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are more likely to remember",
+      "ja": "覚えている可能性がより高い"
+     },
+     {
+      "role": "O",
+      "en": "what they see,",
+      "ja": "目にするものを",
+      "children": [
+       {
+        "role": "O",
+        "en": "what",
+        "ja": "〜するもの",
+        "note": "see の目的語を兼ねる"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "see",
+        "ja": "見る"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "are more likely to take away",
+      "ja": "持ち帰る可能性がより高い"
+     },
+     {
+      "role": "O",
+      "en": "what they learn.",
+      "ja": "学んだことを",
+      "children": [
+       {
+        "role": "O",
+        "en": "what",
+        "ja": "〜こと",
+        "note": "learn の目的語"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らが"
+       },
+       {
+        "role": "V",
+        "en": "learn",
+        "ja": "学ぶ"
+       }
+      ]
+     }
+    ],
+    "structure": "be more likely to do が2回繰り返される。what節はそれぞれの目的語。",
+    "ja": "興味を持った来館者は見たものを覚えていやすく、そのため学んだことを持ち帰りやすい。",
+    "points": [
+     {
+      "label": "what 節(関係代名詞)",
+      "text": "what they see は「彼らが見るもの」",
+      "chapter": "relative"
+     },
+     {
+      "label": "take away",
+      "text": "ここでは「(知識として)持ち帰る」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The challenge for museums is to keep this balance between enjoyment and serious scholarship.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The challenge for museums",
+      "ja": "博物館の課題は",
+      "children": [
+       {
+        "role": "M",
+        "en": "for museums",
+        "ja": "博物館にとっての"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "to keep this balance between enjoyment and serious scholarship.",
+      "ja": "楽しさと本格的な学問の間のこの釣り合いを保つこと",
+      "children": [
+       {
+        "role": "V",
+        "en": "to keep",
+        "ja": "保つこと",
+        "note": "補語になる名詞的用法"
+       },
+       {
+        "role": "O",
+        "en": "this balance between enjoyment and serious scholarship",
+        "ja": "娯楽と学術のこの均衡を",
+        "children": [
+         {
+          "role": "M",
+          "en": "between enjoyment and serious scholarship",
+          "ja": "娯楽と真面目な学術の間の",
+          "note": "balance を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The challenge is to do の形で全体をまとめる結びの文。",
+    "ja": "博物館にとっての課題は、楽しさと本格的な学術性のこの釣り合いをどう保つかである。",
+    "points": [
+     {
+      "label": "The challenge is to do",
+      "text": "「課題は〜することだ」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "between A and B",
+      "text": "2つの間の関係を示す",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

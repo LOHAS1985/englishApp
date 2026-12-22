@@ -1,0 +1,682 @@
+{
+ "id": "r0162",
+ "paragraphs": [
+  [
+   {
+    "en": "Many countries now require stores to charge customers for plastic shopping bags.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many countries",
+      "ja": "多くの国が"
+     },
+     {
+      "role": "M",
+      "en": "now",
+      "ja": "今では"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "義務づけている"
+     },
+     {
+      "role": "O",
+      "en": "stores",
+      "ja": "店に"
+     },
+     {
+      "role": "C",
+      "en": "to charge customers for plastic shopping bags.",
+      "ja": "客にレジ袋の代金を請求することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to charge",
+        "ja": "請求すること",
+        "note": "stores が意味上の主語"
+       },
+       {
+        "role": "O",
+        "en": "customers",
+        "ja": "客に"
+       },
+       {
+        "role": "M",
+        "en": "for plastic shopping bags",
+        "ja": "プラスチック製の買い物袋の代金として"
+       }
+      ]
+     }
+    ],
+    "structure": "require O to do「Oに〜するよう義務づける」。その中に charge 人 for 物「人に物の代金を請求する」が入っている。",
+    "ja": "今では多くの国が、店に対し、レジ袋の代金を客から取ることを義務づけている。",
+    "points": [
+     {
+      "label": "require + O + to do",
+      "text": "法律や規則で「Oに〜させる」。受け身なら Stores are required to charge … となる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "charge 人 for 物",
+      "text": "charge は「請求する」。目的語は金額ではなく払う人で、何の代金かは for で示す",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The aim is to encourage people to bring their own bags, which reduces the amount of plastic waste that ends up in landfills and the ocean.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The aim",
+      "ja": "その狙いは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to encourage people to bring their own bags, which reduces the amount of plastic waste that ends up in landfills and the ocean.",
+      "ja": "人々に自分の袋を持参するよう促すことで、それは埋立地や海に行き着くプラスチックごみの量を減らす",
+      "children": [
+       {
+        "role": "V",
+        "en": "to encourage",
+        "ja": "促すこと",
+        "note": "名詞的用法の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "people",
+        "ja": "人々に"
+       },
+       {
+        "role": "C",
+        "en": "to bring their own bags",
+        "ja": "自分の袋を持ってくるように",
+        "children": [
+         {
+          "role": "V",
+          "en": "to bring",
+          "ja": "持ってくる"
+         },
+         {
+          "role": "O",
+          "en": "their own bags",
+          "ja": "自分自身の袋を"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "which reduces the amount of plastic waste that ends up in landfills and the ocean",
+        "ja": "そしてそれがプラスチックごみの量を減らす",
+        "note": "前の内容全体を受ける非制限用法の which",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "そのこと(袋の持参)が"
+         },
+         {
+          "role": "V",
+          "en": "reduces",
+          "ja": "減らす"
+         },
+         {
+          "role": "O",
+          "en": "the amount of plastic waste",
+          "ja": "プラスチックごみの量を"
+         },
+         {
+          "role": "M",
+          "en": "that ends up in landfills and the ocean",
+          "ja": "埋立地や海に行き着く",
+          "note": "plastic waste を修飾する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "that",
+            "ja": "それが",
+            "note": "主格の関係代名詞"
+           },
+           {
+            "role": "V",
+            "en": "ends up",
+            "ja": "最後には〜に行き着く"
+           },
+           {
+            "role": "M",
+            "en": "in landfills and the ocean",
+            "ja": "埋立地や海に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "The aim is [to encourage O to do]。コンマ + which は直前の bags ではなく「人々が袋を持参すること」を受ける(動詞が単数の reduces であることが目印)。さらに plastic waste を that 節が修飾する、二重の構造。",
+    "ja": "狙いは、人々に自分の袋を持参するよう促すことにある。そうすれば、埋立地や海に流れ着くプラスチックごみが減る。",
+    "points": [
+     {
+      "label": "前の内容を受ける which",
+      "text": "which が bags を指すなら reduce になるはず。reduces なので「持参するという行為」が先行詞",
+      "chapter": "relative"
+     },
+     {
+      "label": "encourage + O + to do",
+      "text": "強制ではなく後押しする語。「Oが〜するよう促す」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "end up",
+      "text": "「結局〜に行き着く」。ごみの最終的な行き先を表している",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In some countries, the use of plastic bags fell by more than 80 percent within a year of the charge being introduced.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some countries,",
+      "ja": "一部の国では、"
+     },
+     {
+      "role": "S",
+      "en": "the use of plastic bags",
+      "ja": "レジ袋の使用は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of plastic bags",
+        "ja": "プラスチック袋の",
+        "note": "use を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "fell",
+      "ja": "減った",
+      "note": "fall の過去形"
+     },
+     {
+      "role": "M",
+      "en": "by more than 80 percent",
+      "ja": "80%を超える幅で",
+      "note": "差を表す by"
+     },
+     {
+      "role": "M",
+      "en": "within a year of the charge being introduced.",
+      "ja": "料金が導入されてから1年以内に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the charge being introduced",
+        "ja": "その料金が導入されること(から)",
+        "note": "a year の起点",
+        "children": [
+         {
+          "role": "S",
+          "en": "the charge",
+          "ja": "その料金が",
+          "note": "動名詞 being introduced の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "being introduced",
+          "ja": "導入されること",
+          "note": "受動態の動名詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語 the use of plastic bags + fell。後ろは「どれだけ(by …)」「いつまでに(within …)」の2つの副詞句。within a year of A は「Aから1年以内に」。",
+    "ja": "料金の導入後1年もたたないうちに、レジ袋の使用が80%以上減った国もある。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "fall by 80 percent は「80%分だけ減る」。fall to 80 percent なら「80%にまで減る」で全く違う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "受動態の動名詞",
+      "text": "of の後ろなので節は置けず、the charge being introduced「料金が導入されること」という形になる",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the policy has had some unexpected effects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "しかし、",
+      "note": "成功の話から副作用へ"
+     },
+     {
+      "role": "S",
+      "en": "the policy",
+      "ja": "その政策は"
+     },
+     {
+      "role": "V",
+      "en": "has had",
+      "ja": "もたらしてきた",
+      "note": "現在完了"
+     },
+     {
+      "role": "O",
+      "en": "some unexpected effects.",
+      "ja": "いくつかの予想外の影響を"
+     }
+    ],
+    "structure": "単文の主題文。unexpected effects の具体例が次の2文で述べられる。",
+    "ja": "しかし、この政策は思いがけない影響も生んでいる。",
+    "points": [
+     {
+      "label": "現在完了 has had",
+      "text": "導入から今までに起きた影響をまとめて述べる。had は have の過去分詞",
+      "chapter": "tense"
+     },
+     {
+      "label": "have an effect",
+      "text": "「影響を及ぼす」。effects には良し悪しの色はなく、unexpected が「想定外」を示す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In certain places, sales of thick plastic garbage bags increased, because people had previously reused shopping bags to hold their household trash.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In certain places,",
+      "ja": "ある地域では、"
+     },
+     {
+      "role": "S",
+      "en": "sales of thick plastic garbage bags",
+      "ja": "厚手のプラスチック製ごみ袋の売り上げが",
+      "children": [
+       {
+        "role": "M",
+        "en": "of thick plastic garbage bags",
+        "ja": "厚手のごみ袋の",
+        "note": "sales を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "increased,",
+      "ja": "増えた"
+     },
+     {
+      "role": "M",
+      "en": "because people had previously reused shopping bags to hold their household trash.",
+      "ja": "それまで人々は家庭ごみを入れるのにレジ袋を再利用していたので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々は"
+       },
+       {
+        "role": "V",
+        "en": "had previously reused",
+        "ja": "以前は再利用していた",
+        "note": "過去完了"
+       },
+       {
+        "role": "O",
+        "en": "shopping bags",
+        "ja": "買い物袋を"
+       },
+       {
+        "role": "M",
+        "en": "to hold their household trash",
+        "ja": "家庭ごみを入れるために",
+        "note": "目的を表す不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to hold",
+          "ja": "入れる"
+         },
+         {
+          "role": "O",
+          "en": "their household trash",
+          "ja": "自分の家のごみを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節 sales … increased + because 節。because 節は過去完了で、売り上げが増える「前」の習慣を説明する。",
+    "ja": "一部の地域では、厚手のごみ袋の売れ行きが伸びた。以前は人々がレジ袋を家庭ごみの袋として再利用していたからである。",
+    "points": [
+     {
+      "label": "過去完了 had reused",
+      "text": "主節の increased より前の状態を表す。previously「以前は」と呼応している",
+      "chapter": "tense"
+     },
+     {
+      "label": "目的の to 不定詞",
+      "text": "to hold は「入れるために」。hold は「持つ」ではなく「中に収める」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Likewise, some stores began offering thicker \"reusable\" plastic bags, which contain more plastic and are often thrown away after only a few uses.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Likewise,",
+      "ja": "同様に、"
+     },
+     {
+      "role": "S",
+      "en": "some stores",
+      "ja": "一部の店は"
+     },
+     {
+      "role": "V",
+      "en": "began offering",
+      "ja": "提供し始めた",
+      "note": "begin + 動名詞"
+     },
+     {
+      "role": "O",
+      "en": "thicker \"reusable\" plastic bags,",
+      "ja": "より厚手の「再利用可能な」プラスチック袋を",
+      "note": "引用符は「名ばかりの」という含み"
+     },
+     {
+      "role": "M",
+      "en": "which contain more plastic and are often thrown away after only a few uses.",
+      "ja": "それはより多くのプラスチックを含み、たった数回使っただけで捨てられることが多い",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "それらは",
+        "note": "主格の関係代名詞(先行詞は bags)"
+       },
+       {
+        "role": "V",
+        "en": "contain",
+        "ja": "含む"
+       },
+       {
+        "role": "O",
+        "en": "more plastic",
+        "ja": "より多くのプラスチックを"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "are often thrown away",
+        "ja": "しばしば捨てられる",
+        "note": "受動態"
+       },
+       {
+        "role": "M",
+        "en": "after only a few uses",
+        "ja": "ほんの数回の使用の後で"
+       }
+      ]
+     }
+    ],
+    "structure": "S began offering O, which V1 and V2。which の後ろで contain(能動)と are thrown away(受動)の2つの述語が and で並ぶ。",
+    "ja": "同じように、厚手の「再利用できる」袋を出し始めた店もあるが、こうした袋はプラスチックの使用量が多いうえ、数回使っただけで捨てられることもよくある。",
+    "points": [
+     {
+      "label": "非制限用法の which",
+      "text": "コンマの後で bags に情報を足す。「ところがそれらは〜」と前から訳すと流れがつかみやすい",
+      "chapter": "relative"
+     },
+     {
+      "label": "likewise",
+      "text": "前の例と同じ方向の例を追加する合図。「同じく裏目に出た例」と読む",
+      "chapter": "adverb"
+     },
+     {
+      "label": "句動詞の受動態",
+      "text": "throw away は受け身でも away が動詞の直後に残る",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers say that the charge is still an effective way of changing people's behavior.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that the charge is still an effective way of changing people's behavior.",
+      "ja": "料金の徴収はなお人々の行動を変える有効な方法だ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the charge",
+        "ja": "その料金は"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "M",
+        "en": "still",
+        "ja": "それでもなお"
+       },
+       {
+        "role": "C",
+        "en": "an effective way of changing people's behavior",
+        "ja": "人々の行動を変える効果的な方法",
+        "children": [
+         {
+          "role": "M",
+          "en": "of changing people's behavior",
+          "ja": "人々の行動を変えるという",
+          "note": "way の中身を示す",
+          "children": [
+           {
+            "role": "V",
+            "en": "changing",
+            "ja": "変えること",
+            "note": "前置詞の後の動名詞"
+           },
+           {
+            "role": "O",
+            "en": "people's behavior",
+            "ja": "人々の行動を"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "Researchers say [that S is C]。still が「副作用はあるが、それでも」と前の段落を受けている。",
+    "ja": "それでも研究者は、有料化は人々の行動を変えるうえで今なお有効な手段だと言う。",
+    "points": [
+     {
+      "label": "a way of doing",
+      "text": "「〜する方法」。of の後ろなので動名詞。a way to change でも同じ意味になる",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "However, they emphasize that such policies must be combined with other measures.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "However,",
+      "ja": "ただし、",
+      "note": "前の評価に条件を付ける"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは",
+      "note": "Researchers"
+     },
+     {
+      "role": "V",
+      "en": "emphasize",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that such policies must be combined with other measures.",
+      "ja": "そのような政策は他の対策と組み合わせなければならない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such policies",
+        "ja": "そのような政策は"
+       },
+       {
+        "role": "V",
+        "en": "must be combined with",
+        "ja": "〜と組み合わされなければならない",
+        "note": "助動詞 + 受動態"
+       },
+       {
+        "role": "O",
+        "en": "other measures",
+        "ja": "他の施策と"
+       }
+      ]
+     }
+    ],
+    "structure": "they emphasize [that S must be done with ...]。combine A with B「AをBと組み合わせる」の受け身。",
+    "ja": "ただし、こうした政策はほかの対策と併せて実施しなければならないと、彼らは強調している。",
+    "points": [
+     {
+      "label": "must be + 過去分詞",
+      "text": "「〜されなければならない」。有料化だけでは不十分という主張の強さが must に出ている",
+      "chapter": "modal"
+     },
+     {
+      "label": "measure の意味",
+      "text": "measures は「寸法」ではなく「対策・措置」(通例複数形)",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "For example, governments could also set limits on the amount of plastic used in products and packaging.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For example,",
+      "ja": "たとえば、",
+      "note": "other measures の具体例"
+     },
+     {
+      "role": "S",
+      "en": "governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "could also set",
+      "ja": "〜を設けることもできるだろう"
+     },
+     {
+      "role": "O",
+      "en": "limits",
+      "ja": "制限を"
+     },
+     {
+      "role": "M",
+      "en": "on the amount of plastic used in products and packaging.",
+      "ja": "製品や包装に使われるプラスチックの量に対して",
+      "children": [
+       {
+        "role": "M",
+        "en": "used in products and packaging",
+        "ja": "製品と包装に使われる",
+        "note": "過去分詞句が plastic を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "set limits on A「Aに上限を設ける」。on 以下の the amount of plastic を used … が修飾する。",
+    "ja": "たとえば政府は、製品や包装に使うプラスチックの量に上限を設けることもできるだろう。",
+    "points": [
+     {
+      "label": "提案の could",
+      "text": "「〜する手もある」という控えめな提案。過去の「できた」ではない",
+      "chapter": "modal"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "plastic used in …「…に使われるプラスチック」。used は述語ではない",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

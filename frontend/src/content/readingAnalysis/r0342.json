@@ -1,0 +1,851 @@
+{
+ "id": "r0342",
+ "paragraphs": [
+  [
+   {
+    "en": "Parents and teachers often praise children when they do well, but the way they give praise can matter a great deal.",
+    "pattern": "SVO + SV の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents and teachers",
+      "ja": "親や教師は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "praise",
+      "ja": "ほめる"
+     },
+     {
+      "role": "O",
+      "en": "children",
+      "ja": "子どもを"
+     },
+     {
+      "role": "M",
+      "en": "when they do well,",
+      "ja": "子どもがうまくできたときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "子どもが"
+       },
+       {
+        "role": "V",
+        "en": "do",
+        "ja": "行う"
+       },
+       {
+        "role": "M",
+        "en": "well",
+        "ja": "うまく"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the way they give praise",
+      "ja": "ほめ方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "they give praise",
+        "ja": "彼らがほめる",
+        "note": "the way を修飾(関係副詞の how / that が省略された形)",
+        "children": [
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "親や教師が"
+         },
+         {
+          "role": "V",
+          "en": "give",
+          "ja": "与える"
+         },
+         {
+          "role": "O",
+          "en": "praise",
+          "ja": "称賛を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can matter",
+      "ja": "重要となりうる"
+     },
+     {
+      "role": "M",
+      "en": "a great deal.",
+      "ja": "非常に"
+     }
+    ],
+    "structure": "後半は the way S V(Sが〜するやり方)が長い主語。matter はここでは名詞ではなく「重要である」という動詞。",
+    "ja": "親や教師は子どもがうまくできるとよくほめるが、そのほめ方が非常に大きな意味を持つことがある。",
+    "points": [
+     {
+      "label": "the way S V",
+      "text": "「SがVする方法」。the way how とは並べて言わない",
+      "chapter": "relative"
+     },
+     {
+      "label": "動詞 matter",
+      "text": "「重要である」。a great deal(大いに)で程度を示す",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have long paid attention to how praise affects motivation.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have long paid",
+      "ja": "長い間払ってきた"
+     },
+     {
+      "role": "O",
+      "en": "attention",
+      "ja": "注意を"
+     },
+     {
+      "role": "M",
+      "en": "to how praise affects motivation.",
+      "ja": "ほめることが意欲にどう影響するかに",
+      "children": [
+       {
+        "role": "接",
+        "en": "to",
+        "ja": "〜に",
+        "note": "pay attention to の to(前置詞)"
+       },
+       {
+        "role": "M",
+        "en": "how praise affects motivation",
+        "ja": "称賛がどのようにやる気を左右するか",
+        "note": "to の目的語になる間接疑問",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "praise",
+          "ja": "称賛が"
+         },
+         {
+          "role": "V",
+          "en": "affects",
+          "ja": "影響する"
+         },
+         {
+          "role": "O",
+          "en": "motivation",
+          "ja": "意欲に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "pay attention to の to の後ろに、how の節がまるごと来る。long は「長い間」という副詞で have と paid の間に入る。",
+    "ja": "研究者たちは、ほめ言葉が意欲にどう影響するかに長年注目してきた。",
+    "points": [
+     {
+      "label": "副詞 long",
+      "text": "have long done で「ずっと前から〜してきた」",
+      "chapter": "adverb"
+     },
+     {
+      "label": "前置詞の後の間接疑問",
+      "text": "前置詞の目的語には how / what などで始まる節も置ける",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "In one well-known study, children who were praised for being clever gave up quickly after a failure, while children who were praised for effort kept trying.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In one well-known study,",
+      "ja": "ある有名な研究では、"
+     },
+     {
+      "role": "S",
+      "en": "children who were praised for being clever",
+      "ja": "賢いとほめられた子どもは",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were praised for being clever",
+        "ja": "頭が良いことをほめられた",
+        "note": "children を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その子どもは"
+         },
+         {
+          "role": "V",
+          "en": "were praised",
+          "ja": "ほめられた"
+         },
+         {
+          "role": "M",
+          "en": "for being clever",
+          "ja": "賢いことを理由に",
+          "note": "for + 動名詞"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "gave up",
+      "ja": "あきらめた"
+     },
+     {
+      "role": "M",
+      "en": "quickly",
+      "ja": "すぐに"
+     },
+     {
+      "role": "M",
+      "en": "after a failure,",
+      "ja": "失敗の後で"
+     },
+     {
+      "role": "M",
+      "en": "while children who were praised for effort kept trying.",
+      "ja": "一方、努力をほめられた子どもは挑戦し続けた",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "一方で",
+        "note": "対比を表す接続詞"
+       },
+       {
+        "role": "S",
+        "en": "children who were praised for effort",
+        "ja": "努力をほめられた子どもは",
+        "children": [
+         {
+          "role": "M",
+          "en": "who were praised for effort",
+          "ja": "努力を理由にほめられた",
+          "note": "children を限定"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "kept trying",
+        "ja": "挑戦し続けた"
+       }
+      ]
+     }
+    ],
+    "structure": "主節は children (who ...) gave up。while の後は children (who ...) kept trying と同じ形が繰り返され、対比になる。who 節の were praised を主節の動詞と取り違えない。",
+    "ja": "ある有名な研究では、頭の良さをほめられた子どもは失敗するとすぐにあきらめたが、努力をほめられた子どもは挑戦を続けた。",
+    "points": [
+     {
+      "label": "praise A for B",
+      "text": "「BのことでAをほめる」。受動態は A is praised for B",
+      "chapter": "preposition"
+     },
+     {
+      "label": "keep doing",
+      "text": "「〜し続ける」。keep の後は動名詞(現在分詞)で、to 不定詞は使わない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "対比の while",
+      "text": "「〜の間」ではなく「〜である一方」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Such findings have changed classroom practice in many schools.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such findings",
+      "ja": "このような研究結果は"
+     },
+     {
+      "role": "V",
+      "en": "have changed",
+      "ja": "変えてきた"
+     },
+     {
+      "role": "O",
+      "en": "classroom practice",
+      "ja": "授業のやり方を"
+     },
+     {
+      "role": "M",
+      "en": "in many schools.",
+      "ja": "多くの学校で"
+     }
+    ],
+    "structure": "Such findings が前の文の研究結果をまとめて受ける無生物主語の文。",
+    "ja": "こうした研究結果を受けて、多くの学校で授業の進め方が変わってきた。",
+    "points": [
+     {
+      "label": "無生物主語",
+      "text": "「研究結果が授業を変えた」は「研究結果によって授業が変わった」と訳すと自然",
+      "chapter": "sentence"
+     },
+     {
+      "label": "practice",
+      "text": "ここでは「練習」ではなく「実際のやり方・慣行」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Students who were praised for effort tended to take on harder problems, and they also said they enjoyed learning more.",
+    "pattern": "SVO + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Students who were praised for effort",
+      "ja": "努力をほめられた生徒は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who were praised for effort",
+        "ja": "努力をほめられた",
+        "note": "Students を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その生徒は"
+         },
+         {
+          "role": "V",
+          "en": "were praised",
+          "ja": "ほめられた"
+         },
+         {
+          "role": "M",
+          "en": "for effort",
+          "ja": "努力に対して"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tended to take on",
+      "ja": "取り組む傾向があった"
+     },
+     {
+      "role": "O",
+      "en": "harder problems,",
+      "ja": "より難しい問題に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "said",
+      "ja": "言った"
+     },
+     {
+      "role": "O",
+      "en": "they enjoyed learning more.",
+      "ja": "学ぶことがより楽しいと",
+      "note": "said の後の that が省略",
+      "children": [
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "enjoyed",
+        "ja": "楽しんだ"
+       },
+       {
+        "role": "O",
+        "en": "learning",
+        "ja": "学ぶことを",
+        "note": "enjoy の目的語は動名詞"
+       },
+       {
+        "role": "M",
+        "en": "more",
+        "ja": "より多く"
+       }
+      ]
+     }
+    ],
+    "structure": "tended to take on をひとまとまりの動詞として読む。後半の said の後ろは that を補って考える。",
+    "ja": "努力をほめられた生徒は、より難しい問題に挑戦する傾向があり、学ぶのがいっそう楽しいとも述べた。",
+    "points": [
+     {
+      "label": "take on",
+      "text": "「(仕事や難題を)引き受ける・挑む」",
+      "chapter": "verb"
+     },
+     {
+      "label": "enjoy doing",
+      "text": "enjoy は動名詞だけを目的語にとる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "tend to の過去形",
+      "text": "tended to は「当時、〜しがちだった」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Praise that focuses on the process, not the person, seems to build a strong desire to improve.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Praise that focuses on the process, not the person,",
+      "ja": "人ではなく過程に注目するほめ言葉は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that focuses on the process",
+        "ja": "取り組みの過程に焦点を当てる",
+        "note": "Praise を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "focuses on",
+          "ja": "〜に注目する"
+         },
+         {
+          "role": "O",
+          "en": "the process",
+          "ja": "過程に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "not the person",
+        "ja": "人柄ではなく",
+        "note": "A not B の形で the process と対比"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "seems to build",
+      "ja": "育てるように思われる"
+     },
+     {
+      "role": "O",
+      "en": "a strong desire to improve.",
+      "ja": "上達したいという強い意欲を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to improve",
+        "ja": "向上したいという",
+        "note": "desire の中身を示す不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は Praise から person まで。動詞 seems が単数形なのは核が Praise だから。",
+    "ja": "本人の資質ではなく取り組みの過程に目を向けたほめ方は、上達したいという強い意欲を育むようである。",
+    "points": [
+     {
+      "label": "A, not B",
+      "text": "「BではなくA」。not B but A と同じ対比を後ろから付け足す形",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "seem to do",
+      "text": "「〜するように思われる」。研究結果を断定せずに述べる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "同格的な不定詞",
+      "text": "desire to do(〜したいという願望)。不定詞が名詞の内容を説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Many teachers now try to mention what a student did, such as a clear plan or careful checking, instead of simply saying that the student is smart.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many teachers",
+      "ja": "多くの教師は"
+     },
+     {
+      "role": "V",
+      "en": "now try to mention",
+      "ja": "今では言及するようにしている"
+     },
+     {
+      "role": "O",
+      "en": "what a student did,",
+      "ja": "生徒がしたことを",
+      "children": [
+       {
+        "role": "O",
+        "en": "what",
+        "ja": "〜したこと",
+        "note": "did の目的語を兼ねる関係代名詞"
+       },
+       {
+        "role": "S",
+        "en": "a student",
+        "ja": "生徒が"
+       },
+       {
+        "role": "V",
+        "en": "did",
+        "ja": "した"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "such as a clear plan or careful checking,",
+      "ja": "たとえば明快な計画や丁寧な見直しなど",
+      "note": "what a student did の具体例"
+     },
+     {
+      "role": "M",
+      "en": "instead of simply saying that the student is smart.",
+      "ja": "単にその生徒は頭が良いと言う代わりに",
+      "children": [
+       {
+        "role": "接",
+        "en": "instead of",
+        "ja": "〜の代わりに"
+       },
+       {
+        "role": "M",
+        "en": "simply",
+        "ja": "単に",
+        "note": "saying を修飾"
+       },
+       {
+        "role": "V",
+        "en": "saying",
+        "ja": "言うこと",
+        "note": "前置詞の後の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "that the student is smart",
+        "ja": "その生徒は賢いと",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "the student",
+          "ja": "その生徒は"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "smart",
+          "ja": "頭が良い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "mention の目的語は what 節。such as 以下が例を挙げ、instead of 以下が避ける言い方を示す。",
+    "ja": "今では多くの教師が、ただ「頭がいいね」と言うのではなく、明快な計画や念入りな確認など、生徒が実際に行ったことに触れるようにしている。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "「〜するもの・こと」。先行詞を含むので前に名詞がない",
+      "chapter": "relative"
+     },
+     {
+      "label": "instead of doing",
+      "text": "「〜する代わりに」。of の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In the long run, this kind of praise may help children become confident learners.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the long run,",
+      "ja": "長い目で見れば、"
+     },
+     {
+      "role": "S",
+      "en": "this kind of praise",
+      "ja": "この種のほめ方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of praise",
+        "ja": "称賛の",
+        "note": "kind を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may help",
+      "ja": "役立つかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "children",
+      "ja": "子どもが"
+     },
+     {
+      "role": "C",
+      "en": "become confident learners.",
+      "ja": "自信を持った学習者になるのを",
+      "children": [
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "〜になる",
+        "note": "help の後の原形不定詞"
+       },
+       {
+        "role": "C",
+        "en": "confident learners",
+        "ja": "自信のある学び手に"
+       }
+      ]
+     }
+    ],
+    "structure": "help O do の形。C の中はさらに become + 補語。",
+    "ja": "長い目で見れば、こうしたほめ方は子どもが自信を持って学べる人になる助けとなるかもしれない。",
+    "points": [
+     {
+      "label": "in the long run",
+      "text": "「長期的には」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "help O do",
+      "text": "目的語の後に原形を置き「Oが〜するのを助ける」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Students who receive this kind of praise can also stay motivated when lessons become difficult.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Students who receive this kind of praise",
+      "ja": "こうしたほめ方をされる生徒は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who receive this kind of praise",
+        "ja": "この種の称賛を受ける",
+        "note": "Students を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その生徒は"
+         },
+         {
+          "role": "V",
+          "en": "receive",
+          "ja": "受ける"
+         },
+         {
+          "role": "O",
+          "en": "this kind of praise",
+          "ja": "この種のほめ言葉を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can also stay",
+      "ja": "また保つことができる"
+     },
+     {
+      "role": "C",
+      "en": "motivated",
+      "ja": "意欲のある状態を"
+     },
+     {
+      "role": "M",
+      "en": "when lessons become difficult.",
+      "ja": "授業が難しくなったときにも",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "lessons",
+        "ja": "授業が"
+       },
+       {
+        "role": "V",
+        "en": "become",
+        "ja": "なる"
+       },
+       {
+        "role": "C",
+        "en": "difficult",
+        "ja": "難しく"
+       }
+      ]
+     }
+    ],
+    "structure": "主語は praise まで。stay + 過去分詞形容詞で「〜のままでいる」。",
+    "ja": "こうしたほめ方をされる生徒は、授業が難しくなっても意欲を保つことができる。",
+    "points": [
+     {
+      "label": "stay + 形容詞",
+      "text": "「〜のままでいる」。motivated は「やる気にさせられた」状態",
+      "chapter": "verb"
+     },
+     {
+      "label": "主格の who と複数",
+      "text": "先行詞 Students が複数なので receive に s はつかない",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Therefore, teachers should praise the process rather than the person.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Therefore,",
+      "ja": "したがって、",
+      "note": "結論を導く接続副詞"
+     },
+     {
+      "role": "S",
+      "en": "teachers",
+      "ja": "教師は"
+     },
+     {
+      "role": "V",
+      "en": "should praise",
+      "ja": "ほめるべきだ"
+     },
+     {
+      "role": "O",
+      "en": "the process rather than the person.",
+      "ja": "人よりもむしろ過程を",
+      "children": [
+       {
+        "role": "M",
+        "en": "rather than the person",
+        "ja": "人ではなく",
+        "note": "A rather than B の B"
+       }
+      ]
+     }
+    ],
+    "structure": "全体の結論を述べる文。A rather than B で「BではなくA」。",
+    "ja": "したがって教師は、生徒本人ではなく、その取り組みの過程をほめるべきである。",
+    "points": [
+     {
+      "label": "提言の should",
+      "text": "「〜すべきだ」。筆者の主張を示す典型的な形",
+      "chapter": "modal"
+     },
+     {
+      "label": "rather than",
+      "text": "「〜よりむしろ」。前後に同じ形(ここでは名詞)を並べる",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

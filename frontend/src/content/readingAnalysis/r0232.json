@@ -1,0 +1,832 @@
+{
+ "id": "r0232",
+ "paragraphs": [
+  [
+   {
+    "en": "In a growing number of cities, ordinary residents are being given a direct say in how public money is spent.",
+    "pattern": "第4文型(SVOO)の受動態",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a growing number of cities,",
+      "ja": "ますます多くの都市で、",
+      "children": [
+       {
+        "role": "M",
+        "en": "a growing number of",
+        "ja": "増えつつある数の"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "ordinary residents",
+      "ja": "一般の住民が"
+     },
+     {
+      "role": "V",
+      "en": "are being given",
+      "ja": "与えられつつある",
+      "note": "現在進行形の受動態"
+     },
+     {
+      "role": "O",
+      "en": "a direct say in how public money is spent.",
+      "ja": "公金の使い道について直接意見を言う権利を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in how public money is spent",
+        "ja": "公的なお金がどう使われるかについての",
+        "note": "say の対象",
+        "children": [
+         {
+          "role": "S",
+          "en": "public money",
+          "ja": "公金が"
+         },
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "V",
+          "en": "is spent",
+          "ja": "使われる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "give 人 物 の「人」を主語にした受け身で、物の a direct say が後ろに残る。in how … は間接疑問。",
+    "ja": "一般の住民が税金の使い道に直接口を出せる都市が、ますます増えている。",
+    "points": [
+     {
+      "label": "進行形の受動態",
+      "text": "are being given は「与えられるようになってきている」という広がりの途中",
+      "chapter": "voice"
+     },
+     {
+      "label": "名詞の say",
+      "text": "a say は「発言権」。have a say in …でよく使う",
+      "chapter": "noun"
+     },
+     {
+      "label": "how S V",
+      "text": "how public money is spent は「公金の使われ方」という名詞のまとまり",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Under a system known as participatory budgeting, a city sets aside part of its budget and invites citizens to propose projects, such as new playgrounds or better street lighting.",
+    "pattern": "第3文型(SVO)+ 第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Under a system known as participatory budgeting,",
+      "ja": "参加型予算と呼ばれる制度のもとで、",
+      "children": [
+       {
+        "role": "M",
+        "en": "known as participatory budgeting",
+        "ja": "参加型予算編成として知られる",
+        "note": "過去分詞句が system を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "a city",
+      "ja": "市は"
+     },
+     {
+      "role": "V",
+      "en": "sets aside",
+      "ja": "取り分ける"
+     },
+     {
+      "role": "O",
+      "en": "part of its budget",
+      "ja": "予算の一部を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "invites",
+      "ja": "呼びかける"
+     },
+     {
+      "role": "O",
+      "en": "citizens",
+      "ja": "市民に"
+     },
+     {
+      "role": "C",
+      "en": "to propose projects, such as new playgrounds or better street lighting.",
+      "ja": "新しい遊び場や街灯の改善といった事業を提案するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to propose",
+        "ja": "提案すること"
+       },
+       {
+        "role": "O",
+        "en": "projects",
+        "ja": "事業を"
+       },
+       {
+        "role": "M",
+        "en": "such as new playgrounds or better street lighting",
+        "ja": "たとえば新しい公園の遊び場や、より明るい街灯",
+        "note": "projects の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "主語 a city に sets aside と invites の2つの動詞。invite O to do「Oに〜するよう呼びかける」。",
+    "ja": "「参加型予算」と呼ばれる制度では、市は予算の一部を別枠にし、遊び場の新設や街灯の改善といった事業を市民に提案してもらう。",
+    "points": [
+     {
+      "label": "set aside",
+      "text": "「(特定の目的に)取っておく」。part of its budget が目的語",
+      "chapter": "verb"
+     },
+     {
+      "label": "invite O to do",
+      "text": "「招待する」ではなく「〜してくださいと募る」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "a system known as …「〜として知られる制度」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Residents then vote on which proposals should receive funding.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Residents",
+      "ja": "住民は"
+     },
+     {
+      "role": "M",
+      "en": "then",
+      "ja": "その後"
+     },
+     {
+      "role": "V",
+      "en": "vote on",
+      "ja": "投票で決める"
+     },
+     {
+      "role": "O",
+      "en": "which proposals should receive funding.",
+      "ja": "どの提案が資金を受けるべきかを",
+      "children": [
+       {
+        "role": "S",
+        "en": "which proposals",
+        "ja": "どの提案が"
+       },
+       {
+        "role": "V",
+        "en": "should receive",
+        "ja": "受け取るべきだ"
+       },
+       {
+        "role": "O",
+        "en": "funding",
+        "ja": "資金を"
+       }
+      ]
+     }
+    ],
+    "structure": "vote on「〜について投票する」の目的語が、疑問詞で始まる間接疑問。",
+    "ja": "続いて住民は、どの提案に予算を付けるかを投票で決める。",
+    "points": [
+     {
+      "label": "疑問詞が主語の間接疑問",
+      "text": "which proposals should receive は語順を入れ替えない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "then",
+      "text": "手順の次の段階を示す「それから」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Supporters say the process builds trust between local governments and the people they serve, since citizens can see exactly how their ideas are turned into real improvements.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "the process builds trust between local governments and the people they serve,",
+      "ja": "この過程は自治体と住民の間の信頼を築く、と",
+      "children": [
+       {
+        "role": "S",
+        "en": "the process",
+        "ja": "その手続きは"
+       },
+       {
+        "role": "V",
+        "en": "builds",
+        "ja": "築く"
+       },
+       {
+        "role": "O",
+        "en": "trust between local governments and the people they serve",
+        "ja": "自治体とそれが仕える人々との信頼を",
+        "children": [
+         {
+          "role": "M",
+          "en": "between local governments and the people they serve",
+          "ja": "自治体と住民の間の",
+          "note": "trust を修飾",
+          "children": [
+           {
+            "role": "M",
+            "en": "they serve",
+            "ja": "自治体が奉仕する",
+            "note": "目的格の関係代名詞の省略"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since citizens can see exactly how their ideas are turned into real improvements.",
+      "ja": "市民は自分の案がどのように実際の改善になるかを正確に見られるから",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "citizens",
+        "ja": "市民は"
+       },
+       {
+        "role": "V",
+        "en": "can see",
+        "ja": "見ることができる"
+       },
+       {
+        "role": "M",
+        "en": "exactly",
+        "ja": "はっきりと"
+       },
+       {
+        "role": "O",
+        "en": "how their ideas are turned into real improvements",
+        "ja": "自分の考えがどう形になるかを",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "their ideas",
+          "ja": "自分たちの案が"
+         },
+         {
+          "role": "V",
+          "en": "are turned into",
+          "ja": "〜に変えられる"
+         },
+         {
+          "role": "O",
+          "en": "real improvements",
+          "ja": "実際の改良に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の that が省略されている。since 節は主張の理由で、see の目的語が how 節。the people they serve の they は local governments。",
+    "ja": "支持者は、市民が自分の案が実際の改善に変わっていく様子をはっきり確かめられるので、この仕組みは自治体と住民の信頼関係を育てると言う。",
+    "points": [
+     {
+      "label": "接触節 the people they serve",
+      "text": "the people (whom) they serve。名詞の直後の S V が後ろから説明する",
+      "chapter": "relative"
+     },
+     {
+      "label": "理由の since",
+      "text": "時ではなく「〜なのだから」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "turn A into B の受動態",
+      "text": "ideas are turned into improvements",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics, however, point out that participation is often uneven.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics,",
+      "ja": "批判する人は、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that participation is often uneven.",
+      "ja": "参加はしばしば偏っている、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "participation",
+        "ja": "参加の度合いは"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "〜である"
+       },
+       {
+        "role": "M",
+        "en": "often",
+        "ja": "しばしば"
+       },
+       {
+        "role": "C",
+        "en": "uneven",
+        "ja": "偏っている"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の主題文。偏りの中身が次の2文で説明される。",
+    "ja": "しかし批判する側は、参加者に偏りが出ることが多いと指摘する。",
+    "points": [
+     {
+      "label": "uneven",
+      "text": "even(平らな・均等な)の否定。層によって参加率が違うこと",
+      "chapter": "adjective"
+     },
+     {
+      "label": "point out",
+      "text": "「指摘する」。事実として取り上げる響き",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "People with more free time and better access to information tend to dominate the meetings, while busy workers and recent immigrants are less likely to take part.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People with more free time and better access to information",
+      "ja": "自由な時間が多く情報を得やすい人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with more free time and better access to information",
+        "ja": "時間の余裕があり情報に触れやすい",
+        "note": "People を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "to information",
+          "ja": "情報への",
+          "note": "access の対象"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "tend to dominate",
+      "ja": "支配しがちである"
+     },
+     {
+      "role": "O",
+      "en": "the meetings,",
+      "ja": "会合を"
+     },
+     {
+      "role": "M",
+      "en": "while busy workers and recent immigrants are less likely to take part.",
+      "ja": "一方で、忙しい労働者や最近移住してきた人は参加しにくい",
+      "children": [
+       {
+        "role": "接",
+        "en": "while",
+        "ja": "〜の一方で"
+       },
+       {
+        "role": "S",
+        "en": "busy workers and recent immigrants",
+        "ja": "多忙な勤め人と新しい移民は"
+       },
+       {
+        "role": "V",
+        "en": "are less likely to take part",
+        "ja": "参加する可能性がより低い"
+       }
+      ]
+     }
+    ],
+    "structure": "主語が People with … information と長い。while は対比で、参加しやすい層と参加しにくい層を並べる。",
+    "ja": "時間に余裕があり情報を手に入れやすい人が会合の主導権を握りがちな一方、仕事に追われる人や移り住んで間もない人は参加しにくい。",
+    "points": [
+     {
+      "label": "対比の while",
+      "text": "「〜の間」ではなく「ところが一方」",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "be less likely to do",
+      "text": "「〜する見込みが低い」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "tend to do",
+      "text": "傾向を述べる。全員がそうではないという含み",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "As a result, the projects that win may reflect the priorities of a relatively small and privileged group rather than those of the community as a whole.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果、"
+     },
+     {
+      "role": "S",
+      "en": "the projects that win",
+      "ja": "選ばれる事業は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that win",
+        "ja": "投票で勝つ",
+        "note": "projects を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "win",
+          "ja": "勝つ"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may reflect",
+      "ja": "反映するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the priorities of a relatively small and privileged group rather than those of the community as a whole.",
+      "ja": "地域全体ではなく、比較的少数の恵まれた層の優先事項を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of a relatively small and privileged group",
+        "ja": "比較的小さくて恵まれた集団の",
+        "children": [
+         {
+          "role": "M",
+          "en": "relatively",
+          "ja": "比較的"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "rather than those of the community as a whole",
+        "ja": "地域社会全体のそれではなく",
+        "children": [
+         {
+          "role": "同格",
+          "en": "those",
+          "ja": "それ(優先事項)",
+          "note": "the priorities の代わり"
+         },
+         {
+          "role": "M",
+          "en": "of the community as a whole",
+          "ja": "地域全体の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主語は the projects that win(that 節の動詞が win)。A rather than B の A と B は「誰の優先事項か」の対比で、those = the priorities。",
+    "ja": "その結果、採用される事業は、地域全体ではなく、比較的少数の恵まれた人々が重視することを映したものになりかねない。",
+    "points": [
+     {
+      "label": "代名詞 those",
+      "text": "priorities が複数なので that ではなく those",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "as a whole",
+      "text": "「全体として」。直前の名詞に付ける",
+      "chapter": "preposition"
+     },
+     {
+      "label": "主格の関係代名詞 that",
+      "text": "win の主語。win の後に目的語は無く「選ばれる」の意味",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "To address this problem, some cities have started holding votes online and in several languages, and they send organizers to neighborhoods where turnout has been low.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To address this problem,",
+      "ja": "この問題に対処するため、",
+      "children": [
+       {
+        "role": "V",
+        "en": "To address",
+        "ja": "取り組む",
+        "note": "目的の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "this problem",
+        "ja": "この問題に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "some cities",
+      "ja": "一部の都市は"
+     },
+     {
+      "role": "V",
+      "en": "have started holding",
+      "ja": "実施し始めた"
+     },
+     {
+      "role": "O",
+      "en": "votes",
+      "ja": "投票を"
+     },
+     {
+      "role": "M",
+      "en": "online and in several languages,",
+      "ja": "インターネット上で、また複数の言語で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらの都市は"
+     },
+     {
+      "role": "V",
+      "en": "send",
+      "ja": "送り込む"
+     },
+     {
+      "role": "O",
+      "en": "organizers",
+      "ja": "世話役を"
+     },
+     {
+      "role": "M",
+      "en": "to neighborhoods where turnout has been low.",
+      "ja": "投票率が低かった地域へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "where turnout has been low",
+        "ja": "投票率が低迷してきた",
+        "note": "neighborhoods を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "turnout",
+          "ja": "投票率が"
+         },
+         {
+          "role": "V",
+          "en": "has been",
+          "ja": "〜であった"
+         },
+         {
+          "role": "C",
+          "en": "low",
+          "ja": "低い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "To do(目的)+ 対策2つ。hold votes「投票を行う」。where 節は現在完了で、これまでの低さを表す。",
+    "ja": "この問題に対処しようと、ネット上や複数の言語で投票を行うようにした都市もあり、そうした都市は投票率の低かった地区に担当者も派遣している。",
+    "points": [
+     {
+      "label": "address の意味",
+      "text": "「住所」ではなく、動詞「(問題に)取り組む」",
+      "chapter": "verb"
+     },
+     {
+      "label": "start doing",
+      "text": "start holding は「行い始めた」。to hold でもよい",
+      "chapter": "gerund"
+     },
+     {
+      "label": "関係副詞 where",
+      "text": "後ろが完全な文。neighborhoods を場所として説明する",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Researchers say that such efforts are essential if participatory budgeting is to truly expand democracy rather than simply giving more influence to those who already have it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that such efforts are essential if participatory budgeting is to truly expand democracy rather than simply giving more influence to those who already have it.",
+      "ja": "参加型予算が、すでに影響力を持つ人にさらに力を与えるのではなく本当に民主主義を広げるには、そうした努力が欠かせない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "such efforts",
+        "ja": "そのような取り組みは"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "essential",
+        "ja": "不可欠"
+       },
+       {
+        "role": "M",
+        "en": "if participatory budgeting is to truly expand democracy rather than simply giving more influence to those who already have it",
+        "ja": "参加型予算が本当に民主主義を広げようとするなら",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "participatory budgeting",
+          "ja": "参加型予算が"
+         },
+         {
+          "role": "V",
+          "en": "is to truly expand",
+          "ja": "本当に広げることを目指す",
+          "note": "be to 不定詞"
+         },
+         {
+          "role": "O",
+          "en": "democracy",
+          "ja": "民主主義を"
+         },
+         {
+          "role": "M",
+          "en": "rather than simply giving more influence to those who already have it",
+          "ja": "単にすでに持つ人へより大きな力を与えるのではなく",
+          "children": [
+           {
+            "role": "V",
+            "en": "giving",
+            "ja": "与えること"
+           },
+           {
+            "role": "O",
+            "en": "more influence",
+            "ja": "より大きな影響力を"
+           },
+           {
+            "role": "M",
+            "en": "to those who already have it",
+            "ja": "すでにそれを持っている人々に",
+            "note": "those who は「〜する人々」"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say that S are C if A is to do B rather than doing C。if S is to do は「Sが〜するためには」。it は influence。",
+    "ja": "研究者は、参加型予算が、もともと影響力のある人をさらに強くするだけで終わらず、本当に民主主義を広げるためには、こうした取り組みが欠かせないと述べている。",
+    "points": [
+     {
+      "label": "if S is to do",
+      "text": "「もし〜するつもりなら・するためには」。条件の中で目的を表す be to",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "those who",
+      "text": "「〜する人々」。who の後の動詞は複数扱い",
+      "chapter": "relative"
+     },
+     {
+      "label": "rather than doing",
+      "text": "前の is to expand に対して、後ろは giving と動名詞の形",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

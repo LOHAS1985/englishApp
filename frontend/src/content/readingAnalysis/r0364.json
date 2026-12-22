@@ -1,0 +1,1259 @@
+{
+ "id": "r0364",
+ "paragraphs": [
+  [
+   {
+    "en": "Governments have long tried to change citizens' behavior through laws and taxes.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "have long tried",
+      "ja": "長い間試みてきた"
+     },
+     {
+      "role": "O",
+      "en": "to change citizens' behavior through laws and taxes.",
+      "ja": "法律と税によって国民の行動を変えることを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to change",
+        "ja": "変えること"
+       },
+       {
+        "role": "O",
+        "en": "citizens' behavior",
+        "ja": "国民の行動を"
+       },
+       {
+        "role": "M",
+        "en": "through laws and taxes",
+        "ja": "法律や税金を通じて"
+       }
+      ]
+     }
+    ],
+    "structure": "have long tried は現在完了の間に long が入った形。through は手段を表す。",
+    "ja": "政府は長い間、法律や税金を使って国民の行動を変えようとしてきた。",
+    "points": [
+     {
+      "label": "have long done",
+      "text": "「昔から〜してきた」。現在まで続く長い取り組み",
+      "chapter": "tense"
+     },
+     {
+      "label": "複数形の所有格",
+      "text": "citizens' は複数の国民の所有格なのでアポストロフィが s の後",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, however, many have turned to \"nudges\": small changes in the way choices are presented.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "many",
+      "ja": "多くの政府が",
+      "note": "代名詞 many = many governments"
+     },
+     {
+      "role": "V",
+      "en": "have turned to",
+      "ja": "〜に目を向けてきた"
+     },
+     {
+      "role": "O",
+      "en": "\"nudges\":",
+      "ja": "「ナッジ」に"
+     },
+     {
+      "role": "同格",
+      "en": "small changes in the way choices are presented.",
+      "ja": "つまり、選択肢の提示の仕方を少し変えること",
+      "note": "nudges の説明",
+      "children": [
+       {
+        "role": "M",
+        "en": "in the way choices are presented",
+        "ja": "選択肢が示される方法における",
+        "note": "changes を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "choices are presented",
+          "ja": "選択肢が提示される",
+          "note": "the way を修飾(関係副詞の省略)",
+          "children": [
+           {
+            "role": "S",
+            "en": "choices",
+            "ja": "選択肢が"
+           },
+           {
+            "role": "V",
+            "en": "are presented",
+            "ja": "提示される"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コロンの後が「ナッジ」の定義。the way の後ろは関係副詞を省いた節。",
+    "ja": "しかし近年、多くの政府は「ナッジ」、つまり選択肢の示し方を少しだけ変える手法に目を向けるようになった。",
+    "points": [
+     {
+      "label": "turn to",
+      "text": "「(手段として)〜に頼る・向かう」",
+      "chapter": "verb"
+     },
+     {
+      "label": "many の代名詞用法",
+      "text": "単独で「多くのもの(ここでは政府)」を指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "The best-known example concerns retirement savings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The best-known example",
+      "ja": "最もよく知られた例は",
+      "children": [
+       {
+        "role": "M",
+        "en": "best-known",
+        "ja": "最もよく知られた",
+        "note": "well-known の最上級。複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "concerns",
+      "ja": "〜に関するものだ"
+     },
+     {
+      "role": "O",
+      "en": "retirement savings.",
+      "ja": "老後の貯蓄"
+     }
+    ],
+    "structure": "concern はここでは「心配させる」ではなく「〜に関係する」という他動詞。",
+    "ja": "最も有名な例は、老後資金の積み立てに関するものである。",
+    "points": [
+     {
+      "label": "複合形容詞の最上級",
+      "text": "well-known → best-known。well の部分を比較変化させる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "concern",
+      "text": "名詞なら「懸念」。動詞では「〜に関する・〜を心配させる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When workers had to sign up for a pension plan themselves, many never did; when they were enrolled automatically but remained free to leave, participation rose dramatically.",
+    "pattern": "SV + SV(セミコロンで対比)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When workers had to sign up for a pension plan themselves,",
+      "ja": "労働者が自分で年金プランに申し込まなければならなかったときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のときには"
+       },
+       {
+        "role": "S",
+        "en": "workers",
+        "ja": "労働者が"
+       },
+       {
+        "role": "V",
+        "en": "had to sign up for",
+        "ja": "申し込まなければならなかった"
+       },
+       {
+        "role": "O",
+        "en": "a pension plan",
+        "ja": "年金の制度に"
+       },
+       {
+        "role": "M",
+        "en": "themselves",
+        "ja": "自分自身で",
+        "note": "強調の再帰代名詞"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "many",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "never did;",
+      "ja": "一度もそうしなかった",
+      "note": "did = signed up"
+     },
+     {
+      "role": "M",
+      "en": "when they were enrolled automatically but remained free to leave,",
+      "ja": "自動的に加入させられるが脱退は自由なときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のときには"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "労働者が"
+       },
+       {
+        "role": "V",
+        "en": "were enrolled",
+        "ja": "登録された"
+       },
+       {
+        "role": "M",
+        "en": "automatically",
+        "ja": "自動的に"
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "しかし"
+       },
+       {
+        "role": "V",
+        "en": "remained",
+        "ja": "〜のままだった"
+       },
+       {
+        "role": "C",
+        "en": "free to leave",
+        "ja": "自由に脱退できる状態",
+        "children": [
+         {
+          "role": "M",
+          "en": "to leave",
+          "ja": "脱退するのが",
+          "note": "free の内容"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "participation",
+      "ja": "加入率は"
+     },
+     {
+      "role": "V",
+      "en": "rose",
+      "ja": "上がった"
+     },
+     {
+      "role": "M",
+      "en": "dramatically.",
+      "ja": "劇的に"
+     }
+    ],
+    "structure": "セミコロンの前後で「自分で申し込む場合」と「自動で加入する場合」を対比する。many never did の did は signed up の代わり。",
+    "ja": "労働者が自分で年金プランに申し込まなければならなかったときには、多くの人が結局申し込まなかった。一方、自動的に加入させ、脱退は自由にしておくと、加入率は劇的に上がった。",
+    "points": [
+     {
+      "label": "代動詞 did",
+      "text": "前の動詞句 signed up for a pension plan を繰り返さずに did で言う",
+      "chapter": "verb"
+     },
+     {
+      "label": "be free to do",
+      "text": "「自由に〜できる」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "セミコロンによる対比",
+      "text": "接続詞なしで2つの状況を並べる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Supporters say the appeal of nudges is that they preserve freedom of choice, since nobody is forced to do anything.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べる"
+     },
+     {
+      "role": "O",
+      "en": "the appeal of nudges is that they preserve freedom of choice, since nobody is forced to do anything.",
+      "ja": "ナッジの魅力は、誰も何も強制されないので選択の自由が保たれることだと",
+      "children": [
+       {
+        "role": "S",
+        "en": "the appeal of nudges",
+        "ja": "ナッジの魅力は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of nudges",
+          "ja": "ナッジの"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "that they preserve freedom of choice",
+        "ja": "それが選択の自由を守ること",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "ナッジは"
+         },
+         {
+          "role": "V",
+          "en": "preserve",
+          "ja": "保つ"
+         },
+         {
+          "role": "O",
+          "en": "freedom of choice",
+          "ja": "選択の自由を",
+          "children": [
+           {
+            "role": "M",
+            "en": "of choice",
+            "ja": "選ぶ",
+            "note": "freedom の内容"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "since nobody is forced to do anything",
+        "ja": "誰も何かをすることを強制されないので",
+        "children": [
+         {
+          "role": "接",
+          "en": "since",
+          "ja": "〜なので"
+         },
+         {
+          "role": "S",
+          "en": "nobody",
+          "ja": "誰も〜ない"
+         },
+         {
+          "role": "V",
+          "en": "is forced to do",
+          "ja": "強制される"
+         },
+         {
+          "role": "O",
+          "en": "anything",
+          "ja": "何かを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "say の後の接続詞 that が省略され、その中にさらに is that 節がある。since は理由。",
+    "ja": "支持者によれば、ナッジの魅力は、誰も何かを強制されないため、選択の自由が損なわれない点にある。",
+    "points": [
+     {
+      "label": "say の後の that の省略",
+      "text": "say (that) the appeal ... is ~",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "nobody ... anything",
+      "text": "否定語 nobody の後は something でなく anything",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "force O to do の受動態",
+      "text": "be forced to do「〜させられる」",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics are less comfortable.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人々は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "less comfortable.",
+      "ja": "それほど安心していない"
+     }
+    ],
+    "structure": "段落の切り替えの短い文。less comfortable は「支持者ほど手放しで喜べない」という控えめな言い方。",
+    "ja": "批判する側は、そう安心してはいない。",
+    "points": [
+     {
+      "label": "less + 形容詞",
+      "text": "「それほど〜でない」。uncomfortable と言い切らない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "comfortable",
+      "text": "ここでは「快適な」ではなく「(考えに)抵抗がない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "They argue that defaults work precisely because most people never notice them, and that a policy which depends on inattention undermines the very idea of consent.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that defaults work precisely because most people never notice them,",
+      "ja": "初期設定が効くのはまさに大半の人がそれに気づかないからだと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "1つ目の that"
+       },
+       {
+        "role": "S",
+        "en": "defaults",
+        "ja": "初期設定は"
+       },
+       {
+        "role": "V",
+        "en": "work",
+        "ja": "効果を発揮する"
+       },
+       {
+        "role": "M",
+        "en": "precisely because most people never notice them",
+        "ja": "ほとんどの人がまったく気づかないからこそ",
+        "children": [
+         {
+          "role": "M",
+          "en": "precisely",
+          "ja": "まさに",
+          "note": "because 節を強調"
+         },
+         {
+          "role": "接",
+          "en": "because",
+          "ja": "〜だから"
+         },
+         {
+          "role": "S",
+          "en": "most people",
+          "ja": "ほとんどの人が"
+         },
+         {
+          "role": "V",
+          "en": "never notice",
+          "ja": "決して気づかない"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "初期設定に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that a policy which depends on inattention undermines the very idea of consent.",
+      "ja": "不注意に頼る政策は同意という考えそのものを損なうと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ",
+        "note": "2つ目の that"
+       },
+       {
+        "role": "S",
+        "en": "a policy which depends on inattention",
+        "ja": "不注意に依存する政策は",
+        "children": [
+         {
+          "role": "M",
+          "en": "which depends on inattention",
+          "ja": "人の不注意に頼る",
+          "note": "policy を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "S",
+            "en": "which",
+            "ja": "その政策が"
+           },
+           {
+            "role": "V",
+            "en": "depends on",
+            "ja": "依存する"
+           },
+           {
+            "role": "O",
+            "en": "inattention",
+            "ja": "注意の欠如に"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "undermines",
+        "ja": "弱める"
+       },
+       {
+        "role": "O",
+        "en": "the very idea of consent",
+        "ja": "同意というまさにその考えを"
+       }
+      ]
+     }
+    ],
+    "structure": "argue の目的語に that 節が2つ並ぶ。2つ目の that 節では which 節の後の undermines が動詞。",
+    "ja": "彼らは、初期設定が効果を持つのはまさに大部分の人がそれに気づかないからであり、不注意を当てにする政策は同意という考えそのものを掘り崩すと主張する。",
+    "points": [
+     {
+      "label": "the very + 名詞",
+      "text": "「まさにその〜・〜そのもの」。very は形容詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "that 節の並列",
+      "text": "and の後の that で2つ目の主張が始まると分かる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "precisely because",
+      "text": "「まさに〜だからこそ」と理由を際立たせる",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "If citizens would object to a choice once they thought about it, the critics ask, can their silence really be called agreement?",
+    "pattern": "第5文型の受動態(疑問文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If citizens would object to a choice once they thought about it,",
+      "ja": "もし国民がよく考えればその選択に反対するのなら",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし〜なら"
+       },
+       {
+        "role": "S",
+        "en": "citizens",
+        "ja": "国民が"
+       },
+       {
+        "role": "V",
+        "en": "would object to",
+        "ja": "反対するだろう"
+       },
+       {
+        "role": "O",
+        "en": "a choice",
+        "ja": "ある選択に"
+       },
+       {
+        "role": "M",
+        "en": "once they thought about it",
+        "ja": "いったん考えてみれば",
+        "children": [
+         {
+          "role": "接",
+          "en": "once",
+          "ja": "いったん〜すると"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "国民が"
+         },
+         {
+          "role": "V",
+          "en": "thought about",
+          "ja": "考えた"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "それについて"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "the critics ask,",
+      "ja": "と批判者は問う"
+     },
+     {
+      "role": "V",
+      "en": "can",
+      "ja": "できるのか",
+      "note": "疑問文の語順で主語の前に出た助動詞"
+     },
+     {
+      "role": "S",
+      "en": "their silence",
+      "ja": "彼らの沈黙は",
+      "children": [
+       {
+        "role": "M",
+        "en": "their",
+        "ja": "国民の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "really be called",
+      "ja": "本当に呼ばれる"
+     },
+     {
+      "role": "C",
+      "en": "agreement?",
+      "ja": "同意と"
+     }
+    ],
+    "structure": "前半の If 節は仮定法(would object / thought)。主節は Can their silence really be called agreement? という受動態の疑問文。the critics ask は挿入。",
+    "ja": "よく考えれば国民が反対するような選択であるなら、その沈黙を本当に同意と呼べるのか、と批判者は問う。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "would object と thought で「考えたとしたら」という現実にはほぼ起きていない想定",
+      "chapter": "mood"
+     },
+     {
+      "label": "call O C の受動態の疑問文",
+      "text": "Can S be called C? 語順は助動詞+主語+be+過去分詞",
+      "chapter": "voice"
+     },
+     {
+      "label": "修辞疑問",
+      "text": "答えを求めるのではなく「呼べないだろう」と訴える",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "This concern deserves attention, but it may prove too much.",
+    "pattern": "SVO + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This concern",
+      "ja": "この懸念は"
+     },
+     {
+      "role": "V",
+      "en": "deserves",
+      "ja": "値する"
+     },
+     {
+      "role": "O",
+      "en": "attention,",
+      "ja": "注目に"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "may prove",
+      "ja": "証明するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "too much.",
+      "ja": "行き過ぎたことを"
+     }
+    ],
+    "structure": "前半で懸念を認め、but 以下で反論する。prove too much は「議論が行き過ぎて、何でも否定してしまう」という意味の表現。",
+    "ja": "この懸念は耳を傾けるに値するが、行き過ぎた議論かもしれない。",
+    "points": [
+     {
+      "label": "deserve",
+      "text": "「〜に値する」。状態を表すので進行形にしない",
+      "chapter": "verb"
+     },
+     {
+      "label": "prove too much",
+      "text": "論理の言い回しで「その理屈だと否定しすぎることになる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Every form must have some default, and leaving a box unticked is itself an outcome chosen on citizens' behalf by whoever designed the form.",
+    "pattern": "SVO + SVC の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Every form",
+      "ja": "どの用紙にも"
+     },
+     {
+      "role": "V",
+      "en": "must have",
+      "ja": "必ずある"
+     },
+     {
+      "role": "O",
+      "en": "some default,",
+      "ja": "何らかの初期設定が"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "leaving a box unticked",
+      "ja": "欄にチェックを入れないままにすることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "leaving",
+        "ja": "〜のままにしておくこと",
+        "note": "主語の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "a box",
+        "ja": "ある欄を"
+       },
+       {
+        "role": "C",
+        "en": "unticked",
+        "ja": "チェックされていない状態に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "itself",
+      "ja": "それ自体が",
+      "note": "主語を強調"
+     },
+     {
+      "role": "C",
+      "en": "an outcome chosen on citizens' behalf by whoever designed the form.",
+      "ja": "用紙を設計した者が国民に代わって選んだ結果",
+      "children": [
+       {
+        "role": "M",
+        "en": "chosen on citizens' behalf",
+        "ja": "国民に代わって選ばれた",
+        "note": "outcome を後ろから修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "on citizens' behalf",
+          "ja": "国民の代理として"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "by whoever designed the form",
+        "ja": "用紙を作った人が誰であれその人によって",
+        "children": [
+         {
+          "role": "S",
+          "en": "whoever",
+          "ja": "誰であれ〜する人",
+          "note": "by の目的語と designed の主語を兼ねる"
+         },
+         {
+          "role": "V",
+          "en": "designed",
+          "ja": "設計した"
+         },
+         {
+          "role": "O",
+          "en": "the form",
+          "ja": "その用紙を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "後半の主語は leaving O C の動名詞句。chosen は outcome にかかる過去分詞で、by 以下は chosen の行為者。",
+    "ja": "どんな書式にも何らかの初期設定は必ずあり、欄にチェックを入れないでおくこと自体、書式を作った人が国民に代わって選んだ結果なのである。",
+    "points": [
+     {
+      "label": "whoever",
+      "text": "anyone who の意味で「〜する人はだれでも」。節全体が前置詞 by の目的語",
+      "chapter": "relative"
+     },
+     {
+      "label": "leave O C",
+      "text": "「OをCのままにする」",
+      "chapter": "sentence"
+     },
+     {
+      "label": "on one's behalf",
+      "text": "「〜に代わって」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The real question, then, is not whether governments should influence choices, since some influence is unavoidable, but how that influence is exercised.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The real question,",
+      "ja": "本当の問題は"
+     },
+     {
+      "role": "M",
+      "en": "then,",
+      "ja": "それでは",
+      "note": "これまでを受けた結論の合図"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not whether governments should influence choices, since some influence is unavoidable, but how that influence is exercised.",
+      "ja": "政府が選択に影響を与えるべきかどうかではなく(ある程度の影響は避けられないのだから)、その影響がどう行使されるかである",
+      "children": [
+       {
+        "role": "C",
+        "en": "not whether governments should influence choices",
+        "ja": "政府が選択を左右すべきかどうかではなく",
+        "children": [
+         {
+          "role": "接",
+          "en": "whether",
+          "ja": "〜かどうか"
+         },
+         {
+          "role": "S",
+          "en": "governments",
+          "ja": "政府が"
+         },
+         {
+          "role": "V",
+          "en": "should influence",
+          "ja": "影響を与えるべき"
+         },
+         {
+          "role": "O",
+          "en": "choices",
+          "ja": "選択に"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "since some influence is unavoidable",
+        "ja": "何らかの影響は避けられないのだから",
+        "note": "挿入された理由",
+        "children": [
+         {
+          "role": "S",
+          "en": "some influence",
+          "ja": "ある程度の影響は"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "unavoidable",
+          "ja": "不可避"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "but",
+        "ja": "そうではなく"
+       },
+       {
+        "role": "C",
+        "en": "how that influence is exercised",
+        "ja": "その影響がいかに行使されるか",
+        "children": [
+         {
+          "role": "M",
+          "en": "how",
+          "ja": "どのように"
+         },
+         {
+          "role": "S",
+          "en": "that influence",
+          "ja": "その影響が"
+         },
+         {
+          "role": "V",
+          "en": "is exercised",
+          "ja": "行使される"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "is not A but B の A(whether 節)と B(how 節)の間に since 節が挿入されて離れている。but を見つけて対比を押さえる。",
+    "ja": "つまり本当の問題は、政府が選択に影響を及ぼすべきかどうかではなく(ある程度の影響は避けられないのだから)、その影響がどのように行使されるかである。",
+    "points": [
+     {
+      "label": "not A but B が離れる形",
+      "text": "間に理由の節が入っても not と but が対になる",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "名詞節 whether と how",
+      "text": "どちらも is の補語になる",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "A sensible rule is that a nudge should be one that officials would be willing to announce openly to the public.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A sensible rule",
+      "ja": "賢明な原則は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that a nudge should be one that officials would be willing to announce openly to the public.",
+      "ja": "ナッジは当局者が国民に堂々と公表してもよいと思えるものであるべきだということ",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "a nudge",
+        "ja": "ナッジは"
+       },
+       {
+        "role": "V",
+        "en": "should be",
+        "ja": "〜であるべきだ"
+       },
+       {
+        "role": "C",
+        "en": "one that officials would be willing to announce openly to the public",
+        "ja": "当局者が公に発表する気になれるもの",
+        "children": [
+         {
+          "role": "M",
+          "en": "that officials would be willing to announce openly to the public",
+          "ja": "役人が国民に公然と知らせてもよい",
+          "note": "one を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格。announce の目的語"
+           },
+           {
+            "role": "S",
+            "en": "officials",
+            "ja": "当局者が"
+           },
+           {
+            "role": "V",
+            "en": "would be willing to announce",
+            "ja": "進んで公表するであろう"
+           },
+           {
+            "role": "M",
+            "en": "openly to the public",
+            "ja": "国民に公に"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "C の that 節の中に、one を先行詞とする目的格の関係代名詞節が入る。one = a nudge。",
+    "ja": "理にかなった原則は、ナッジとは当局者が国民に堂々と公表できるようなものであるべきだ、というものである。",
+    "points": [
+     {
+      "label": "代名詞 one",
+      "text": "nudge の繰り返しを避ける",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "would be willing to do",
+      "text": "「(公表するとなれば)進んでする気がある」という仮定の含み",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "A default that works only when it is hidden is a sign that something is wrong; one that survives public scrutiny can be defended on its merits.",
+    "pattern": "SVC + SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A default that works only when it is hidden",
+      "ja": "隠されているときだけ効く初期設定は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that works only when it is hidden",
+        "ja": "秘密にしておかないと機能しない",
+        "note": "default を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その設定が"
+         },
+         {
+          "role": "V",
+          "en": "works",
+          "ja": "効果がある"
+         },
+         {
+          "role": "M",
+          "en": "only when it is hidden",
+          "ja": "隠されているときにだけ",
+          "children": [
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが"
+           },
+           {
+            "role": "V",
+            "en": "is hidden",
+            "ja": "隠されている"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a sign that something is wrong;",
+      "ja": "何かがおかしいというしるし",
+      "children": [
+       {
+        "role": "同格",
+        "en": "that something is wrong",
+        "ja": "何かが間違っているという",
+        "note": "sign の内容を示す同格の that 節",
+        "children": [
+         {
+          "role": "S",
+          "en": "something",
+          "ja": "何かが"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "wrong",
+          "ja": "おかしい"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "one that survives public scrutiny",
+      "ja": "公の厳しい目に耐える設定は",
+      "children": [
+       {
+        "role": "M",
+        "en": "that survives public scrutiny",
+        "ja": "世間の吟味を生き残る",
+        "note": "one を限定",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "それが"
+         },
+         {
+          "role": "V",
+          "en": "survives",
+          "ja": "耐え抜く"
+         },
+         {
+          "role": "O",
+          "en": "public scrutiny",
+          "ja": "公の精査に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be defended",
+      "ja": "擁護できる"
+     },
+     {
+      "role": "M",
+      "en": "on its merits.",
+      "ja": "それ自体の価値に基づいて"
+     }
+    ],
+    "structure": "セミコロンで悪い例と良い例を対比する。one は a default の代わり。",
+    "ja": "隠しておかないと効かない初期設定は、何かが間違っている証拠である。一方、世間の厳しい目に耐えるものは、その中身の良さをもって正当化できる。",
+    "points": [
+     {
+      "label": "同格の that と関係代名詞の that",
+      "text": "something is wrong は完全な文なので同格。that works は主語が欠けるので関係代名詞",
+      "chapter": "relative"
+     },
+     {
+      "label": "on its merits",
+      "text": "「それ自体の長所・価値に基づいて」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

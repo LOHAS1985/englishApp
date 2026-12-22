@@ -1,0 +1,805 @@
+{
+ "id": "r0242",
+ "paragraphs": [
+  [
+   {
+    "en": "Doctors have traditionally treated patients with medicine or surgery.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "have traditionally treated",
+      "ja": "伝統的に治療してきた"
+     },
+     {
+      "role": "O",
+      "en": "patients",
+      "ja": "患者を"
+     },
+     {
+      "role": "M",
+      "en": "with medicine or surgery.",
+      "ja": "薬か手術で"
+     }
+    ],
+    "structure": "単文。have … treated の間に traditionally が入る。次の文の however で新しい方法と対比される。",
+    "ja": "医師は従来、薬や手術によって患者を治療してきた。",
+    "points": [
+     {
+      "label": "現在完了(継続)",
+      "text": "昔から今まで続くやり方なので have treated",
+      "chapter": "tense"
+     },
+     {
+      "label": "手段の with",
+      "text": "treat A with B「AをBで治療する」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In the United Kingdom and several other countries, however, a growing number of doctors are also writing a different kind of prescription.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In the United Kingdom and several other countries,",
+      "ja": "イギリスやほかのいくつかの国では、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "a growing number of doctors",
+      "ja": "ますます多くの医師が",
+      "children": [
+       {
+        "role": "M",
+        "en": "a growing number of",
+        "ja": "増えつつある数の",
+        "note": "まとまって doctors を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are also writing",
+      "ja": "〜も書いている"
+     },
+     {
+      "role": "O",
+      "en": "a different kind of prescription.",
+      "ja": "別の種類の処方箋を"
+     }
+    ],
+    "structure": "a number of doctors は複数扱いなので are。also は「薬や手術に加えて」。",
+    "ja": "しかし、イギリスをはじめいくつかの国では、これとは違う種類の「処方箋」も出す医師が増えている。",
+    "points": [
+     {
+      "label": "a growing number of",
+      "text": "「〜がますます増えている」。growing が増加傾向を表す",
+      "chapter": "noun"
+     },
+     {
+      "label": "進行形 are writing",
+      "text": "広まりつつある現在の動き",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Through a system called social prescribing, patients may be referred to activities such as gardening clubs, art classes, or walking groups.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Through a system called social prescribing,",
+      "ja": "社会的処方と呼ばれる仕組みを通じて、",
+      "children": [
+       {
+        "role": "M",
+        "en": "called social prescribing",
+        "ja": "社会的処方と呼ばれる",
+        "note": "過去分詞句が system を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "patients",
+      "ja": "患者は"
+     },
+     {
+      "role": "V",
+      "en": "may be referred",
+      "ja": "紹介されることがある"
+     },
+     {
+      "role": "M",
+      "en": "to activities such as gardening clubs, art classes, or walking groups.",
+      "ja": "園芸クラブ、美術教室、歩く会などの活動へ",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as gardening clubs, art classes, or walking groups",
+        "ja": "たとえば園芸の会、絵の教室、ウォーキングの集まり",
+        "note": "activities の具体例"
+       }
+      ]
+     }
+    ],
+    "structure": "refer A to B「AをBに紹介する」の受け身。助動詞 may + be + 過去分詞。",
+    "ja": "「社会的処方」と呼ばれる制度では、患者がガーデニングのサークルや美術教室、ウォーキンググループなどの活動を紹介されることがある。",
+    "points": [
+     {
+      "label": "医療の refer",
+      "text": "refer a patient to …は専門機関などに「回す・紹介する」",
+      "chapter": "verb"
+     },
+     {
+      "label": "may の受動態",
+      "text": "全員ではなく、そういう場合があるという意味",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "The idea is based on research showing that loneliness and inactivity pose health risks as serious as those of smoking or obesity.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "is based on",
+      "ja": "〜に基づいている"
+     },
+     {
+      "role": "O",
+      "en": "research showing that loneliness and inactivity pose health risks as serious as those of smoking or obesity.",
+      "ja": "孤独と運動不足が喫煙や肥満と同じくらい深刻な健康リスクになることを示す研究に",
+      "children": [
+       {
+        "role": "M",
+        "en": "showing that loneliness and inactivity pose health risks as serious as those of smoking or obesity",
+        "ja": "〜を示している",
+        "note": "現在分詞句が research を後ろから修飾",
+        "children": [
+         {
+          "role": "V",
+          "en": "showing",
+          "ja": "示している"
+         },
+         {
+          "role": "O",
+          "en": "that loneliness and inactivity pose health risks as serious as those of smoking or obesity",
+          "ja": "孤立と不活発が重大な危険をもたらすことを",
+          "children": [
+           {
+            "role": "S",
+            "en": "loneliness and inactivity",
+            "ja": "孤独と体を動かさないことが"
+           },
+           {
+            "role": "V",
+            "en": "pose",
+            "ja": "もたらす"
+           },
+           {
+            "role": "O",
+            "en": "health risks as serious as those of smoking or obesity",
+            "ja": "喫煙や肥満の危険と同じほど深刻な健康上のリスクを"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "is based on + research [showing that …]。as serious as … は health risks を後ろから修飾し、those は risks の代わり。",
+    "ja": "この考え方の根拠は、孤独や運動不足が、喫煙や肥満に匹敵するほど深刻な健康リスクをもたらすことを示した研究にある。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "research showing … = research which shows …。showing を述語と取らない",
+      "chapter": "participle"
+     },
+     {
+      "label": "those of",
+      "text": "those は the risks の繰り返しを避ける。比べる対象をリスクどうしにそろえる",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "pose a risk",
+      "text": "「危険をもたらす」という決まった組み合わせ",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Patients who take part are usually introduced to a \"link worker,\" who discusses their interests and helps them find suitable local groups.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients who take part",
+      "ja": "参加する患者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who take part",
+        "ja": "活動に加わる",
+        "note": "Patients を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その患者が"
+         },
+         {
+          "role": "V",
+          "en": "take part",
+          "ja": "参加する"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are usually introduced",
+      "ja": "通常、引き合わされる"
+     },
+     {
+      "role": "M",
+      "en": "to a \"link worker,\"",
+      "ja": "「リンクワーカー」に"
+     },
+     {
+      "role": "M",
+      "en": "who discusses their interests and helps them find suitable local groups.",
+      "ja": "その人は彼らの関心を話し合い、合う地域の団体を見つける手伝いをする",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その担当者は",
+        "note": "link worker を受ける非制限用法"
+       },
+       {
+        "role": "V",
+        "en": "discusses",
+        "ja": "話し合う"
+       },
+       {
+        "role": "O",
+        "en": "their interests",
+        "ja": "患者の興味を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "helps",
+        "ja": "手伝う"
+       },
+       {
+        "role": "O",
+        "en": "them",
+        "ja": "患者が"
+       },
+       {
+        "role": "C",
+        "en": "find suitable local groups",
+        "ja": "適した地元のグループを見つけるのを",
+        "children": [
+         {
+          "role": "V",
+          "en": "find",
+          "ja": "見つける",
+          "note": "原形不定詞"
+         },
+         {
+          "role": "O",
+          "en": "suitable local groups",
+          "ja": "ふさわしい地域の集まりを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "2つの who がある。1つ目は限定用法で主語を絞り、2つ目はコンマ付きで link worker の役目を説明する。",
+    "ja": "参加する患者はたいてい「リンクワーカー」に引き合わされる。この担当者は患者の関心を聞き取り、自分に合った地域の団体を見つける手助けをする。",
+    "points": [
+     {
+      "label": "限定と非制限の who",
+      "text": "前者は「どの患者か」を絞り、後者は「その人はこういう人だ」と補う",
+      "chapter": "relative"
+     },
+     {
+      "label": "help + O + 原形",
+      "text": "helps them find「彼らが見つけるのを助ける」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Some studies have reported that participants feel less anxious and visit their doctors less often afterward.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "have reported",
+      "ja": "報告している"
+     },
+     {
+      "role": "O",
+      "en": "that participants feel less anxious and visit their doctors less often afterward.",
+      "ja": "参加者はその後、不安が減り、医者にかかる回数が減る、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "participants",
+        "ja": "参加した人は"
+       },
+       {
+        "role": "V",
+        "en": "feel",
+        "ja": "感じる"
+       },
+       {
+        "role": "C",
+        "en": "less anxious",
+        "ja": "不安がより少なく"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "visit",
+        "ja": "訪れる"
+       },
+       {
+        "role": "O",
+        "en": "their doctors",
+        "ja": "かかりつけ医を"
+       },
+       {
+        "role": "M",
+        "en": "less often",
+        "ja": "より少ない頻度で"
+       },
+       {
+        "role": "M",
+        "en": "afterward",
+        "ja": "その後"
+       }
+      ]
+     }
+    ],
+    "structure": "reported that S V1 and V2。less が2回使われ、不安と通院の両方が減る。",
+    "ja": "参加者は、その後不安が和らぎ、医者にかかる回数も減ると報告した研究がいくつかある。",
+    "points": [
+     {
+      "label": "less の2つの使い方",
+      "text": "less anxious は形容詞の程度、less often は頻度を下げる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "feel + 形容詞",
+      "text": "feel anxious の第2文型。anxiously にはしない",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "If so, social prescribing may not only improve people's well-being but also reduce pressure on busy health services.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If so,",
+      "ja": "もしそうなら、",
+      "children": [
+       {
+        "role": "接",
+        "en": "If",
+        "ja": "もし"
+       },
+       {
+        "role": "M",
+        "en": "so",
+        "ja": "そうである",
+        "note": "前の文の内容全体を受け、it is が省かれている"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "social prescribing",
+      "ja": "社会的処方は"
+     },
+     {
+      "role": "V",
+      "en": "may not only improve",
+      "ja": "改善するだけでなく〜かもしれない"
+     },
+     {
+      "role": "O",
+      "en": "people's well-being",
+      "ja": "人々の幸福を"
+     },
+     {
+      "role": "接",
+      "en": "but also",
+      "ja": "〜もまた"
+     },
+     {
+      "role": "V",
+      "en": "reduce",
+      "ja": "減らす"
+     },
+     {
+      "role": "O",
+      "en": "pressure on busy health services.",
+      "ja": "多忙な医療への負担を",
+      "children": [
+       {
+        "role": "M",
+        "en": "on busy health services",
+        "ja": "忙しい医療サービスにかかる",
+        "note": "pressure を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "not only A but also B で、improve … と reduce … という2つの原形が may に続く。",
+    "ja": "もしそうなら、社会的処方は人々の心身の健康を高めるだけでなく、ひっ迫した医療現場の負担を軽くすることにもつながるかもしれない。",
+    "points": [
+     {
+      "label": "If so",
+      "text": "if it is so の省略。直前の報告が事実なら、という慎重な仮定",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "not only A but also B",
+      "text": "B に重点がある。医療側の利点が新しい論点",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Nevertheless, it remains difficult to measure the benefits precisely.",
+    "pattern": "第2文型(SVC)の形式主語構文",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Nevertheless,",
+      "ja": "それでも、"
+     },
+     {
+      "role": "仮S",
+      "en": "it",
+      "ja": "(to 以下を指す)",
+      "note": "形式主語"
+     },
+     {
+      "role": "V",
+      "en": "remains",
+      "ja": "依然〜である"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しい状態"
+     },
+     {
+      "role": "真S",
+      "en": "to measure the benefits precisely.",
+      "ja": "効果を正確に測ることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "to measure",
+        "ja": "測ること"
+       },
+       {
+        "role": "O",
+        "en": "the benefits",
+        "ja": "その利点を"
+       },
+       {
+        "role": "M",
+        "en": "precisely",
+        "ja": "正確に"
+       }
+      ]
+     }
+    ],
+    "structure": "it remains C to do「〜するのは依然としてCだ」。",
+    "ja": "とはいえ、その効果を正確に測ることは今なお難しい。",
+    "points": [
+     {
+      "label": "remain C",
+      "text": "is を remain に替えると「研究が進んでもまだ」という意味が加わる",
+      "chapter": "verb"
+     },
+     {
+      "label": "nevertheless",
+      "text": "前の段落の利点を認めたうえで「それでも」と留保する",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Many of the studies so far have been small, and people who choose to join activities may already be more motivated than others.",
+    "pattern": "SVC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of the studies so far",
+      "ja": "これまでの研究の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "so far",
+        "ja": "これまでの",
+        "note": "studies を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have been",
+      "ja": "〜であった"
+     },
+     {
+      "role": "C",
+      "en": "small,",
+      "ja": "小規模"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "people who choose to join activities",
+      "ja": "活動への参加を選ぶ人は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who choose to join activities",
+        "ja": "自分から活動に加わる",
+        "note": "people を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "V",
+          "en": "choose to join",
+          "ja": "参加することを選ぶ"
+         },
+         {
+          "role": "O",
+          "en": "activities",
+          "ja": "活動に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may already be",
+      "ja": "すでに〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "more motivated than others.",
+      "ja": "ほかの人より意欲が高い",
+      "children": [
+       {
+        "role": "M",
+        "en": "than others",
+        "ja": "ほかの人々と比べて"
+       }
+      ]
+     }
+    ],
+    "structure": "測定が難しい理由を2つ、and で並べる。2つ目は「効果ではなく、もともとの意欲の差かもしれない」という指摘。",
+    "ja": "これまでの研究の多くは規模が小さく、また、自ら進んで活動に参加する人は、もともとほかの人より意欲が高い可能性もある。",
+    "points": [
+     {
+      "label": "may already be",
+      "text": "「参加する前から〜だったかもしれない」。already が因果の疑いを示す",
+      "chapter": "modal"
+     },
+     {
+      "label": "現在完了 have been",
+      "text": "so far と組んで「今までのところ」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "In addition, the system depends on community groups, many of which rely on volunteers and limited funding.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに、"
+     },
+     {
+      "role": "S",
+      "en": "the system",
+      "ja": "この制度は"
+     },
+     {
+      "role": "V",
+      "en": "depends on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "community groups, many of which rely on volunteers and limited funding.",
+      "ja": "地域団体に。その多くはボランティアと限られた資金に頼っている",
+      "children": [
+       {
+        "role": "M",
+        "en": "many of which rely on volunteers and limited funding",
+        "ja": "そしてその多くはボランティアや乏しい資金が頼り",
+        "note": "groups を補足する関係詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "many of which",
+          "ja": "その団体の多くは",
+          "note": "many of them and と同じ"
+         },
+         {
+          "role": "V",
+          "en": "rely on",
+          "ja": "〜を頼りにする"
+         },
+         {
+          "role": "O",
+          "en": "volunteers and limited funding",
+          "ja": "無償の協力者とわずかな資金を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S depends on O, many of which …。depend on と rely on が入れ子になって、支えの弱さを示している。",
+    "ja": "さらにこの制度は地域の団体に支えられているが、その多くはボランティアと限られた資金で運営されている。",
+    "points": [
+     {
+      "label": "数量 + of which",
+      "text": "many of which は前の名詞を受けて節をつなぐ。many of them だと接続詞が必要になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "depend on と rely on",
+      "text": "どちらも「〜に頼る」。言い換えて繰り返しを避けている",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Experts say that for social prescribing to work in the long term, governments must provide stable support for these groups.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "言う"
+     },
+     {
+      "role": "O",
+      "en": "that for social prescribing to work in the long term, governments must provide stable support for these groups.",
+      "ja": "社会的処方が長期的に機能するには、政府がこれらの団体に安定した支援をしなければならない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "M",
+        "en": "for social prescribing to work in the long term",
+        "ja": "社会的処方が長く続いてうまくいくためには",
+        "children": [
+         {
+          "role": "S",
+          "en": "for social prescribing",
+          "ja": "社会的処方が",
+          "note": "不定詞の意味上の主語"
+         },
+         {
+          "role": "V",
+          "en": "to work",
+          "ja": "機能する"
+         },
+         {
+          "role": "M",
+          "en": "in the long term",
+          "ja": "長期にわたって"
+         }
+        ]
+       },
+       {
+        "role": "S",
+        "en": "governments",
+        "ja": "政府は"
+       },
+       {
+        "role": "V",
+        "en": "must provide",
+        "ja": "提供しなければならない"
+       },
+       {
+        "role": "O",
+        "en": "stable support for these groups",
+        "ja": "こうした団体への継続的な支援を"
+       }
+      ]
+     }
+    ],
+    "structure": "say that [for A to do](目的)+ S must V O。that 節の主語は social prescribing ではなく governments。",
+    "ja": "専門家は、社会的処方が長く機能していくためには、政府がこうした団体を安定して支援しなければならないと述べている。",
+    "points": [
+     {
+      "label": "for + 名詞 + to 不定詞",
+      "text": "「Aが〜するためには」。for の後ろが不定詞の主語",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "義務の must",
+      "text": "条件として不可欠であることを強く言う",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ]
+ ]
+}

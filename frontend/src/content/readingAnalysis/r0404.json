@@ -1,0 +1,1010 @@
+{
+ "id": "r0404",
+ "paragraphs": [
+  [
+   {
+    "en": "When energy is cheap, one might expect people to use it freely.",
+    "pattern": "第5文型(SVOC)に相当(expect O to do)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When energy is cheap,",
+      "ja": "エネルギーが安いときには",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜のときには"
+       },
+       {
+        "role": "S",
+        "en": "energy",
+        "ja": "エネルギーが"
+       },
+       {
+        "role": "V",
+        "en": "is",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "cheap",
+        "ja": "安価"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "one",
+      "ja": "人は",
+      "note": "一般の人を指す one"
+     },
+     {
+      "role": "V",
+      "en": "might expect",
+      "ja": "予想するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "people to use it freely.",
+      "ja": "人々がそれを惜しみなく使うことを",
+      "children": [
+       {
+        "role": "S",
+        "en": "people",
+        "ja": "人々が",
+        "note": "to use の意味上の主語"
+       },
+       {
+        "role": "V",
+        "en": "to use",
+        "ja": "使うこと"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "エネルギーを"
+       },
+       {
+        "role": "M",
+        "en": "freely",
+        "ja": "自由に・惜しみなく"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の後、one might expect O to do。次の文で別の面が示される。",
+    "ja": "エネルギーが安ければ、人々はそれを惜しみなく使うだろう、と思うかもしれない。",
+    "points": [
+     {
+      "label": "総称の one",
+      "text": "「(一般に)人は」。論説文で使う硬い言い方",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "might で控えめな予想",
+      "text": "「〜と思うかもしれないが」と次の指摘を引き出す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Economists have long noticed, however, that cheap energy also weakens the incentive to invest in efficiency.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "have long noticed,",
+      "ja": "ずっと以前から気づいてきた"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "O",
+      "en": "that cheap energy also weakens the incentive to invest in efficiency.",
+      "ja": "安いエネルギーは効率化に投資する動機も弱めると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "cheap energy",
+        "ja": "安いエネルギーは"
+       },
+       {
+        "role": "V",
+        "en": "also weakens",
+        "ja": "また弱める"
+       },
+       {
+        "role": "O",
+        "en": "the incentive to invest in efficiency",
+        "ja": "効率向上に投資しようという動機を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to invest in efficiency",
+          "ja": "効率のためにお金を使う",
+          "note": "incentive を修飾する不定詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "however が動詞と目的語の間に挿入されている。also は「使いすぎ」に加えて、という意味。",
+    "ja": "しかし経済学者は、安いエネルギーは効率化に投資する意欲も弱めることに、早くから気づいていた。",
+    "points": [
+     {
+      "label": "the incentive to do",
+      "text": "「〜する動機」。incentive for doing とも言う",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "invest in",
+      "text": "「〜に投資する」。in を取る自動詞",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A factory owner who pays little for electricity has little reason to replace old machines, even though newer ones would use far less power.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A factory owner who pays little for electricity",
+      "ja": "電気代をほとんど払わない工場主は",
+      "children": [
+       {
+        "role": "M",
+        "en": "who pays little for electricity",
+        "ja": "電気にわずかしか支払わない",
+        "note": "owner を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その工場主は"
+         },
+         {
+          "role": "V",
+          "en": "pays",
+          "ja": "支払う"
+         },
+         {
+          "role": "O",
+          "en": "little",
+          "ja": "ほとんどない額を"
+         },
+         {
+          "role": "M",
+          "en": "for electricity",
+          "ja": "電気代として"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "little reason to replace old machines,",
+      "ja": "古い機械を取り替える理由はほとんど",
+      "children": [
+       {
+        "role": "M",
+        "en": "to replace old machines",
+        "ja": "古い機械を買い替える",
+        "note": "reason を修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "even though newer ones would use far less power.",
+      "ja": "新しい機械ならはるかに少ない電力で済むとしても",
+      "children": [
+       {
+        "role": "接",
+        "en": "even though",
+        "ja": "〜であるにもかかわらず"
+       },
+       {
+        "role": "S",
+        "en": "newer ones",
+        "ja": "より新しい機械は",
+        "note": "ones = machines"
+       },
+       {
+        "role": "V",
+        "en": "would use",
+        "ja": "使うだろう"
+       },
+       {
+        "role": "O",
+        "en": "far less power",
+        "ja": "はるかに少ない電力を",
+        "children": [
+         {
+          "role": "M",
+          "en": "far",
+          "ja": "はるかに",
+          "note": "比較級を強調"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "長い主語の後、主節は has little reason。even though の節は would を使い「もし取り替えれば」を含む。",
+    "ja": "電気代をほとんど払っていない工場主には、新しい機械ならずっと少ない電力で済むとしても、古い機械を取り替える理由がほとんどない。",
+    "points": [
+     {
+      "label": "比較級を強める far",
+      "text": "「はるかに」。very は比較級に使えない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "little の2用法",
+      "text": "pays little の little は代名詞、little reason は形容詞。どちらも「ほとんどない」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "代名詞 ones",
+      "text": "machines を繰り返さないための複数形の one",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "When prices rise sharply, in contrast, even small savings become attractive, and companies begin to look for ways to waste less.",
+    "pattern": "SVC + SVO の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When prices rise sharply,",
+      "ja": "価格が急に上がると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "prices",
+        "ja": "価格が"
+       },
+       {
+        "role": "V",
+        "en": "rise",
+        "ja": "上がる"
+       },
+       {
+        "role": "M",
+        "en": "sharply",
+        "ja": "急激に"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "in contrast,",
+      "ja": "それとは対照的に"
+     },
+     {
+      "role": "S",
+      "en": "even small savings",
+      "ja": "小さな節約でも"
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "attractive,",
+      "ja": "魅力的に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "begin to look for",
+      "ja": "探し始める"
+     },
+     {
+      "role": "O",
+      "en": "ways to waste less.",
+      "ja": "無駄を減らす方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to waste less",
+        "ja": "浪費を減らすための",
+        "note": "ways を修飾する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "When 節の後、2つの主節が and で並ぶ。in contrast は前の文との対比。",
+    "ja": "反対に価格が急騰すると、わずかな節約でも魅力的になり、企業は無駄を減らす方法を探し始める。",
+    "points": [
+     {
+      "label": "rise(自動詞)",
+      "text": "主語が自ら上がるので目的語はない。raise とは区別する",
+      "chapter": "verb"
+     },
+     {
+      "label": "in contrast",
+      "text": "文中に挟んで前の状況との対比を示す",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This pattern helps explain why countries with high fuel taxes often have more efficient cars.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This pattern",
+      "ja": "この傾向は"
+     },
+     {
+      "role": "V",
+      "en": "helps explain",
+      "ja": "説明するのに役立つ"
+     },
+     {
+      "role": "O",
+      "en": "why countries with high fuel taxes often have more efficient cars.",
+      "ja": "燃料税の高い国でしばしば車の燃費が良い理由を",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "countries with high fuel taxes",
+        "ja": "燃料税の高い国々は",
+        "children": [
+         {
+          "role": "M",
+          "en": "with high fuel taxes",
+          "ja": "高い燃料税を持つ"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "often have",
+        "ja": "しばしば持つ"
+       },
+       {
+        "role": "O",
+        "en": "more efficient cars",
+        "ja": "より効率の良い車を"
+       }
+      ]
+     }
+    ],
+    "structure": "help explain は help + 原形。explain の目的語が why の節。",
+    "ja": "この傾向は、燃料税の高い国では燃費の良い車が多いことが多い理由の説明になる。",
+    "points": [
+     {
+      "label": "help + 原形",
+      "text": "help explain で「説明の助けになる」。to は省ける",
+      "chapter": "verb"
+     },
+     {
+      "label": "why の名詞節",
+      "text": "「なぜ〜なのか」。節の中は平叙文の語順",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Drivers there are not necessarily more environmentally minded; high prices simply make fuel economy a more valuable feature when they choose a car.",
+    "pattern": "SVC + SVOC の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Drivers there",
+      "ja": "そこの運転者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "there",
+        "ja": "そうした国の",
+        "note": "Drivers を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are not necessarily",
+      "ja": "必ずしも〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "more environmentally minded;",
+      "ja": "環境意識がより高いわけでは",
+      "children": [
+       {
+        "role": "M",
+        "en": "environmentally",
+        "ja": "環境の面で",
+        "note": "minded を修飾"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "high prices",
+      "ja": "高い価格が"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "ただ単に"
+     },
+     {
+      "role": "V",
+      "en": "make",
+      "ja": "〜にする"
+     },
+     {
+      "role": "O",
+      "en": "fuel economy",
+      "ja": "燃費の良さを"
+     },
+     {
+      "role": "C",
+      "en": "a more valuable feature",
+      "ja": "より価値の高い特長に"
+     },
+     {
+      "role": "M",
+      "en": "when they choose a car.",
+      "ja": "彼らが車を選ぶときに",
+      "children": [
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のとき"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "運転者が"
+       },
+       {
+        "role": "V",
+        "en": "choose",
+        "ja": "選ぶ"
+       },
+       {
+        "role": "O",
+        "en": "a car",
+        "ja": "車を"
+       }
+      ]
+     }
+    ],
+    "structure": "not necessarily は部分否定。セミコロンの後が本当の理由。",
+    "ja": "そうした国の運転者が必ずしも環境意識が高いわけではない。単に価格が高いために、車を選ぶ際、燃費がより重要な要素になるだけなのだ。",
+    "points": [
+     {
+      "label": "not necessarily",
+      "text": "「必ずしも〜ではない」と部分的に否定する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "-minded",
+      "text": "「〜志向の」。environmentally minded で「環境を意識する」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "fuel economy",
+      "text": "economy は「経済」ではなく「節約・効率」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Critics of such taxes point out that they hit low-income households hardest, since these families spend a larger share of their income on energy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics of such taxes",
+      "ja": "そうした税に批判的な人々は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such taxes",
+        "ja": "そのような税の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that they hit low-income households hardest,",
+      "ja": "その税は低所得世帯に最も打撃を与えると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その税は"
+       },
+       {
+        "role": "V",
+        "en": "hit",
+        "ja": "打撃を与える"
+       },
+       {
+        "role": "O",
+        "en": "low-income households",
+        "ja": "低所得の世帯に"
+       },
+       {
+        "role": "M",
+        "en": "hardest",
+        "ja": "最も強く",
+        "note": "副詞 hard の最上級"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "since these families spend a larger share of their income on energy.",
+      "ja": "そうした家庭は収入のより大きな割合をエネルギーに使うので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "these families",
+        "ja": "こうした家庭は"
+       },
+       {
+        "role": "V",
+        "en": "spend",
+        "ja": "使う"
+       },
+       {
+        "role": "O",
+        "en": "a larger share of their income",
+        "ja": "収入のより多くの割合を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of their income",
+          "ja": "収入のうち"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "on energy",
+        "ja": "エネルギーに"
+       }
+      ]
+     }
+    ],
+    "structure": "point out の目的語が that 節。since は理由で、指摘の根拠を示す。",
+    "ja": "こうした税の批判者は、低所得世帯は収入のうちエネルギーに回す割合が大きいため、税の打撃を最も強く受けると指摘する。",
+    "points": [
+     {
+      "label": "hit A hardest",
+      "text": "「Aに最も大きな打撃を与える」。hard の副詞の最上級(hardly は別の語)",
+      "chapter": "adverb"
+     },
+     {
+      "label": "spend A on B",
+      "text": "「AをBに使う」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some governments have therefore combined higher energy prices with payments that return part of the revenue to ordinary households.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some governments",
+      "ja": "いくつかの政府は"
+     },
+     {
+      "role": "V",
+      "en": "have therefore combined",
+      "ja": "そのため組み合わせてきた"
+     },
+     {
+      "role": "O",
+      "en": "higher energy prices",
+      "ja": "エネルギー価格の引き上げを"
+     },
+     {
+      "role": "M",
+      "en": "with payments that return part of the revenue to ordinary households.",
+      "ja": "税収の一部を一般家庭に返す給付金と",
+      "children": [
+       {
+        "role": "M",
+        "en": "that return part of the revenue to ordinary households",
+        "ja": "税収の一部を普通の世帯に還元する",
+        "note": "payments を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "that",
+          "ja": "その給付が"
+         },
+         {
+          "role": "V",
+          "en": "return",
+          "ja": "返す"
+         },
+         {
+          "role": "O",
+          "en": "part of the revenue",
+          "ja": "収入の一部を"
+         },
+         {
+          "role": "M",
+          "en": "to ordinary households",
+          "ja": "一般の世帯に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "combine A with B の A は価格、B は payments。therefore は前の文の批判を受ける。",
+    "ja": "そのため、エネルギー価格を引き上げると同時に、税収の一部を一般家庭に返す給付を行う政府もある。",
+    "points": [
+     {
+      "label": "combine A with B",
+      "text": "「AとBを組み合わせる」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "part of",
+      "text": "a を付けずに「一部」",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Efficiency improvements can also have a surprising side effect.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Efficiency improvements",
+      "ja": "効率の向上は"
+     },
+     {
+      "role": "V",
+      "en": "can also have",
+      "ja": "また持つことがある"
+     },
+     {
+      "role": "O",
+      "en": "a surprising side effect.",
+      "ja": "意外な副作用を"
+     }
+    ],
+    "structure": "第3段落の導入。次の文が副作用の中身。",
+    "ja": "効率の向上には、意外な副作用が生じることもある。",
+    "points": [
+     {
+      "label": "side effect",
+      "text": "「副作用」。薬だけでなく政策や技術にも使う",
+      "chapter": "noun"
+     },
+     {
+      "label": "可能性の can",
+      "text": "「〜することもある」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "When a more efficient machine makes a service cheaper, people may use it more, which reduces part of the energy saved by the improvement.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a more efficient machine makes a service cheaper,",
+      "ja": "より効率的な機械でサービスが安くなると",
+      "children": [
+       {
+        "role": "接",
+        "en": "When",
+        "ja": "〜すると"
+       },
+       {
+        "role": "S",
+        "en": "a more efficient machine",
+        "ja": "より効率の良い機械が"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "〜にする"
+       },
+       {
+        "role": "O",
+        "en": "a service",
+        "ja": "サービスを"
+       },
+       {
+        "role": "C",
+        "en": "cheaper",
+        "ja": "より安く"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "people",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "may use",
+      "ja": "使うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "more,",
+      "ja": "より多く"
+     },
+     {
+      "role": "M",
+      "en": "which reduces part of the energy saved by the improvement.",
+      "ja": "そのことで、改良で節約されたエネルギーの一部が減ってしまう",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体を受ける"
+       },
+       {
+        "role": "V",
+        "en": "reduces",
+        "ja": "減らす"
+       },
+       {
+        "role": "O",
+        "en": "part of the energy saved by the improvement",
+        "ja": "改良によって節約されたエネルギーの一部を",
+        "children": [
+         {
+          "role": "M",
+          "en": "saved by the improvement",
+          "ja": "改善で節約された",
+          "note": "energy を後ろから修飾する過去分詞"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "コンマ+which は「人々がより多く使うこと」全体を指す。saved は過去分詞。",
+    "ja": "効率の良い機械によってサービスが安くなると、人々はそれをより多く使うようになり、その分、改良で節約されたエネルギーの一部が失われる。",
+    "points": [
+     {
+      "label": "文全体を受ける which",
+      "text": "名詞ではなく前の節の内容が先行詞",
+      "chapter": "relative"
+     },
+     {
+      "label": "make O C",
+      "text": "「OをCにする」。cheaper は補語",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Engineers call this the rebound effect.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Engineers",
+      "ja": "技術者は"
+     },
+     {
+      "role": "V",
+      "en": "call",
+      "ja": "呼ぶ"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを"
+     },
+     {
+      "role": "C",
+      "en": "the rebound effect.",
+      "ja": "リバウンド効果と"
+     }
+    ],
+    "structure": "call O C の基本形。this は前の文の現象。",
+    "ja": "技術者はこれを「リバウンド効果」と呼ぶ。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "「OをCと呼ぶ」。C の前に as は付けない",
+      "chapter": "sentence"
+     },
+     {
+      "label": "指示語 this",
+      "text": "直前の文の内容全体を指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "It rarely cancels out the savings completely, but it explains why energy use does not always fall as quickly as forecasts suggest.",
+    "pattern": "SVO + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは",
+      "note": "the rebound effect"
+     },
+     {
+      "role": "V",
+      "en": "rarely cancels out",
+      "ja": "めったに打ち消さない"
+     },
+     {
+      "role": "O",
+      "en": "the savings",
+      "ja": "節約分を"
+     },
+     {
+      "role": "M",
+      "en": "completely,",
+      "ja": "完全には"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "explains",
+      "ja": "説明する"
+     },
+     {
+      "role": "O",
+      "en": "why energy use does not always fall as quickly as forecasts suggest.",
+      "ja": "エネルギー使用が予測ほど速く減るとは限らない理由を",
+      "children": [
+       {
+        "role": "M",
+        "en": "why",
+        "ja": "なぜ"
+       },
+       {
+        "role": "S",
+        "en": "energy use",
+        "ja": "エネルギーの使用量は"
+       },
+       {
+        "role": "V",
+        "en": "does not always fall",
+        "ja": "常に減るとは限らない"
+       },
+       {
+        "role": "M",
+        "en": "as quickly as forecasts suggest",
+        "ja": "予測が示すほど速くは",
+        "children": [
+         {
+          "role": "接",
+          "en": "as",
+          "ja": "〜ほど"
+         },
+         {
+          "role": "S",
+          "en": "forecasts",
+          "ja": "予測が"
+         },
+         {
+          "role": "V",
+          "en": "suggest",
+          "ja": "示す"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "rarely ... completely は部分否定。not always も部分否定で、as quickly as S V は「Sが〜するほど速く」。",
+    "ja": "節約分がすべて帳消しになることはめったにないが、エネルギー消費が予測ほど速く減らないことがある理由は、この効果で説明できる。",
+    "points": [
+     {
+      "label": "cancel out",
+      "text": "「相殺する」。目的語は out の後にも置ける",
+      "chapter": "verb"
+     },
+     {
+      "label": "not as ~ as",
+      "text": "否定と原級で「〜ほど…ではない」",
+      "chapter": "comparison"
+     },
+     {
+      "label": "not always",
+      "text": "「いつも〜とは限らない」の部分否定",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

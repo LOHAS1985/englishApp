@@ -1,0 +1,953 @@
+{
+ "id": "r0234",
+ "paragraphs": [
+  [
+   {
+    "en": "For decades, many programs for homeless people followed a step-by-step model.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For decades,",
+      "ja": "何十年もの間、"
+     },
+     {
+      "role": "S",
+      "en": "many programs for homeless people",
+      "ja": "ホームレスの人向けの事業の多くは",
+      "children": [
+       {
+        "role": "M",
+        "en": "for homeless people",
+        "ja": "住まいのない人々のための",
+        "note": "programs を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "followed",
+      "ja": "従っていた"
+     },
+     {
+      "role": "O",
+      "en": "a step-by-step model.",
+      "ja": "段階を踏む方式に"
+     }
+    ],
+    "structure": "単文。過去形なので「以前はそうだった」で、後の however につながる。",
+    "ja": "何十年もの間、ホームレス支援事業の多くは、段階を踏んで進む方式をとってきた。",
+    "points": [
+     {
+      "label": "for + 期間と過去形",
+      "text": "今は変わったことを含むので、現在完了ではなく過去形",
+      "chapter": "tense"
+     },
+     {
+      "label": "step-by-step",
+      "text": "複数の語をハイフンでつないで1つの形容詞にする",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "People first had to stay in temporary shelters, stop using drugs or alcohol, and find work before they could qualify for a permanent home.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People",
+      "ja": "人々は"
+     },
+     {
+      "role": "M",
+      "en": "first",
+      "ja": "まず"
+     },
+     {
+      "role": "V",
+      "en": "had to stay",
+      "ja": "滞在しなければならず"
+     },
+     {
+      "role": "M",
+      "en": "in temporary shelters,",
+      "ja": "一時保護施設に"
+     },
+     {
+      "role": "V",
+      "en": "stop using",
+      "ja": "使うのをやめ"
+     },
+     {
+      "role": "O",
+      "en": "drugs or alcohol,",
+      "ja": "薬物や酒を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "見つけなければならなかった"
+     },
+     {
+      "role": "O",
+      "en": "work",
+      "ja": "仕事を"
+     },
+     {
+      "role": "M",
+      "en": "before they could qualify for a permanent home.",
+      "ja": "恒久的な住宅の資格を得られるまでに",
+      "children": [
+       {
+        "role": "接",
+        "en": "before",
+        "ja": "〜する前に"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その人たちが"
+       },
+       {
+        "role": "V",
+        "en": "could qualify for",
+        "ja": "資格を得られる"
+       },
+       {
+        "role": "O",
+        "en": "a permanent home",
+        "ja": "定住できる住まいの"
+       }
+      ]
+     }
+    ],
+    "structure": "had to に stay, stop, find の3つの原形がつながる。before 節で「これらを済ませて初めて」となる。",
+    "ja": "利用者は、定住用の住まいを得る資格を手にする前に、まず一時保護施設で暮らし、薬物や飲酒をやめ、仕事を見つけなければならなかった。",
+    "points": [
+     {
+      "label": "had to の共有",
+      "text": "and の前後の stop, find も「しなければならなかった」",
+      "chapter": "modal"
+     },
+     {
+      "label": "stop doing",
+      "text": "「〜をやめる」。stop to use なら「使うために立ち止まる」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "qualify for",
+      "text": "「〜の資格を満たす」。for の後は得られる物",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, however, an approach called Housing First has turned this model upside down.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years,",
+      "ja": "近年、"
+     },
+     {
+      "role": "接",
+      "en": "however,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "an approach called Housing First",
+      "ja": "「ハウジングファースト」という手法が",
+      "children": [
+       {
+        "role": "M",
+        "en": "called Housing First",
+        "ja": "ハウジングファーストと呼ばれる",
+        "note": "過去分詞句が approach を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has turned",
+      "ja": "ひっくり返してきた"
+     },
+     {
+      "role": "O",
+      "en": "this model",
+      "ja": "この方式を"
+     },
+     {
+      "role": "M",
+      "en": "upside down.",
+      "ja": "上下逆さまに"
+     }
+    ],
+    "structure": "turn O upside down「Oを逆さにする」。called は過去分詞で、述語は has turned。",
+    "ja": "しかし近年、「ハウジングファースト(まず住まいを)」と呼ばれる手法が、この順序を根本から逆転させた。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "an approach called …「〜という手法」",
+      "chapter": "participle"
+     },
+     {
+      "label": "upside down",
+      "text": "「逆さまに」。比喩的に順番や考え方を覆すこと",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "It provides people with a stable apartment immediately and offers support services afterward, on the grounds that it is extremely difficult to solve other problems without a safe place to live.",
+    "pattern": "第3文型(SVO)の並列",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは",
+      "note": "Housing First"
+     },
+     {
+      "role": "V",
+      "en": "provides",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "people",
+      "ja": "人々に"
+     },
+     {
+      "role": "M",
+      "en": "with a stable apartment",
+      "ja": "安定した住まいを"
+     },
+     {
+      "role": "M",
+      "en": "immediately",
+      "ja": "すぐに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "offers",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "support services",
+      "ja": "支援サービスを"
+     },
+     {
+      "role": "M",
+      "en": "afterward,",
+      "ja": "その後で"
+     },
+     {
+      "role": "M",
+      "en": "on the grounds that it is extremely difficult to solve other problems without a safe place to live.",
+      "ja": "安全に暮らせる場所がなければ他の問題を解決するのは極めて難しい、という理由で",
+      "children": [
+       {
+        "role": "M",
+        "en": "on the grounds",
+        "ja": "〜という理由で"
+       },
+       {
+        "role": "同格",
+        "en": "that it is extremely difficult to solve other problems without a safe place to live",
+        "ja": "安全な住まい無しに他の問題を解くのはとても難しいという",
+        "note": "grounds の中身",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜という"
+         },
+         {
+          "role": "仮S",
+          "en": "it",
+          "ja": "(to 以下を指す)"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "extremely difficult",
+          "ja": "きわめて困難"
+         },
+         {
+          "role": "真S",
+          "en": "to solve other problems without a safe place to live",
+          "ja": "安全な住居無しにほかの問題を解決すること",
+          "children": [
+           {
+            "role": "V",
+            "en": "to solve",
+            "ja": "解決すること"
+           },
+           {
+            "role": "O",
+            "en": "other problems",
+            "ja": "ほかの問題を"
+           },
+           {
+            "role": "M",
+            "en": "without a safe place to live",
+            "ja": "安全に住む場所が無い状態で"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "provide A with B「AにBを与える」+ offers …。on the grounds that 以下は、この順番にする根拠。that 節の中は形式主語構文。",
+    "ja": "この手法では、安全な住居がなければほかの問題を解決するのはきわめて困難だという考えから、まず安定した住まいを提供し、支援はその後で行う。",
+    "points": [
+     {
+      "label": "provide A with B",
+      "text": "「AにBを提供する」。provide B for A とも言える",
+      "chapter": "preposition"
+     },
+     {
+      "label": "on the grounds that",
+      "text": "「〜という根拠で」。that は同格",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "a place to live",
+      "text": "本来は live in だが、place の後では in が省かれることが多い",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Studies in North America and Europe suggest that the approach can be remarkably effective.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies in North America and Europe",
+      "ja": "北米と欧州の研究は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in North America and Europe",
+        "ja": "北アメリカとヨーロッパの",
+        "note": "Studies を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆している"
+     },
+     {
+      "role": "O",
+      "en": "that the approach can be remarkably effective.",
+      "ja": "この手法は驚くほど効果的になりうる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the approach",
+        "ja": "その手法は"
+       },
+       {
+        "role": "V",
+        "en": "can be",
+        "ja": "〜でありうる"
+       },
+       {
+        "role": "C",
+        "en": "remarkably effective",
+        "ja": "著しく有効"
+       }
+      ]
+     }
+    ],
+    "structure": "段落の主題文。根拠となる数字が次の文以降に示される。",
+    "ja": "北米や欧州の研究では、この手法が目覚ましい効果を上げうることが示されている。",
+    "points": [
+     {
+      "label": "suggest(示唆する)",
+      "text": "研究が主語。断定せず「そう考えられる」という慎重な言い方",
+      "chapter": "verb"
+     },
+     {
+      "label": "remarkably",
+      "text": "「目を見張るほど」。effective を強める",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In many programs, around eighty percent of participants were still in their homes two years later.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many programs,",
+      "ja": "多くの事業で、"
+     },
+     {
+      "role": "S",
+      "en": "around eighty percent of participants",
+      "ja": "参加者の約8割が",
+      "children": [
+       {
+        "role": "M",
+        "en": "of participants",
+        "ja": "参加者のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "were",
+      "ja": "〜だった"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "まだ"
+     },
+     {
+      "role": "C",
+      "en": "in their homes",
+      "ja": "自分の住まいにいる状態"
+     },
+     {
+      "role": "M",
+      "en": "two years later.",
+      "ja": "2年後にも"
+     }
+    ],
+    "structure": "be in their homes「住まいに居続けている」。percent of 複数名詞なので動詞は were。",
+    "ja": "多くの事業で、参加者のおよそ80%が2年後も自分の住まいで暮らし続けていた。",
+    "points": [
+     {
+      "label": "percent of と一致",
+      "text": "動詞は of の後の名詞に合わせる。participants なので were",
+      "chapter": "agreement"
+     },
+     {
+      "label": "later",
+      "text": "「(参加してから)2年後」。過去の話なので after two years より later が自然",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, because formerly homeless people made fewer visits to emergency rooms and spent less time in jail, the overall cost to taxpayers was often lower than expected.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Moreover,",
+      "ja": "そのうえ、"
+     },
+     {
+      "role": "M",
+      "en": "because formerly homeless people made fewer visits to emergency rooms and spent less time in jail,",
+      "ja": "以前ホームレスだった人は救急外来にかかる回数が減り、拘置所で過ごす時間も減ったので",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "formerly homeless people",
+        "ja": "かつて住まいの無かった人々は",
+        "children": [
+         {
+          "role": "M",
+          "en": "formerly",
+          "ja": "以前は"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "made",
+        "ja": "(訪問を)した"
+       },
+       {
+        "role": "O",
+        "en": "fewer visits to emergency rooms",
+        "ja": "より少ない救急受診を",
+        "children": [
+         {
+          "role": "M",
+          "en": "to emergency rooms",
+          "ja": "救急外来への"
+         }
+        ]
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "spent",
+        "ja": "過ごした"
+       },
+       {
+        "role": "O",
+        "en": "less time",
+        "ja": "より少ない時間を"
+       },
+       {
+        "role": "M",
+        "en": "in jail",
+        "ja": "留置場や刑務所で"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the overall cost to taxpayers",
+      "ja": "納税者の負担の総額は",
+      "children": [
+       {
+        "role": "M",
+        "en": "to taxpayers",
+        "ja": "納税者にとっての"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "〜だった"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "lower than expected.",
+      "ja": "予想より低い",
+      "children": [
+       {
+        "role": "M",
+        "en": "than expected",
+        "ja": "予想されたより",
+        "note": "it was が省かれている"
+       }
+      ]
+     }
+    ],
+    "structure": "Moreover + because 節 + S V C。because 節は「減った」を2つ(fewer visits, less time)並べる。",
+    "ja": "さらに、かつてホームレスだった人は、救急外来を受診する回数も、拘置所で過ごす時間も少なくなったため、納税者が負担する総費用は予想を下回ることが多かった。",
+    "points": [
+     {
+      "label": "fewer と less",
+      "text": "数えられる visits には fewer、数えられない time には less",
+      "chapter": "comparison"
+     },
+     {
+      "label": "make a visit",
+      "text": "visit を名詞にして「訪れる」。回数を数えやすい",
+      "chapter": "noun"
+     },
+     {
+      "label": "than expected",
+      "text": "than it was expected の省略",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "In fact, some cities found that Housing First paid for itself.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In fact,",
+      "ja": "実際には、"
+     },
+     {
+      "role": "S",
+      "en": "some cities",
+      "ja": "いくつかの都市は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "分かった"
+     },
+     {
+      "role": "O",
+      "en": "that Housing First paid for itself.",
+      "ja": "ハウジングファーストは費用の元が取れる、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "Housing First",
+        "ja": "この手法は"
+       },
+       {
+        "role": "V",
+        "en": "paid for",
+        "ja": "費用を賄った"
+       },
+       {
+        "role": "O",
+        "en": "itself",
+        "ja": "それ自身の"
+       }
+      ]
+     }
+    ],
+    "structure": "found that S V。前の文の「予想より安い」をさらに進めて述べる。",
+    "ja": "それどころか、この事業はかかった費用を自ら回収できていると分かった都市もあった。",
+    "points": [
+     {
+      "label": "pay for itself",
+      "text": "「元が取れる」。節約できた額が費用を上回る",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "In fact",
+      "text": "前の内容をさらに強める「実際それどころか」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Despite these results, the approach has been difficult to expand.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Despite these results,",
+      "ja": "こうした成果があるにもかかわらず、"
+     },
+     {
+      "role": "S",
+      "en": "the approach",
+      "ja": "この手法は"
+     },
+     {
+      "role": "V",
+      "en": "has been",
+      "ja": "〜であった"
+     },
+     {
+      "role": "C",
+      "en": "difficult to expand.",
+      "ja": "広げるのが難しい",
+      "children": [
+       {
+        "role": "M",
+        "en": "to expand",
+        "ja": "拡大するのは",
+        "note": "difficult を限定する不定詞"
+       }
+      ]
+     }
+    ],
+    "structure": "the approach is difficult to expand は expand の目的語が主語に来た形(it is difficult to expand the approach)。",
+    "ja": "これほどの成果にもかかわらず、この手法を広げることは難しいままである。",
+    "points": [
+     {
+      "label": "難易を表す形容詞 + to",
+      "text": "S is difficult to do で、S は do の目的語にあたる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "despite",
+      "text": "前置詞なので名詞 these results が続く",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In cities where rents are high and affordable apartments are scarce, there are simply not enough homes available.",
+    "pattern": "第1文型(SV)のThere is 構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In cities where rents are high and affordable apartments are scarce,",
+      "ja": "家賃が高く手頃な住宅が乏しい都市では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "where rents are high and affordable apartments are scarce",
+        "ja": "家賃が高くて安い部屋が少ない",
+        "note": "cities を修飾する関係副詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "rents",
+          "ja": "家賃が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "high",
+          "ja": "高い"
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "S",
+          "en": "affordable apartments",
+          "ja": "無理なく借りられる部屋が"
+         },
+         {
+          "role": "V",
+          "en": "are",
+          "ja": "〜である"
+         },
+         {
+          "role": "C",
+          "en": "scarce",
+          "ja": "不足している"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "there",
+      "ja": "(形式的な語で訳さない)",
+      "note": "There is 構文の there"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜ある"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "とにかく"
+     },
+     {
+      "role": "M",
+      "en": "not",
+      "ja": "〜ない"
+     },
+     {
+      "role": "S",
+      "en": "enough homes available.",
+      "ja": "利用できる十分な住宅が",
+      "children": [
+       {
+        "role": "M",
+        "en": "enough",
+        "ja": "十分な"
+       },
+       {
+        "role": "M",
+        "en": "available",
+        "ja": "入居できる",
+        "note": "homes を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "In cities where … が長い場所の句。主節は there are not enough homes。simply は not を強める。",
+    "ja": "家賃が高く、手の届く住宅が少ない都市では、入居できる住まいがそもそも足りないのである。",
+    "points": [
+     {
+      "label": "simply not",
+      "text": "「まったく単純に〜ない」。どうしようもなさを強調する",
+      "chapter": "adverb"
+     },
+     {
+      "label": "後置の available",
+      "text": "-able の形容詞は名詞の後ろから修飾することが多い",
+      "chapter": "adjective"
+     },
+     {
+      "label": "scarce",
+      "text": "「必要な量に比べて少ない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Experts therefore argue that Housing First cannot succeed on its own, and that governments must also increase the supply of affordable housing if the approach is to help large numbers of people.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "接",
+      "en": "therefore",
+      "ja": "それゆえ"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that Housing First cannot succeed on its own,",
+      "ja": "ハウジングファーストは単独では成功できない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "Housing First",
+        "ja": "この手法は"
+       },
+       {
+        "role": "V",
+        "en": "cannot succeed",
+        "ja": "成功できない"
+       },
+       {
+        "role": "M",
+        "en": "on its own",
+        "ja": "それだけでは"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that governments must also increase the supply of affordable housing if the approach is to help large numbers of people.",
+      "ja": "この手法が大勢の人を助けるには、政府は手頃な住宅の供給も増やさなければならない、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "governments",
+        "ja": "政府は"
+       },
+       {
+        "role": "V",
+        "en": "must also increase",
+        "ja": "増やすこともしなければならない"
+       },
+       {
+        "role": "O",
+        "en": "the supply of affordable housing",
+        "ja": "手頃な住宅の供給を",
+        "children": [
+         {
+          "role": "M",
+          "en": "of affordable housing",
+          "ja": "安価な住宅の"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "if the approach is to help large numbers of people",
+        "ja": "この手法で多くの人を支えるつもりなら",
+        "children": [
+         {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "the approach",
+          "ja": "その手法が"
+         },
+         {
+          "role": "V",
+          "en": "is to help",
+          "ja": "助けることを目指す",
+          "note": "be to 不定詞"
+         },
+         {
+          "role": "O",
+          "en": "large numbers of people",
+          "ja": "大勢の人を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "argue that A, and that B if S is to do。2つ目の that 節の if 節は「〜するためには」という条件。",
+    "ja": "そのため専門家は、ハウジングファーストだけで成功することはできず、多くの人を救う手法にするには、政府が手頃な住宅の供給も増やす必要があると主張している。",
+    "points": [
+     {
+      "label": "on its own",
+      "text": "「それ単独で」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "if S is to do",
+      "text": "「Sが〜するためには」。目的を条件の形で述べる",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "large numbers of",
+      "text": "「多数の」。numbers と複数形にすることもある",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ]
+ ]
+}

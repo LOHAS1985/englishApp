@@ -1,0 +1,803 @@
+{
+ "id": "r0340",
+ "paragraphs": [
+  [
+   {
+    "en": "Hospitals depend on blood donations to treat patients after surgery or serious accidents.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Hospitals",
+      "ja": "病院は"
+     },
+     {
+      "role": "V",
+      "en": "depend on",
+      "ja": "頼っている"
+     },
+     {
+      "role": "O",
+      "en": "blood donations",
+      "ja": "献血に"
+     },
+     {
+      "role": "M",
+      "en": "to treat patients after surgery or serious accidents.",
+      "ja": "手術や重大な事故の後の患者を治療するために",
+      "children": [
+       {
+        "role": "V",
+        "en": "to treat",
+        "ja": "治療する",
+        "note": "目的を表す副詞的用法の不定詞"
+       },
+       {
+        "role": "O",
+        "en": "patients",
+        "ja": "患者を"
+       },
+       {
+        "role": "M",
+        "en": "after surgery or serious accidents",
+        "ja": "手術後や大事故の後の",
+        "note": "patients の状況を限定"
+       }
+      ]
+     }
+    ],
+    "structure": "depend on を1つの他動詞のように読む。to 以下は「何のために献血が必要か」を示す。",
+    "ja": "病院は、手術を受けた患者や大事故にあった患者を治療するのに、献血に頼っている。",
+    "points": [
+     {
+      "label": "depend on A to do",
+      "text": "「〜するためにAに頼る」",
+      "chapter": "preposition"
+     },
+     {
+      "label": "目的の不定詞",
+      "text": "to treat は「治療するために」と depend を修飾する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Blood cannot be made in a factory, so it must come from people who are willing to give it.",
+    "pattern": "SV(受動態)+ SV の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Blood",
+      "ja": "血液は"
+     },
+     {
+      "role": "V",
+      "en": "cannot be made",
+      "ja": "作ることができない"
+     },
+     {
+      "role": "M",
+      "en": "in a factory,",
+      "ja": "工場では"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "だから"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは",
+      "note": "blood を指す"
+     },
+     {
+      "role": "V",
+      "en": "must come",
+      "ja": "来なければならない"
+     },
+     {
+      "role": "M",
+      "en": "from people who are willing to give it.",
+      "ja": "進んで提供しようとする人々から",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are willing to give it",
+        "ja": "進んで血を与える意志のある",
+        "note": "people を限定する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その人々は"
+         },
+         {
+          "role": "V",
+          "en": "are willing to give",
+          "ja": "進んで与える",
+          "note": "be willing to do をまとめて動詞とみなす"
+         },
+         {
+          "role": "O",
+          "en": "it",
+          "ja": "血液を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so でつないだ「事実 → 結論」の形。後半の people に who 節がかかる。",
+    "ja": "血液は工場で作れないため、進んで提供してくれる人から得るしかない。",
+    "points": [
+     {
+      "label": "be willing to do",
+      "text": "「〜する気がある・進んで〜する」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "義務ではなく必然の must",
+      "text": "「必ず〜ということになる・〜するほかない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Patients with cancer, for example, may need several transfusions in one month.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients with cancer,",
+      "ja": "がんの患者は",
+      "children": [
+       {
+        "role": "M",
+        "en": "with cancer",
+        "ja": "がんを持つ",
+        "note": "Patients を修飾"
+       }
+      ]
+     },
+     {
+      "role": "挿入",
+      "en": "for example,",
+      "ja": "たとえば"
+     },
+     {
+      "role": "V",
+      "en": "may need",
+      "ja": "必要とすることがある"
+     },
+     {
+      "role": "O",
+      "en": "several transfusions",
+      "ja": "何回かの輸血を"
+     },
+     {
+      "role": "M",
+      "en": "in one month.",
+      "ja": "1か月に"
+     }
+    ],
+    "structure": "for example が主語と動詞の間に挿入されている。前の文の「血が必要」の具体例。",
+    "ja": "たとえば、がん患者は1か月に何度も輸血が必要になることがある。",
+    "points": [
+     {
+      "label": "所有・特徴の with",
+      "text": "「〜を持つ」の with で名詞を後ろから修飾する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "可能性の may",
+      "text": "「〜することもある」。全員がそうだとは言い切らない",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Without enough donors, doctors may have to delay operations.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Without enough donors,",
+      "ja": "十分な提供者がいなければ、"
+     },
+     {
+      "role": "S",
+      "en": "doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "may have to delay",
+      "ja": "延期せざるをえないかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "operations.",
+      "ja": "手術を"
+     }
+    ],
+    "structure": "文頭の Without ~ が条件を表す。may + have to の2段重ねで「〜しなければならないかもしれない」。",
+    "ja": "提供者が足りなければ、医師は手術を延期せざるをえなくなるかもしれない。",
+    "points": [
+     {
+      "label": "may have to",
+      "text": "助動詞は2つ並べられないので、must の代わりに have to を may の後ろに置く",
+      "chapter": "modal"
+     },
+     {
+      "label": "without = if ... not",
+      "text": "「もし〜がなければ」と条件に読む",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "However, the number of donors has been falling in many countries.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "the number of donors",
+      "ja": "提供者の数は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of donors",
+        "ja": "提供者の",
+        "note": "number を修飾"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "has been falling",
+      "ja": "減り続けている"
+     },
+     {
+      "role": "M",
+      "en": "in many countries.",
+      "ja": "多くの国で"
+     }
+    ],
+    "structure": "現在完了進行形の短い文。主語の核は number なので単数扱い(has)。",
+    "ja": "しかし、多くの国で献血者の数は減り続けている。",
+    "points": [
+     {
+      "label": "現在完了進行形",
+      "text": "has been falling は過去から今まで減少が続いていることを表す",
+      "chapter": "tense"
+     },
+     {
+      "label": "the number of + 複数名詞",
+      "text": "「〜の数」で単数扱い",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "One reason is that many people are afraid of the process, because they think it is painful or takes too much time.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason",
+      "ja": "理由の1つは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that many people are afraid of the process,",
+      "ja": "多くの人がその手順を怖がっていること",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "many people",
+        "ja": "多くの人が"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "afraid of the process",
+        "ja": "手順を恐れて",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the process",
+          "ja": "手順を",
+          "note": "恐れの対象"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "because they think it is painful or takes too much time.",
+      "ja": "痛いとか時間がかかりすぎると思っているから",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "彼らは"
+       },
+       {
+        "role": "V",
+        "en": "think",
+        "ja": "考える"
+       },
+       {
+        "role": "O",
+        "en": "it is painful or takes too much time",
+        "ja": "それは痛いか、時間がかかりすぎると",
+        "note": "think の後の that が省略",
+        "children": [
+         {
+          "role": "S",
+          "en": "it",
+          "ja": "それは",
+          "note": "the process"
+         },
+         {
+          "role": "V",
+          "en": "is",
+          "ja": "である"
+         },
+         {
+          "role": "C",
+          "en": "painful",
+          "ja": "痛い"
+         },
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "あるいは"
+         },
+         {
+          "role": "V",
+          "en": "takes",
+          "ja": "(時間が)かかる"
+         },
+         {
+          "role": "O",
+          "en": "too much time",
+          "ja": "あまりに多くの時間を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "One reason is that ~(理由の1つは〜ということだ)。because 節はなぜ怖がるのかを説明する。it の後は is painful と takes too much time の2つの述語が or で並ぶ。",
+    "ja": "理由の1つは、痛い、あるいは時間がかかりすぎると思い込み、献血の手順を敬遠する人が多いことである。",
+    "points": [
+     {
+      "label": "One reason is that",
+      "text": "理由を述べる定型。is because よりも that が正式",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "that の省略",
+      "text": "think の後の接続詞 that はよく省かれ、think it is ... と続く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "too much + 不可算名詞",
+      "text": "time は数えられないので many ではなく much",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Young people are often busy with work or study, so they rarely find time to visit a donation center.",
+    "pattern": "SVC + SVO の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Young people",
+      "ja": "若者は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "C",
+      "en": "busy with work or study,",
+      "ja": "仕事や勉強で忙しい",
+      "children": [
+       {
+        "role": "M",
+        "en": "with work or study",
+        "ja": "仕事や学業で",
+        "note": "busy の内容"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "rarely",
+      "ja": "めったに〜ない",
+      "note": "準否定の副詞"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "見つける"
+     },
+     {
+      "role": "O",
+      "en": "time to visit a donation center.",
+      "ja": "献血センターを訪れる時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to visit a donation center",
+        "ja": "献血所へ行くための",
+        "note": "time を修飾する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to visit",
+          "ja": "訪れる"
+         },
+         {
+          "role": "O",
+          "en": "a donation center",
+          "ja": "献血センターを"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "so で原因と結果をつなぐ。rarely があるので後半は否定の意味になる。",
+    "ja": "若者は仕事や勉強で忙しいことが多く、献血所に足を運ぶ時間はなかなか取れない。",
+    "points": [
+     {
+      "label": "rarely",
+      "text": "not を使わずに「めったに〜ない」を表す。一般動詞の前に置く",
+      "chapter": "adverb"
+     },
+     {
+      "label": "time to do",
+      "text": "「〜する時間」。不定詞が time を後ろから説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Health authorities are now trying to cope with the shortage by running campaigns on social media.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Health authorities",
+      "ja": "保健当局は"
+     },
+     {
+      "role": "V",
+      "en": "are now trying",
+      "ja": "今、試みている"
+     },
+     {
+      "role": "O",
+      "en": "to cope with the shortage",
+      "ja": "この不足に対処することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to cope with",
+        "ja": "〜に対処する",
+        "note": "自動詞+前置詞で1つの意味"
+       },
+       {
+        "role": "O",
+        "en": "the shortage",
+        "ja": "不足に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by running campaigns on social media.",
+      "ja": "SNSでキャンペーンを行うことによって",
+      "children": [
+       {
+        "role": "M",
+        "en": "running campaigns",
+        "ja": "キャンペーンを実施すること",
+        "note": "by の目的語の動名詞"
+       },
+       {
+        "role": "M",
+        "en": "on social media",
+        "ja": "ソーシャルメディア上で"
+       }
+      ]
+     }
+    ],
+    "structure": "try to do の現在進行形に、by doing(手段)が続く。",
+    "ja": "保健当局は現在、SNSでのキャンペーンによって血液不足に対応しようとしている。",
+    "points": [
+     {
+      "label": "現在進行形",
+      "text": "are now trying は、今まさに取り組んでいる一時的な動き",
+      "chapter": "tense"
+     },
+     {
+      "label": "cope with",
+      "text": "「(困難に)うまく対処する」。deal with の言い換えとして頻出",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some hospitals also offer small gifts or free health checks to donors.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some hospitals",
+      "ja": "一部の病院は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "small gifts or free health checks",
+      "ja": "ささやかな贈り物や無料の健康診断を"
+     },
+     {
+      "role": "M",
+      "en": "to donors.",
+      "ja": "献血者に"
+     }
+    ],
+    "structure": "offer A to B(BにAを提供する)の単文。前の文に also で取り組みを追加する。",
+    "ja": "献血者にちょっとした記念品や無料の健康チェックを提供する病院もある。",
+    "points": [
+     {
+      "label": "offer A to B",
+      "text": "offer B A とも言える。ここでは A が長いので前に置いている",
+      "chapter": "sentence"
+     },
+     {
+      "label": "A or B",
+      "text": "病院によって品物か健診かを出すという選択肢の並列",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Doctors also ask donors to fill in a short health form before each visit, which helps keep the blood safe.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "V",
+      "en": "ask",
+      "ja": "依頼する"
+     },
+     {
+      "role": "O",
+      "en": "donors",
+      "ja": "献血者に"
+     },
+     {
+      "role": "C",
+      "en": "to fill in a short health form",
+      "ja": "簡単な健康調査票に記入するように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to fill in",
+        "ja": "記入する",
+        "note": "句動詞"
+       },
+       {
+        "role": "O",
+        "en": "a short health form",
+        "ja": "短い健康の用紙に"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "before each visit,",
+      "ja": "毎回の訪問の前に"
+     },
+     {
+      "role": "M",
+      "en": "which helps keep the blood safe.",
+      "ja": "そしてそれは血液の安全を保つのに役立つ",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "前の内容全体(記入を求めること)を指す"
+       },
+       {
+        "role": "V",
+        "en": "helps keep",
+        "ja": "保つのに役立つ",
+        "note": "help + 動詞の原形"
+       },
+       {
+        "role": "O",
+        "en": "the blood",
+        "ja": "血液を"
+       },
+       {
+        "role": "C",
+        "en": "safe",
+        "ja": "安全に"
+       }
+      ]
+     }
+    ],
+    "structure": "ask O to do の形。コンマ+which は直前の名詞ではなく、前の文の内容を受ける。keep the blood safe は keep O C。",
+    "ja": "また医師は、毎回来所の前に簡単な健康調査票への記入を献血者に求めており、これは血液の安全確保に役立っている。",
+    "points": [
+     {
+      "label": "ask O to do",
+      "text": "「Oに〜するよう頼む」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "文の内容を受ける which",
+      "text": "コンマの後の which が前の節全体を先行詞にし、動詞は三単現の helps",
+      "chapter": "relative"
+     },
+     {
+      "label": "help do",
+      "text": "help の直後に原形を置いて「〜するのに役立つ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Experts say that one donation can help several patients, so even a single visit can make a real difference.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts",
+      "ja": "専門家は"
+     },
+     {
+      "role": "V",
+      "en": "say",
+      "ja": "述べている"
+     },
+     {
+      "role": "O",
+      "en": "that one donation can help several patients, so even a single visit can make a real difference.",
+      "ja": "1回の献血で何人もの患者を助けられるので、たった一度の訪問でも大きな違いを生むと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "one donation",
+        "ja": "1回の献血は"
+       },
+       {
+        "role": "V",
+        "en": "can help",
+        "ja": "助けることができる"
+       },
+       {
+        "role": "O",
+        "en": "several patients",
+        "ja": "数人の患者を"
+       },
+       {
+        "role": "接",
+        "en": "so",
+        "ja": "だから"
+       },
+       {
+        "role": "S",
+        "en": "even a single visit",
+        "ja": "たった1回の訪問でさえ"
+       },
+       {
+        "role": "V",
+        "en": "can make",
+        "ja": "生み出すことができる"
+       },
+       {
+        "role": "O",
+        "en": "a real difference",
+        "ja": "本当の変化を"
+       }
+      ]
+     }
+    ],
+    "structure": "say の目的語の that 節の中が、so でつながれた2つの文になっている。",
+    "ja": "専門家によれば、1回の献血で複数の患者を救えるので、一度足を運ぶだけでも大きな力になる。",
+    "points": [
+     {
+      "label": "make a difference",
+      "text": "「違いを生む・役に立つ」という熟語",
+      "chapter": "verb"
+     },
+     {
+      "label": "even a single",
+      "text": "「たった1つの〜でさえ」。even が少なさを強調する",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

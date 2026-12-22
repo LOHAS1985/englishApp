@@ -1,0 +1,825 @@
+{
+ "id": "r0339",
+ "paragraphs": [
+  [
+   {
+    "en": "In many countries, citizens choose their representatives by voting in districts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many countries,",
+      "ja": "多くの国では、"
+     },
+     {
+      "role": "S",
+      "en": "citizens",
+      "ja": "国民は"
+     },
+     {
+      "role": "V",
+      "en": "choose",
+      "ja": "選ぶ"
+     },
+     {
+      "role": "O",
+      "en": "their representatives",
+      "ja": "自分たちの代表を"
+     },
+     {
+      "role": "M",
+      "en": "by voting in districts.",
+      "ja": "選挙区で投票することによって",
+      "children": [
+       {
+        "role": "M",
+        "en": "by voting",
+        "ja": "投票することで",
+        "note": "by + 動名詞で手段"
+       },
+       {
+        "role": "M",
+        "en": "in districts",
+        "ja": "区ごとに",
+        "note": "voting を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "「M(場所)+ S + V + O + M(手段)」の単文。話題(選挙区)を最後に置いて、次の文につなげている。",
+    "ja": "多くの国では、国民は選挙区ごとの投票によって代表を選ぶ。",
+    "points": [
+     {
+      "label": "by doing",
+      "text": "「〜することによって」。前置詞の後ろは動名詞",
+      "chapter": "gerund"
+     },
+     {
+      "label": "representative",
+      "text": "「代表者・議員」という名詞。形容詞では「代表的な」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Every ten years, the government redraws these districts based on census data, which records where people live and how many people live there.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Every ten years,",
+      "ja": "10年ごとに、",
+      "note": "every + 数詞 + 複数名詞で「〜ごとに」"
+     },
+     {
+      "role": "S",
+      "en": "the government",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "redraws",
+      "ja": "引き直す"
+     },
+     {
+      "role": "O",
+      "en": "these districts",
+      "ja": "これらの選挙区を"
+     },
+     {
+      "role": "M",
+      "en": "based on census data, which records where people live and how many people live there.",
+      "ja": "国勢調査のデータに基づいて(そのデータは人々がどこに何人住んでいるかを記録している)",
+      "children": [
+       {
+        "role": "M",
+        "en": "which records where people live and how many people live there",
+        "ja": "(そのデータは)人々の居住地と人数を記録している",
+        "note": "census data を補足する非制限用法",
+        "children": [
+         {
+          "role": "S",
+          "en": "which",
+          "ja": "それは"
+         },
+         {
+          "role": "V",
+          "en": "records",
+          "ja": "記録する"
+         },
+         {
+          "role": "O",
+          "en": "where people live",
+          "ja": "人々がどこに住んでいるか",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "M",
+            "en": "where",
+            "ja": "どこに"
+           },
+           {
+            "role": "S",
+            "en": "people",
+            "ja": "人々が"
+           },
+           {
+            "role": "V",
+            "en": "live",
+            "ja": "住んでいる"
+           }
+          ]
+         },
+         {
+          "role": "接",
+          "en": "and",
+          "ja": "そして"
+         },
+         {
+          "role": "O",
+          "en": "how many people live there",
+          "ja": "何人がそこに住んでいるか",
+          "note": "間接疑問",
+          "children": [
+           {
+            "role": "S",
+            "en": "how many people",
+            "ja": "何人の人が",
+            "note": "疑問詞を含む語句が主語"
+           },
+           {
+            "role": "V",
+            "en": "live",
+            "ja": "住んでいる"
+           },
+           {
+            "role": "M",
+            "en": "there",
+            "ja": "そこに"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "based on 以下は「〜に基づいて」。コンマ+which が census data を説明し、records の目的語に2つの間接疑問が and で並ぶ。",
+    "ja": "政府は10年ごとに、どこに何人が住んでいるかを記録した国勢調査のデータに基づいて、選挙区の区割りを見直す。",
+    "points": [
+     {
+      "label": "間接疑問の語順",
+      "text": "where people live は「疑問詞+S+V」の平叙文の語順。do は使わない",
+      "chapter": "interrogative"
+     },
+     {
+      "label": "based on",
+      "text": "前置詞のように働き「〜に基づいて」と redraws を修飾する",
+      "chapter": "participle"
+     },
+     {
+      "label": "非制限用法の which",
+      "text": "直前の census data(ここでは単数扱い)に説明を足すので動詞は records",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Because the shape of a district can decide who wins, the drawing of its lines is very important.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the shape of a district can decide who wins,",
+      "ja": "選挙区の形が誰が勝つかを左右しうるので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "the shape of a district",
+        "ja": "選挙区の形は",
+        "children": [
+         {
+          "role": "M",
+          "en": "of a district",
+          "ja": "選挙区の",
+          "note": "shape を修飾"
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "can decide",
+        "ja": "決めうる"
+       },
+       {
+        "role": "O",
+        "en": "who wins",
+        "ja": "誰が勝つか",
+        "note": "間接疑問",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "誰が"
+         },
+         {
+          "role": "V",
+          "en": "wins",
+          "ja": "勝つか"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "the drawing of its lines",
+      "ja": "その境界線の引き方は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of its lines",
+        "ja": "その線を",
+        "note": "drawing の意味上の目的語"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "very important.",
+      "ja": "非常に重要"
+     }
+    ],
+    "structure": "Because の節が前に出て理由を示し、コンマの後が主節。its は a district を指す。",
+    "ja": "選挙区の形しだいで勝者が決まることもあるため、境界線の引き方は非常に重要である。",
+    "points": [
+     {
+      "label": "the drawing of",
+      "text": "冠詞 the と of を伴う drawing は名詞に近い使い方で「線を引くこと」",
+      "chapter": "gerund"
+     },
+     {
+      "label": "疑問詞 who が主語の間接疑問",
+      "text": "who wins は「誰が勝つか」。who が主語なのでそのまま動詞が続き、三単現の s がつく",
+      "chapter": "interrogative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In most democracies, the lines are set by the legislature, so the party in power often has great influence.",
+    "pattern": "SV(受動態)+ SVO の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In most democracies,",
+      "ja": "ほとんどの民主主義国では、"
+     },
+     {
+      "role": "S",
+      "en": "the lines",
+      "ja": "境界線は"
+     },
+     {
+      "role": "V",
+      "en": "are set",
+      "ja": "定められる"
+     },
+     {
+      "role": "M",
+      "en": "by the legislature,",
+      "ja": "議会によって"
+     },
+     {
+      "role": "接",
+      "en": "so",
+      "ja": "そのため"
+     },
+     {
+      "role": "S",
+      "en": "the party in power",
+      "ja": "政権党は",
+      "children": [
+       {
+        "role": "M",
+        "en": "in power",
+        "ja": "政権を握っている",
+        "note": "party を後ろから修飾"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "great influence.",
+      "ja": "大きな影響力を"
+     }
+    ],
+    "structure": "so は前の事実から生じる結果を導く。前半は受動態で「誰が線を引くか」を by で示す。",
+    "ja": "ほとんどの民主主義国では境界線は議会が定めるので、政権党がしばしば大きな影響力を持つことになる。",
+    "points": [
+     {
+      "label": "the party in power",
+      "text": "in power は「権力の座にある」。前置詞句が名詞を後ろから修飾する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "most の用法",
+      "text": "「most + 複数名詞」で「ほとんどの〜」。most of the の形と区別する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Some politicians try to use this process for their own benefit.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some politicians",
+      "ja": "一部の政治家は"
+     },
+     {
+      "role": "V",
+      "en": "try",
+      "ja": "試みる"
+     },
+     {
+      "role": "O",
+      "en": "to use this process for their own benefit.",
+      "ja": "この手続きを自分たちの利益のために利用することを",
+      "note": "不定詞の名詞的用法",
+      "children": [
+       {
+        "role": "V",
+        "en": "to use",
+        "ja": "利用することを"
+       },
+       {
+        "role": "O",
+        "en": "this process",
+        "ja": "この手続きを"
+       },
+       {
+        "role": "M",
+        "en": "for their own benefit",
+        "ja": "自分自身の利益のために"
+       }
+      ]
+     }
+    ],
+    "structure": "try to do の形。短い文で、次の文でその具体的な方法が説明される。",
+    "ja": "政治家の中には、この区割りの手続きを自分たちに有利になるように使おうとする者もいる。",
+    "points": [
+     {
+      "label": "try to do と try doing",
+      "text": "try to use は「使おうと努める」。try using なら「試しに使ってみる」",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "one's own",
+      "text": "所有格+own で「自分自身の」と強調する",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "By drawing lines in strange shapes, they can help a party come to power even when it receives fewer votes than its rival.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "By drawing lines in strange shapes,",
+      "ja": "奇妙な形に線を引くことで、",
+      "children": [
+       {
+        "role": "M",
+        "en": "drawing lines",
+        "ja": "線を引くこと",
+        "note": "by の目的語の動名詞"
+       },
+       {
+        "role": "M",
+        "en": "in strange shapes",
+        "ja": "奇妙な形に"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "can help",
+      "ja": "手助けできる"
+     },
+     {
+      "role": "O",
+      "en": "a party",
+      "ja": "ある政党が"
+     },
+     {
+      "role": "C",
+      "en": "come to power",
+      "ja": "政権を握るのを",
+      "note": "help + O + 動詞の原形"
+     },
+     {
+      "role": "M",
+      "en": "even when it receives fewer votes than its rival.",
+      "ja": "その党の得票が対立政党より少ない場合でさえ",
+      "children": [
+       {
+        "role": "M",
+        "en": "even",
+        "ja": "〜でさえ",
+        "note": "when 節を強調"
+       },
+       {
+        "role": "接",
+        "en": "when",
+        "ja": "〜のときに"
+       },
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "その党が",
+        "note": "a party を指す"
+       },
+       {
+        "role": "V",
+        "en": "receives",
+        "ja": "受け取る"
+       },
+       {
+        "role": "O",
+        "en": "fewer votes than its rival",
+        "ja": "対立政党より少ない票を",
+        "children": [
+         {
+          "role": "M",
+          "en": "than its rival",
+          "ja": "相手より",
+          "note": "比較の対象"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "By doing(手段)+ S can help O do。come to power はまとまって「政権につく」。even when 節が「意外な条件」を足す。",
+    "ja": "境界線を不自然な形に引くことで、政治家は、ある党の得票が対立政党より少なくても政権を取れるようにすることができる。",
+    "points": [
+     {
+      "label": "help O do",
+      "text": "help の後は「目的語+原形(または to 不定詞)」で「Oが〜するのを助ける」",
+      "chapter": "verb"
+     },
+     {
+      "label": "fewer と less",
+      "text": "votes は数えられる名詞なので fewer",
+      "chapter": "comparison"
+     },
+     {
+      "label": "even when",
+      "text": "「〜の場合でさえ」。even though と違い、起こりうる状況全般を指す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "This practice is called gerrymandering, and it is widely criticized as unfair.",
+    "pattern": "SVC(SVOC の受動態)+ SV(受動態)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This practice",
+      "ja": "このやり方は"
+     },
+     {
+      "role": "V",
+      "en": "is called",
+      "ja": "呼ばれる"
+     },
+     {
+      "role": "C",
+      "en": "gerrymandering,",
+      "ja": "ゲリマンダリングと"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "is widely criticized",
+      "ja": "広く批判されている"
+     },
+     {
+      "role": "M",
+      "en": "as unfair.",
+      "ja": "不公正だとして",
+      "children": [
+       {
+        "role": "M",
+        "en": "unfair",
+        "ja": "不公正な",
+        "note": "as の後ろに形容詞を置き「〜だとして」"
+       }
+      ]
+     }
+    ],
+    "structure": "call O C の受動態 O is called C に、and で受動態の文がもう1つ続く。",
+    "ja": "このやり方はゲリマンダーと呼ばれ、不公正だとして広く批判されている。",
+    "points": [
+     {
+      "label": "call O C の受動態",
+      "text": "能動は People call this practice gerrymandering。C の gerrymandering は過去分詞の後ろに残る",
+      "chapter": "voice"
+     },
+     {
+      "label": "criticize A as B",
+      "text": "「AをBだと批判する」の受動態。B には形容詞も来る",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Unfair maps often result in lower trust in elections.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Unfair maps",
+      "ja": "不公正な区割り図は",
+      "note": "map はここでは区割りの地図"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "result in",
+      "ja": "〜という結果を招く"
+     },
+     {
+      "role": "O",
+      "en": "lower trust in elections.",
+      "ja": "選挙への信頼の低下を",
+      "children": [
+       {
+        "role": "M",
+        "en": "in elections",
+        "ja": "選挙に対する",
+        "note": "trust を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "result in はまとまって他動詞のように働く。原因が主語、結果が in の後ろ。",
+    "ja": "不公正な区割りは、選挙に対する信頼の低下を招くことが多い。",
+    "points": [
+     {
+      "label": "result in と result from",
+      "text": "result in は「結果として〜になる」(後ろが結果)、result from は「〜に起因する」(後ろが原因)",
+      "chapter": "preposition"
+     },
+     {
+      "label": "比較級だけの lower",
+      "text": "than がなくても「(公正な場合より)低い」と比較対象が文脈から分かる",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some countries have given the task to an independent committee of experts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "この理由から、"
+     },
+     {
+      "role": "S",
+      "en": "some countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "have given",
+      "ja": "与えた"
+     },
+     {
+      "role": "O",
+      "en": "the task",
+      "ja": "その作業を"
+     },
+     {
+      "role": "M",
+      "en": "to an independent committee of experts.",
+      "ja": "専門家からなる独立した委員会に",
+      "children": [
+       {
+        "role": "M",
+        "en": "of experts",
+        "ja": "専門家で構成される",
+        "note": "committee を修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "give O to 人(組織)の形。this reason は前の文の「信頼が下がること」。",
+    "ja": "そのため、区割りの作業を専門家の独立委員会に任せた国もある。",
+    "points": [
+     {
+      "label": "give A to B",
+      "text": "give B A(第4文型)でも言えるが、B が長いときは to を使って後ろに置く",
+      "chapter": "sentence"
+     },
+     {
+      "label": "現在完了(結果)",
+      "text": "have given は「任せて、今もそうしている」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "Such a committee is expected to draw fair boundaries and to explain its decisions to the public.",
+    "pattern": "第2文型(SVC)(expect O to do の受動態)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such a committee",
+      "ja": "そのような委員会は"
+     },
+     {
+      "role": "V",
+      "en": "is expected",
+      "ja": "期待されている"
+     },
+     {
+      "role": "C",
+      "en": "to draw fair boundaries and to explain its decisions to the public.",
+      "ja": "公正な境界線を引き、その決定を国民に説明することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to draw",
+        "ja": "引くこと",
+        "note": "不定詞1つ目"
+       },
+       {
+        "role": "O",
+        "en": "fair boundaries",
+        "ja": "公正な境界を"
+       },
+       {
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "V",
+        "en": "to explain",
+        "ja": "説明すること",
+        "note": "不定詞2つ目"
+       },
+       {
+        "role": "O",
+        "en": "its decisions",
+        "ja": "自らの決定を"
+       },
+       {
+        "role": "M",
+        "en": "to the public",
+        "ja": "一般の人々に"
+       }
+      ]
+     }
+    ],
+    "structure": "be expected to A and to B。to が繰り返されるので並列の区切りが分かりやすい。",
+    "ja": "こうした委員会には、公正な境界線を引き、その決定を国民に説明することが期待されている。",
+    "points": [
+     {
+      "label": "be expected to do",
+      "text": "「〜することになっている・期待されている」。義務に近い柔らかい表現",
+      "chapter": "voice"
+     },
+     {
+      "label": "such a",
+      "text": "「そのような」。語順は such + a + 名詞",
+      "chapter": "article"
+     },
+     {
+      "label": "the public",
+      "text": "「一般の人々」。the がついて国民全体をまとめて表す",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Many citizens believe that this approach makes the results more acceptable to everyone.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many citizens",
+      "ja": "多くの国民は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that this approach makes the results more acceptable to everyone.",
+      "ja": "この方法は結果を誰にとってもより受け入れやすくすると",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "this approach",
+        "ja": "この方法は"
+       },
+       {
+        "role": "V",
+        "en": "makes",
+        "ja": "〜にする"
+       },
+       {
+        "role": "O",
+        "en": "the results",
+        "ja": "結果を"
+       },
+       {
+        "role": "C",
+        "en": "more acceptable to everyone",
+        "ja": "全員にとってより受け入れやすく",
+        "children": [
+         {
+          "role": "M",
+          "en": "to everyone",
+          "ja": "誰にとっても",
+          "note": "acceptable を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "S believe [that S make O C]。that 節の中は第5文型。",
+    "ja": "多くの国民は、この方法なら結果が誰にとってもより納得のいくものになると考えている。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「OをCにする」。C は形容詞なので acceptably という副詞にはしない",
+      "chapter": "sentence"
+     },
+     {
+      "label": "more + 形容詞",
+      "text": "acceptable は長い語なので more を使う",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,866 @@
+{
+ "id": "r0239",
+ "paragraphs": [
+  [
+   {
+    "en": "In most businesses, profits go to outside shareholders who may never set foot in the company's offices.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In most businesses,",
+      "ja": "ほとんどの企業では、"
+     },
+     {
+      "role": "S",
+      "en": "profits",
+      "ja": "利益は"
+     },
+     {
+      "role": "V",
+      "en": "go to",
+      "ja": "渡る"
+     },
+     {
+      "role": "O",
+      "en": "outside shareholders who may never set foot in the company's offices.",
+      "ja": "会社の事務所に一度も足を踏み入れないかもしれない社外の株主に",
+      "children": [
+       {
+        "role": "M",
+        "en": "who may never set foot in the company's offices",
+        "ja": "その会社の職場を訪れることがないかもしれない",
+        "note": "shareholders を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その株主は"
+         },
+         {
+          "role": "V",
+          "en": "may never set",
+          "ja": "一度も置かないかもしれない"
+         },
+         {
+          "role": "O",
+          "en": "foot",
+          "ja": "足を"
+         },
+         {
+          "role": "M",
+          "en": "in the company's offices",
+          "ja": "会社のオフィスに"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "go to を1つの他動詞のように取っている(go は自動詞で、to 以下を副詞句と見れば第1文型)。shareholders の後ろに who 節が付く。",
+    "ja": "ほとんどの企業では、利益は、会社の職場に一度も顔を出すことがないかもしれない社外の株主のものになる。",
+    "points": [
+     {
+      "label": "set foot in",
+      "text": "「〜に足を踏み入れる」。foot は無冠詞で使う決まった表現",
+      "chapter": "noun"
+     },
+     {
+      "label": "may never",
+      "text": "「一度も〜ないかもしれない」。株主と現場の距離を表す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In employee-owned companies, by contrast, the workers themselves hold a large share of the business.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In employee-owned companies,",
+      "ja": "従業員が所有する会社では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "employee-owned",
+        "ja": "従業員に所有された",
+        "note": "名詞 + 過去分詞の複合形容詞"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by contrast,",
+      "ja": "対照的に、"
+     },
+     {
+      "role": "S",
+      "en": "the workers themselves",
+      "ja": "働く人自身が",
+      "children": [
+       {
+        "role": "同格",
+        "en": "themselves",
+        "ja": "自分たちで",
+        "note": "主語を強調する再帰代名詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "hold",
+      "ja": "保有する"
+     },
+     {
+      "role": "O",
+      "en": "a large share of the business.",
+      "ja": "事業の大きな持ち分を"
+     }
+    ],
+    "structure": "by contrast が前の文との対比を示す。outside shareholders と the workers themselves が対になる。",
+    "ja": "これに対して従業員所有の会社では、働く人自身が事業の大きな割合を保有している。",
+    "points": [
+     {
+      "label": "強調の themselves",
+      "text": "「(外部の人ではなく)従業員本人が」。取り除いても文は成り立つ",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "share の意味",
+      "text": "「分け前・持ち分」。株式の意味もある",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "This model is common in some countries, and studies suggest it can have real benefits.",
+    "pattern": "SVC + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This model",
+      "ja": "この形態は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "common",
+      "ja": "よく見られる"
+     },
+     {
+      "role": "M",
+      "en": "in some countries,",
+      "ja": "一部の国で"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "studies",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "it can have real benefits.",
+      "ja": "それには実際の利点がありうる、と",
+      "children": [
+       {
+        "role": "S",
+        "en": "it",
+        "ja": "それは",
+        "note": "This model"
+       },
+       {
+        "role": "V",
+        "en": "can have",
+        "ja": "持つことがある"
+       },
+       {
+        "role": "O",
+        "en": "real benefits",
+        "ja": "本当の利益を"
+       }
+      ]
+     }
+    ],
+    "structure": "and で2文をつなぐ。suggest の後は接続詞 that が省かれた節。",
+    "ja": "この形はいくつかの国で広く見られ、実際に利点がありうることが研究で示されている。",
+    "points": [
+     {
+      "label": "that の省略",
+      "text": "studies suggest (that) it …。suggest の直後に主語と動詞が続く",
+      "chapter": "conjunction"
+     },
+     {
+      "label": "suggest の意味",
+      "text": "研究が主語なので「提案する」ではなく「示唆する」。should は使わない",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because employees receive a portion of the profits, they often care more about the company's long-term success, and some research has found that employee-owned firms are less likely to lay off staff during economic downturns.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because employees receive a portion of the profits,",
+      "ja": "従業員は利益の一部を受け取るので、",
+      "children": [
+       {
+        "role": "接",
+        "en": "Because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "employees",
+        "ja": "従業員は"
+       },
+       {
+        "role": "V",
+        "en": "receive",
+        "ja": "受け取る"
+       },
+       {
+        "role": "O",
+        "en": "a portion of the profits",
+        "ja": "利益の分け前を"
+       }
+      ]
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "care more about",
+      "ja": "いっそう気にかける"
+     },
+     {
+      "role": "O",
+      "en": "the company's long-term success,",
+      "ja": "会社の長期的な成功を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "S",
+      "en": "some research",
+      "ja": "いくつかの研究は"
+     },
+     {
+      "role": "V",
+      "en": "has found",
+      "ja": "明らかにしてきた"
+     },
+     {
+      "role": "O",
+      "en": "that employee-owned firms are less likely to lay off staff during economic downturns.",
+      "ja": "従業員所有の会社は不況時に人員を解雇する可能性が低い、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "employee-owned firms",
+        "ja": "従業員が所有する企業は"
+       },
+       {
+        "role": "V",
+        "en": "are less likely to lay off",
+        "ja": "解雇する可能性がより低い",
+        "note": "be likely to の否定寄りの比較"
+       },
+       {
+        "role": "O",
+        "en": "staff",
+        "ja": "社員を"
+       },
+       {
+        "role": "M",
+        "en": "during economic downturns",
+        "ja": "景気後退の期間中に"
+       }
+      ]
+     }
+    ],
+    "structure": "[Because 節 + they often care more about …] , and [research has found that …]。more は「より強く」で care にかかる。",
+    "ja": "従業員は利益の一部を受け取るため、会社の長期的な成功をいっそう気にかけることが多い。また、従業員所有の企業は景気が悪くなっても人員削減をしにくいことを示した研究もある。",
+    "points": [
+     {
+      "label": "care more about",
+      "text": "more は動詞 care を強める比較級。「普通の会社の従業員より」と比較対象を補う",
+      "chapter": "comparison"
+     },
+     {
+      "label": "be less likely to do",
+      "text": "「〜しにくい」。less で可能性の低さを表す",
+      "chapter": "comparison"
+     },
+     {
+      "label": "不可算名詞の research",
+      "text": "some research は単数扱いで has。a research とは言わない",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One reason the model is attracting attention is the large number of small business owners who are approaching retirement.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One reason the model is attracting attention",
+      "ja": "この形態が注目を集めている理由の1つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "the model is attracting attention",
+        "ja": "その仕組みが関心を引いている",
+        "note": "関係副詞 why の省略",
+        "children": [
+         {
+          "role": "S",
+          "en": "the model",
+          "ja": "この形が"
+         },
+         {
+          "role": "V",
+          "en": "is attracting",
+          "ja": "引き寄せている"
+         },
+         {
+          "role": "O",
+          "en": "attention",
+          "ja": "注目を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "the large number of small business owners who are approaching retirement.",
+      "ja": "引退が近づいている中小企業経営者の多さ",
+      "children": [
+       {
+        "role": "M",
+        "en": "who are approaching retirement",
+        "ja": "引退の時期が迫っている",
+        "note": "owners を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その経営者たちが"
+         },
+         {
+          "role": "V",
+          "en": "are approaching",
+          "ja": "近づいている"
+         },
+         {
+          "role": "O",
+          "en": "retirement",
+          "ja": "引退に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "One reason (why) S V が長い主語で、attention の後ろの is が主節の動詞。動詞が2つ並んで見えるので区切りに注意。",
+    "ja": "この仕組みが注目されている理由の1つは、引退を控えた中小企業の経営者が数多くいることである。",
+    "points": [
+     {
+      "label": "reason の後の why の省略",
+      "text": "One reason (why) … is 〜。主語の切れ目を is の直前に置く",
+      "chapter": "relative"
+     },
+     {
+      "label": "the large number of",
+      "text": "「〜の多さ」。a large number of(多くの)と違い、数の大きさそのものが主語の中身",
+      "chapter": "noun"
+     },
+     {
+      "label": "approach は他動詞",
+      "text": "approaching retirement に to は不要",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Many of these owners have no children who want to take over the business, and selling to a large corporation may mean that local jobs disappear.",
+    "pattern": "SVO + SVO(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many of these owners",
+      "ja": "こうした経営者の多くには",
+      "children": [
+       {
+        "role": "M",
+        "en": "of these owners",
+        "ja": "これらの経営者のうちの"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "いる"
+     },
+     {
+      "role": "O",
+      "en": "no children who want to take over the business,",
+      "ja": "事業を継ぎたいと思う子どもがいない",
+      "children": [
+       {
+        "role": "M",
+        "en": "who want to take over the business",
+        "ja": "会社を引き継ぐことを望む",
+        "note": "children を修飾する関係代名詞節",
+        "children": [
+         {
+          "role": "S",
+          "en": "who",
+          "ja": "その子どもが"
+         },
+         {
+          "role": "V",
+          "en": "want to take over",
+          "ja": "引き継ぎたいと思う"
+         },
+         {
+          "role": "O",
+          "en": "the business",
+          "ja": "事業を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "selling to a large corporation",
+      "ja": "大企業に売ることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "selling",
+        "ja": "売ること",
+        "note": "動名詞が主語"
+       },
+       {
+        "role": "M",
+        "en": "to a large corporation",
+        "ja": "大手の会社に"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "may mean",
+      "ja": "意味するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that local jobs disappear.",
+      "ja": "地元の雇用が消えることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "local jobs",
+        "ja": "地域の仕事が"
+       },
+       {
+        "role": "V",
+        "en": "disappear",
+        "ja": "無くなる"
+       }
+      ]
+     }
+    ],
+    "structure": "前半は have no children who …(子がいないのではなく「継ぎたい子がいない」)。後半は動名詞が主語で、may mean that … と続く。",
+    "ja": "こうした経営者の多くには後を継ぎたがる子どもがおらず、かといって大企業に売れば、地元の雇用が失われることになりかねない。",
+    "points": [
+     {
+      "label": "no + 名詞 + 関係詞節",
+      "text": "関係詞節まで含めて否定する。子ども自体がいないとは限らない",
+      "chapter": "relative"
+     },
+     {
+      "label": "take over",
+      "text": "「引き継ぐ」。目的語が名詞なら take over the business の順も take the business over も可",
+      "chapter": "verb"
+     },
+     {
+      "label": "selling の目的語の省略",
+      "text": "何を売るかは the business と分かるので省かれている",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "For this reason, some owners are choosing to sell their companies gradually to their employees, often with the help of special government loans or tax benefits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため、"
+     },
+     {
+      "role": "S",
+      "en": "some owners",
+      "ja": "一部の経営者は"
+     },
+     {
+      "role": "V",
+      "en": "are choosing to sell",
+      "ja": "売ることを選んでいる"
+     },
+     {
+      "role": "O",
+      "en": "their companies",
+      "ja": "自分の会社を"
+     },
+     {
+      "role": "M",
+      "en": "gradually",
+      "ja": "少しずつ"
+     },
+     {
+      "role": "M",
+      "en": "to their employees,",
+      "ja": "従業員に"
+     },
+     {
+      "role": "M",
+      "en": "often with the help of special government loans or tax benefits.",
+      "ja": "多くの場合、政府の特別な融資や税の優遇の助けを借りて",
+      "children": [
+       {
+        "role": "M",
+        "en": "of special government loans or tax benefits",
+        "ja": "政府による特別ローンや税制優遇の"
+       }
+      ]
+     }
+    ],
+    "structure": "choose to sell O to A が、gradually を間に挟んでいる。コンマ以下は手段の付け足し。",
+    "ja": "そこで、多くは政府の特別融資や税制上の優遇措置を活用しながら、会社を少しずつ従業員に売り渡すことを選ぶ経営者が出てきている。",
+    "points": [
+     {
+      "label": "進行形 are choosing",
+      "text": "そういう選択をする人が出始めているという、広がりつつある動き",
+      "chapter": "tense"
+     },
+     {
+      "label": "sell 物 to 人",
+      "text": "目的語の後に副詞 gradually が入っても、to 以下は sell につながる",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The model is not a cure-all, though.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The model",
+      "ja": "この仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a cure-all,",
+      "ja": "万能薬"
+     },
+     {
+      "role": "M",
+      "en": "though.",
+      "ja": "もっとも"
+     }
+    ],
+    "structure": "短い主題文。文末の though は「とはいえ」の意味の副詞。",
+    "ja": "とはいえ、この仕組みは万能ではない。",
+    "points": [
+     {
+      "label": "文末の though",
+      "text": "接続詞ではなく副詞。前の段落の内容に対する譲歩を軽く添える",
+      "chapter": "adverb"
+     },
+     {
+      "label": "cure-all",
+      "text": "cure(治す)+ all で「何にでも効く薬」。比喩的に「万能の解決策」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Workers may find it hard to raise the money needed to buy the business, and having most of one's savings tied up in a single company can be risky.",
+    "pattern": "SVOC + SVC(重文)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Workers",
+      "ja": "労働者は"
+     },
+     {
+      "role": "V",
+      "en": "may find",
+      "ja": "感じるかもしれない"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "(to 以下を指す)",
+      "note": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "hard",
+      "ja": "難しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to raise the money needed to buy the business,",
+      "ja": "事業を買い取るのに必要な資金を調達することを",
+      "children": [
+       {
+        "role": "V",
+        "en": "to raise",
+        "ja": "調達する"
+       },
+       {
+        "role": "O",
+        "en": "the money needed to buy the business",
+        "ja": "会社を買うのに要るお金を",
+        "children": [
+         {
+          "role": "M",
+          "en": "needed to buy the business",
+          "ja": "事業の購入に必要な",
+          "note": "過去分詞句が money を修飾"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "having most of one's savings tied up in a single company",
+      "ja": "貯蓄の大部分が1つの会社に固定されている状態は",
+      "children": [
+       {
+        "role": "V",
+        "en": "having",
+        "ja": "〜の状態にすること",
+        "note": "動名詞"
+       },
+       {
+        "role": "O",
+        "en": "most of one's savings",
+        "ja": "自分の貯金の大半を"
+       },
+       {
+        "role": "C",
+        "en": "tied up in a single company",
+        "ja": "1社に縛られた状態に",
+        "children": [
+         {
+          "role": "V",
+          "en": "tied up",
+          "ja": "固定された",
+          "note": "過去分詞"
+         },
+         {
+          "role": "M",
+          "en": "in a single company",
+          "ja": "ただ1つの会社に"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "risky.",
+      "ja": "危険"
+     }
+    ],
+    "structure": "前半は find it C to do、後半は長い動名詞句が主語で can be risky。have O done「Oが〜された状態にある」が having の形になっている。",
+    "ja": "労働者にとっては事業を買い取る資金を工面するのが難しいかもしれず、また貯蓄の大半を1社につぎ込んだ状態になるのは危険を伴う。",
+    "points": [
+     {
+      "label": "形式目的語 it",
+      "text": "find it hard to do「〜するのは難しいと感じる」",
+      "chapter": "pronoun"
+     },
+     {
+      "label": "have O + 過去分詞",
+      "text": "having savings tied up「貯金が固定された状態でいる」。O と C は「貯金が縛られている」の関係",
+      "chapter": "participle"
+     },
+     {
+      "label": "one's",
+      "text": "特定の人ではなく「人の・自分の」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Advisers therefore recommend that employee ownership plans be combined with other forms of retirement savings, so that workers are not exposed to too much financial risk.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Advisers",
+      "ja": "助言者は"
+     },
+     {
+      "role": "接",
+      "en": "therefore",
+      "ja": "そのため"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "that employee ownership plans be combined with other forms of retirement savings, so that workers are not exposed to too much financial risk.",
+      "ja": "労働者が過度な金銭的リスクにさらされないように、従業員所有の制度をほかの老後資金と組み合わせることを",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "employee ownership plans",
+        "ja": "従業員持ち株の制度が"
+       },
+       {
+        "role": "V",
+        "en": "be combined with",
+        "ja": "〜と組み合わされる(ようにする)",
+        "note": "仮定法現在の受動態"
+       },
+       {
+        "role": "O",
+        "en": "other forms of retirement savings",
+        "ja": "ほかの形の退職後の蓄えと"
+       },
+       {
+        "role": "M",
+        "en": "so that workers are not exposed to too much financial risk",
+        "ja": "働き手が大きすぎる金銭的リスクを負わないように",
+        "children": [
+         {
+          "role": "接",
+          "en": "so that",
+          "ja": "〜するように"
+         },
+         {
+          "role": "S",
+          "en": "workers",
+          "ja": "従業員が"
+         },
+         {
+          "role": "V",
+          "en": "are not exposed to",
+          "ja": "〜にさらされない"
+         },
+         {
+          "role": "O",
+          "en": "too much financial risk",
+          "ja": "過度の経済的危険に"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "recommend that S (should) be done。be が原形なのは仮定法現在。so that 節は組み合わせる目的。",
+    "ja": "そのため専門の助言者は、労働者が過大な金銭的リスクを抱えないよう、従業員所有の制度をほかの退職後の貯蓄手段と併用することを勧めている。",
+    "points": [
+     {
+      "label": "仮定法現在",
+      "text": "recommend の後の that 節は plans are ではなく plans be。提案・要求を表す動詞で起こる",
+      "chapter": "mood"
+     },
+     {
+      "label": "be exposed to",
+      "text": "「〜にさらされる」。to は前置詞なので後ろは名詞",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ]
+ ]
+}

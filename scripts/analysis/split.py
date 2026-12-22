@@ -6,7 +6,10 @@ from pathlib import Path
 
 GEN = Path(__file__).resolve().parents[2] / "frontend/src/generated/questions"
 ABBREVIATIONS = r"(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<!\bU\.S\.)(?<!\bvs\.)(?<!\b[A-Z]\.)"
-BOUNDARY = re.compile(ABBREVIATIONS + r"""(?:(?<=[.!?])|(?<=[.!?]["”’']))\s+(?=["“‘(]?[A-Z0-9])""")
+# "an A."(成績の A)は頭文字の省略ではなく文の終わり
+BOUNDARY = re.compile(
+    r"(?<=\ban A\.)\s+(?=[A-Z])|"
+    + ABBREVIATIONS + r"""(?:(?<=[.!?])|(?<=[.!?]["”’']))\s+(?=["“‘(]?[A-Z0-9])""")
 
 
 def passages():
