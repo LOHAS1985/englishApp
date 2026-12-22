@@ -51,7 +51,7 @@ class IdiomChoiceTests {
   @Test
   void anUnknownIdiomIsNotFound() throws Exception {
     mvc.perform(post("/api/idioms/choice/answer").contentType(MediaType.APPLICATION_JSON)
-        .content(body("i999", "i003", "idiom-choice-test-3")))
+        .content(body("i000", "i003", "idiom-choice-test-3")))
         .andExpect(status().isNotFound());
   }
 }
