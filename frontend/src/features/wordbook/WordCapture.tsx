@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { registerReadingWord } from "../../api/client";
+import DictionaryEntries from "../dictionary/DictionaryEntries";
 import { sentenceAround, toHeadword } from "./wordbookRules";
 import { messageOf } from "../../shared/errorMessage";
 
@@ -14,7 +15,7 @@ interface Notice {
 }
 
 /**
- * 読解の本文を囲み、選んだ英単語(5語までの語句も)を単語帳に登録できるようにする。
+ * 読解の本文を囲み、選んだ英単語(5語までの語句も)の意味を表示して、単語帳に登録できるようにする。
  * 選んだ語を含む文(段落の中の文)を例文として一緒に保存する。
  * 下のバーは利用者が閉じるまで残す(バーを押すと選択が外れるブラウザがあるため)。
  */
@@ -83,6 +84,9 @@ export default function WordCapture({ children }: { children: ReactNode }) {
       <div ref={areaRef}>{children}</div>
       {pending && (
         <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-300 bg-white px-4 py-3 shadow-lg">
+          <div className="max-w-[840px] mx-auto mb-3 max-h-[35vh] overflow-y-auto">
+            <DictionaryEntries term={toHeadword(wordInput) ?? ""} />
+          </div>
           <div className="max-w-[840px] mx-auto flex flex-wrap items-center gap-3">
             <span className="text-sm text-slate-600">単語帳に追加</span>
             <input

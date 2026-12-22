@@ -69,6 +69,33 @@ function readQuestionCounts() {
 }
 
 /**
+ * 辞書で先に出す、単語帳の同梱語の意味(virtual:wordbook-meanings)。
+ * 問題集(backend)を直に読むので、語を足しても書き出し直さずに反映される
+ */
+function wordbookMeanings(): Plugin {
+  const id = "virtual:wordbook-meanings";
+  const dir = new URL("../backend/src/main/resources/questions/wordbook/", import.meta.url);
+  return {
+    name: "wordbook-meanings",
+    resolveId: (source) => (source === id ? `\0${id}` : undefined),
+    load(resolved) {
+      if (resolved !== `\0${id}`) return;
+      const words = readdirSync(dir)
+        .filter((f) => f.endsWith(".json"))
+        .flatMap((f) => {
+          const path = new URL(f, dir);
+          this.addWatchFile(path.pathname);
+          return JSON.parse(readFileSync(path, "utf-8")) as { word: string; meaningJa: string; senses?: unknown }[];
+        });
+      const meanings = Object.fromEntries(
+        words.map((w) => [w.word.toLowerCase(), { meaningJa: w.meaningJa, senses: w.senses }]),
+      );
+      return `export default JSON.parse(${JSON.stringify(JSON.stringify(meanings))});`;
+    },
+  };
+}
+
+/**
  * React Router は basename 付きの URL の末尾の「/」を落とす(タブを押すと /englishApp?tab=week になる)。
  * GitHub Pages は /englishApp を /englishApp/ に直すが、開発サーバー・プレビューは直さず、再読み込みで開けなくなる。
  * 同じ動きになるよう、末尾の「/」が無いときは付けて(クエリは保つ)リダイレクトする
@@ -92,7 +119,7 @@ function redirectBaseWithoutSlash(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), redirectBaseWithoutSlash()],
+  plugins: [react(), tailwindcss(), redirectBaseWithoutSlash(), wordbookMeanings()],
   base: "/englishApp/",
   define: {
     __APP_VERSION__: JSON.stringify(version),

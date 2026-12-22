@@ -73,6 +73,7 @@
 | TOEIC・英検 | ディクテーション(1文ずつの書き取り。Part 3・4、英検リスニングの細部の聞き取り) | Dictation(`/dictation`, `features/dictation/`, `dictation/`, `questions/dictation`) | 対応済み(リスニングの事前生成音声を文ごとの区間で再生。今日のメニューには入れない) |
 | TOEIC・英検 | シャドーイング(原音のあとについて声に出す。聞き取りと英検二次の発話) | Shadowing(`/shadowing`, `features/shadowing/`, `shadowing/`) | 対応済み(ディクテーションと同じ文・音声を使う。言えた語は音声認識で判定し、発音・リズムは録音を AI に聞かせる参考値。今日のメニューには入れない) |
 | TOEIC・英検 | 言い換えドリル(本文の表現と選択肢の表現を結びつける。Part 7 の closest in meaning、正解が本文の言い換えになる設問、英検の長文の内容一致) | Paraphrase(`/paraphrase`, `features/paraphrase/`, `paraphrase/`, `questions/paraphrase`) | 対応済み(語句の言い換え32問・文の言い換え20問の4択。技能は reading。今日のメニューには入れない) |
+| 共通(試験横断) | 辞書(本文・台本で選んだ語の意味、右下のボタンから自由検索。TOEIC Part 5〜7・英検の語彙と長文) | Dictionary(`/dictionary`, `features/dictionary/`, `generated/dictionary/`) | 対応済み(補助。EJDict を同梱。今日のメニューには入れない) |
 | 共通(試験横断) | 文法の教科書 | GrammarBook(`/grammar-book`, `features/grammarBook/`, `content/grammarBook/`) | 対応済み |
 
 新機能を追加したら、この表の「状態」を更新すること。 状態の詳しい説明は [docs/feature-status.md](docs/feature-status.md)。

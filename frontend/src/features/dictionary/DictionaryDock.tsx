@@ -1,0 +1,65 @@
+import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
+import { toHeadword } from "../wordbook/wordbookRules";
+import DictionarySearch from "./DictionarySearch";
+
+/** 辞書ボタンを出さない画面(辞書ページ自身と管理画面) */
+const HIDDEN_PATHS = ["/dictionary", "/admin"];
+
+/**
+ * どの画面からでも辞書を引けるようにする、右下のボタンとパネル。
+ * パネルは画面を覆わないので、本文や選択肢を見ながら調べられる。閉じても入力は残る。
+ */
+export default function DictionaryDock() {
+  const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open]);
+
+  if (HIDDEN_PATHS.includes(pathname)) return null;
+
+  return (
+    <>
+      {/* ボタンが画面の下端の内容に重なったままにならないための余白 */}
+      <div className="h-16 bg-[#f0f2f5]" aria-hidden />
+      {open ? (
+        <div
+          role="dialog"
+          aria-label="辞書"
+          className="fixed inset-x-0 bottom-0 z-45 flex max-h-[55vh] flex-col rounded-t-xl border border-slate-300 bg-white shadow-lg sm:inset-x-auto sm:right-3 sm:bottom-3 sm:max-h-[70vh] sm:w-96 sm:rounded-xl"
+        >
+          <div className="flex items-center justify-between border-b border-slate-200 px-4 py-2">
+            <h2 className="text-sm font-bold text-slate-900">辞書</h2>
+            <button type="button" onClick={() => setOpen(false)} className="text-sm text-slate-500 hover:text-slate-900">
+              閉じる
+            </button>
+          </div>
+          <div className="overflow-y-auto px-4 py-3">
+            <DictionarySearch query={query} onQueryChange={setQuery} autoFocus />
+          </div>
+        </div>
+      ) : (
+        <button
+          type="button"
+          // 押すと選択が外れる端末があるので、押し始めの時点の選択を検索欄に入れる
+          onPointerDown={() => {
+            const selected = toHeadword(window.getSelection()?.toString() ?? "");
+            if (selected) setQuery(selected);
+          }}
+          onClick={() => setOpen(true)}
+          className="fixed right-3 bottom-3 z-30 rounded-full border border-slate-300 bg-[#16233d] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#23365c]"
+        >
+          📖 辞書
+        </button>
+      )}
+    </>
+  );
+}

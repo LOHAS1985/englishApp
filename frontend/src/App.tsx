@@ -7,6 +7,7 @@ import Grammar from "./features/grammar/Grammar";
 import Listening from "./features/listening/Listening";
 import Vocab from "./features/vocab/Vocab";
 import ReadingPractice from "./features/reading/ReadingPractice";
+import DictionaryDock from "./features/dictionary/DictionaryDock";
 import DeviceGate from "./features/device/DeviceGate";
 import StatusNotice from "./shared/components/StatusNotice";
 
@@ -33,6 +34,7 @@ const IdiomFill = lazy(() => import("./features/idioms/IdiomFill"));
 const Stories = lazy(() => import("./features/stories/Stories"));
 const StoryReader = lazy(() => import("./features/stories/StoryReader"));
 const Mistakes = lazy(() => import("./features/mistakes/Mistakes"));
+const Dictionary = lazy(() => import("./features/dictionary/Dictionary"));
 
 export default function App() {
   // 前回送れなかった解答記録を送る。オンラインに戻ったとき・画面に戻ってきたときにも再送する
@@ -82,12 +84,14 @@ export default function App() {
         <Route path="/stories" element={<Stories />} />
         <Route path="/stories/:id/:part" element={<StoryReader />} />
         <Route path="/mistakes" element={<Mistakes />} />
+        <Route path="/dictionary" element={<Dictionary />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/mypage" element={<MyPage />} />
         {/* catch-all: redirect unknown paths to home (handles invalid public base URLs) */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       </Suspense>
+      <DictionaryDock />
     </BrowserRouter>
   );
 }

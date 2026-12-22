@@ -51,6 +51,13 @@ export default function HeaderMenu() {
           >
             学習記録
           </Link>
+          <Link
+            to="/dictionary"
+            onClick={() => setOpen(false)}
+            className="rounded border border-slate-500 px-4 py-2 text-center text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+          >
+            辞書
+          </Link>
           <DisplaySettingsControl />
         </div>
       )}
