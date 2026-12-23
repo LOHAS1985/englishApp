@@ -77,6 +77,7 @@ export default function Stories() {
   return (
     <FeatureShell
       title="物語"
+      back={{ to: "/training", label: "トレーニング" }}
       wide
       card
       summary={

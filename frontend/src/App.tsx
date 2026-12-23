@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { flushOutbox } from "./api/client";
 import Home from "./pages/Home";
 import ExamMenuPage from "./pages/ExamMenuPage";
+import Training from "./pages/Training";
 import Grammar from "./features/grammar/Grammar";
 import Listening from "./features/listening/Listening";
 import Vocab from "./features/vocab/Vocab";
@@ -83,6 +84,7 @@ export default function App() {
         <Route path="/idioms/fill" element={<IdiomFill />} />
         <Route path="/stories" element={<Stories />} />
         <Route path="/stories/:id/:part" element={<StoryReader />} />
+        <Route path="/training" element={<Training />} />
         <Route path="/mistakes" element={<Mistakes />} />
         <Route path="/dictionary" element={<Dictionary />} />
         <Route path="/admin" element={<Admin />} />

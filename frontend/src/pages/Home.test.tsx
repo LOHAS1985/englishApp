@@ -3,7 +3,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-// ホームの切り替え(タブ・試験の選択)だけを確かめる。中身の部品は、それぞれのテストで確かめる
+// ホームの切り替え(タブ・区分の開閉・試験の選択)だけを確かめる。中身の部品は、それぞれのテストで確かめる
 vi.mock("../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api/client")>()),
   wakeUpServer: vi.fn(),
@@ -34,6 +34,7 @@ const open = (url: string) =>
         <Route path="/" element={<Home />} />
         <Route path="/toeic" element={<p>TOEICのメニュー画面</p>} />
         <Route path="/eiken" element={<p>英検のメニュー画面</p>} />
+        <Route path="/training" element={<p>トレーニングの画面</p>} />
       </Routes>
       <Where />
     </MemoryRouter>,
@@ -51,22 +52,51 @@ describe("ホーム", () => {
     expect(screen.getByRole("tab", { name: "学習メニュー" }).getAttribute("aria-selected")).toBe("true");
   });
 
-  it("学習メニューは、試験対策・語彙・文法・耳の練習に分け、間違えた問題と物語は区分に入れない", () => {
+  it("学習メニューは、試験対策・語彙・文法・復習・トレーニングの3区分に分け、どのカードも題名だけにそろえる", () => {
     open("/");
     const names = (region: string) =>
       within(screen.getByRole("region", { name: region }))
         .getAllByRole("button")
-        .map((b) => b.textContent);
+        .map((b) => b.textContent)
+        // 先頭は区分の開閉ボタン(見出し)
+        .slice(1);
     expect(names("試験対策").join()).toMatch(/TOEIC.*英検/);
-    expect(within(screen.getByRole("group", { name: "単語帳" })).getByRole("button", { name: "4択" })).toBeTruthy();
-    expect(within(screen.getByRole("region", { name: "語彙・文法" })).getByRole("button", { name: "文法の教科書" })).toBeTruthy();
-    expect(names("耳の練習")).toEqual(["音の聞き分け", "ディクテーション", "シャドーイング"]);
-    // 区分に入れないカードは、見出しなしで末尾に並ぶ
-    const all = screen.getAllByRole("button").map((b) => b.textContent);
-    expect(all.slice(-2)).toEqual(["間違えた問題", "物語"]);
-    for (const region of ["試験対策", "語彙・文法", "耳の練習"]) {
-      expect(within(screen.getByRole("region", { name: region })).queryByRole("button", { name: /物語|間違えた問題/ })).toBeNull();
+    expect(names("語彙・文法")).toEqual(["単語帳", "イディオム", "文法の教科書"]);
+    expect(names("復習・トレーニング")).toEqual(["間違えた問題", "トレーニング"]);
+    // 補助の練習はホームに並べず、トレーニングの画面に入れる
+    for (const label of ["音の聞き分け", "ディクテーション", "シャドーイング", "言い換えドリル", "物語"]) {
+      expect(screen.queryByRole("button", { name: label })).toBeNull();
     }
+    // 単語帳・イディオムのカードにも、4択・穴埋め・一覧のボタンは付けない(機能の画面で選ぶ)
+    expect(screen.queryByRole("button", { name: "4択" })).toBeNull();
+    expect(screen.queryByRole("group")).toBeNull();
+  });
+
+  it("区分の見出しを押すと開閉し、閉じた区分は次に開いたときも閉じている", () => {
+    open("/");
+    const section = () => screen.getByRole("region", { name: "語彙・文法" });
+    const toggle = () => within(section()).getByRole("button", { name: "語彙・文法" });
+    expect(toggle().getAttribute("aria-expanded")).toBe("true");
+
+    fireEvent.click(toggle());
+    expect(toggle().getAttribute("aria-expanded")).toBe("false");
+    expect(within(section()).queryByRole("button", { name: "単語帳" })).toBeNull();
+    // ほかの区分は開いたまま
+    expect(screen.getByRole("button", { name: "トレーニング" })).toBeTruthy();
+    cleanup();
+
+    open("/");
+    expect(toggle().getAttribute("aria-expanded")).toBe("false");
+    expect(within(section()).queryByRole("button", { name: "単語帳" })).toBeNull();
+
+    fireEvent.click(toggle());
+    expect(within(section()).getByRole("button", { name: "単語帳" })).toBeTruthy();
+  });
+
+  it("トレーニングのカードを押すと、トレーニングの画面へ移る", () => {
+    open("/");
+    fireEvent.click(screen.getByRole("button", { name: "トレーニング" }));
+    expect(screen.getByTestId("where").textContent).toBe("/training");
   });
 
   it("?tab=count は問題数、?tab=week は今週の学習を開く。不正な値は学習メニュー", () => {

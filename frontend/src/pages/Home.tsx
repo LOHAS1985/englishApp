@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import { wakeUpServer } from "../api/client";
 import Header from "../shared/components/Header";
@@ -10,28 +10,10 @@ import QuestionCountBlock from "./QuestionCountBlock";
 import { totalQuestions } from "../shared/questionCounts";
 import TodayMenuSection from "./TodayMenuSection";
 import { loadHomeSettings } from "../shared/homeSettings";
+import { isSectionClosed, saveSectionClosed } from "../shared/homeSections";
 import { parseHomeTab, type HomeTab } from "../shared/homeTabs";
 import HomeTabs from "./HomeTabs";
 import WeeklyStatsSection from "./WeeklyStatsSection";
-
-interface CardAction {
-  label: string;
-  path: string;
-}
-
-/** 単語帳・イディオムのカードの入口。試験のカードと並べ、よく使う練習へすぐ飛べるようにする */
-const WORDBOOK_ACTIONS: CardAction[] = [
-  { label: "4択", path: "/wordbook/quiz?type=choice" },
-  { label: "穴埋め", path: "/wordbook/quiz?type=fill" },
-  { label: "一覧", path: "/wordbook/list" },
-];
-
-/** イディオムは単語帳と同じ3つ(4択・穴埋めは一覧から画面で作る) */
-const IDIOM_ACTIONS: CardAction[] = [
-  { label: "4択", path: "/idioms/choice" },
-  { label: "穴埋め", path: "/idioms/fill" },
-  { label: "一覧", path: "/idioms/list" },
-];
 
 /** ホームのカードの見た目。色は付けず、全部そろえる */
 const CARD = "text-left rounded-lg border border-slate-200 bg-white shadow-sm px-4 py-2.5 transition-colors hover:border-slate-400";
@@ -70,52 +52,36 @@ function HomeGroup({
   );
 }
 
-/** 学習メニューの中の区分。見出しを付けない区分(title なし)は、どれにも属さないカードを並べる */
-function HomeSection({ title, children }: { title?: string; children: ReactNode }) {
+/** 学習メニューの中の区分。見出しを押すと開閉し、開閉は端末に覚えさせる(閉じたままでも、次に開いたとき同じ) */
+function HomeSection({ title, children }: { title: string; children: ReactNode }) {
+  const [closed, setClosed] = useState(() => isSectionClosed(title));
+  const bodyId = useId();
+  const toggle = () => {
+    saveSectionClosed(title, !closed);
+    setClosed(!closed);
+  };
   return (
     <section aria-label={title} className="mb-4 last:mb-0">
-      {title && (
-        <h3 className="mb-1.5 flex items-center gap-2 text-xs font-bold tracking-wider text-slate-600 after:h-px after:flex-1 after:bg-slate-200">
+      <h3 className="mb-1.5">
+        <button
+          type="button"
+          onClick={toggle}
+          aria-expanded={!closed}
+          aria-controls={closed ? undefined : bodyId}
+          className="flex w-full items-center gap-2 py-1 text-xs font-bold tracking-wider text-slate-600 after:h-px after:flex-1 after:bg-slate-200 hover:text-slate-900"
+        >
+          <span aria-hidden="true" className="w-3 text-[10px]">
+            {closed ? "▶" : "▼"}
+          </span>
           {title}
-        </h3>
+        </button>
+      </h3>
+      {!closed && (
+        <div id={bodyId} className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {children}
+        </div>
       )}
-      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{children}</div>
     </section>
-  );
-}
-
-/** 題名を押すとその機能のトップへ、下のボタンで練習の種類へ飛べるカード */
-function ActionCard({
-  label,
-  path,
-  actions,
-}: {
-  label: string;
-  path: string;
-  actions: CardAction[];
-}) {
-  const navigate = useNavigate();
-  return (
-    <div
-      className={`${CARD} flex flex-col`}
-      aria-label={label}
-      role="group"
-    >
-      <button onClick={() => navigate(path)} className="text-left flex-1">
-        <span className="block text-lg font-bold text-slate-900">{label}</span>
-      </button>
-      <div className="mt-2 flex flex-wrap gap-1.5">
-        {actions.map((a) => (
-          <button
-            key={a.path}
-            onClick={() => navigate(a.path)}
-            className="rounded-full border border-slate-200 bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-800 hover:border-slate-400 transition-colors sm:px-3 sm:py-1 sm:text-xs"
-          >
-            {a.label}
-          </button>
-        ))}
-      </div>
-    </div>
   );
 }
 
@@ -159,19 +125,13 @@ export default function Home() {
                 ))}
               </HomeSection>
               <HomeSection title="語彙・文法">
-                <ActionCard label="単語帳" path="/wordbook" actions={WORDBOOK_ACTIONS} />
-                <ActionCard label="イディオム" path="/idioms" actions={IDIOM_ACTIONS} />
+                <LinkCard label="単語帳" onClick={() => navigate("/wordbook")} />
+                <LinkCard label="イディオム" onClick={() => navigate("/idioms")} />
                 <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
-                <LinkCard label="言い換えドリル" onClick={() => navigate("/paraphrase")} />
               </HomeSection>
-              <HomeSection title="耳の練習">
-                <LinkCard label="音の聞き分け" onClick={() => navigate("/minimal-pairs")} />
-                <LinkCard label="ディクテーション" onClick={() => navigate("/dictation")} />
-                <LinkCard label="シャドーイング" onClick={() => navigate("/shadowing")} />
-              </HomeSection>
-              <HomeSection>
+              <HomeSection title="復習・トレーニング">
                 <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
-                <LinkCard label="物語" onClick={() => navigate("/stories")} />
+                <LinkCard label="トレーニング" onClick={() => navigate("/training")} />
               </HomeSection>
             </HomeGroup>
           )}

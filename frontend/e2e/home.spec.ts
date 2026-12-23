@@ -105,10 +105,10 @@ test.describe("ホームの今週の学習", () => {
   });
 });
 
-test.describe("ホームの大分類と単語帳・イディオム", () => {
+test.describe("ホームの区分・トレーニングと単語帳・イディオム", () => {
   const review = { vocab: { feature: "vocab", due: 5, pending: 0 }, grammar: { feature: "grammar", due: 3, pending: 0 } };
 
-  test("学習メニューを試験対策・語彙・文法・耳の練習の区分に分けて出す", async ({ page }) => {
+  test("学習メニューを試験対策・語彙・文法・復習・トレーニングの区分に分けて出す", async ({ page }) => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
 
@@ -124,8 +124,8 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     // 学習メニューの試験のカードには、リスニング・リーディングの問題数を出さない(問題数の枠に出す)
     await expect(menu.getByText(/リスニング \d/)).toHaveCount(0);
     // 単語帳・イディオムは、入口のカードは学習メニューに、語数の情報は「問題数」の枠に出す
-    await expect(menu.getByRole("group", { name: "単語帳" })).toBeVisible();
-    await expect(menu.getByRole("group", { name: "イディオム" })).toBeVisible();
+    await expect(menu.getByRole("button", { name: "単語帳", exact: true })).toBeVisible();
+    await expect(menu.getByRole("button", { name: "イディオム", exact: true })).toBeVisible();
     const counts = page.getByRole("region", { name: "問題数" });
     await expect(counts).toHaveCount(0);
     await page.getByRole("tab", { name: "問題数" }).click();
@@ -137,24 +137,44 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await page.getByRole("tab", { name: "学習メニュー" }).click();
     await expect(counts).toHaveCount(0);
     await expect(menu.getByRole("button", { name: /^文法の教科書/ })).toBeVisible();
-    await expect(menu.getByRole("button", { name: /^物語/ })).toBeVisible();
-    await expect(menu.getByRole("button", { name: /^間違えた問題/ })).toBeVisible();
-    // 学習メニューの中を、自然にまとまる3つの区分に分ける(間違えた問題・物語は区分に入れない)
-    await expect(menu.getByRole("heading", { level: 3 })).toHaveText(["試験対策", "語彙・文法", "耳の練習"]);
-    await expect(menu.getByRole("region", { name: "耳の練習" }).getByRole("button")).toHaveText(["音の聞き分け", "ディクテーション", "シャドーイング"]);
-    await expect(menu.getByRole("region", { name: "試験対策" }).getByRole("button", { name: /^物語/ })).toHaveCount(0);
+    await expect(menu.getByRole("button", { name: "間違えた問題", exact: true })).toBeVisible();
+    await expect(menu.getByRole("button", { name: "トレーニング", exact: true })).toBeVisible();
+    // 学習メニューの中を、3つの区分に分ける。補助の練習はホームに並べない
+    await expect(menu.getByRole("heading", { level: 3 })).toHaveText([/試験対策$/, /語彙・文法$/, /復習・トレーニング$/]);
+    await expect(menu.getByRole("region", { name: "語彙・文法" }).getByRole("button")).toHaveText([/語彙・文法$/, "単語帳", "イディオム", "文法の教科書"]);
+    for (const name of ["音の聞き分け", "ディクテーション", "シャドーイング", "言い換えドリル", "物語"]) {
+      await expect(menu.getByRole("button", { name, exact: true })).toHaveCount(0);
+    }
     await page.locator("main, body").first().screenshot({ path: "test-results/home-desktop.png" });
 
-    // 単語帳・イディオムのカードは、同じ3つ(4択・穴埋め・一覧)の入口を持つ
-    for (const name of ["単語帳", "イディオム"]) {
-      const card = menu.getByRole("group", { name, exact: true });
-      await expect(card.getByRole("button", { name: "4択" })).toBeVisible();
-      await expect(card.getByRole("button", { name: "穴埋め" })).toBeVisible();
-      await expect(card.getByRole("button", { name: "一覧" })).toBeVisible();
-    }
+    // カードは題名だけにそろえる(4択・穴埋め・一覧は、単語帳・イディオムの画面で選ぶ)
+    await expect(menu.getByRole("button", { name: "穴埋め", exact: true })).toHaveCount(0);
+    await menu.getByRole("button", { name: "単語帳", exact: true }).click();
+    await expect(page).toHaveURL(/\/wordbook$/);
+    await expect(page.getByRole("button", { name: /^穴埋め/ })).toBeVisible();
+  });
 
-    await menu.getByRole("group", { name: "単語帳", exact: true }).getByRole("button", { name: "穴埋め" }).click();
-    await expect(page).toHaveURL(/\/wordbook\/quiz\?type=fill$/);
+  test("区分の見出しで開閉でき、閉じた区分は再読み込みしても閉じている", async ({ page }) => {
+    await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
+    await page.goto(`${BASE}/`);
+
+    const section = page.getByRole("region", { name: "語彙・文法" });
+    const toggle = section.getByRole("button", { name: "語彙・文法" });
+    await expect(toggle).toHaveAttribute("aria-expanded", "true");
+    await expect(section.getByRole("button", { name: "単語帳", exact: true })).toBeVisible();
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("aria-expanded", "false");
+    await expect(section.getByRole("button", { name: "単語帳", exact: true })).toHaveCount(0);
+    // ほかの区分は開いたまま
+    await expect(page.getByRole("button", { name: "トレーニング", exact: true })).toBeVisible();
+
+    await page.reload();
+    await expect(page.getByRole("region", { name: "語彙・文法" }).getByRole("button", { name: "語彙・文法" })).toHaveAttribute("aria-expanded", "false");
+    await expect(page.getByRole("button", { name: "単語帳", exact: true })).toHaveCount(0);
+
+    await page.getByRole("region", { name: "語彙・文法" }).getByRole("button", { name: "語彙・文法" }).click();
+    await expect(page.getByRole("button", { name: "単語帳", exact: true })).toBeVisible();
   });
 
   test("学習メニュー・問題数・今週の学習をタブで切り替え、選んだタブは URL に残る", async ({ page }) => {
@@ -184,10 +204,9 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
 
-    await page
-      .getByRole("group", { name: "イディオム", exact: true })
-      .getByRole("button", { name: "穴埋め" })
-      .click();
+    await page.getByRole("button", { name: "イディオム", exact: true }).click();
+    await expect(page).toHaveURL(/\/idioms$/);
+    await page.getByRole("button", { name: /^穴埋め/ }).click();
     await expect(page).toHaveURL(/\/idioms\/fill$/);
     await expect(page.getByText(/^ヒント:/)).toBeVisible();
 
@@ -197,7 +216,7 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     expect((await sent).postDataJSON()).toMatchObject({ answer: "" });
   });
 
-  test("物語のカードから一覧へ移れる", async ({ page }) => {
+  test("トレーニングから物語の一覧へ移り、戻るとトレーニングに戻る", async ({ page }) => {
     await mockApi(page, {
       "GET /api/stats/summary": statsSummary(),
       "GET /api/review/summary": review,
@@ -205,10 +224,18 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     });
     await page.goto(`${BASE}/`);
 
+    await page.getByRole("button", { name: "トレーニング", exact: true }).click();
+    await expect(page).toHaveURL(/\/training$/);
+    await expect(page.getByRole("heading", { name: "トレーニング", exact: true })).toBeVisible();
+    for (const name of ["音の聞き分け", "ディクテーション", "シャドーイング", "言い換えドリル", "物語"]) {
+      await expect(page.getByRole("button", { name: new RegExp(`^${name}`) })).toBeVisible();
+    }
     await page.getByRole("button", { name: /^物語/ }).click();
 
     await expect(page).toHaveURL(/\/stories$/);
     await expect(page.getByRole("heading", { name: "物語", exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "← トレーニングへ戻る" }).click();
+    await expect(page).toHaveURL(/\/training$/);
   });
 
   test("イディオムのカードからメニューへ移り、一覧で語句を絞り込める", async ({ page }) => {
@@ -239,7 +266,7 @@ test.describe("ホームの大分類と単語帳・イディオム", () => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": review });
     await page.goto(`${BASE}/`);
     await page.evaluate(() => document.documentElement.setAttribute("data-theme", "dark"));
-    const card = page.getByRole("group", { name: "単語帳", exact: true });
+    const card = page.getByRole("button", { name: "単語帳", exact: true });
     await card.scrollIntoViewIfNeeded();
     await expect(card).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

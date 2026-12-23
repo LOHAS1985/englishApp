@@ -57,6 +57,7 @@ const SCREENS: [string, string][] = [
   ["模試(英検)", "/mock/eiken"],
   ["間違えた問題", "/mistakes"],
   ["文法の教科書", "/grammar-book"],
+  ["トレーニング", "/training"],
   ["物語", "/stories"],
   ["シャドーイング", "/shadowing"],
   ["言い換えドリル", "/paraphrase"],
@@ -118,15 +119,16 @@ for (const width of WIDTHS) {
 test.describe("スマホの押しやすさ", () => {
   test.use({ viewport: { width: 390, height: 800 } });
 
-  test("ホームの「4択・穴埋め・一覧」ボタンは、指で押せる高さ(36px 以上)", async ({ page }) => {
+  test("ホームのカードと区分の見出しは、指で押せる高さ(36px 以上)", async ({ page }) => {
     await mockApi(page, { "GET /api/stats/summary": statsSummary, "GET /api/review/summary": statsSummary.review });
     await page.goto(`${BASE}/`);
-    for (const card of ["単語帳", "イディオム"]) {
-      const group = page.getByRole("group", { name: card, exact: true });
-      for (const label of ["4択", "穴埋め", "一覧"]) {
-        const box = await group.getByRole("button", { name: label }).boundingBox();
-        expect(box!.height, `${card}の「${label}」`).toBeGreaterThanOrEqual(36);
-      }
+    for (const name of ["単語帳", "イディオム", "トレーニング"]) {
+      const box = await page.getByRole("button", { name, exact: true }).boundingBox();
+      expect(box!.height, `${name}のカード`).toBeGreaterThanOrEqual(36);
+    }
+    for (const name of ["試験対策", "語彙・文法", "復習・トレーニング"]) {
+      const box = await page.getByRole("region", { name }).getByRole("button", { name }).boundingBox();
+      expect(box!.height, `${name}の見出し`).toBeGreaterThanOrEqual(24);
     }
   });
 });

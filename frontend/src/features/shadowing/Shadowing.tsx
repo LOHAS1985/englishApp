@@ -154,8 +154,8 @@ export default function Shadowing() {
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
         <div className="w-full max-w-[40rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
           <div className="mb-4">
-            <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
-              ← ホームへ戻る
+            <button onClick={() => navigate("/training")} className="text-sm text-[#2463a8] hover:underline">
+              ← トレーニングへ戻る
             </button>
           </div>
           <h1 className="font-sans text-xl font-bold text-slate-900 mb-4">シャドーイング</h1>
