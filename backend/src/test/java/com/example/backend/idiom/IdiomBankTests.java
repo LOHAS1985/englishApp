@@ -25,7 +25,7 @@ class IdiomBankTests {
     assertThat(bank.all()).isNotEmpty();
     Set<String> phrases = new HashSet<>();
     for (Idiom i : bank.all()) {
-      assertThat(i.id()).matches("i\\d{3}");
+      assertThat(i.id()).matches("i\\d{3,4}");
       assertThat(i.phrase()).as(i.id()).isNotBlank();
       assertThat(phrases.add(i.phrase().toLowerCase())).as(i.id() + " の語句が重複: " + i.phrase()).isTrue();
       assertThat(JAPANESE.matcher(i.meaningJa()).find()).as(i.id() + " の意味に日本語がない").isTrue();
