@@ -76,10 +76,10 @@
       "ja": "最近は、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
       "ja": "しかし、",
-      "note": "前の文の「ずっと標準」と対比する"
+      "note": "接続副詞。前の文の「ずっと標準」と対比する"
      },
      {
       "role": "S",
@@ -948,10 +948,10 @@
       "ja": "批判する人々は、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
       "ja": "しかし、",
-      "note": "前の段落の好結果に対する反論"
+      "note": "接続副詞。前の段落の好結果に対する反論"
      },
      {
       "role": "V",
@@ -1002,19 +1002,19 @@
     ]
    },
    {
-    "en": "Companies that provide round-the-clock services, such as hospitals and public transportation, cannot easily reduce staff hours without hiring additional workers, which would raise costs.",
+    "en": "Organizations that provide round-the-clock services, such as hospitals and public transportation, cannot easily reduce staff hours without hiring additional workers, which would raise costs.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "S",
-      "en": "Companies that provide round-the-clock services, such as hospitals and public transportation,",
+      "en": "Organizations that provide round-the-clock services, such as hospitals and public transportation,",
       "ja": "病院や公共交通機関のような24時間サービスを提供する組織は",
       "children": [
        {
         "role": "M",
         "en": "that provide round-the-clock services",
         "ja": "24時間体制のサービスを提供する",
-        "note": "companies を修飾する関係代名詞節",
+        "note": "organizations を修飾する関係代名詞節",
         "children": [
          {
           "role": "S",
@@ -1037,7 +1037,7 @@
         "role": "M",
         "en": "such as hospitals and public transportation",
         "ja": "病院や公共交通などの",
-        "note": "companies の具体例"
+        "note": "organizations の具体例"
        }
       ]
      },
@@ -1093,7 +1093,7 @@
       ]
      }
     ],
-    "structure": "主語が Companies から public transportation の後のコンマまで続く長い形。本動詞は cannot easily reduce。文末の which は前の「人を追加で雇うこと」を受ける。",
+    "structure": "主語が Organizations から public transportation の後のコンマまで続く長い形。本動詞は cannot easily reduce。文末の which は前の「人を追加で雇うこと」を受ける。",
     "ja": "病院や公共交通機関のように24時間サービスを提供するところは、人を増やさずに職員の勤務時間を減らすのは難しく、増員すれば費用がかさむ。",
     "points": [
      {

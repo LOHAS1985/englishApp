@@ -320,13 +320,13 @@
     ]
    },
    {
-    "en": "Over years, this strain may contribute to social withdrawal and a faster decline in thinking skills.",
+    "en": "Over the years, this strain may contribute to social withdrawal and a faster decline in thinking skills.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "M",
-      "en": "Over years,",
-      "ja": "何年もの間に、"
+      "en": "Over the years,",
+      "ja": "長年のうちに、"
      },
      {
       "role": "S",
@@ -364,6 +364,11 @@
       "label": "控えめな may",
       "text": "断定を避けて可能性を示す",
       "chapter": "modal"
+     },
+     {
+      "label": "over the years",
+      "text": "「長年にわたって」。years には the を付ける(Over years とは言わない)",
+      "chapter": "preposition"
      }
     ]
    },
@@ -442,7 +447,7 @@
     ]
    },
    {
-    "en": "The effect seems to grow with the length of time that hearing is left untreated.",
+    "en": "The effect seems to grow with the length of time that hearing loss is left untreated.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
@@ -457,19 +462,19 @@
      },
      {
       "role": "M",
-      "en": "with the length of time that hearing is left untreated.",
+      "en": "with the length of time that hearing loss is left untreated.",
       "ja": "難聴が治療されずに置かれる期間の長さとともに",
       "children": [
        {
         "role": "M",
-        "en": "that hearing is left untreated.",
-        "ja": "聴力が放置される",
+        "en": "that hearing loss is left untreated.",
+        "ja": "難聴が放置される",
         "note": "time を修飾する節。that は関係副詞の働き",
         "children": [
          {
           "role": "S",
-          "en": "hearing",
-          "ja": "聴力(の問題)が"
+          "en": "hearing loss",
+          "ja": "難聴が"
          },
          {
           "role": "V",
@@ -984,7 +989,7 @@
   [
    {
     "en": "Hearing aids are often seen as a remedy, but many people wait years before getting one.",
-    "pattern": "SV + SV(重文)",
+    "pattern": "SVC(受動態) + SV(重文)",
     "chunks": [
      {
       "role": "S",
@@ -1046,7 +1051,7 @@
       ]
      }
     ],
-    "structure": "see A as B の受動態。後半の years は前置詞なしで期間を表す副詞的な名詞。",
+    "structure": "前半は see A as B(A を B と見なす)の受動態で、as a remedy が C にあたる。後半の years は前置詞なしで期間を表す副詞的な名詞。",
     "ja": "補聴器は解決策と見なされることが多いが、多くの人は何年もたってからようやく手に入れる。",
     "points": [
      {

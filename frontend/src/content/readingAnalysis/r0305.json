@@ -15,7 +15,7 @@
      {
       "role": "S",
       "en": "the idea of a 'growth mindset'",
-      "ja": "「しなやかマインドセット」という考え方は",
+      "ja": "「成長マインドセット」という考え方は",
       "children": [
        {
         "role": "M",
@@ -175,7 +175,7 @@
     ]
    },
    {
-    "en": "Its appeal lies in its simplicity: a difficult subject is not a sign of weak ability, but a sign that a student has not yet tried hard enough.",
+    "en": "Its appeal lies in its simplicity: struggling with a difficult subject is not a sign of weak ability, but a sign that a student has not yet tried hard enough.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
@@ -196,14 +196,27 @@
      },
      {
       "role": "同格",
-      "en": "a difficult subject is not a sign of weak ability, but a sign that a student has not yet tried hard enough.",
-      "ja": "つまり、難しい科目は能力が低いしるしではなく、生徒がまだ十分に努力していないしるしだ、という単純さ",
+      "en": "struggling with a difficult subject is not a sign of weak ability, but a sign that a student has not yet tried hard enough.",
+      "ja": "つまり、難しい科目で苦労することは能力が低いしるしではなく、生徒がまだ十分に努力していないしるしだ、という単純さ",
       "note": "コロン以下が simplicity の中身を具体的に述べる",
       "children": [
        {
         "role": "S",
-        "en": "a difficult subject",
-        "ja": "難しい科目は"
+        "en": "struggling with a difficult subject",
+        "ja": "難しい科目で苦労することは",
+        "note": "動名詞句が主語",
+        "children": [
+         {
+          "role": "V",
+          "en": "struggling",
+          "ja": "苦労すること"
+         },
+         {
+          "role": "M",
+          "en": "with a difficult subject",
+          "ja": "難しい科目で"
+         }
+        ]
        },
        {
         "role": "V",
@@ -263,8 +276,8 @@
       ]
      }
     ],
-    "structure": "前半は「S lies in 〜(〜にある)」の短い文。コロン(:)の後に、その単純さの内容が SVC の文として続く。C の部分が not A but B の形。",
-    "ja": "その魅力は単純明快さにある。つまり、ある科目が難しいのは能力が低いからではなく、生徒がまだ十分に努力していないからだ、というわけである。",
+    "structure": "前半は「S lies in 〜(〜にある)」の短い文。コロン(:)の後に、その単純さの内容が SVC の文として続く。主語は動名詞句 struggling with a difficult subject。C の部分が not A but B の形。",
+    "ja": "その魅力は単純明快さにある。つまり、難しい科目で苦労するのは能力が低いからではなく、生徒がまだ十分に努力していないからだ、というわけである。",
     "points": [
      {
       "label": "lie in",
@@ -629,8 +642,8 @@
     "points": [
      {
       "label": "little の否定的な意味",
-      "text": "a がつかない little は「ほとんど〜ない」",
-      "chapter": "adjective"
+      "text": "a のつかない little は代名詞で「ほとんど何も〜ない」。do little = ほとんど効果がない",
+      "chapter": "pronoun"
      },
      {
       "label": "without が表す条件",

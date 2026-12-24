@@ -1591,20 +1591,25 @@
     "chunks": [
      {
       "role": "M",
-      "en": "There is",
-      "ja": "〜がある",
-      "note": "存在を表す構文"
+      "en": "There",
+      "ja": "(誘導副詞)",
+      "note": "文頭に立てる語で、本当の主語は is の後ろ"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "also",
+      "ja": "〜も"
      },
      {
       "role": "S",
-      "en": "also a negative side to the effect,",
-      "ja": "この効果にはマイナスの面も",
+      "en": "a negative side to the effect,",
+      "ja": "この効果のマイナス面が",
       "children": [
-       {
-        "role": "M",
-        "en": "also",
-        "ja": "また"
-       },
        {
         "role": "M",
         "en": "to the effect",
@@ -1614,20 +1619,13 @@
       ]
      },
      {
-      "role": "同格",
+      "role": "M",
       "en": "known as the nocebo effect.",
-      "ja": "ノセボ効果として知られる(面が)",
-      "children": [
-       {
-        "role": "M",
-        "en": "known as the nocebo effect",
-        "ja": "ノセボ効果と呼ばれる",
-        "note": "過去分詞の句"
-       }
-      ]
+      "ja": "ノセボ効果と呼ばれる",
+      "note": "a negative side を後ろから修飾する過去分詞句"
      }
     ],
-    "structure": "There is S. の形で新しい話題を導入する。最後の known as ... は a negative side を言い換える。",
+    "structure": "There is S. の形で新しい話題を導入する。最後の known as ... は過去分詞句で、a negative side を後ろから説明する。",
     "ja": "この効果には、ノセボ効果と呼ばれるマイナスの面もある。",
     "points": [
      {

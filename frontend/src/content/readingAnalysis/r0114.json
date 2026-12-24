@@ -42,7 +42,7 @@
      {
       "role": "M",
       "en": "taking on short-term jobs such as food delivery or ride-sharing through smartphone apps.",
-      "ja": "スマホのアプリを通じて料理の配達や相乗りなどの短期の仕事を引き受けて",
+      "ja": "スマホのアプリを通じて料理の配達や配車サービスの運転などの短期の仕事を引き受けて",
       "note": "分詞構文",
       "children": [
        {
@@ -58,7 +58,7 @@
          {
           "role": "M",
           "en": "such as food delivery or ride-sharing",
-          "ja": "料理配達や配車など",
+          "ja": "料理配達や配車サービス(ライドシェア)の運転など",
           "note": "jobs の例"
          }
         ]
@@ -494,7 +494,7 @@
     ]
    },
    {
-    "en": "Companies argue that such rules could end up hurting workers, since they may have to raise prices or hire fewer workers.",
+    "en": "Companies argue that such rules could end up hurting workers, since companies may have to raise prices or hire fewer workers.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -509,7 +509,7 @@
      },
      {
       "role": "O",
-      "en": "that such rules could end up hurting workers, since they may have to raise prices or hire fewer workers.",
+      "en": "that such rules could end up hurting workers, since companies may have to raise prices or hire fewer workers.",
       "ja": "そうした規則は結局働き手に不利益になりうる、値上げや採用減をせざるを得ないかもしれないから、と",
       "children": [
        {
@@ -534,7 +534,7 @@
        },
        {
         "role": "M",
-        "en": "since they may have to raise prices or hire fewer workers",
+        "en": "since companies may have to raise prices or hire fewer workers",
         "ja": "会社は値上げするか雇用を減らす必要があるかもしれないので",
         "children": [
          {
@@ -544,8 +544,8 @@
          },
          {
           "role": "S",
-          "en": "they",
-          "ja": "それら(企業)は"
+          "en": "companies",
+          "ja": "企業は"
          },
          {
           "role": "V",
@@ -577,7 +577,7 @@
       ]
      }
     ],
-    "structure": "that 節の中に since の理由節。they は rules ではなく companies を指す(raise prices するのは企業)。",
+    "structure": "that 節の中に since の理由節。since 節では主語に companies を繰り返し、値上げや採用減をするのが企業だとはっきりさせている。",
     "ja": "企業側は、こうした規則のせいで値上げや採用の削減を迫られれば、かえって働き手が損をすることになりかねないと主張している。",
     "points": [
      {
@@ -586,8 +586,8 @@
       "chapter": "gerund"
      },
      {
-      "label": "they の指す先",
-      "text": "直前の主語 such rules ではなく、内容から Companies",
+      "label": "名詞の繰り返し: companies",
+      "text": "they にすると直前の such rules を指すようにも読めるので、companies を繰り返して主語を明確にしている",
       "chapter": "pronoun"
      }
     ]

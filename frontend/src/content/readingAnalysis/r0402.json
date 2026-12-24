@@ -599,18 +599,19 @@
     ]
    },
    {
-    "en": "Most systems therefore require a petition signed by a certain percentage of the voters before the special vote can be held, so that the power cannot be used lightly.",
+    "en": "However, most systems require a petition signed by a certain percentage of the voters before the special vote can be held, so that the power cannot be used lightly.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "S",
-      "en": "Most systems",
-      "ja": "たいていの制度は"
+      "role": "M",
+      "en": "However,",
+      "ja": "ただし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）。前の文の「行動の手段」に歯止めがあることを補う"
      },
      {
-      "role": "M",
-      "en": "therefore",
-      "ja": "そのため"
+      "role": "S",
+      "en": "most systems",
+      "ja": "たいていの制度は"
      },
      {
       "role": "V",
@@ -687,8 +688,8 @@
       ]
      }
     ],
-    "structure": "require A before S V で「〜の前に A を必要とする」。so that ... cannot は「〜できないように」の目的。",
-    "ja": "そのためたいていの制度では、特別投票の前に有権者の一定割合が署名した請願が必要で、この権限が安易に使われないようになっている。",
+    "structure": "However で、リコールという手段に歯止めがあることを補う。require A before S V で「〜の前に A を必要とする」。so that ... cannot は「〜できないように」の目的。",
+    "ja": "ただしたいていの制度では、特別投票の前に有権者の一定割合が署名した請願が必要で、この権限が安易に使われないようになっている。",
     "points": [
      {
       "label": "so that S cannot",
@@ -1428,7 +1429,7 @@
     ]
    },
    {
-    "en": "Judges are often excluded, because their rulings may be unpopular for good reasons and should be decided on the law, not on the mood of the public.",
+    "en": "Judges are often excluded, because their rulings may be unpopular for good reasons and should be based on the law, not on the mood of the public.",
     "pattern": "第1文型(SV)(受動態)",
     "chunks": [
      {
@@ -1443,8 +1444,8 @@
      },
      {
       "role": "M",
-      "en": "because their rulings may be unpopular for good reasons and should be decided on the law, not on the mood of the public.",
-      "ja": "その判決は正当な理由で不人気なことがあり、世論の気分ではなく法律に基づいて下されるべきだから",
+      "en": "because their rulings may be unpopular for good reasons and should be based on the law, not on the mood of the public.",
+      "ja": "その判決は正当な理由で不人気なことがあり、世論の気分ではなく法律に基づくべきだから",
       "children": [
        {
         "role": "接",
@@ -1473,13 +1474,14 @@
        },
        {
         "role": "V",
-        "en": "should be decided",
-        "ja": "下されるべきだ"
+        "en": "should be based",
+        "ja": "基づくべきだ",
+        "note": "be based on A「A に基づく」"
        },
        {
         "role": "M",
         "en": "on the law",
-        "ja": "法律に基づいて"
+        "ja": "法律に"
        },
        {
         "role": "M",
@@ -1496,8 +1498,8 @@
       ]
      }
     ],
-    "structure": "受動態の主節 + because 節。節の主語 their rulings は may be と should be decided の2つを持つ。on A, not on B の対比。",
-    "ja": "裁判官は対象から外されることが多い。判決は正当な理由があっても不評になりうるし、世間の気分ではなく法に基づいて下されるべきだからである。",
+    "structure": "受動態の主節 + because 節。節の主語 their rulings は may be と should be based の2つを持つ。on A, not on B の対比。",
+    "ja": "裁判官は対象から外されることが多い。判決は正当な理由があっても不評になりうるし、世間の気分ではなく法に基づくべきだからである。",
     "points": [
      {
       "label": "on A, not on B",
@@ -1506,7 +1508,7 @@
      },
      {
       "label": "should be p.p.",
-      "text": "「〜されるべきだ」",
+      "text": "「〜されるべきだ」。ここは be based on A「A に基づく」を should と組み合わせた形",
       "chapter": "modal"
      }
     ]

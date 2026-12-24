@@ -278,13 +278,21 @@
   ],
   [
    {
-    "en": "In most democracies, the lines are set by the legislature, so the party in power often has great influence.",
+    "en": "In some countries, such as the United States, the lines are drawn by lawmakers, so the party in power often has great influence.",
     "pattern": "SV(受動態)+ SVO の重文",
     "chunks": [
      {
       "role": "M",
-      "en": "In most democracies,",
-      "ja": "ほとんどの民主主義国では、"
+      "en": "In some countries, such as the United States,",
+      "ja": "米国などいくつかの国では、",
+      "children": [
+       {
+        "role": "M",
+        "en": "such as the United States",
+        "ja": "米国のような",
+        "note": "countries の例を挙げる"
+       }
+      ]
      },
      {
       "role": "S",
@@ -293,13 +301,13 @@
      },
      {
       "role": "V",
-      "en": "are set",
-      "ja": "定められる"
+      "en": "are drawn",
+      "ja": "引かれる"
      },
      {
       "role": "M",
-      "en": "by the legislature,",
-      "ja": "議会によって"
+      "en": "by lawmakers,",
+      "ja": "議員によって"
      },
      {
       "role": "接",
@@ -335,8 +343,8 @@
       "ja": "大きな影響力を"
      }
     ],
-    "structure": "so は前の事実から生じる結果を導く。前半は受動態で「誰が線を引くか」を by で示す。",
-    "ja": "ほとんどの民主主義国では境界線は議会が定めるので、政権党がしばしば大きな影響力を持つことになる。",
+    "structure": "so は前の事実から生じる結果を導く。前半は受動態で「誰が線を引くか」を by で示す。such as the United States は some countries の具体例。",
+    "ja": "米国などいくつかの国では境界線は議員が引くので、政権党がしばしば大きな影響力を持つことになる。",
     "points": [
      {
       "label": "the party in power",
@@ -344,9 +352,9 @@
       "chapter": "preposition"
      },
      {
-      "label": "most の用法",
-      "text": "「most + 複数名詞」で「ほとんどの〜」。most of the の形と区別する",
-      "chapter": "adjective"
+      "label": "be drawn(受動態)",
+      "text": "draw(線を引く)の過去分詞 drawn。by lawmakers で線を引く人を示す",
+      "chapter": "voice"
      }
     ]
    },
@@ -624,7 +632,7 @@
     ]
    },
    {
-    "en": "For this reason, some countries have given the task to an independent committee of experts.",
+    "en": "For this reason, many countries have given the task to an independent committee of experts.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -634,8 +642,8 @@
      },
      {
       "role": "S",
-      "en": "some countries",
-      "ja": "いくつかの国は"
+      "en": "many countries",
+      "ja": "多くの国は"
      },
      {
       "role": "V",
@@ -662,7 +670,7 @@
      }
     ],
     "structure": "give O to 人(組織)の形。this reason は前の文の「信頼が下がること」。",
-    "ja": "そのため、区割りの作業を専門家の独立委員会に任せた国もある。",
+    "ja": "そのため、区割りの作業を専門家の独立委員会に任せている国が多い。",
     "points": [
      {
       "label": "give A to B",

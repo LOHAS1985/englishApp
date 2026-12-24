@@ -495,7 +495,7 @@
     ]
    },
    {
-    "en": "Surprisingly, firms in those regions did not cut their spending on training, as the employers' argument would predict.",
+    "en": "Surprisingly, firms in those regions did not cut their spending on training, contrary to what the employers' argument would predict.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -535,34 +535,49 @@
      },
      {
       "role": "M",
-      "en": "as the employers' argument would predict.",
-      "ja": "雇用主の主張から予想されるようには",
+      "en": "contrary to what the employers' argument would predict.",
+      "ja": "雇用主の主張から予想されることに反して",
       "children": [
        {
-        "role": "接",
-        "en": "as",
-        "ja": "〜のように"
+        "role": "前",
+        "en": "contrary to",
+        "ja": "〜に反して",
+        "note": "2語で1つの前置詞の働き"
        },
        {
-        "role": "S",
-        "en": "the employers' argument",
-        "ja": "雇用主側の主張が"
-       },
-       {
-        "role": "V",
-        "en": "would predict",
-        "ja": "予測するであろう"
+        "role": "O",
+        "en": "what the employers' argument would predict",
+        "ja": "雇用主の主張が予測するであろうこと",
+        "note": "前置詞 contrary to の目的語になる what 節",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "〜こと",
+          "note": "関係代名詞 what。predict の目的語"
+         },
+         {
+          "role": "S",
+          "en": "the employers' argument",
+          "ja": "雇用主側の主張が"
+         },
+         {
+          "role": "V",
+          "en": "would predict",
+          "ja": "予測するであろう"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "as 節は否定された内容にかかり「主張が予測するように削った、ということはなかった」。predict の目的語(削減すること)は省略。",
-    "ja": "意外にも、そうした地域の企業は、雇用主側の理屈からすれば起こるはずの研修費の削減を行わなかった。",
+    "structure": "主節は firms did not cut their spending。コンマの後の contrary to what ... は「主張から予想されること(研修費の削減)に反して」と、削らなかったことが予想外だったと補う。",
+    "ja": "意外にも、そうした地域の企業は、雇用主側の理屈から予想されることに反して、研修費を減らさなかった。",
     "points": [
      {
-      "label": "否定文 + as S would V",
-      "text": "「Sが〜するであろうように…することはなかった」",
-      "chapter": "conjunction"
+      "label": "contrary to what S would V",
+      "text": "「Sが〜するであろうことに反して」。contrary to は前置詞の働きで、後ろに what 節を置ける",
+      "chapter": "relative"
      },
      {
       "label": "spending on",

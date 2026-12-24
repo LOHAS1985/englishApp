@@ -39,7 +39,7 @@
     ]
    },
    {
-    "en": "Today, however, scientists can produce diamonds in laboratories that are practically identical to natural ones.",
+    "en": "Today, however, scientists in laboratories can produce diamonds that are practically identical to natural ones.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -54,8 +54,21 @@
      },
      {
       "role": "S",
-      "en": "scientists",
-      "ja": "科学者は"
+      "en": "scientists in laboratories",
+      "ja": "研究所の科学者は",
+      "children": [
+       {
+        "role": "S",
+        "en": "scientists",
+        "ja": "科学者は"
+       },
+       {
+        "role": "M",
+        "en": "in laboratories",
+        "ja": "研究所の",
+        "note": "scientists を後ろから修飾する前置詞句"
+       }
+      ]
      },
      {
       "role": "V",
@@ -64,8 +77,8 @@
      },
      {
       "role": "O",
-      "en": "diamonds in laboratories that are practically identical to natural ones.",
-      "ja": "天然のものとほぼ同じダイヤモンドを研究室で",
+      "en": "diamonds that are practically identical to natural ones.",
+      "ja": "天然のものとほぼ同じダイヤモンドを",
       "children": [
        {
         "role": "O",
@@ -74,15 +87,9 @@
        },
        {
         "role": "M",
-        "en": "in laboratories",
-        "ja": "研究室で",
-        "note": "can produce にかかる場所の句。diamonds と関係詞節の間に割り込んでいる"
-       },
-       {
-        "role": "M",
         "en": "that are practically identical to natural ones",
         "ja": "天然ものと実質的に同じ",
-        "note": "先行詞は diamonds の関係代名詞節",
+        "note": "直前の diamonds を先行詞とする関係代名詞節",
         "children": [
          {
           "role": "S",
@@ -119,12 +126,17 @@
       ]
      }
     ],
-    "structure": "that の先行詞は直前の laboratories ではなく diamonds。後ろの are practically identical to natural ones(天然物と同じ)の内容から分かる。in laboratories がはさまって先行詞と関係詞が離れている点がつまずきどころ。",
-    "ja": "しかし今日では、科学者は天然のものとほとんど変わらないダイヤモンドを研究室で作ることができる。",
+    "structure": "主語 scientists に in laboratories が後ろから付いて「研究所の科学者」。目的語 diamonds の直後に that 節が続き、that の先行詞は diamonds。that 節の中は are + 補語 practically identical to natural ones(天然物と実質的に同じ)。",
+    "ja": "しかし今日では、研究所の科学者が、天然のものとほとんど変わらないダイヤモンドを作ることができる。",
     "points": [
      {
-      "label": "先行詞から離れた関係代名詞",
-      "text": "diamonds ... that の形。直前の名詞に決めつけず、動詞 are と意味が合う名詞を探す",
+      "label": "前置詞句の後置修飾",
+      "text": "scientists in laboratories = 研究所の科学者。前置詞句は名詞の後ろに置いて修飾する",
+      "chapter": "preposition"
+     },
+     {
+      "label": "主格の関係代名詞 that",
+      "text": "diamonds that are ... で「…であるダイヤモンド」。that は節の中で are の主語になる",
       "chapter": "relative"
      },
      {

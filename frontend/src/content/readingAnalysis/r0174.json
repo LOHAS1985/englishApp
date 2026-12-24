@@ -602,10 +602,10 @@
       "ja": "退屈な講義では10分で集中が切れる学生が",
       "children": [
        {
-        "role": "同格",
+        "role": "S",
         "en": "A student",
         "ja": "ある学生",
-        "note": "主語の中心"
+        "note": "主語の中心。who 節が後ろから修飾"
        },
        {
         "role": "M",
@@ -1085,21 +1085,14 @@
     ]
    },
    {
-    "en": "After being interrupted, it can take several minutes to fully return to the original task.",
+    "en": "After an interruption, it can take several minutes to fully return to the original task.",
     "pattern": "It takes + 時間 + to do",
     "chunks": [
      {
       "role": "M",
-      "en": "After being interrupted,",
-      "ja": "中断された後は、",
-      "children": [
-       {
-        "role": "V",
-        "en": "being interrupted",
-        "ja": "中断されること",
-        "note": "after の後の受動態の動名詞"
-       }
-      ]
+      "en": "After an interruption,",
+      "ja": "中断の後は、",
+      "note": "時を表す前置詞句"
      },
      {
       "role": "仮S",
@@ -1134,18 +1127,13 @@
       ]
      }
     ],
-    "structure": "it は形式主語で、時間がかかる対象は後ろの to 不定詞。最初の After 句の「中断された人」は文の一般的な人。",
-    "ja": "一度中断されると、元の作業に完全に戻るまで数分かかることがある。",
+    "structure": "it は形式主語で、時間がかかる対象は後ろの to 不定詞。After an interruption は時を表す前置詞句で、元の作業に戻るのは一般の人。",
+    "ja": "中断の後、元の作業に完全に戻るまで数分かかることがある。",
     "points": [
      {
       "label": "It takes 時間 to do",
       "text": "「〜するのに…かかる」の定型。can が付くと「かかることもある」",
       "chapter": "pronoun"
-     },
-     {
-      "label": "being + 過去分詞",
-      "text": "動名詞の受動形で「される」こと。after interrupting だと「中断する」になってしまう",
-      "chapter": "gerund"
      },
      {
       "label": "to fully return",
@@ -1654,7 +1642,7 @@
      },
      {
       "label": "while -ing",
-      "text": "while (they are) studying の省略。主節の主語と同じ人が勉強する",
+      "text": "while (they are) studying の省略。勉強するのはスマホを置く本人(keeping の意味上の主語)",
       "chapter": "conjunction"
      },
      {

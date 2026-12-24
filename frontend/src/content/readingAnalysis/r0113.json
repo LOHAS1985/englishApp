@@ -435,7 +435,7 @@
    },
    {
     "en": "Several well-funded companies have gone out of business in recent years.",
-    "pattern": "第1文型(SV)",
+    "pattern": "第2文型(SVC)",
     "chunks": [
      {
       "role": "S",
@@ -448,9 +448,9 @@
       "ja": "なった"
      },
      {
-      "role": "M",
+      "role": "C",
       "en": "out of business",
-      "ja": "廃業の状態に"
+      "ja": "廃業した状態に"
      },
      {
       "role": "M",
@@ -458,8 +458,8 @@
       "ja": "近年"
      }
     ],
-    "structure": "go out of business がひとかたまりで「倒産する、廃業する」。",
-    "ja": "ここ数年で、潤沢な資金を得ていた企業でさえ、いくつか廃業している。",
+    "structure": "go out of business がひとかたまりで「倒産する、廃業する」。go は「〜の状態になる」の意味で、out of business が補語。",
+    "ja": "ここ数年で、潤沢な資金を得ていた企業もいくつか廃業している。",
     "points": [
      {
       "label": "go out of business",

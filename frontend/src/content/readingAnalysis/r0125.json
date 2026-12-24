@@ -218,7 +218,7 @@
   [
    {
     "en": "In one experiment, participants were first asked to do a boring task, such as copying numbers from a phone book.",
-    "pattern": "第1文型(SV)に to 不定詞(ask O to do の受動態)",
+    "pattern": "第2文型(SVC)・受動態(ask O to do の受動態)",
     "chunks": [
      {
       "role": "M",
@@ -295,7 +295,7 @@
    },
    {
     "en": "Afterwards, they were asked to think of creative uses for everyday objects.",
-    "pattern": "第1文型(SV)に to 不定詞(ask O to do の受動態)",
+    "pattern": "第2文型(SVC)・受動態(ask O to do の受動態)",
     "chunks": [
      {
       "role": "M",
@@ -704,7 +704,8 @@
      },
      {
       "label": "ダッシュの挿入",
-      "text": "2本のダッシュの間は補足。まず飛ばして主語と動詞をつなぐ"
+      "text": "2本のダッシュの間は補足。まず飛ばして主語と動詞をつなぐ",
+      "chapter": "sentence"
      }
     ]
    }

@@ -535,7 +535,7 @@
     ]
    },
    {
-    "en": "Esports was included as a demonstration event at the Asian Games in 2018 and as an official medal event in 2022.",
+    "en": "Esports was included as a demonstration event at the Asian Games in 2018 and as an official medal event at the next Games, held in 2023.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
@@ -565,12 +565,25 @@
      },
      {
       "role": "M",
-      "en": "as an official medal event in 2022.",
-      "ja": "2022年には正式なメダル競技として"
+      "en": "as an official medal event",
+      "ja": "正式なメダル競技として"
+     },
+     {
+      "role": "M",
+      "en": "at the next Games, held in 2023.",
+      "ja": "2023年に開かれた次の大会で",
+      "children": [
+       {
+        "role": "M",
+        "en": "held in 2023",
+        "ja": "2023年に開かれた",
+        "note": "過去分詞が the next Games を後ろから説明する"
+       }
+      ]
      }
     ],
-    "structure": "was included を共有して「as A ... in 2018 and as B in 2022」と並べる。2022 の方は at the Asian Games も省略されている。",
-    "ja": "e スポーツは、2018年のアジア大会では公開競技として、2022年には正式なメダル競技として実施された。",
+    "structure": "was included を共有して「as A at the Asian Games in 2018 and as B at the next Games」と並べる。the next Games は「次のアジア大会」で、held in 2023 がそれを後ろから説明する。",
+    "ja": "e スポーツは、2018年のアジア大会では公開競技として、2023年に開かれた次の大会では正式なメダル競技として実施された。",
     "points": [
      {
       "label": "並列の形を手がかりにする",
@@ -581,6 +594,11 @@
       "label": "資格の as",
       "text": "「〜として」",
       "chapter": "preposition"
+     },
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "コンマの後の held in 2023 が the next Games を補足する(which were held in 2023 と同じ意味)",
+      "chapter": "participle"
      }
     ]
    },
@@ -704,9 +722,10 @@
       "ja": "批判する人々は、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "V",
@@ -1238,87 +1257,6 @@
     ]
    },
    {
-    "en": "These developments suggest that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "These developments",
-      "ja": "こうした動きは"
-     },
-     {
-      "role": "V",
-      "en": "suggest",
-      "ja": "示している"
-     },
-     {
-      "role": "O",
-      "en": "that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
-      "ja": "e スポーツ業界は成熟しつつあるが、スポーツとしての地位をめぐる疑問は続きそうだ、と",
-      "children": [
-       {
-        "role": "接",
-        "en": "that",
-        "ja": "〜ということ"
-       },
-       {
-        "role": "S",
-        "en": "the esports industry",
-        "ja": "e スポーツ産業は"
-       },
-       {
-        "role": "V",
-        "en": "is maturing",
-        "ja": "成熟しつつある"
-       },
-       {
-        "role": "M",
-        "en": "although questions about its status as a sport are likely to continue",
-        "ja": "スポーツかどうかの議論は続くだろうが",
-        "children": [
-         {
-          "role": "接",
-          "en": "although",
-          "ja": "〜ではあるが"
-         },
-         {
-          "role": "S",
-          "en": "questions about its status as a sport",
-          "ja": "スポーツとしての位置づけについての疑問は",
-          "children": [
-           {
-            "role": "M",
-            "en": "about its status as a sport",
-            "ja": "競技スポーツとしての地位に関する"
-           }
-          ]
-         },
-         {
-          "role": "V",
-          "en": "are likely to continue",
-          "ja": "続く可能性が高い"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "suggest [that S V, although S V]。although 節の主語は questions から sport まで。",
-    "ja": "こうした変化からは、e スポーツ業界が成熟しつつあることがうかがえる。ただし、スポーツと言えるのかという疑問は今後も残りそうだ。",
-    "points": [
-     {
-      "label": "進行形の変化",
-      "text": "is maturing は「だんだん成熟してきている」",
-      "chapter": "tense"
-     },
-     {
-      "label": "be likely to do",
-      "text": "「〜しそうだ」という見込み",
-      "chapter": "infinitive"
-     }
-    ]
-   },
-   {
     "en": "Leagues have also begun to set limits on the number of hours young players may practice and to require that teams provide access to mental health professionals.",
     "pattern": "第3文型(SVO)",
     "chunks": [
@@ -1468,6 +1406,87 @@
       "label": "similar to",
       "text": "same as と違い to を使う",
       "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "These developments suggest that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These developments",
+      "ja": "こうした動きは"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that the esports industry is maturing, although questions about its status as a sport are likely to continue.",
+      "ja": "e スポーツ業界は成熟しつつあるが、スポーツとしての地位をめぐる疑問は続きそうだ、と",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "the esports industry",
+        "ja": "e スポーツ産業は"
+       },
+       {
+        "role": "V",
+        "en": "is maturing",
+        "ja": "成熟しつつある"
+       },
+       {
+        "role": "M",
+        "en": "although questions about its status as a sport are likely to continue",
+        "ja": "スポーツかどうかの議論は続くだろうが",
+        "children": [
+         {
+          "role": "接",
+          "en": "although",
+          "ja": "〜ではあるが"
+         },
+         {
+          "role": "S",
+          "en": "questions about its status as a sport",
+          "ja": "スポーツとしての位置づけについての疑問は",
+          "children": [
+           {
+            "role": "M",
+            "en": "about its status as a sport",
+            "ja": "競技スポーツとしての地位に関する"
+           }
+          ]
+         },
+         {
+          "role": "V",
+          "en": "are likely to continue",
+          "ja": "続く可能性が高い"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "suggest [that S V, although S V]。although 節の主語は questions から sport まで。",
+    "ja": "こうした変化からは、e スポーツ業界が成熟しつつあることがうかがえる。ただし、スポーツと言えるのかという疑問は今後も残りそうだ。",
+    "points": [
+     {
+      "label": "進行形の変化",
+      "text": "is maturing は「だんだん成熟してきている」",
+      "chapter": "tense"
+     },
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」という見込み",
+      "chapter": "infinitive"
      }
     ]
    }

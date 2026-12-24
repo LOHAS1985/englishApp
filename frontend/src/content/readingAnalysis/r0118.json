@@ -454,7 +454,7 @@
      },
      {
       "label": "even though",
-      "text": "although より強い「〜なのに」。後ろは事実に基づく内容を置く",
+      "text": "although より強い「〜なのに」。ここでは may で控えめに言っているが、譲歩の内容は事実として認めている",
       "chapter": "conjunction"
      }
     ]
@@ -507,10 +507,10 @@
         "ja": "〜より多く"
        },
        {
-        "role": "O",
+        "role": "M",
         "en": "customers who drive",
-        "ja": "車で来る客(と比べて)",
-        "note": "as と than の両方に共通する比較対象",
+        "ja": "車で来る客(より/と同じくらい)",
+        "note": "as と than に共通する比較の相手",
         "children": [
          {
           "role": "M",
@@ -677,7 +677,7 @@
         "role": "V",
         "en": "consult",
         "ja": "相談する",
-        "note": "3人称単数でもないが、ここは仮定法現在の原形"
+        "note": "主語 cities は複数なので形は同じだが、recommend that の後の原形(仮定法現在)"
        },
        {
         "role": "O",

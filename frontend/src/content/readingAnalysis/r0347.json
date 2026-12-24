@@ -445,16 +445,23 @@
         "note": "A rather than B の B",
         "children": [
          {
-          "role": "M",
-          "en": "scientific",
-          "ja": "科学的な",
-          "note": "one を修飾"
+          "role": "接",
+          "en": "rather than",
+          "ja": "〜というより"
          },
          {
-          "role": "同格",
-          "en": "one",
-          "ja": "もの",
-          "note": "rhythm の繰り返しを避ける代名詞"
+          "role": "C",
+          "en": "a scientific one",
+          "ja": "科学的なリズム",
+          "note": "比較の相手。a social rhythm と対比される。one は rhythm の代わりの代名詞",
+          "children": [
+           {
+            "role": "M",
+            "en": "scientific",
+            "ja": "科学的な",
+            "note": "one を修飾"
+           }
+          ]
          }
         ]
        }
@@ -1314,10 +1321,15 @@
       "ja": "支配者が下した1回の決定というよりは",
       "children": [
        {
-        "role": "同格",
+        "role": "接",
+        "en": "rather than",
+        "ja": "〜ではなく"
+       },
+       {
+        "role": "C",
         "en": "a single decision made by any ruler",
         "ja": "支配者による単独の決定",
-        "note": "the product と対比される名詞",
+        "note": "比較の相手。rather than の後で、C の the product と対比される",
         "children": [
          {
           "role": "M",
@@ -1346,13 +1358,21 @@
     ]
    },
    {
-    "en": "Such agreements were often negotiated in local workshops and then spread through industry.",
+    "en": "Agreements on weekly rest were often negotiated in local workshops and then spread through industry.",
     "pattern": "SV + SV(主語を共有する並列)",
     "chunks": [
      {
       "role": "S",
-      "en": "Such agreements",
-      "ja": "そうした合意は"
+      "en": "Agreements on weekly rest",
+      "ja": "週休をめぐる取り決めは",
+      "children": [
+       {
+        "role": "M",
+        "en": "on weekly rest",
+        "ja": "週の休みについての",
+        "note": "Agreements を修飾"
+       }
+      ]
      },
      {
       "role": "V",
@@ -1378,7 +1398,7 @@
       "role": "V",
       "en": "spread",
       "ja": "広まった",
-      "note": "主語は Such agreements"
+      "note": "主語は Agreements on weekly rest"
      },
      {
       "role": "M",
@@ -1387,7 +1407,7 @@
      }
     ],
     "structure": "were negotiated と spread の2つの動詞が and で並ぶ。前は受動態、後は自動詞の過去形で、spread の前に were を補わない。",
-    "ja": "そうした合意は地元の作業場で交渉されて決まることが多く、その後産業全体に広まった。",
+    "ja": "週休をめぐる取り決めは地元の作業場で交渉されて決まることが多く、その後産業全体に広まった。",
     "points": [
      {
       "label": "受動態と能動態の並列",

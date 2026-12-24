@@ -55,7 +55,7 @@
    },
    {
     "en": "These small machines move around a lawn automatically and cut the grass while their owners are busy with other things.",
-    "pattern": "SVO(述語が2つ)",
+    "pattern": "SV + SVO(述語が2つ)",
     "chunks": [
      {
       "role": "S",
@@ -64,14 +64,15 @@
      },
      {
       "role": "V",
-      "en": "move around",
+      "en": "move",
       "ja": "動き回り、",
-      "note": "句動詞"
+      "note": "自動詞"
      },
      {
-      "role": "O",
-      "en": "a lawn",
-      "ja": "芝生の上を"
+      "role": "M",
+      "en": "around a lawn",
+      "ja": "芝生の上を",
+      "note": "around は前置詞。場所を表す"
      },
      {
       "role": "M",
@@ -121,7 +122,7 @@
       ]
      }
     ],
-    "structure": "S (move around a lawn) and (cut the grass) while ...。ここの while は時間の「〜の間」。",
+    "structure": "S (move around a lawn) and (cut the grass) while ...。move は自動詞で、around a lawn は場所を表す前置詞句(目的語ではない)。ここの while は時間の「〜の間」。",
     "ja": "この小さな機械は、持ち主がほかのことをしている間に、自動で芝生の上を動き回って草を刈る。",
     "points": [
      {
@@ -344,9 +345,10 @@
       "ja": "そして"
      },
      {
-      "role": "S",
+      "role": "M",
       "en": "there",
-      "ja": "(存在を表す)"
+      "ja": "(存在を表す)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -354,7 +356,7 @@
       "ja": "あった"
      },
      {
-      "role": "C",
+      "role": "S",
       "en": "reports of hedgehogs being injured.",
       "ja": "ハリネズミがけがをしたという報告が",
       "children": [

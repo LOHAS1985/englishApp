@@ -210,7 +210,7 @@
   [
    {
     "en": "Much of this airborne plastic comes from car tires, which gradually wear down as vehicles drive on roads, and from synthetic clothing, which releases fibers when it is worn or washed.",
-    "pattern": "第3文型(SVO)",
+    "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "S",
@@ -226,59 +226,62 @@
      },
      {
       "role": "V",
-      "en": "comes from",
-      "ja": "〜に由来する"
-     },
-     {
-      "role": "O",
-      "en": "car tires,",
-      "ja": "自動車のタイヤに、"
+      "en": "comes",
+      "ja": "由来する",
+      "note": "from A and from B の2つの from 句につながる"
      },
      {
       "role": "M",
-      "en": "which gradually wear down as vehicles drive on roads,",
-      "ja": "それは車が道路を走るにつれて徐々にすり減る",
-      "note": "car tires を補足する非制限用法",
+      "en": "from car tires, which gradually wear down as vehicles drive on roads,",
+      "ja": "車が道路を走るにつれて徐々にすり減るタイヤから",
       "children": [
        {
-        "role": "S",
-        "en": "which",
-        "ja": "そのタイヤは"
-       },
-       {
         "role": "M",
-        "en": "gradually",
-        "ja": "次第に"
-       },
-       {
-        "role": "V",
-        "en": "wear down",
-        "ja": "すり減る"
-       },
-       {
-        "role": "M",
-        "en": "as vehicles drive on roads",
-        "ja": "車両が道路を走るにつれて",
+        "en": "which gradually wear down as vehicles drive on roads,",
+        "ja": "それは車が道路を走るにつれて徐々にすり減る",
+        "note": "car tires を補足する非制限用法",
         "children": [
          {
-          "role": "接",
-          "en": "as",
-          "ja": "〜するにつれ"
-         },
-         {
           "role": "S",
-          "en": "vehicles",
-          "ja": "車が"
-         },
-         {
-          "role": "V",
-          "en": "drive",
-          "ja": "走る"
+          "en": "which",
+          "ja": "そのタイヤは"
          },
          {
           "role": "M",
-          "en": "on roads",
-          "ja": "道路上を"
+          "en": "gradually",
+          "ja": "次第に"
+         },
+         {
+          "role": "V",
+          "en": "wear down",
+          "ja": "すり減る"
+         },
+         {
+          "role": "M",
+          "en": "as vehicles drive on roads",
+          "ja": "車両が道路を走るにつれて",
+          "children": [
+           {
+            "role": "接",
+            "en": "as",
+            "ja": "〜するにつれ"
+           },
+           {
+            "role": "S",
+            "en": "vehicles",
+            "ja": "車が"
+           },
+           {
+            "role": "V",
+            "en": "drive",
+            "ja": "走る"
+           },
+           {
+            "role": "M",
+            "en": "on roads",
+            "ja": "道路上を"
+           }
+          ]
          }
         ]
        }
@@ -291,59 +294,60 @@
      },
      {
       "role": "M",
-      "en": "from synthetic clothing,",
-      "ja": "合成繊維の衣類にも由来し、",
-      "note": "comes につながる2つ目の from"
-     },
-     {
-      "role": "M",
-      "en": "which releases fibers when it is worn or washed.",
-      "ja": "それは着たり洗ったりするときに繊維を放出する",
-      "note": "clothing を補足する非制限用法",
+      "en": "from synthetic clothing, which releases fibers when it is worn or washed.",
+      "ja": "着たり洗ったりするときに繊維を放出する合成繊維の衣類から",
       "children": [
        {
-        "role": "S",
-        "en": "which",
-        "ja": "その衣類は"
-       },
-       {
-        "role": "V",
-        "en": "releases",
-        "ja": "放出する"
-       },
-       {
-        "role": "O",
-        "en": "fibers",
-        "ja": "繊維を"
-       },
-       {
         "role": "M",
-        "en": "when it is worn or washed",
-        "ja": "着用や洗濯のときに",
+        "en": "which releases fibers when it is worn or washed.",
+        "ja": "それは着たり洗ったりするときに繊維を放出する",
+        "note": "clothing を補足する非制限用法",
         "children": [
          {
-          "role": "接",
-          "en": "when",
-          "ja": "〜のとき"
-         },
-         {
           "role": "S",
-          "en": "it",
-          "ja": "それが",
-          "note": "clothing"
+          "en": "which",
+          "ja": "その衣類は"
          },
          {
           "role": "V",
-          "en": "is worn or washed",
-          "ja": "着られる、または洗われる",
-          "note": "受動態"
+          "en": "releases",
+          "ja": "放出する"
+         },
+         {
+          "role": "O",
+          "en": "fibers",
+          "ja": "繊維を"
+         },
+         {
+          "role": "M",
+          "en": "when it is worn or washed",
+          "ja": "着用や洗濯のときに",
+          "children": [
+           {
+            "role": "接",
+            "en": "when",
+            "ja": "〜のとき"
+           },
+           {
+            "role": "S",
+            "en": "it",
+            "ja": "それが",
+            "note": "clothing"
+           },
+           {
+            "role": "V",
+            "en": "is worn or washed",
+            "ja": "着られる、または洗われる",
+            "note": "受動態"
+           }
+          ]
          }
         ]
        }
       ]
      }
     ],
-    "structure": "comes from A, which ..., and from B, which ... の対称形。and の後の from が comes にかかることに気づくのが要点。2つの which はそれぞれ直前の名詞を説明する。",
+    "structure": "comes from A, which ..., and from B, which ... の対称形。2つの from 句はどちらも comes にかかる M で、and の後の from が comes につながることに気づくのが要点。2つの which はそれぞれ直前の名詞を説明する。",
     "ja": "空気中のこうしたプラスチックの多くは、車の走行に伴って徐々にすり減るタイヤと、着用や洗濯の際に繊維を放出する合成繊維の衣類から出たものである。",
     "points": [
      {
@@ -523,10 +527,10 @@
       "ja": "マイクロプラスチックを吸い込むことが健康にどう影響するかについて",
       "children": [
        {
-        "role": "接",
+        "role": "前",
         "en": "about",
         "ja": "〜について",
-        "note": "前置詞の後に疑問詞節"
+        "note": "前置詞。後ろの how 節は前置詞の目的語になる名詞節"
        },
        {
         "role": "M",

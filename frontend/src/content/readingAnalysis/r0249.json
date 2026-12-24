@@ -198,7 +198,7 @@
     ]
    },
    {
-    "en": "Millions of people living near busy roads, railways, and airports are regularly exposed to sound levels that exceed recommended limits, often without realizing that it may be affecting their health.",
+    "en": "Millions of people living near busy roads, railways, and airports are regularly exposed to sound levels that exceed recommended limits, often without realizing that this may be affecting their health.",
     "pattern": "第1文型(SV)の受動態(be exposed to)",
     "chunks": [
      {
@@ -221,7 +221,7 @@
       "note": "受動態"
      },
      {
-      "role": "O",
+      "role": "M",
       "en": "to sound levels that exceed recommended limits,",
       "ja": "推奨される限度を超える音量に",
       "children": [
@@ -252,8 +252,8 @@
      },
      {
       "role": "M",
-      "en": "often without realizing that it may be affecting their health.",
-      "ja": "しばしば、それが健康に影響しているかもしれないと気づかないまま",
+      "en": "often without realizing that this may be affecting their health.",
+      "ja": "しばしば、そのことが健康に影響しているかもしれないと気づかないまま",
       "children": [
        {
         "role": "M",
@@ -268,8 +268,8 @@
        },
        {
         "role": "O",
-        "en": "that it may be affecting their health",
-        "ja": "それが健康に影響しているかもしれないということに",
+        "en": "that this may be affecting their health",
+        "ja": "そのことが健康に影響しているかもしれないということに",
         "children": [
          {
           "role": "接",
@@ -278,8 +278,8 @@
          },
          {
           "role": "S",
-          "en": "it",
-          "ja": "それが",
+          "en": "this",
+          "ja": "そのことが",
           "note": "= 音にさらされること"
          },
          {
@@ -298,7 +298,7 @@
      }
     ],
     "structure": "長い主語(living ... airports)の後に are exposed to。文末の without doing 以下は「気づかずに」という様子の説明。",
-    "ja": "交通量の多い道路や鉄道、空港の近くに住む何百万人もの人々が、推奨基準を超える音に日常的にさらされており、しかもそれが健康に影響しているかもしれないと気づいていないことが多い。",
+    "ja": "交通量の多い道路や鉄道、空港の近くに住む何百万人もの人々が、推奨基準を超える音に日常的にさらされており、しかもそのことが健康に影響しているかもしれないと気づいていないことが多い。",
     "points": [
      {
       "label": "be exposed to",

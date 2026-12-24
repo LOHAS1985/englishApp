@@ -516,7 +516,7 @@
     ]
    },
    {
-    "en": "For some, gig work provides an important source of income after losing a regular job.",
+    "en": "For some, gig work provides an important source of income after they lose a regular job.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -549,14 +549,23 @@
      },
      {
       "role": "M",
-      "en": "after losing a regular job.",
-      "ja": "正規の仕事を失った後の",
+      "en": "after they lose a regular job.",
+      "ja": "定職を失った後で",
       "children": [
        {
+        "role": "接",
+        "en": "after",
+        "ja": "〜した後で"
+       },
+       {
+        "role": "S",
+        "en": "they",
+        "ja": "その人たちが"
+       },
+       {
         "role": "V",
-        "en": "after losing",
-        "ja": "失った後で",
-        "note": "after + 動名詞"
+        "en": "lose",
+        "ja": "失う"
        },
        {
         "role": "O",
@@ -566,13 +575,13 @@
       ]
      }
     ],
-    "structure": "after doing の doing の主語は、文頭の some(その人たち)。",
+    "structure": "after は時の接続詞で、後ろに they lose a regular job という節が続く。they は文頭の some(その人たち)を指す。",
     "ja": "正規の仕事を失った後、ギグワークが大事な収入源になる人もいる。",
     "points": [
      {
-      "label": "after + 動名詞",
-      "text": "after they lose を短くした形。前置詞の後なので -ing",
-      "chapter": "gerund"
+      "label": "時の after 節",
+      "text": "after S V で「S が〜した後で」。主語 they を置くことで、職を失うのが gig work ではなく some(その人たち)だと分かる",
+      "chapter": "conjunction"
      },
      {
       "label": "source of income",
@@ -1401,13 +1410,18 @@
     ]
    },
    {
-    "en": "Some courts have ruled that gig workers should be classified as employees, while other countries have created a new category of worker that offers some protections without full employee status.",
+    "en": "In some countries, courts have ruled that gig workers should be classified as employees, while other countries have created a new category of worker that offers some protections without full employee status.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
+      "role": "M",
+      "en": "In some countries,",
+      "ja": "一部の国では"
+     },
+     {
       "role": "S",
-      "en": "Some courts",
-      "ja": "いくつかの裁判所は"
+      "en": "courts",
+      "ja": "裁判所は"
      },
      {
       "role": "V",
@@ -1506,8 +1520,8 @@
       ]
      }
     ],
-    "structure": "主節 + while 節の対比。that 節の動詞 offers の s から、先行詞は単数の category(worker と合わせて「区分」)だと分かる。",
-    "ja": "ギグワーカーは従業員に分類すべきだと判断した裁判所もあれば、正式な従業員の地位は与えないまま一定の保護を与える新しい労働者区分を設けた国もある。",
+    "structure": "主節 + while 節の対比。文頭の In some countries と while 節の other countries が対になる。that 節の動詞 offers の s から、先行詞は単数の category(worker と合わせて「区分」)だと分かる。",
+    "ja": "ギグワーカーは従業員に分類すべきだと裁判所が判断した国もあれば、正式な従業員の地位は与えないまま一定の保護を与える新しい労働者区分を設けた国もある。",
     "points": [
      {
       "label": "rule that",

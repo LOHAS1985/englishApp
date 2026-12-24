@@ -1272,7 +1272,7 @@
     ]
    },
    {
-    "en": "Some people try to avoid this problem by drinking a cup of coffee just before a short nap.",
+    "en": "Some people try to avoid sleep inertia by drinking a cup of coffee just before a short nap.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -1287,8 +1287,8 @@
      },
      {
       "role": "O",
-      "en": "to avoid this problem",
-      "ja": "この問題を避けることを",
+      "en": "to avoid sleep inertia",
+      "ja": "睡眠慣性を避けることを",
       "children": [
        {
         "role": "V",
@@ -1297,9 +1297,9 @@
        },
        {
         "role": "O",
-        "en": "this problem",
-        "ja": "この問題を",
-        "note": "深い眠りから起きるだるさなど"
+        "en": "sleep inertia",
+        "ja": "睡眠慣性を",
+        "note": "深い眠りから起きた後のぼんやりした状態（前々文で出た語）"
        }
       ]
      },
@@ -1328,7 +1328,7 @@
      }
     ],
     "structure": "try to do(目的)+ by doing(手段)。何をしようとし、どうやるのかが順に並ぶ。",
-    "ja": "この問題を避けるために、短い昼寝の直前にコーヒーを1杯飲むという人もいる。",
+    "ja": "睡眠慣性を避けるために、短い昼寝の直前にコーヒーを1杯飲むという人もいる。",
     "points": [
      {
       "label": "by + 動名詞",

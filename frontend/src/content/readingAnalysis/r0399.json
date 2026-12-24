@@ -24,7 +24,7 @@
      {
       "role": "O",
       "en": "more tickets for a flight than there are seats on the plane,",
-      "ja": "機内の座席数よりも多くの便の航空券を",
+      "ja": "1便につき、機内の座席数より多くの航空券を",
       "children": [
        {
         "role": "M",
@@ -527,6 +527,81 @@
     ]
    },
    {
+    "en": "The calculations differ for each route and season, since business travelers are more likely to change plans than families on vacation.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The calculations",
+      "ja": "その計算は"
+     },
+     {
+      "role": "V",
+      "en": "differ",
+      "ja": "異なる"
+     },
+     {
+      "role": "M",
+      "en": "for each route and season,",
+      "ja": "路線や季節ごとに"
+     },
+     {
+      "role": "M",
+      "en": "since business travelers are more likely to change plans than families on vacation.",
+      "ja": "出張客は休暇中の家族よりも予定を変えやすいので",
+      "children": [
+       {
+        "role": "接",
+        "en": "since",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "business travelers",
+        "ja": "出張客は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "である"
+       },
+       {
+        "role": "C",
+        "en": "more likely to change plans",
+        "ja": "予定を変える可能性がより高い"
+       },
+       {
+        "role": "M",
+        "en": "than families on vacation",
+        "ja": "休暇中の家族より",
+        "children": [
+         {
+          "role": "M",
+          "en": "on vacation",
+          "ja": "休暇中の",
+          "note": "families を修飾"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "differ for each は「〜ごとに違う」。since 節は路線や季節で乗客層が違うという理由を述べる。",
+    "ja": "出張客は休暇中の家族よりも予定を変える可能性が高いため、その計算は路線や季節ごとに異なる。",
+    "points": [
+     {
+      "label": "be more likely to do ... than",
+      "text": "2つのグループの起こりやすさを比べる",
+      "chapter": "comparison"
+     },
+     {
+      "label": "理由の since",
+      "text": "読み手がわかりそうな理由を添える言い方。because より控えめ",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
     "en": "In most cases the estimate is accurate, and nobody is affected.",
     "pattern": "SVC + SV(重文)",
     "chunks": [
@@ -750,81 +825,6 @@
       "label": "ask for",
       "text": "「〜を求める」。ask 人 to do とは形が違う",
       "chapter": "preposition"
-     }
-    ]
-   },
-   {
-    "en": "The calculations differ for each route and season, since business travelers are more likely to change plans than families on vacation.",
-    "pattern": "第1文型(SV)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "The calculations",
-      "ja": "その計算は"
-     },
-     {
-      "role": "V",
-      "en": "differ",
-      "ja": "異なる"
-     },
-     {
-      "role": "M",
-      "en": "for each route and season,",
-      "ja": "路線や季節ごとに"
-     },
-     {
-      "role": "M",
-      "en": "since business travelers are more likely to change plans than families on vacation.",
-      "ja": "出張客は休暇中の家族よりも予定を変えやすいので",
-      "children": [
-       {
-        "role": "接",
-        "en": "since",
-        "ja": "〜なので"
-       },
-       {
-        "role": "S",
-        "en": "business travelers",
-        "ja": "出張客は"
-       },
-       {
-        "role": "V",
-        "en": "are",
-        "ja": "である"
-       },
-       {
-        "role": "C",
-        "en": "more likely to change plans",
-        "ja": "予定を変える可能性がより高い"
-       },
-       {
-        "role": "M",
-        "en": "than families on vacation",
-        "ja": "休暇中の家族より",
-        "children": [
-         {
-          "role": "M",
-          "en": "on vacation",
-          "ja": "休暇中の",
-          "note": "families を修飾"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "differ for each は「〜ごとに違う」。since 節は路線や季節で乗客層が違うという理由を述べる。",
-    "ja": "出張客は休暇中の家族よりも予定を変える可能性が高いため、その計算は路線や季節ごとに異なる。",
-    "points": [
-     {
-      "label": "be more likely to do ... than",
-      "text": "2つのグループの起こりやすさを比べる",
-      "chapter": "comparison"
-     },
-     {
-      "label": "理由の since",
-      "text": "読み手がわかりそうな理由を添える言い方。because より控えめ",
-      "chapter": "conjunction"
      }
     ]
    }

@@ -334,24 +334,38 @@
       "ja": "集中力の低下、成績の低下、心の健康の問題と",
       "children": [
        {
-        "role": "M",
+        "role": "前",
+        "en": "to",
+        "ja": "〜と",
+        "note": "be linked to の to"
+       },
+       {
+        "role": "O",
         "en": "poor concentration",
-        "ja": "集中力の不足"
+        "ja": "集中力の低下",
+        "note": "to の目的語(前置詞の目的語)の1つ目"
        },
        {
-        "role": "M",
+        "role": "O",
         "en": "lower grades",
-        "ja": "より低い成績"
+        "ja": "成績の低下",
+        "note": "to の目的語の2つ目"
        },
        {
-        "role": "M",
+        "role": "接",
+        "en": "and",
+        "ja": "そして"
+       },
+       {
+        "role": "O",
         "en": "mental health problems",
-        "ja": "精神的な健康の問題"
+        "ja": "心の健康の問題",
+        "note": "to の目的語の3つ目"
        }
       ]
      }
     ],
-    "structure": "受動態の単文。be linked to の to の後に A, B, and C の3つの悪影響が並ぶ。",
+    "structure": "受動態の単文。be linked to の to の目的語として、A, B, and C の3つの悪影響(名詞)が並ぶ。",
     "ja": "睡眠不足は、集中力の低下や成績の下降、心の不調と関連があるとされてきた。",
     "points": [
      {

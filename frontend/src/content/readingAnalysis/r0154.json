@@ -666,7 +666,7 @@
     ]
    },
    {
-    "en": "Some cities are now considering rules that would increase transparency, such as requiring ghost kitchens to clearly display the address where food is prepared.",
+    "en": "Some cities are also considering rules that would increase transparency for customers, such as requiring ghost kitchens to clearly display the address where food is prepared.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -676,13 +676,13 @@
      },
      {
       "role": "V",
-      "en": "are now considering",
-      "ja": "今、検討している"
+      "en": "are also considering",
+      "ja": "も検討している"
      },
      {
       "role": "O",
-      "en": "rules that would increase transparency,",
-      "ja": "透明性を高める規則を、",
+      "en": "rules that would increase transparency for customers,",
+      "ja": "客に対する透明性を高める規則を、",
       "children": [
        {
         "role": "O",
@@ -691,8 +691,8 @@
        },
        {
         "role": "M",
-        "en": "that would increase transparency",
-        "ja": "透明性を高めるような",
+        "en": "that would increase transparency for customers",
+        "ja": "客に対する透明性を高めるような",
         "note": "rules を修飾する関係代名詞節",
         "children": [
          {
@@ -711,6 +711,11 @@
           "role": "O",
           "en": "transparency",
           "ja": "透明性を"
+         },
+         {
+          "role": "M",
+          "en": "for customers",
+          "ja": "客に対して"
          }
         ]
        }
@@ -759,8 +764,8 @@
       ]
      }
     ],
-    "structure": "S are considering rules that ..., such as requiring O to do。such as 以下は rules の具体例で、require O to do の形。where 節は address を説明する。",
-    "ja": "現在、ゴーストキッチンに調理場所の住所をはっきり表示するよう義務づけるなど、透明性を高める規則を検討している都市もある。",
+    "structure": "S are also considering rules that ..., such as requiring O to do。also は、労働環境の懸念に加えて客の側の問題（第2段落）への対応も、という含み。such as 以下は rules の具体例で、require O to do の形。where 節は address を説明する。",
+    "ja": "ゴーストキッチンに調理場所の住所をはっきり表示するよう義務づけるなど、客に対する透明性を高める規則を検討している都市もある。",
     "points": [
      {
       "label": "would の仮定",

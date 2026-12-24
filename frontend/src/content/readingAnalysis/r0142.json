@@ -162,83 +162,21 @@
     ]
    },
    {
-    "en": "After a major fire, governments often face pressure to replant trees as quickly as possible.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "M",
-      "en": "After a major fire,",
-      "ja": "大きな火事の後、"
-     },
-     {
-      "role": "S",
-      "en": "governments",
-      "ja": "政府は"
-     },
-     {
-      "role": "M",
-      "en": "often",
-      "ja": "しばしば"
-     },
-     {
-      "role": "V",
-      "en": "face",
-      "ja": "直面する"
-     },
-     {
-      "role": "O",
-      "en": "pressure to replant trees as quickly as possible.",
-      "ja": "できるだけ早く木を植え直せという圧力に",
-      "children": [
-       {
-        "role": "M",
-        "en": "to replant trees as quickly as possible",
-        "ja": "できるだけ早く植林し直すようにという",
-        "note": "pressure の内容を説明する形容詞的用法の不定詞",
-        "children": [
-         {
-          "role": "V",
-          "en": "to replant",
-          "ja": "植え直すこと"
-         },
-         {
-          "role": "O",
-          "en": "trees",
-          "ja": "木を"
-         },
-         {
-          "role": "M",
-          "en": "as quickly as possible",
-          "ja": "できるだけ早く"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "M(時)+ S + V + O の単文。O の pressure に to 不定詞がかかり、「何をせよという圧力か」を示す。",
-    "ja": "大規模な火事の後、政府はできるだけ早く植林するよう迫られることが多い。",
-    "points": [
-     {
-      "label": "pressure to do",
-      "text": "「〜せよという圧力」。不定詞が名詞の中身を説明する",
-      "chapter": "infinitive"
-     },
-     {
-      "label": "as … as possible",
-      "text": "「できるだけ〜」。as quickly as they can とも言い換えられる",
-      "chapter": "comparison"
-     }
-    ]
-   },
-   {
-    "en": "The economic costs can be enormous.",
+    "en": "The economic costs of such fires can be enormous.",
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
       "role": "S",
-      "en": "The economic costs",
-      "ja": "経済的な損失は"
+      "en": "The economic costs of such fires",
+      "ja": "こうした火事による経済的な損失は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such fires",
+        "ja": "こうした火事の",
+        "note": "costs を後ろから修飾。such fires は前の文の、大規模で頻繁になった火事"
+       }
+      ]
      },
      {
       "role": "V",
@@ -251,8 +189,8 @@
       "ja": "莫大に"
      }
     ],
-    "structure": "短い単文。次の文の In addition to … と合わせて、早く植え直したくなる理由(経済面と健康面の被害)を述べる。",
-    "ja": "経済的な損失は莫大になりうる。",
+    "structure": "短い単文。such fires で前の文の火事を受け、次の文の In addition to … と合わせて火事の被害(経済面と健康面)を述べる。この被害が、続く文の「早く植え直せ」という圧力の背景になる。",
+    "ja": "こうした火事による経済的な損失は莫大になりうる。",
     "points": [
      {
       "label": "可能性の can",
@@ -339,6 +277,76 @@
       "label": "助動詞の共有",
       "text": "and cause の前に can が省かれているので、cause も原形",
       "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "After a major fire, governments often face pressure to replant trees as quickly as possible.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "After a major fire,",
+      "ja": "大きな火事の後、"
+     },
+     {
+      "role": "S",
+      "en": "governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "face",
+      "ja": "直面する"
+     },
+     {
+      "role": "O",
+      "en": "pressure to replant trees as quickly as possible.",
+      "ja": "できるだけ早く木を植え直せという圧力に",
+      "children": [
+       {
+        "role": "M",
+        "en": "to replant trees as quickly as possible",
+        "ja": "できるだけ早く植林し直すようにという",
+        "note": "pressure の内容を説明する形容詞的用法の不定詞",
+        "children": [
+         {
+          "role": "V",
+          "en": "to replant",
+          "ja": "植え直すこと"
+         },
+         {
+          "role": "O",
+          "en": "trees",
+          "ja": "木を"
+         },
+         {
+          "role": "M",
+          "en": "as quickly as possible",
+          "ja": "できるだけ早く"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "M(時)+ S + V + O の単文。O の pressure に to 不定詞がかかり、「何をせよという圧力か」を示す。前の2文で述べた被害が、この圧力の背景になっている。",
+    "ja": "大規模な火事の後、政府はできるだけ早く植林するよう迫られることが多い。",
+    "points": [
+     {
+      "label": "pressure to do",
+      "text": "「〜せよという圧力」。不定詞が名詞の中身を説明する",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "as … as possible",
+      "text": "「できるだけ〜」。as quickly as they can とも言い換えられる",
+      "chapter": "comparison"
      }
     ]
    }
@@ -464,7 +472,7 @@
    },
    {
     "en": "Some tree species even depend on fire: certain pine trees have cones that open only when exposed to high temperatures, releasing seeds onto the newly cleared ground.",
-    "pattern": "第3文型(SVO)",
+    "pattern": "SVO + SVO(コロンの後に説明の文が続く)",
     "chunks": [
      {
       "role": "S",
@@ -487,85 +495,72 @@
       "ja": "火に"
      },
      {
-      "role": "挿入",
-      "en": "certain pine trees have cones that open only when exposed to high temperatures, releasing seeds onto the newly cleared ground.",
-      "ja": "つまり、ある種のマツは高温にさらされた時にだけ開く球果を持ち、焼けて開けたばかりの地面に種を放つ",
-      "note": "コロン以下が前の内容の具体的な説明",
+      "role": "S",
+      "en": "certain pine trees",
+      "ja": "(つまり)ある種のマツの木は"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "cones that open only when exposed to high temperatures",
+      "ja": "高温にさらされた時だけ開く松かさを",
       "children": [
        {
-        "role": "S",
-        "en": "certain pine trees",
-        "ja": "ある種のマツの木は"
-       },
-       {
-        "role": "V",
-        "en": "have",
-        "ja": "持っている"
-       },
-       {
-        "role": "O",
-        "en": "cones that open only when exposed to high temperatures",
-        "ja": "高温にさらされた時だけ開く松かさを",
+        "role": "M",
+        "en": "that open only when exposed to high temperatures",
+        "ja": "高温にさらされて初めて開く",
+        "note": "cones を修飾する関係代名詞節",
         "children": [
          {
           "role": "S",
-          "en": "cones",
-          "ja": "松かさ"
+          "en": "that",
+          "ja": "それは",
+          "note": "主格の関係代名詞"
          },
-         {
-          "role": "M",
-          "en": "that open only when exposed to high temperatures",
-          "ja": "高温にさらされて初めて開く",
-          "note": "cones を修飾する関係代名詞節",
-          "children": [
-           {
-            "role": "S",
-            "en": "that",
-            "ja": "それは",
-            "note": "主格の関係代名詞"
-           },
-           {
-            "role": "V",
-            "en": "open",
-            "ja": "開く"
-           },
-           {
-            "role": "M",
-            "en": "only when exposed to high temperatures",
-            "ja": "高温にさらされた時にだけ",
-            "note": "when (they are) exposed の省略"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "role": "M",
-        "en": "releasing seeds onto the newly cleared ground",
-        "ja": "そして開けたばかりの地面に種を放つ",
-        "note": "結果を表す分詞構文",
-        "children": [
          {
           "role": "V",
-          "en": "releasing",
-          "ja": "放出する"
-         },
-         {
-          "role": "O",
-          "en": "seeds",
-          "ja": "種を"
+          "en": "open",
+          "ja": "開く"
          },
          {
           "role": "M",
-          "en": "onto the newly cleared ground",
-          "ja": "新しく更地になった地面の上へ"
+          "en": "only when exposed to high temperatures",
+          "ja": "高温にさらされた時にだけ",
+          "note": "when (they are) exposed の省略"
          }
         ]
        }
       ]
+     },
+     {
+      "role": "M",
+      "en": "releasing seeds onto the newly cleared ground",
+      "ja": "そして開けたばかりの地面に種を放つ",
+      "note": "結果を表す分詞構文",
+      "children": [
+       {
+        "role": "V",
+        "en": "releasing",
+        "ja": "放出する"
+       },
+       {
+        "role": "O",
+        "en": "seeds",
+        "ja": "種を"
+       },
+       {
+        "role": "M",
+        "en": "onto the newly cleared ground",
+        "ja": "新しく更地になった地面の上へ"
+       }
+      ]
      }
     ],
-    "structure": "Some tree species even depend on fire で主張し、コロンの後でマツを例に説明する。when exposed は「主語+be」が省かれた形、releasing 以下は「開いて、種を放つ」という流れを足す分詞構文。",
+    "structure": "Some tree species even depend on fire で主張し、コロンの後の独立した文(certain pine trees have …)でマツを例に説明する。when exposed は「主語+be」が省かれた形、releasing 以下は「開いて、種を放つ」という流れを足す分詞構文。",
     "ja": "火を必要としている樹種さえある。たとえば、ある種のマツの球果は高温にさらされて初めて開き、焼け跡の開けた地面に種を落とす。",
     "points": [
      {
@@ -580,7 +575,8 @@
      },
      {
       "label": "コロンの働き",
-      "text": "直前の内容を具体例や詳しい説明で補う記号"
+      "text": "直前の内容を具体例や詳しい説明で補う記号。コロンの後は S V O のそろった独立した文",
+      "chapter": "sentence"
      }
     ]
    },
@@ -1170,7 +1166,7 @@
     ]
    },
    {
-    "en": "Climate change can make this problem worse.",
+    "en": "Climate change can make the failure of natural recovery more likely.",
     "pattern": "第5文型(SVOC)",
     "chunks": [
      {
@@ -1185,21 +1181,29 @@
      },
      {
       "role": "O",
-      "en": "this problem",
-      "ja": "この問題を"
+      "en": "the failure of natural recovery",
+      "ja": "自然回復の失敗を",
+      "children": [
+       {
+        "role": "M",
+        "en": "of natural recovery",
+        "ja": "自然の回復の",
+        "note": "failure の中身"
+       }
+      ]
      },
      {
       "role": "C",
-      "en": "worse.",
-      "ja": "より悪く"
+      "en": "more likely.",
+      "ja": "より起こりやすく"
      }
     ],
-    "structure": "make O C の単文。this problem は自然回復できないという問題を指し、次の文がその理由を説明する。",
-    "ja": "気候変動は、この問題をさらに深刻にする可能性がある。",
+    "structure": "make O C の単文。the failure of natural recovery は段落の前半で述べた「自然に回復できない」事態を指し、次の文がその理由を説明する。",
+    "ja": "気候変動は、自然の回復がうまくいかない事態をさらに起こりやすくしうる。",
     "points": [
      {
-      "label": "worse",
-      "text": "bad の比較級。make O worse で「悪化させる」",
+      "label": "make O more likely",
+      "text": "「O をより起こりやすくする」。likely は「起こりそうな」という形容詞で、比較級 more likely が C になる",
       "chapter": "comparison"
      }
     ]

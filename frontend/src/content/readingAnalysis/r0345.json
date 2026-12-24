@@ -1726,13 +1726,53 @@
     ]
    },
    {
-    "en": "Each new detector also adds a partner in another country, so that the network of observers grows.",
-    "pattern": "第3文型(SVO)",
+    "en": "As new detectors are built in other countries, the international network of observers also grows.",
+    "pattern": "第1文型(SV)",
     "chunks": [
      {
+      "role": "M",
+      "en": "As new detectors are built in other countries,",
+      "ja": "新しい検出器がほかの国にも作られるにつれて、",
+      "children": [
+       {
+        "role": "接",
+        "en": "As",
+        "ja": "〜につれて",
+        "note": "比例・推移を表す as"
+       },
+       {
+        "role": "S",
+        "en": "new detectors",
+        "ja": "新しい検出器が"
+       },
+       {
+        "role": "V",
+        "en": "are built",
+        "ja": "作られる"
+       },
+       {
+        "role": "M",
+        "en": "in other countries",
+        "ja": "ほかの国に"
+       }
+      ]
+     },
+     {
       "role": "S",
-      "en": "Each new detector",
-      "ja": "新しい検出器が増えるたびに、それは"
+      "en": "the international network of observers",
+      "ja": "国際的な観測の網も",
+      "children": [
+       {
+        "role": "M",
+        "en": "international",
+        "ja": "国際的な"
+       },
+       {
+        "role": "M",
+        "en": "of observers",
+        "ja": "観測する人々の"
+       }
+      ]
      },
      {
       "role": "M",
@@ -1741,64 +1781,22 @@
      },
      {
       "role": "V",
-      "en": "adds",
-      "ja": "加える"
-     },
-     {
-      "role": "O",
-      "en": "a partner in another country,",
-      "ja": "別の国の協力相手を",
-      "children": [
-       {
-        "role": "M",
-        "en": "in another country,",
-        "ja": "ほかの国にいる"
-       }
-      ]
-     },
-     {
-      "role": "M",
-      "en": "so that the network of observers grows.",
-      "ja": "その結果、観測者のネットワークが広がる",
-      "children": [
-       {
-        "role": "接",
-        "en": "so that",
-        "ja": "その結果",
-        "note": "ここでは目的より結果に近い"
-       },
-       {
-        "role": "S",
-        "en": "the network of observers",
-        "ja": "観測者の網は",
-        "children": [
-         {
-          "role": "M",
-          "en": "of observers",
-          "ja": "観測する人々の"
-         }
-        ]
-       },
-       {
-        "role": "V",
-        "en": "grows.",
-        "ja": "大きくなる"
-       }
-      ]
+      "en": "grows.",
+      "ja": "広がっていく"
      }
     ],
-    "structure": "Each + 単数名詞で単数扱い(adds)。so that 以下は、仲間が増えることの結果を述べる。",
-    "ja": "また、新しい検出器ができるたびに別の国の仲間が加わり、観測のネットワークは広がっていく。",
+    "structure": "As 節(〜につれて)+ 主節 S V。検出器が増えることと観測の網が広がることが並行して進む様子を表す。主語は network(単数)なので動詞は grows。",
+    "ja": "新しい検出器がほかの国にも作られるにつれて、国際的な観測の網も広がっていく。",
     "points": [
      {
-      "label": "so that の結果用法",
-      "text": "「そうして〜になる」。can などを伴わないと結果の意味になりやすい",
+      "label": "比例の as",
+      "text": "「〜につれて」。一方の変化に合わせてもう一方も変わることを表す",
       "chapter": "conjunction"
      },
      {
-      "label": "each の一致",
-      "text": "each は単数扱いなので動詞に s が付く",
-      "chapter": "agreement"
+      "label": "受動態 are built",
+      "text": "be + 過去分詞で「作られる」。作る人は言わなくてよいので受け身にしている",
+      "chapter": "voice"
      }
     ]
    }

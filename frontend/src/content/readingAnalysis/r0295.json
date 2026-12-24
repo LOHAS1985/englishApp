@@ -1357,76 +1357,62 @@
     ]
    },
    {
-    "en": "Some systems allow voters to avoid penalties by giving a valid reason for abstaining.",
-    "pattern": "第5文型(SVOC)",
+    "en": "Some countries make voting compulsory in law but rarely enforce the penalties.",
+    "pattern": "SVOC + VO(述語が2つ)",
     "chunks": [
      {
       "role": "S",
-      "en": "Some systems",
-      "ja": "ある制度では"
+      "en": "Some countries",
+      "ja": "一部の国は"
      },
      {
       "role": "V",
-      "en": "allow",
-      "ja": "認めている"
+      "en": "make",
+      "ja": "する"
      },
      {
       "role": "O",
-      "en": "voters",
-      "ja": "有権者が"
+      "en": "voting",
+      "ja": "投票を"
      },
      {
       "role": "C",
-      "en": "to avoid penalties by giving a valid reason for abstaining.",
-      "ja": "棄権の正当な理由を示すことで罰を免れるのを",
-      "children": [
-       {
-        "role": "V",
-        "en": "to avoid",
-        "ja": "避ける"
-       },
-       {
-        "role": "O",
-        "en": "penalties",
-        "ja": "罰則を"
-       },
-       {
-        "role": "M",
-        "en": "by giving a valid reason for abstaining",
-        "ja": "棄権についての正当な理由を述べることで",
-        "children": [
-         {
-          "role": "V",
-          "en": "giving",
-          "ja": "示すこと"
-         },
-         {
-          "role": "O",
-          "en": "a valid reason",
-          "ja": "有効な理由を"
-         },
-         {
-          "role": "M",
-          "en": "for abstaining",
-          "ja": "投票しないことに対する"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "allow O to do。to avoid の手段を by doing が、reason の対象を for doing が説明する。",
-    "ja": "棄権する正当な理由を示せば有権者が罰則を免れられる制度もある。",
-    "points": [
-     {
-      "label": "allow O to do",
-      "text": "「O が〜するのを許す」",
-      "chapter": "infinitive"
+      "en": "compulsory",
+      "ja": "義務に"
      },
      {
-      "label": "abstain",
-      "text": "「棄権する、控える」の自動詞。for の後なので動名詞",
-      "chapter": "gerund"
+      "role": "M",
+      "en": "in law",
+      "ja": "法律上は"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "rarely enforce",
+      "ja": "めったに適用しない"
+     },
+     {
+      "role": "O",
+      "en": "the penalties.",
+      "ja": "罰則を"
+     }
+    ],
+    "structure": "make O C(O を C にする)。but の後は主語 Some countries を共有する2つ目の述語で、rarely が「めったに〜ない」と否定の意味を加える。",
+    "ja": "法律では投票を義務としながら、罰則をほとんど適用しない国もある。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「O を C にする」。C には形容詞 compulsory が来る",
+      "chapter": "sentence"
+     },
+     {
+      "label": "rarely",
+      "text": "「めったに〜ない」。not を使わずに否定の意味を持つ",
+      "chapter": "adverb"
      }
     ]
    },
@@ -1594,9 +1580,10 @@
           "ja": "さもなければとどまるだろう"
          },
          {
-          "role": "C",
+          "role": "M",
           "en": "home",
-          "ja": "家に"
+          "ja": "家に",
+          "note": "「家に」の副詞"
          }
         ]
        }
@@ -1926,7 +1913,7 @@
      {
       "label": "挿入の they argue",
       "text": "誰の意見かを示し、筆者の意見ではないことをはっきりさせる",
-      "chapter": "sequence-narration"
+      "chapter": "sentence"
      }
     ]
    }

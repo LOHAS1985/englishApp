@@ -388,7 +388,7 @@
     ]
    },
    {
-    "en": "Some germs change their shape over time, so that earlier vaccines may recognize the new form less easily.",
+    "en": "Some germs change their shape over time, so that the immune system may recognize the new form less easily.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -413,8 +413,8 @@
      },
      {
       "role": "M",
-      "en": "so that earlier vaccines may recognize the new form less easily.",
-      "ja": "その結果、以前のワクチンは新しい形を見分けにくくなることがある",
+      "en": "so that the immune system may recognize the new form less easily.",
+      "ja": "その結果、免疫系は新しい形を見分けにくくなることがある",
       "children": [
        {
         "role": "接",
@@ -423,8 +423,8 @@
        },
        {
         "role": "S",
-        "en": "earlier vaccines",
-        "ja": "以前のワクチンは"
+        "en": "the immune system",
+        "ja": "免疫系は"
        },
        {
         "role": "V",
@@ -445,7 +445,7 @@
      }
     ],
     "structure": "so that は結果。less easily は「見分けにくくなる」。",
-    "ja": "病原体の中には時とともに形を変えるものがあり、以前のワクチンでは新しい型を認識しにくくなることがある。",
+    "ja": "病原体の中には時とともに形を変えるものがあり、免疫系が新しい型を認識しにくくなることがある。",
     "points": [
      {
       "label": "less + 副詞",
@@ -745,8 +745,8 @@
          {
           "role": "M",
           "en": "who asks for one",
-          "ja": "1回分を求める",
-          "note": "everyone を限定する関係代名詞節",
+          "ja": "追加接種を求める",
+          "note": "everyone を限定する関係代名詞節。one は a booster",
           "children": [
            {
             "role": "S",

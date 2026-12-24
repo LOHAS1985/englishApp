@@ -89,7 +89,7 @@
      {
       "role": "V",
       "en": "originated",
-      "ja": "起こった"
+      "ja": "原産である・生まれた"
      },
      {
       "role": "M",
@@ -395,7 +395,7 @@
   ],
   [
    {
-    "en": "There were several reasons for this suspicion.",
+    "en": "There were several reasons for Europeans' suspicion of the new food.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
@@ -406,20 +406,28 @@
      },
      {
       "role": "S",
-      "en": "several reasons for this suspicion.",
-      "ja": "この疑いにはいくつかの理由が",
+      "en": "several reasons for Europeans' suspicion of the new food.",
+      "ja": "ヨーロッパの人々がこの新しい食べ物を疑ったことには、いくつかの理由が",
       "children": [
        {
         "role": "M",
-        "en": "for this suspicion",
-        "ja": "この不信の",
-        "note": "reasons を修飾"
+        "en": "for Europeans' suspicion of the new food",
+        "ja": "ヨーロッパの人々の、この新しい食べ物への不信の",
+        "note": "reasons を修飾",
+        "children": [
+         {
+          "role": "M",
+          "en": "of the new food",
+          "ja": "この新しい食べ物に対する",
+          "note": "suspicion の対象"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "There were + 主語。this suspicion は前の段落の「食べたがらなかった」気持ちを指し、次の文から理由が並ぶ。",
-    "ja": "この不信感には、いくつかの理由があった。",
+    "structure": "There were + 主語。Europeans' suspicion of the new food は前の段落の「ヨーロッパの人々が食べたがらなかった」気持ちを言い換えたもので、次の文から理由が並ぶ。",
+    "ja": "ヨーロッパの人々がこの新しい食べ物を疑ったのには、いくつかの理由があった。",
     "points": [
      {
       "label": "There 構文の一致",
@@ -429,6 +437,11 @@
      {
       "label": "reason for",
       "text": "「〜の理由」は reason of ではなく reason for",
+      "chapter": "preposition"
+     },
+     {
+      "label": "suspicion of",
+      "text": "「〜に対する疑い」。疑いの対象は of で示し、the new food は前の段落の potatoes の言い換え",
       "chapter": "preposition"
      }
     ]
@@ -787,10 +800,10 @@
         "note": "理由がほかにもあることを含む"
        },
        {
-        "role": "接",
+        "role": "前",
         "en": "because of",
         "ja": "〜のために",
-        "note": "後ろは名詞"
+        "note": "群前置詞。後ろは名詞"
        },
        {
         "role": "M",
@@ -1142,7 +1155,7 @@
       ]
      }
     ],
-    "structure": "短い文で次の段落内容(理由)を予告する。",
+    "structure": "短い文で次の文の内容(理由)を予告する。",
     "ja": "パルマンティエがこれほど熱心だったのには、もっともな理由があった。",
     "points": [
      {
@@ -1152,19 +1165,37 @@
      },
      {
       "label": "enthusiasm の指すもの",
-      "text": "前の2文の普及活動への熱意"
+      "text": "前の2文の普及活動への熱意",
+      "chapter": "noun"
      }
     ]
    },
    {
-    "en": "As a soldier, he had been held as a prisoner of war in Prussia, where he survived largely on potatoes and came to appreciate their nutritional value.",
+    "en": "While serving with the French army, he had been held as a prisoner of war in Prussia, where he survived largely on potatoes and came to appreciate their nutritional value.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "M",
-      "en": "As a soldier,",
-      "ja": "兵士だったとき、",
-      "note": "この as は「〜として、〜の立場で」"
+      "en": "While serving with the French army,",
+      "ja": "フランス軍に従軍していたころ",
+      "children": [
+       {
+        "role": "接",
+        "en": "While",
+        "ja": "〜している間に"
+       },
+       {
+        "role": "V",
+        "en": "serving",
+        "ja": "従軍して",
+        "note": "While he was serving の he was が省かれた形"
+       },
+       {
+        "role": "M",
+        "en": "with the French army",
+        "ja": "フランス軍で"
+       }
+      ]
      },
      {
       "role": "S",
@@ -1233,8 +1264,8 @@
       ]
      }
     ],
-    "structure": "主節は過去完了の受動態 had been held。where 節の中で survived と came の2つの動詞が並ぶ。",
-    "ja": "兵士だったころ、彼はプロイセンで戦争捕虜となり、そこで主にジャガイモを食べて生き延び、その栄養価の高さを知ったのである。",
+    "structure": "While serving は接続詞を残した分詞構文(While he was serving の省略)。主節は過去完了の受動態 had been held。where 節の中で survived と came の2つの動詞が並ぶ。",
+    "ja": "フランス軍に従軍していたころ、彼はプロイセンで戦争捕虜となり、そこで主にジャガイモを食べて生き延び、その栄養価の高さを知ったのである。",
     "points": [
      {
       "label": "had been held の時点",
@@ -1245,6 +1276,11 @@
       "label": "come to do",
       "text": "「〜するようになる」。become to do とは言わない",
       "chapter": "infinitive"
+     },
+     {
+      "label": "While + -ing",
+      "text": "主語が主節と同じとき、while の後の「主語+be動詞」を省いて -ing を続けられる",
+      "chapter": "participle"
      }
     ]
    },

@@ -331,19 +331,19 @@
     ]
    },
    {
-    "en": "Tea houses in London also became popular places where people met to talk about news and business.",
+    "en": "Tea gardens in London also became popular places where people met to relax and talk.",
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
       "role": "S",
-      "en": "Tea houses in London",
-      "ja": "ロンドンの喫茶店は",
+      "en": "Tea gardens in London",
+      "ja": "ロンドンの喫茶庭園は",
       "children": [
        {
         "role": "M",
         "en": "in London",
         "ja": "ロンドンにある",
-        "note": "Tea houses を修飾"
+        "note": "Tea gardens を修飾"
        }
       ]
      },
@@ -359,13 +359,13 @@
      },
      {
       "role": "C",
-      "en": "popular places where people met to talk about news and business.",
-      "ja": "人々がニュースや商売の話をするために集まる人気の場所に",
+      "en": "popular places where people met to relax and talk.",
+      "ja": "人々がくつろいで語り合うために集まる人気の場所に",
       "children": [
        {
         "role": "M",
-        "en": "where people met to talk about news and business",
-        "ja": "人々が情報や仕事の話をしに集まった",
+        "en": "where people met to relax and talk",
+        "ja": "人々がくつろいで語り合いに集まった",
         "note": "places を修飾する関係副詞節",
         "children": [
          {
@@ -385,8 +385,8 @@
          },
          {
           "role": "M",
-          "en": "to talk about news and business",
-          "ja": "ニュースや商売について話すために",
+          "en": "to relax and talk",
+          "ja": "くつろいで語り合うために",
           "note": "目的の不定詞"
          }
         ]
@@ -395,7 +395,7 @@
      }
     ],
     "structure": "C の popular places に where 節が後ろからかかる。met は「会った・集まった」(目的語なし)。",
-    "ja": "ロンドンの喫茶店も、人々が集まってニュースや商売の話をする人気の場所になった。",
+    "ja": "ロンドンの喫茶庭園も、人々が集まってくつろぎ、語り合う人気の場所になった。",
     "points": [
      {
       "label": "関係副詞 where",
@@ -404,7 +404,7 @@
      },
      {
       "label": "目的を表す不定詞",
-      "text": "to talk about は「話すために」と met を修飾する",
+      "text": "to relax and talk は「くつろいで語り合うために」と met を修飾する。to の後に relax と talk の2つの原形が並ぶ",
       "chapter": "infinitive"
      }
     ]
@@ -537,6 +537,51 @@
     ]
    },
    {
+    "en": "Some families still follow this custom at weekends.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some families",
+      "ja": "一部の家庭は"
+     },
+     {
+      "role": "M",
+      "en": "still",
+      "ja": "今でも"
+     },
+     {
+      "role": "V",
+      "en": "follow",
+      "ja": "守っている"
+     },
+     {
+      "role": "O",
+      "en": "this custom",
+      "ja": "この習慣を"
+     },
+     {
+      "role": "M",
+      "en": "at weekends.",
+      "ja": "週末に"
+     }
+    ],
+    "structure": "単文。this custom は前の2文の afternoon tea を指す。",
+    "ja": "今でも週末にはこの習慣を守っている家庭もある。",
+    "points": [
+     {
+      "label": "follow a custom",
+      "text": "follow は「ついて行く」から広がって「(習慣や規則に)従う」",
+      "chapter": "verb"
+     },
+     {
+      "label": "at weekends",
+      "text": "英国式の言い方。米国式では on weekends",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
     "en": "Tea is also an important part of British culture, which shows how a foreign drink can become a national tradition.",
     "pattern": "第2文型(SVC)",
     "chunks": [
@@ -627,51 +672,6 @@
       "label": "how + S + V",
       "text": "「どのようにSがVするか」または「SがVする様子」。疑問文の語順にしない",
       "chapter": "interrogative"
-     }
-    ]
-   },
-   {
-    "en": "Some families still follow this custom at weekends.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Some families",
-      "ja": "一部の家庭は"
-     },
-     {
-      "role": "M",
-      "en": "still",
-      "ja": "今でも"
-     },
-     {
-      "role": "V",
-      "en": "follow",
-      "ja": "守っている"
-     },
-     {
-      "role": "O",
-      "en": "this custom",
-      "ja": "この習慣を"
-     },
-     {
-      "role": "M",
-      "en": "at weekends.",
-      "ja": "週末に"
-     }
-    ],
-    "structure": "単文。this custom は afternoon tea を指す。",
-    "ja": "今でも週末にはこの習慣を守っている家庭もある。",
-    "points": [
-     {
-      "label": "follow a custom",
-      "text": "follow は「ついて行く」から広がって「(習慣や規則に)従う」",
-      "chapter": "verb"
-     },
-     {
-      "label": "at weekends",
-      "text": "英国式の言い方。米国式では on weekends",
-      "chapter": "preposition"
      }
     ]
    }

@@ -1068,7 +1068,7 @@
     ]
    },
    {
-    "en": "Many systems exempt drinks made mainly of milk, and some exclude pure fruit juice, on the ground that these products contain nutrients.",
+    "en": "Many systems exempt drinks made mainly of milk, and some exclude pure fruit juice, on the grounds that these products contain nutrients.",
     "pattern": "SVO + SVO(重文)",
     "chunks": [
      {
@@ -1129,14 +1129,14 @@
      },
      {
       "role": "M",
-      "en": "on the ground that these products contain nutrients.",
+      "en": "on the grounds that these products contain nutrients.",
       "ja": "これらの製品が栄養素を含むという理由で",
       "children": [
        {
         "role": "接",
-        "en": "on the ground that",
+        "en": "on the grounds that",
         "ja": "〜という理由で",
-        "note": "that は ground の中身を示す同格"
+        "note": "that は grounds の中身を示す同格"
        },
        {
         "role": "S",
@@ -1156,12 +1156,12 @@
       ]
      }
     ],
-    "structure": "Many ~, and some ~ の並列。文末の on the ground that 以下は、対象から外す理由を述べる。",
+    "structure": "Many ~, and some ~ の並列。文末の on the grounds that 以下は、対象から外す理由を述べる。",
     "ja": "多くの制度は主に牛乳でできた飲料を課税対象から外し、一部の制度は、栄養素が含まれるという理由で100%果汁も除いている。",
     "points": [
      {
-      "label": "on the ground that",
-      "text": "「〜を根拠に」。on the grounds that と複数形にすることも多い",
+      "label": "on the grounds that",
+      "text": "「〜を根拠に」。grounds と複数形で使う",
       "chapter": "conjunction"
      },
      {
@@ -1377,9 +1377,10 @@
       "ja": "量ではなく糖分量に基づいて課税することで",
       "children": [
        {
-        "role": "接",
+        "role": "前",
         "en": "by",
-        "ja": "〜することによって"
+        "ja": "〜することによって",
+        "note": "前置詞。後ろに動名詞が来て手段を表す"
        },
        {
         "role": "V",
@@ -1449,7 +1450,7 @@
   ],
   [
    {
-    "en": "A further complication is that the health benefits are not the same for every product.",
+    "en": "A further complication is that sugar comes from many products, not only drinks.",
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
@@ -1464,8 +1465,8 @@
      },
      {
       "role": "C",
-      "en": "that the health benefits are not the same for every product.",
-      "ja": "健康への効果がすべての製品で同じではないこと",
+      "en": "that sugar comes from many products, not only drinks.",
+      "ja": "砂糖が飲み物だけでなく多くの製品から摂られること",
       "children": [
        {
         "role": "接",
@@ -1474,40 +1475,42 @@
        },
        {
         "role": "S",
-        "en": "the health benefits",
-        "ja": "健康上の効果は"
+        "en": "sugar",
+        "ja": "砂糖は"
        },
        {
         "role": "V",
-        "en": "are not",
-        "ja": "〜ではない"
-       },
-       {
-        "role": "C",
-        "en": "the same",
-        "ja": "同じ"
+        "en": "comes",
+        "ja": "来る"
        },
        {
         "role": "M",
-        "en": "for every product.",
-        "ja": "どの製品についても",
-        "note": "not と合わせて部分否定"
+        "en": "from many products, not only drinks.",
+        "ja": "飲み物だけでなく多くの製品から",
+        "children": [
+         {
+          "role": "M",
+          "en": "not only drinks",
+          "ja": "飲み物だけでなく",
+          "note": "many products の範囲を補って言う"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "A further complication is that ... の形で、新しい問題点を導入する。",
-    "ja": "さらに話を複雑にするのは、健康上の効果がどの製品でも同じとは限らないことである。",
+    "structure": "A further complication is that ... の形で、新しい問題点を導入する。次の文がヨーグルトやシリアルの例で具体的に説明する。",
+    "ja": "さらに厄介なのは、砂糖が飲み物だけでなく多くの製品から摂られることである。",
     "points": [
-     {
-      "label": "not ... every の部分否定",
-      "text": "「すべてが同じというわけではない」",
-      "chapter": "adjective"
-     },
      {
       "label": "補語の that 節",
       "text": "is の後の that 節が complication の内容を述べる",
       "chapter": "conjunction"
+     },
+     {
+      "label": "come from",
+      "text": "「〜から来る・〜に由来する」。ここでは砂糖を何から摂るかを表す",
+      "chapter": "verb"
      }
     ]
    },

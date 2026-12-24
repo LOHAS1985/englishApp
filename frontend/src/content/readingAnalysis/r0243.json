@@ -190,9 +190,10 @@
       ]
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -339,9 +340,10 @@
       "ja": "最近は、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "though,",
-      "ja": "とはいえ、"
+      "ja": "とはいえ、",
+      "note": "副詞（文中にはさまる。接続詞ではない）"
      },
      {
       "role": "S",
@@ -716,7 +718,7 @@
     ]
    },
    {
-    "en": "A regular visit to the local sento can give them a chance to talk with others and allows staff to notice if someone stops coming.",
+    "en": "A regular visit to the local sento can give them a chance to talk with others and allow staff to notice if someone stops coming.",
     "pattern": "第4文型(SVOO)と第5文型(SVOC)の並列",
     "chunks": [
      {
@@ -763,8 +765,9 @@
      },
      {
       "role": "V",
-      "en": "allows",
-      "ja": "可能にする"
+      "en": "allow",
+      "ja": "可能にする",
+      "note": "can を共有"
      },
      {
       "role": "O",
@@ -807,7 +810,7 @@
       ]
      }
     ],
-    "structure": "主語 A regular visit が can give と allows の2つの動詞を持つ。allows は can の後ではなく直接主語につながるので -s が付く。",
+    "structure": "主語 A regular visit が can give と allow の2つの動詞を持つ。allow も can を共有するので原形になる。",
     "ja": "地元の銭湯に定期的に通えば、高齢者には人と話す機会ができ、また従業員は、誰かが姿を見せなくなれば気づくことができる。",
     "points": [
      {

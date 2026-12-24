@@ -157,9 +157,10 @@
       "ja": "近年、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -467,9 +468,10 @@
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "Moreover,",
-      "ja": "そのうえ、"
+      "ja": "そのうえ、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "M",
@@ -630,7 +632,8 @@
        {
         "role": "O",
         "en": "itself",
-        "ja": "それ自身の"
+        "ja": "それ自体(の費用)を",
+        "note": "pay for itself 全体で「元が取れる」"
        }
       ]
      }
@@ -804,7 +807,7 @@
      },
      {
       "label": "後置の available",
-      "text": "-able の形容詞は名詞の後ろから修飾することが多い",
+      "text": "available は enough や最上級の付いた名詞の後に置いて「その時利用できる」の意味を表すことが多い(enough homes available)。-able の形容詞でも普通は名詞の前に置く(affordable apartments)",
       "chapter": "adjective"
      },
      {
@@ -824,9 +827,10 @@
       "ja": "専門家は"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "therefore",
-      "ja": "それゆえ"
+      "ja": "それゆえ",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "V",

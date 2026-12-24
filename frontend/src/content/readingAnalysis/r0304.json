@@ -73,7 +73,7 @@
     ]
    },
    {
-    "en": "Supporters argue that this system makes government more representative, because it ensures that the views of all age groups and social classes are heard, not just the most motivated groups.",
+    "en": "Supporters argue that this system makes government more representative, because it ensures that the views of all age groups and social classes are heard, not just those of the most motivated groups.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -88,7 +88,7 @@
      },
      {
       "role": "O",
-      "en": "that this system makes government more representative, because it ensures that the views of all age groups and social classes are heard, not just the most motivated groups.",
+      "en": "that this system makes government more representative, because it ensures that the views of all age groups and social classes are heard, not just those of the most motivated groups.",
       "ja": "この制度は、最も意欲のある層だけでなく、あらゆる年齢層と社会階層の意見が届くようにするので、政府をより民意を反映したものにする、と",
       "children": [
        {
@@ -118,7 +118,7 @@
        },
        {
         "role": "M",
-        "en": "because it ensures that the views of all age groups and social classes are heard, not just the most motivated groups",
+        "en": "because it ensures that the views of all age groups and social classes are heard, not just those of the most motivated groups",
         "ja": "それが意見の反映を確実にするから",
         "children": [
          {
@@ -138,7 +138,7 @@
          },
          {
           "role": "O",
-          "en": "that the views of all age groups and social classes are heard, not just the most motivated groups",
+          "en": "that the views of all age groups and social classes are heard, not just those of the most motivated groups",
           "ja": "全ての世代と階層の声が聞かれることを",
           "children": [
            {
@@ -153,8 +153,9 @@
            },
            {
             "role": "M",
-            "en": "not just the most motivated groups",
-            "ja": "最も熱心な集団の(意見)だけでなく"
+            "en": "not just those of the most motivated groups",
+            "ja": "最も熱心な集団の意見だけでなく",
+            "note": "those = the views"
            }
           ]
          }
@@ -163,7 +164,7 @@
       ]
      }
     ],
-    "structure": "argue that [S make O C, because it ensures that …]。末尾の not just the most motivated groups は all age groups … と対比される(意味としては「熱心な層の意見だけでなく」)。",
+    "structure": "argue that [S make O C, because it ensures that …]。末尾の not just those of the most motivated groups の those は the views を受け、「熱心な層の意見だけでなく」と the views of all age groups … と対比される。",
     "ja": "支持者は、この制度は熱心な層だけでなく、あらゆる年齢層や社会階層の声が届くようにするので、政治がより民意を反映したものになると主張する。",
     "points": [
      {
@@ -177,8 +178,8 @@
       "chapter": "verb"
      },
      {
-      "label": "not just",
-      "text": "「〜だけでなく」。of all … と並べて読むことで of が補える",
+      "label": "not just those of",
+      "text": "「〜の(それ)だけでなく」。those は前の views を受け、意見どうしを比べる",
       "chapter": "conjunction"
      }
     ]
@@ -399,7 +400,7 @@
      {
       "label": "force O to do",
       "text": "「Oに〜することを強いる」",
-      "chapter": "gerund"
+      "chapter": "infinitive"
      }
     ]
    },

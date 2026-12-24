@@ -78,7 +78,7 @@
      {
       "label": "a quarter",
       "text": "「4分の1」。分数は a quarter, a third のように表す",
-      "chapter": "adjective"
+      "chapter": "noun"
      }
     ]
    },
@@ -152,67 +152,6 @@
       "label": "provide A for B",
       "text": "「A を B に与える」。provide B with A とも言える",
       "chapter": "verb"
-     }
-    ]
-   },
-   {
-    "en": "However, reefs around the world are under serious threat from rising ocean temperatures.",
-    "pattern": "第1文型(SV)",
-    "chunks": [
-     {
-      "role": "接",
-      "en": "However,",
-      "ja": "しかし、"
-     },
-     {
-      "role": "S",
-      "en": "reefs around the world",
-      "ja": "世界中のサンゴ礁は",
-      "children": [
-       {
-        "role": "M",
-        "en": "around the world",
-        "ja": "世界各地の"
-       }
-      ]
-     },
-     {
-      "role": "V",
-      "en": "are under",
-      "ja": "〜にさらされている",
-      "note": "under は「〜の下にある」→「〜を受けている」"
-     },
-     {
-      "role": "O",
-      "en": "serious threat",
-      "ja": "深刻な脅威を"
-     },
-     {
-      "role": "M",
-      "en": "from rising ocean temperatures.",
-      "ja": "上昇する海水温からの",
-      "children": [
-       {
-        "role": "M",
-        "en": "rising",
-        "ja": "上がりつつある",
-        "note": "現在分詞が temperatures を前から修飾"
-       }
-      ]
-     }
-    ],
-    "structure": "be under threat from で「〜に脅かされている」というまとまり。価値の説明から危機の話へ移る。",
-    "ja": "しかし、世界中のサンゴ礁は、海水温の上昇によって深刻な危機にさらされている。",
-    "points": [
-     {
-      "label": "under threat",
-      "text": "「脅威にさらされて」。under construction(工事中)と同じ使い方の under",
-      "chapter": "preposition"
-     },
-     {
-      "label": "現在分詞の前置修飾",
-      "text": "rising は「上昇中の」。自動詞なので「進行」の意味になる",
-      "chapter": "participle"
      }
     ]
    },
@@ -361,6 +300,67 @@
       "label": "many more",
       "text": "「さらに多くの(chemicals)」。名詞を省いて代名詞のように使う",
       "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "However, reefs around the world are under serious threat from rising ocean temperatures.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
+     },
+     {
+      "role": "S",
+      "en": "reefs around the world",
+      "ja": "世界中のサンゴ礁は",
+      "children": [
+       {
+        "role": "M",
+        "en": "around the world",
+        "ja": "世界各地の"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "under serious threat",
+      "ja": "深刻な脅威にさらされて"
+     },
+     {
+      "role": "M",
+      "en": "from rising ocean temperatures.",
+      "ja": "上昇する海水温による",
+      "children": [
+       {
+        "role": "M",
+        "en": "rising",
+        "ja": "上がりつつある",
+        "note": "現在分詞が temperatures を前から修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "are の後の under serious threat は「深刻な脅威にさらされて」という状態を表す前置詞句で、目的語ではない。be under threat from で「〜に脅かされている」というまとまり。価値の説明から危機の話へ移る。",
+    "ja": "しかし、世界中のサンゴ礁は、海水温の上昇によって深刻な危機にさらされている。",
+    "points": [
+     {
+      "label": "under threat",
+      "text": "「脅威にさらされて」。under construction(工事中)と同じ使い方の under",
+      "chapter": "preposition"
+     },
+     {
+      "label": "現在分詞の前置修飾",
+      "text": "rising は「上昇中の」。自動詞なので「進行」の意味になる",
+      "chapter": "participle"
      }
     ]
    }

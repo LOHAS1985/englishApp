@@ -75,7 +75,7 @@
     ]
    },
    {
-    "en": "Some say that the background noise and activity of a café actually helps them focus.",
+    "en": "Some say that the background noise and activity of a café actually help them focus.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -90,7 +90,7 @@
      },
      {
       "role": "O",
-      "en": "that the background noise and activity of a café actually helps them focus.",
+      "en": "that the background noise and activity of a café actually help them focus.",
       "ja": "カフェの周りの音や人の動きは実は集中の助けになると",
       "children": [
        {
@@ -118,7 +118,7 @@
        },
        {
         "role": "V",
-        "en": "helps",
+        "en": "help",
         "ja": "助ける"
        },
        {
@@ -135,12 +135,12 @@
       ]
      }
     ],
-    "structure": "that 節の主語は noise and activity の2つだが、ひとまとまりの雰囲気と考えて helps(単数)。help O 原形。",
+    "structure": "that 節の主語は noise and activity の2つが and で並ぶので複数扱いで、動詞は help(3単現の s が付かない)。help O 原形。",
     "ja": "カフェのざわめきや活気がかえって集中を助けると言う人もいる。",
     "points": [
      {
-      "label": "1つにまとめる主語",
-      "text": "noise and activity を「カフェの雰囲気」1つと見るので単数の動詞",
+      "label": "A and B の主語は複数扱い: help",
+      "text": "noise and activity の2つが主語なので、動詞は複数に合わせて help にする",
       "chapter": "agreement"
      },
      {

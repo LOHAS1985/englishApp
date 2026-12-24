@@ -344,19 +344,19 @@
     ]
    },
    {
-    "en": "The physicist Thomas Edison is often quoted as saying that he had not failed but had simply found many ways that did not work.",
+    "en": "The inventor Thomas Edison is often quoted as saying that he had not failed but had simply found many ways that did not work.",
     "pattern": "第3文型(SVO)の受動的な形",
     "chunks": [
      {
       "role": "S",
-      "en": "The physicist Thomas Edison",
-      "ja": "物理学者のトーマス・エジソンは",
+      "en": "The inventor Thomas Edison",
+      "ja": "発明家のトーマス・エジソンは",
       "children": [
        {
         "role": "同格",
         "en": "Thomas Edison",
         "ja": "トーマス・エジソン",
-        "note": "The physicist の具体名"
+        "note": "The inventor の具体名"
        }
       ]
      },
@@ -412,7 +412,7 @@
      }
     ],
     "structure": "be quoted as saying that ...「〜と言ったと引用される」。had は「言った」時点より前の出来事を表す。not ... but ... の対比。",
-    "ja": "物理学者のトーマス・エジソンは、自分は失敗したのではなく、うまくいかない方法を数多く見つけただけだと言った、とよく引用されている。",
+    "ja": "発明家のトーマス・エジソンは、自分は失敗したのではなく、うまくいかない方法を数多く見つけただけだと言った、とよく引用されている。",
     "points": [
      {
       "label": "過去完了の時制",

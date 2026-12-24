@@ -91,7 +91,7 @@
     ]
    },
    {
-    "en": "For this reason, many health systems encourage healthy adults to undergo regular screening for conditions such as thyroid cancer.",
+    "en": "For this reason, many health systems encourage healthy adults to undergo regular screening for conditions such as cancer.",
     "pattern": "第5文型(SVOC)",
     "chunks": [
      {
@@ -116,8 +116,8 @@
      },
      {
       "role": "C",
-      "en": "to undergo regular screening for conditions such as thyroid cancer.",
-      "ja": "甲状腺がんなどの病気の定期検診を受けるように",
+      "en": "to undergo regular screening for conditions such as cancer.",
+      "ja": "がんなどの病気の定期検診を受けるように",
       "children": [
        {
         "role": "V",
@@ -131,13 +131,13 @@
        },
        {
         "role": "M",
-        "en": "for conditions such as thyroid cancer",
-        "ja": "甲状腺がんのような病気を対象とした",
+        "en": "for conditions such as cancer",
+        "ja": "がんのような病気を対象とした",
         "children": [
          {
           "role": "M",
-          "en": "such as thyroid cancer",
-          "ja": "たとえば甲状腺がんのような",
+          "en": "such as cancer",
+          "ja": "たとえばがんのような",
           "note": "conditions の例"
          }
         ]
@@ -146,7 +146,7 @@
      }
     ],
     "structure": "encourage O to do の形。this reason は前の文の考え。",
-    "ja": "そのため多くの医療制度は、健康な大人に甲状腺がんなどの定期的な検診を受けるよう勧めている。",
+    "ja": "そのため多くの医療制度は、健康な大人にがんなどの定期的な検診を受けるよう勧めている。",
     "points": [
      {
       "label": "encourage O to do",
@@ -161,18 +161,18 @@
     ]
    },
    {
-    "en": "In one country that introduced widespread ultrasound checks, the number of diagnosed cases rose more than tenfold within a decade.",
+    "en": "In one country that introduced widespread ultrasound checks for thyroid cancer, the number of diagnosed cases rose more than tenfold within a decade.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "M",
-      "en": "In one country that introduced widespread ultrasound checks,",
-      "ja": "超音波検査を広く導入したある国では",
+      "en": "In one country that introduced widespread ultrasound checks for thyroid cancer,",
+      "ja": "甲状腺がんの超音波検査を広く導入したある国では",
       "children": [
        {
         "role": "M",
-        "en": "that introduced widespread ultrasound checks",
-        "ja": "大規模な超音波検査を始めた",
+        "en": "that introduced widespread ultrasound checks for thyroid cancer",
+        "ja": "甲状腺がんの大規模な超音波検査を始めた",
         "note": "country を限定する関係代名詞節",
         "children": [
          {
@@ -188,8 +188,16 @@
          },
          {
           "role": "O",
-          "en": "widespread ultrasound checks",
-          "ja": "広範な超音波検査を"
+          "en": "widespread ultrasound checks for thyroid cancer",
+          "ja": "甲状腺がんの広範な超音波検査を",
+          "children": [
+           {
+            "role": "M",
+            "en": "for thyroid cancer",
+            "ja": "甲状腺がんの",
+            "note": "checks の対象"
+           }
+          ]
          }
         ]
        }
@@ -231,8 +239,8 @@
       "ja": "10年以内に"
      }
     ],
-    "structure": "長い前置きの後、主節は the number ... rose。rose は自動詞 rise の過去形。",
-    "ja": "超音波による検査を広く導入したある国では、診断される患者の数が10年もたたないうちに10倍以上に増えた。",
+    "structure": "長い前置きの後、主節は the number ... rose。rose は自動詞 rise の過去形。for thyroid cancer で、前の文の「がん」のうち甲状腺がんの例だと分かる。",
+    "ja": "甲状腺がんの超音波検査を広く導入したある国では、診断される患者の数が10年もたたないうちに10倍以上に増えた。",
     "points": [
      {
       "label": "rise と raise",

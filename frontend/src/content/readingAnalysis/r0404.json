@@ -419,7 +419,7 @@
      }
     ],
     "structure": "help explain は help + 原形。explain の目的語が why の節。",
-    "ja": "この傾向は、燃料税の高い国では燃費の良い車が多いことが多い理由の説明になる。",
+    "ja": "この傾向は、燃料税の高い国に燃費の良い車が多いことの説明に役立つ。",
     "points": [
      {
       "label": "help + 原形",
@@ -758,7 +758,7 @@
     ]
    },
    {
-    "en": "When a more efficient machine makes a service cheaper, people may use it more, which reduces part of the energy saved by the improvement.",
+    "en": "When a more efficient machine makes a service cheaper, people may use it more, which cancels out part of the energy saved by the improvement.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -815,8 +815,8 @@
      },
      {
       "role": "M",
-      "en": "which reduces part of the energy saved by the improvement.",
-      "ja": "そのことで、改良で節約されたエネルギーの一部が減ってしまう",
+      "en": "which cancels out part of the energy saved by the improvement.",
+      "ja": "そのことで、改良で節約したエネルギーの一部が相殺される",
       "children": [
        {
         "role": "S",
@@ -826,8 +826,9 @@
        },
        {
         "role": "V",
-        "en": "reduces",
-        "ja": "減らす"
+        "en": "cancels out",
+        "ja": "相殺する",
+        "note": "cancel out で「打ち消す」"
        },
        {
         "role": "O",
@@ -846,7 +847,7 @@
      }
     ],
     "structure": "コンマ+which は「人々がより多く使うこと」全体を指す。saved は過去分詞。",
-    "ja": "効率の良い機械によってサービスが安くなると、人々はそれをより多く使うようになり、その分、改良で節約されたエネルギーの一部が失われる。",
+    "ja": "効率の良い機械によってサービスが安くなると、人々はそれをより多く使うようになり、その分、改良で節約したエネルギーの一部が相殺される。",
     "points": [
      {
       "label": "文全体を受ける which",
@@ -861,13 +862,13 @@
     ]
    },
    {
-    "en": "Engineers call this the rebound effect.",
+    "en": "Economists call this the rebound effect.",
     "pattern": "第5文型(SVOC)",
     "chunks": [
      {
       "role": "S",
-      "en": "Engineers",
-      "ja": "技術者は"
+      "en": "Economists",
+      "ja": "経済学者は"
      },
      {
       "role": "V",
@@ -886,7 +887,7 @@
      }
     ],
     "structure": "call O C の基本形。this は前の文の現象。",
-    "ja": "技術者はこれを「リバウンド効果」と呼ぶ。",
+    "ja": "経済学者はこれを「リバウンド効果」と呼ぶ。",
     "points": [
      {
       "label": "call O C",

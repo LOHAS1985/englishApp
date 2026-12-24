@@ -194,7 +194,7 @@
      {
       "role": "M",
       "en": "as the case of the fictional city of Marlowe, described in a report by an environmental research group, illustrates.",
-      "ja": "環境調査団体の報告書に記された架空の都市マーローの事例が示すように",
+      "ja": "環境調査団体の報告書に記された架空の都市マーロウの事例が示すように",
       "children": [
        {
         "role": "接",
@@ -204,12 +204,12 @@
        {
         "role": "S",
         "en": "the case of the fictional city of Marlowe",
-        "ja": "架空のマーロー市の事例が",
+        "ja": "架空のマーロウ市の事例が",
         "children": [
          {
           "role": "M",
           "en": "of the fictional city of Marlowe",
-          "ja": "架空の都市マーローの"
+          "ja": "架空の都市マーロウの"
          }
         ]
        },
@@ -240,7 +240,7 @@
      }
     ],
     "structure": "無生物主語 a closer look が「〜を見ると」の意味。文末の as 節は主語が長く、動詞 illustrates が最後に来る。described は city の説明で、述語ではない。",
-    "ja": "しかし、その数字の出し方をよく調べると、誤解を招くことがあるとわかる。それは、ある環境調査団体の報告書に記された架空の都市マーローの事例が示すとおりである。",
+    "ja": "しかし、その数字の出し方をよく調べると、誤解を招くことがあるとわかる。それは、ある環境調査団体の報告書に記された架空の都市マーロウの事例が示すとおりである。",
     "points": [
      {
       "label": "無生物主語",
@@ -268,7 +268,7 @@
      {
       "role": "S",
       "en": "the Marlowe city council",
-      "ja": "マーロー市議会は"
+      "ja": "マーロウ市議会は"
      },
      {
       "role": "V",
@@ -307,7 +307,7 @@
      }
     ],
     "structure": "announce that 節。節の中は was being p.p. の進行形の受動態。",
-    "ja": "2015年、マーロー市議会は、市の家庭ごみの60%がリサイクルされていると発表した。",
+    "ja": "2015年、マーロウ市議会は、市の家庭ごみの60%がリサイクルされていると発表した。",
     "points": [
      {
       "label": "進行形の受動態",
@@ -358,7 +358,7 @@
      {
       "role": "M",
       "en": "to learn from Marlowe.",
-      "ja": "マーローから学ぶために",
+      "ja": "マーロウから学ぶために",
       "children": [
        {
         "role": "V",
@@ -368,13 +368,13 @@
        {
         "role": "O",
         "en": "Marlowe",
-        "ja": "マーローから"
+        "ja": "マーロウから"
        }
       ]
      }
     ],
     "structure": "前半は受動態、後半は send O to do(O を〜するために送る)。",
-    "ja": "この発表は広く称賛され、他の都市はマーローに学ぼうと職員を派遣した。",
+    "ja": "この発表は広く称賛され、他の都市はマーロウに学ぼうと職員を派遣した。",
     "points": [
      {
       "label": "目的の不定詞",
@@ -875,7 +875,7 @@
     ]
    },
    {
-    "en": "Residents, eager to do the right thing, often put items into the bins that cannot be recycled, such as greasy pizza boxes or certain kinds of plastic.",
+    "en": "Residents, eager to do the right thing, often put items that cannot be recycled, such as greasy pizza boxes or certain kinds of plastic, into the bins.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -914,24 +914,14 @@
      },
      {
       "role": "O",
-      "en": "items into the bins that cannot be recycled,",
-      "ja": "再生できない物を回収箱に",
+      "en": "items that cannot be recycled, such as greasy pizza boxes or certain kinds of plastic,",
+      "ja": "油で汚れたピザ箱やある種のプラスチックなど、再生できない物を",
       "children": [
-       {
-        "role": "O",
-        "en": "items",
-        "ja": "物を"
-       },
-       {
-        "role": "M",
-        "en": "into the bins",
-        "ja": "回収箱に"
-       },
        {
         "role": "M",
         "en": "that cannot be recycled",
         "ja": "リサイクルできない",
-        "note": "items を修飾(bins ではない)",
+        "note": "items を修飾する主格の関係代名詞節",
         "children": [
          {
           "role": "S",
@@ -944,33 +934,38 @@
           "ja": "再生されえない"
          }
         ]
+       },
+       {
+        "role": "同格",
+        "en": "such as greasy pizza boxes or certain kinds of plastic,",
+        "ja": "油まみれのピザ箱やある種のプラスチックなど",
+        "children": [
+         {
+          "role": "M",
+          "en": "greasy",
+          "ja": "油で汚れた"
+         },
+         {
+          "role": "M",
+          "en": "certain kinds of plastic",
+          "ja": "特定の種類のプラスチック"
+         }
+        ]
        }
       ]
      },
      {
-      "role": "同格",
-      "en": "such as greasy pizza boxes or certain kinds of plastic.",
-      "ja": "油まみれのピザ箱やある種のプラスチックなど",
-      "children": [
-       {
-        "role": "M",
-        "en": "greasy",
-        "ja": "油で汚れた"
-       },
-       {
-        "role": "M",
-        "en": "certain kinds of plastic",
-        "ja": "特定の種類のプラスチック"
-       }
-      ]
+      "role": "M",
+      "en": "into the bins.",
+      "ja": "回収箱に"
      }
     ],
-    "structure": "S の後に eager to do の形容詞句が挟まる。that cannot be recycled は直前の bins ではなく、離れた items を修飾する点に注意。",
+    "structure": "S の後に eager to do の形容詞句が挟まる。put O into ~ の O は items から plastic まで。that cannot be recycled は items を修飾し、such as ... がその例を挙げる。",
     "ja": "住民は正しいことをしようとするあまり、油で汚れたピザの箱や特定のプラスチックなど、再生できない物まで回収箱に入れがちである。",
     "points": [
      {
-      "label": "離れた先行詞",
-      "text": "that 節が意味から items にかかる。直前の名詞とは限らない",
+      "label": "主格の関係代名詞 that",
+      "text": "that 節が直前の items を修飾する。O が長いので into the bins は文末に置かれる",
       "chapter": "relative"
      },
      {
@@ -1170,17 +1165,17 @@
      {
       "role": "S",
       "en": "some of the plastic that Marlowe exported for recycling",
-      "ja": "マーローが再生用に輸出したプラスチックの一部は",
+      "ja": "マーロウが再生用に輸出したプラスチックの一部は",
       "children": [
        {
         "role": "M",
         "en": "of the plastic that Marlowe exported for recycling",
-        "ja": "マーローが輸出したプラスチックのうちの",
+        "ja": "マーロウが輸出したプラスチックのうちの",
         "children": [
          {
           "role": "M",
           "en": "that Marlowe exported for recycling",
-          "ja": "マーローが再生目的で輸出した",
+          "ja": "マーロウが再生目的で輸出した",
           "note": "plastic を修飾",
           "children": [
            {
@@ -1191,7 +1186,7 @@
            {
             "role": "S",
             "en": "Marlowe",
-            "ja": "マーローが"
+            "ja": "マーロウが"
            },
            {
             "role": "V",
@@ -1234,7 +1229,7 @@
      }
     ],
     "structure": "be found to have p.p. は「〜していたことがわかる」。長い主語は plastic に関係代名詞節が付く。",
-    "ja": "最も深刻だったのはプラスチックで、マーローがリサイクル用に輸出した一部は、後に買い手に焼却されたり投棄されたりしていたことが判明した。",
+    "ja": "最も深刻だったのはプラスチックで、マーロウがリサイクル用に輸出した一部は、後に買い手に焼却されたり投棄されたりしていたことが判明した。",
     "points": [
      {
       "label": "完了不定詞の受動",
@@ -1585,44 +1580,55 @@
     ]
    },
    {
-    "en": "Other cities have since begun to follow its example.",
+    "en": "The report recommends that other cities follow Marlowe's example.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "S",
-      "en": "Other cities",
-      "ja": "他の都市は"
+      "en": "The report",
+      "ja": "報告書は"
      },
      {
       "role": "V",
-      "en": "have since begun",
-      "ja": "その後始めた"
+      "en": "recommends",
+      "ja": "勧めている"
      },
      {
       "role": "O",
-      "en": "to follow its example.",
-      "ja": "その例にならうことを",
+      "en": "that other cities follow Marlowe's example.",
+      "ja": "ほかの都市がマーロウの例にならうことを",
       "children": [
        {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "other cities",
+        "ja": "ほかの都市が"
+       },
+       {
         "role": "V",
-        "en": "to follow",
-        "ja": "従うこと"
+        "en": "follow",
+        "ja": "ならう",
+        "note": "recommend の後の that 節なので原形(仮定法現在)"
        },
        {
         "role": "O",
-        "en": "its example",
-        "ja": "その手本に"
+        "en": "Marlowe's example",
+        "ja": "マーロウの手本に"
        }
       ]
      }
     ],
-    "structure": "since は副詞で「それ以来」。have と begun の間に入る。",
-    "ja": "その後、他の都市もその例にならい始めている。",
+    "structure": "recommend that S + 原形。主語が3人称複数なので形では分かりにくいが、follow は仮定法現在の原形。",
+    "ja": "報告書は、ほかの都市もマーロウの例にならうよう勧めている。",
     "points": [
      {
-      "label": "副詞の since",
-      "text": "目的語がなければ「それ以来」で、現在完了と一緒に使う",
-      "chapter": "adverb"
+      "label": "recommend that S + 原形",
+      "text": "提案・勧告を表す動詞の後の that 節は原形(または should + 原形)",
+      "chapter": "mood"
      },
      {
       "label": "follow one's example",
@@ -1640,7 +1646,7 @@
      {
       "role": "S",
       "en": "The Marlowe case",
-      "ja": "マーローの事例は"
+      "ja": "マーロウの事例は"
      },
      {
       "role": "V",
@@ -1676,7 +1682,7 @@
      }
     ],
     "structure": "not mean that の否定で、誤解を先に打ち消してから次の文で本当の意味を述べる。",
-    "ja": "マーローの事例は、リサイクルが無意味だという意味ではない。",
+    "ja": "マーロウの事例は、リサイクルが無意味だという意味ではない。",
     "points": [
      {
       "label": "pointless",

@@ -531,10 +531,10 @@
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "However,",
       "ja": "しかし、",
-      "note": "仮定が崩れることを予告する"
+      "note": "接続副詞。仮定が崩れることを予告する"
      },
      {
       "role": "S",
@@ -575,7 +575,7 @@
         "role": "M",
         "en": "quite",
         "ja": "完全に",
-        "note": "not quite で「必ずしも〜ない」"
+        "note": "not quite で「完全には〜でない」"
        },
        {
         "role": "C",
@@ -1288,29 +1288,29 @@
     ]
    },
    {
-    "en": "This effect, known as a marine reserve offset, differs from one region to another.",
+    "en": "This effect, known as a marine reservoir offset, differs from one region to another.",
     "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "S",
-      "en": "This effect, known as a marine reserve offset,",
-      "ja": "海洋リザーバー効果のずれとして知られるこの現象は、",
+      "en": "This effect, known as a marine reservoir offset,",
+      "ja": "海洋リザーバー効果によるずれとして知られるこの現象は、",
       "children": [
        {
         "role": "M",
-        "en": "known as a marine reserve offset,",
-        "ja": "海洋の「リザーブ・オフセット」と呼ばれる",
+        "en": "known as a marine reservoir offset,",
+        "ja": "海洋リザーバー効果によるずれと呼ばれる",
         "note": "過去分詞句を挿入して effect を説明",
         "children": [
          {
           "role": "V",
-          "en": "known as",
-          "ja": "〜として知られる"
+          "en": "known",
+          "ja": "知られる"
          },
          {
-          "role": "O",
-          "en": "a marine reserve offset,",
-          "ja": "海洋リザーブ・オフセット"
+          "role": "C",
+          "en": "as a marine reservoir offset,",
+          "ja": "海洋リザーバー効果によるずれとして"
          }
         ]
        }
@@ -1328,7 +1328,7 @@
      }
     ],
     "structure": "主語と動詞の間に分詞句が挟まる。known は述語ではなく、動詞は differs。",
-    "ja": "この現象は海洋リザーバーによる年代のずれとして知られ、地域によって大きさが異なる。",
+    "ja": "この現象は海洋リザーバー効果によるずれとして知られ、地域によって大きさが異なる。",
     "points": [
      {
       "label": "from one ~ to another",
@@ -1343,8 +1343,8 @@
     ]
    },
    {
-    "en": "A shell from one coastline may therefore require a different adjustment than a shell from another, unless the local offset has been measured.",
-    "pattern": "第3文型(SVO)",
+    "en": "A shell from one coastline may therefore require a different adjustment than a shell from another, and the right adjustment cannot be known unless the local offset has been measured.",
+    "pattern": "SVO + SV(重文)",
     "chunks": [
      {
       "role": "S",
@@ -1386,9 +1386,24 @@
       ]
      },
      {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the right adjustment",
+      "ja": "正しい補正は"
+     },
+     {
+      "role": "V",
+      "en": "cannot be known",
+      "ja": "知ることができない"
+     },
+     {
       "role": "M",
       "en": "unless the local offset has been measured.",
-      "ja": "その土地固有のずれが測定されていないかぎり",
+      "ja": "その地域のずれが測定されていないかぎり",
       "children": [
        {
         "role": "接",
@@ -1408,8 +1423,8 @@
       ]
      }
     ],
-    "structure": "a different A than B の比較。unless 節は現在完了の受動態で「測定が済んでいないかぎり」。",
-    "ja": "そのため、地域固有のずれが測定されていなければ、ある海岸の貝と別の海岸の貝とでは、異なる補正が必要になる可能性がある。",
+    "structure": "前半は a different A than B の比較。and の後の節は「正しい補正は分からない」で、unless 節(現在完了の受動態)がその条件「測定が済んでいないかぎり」を示す。",
+    "ja": "そのため、ある海岸の貝殻は別の海岸の貝殻とは違う補正が必要になることがあり、その地域のずれを測っていなければ正しい補正は分からない。",
     "points": [
      {
       "label": "different than",
@@ -1725,9 +1740,10 @@
     "pattern": "SV + SVO(重文)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "However,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -1998,7 +2014,7 @@
        {
         "role": "接",
         "en": "but",
-        "ja": "〜である"
+        "ja": "〜ではなく…"
        },
        {
         "role": "C",

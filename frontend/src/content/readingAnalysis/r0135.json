@@ -664,7 +664,7 @@
    },
    {
     "en": "Climate change and light pollution, which confuses insects that are active at night, are also thought to contribute.",
-    "pattern": "第3文型(SVO)の受動態",
+    "pattern": "第5文型(SVOC)の受動態",
     "chunks": [
      {
       "role": "S",
@@ -710,10 +710,10 @@
       "ja": "また考えられている"
      },
      {
-      "role": "M",
+      "role": "C",
       "en": "to contribute.",
       "ja": "一因になると",
-      "note": "think O to do の受動態"
+      "note": "think O to do の受動態で C が残る"
      }
     ],
     "structure": "主語は Climate change and light pollution(複数なので are)。間のコンマで挟まれた which 節は light pollution だけを説明し(動詞が単数の confuses)、本筋は are thought to contribute。",
@@ -1194,36 +1194,73 @@
     ]
    },
    {
-    "en": "Long-term monitoring programs are expensive to run.",
-    "pattern": "第2文型(SVC)",
+    "en": "Volunteer projects like these matter because long-term monitoring programs are expensive to run.",
+    "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "S",
-      "en": "Long-term monitoring programs",
-      "ja": "長期の監視プログラムは"
-     },
-     {
-      "role": "V",
-      "en": "are",
-      "ja": "〜である"
-     },
-     {
-      "role": "C",
-      "en": "expensive to run.",
-      "ja": "運営するのに費用がかかる",
+      "en": "Volunteer projects like these",
+      "ja": "こうしたボランティアの取り組みは",
       "children": [
        {
         "role": "M",
-        "en": "to run",
-        "ja": "運営するには",
-        "note": "expensive を限定する不定詞。run の目的語は主語にあたる"
+        "en": "like these",
+        "ja": "こうした",
+        "note": "projects を後ろから修飾。前の文のボランティアに頼る取り組みを指す"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "matter",
+      "ja": "重要である",
+      "note": "自動詞の matter「重要である」"
+     },
+     {
+      "role": "M",
+      "en": "because long-term monitoring programs are expensive to run.",
+      "ja": "長期の監視事業は運営に費用がかかるので",
+      "note": "理由の副詞節",
+      "children": [
+       {
+        "role": "接",
+        "en": "because",
+        "ja": "〜なので"
+       },
+       {
+        "role": "S",
+        "en": "long-term monitoring programs",
+        "ja": "長期の監視事業は"
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "expensive to run",
+        "ja": "運営するのに費用がかかる",
+        "children": [
+         {
+          "role": "M",
+          "en": "to run",
+          "ja": "運営するには",
+          "note": "expensive を限定する不定詞。run の目的語は主語にあたる"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "単文。expensive to run は「(それを)運営すると費用がかかる」という形で、主語 programs が run の意味上の目的語。",
-    "ja": "長期の監視事業は、運営に多額の費用がかかる。",
+    "structure": "主節は Volunteer projects like these matter(こうしたボランティアの取り組みは重要だ)。because 節がその理由で、専門家による長期の監視は費用がかかるため、ボランティアの力が空白を埋めるという前の文とのつながりを示す。expensive to run は「(それを)運営すると費用がかかる」という形で、主語 programs が run の意味上の目的語。",
+    "ja": "長期の監視事業は運営に多額の費用がかかるため、こうしたボランティアの取り組みは重要である。",
     "points": [
+     {
+      "label": "自動詞の matter",
+      "text": "「重要である」。名詞の matter(事柄)と区別する",
+      "chapter": "verb"
+     },
      {
       "label": "形容詞+不定詞(tough 構文に近い形)",
       "text": "S is expensive to run = It is expensive to run S",

@@ -1311,60 +1311,90 @@
     ]
    },
    {
-    "en": "If even a few animals survive, the population can quickly return to its previous level.",
-    "pattern": "第1文型(SV)",
+    "en": "On a large island, it is much harder to be sure that the last animals have been found.",
+    "pattern": "第2文型(SVC)",
     "chunks": [
      {
       "role": "M",
-      "en": "If even a few animals survive,",
-      "ja": "ほんの数匹でも生き残れば",
-      "children": [
-       {
-        "role": "接",
-        "en": "If",
-        "ja": "もし〜なら"
-       },
-       {
-        "role": "S",
-        "en": "even a few animals",
-        "ja": "ほんの数匹の動物でも"
-       },
-       {
-        "role": "V",
-        "en": "survive",
-        "ja": "生き残る",
-        "note": "条件節なので現在形"
-       }
-      ]
+      "en": "On a large island,",
+      "ja": "大きな島では、",
+      "note": "前の小さな島の話と対比する"
      },
      {
-      "role": "S",
-      "en": "the population",
-      "ja": "個体数は"
+      "role": "仮S",
+      "en": "it",
+      "ja": "(後ろの to 以下を指す)"
      },
      {
       "role": "V",
-      "en": "can quickly return",
-      "ja": "すぐに戻りうる"
+      "en": "is",
+      "ja": "〜である"
      },
      {
-      "role": "M",
-      "en": "to its previous level.",
-      "ja": "以前の水準に"
+      "role": "C",
+      "en": "much harder",
+      "ja": "ずっと難しい",
+      "note": "much が比較級を強める"
+     },
+     {
+      "role": "真S",
+      "en": "to be sure that the last animals have been found.",
+      "ja": "最後の個体まで見つけたと確かめることは",
+      "children": [
+       {
+        "role": "V",
+        "en": "to be",
+        "ja": "〜であること"
+       },
+       {
+        "role": "C",
+        "en": "sure",
+        "ja": "確信している"
+       },
+       {
+        "role": "M",
+        "en": "that the last animals have been found",
+        "ja": "最後の個体が見つかったと",
+        "note": "sure の内容を示す that 節",
+        "children": [
+         {
+          "role": "接",
+          "en": "that",
+          "ja": "〜ということ"
+         },
+         {
+          "role": "S",
+          "en": "the last animals",
+          "ja": "最後の動物たちが"
+         },
+         {
+          "role": "V",
+          "en": "have been found",
+          "ja": "見つけられた",
+          "note": "現在完了の受動態"
+         }
+        ]
+       }
+      ]
      }
     ],
-    "structure": "If 節(条件)+ 主節。起こりうる一般的な条件なので仮定法ではなく現在形。",
-    "ja": "たとえ数匹でも生き残れば、個体数はあっという間に元の水準に戻る可能性がある。",
+    "structure": "形式主語 it ... to do の文。to be sure の後の that 節が「何を確信するか」を示す。比較の相手(小さな島)は前の段落の話から補う。",
+    "ja": "大きな島では、最後の1匹まで見つけたと確かめるのがずっと難しい。",
     "points": [
      {
-      "label": "even a few",
-      "text": "a few は「少しはある」。even が付いて「わずかでもいれば」",
-      "chapter": "adjective"
+      "label": "形式主語 it",
+      "text": "to be sure 以下が長いので後ろに回し、it を主語の位置に置く",
+      "chapter": "infinitive"
      },
      {
-      "label": "直説法の if",
-      "text": "実際に起こりうることなので survive と can return",
-      "chapter": "mood"
+      "label": "much + 比較級",
+      "text": "much harder は「ずっと難しい」。very は比較級を強めない",
+      "chapter": "comparison"
+     },
+     {
+      "label": "be sure that",
+      "text": "「〜だと確信している」。ここでは「確かめる」の意味合い",
+      "chapter": "adjective"
      }
     ]
    },
@@ -1493,7 +1523,7 @@
      },
      {
       "label": "間接疑問 which islands",
-      "text": "which が名詞を伴って節の主語になる。give priority to islands の受動態",
+      "text": "which が名詞を伴って節の主語になる。give islands priority(SVOO)の islands を主語にした受動態で、priority が残る",
       "chapter": "interrogative"
      }
     ]
@@ -1728,7 +1758,7 @@
       ]
      }
     ],
-    "structure": "just as important の後に as removing them already present(すでにいるものの駆除と)が省略されている。",
+    "structure": "just as important の後に as removing invasive species that are already there(すでにいる外来種を駆除すること)が省略されている。",
     "ja": "研究者は、新たな外来種の侵入を防ぐことも同じくらい重要だと述べている。",
     "points": [
      {

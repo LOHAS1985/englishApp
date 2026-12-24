@@ -367,9 +367,10 @@
       "ja": "批判する人は、"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "however,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "V",
@@ -564,10 +565,10 @@
         "ja": "地域社会全体のそれではなく",
         "children": [
          {
-          "role": "同格",
+          "role": "O",
           "en": "those",
-          "ja": "それ(優先事項)",
-          "note": "the priorities の代わり"
+          "ja": "それ(=優先事項)を",
+          "note": "the priorities を受ける代名詞。rather than の後で A と並ぶ"
          },
          {
           "role": "M",

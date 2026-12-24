@@ -1651,8 +1651,8 @@
     ]
    },
    {
-    "en": "Some cities have also introduced rules requiring shops to turn off illuminated signs late at night, and these measures have helped reduce energy costs at the same time.",
-    "pattern": "SVO + SVO(重文)",
+    "en": "Some cities have also introduced rules requiring shops to turn off illuminated signs late at night, and these rules have helped cities cut their electricity bills.",
+    "pattern": "SVO + SVOC(重文)",
     "chunks": [
      {
       "role": "S",
@@ -1706,27 +1706,40 @@
      },
      {
       "role": "S",
-      "en": "these measures",
-      "ja": "これらの対策は"
+      "en": "these rules",
+      "ja": "これらの規則は"
      },
      {
       "role": "V",
-      "en": "have helped reduce",
-      "ja": "削減に役立ってきた"
+      "en": "have helped",
+      "ja": "助けてきた"
      },
      {
       "role": "O",
-      "en": "energy costs",
-      "ja": "エネルギー費用を"
+      "en": "cities",
+      "ja": "都市が"
      },
      {
-      "role": "M",
-      "en": "at the same time.",
-      "ja": "同時に"
+      "role": "C",
+      "en": "cut their electricity bills.",
+      "ja": "電気代を削減するのを",
+      "note": "help O + 原形",
+      "children": [
+       {
+        "role": "V",
+        "en": "cut",
+        "ja": "削減する"
+       },
+       {
+        "role": "O",
+        "en": "their electricity bills",
+        "ja": "電気代を"
+       }
+      ]
      }
     ],
-    "structure": "rules の後の requiring が長い修飾で、require O to do の形を含む。and の後は別の主語で効果を述べる。",
-    "ja": "深夜には店の電飾看板を消すよう義務づける規則を設けた都市もあり、この措置は同時に電気代の削減にも役立っている。",
+    "structure": "rules の後の requiring が長い修飾で、require O to do の形を含む。and の後は these rules を主語に、その規則の効果を help O 原形で述べる。",
+    "ja": "深夜には店の電飾看板を消すよう義務づける規則を設けた都市もあり、こうした規則は都市の電気代の削減に役立っている。",
     "points": [
      {
       "label": "現在分詞の後置修飾",
@@ -1739,8 +1752,8 @@
       "chapter": "infinitive"
      },
      {
-      "label": "help + 原形",
-      "text": "have helped reduce は「削減の助けになってきた」という成果を表す現在完了",
+      "label": "help O + 原形",
+      "text": "have helped cities cut は「都市が削減するのを助けてきた」。to を省いた原形が続き、現在完了でこれまでの成果を表す",
       "chapter": "tense"
      }
     ]

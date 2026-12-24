@@ -139,7 +139,7 @@
     ]
    },
    {
-    "en": "Today, there are estimated to be more than 20,000 wolves in Europe, including in countries such as Germany and France, where they had disappeared for over a century.",
+    "en": "Today, there are estimated to be more than 20,000 wolves in Europe, including in countries such as Germany and France, where they had been absent for many decades.",
     "pattern": "第1文型(there + V + S)",
     "chunks": [
      {
@@ -148,9 +148,10 @@
       "ja": "今日では、"
      },
      {
-      "role": "仮S",
+      "role": "M",
       "en": "there",
-      "ja": "(there 構文の形)"
+      "ja": "(there 構文の形)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -169,8 +170,8 @@
      },
      {
       "role": "M",
-      "en": "including in countries such as Germany and France, where they had disappeared for over a century.",
-      "ja": "ドイツやフランスのような、1世紀以上姿を消していた国々も含めて",
+      "en": "including in countries such as Germany and France, where they had been absent for many decades.",
+      "ja": "ドイツやフランスのような、何十年もオオカミがいなかった国々も含めて",
       "children": [
        {
         "role": "M",
@@ -187,8 +188,8 @@
        },
        {
         "role": "M",
-        "en": "where they had disappeared for over a century",
-        "ja": "そこでは1世紀以上いなくなっていた",
+        "en": "where they had been absent for many decades",
+        "ja": "そこでは何十年もいなくなっていた",
         "note": "countries を補足する関係副詞節",
         "children": [
          {
@@ -198,13 +199,19 @@
          },
          {
           "role": "V",
-          "en": "had disappeared",
-          "ja": "姿を消していた"
+          "en": "had been",
+          "ja": "〜の状態だった",
+          "note": "過去完了"
+         },
+         {
+          "role": "C",
+          "en": "absent",
+          "ja": "いない"
          },
          {
           "role": "M",
-          "en": "for over a century",
-          "ja": "100年以上の間"
+          "en": "for many decades",
+          "ja": "何十年もの間"
          }
         ]
        }
@@ -212,7 +219,7 @@
      }
     ],
     "structure": "there are more than … の there are の間に estimated to be が割り込んだ形。including の後は名詞ではなく in countries … という前置詞句が来て「ドイツやフランスでも」の意味。",
-    "ja": "現在、ヨーロッパには2万頭以上のオオカミがいると推定されており、そのなかには1世紀以上もオオカミがいなかったドイツやフランスのような国も含まれる。",
+    "ja": "現在、ヨーロッパには2万頭以上のオオカミがいると推定されており、そのなかには何十年もオオカミがいなかったドイツやフランスのような国も含まれる。",
     "points": [
      {
       "label": "There are estimated to be",
@@ -226,7 +233,7 @@
      },
      {
       "label": "過去完了と for",
-      "text": "戻ってくるまでの長い不在期間を表す",
+      "text": "had been absent for many decades で、戻ってくるまでの長い不在の状態の継続を表す。disappear(消える)は一瞬の動作なので、継続の for とは be absent のような状態の言い方を組み合わせる",
       "chapter": "tense"
      }
     ]
@@ -634,7 +641,7 @@
        {
         "role": "M",
         "en": "allowing young trees to grow",
-        "ja": "その結果、若い木が育てる",
+        "ja": "その結果、若い木が育つ",
         "note": "分詞構文",
         "children": [
          {
@@ -1267,31 +1274,25 @@
       "ja": "一部の農家は"
      },
      {
-      "role": "M",
-      "en": "have also found it difficult to obtain compensation quickly,",
-      "ja": "補償を早く受け取るのも難しいと感じてきた",
-      "children": [
-       {
-        "role": "V",
-        "en": "have also found",
-        "ja": "また感じてきた"
-       },
-       {
-        "role": "O",
-        "en": "it",
-        "ja": "形式目的語"
-       },
-       {
-        "role": "C",
-        "en": "difficult",
-        "ja": "難しいと"
-       },
-       {
-        "role": "真O",
-        "en": "to obtain compensation quickly",
-        "ja": "速やかに補償を得ることを"
-       }
-      ]
+      "role": "V",
+      "en": "have also found",
+      "ja": "また感じてきた"
+     },
+     {
+      "role": "仮O",
+      "en": "it",
+      "ja": "形式目的語",
+      "note": "後ろの to obtain … を指す"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to obtain compensation quickly,",
+      "ja": "速やかに補償を得ることを"
      },
      {
       "role": "M",

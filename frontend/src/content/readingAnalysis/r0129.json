@@ -130,18 +130,18 @@
     ]
    },
    {
-    "en": "Other cities, such as Madrid and Seoul, have created large zones where only residents, delivery vehicles, and public transportation are allowed.",
+    "en": "Other cities, such as Madrid, have created large zones where only residents, delivery vehicles, public transportation, and low-emission cars are allowed.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "S",
-      "en": "Other cities, such as Madrid and Seoul,",
-      "ja": "マドリードやソウルなどのほかの都市は",
+      "en": "Other cities, such as Madrid,",
+      "ja": "マドリードなどのほかの都市は",
       "children": [
        {
         "role": "M",
-        "en": "such as Madrid and Seoul",
-        "ja": "たとえばマドリードやソウル",
+        "en": "such as Madrid",
+        "ja": "たとえばマドリード",
         "note": "cities の例"
        }
       ]
@@ -153,13 +153,13 @@
      },
      {
       "role": "O",
-      "en": "large zones where only residents, delivery vehicles, and public transportation are allowed.",
-      "ja": "住民と配送車と公共交通だけが許される広い区域を",
+      "en": "large zones where only residents, delivery vehicles, public transportation, and low-emission cars are allowed.",
+      "ja": "住民と配送車と公共交通と排出ガスの少ない車だけが許される広い区域を",
       "children": [
        {
         "role": "M",
-        "en": "where only residents, delivery vehicles, and public transportation are allowed",
-        "ja": "そこでは住民、配達車両、公共交通機関だけが許可される",
+        "en": "where only residents, delivery vehicles, public transportation, and low-emission cars are allowed",
+        "ja": "そこでは住民、配達車両、公共交通機関、排出ガスの少ない車だけが許可される",
         "note": "zones を修飾する関係副詞節",
         "children": [
          {
@@ -169,8 +169,8 @@
          },
          {
           "role": "S",
-          "en": "only residents, delivery vehicles, and public transportation",
-          "ja": "住民、配送車、公共交通のみが"
+          "en": "only residents, delivery vehicles, public transportation, and low-emission cars",
+          "ja": "住民、配送車、公共交通、排出ガスの少ない車のみが"
          },
          {
           "role": "V",
@@ -183,7 +183,7 @@
      }
     ],
     "structure": "主語に例示が挟まり、目的語 large zones を where 節が説明する。節の中は受動態。",
-    "ja": "マドリードやソウルなど、ほかの都市では、住民と配送車両と公共交通機関しか入れない広い区域を設けている。",
+    "ja": "マドリードなど、ほかの都市では、住民と配送車両と公共交通機関と排出ガスの少ない車しか入れない広い区域を設けている。",
     "points": [
      {
       "label": "関係副詞 where",
@@ -192,7 +192,7 @@
      },
      {
       "label": "only の位置",
-      "text": "直後の3つの並列全体を限定する",
+      "text": "直後の4つの並列全体を限定する",
       "chapter": "adverb"
      }
     ]
@@ -324,7 +324,7 @@
      }
     ],
     "structure": "主節 + even though の譲歩節。土地の占有は大きいのに利用者は少ない、という対比が筆者の論点。",
-    "ja": "多くの都市では、車で中心部に来る住民は少数派なのに、道路と駐車場が中心部の土地の大部分を占めている。",
+    "ja": "多くの都市では、車で中心部に来る住民は少数派なのに、道路と駐車場が中心部の土地の大きな割合を占めている。",
     "points": [
      {
       "label": "even though",
@@ -623,44 +623,44 @@
      },
      {
       "role": "M",
-      "en": "in many car-free areas, which residents say has improved their sleep and quality of life.",
-      "ja": "車のない多くの地区で。住民によるとそれで睡眠と生活の質が向上した",
+      "en": "in many car-free areas,",
+      "ja": "車のない多くの地区で",
       "children": [
        {
         "role": "M",
         "en": "car-free",
         "ja": "車のない",
         "note": "名詞-free は「〜のない」"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "which residents say has improved their sleep and quality of life.",
+      "ja": "住民の話では、それが睡眠と生活の質を良くした",
+      "note": "前の内容全体(騒音が下がったこと)を受ける非制限用法の連鎖関係詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "which",
+        "ja": "そのことは",
+        "note": "主格。has improved の主語"
        },
        {
-        "role": "M",
-        "en": "which residents say has improved their sleep and quality of life",
-        "ja": "住民の話では、それが睡眠と生活の質を良くした",
-        "note": "騒音低下という内容を受ける連鎖関係詞節",
-        "children": [
-         {
-          "role": "S",
-          "en": "which",
-          "ja": "そのことは",
-          "note": "主格。has improved の主語"
-         },
-         {
-          "role": "挿入",
-          "en": "residents say",
-          "ja": "住民が言うには",
-          "note": "関係詞の直後に入り込んだ S+V"
-         },
-         {
-          "role": "V",
-          "en": "has improved",
-          "ja": "改善した"
-         },
-         {
-          "role": "O",
-          "en": "their sleep and quality of life",
-          "ja": "自分たちの睡眠と生活の質を"
-         }
-        ]
+        "role": "挿入",
+        "en": "residents say",
+        "ja": "住民が言うには",
+        "note": "関係詞の直後に入り込んだ S+V"
+       },
+       {
+        "role": "V",
+        "en": "has improved",
+        "ja": "改善した"
+       },
+       {
+        "role": "O",
+        "en": "their sleep and quality of life",
+        "ja": "自分たちの睡眠と生活の質を"
        }
       ]
      }
@@ -682,7 +682,7 @@
    },
    {
     "en": "In addition, the space once used for parking has allowed cities to plant trees, which provide shade and help reduce temperatures during summer heat waves.",
-    "pattern": "第3文型(SVO)",
+    "pattern": "第5文型(SVOC)",
     "chunks": [
      {
       "role": "M",
@@ -803,14 +803,20 @@
      },
      {
       "role": "V",
-      "en": "is convinced,",
-      "ja": "納得している"
+      "en": "is",
+      "ja": "である"
      },
      {
-      "role": "接",
+      "role": "C",
+      "en": "convinced,",
+      "ja": "納得している(状態)",
+      "note": "形容詞化した過去分詞"
+     },
+     {
+      "role": "M",
       "en": "however.",
       "ja": "しかしながら",
-      "note": "文末に置かれた however"
+      "note": "接続副詞。文末に置かれた however"
      }
     ],
     "structure": "段落の転換点となる短い文。convinced は「納得した状態」を表す。文末の however が、利点の説明から反対意見への切り替えを示す。",

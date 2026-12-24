@@ -187,7 +187,7 @@
     ]
    },
    {
-    "en": "Roman engineers wrote detailed descriptions of their building methods, but some important details were either lost over the centuries or were never recorded, leaving modern scientists to rediscover them through careful analysis.",
+    "en": "Roman engineers wrote detailed descriptions of their building methods, but some important details were either lost over the centuries or never recorded, leaving modern scientists to rediscover them through careful analysis.",
     "pattern": "SVO + SV(重文)",
     "chunks": [
      {
@@ -224,7 +224,7 @@
      },
      {
       "role": "V",
-      "en": "were either lost over the centuries or were never recorded,",
+      "en": "were either lost over the centuries or never recorded,",
       "ja": "何世紀もの間に失われたか、そもそも記録されなかった",
       "children": [
        {
@@ -244,8 +244,9 @@
        },
        {
         "role": "V",
-        "en": "were never recorded",
-        "ja": "一度も記録されなかった"
+        "en": "never recorded",
+        "ja": "一度も記録されなかった",
+        "note": "were を前と共有する過去分詞"
        }
       ]
      },
@@ -289,12 +290,12 @@
       ]
      }
     ],
-    "structure": "but の後は either A or B の形で2つの受動態が並ぶ。leaving O to do は「O が〜せざるをえない状態にする」という結果の分詞構文。",
+    "structure": "but の後は were either A or B の形で、were を共有する2つの過去分詞(lost と never recorded)が並ぶ。leaving O to do は「O が〜せざるをえない状態にする」という結果の分詞構文。",
     "ja": "ローマの技術者は工法を詳しく書き残したが、重要な点の一部は長い年月の間に失われたか、もともと記録されなかったため、現代の科学者が綿密な分析によって改めて突き止めるしかなかった。",
     "points": [
      {
       "label": "either A or B",
-      "text": "「A か B のどちらか」",
+      "text": "「A か B のどちらか」。A と B は同じ形にそろえる(ここは過去分詞 lost と recorded)",
       "chapter": "conjunction"
      },
      {
@@ -1117,7 +1118,8 @@
      },
      {
       "label": "in other words",
-      "text": "言い換えの合図。要点がここにまとまる"
+      "text": "言い換えの合図。要点がここにまとまる",
+      "chapter": "conjunction"
      }
     ]
    },
@@ -1501,27 +1503,22 @@
       "ja": "一部の企業は"
      },
      {
+      "role": "V",
+      "en": "are now experimenting",
+      "ja": "今試している",
+      "note": "now は副詞。現在進行形"
+     },
+     {
       "role": "M",
-      "en": "are now experimenting with materials inspired by Roman techniques,",
-      "ja": "今ではローマの技術に着想を得た材料を実験している",
+      "en": "with materials inspired by Roman techniques,",
+      "ja": "ローマの技法に着想を得た材料を使って",
+      "note": "experiment with = 〜を使って試す",
       "children": [
        {
-        "role": "V",
-        "en": "are now experimenting with",
-        "ja": "現在試している"
-       },
-       {
-        "role": "O",
-        "en": "materials inspired by Roman techniques",
-        "ja": "ローマの技法に触発された素材を",
-        "children": [
-         {
-          "role": "M",
-          "en": "inspired by Roman techniques",
-          "ja": "ローマの技術にヒントを得た",
-          "note": "materials を修飾する過去分詞"
-         }
-        ]
+        "role": "M",
+        "en": "inspired by Roman techniques",
+        "ja": "ローマの技術にヒントを得た",
+        "note": "materials を修飾する過去分詞"
        }
       ]
      },
@@ -1595,37 +1592,35 @@
       "ja": "ローマのコンクリートは"
      },
      {
+      "role": "V",
+      "en": "was",
+      "ja": "〜だった"
+     },
+     {
       "role": "M",
-      "en": "was also weaker than modern concrete when first made,",
-      "ja": "作った直後は現代のものより弱くもあった",
+      "en": "also",
+      "ja": "また"
+     },
+     {
+      "role": "C",
+      "en": "weaker than modern concrete",
+      "ja": "現代のコンクリートより弱い"
+     },
+     {
+      "role": "M",
+      "en": "when first made",
+      "ja": "作られた当初は",
+      "note": "when (it was) first made の省略",
       "children": [
        {
+        "role": "接",
+        "en": "when",
+        "ja": "〜の時"
+       },
+       {
         "role": "V",
-        "en": "was also",
-        "ja": "また〜だった"
-       },
-       {
-        "role": "C",
-        "en": "weaker than modern concrete",
-        "ja": "現代のコンクリートより弱い"
-       },
-       {
-        "role": "M",
-        "en": "when first made",
-        "ja": "作られた当初は",
-        "note": "when (it was) first made の省略",
-        "children": [
-         {
-          "role": "接",
-          "en": "when",
-          "ja": "〜の時"
-         },
-         {
-          "role": "V",
-          "en": "made",
-          "ja": "作られた"
-         }
-        ]
+        "en": "made",
+        "ja": "作られた"
        }
       ]
      },
@@ -1675,44 +1670,38 @@
       "ja": "技術者は"
      },
      {
+      "role": "V",
+      "en": "are therefore exploring",
+      "ja": "(そのため)探っている",
+      "note": "therefore は文中に置かれた接続副詞"
+     },
+     {
+      "role": "O",
+      "en": "ways to combine Roman ideas with modern materials",
+      "ja": "ローマの考え方を現代の素材と合わせる方法を",
+      "children": [
+       {
+        "role": "M",
+        "en": "to combine Roman ideas with modern materials",
+        "ja": "古代の知恵と今の材料を結びつける",
+        "note": "ways を修飾する不定詞"
+       }
+      ]
+     },
+     {
       "role": "M",
-      "en": "are therefore exploring ways to combine Roman ideas with modern materials rather than simply copying ancient recipes.",
-      "ja": "そのため、古代の配合をそのまま真似るのではなく、ローマの発想と現代の材料を組み合わせる方法を探っている",
+      "en": "rather than simply copying ancient recipes",
+      "ja": "単に昔の配合を模倣するのではなく",
       "children": [
        {
         "role": "V",
-        "en": "are therefore exploring",
-        "ja": "したがって探っている"
+        "en": "copying",
+        "ja": "まねること"
        },
        {
         "role": "O",
-        "en": "ways to combine Roman ideas with modern materials",
-        "ja": "ローマの考え方を現代の素材と合わせる方法を",
-        "children": [
-         {
-          "role": "M",
-          "en": "to combine Roman ideas with modern materials",
-          "ja": "古代の知恵と今の材料を結びつける",
-          "note": "ways を修飾する不定詞"
-         }
-        ]
-       },
-       {
-        "role": "M",
-        "en": "rather than simply copying ancient recipes",
-        "ja": "単に昔の配合を模倣するのではなく",
-        "children": [
-         {
-          "role": "V",
-          "en": "copying",
-          "ja": "まねること"
-         },
-         {
-          "role": "O",
-          "en": "ancient recipes",
-          "ja": "古代の調合法を"
-         }
-        ]
+        "en": "ancient recipes",
+        "ja": "古代の調合法を"
        }
       ]
      }
@@ -1728,7 +1717,7 @@
      {
       "label": "therefore",
       "text": "「したがって」。文中に置かれる接続副詞",
-      "chapter": "adverb"
+      "chapter": "conjunction"
      }
     ]
    }

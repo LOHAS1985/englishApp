@@ -458,9 +458,10 @@
       "ja": "世界の多くの地域では、"
      },
      {
-      "role": "仮S",
+      "role": "M",
       "en": "there",
-      "ja": "(there 構文の形)"
+      "ja": "(there 構文の形)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -711,6 +712,95 @@
     ]
    },
    {
+    "en": "In some trials, using AI to check images first shortened the time patients waited for results by several days.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some trials,",
+      "ja": "いくつかの試験では、"
+     },
+     {
+      "role": "S",
+      "en": "using AI to check images first",
+      "ja": "先に画像を確認するために AI を使うことは",
+      "children": [
+       {
+        "role": "V",
+        "en": "using",
+        "ja": "使うこと",
+        "note": "主語になる動名詞"
+       },
+       {
+        "role": "O",
+        "en": "AI",
+        "ja": "AI を"
+       },
+       {
+        "role": "M",
+        "en": "to check images first",
+        "ja": "先に画像を確認するために",
+        "note": "AI を使う目的を表す不定詞"
+       }
+      ]
+     },
+     {
+      "role": "V",
+      "en": "shortened",
+      "ja": "短縮した"
+     },
+     {
+      "role": "O",
+      "en": "the time patients waited for results",
+      "ja": "患者が結果を待つ時間を",
+      "children": [
+       {
+        "role": "M",
+        "en": "patients waited for results",
+        "ja": "患者が検査結果を待った",
+        "note": "time を修飾する節(関係副詞の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "patients",
+          "ja": "患者が"
+         },
+         {
+          "role": "V",
+          "en": "waited for",
+          "ja": "待った"
+         },
+         {
+          "role": "O",
+          "en": "results",
+          "ja": "結果を"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "by several days.",
+      "ja": "数日分"
+     }
+    ],
+    "structure": "動名詞句が主語。to check images first は AI を使う目的で、前の文までの「AI が先に画像を確認する」使い方を指す。the time の直後の patients waited … は time を説明する節。by は差を表す。",
+    "ja": "一部の試験では、AI に先に画像を確認させることで、患者が結果を待つ時間が数日短くなった。",
+    "points": [
+     {
+      "label": "差を表す by",
+      "text": "「〜だけ」短くなった、の幅を示す",
+      "chapter": "preposition"
+     },
+     {
+      "label": "the time S V",
+      "text": "「S が V する時間」。時を表す名詞の後の関係詞は省かれることが多い",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
     "en": "AI tools may also reduce the burden of paperwork.",
     "pattern": "第3文型(SVO)",
     "chunks": [
@@ -857,94 +947,6 @@
       "chapter": "sentence"
      }
     ]
-   },
-   {
-    "en": "In some trials, using AI in this way shortened the time patients waited for results by several days.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "M",
-      "en": "In some trials,",
-      "ja": "いくつかの試験では、"
-     },
-     {
-      "role": "S",
-      "en": "using AI in this way",
-      "ja": "このように AI を使うことは",
-      "children": [
-       {
-        "role": "V",
-        "en": "using",
-        "ja": "使うこと",
-        "note": "主語になる動名詞"
-       },
-       {
-        "role": "O",
-        "en": "AI",
-        "ja": "AI を"
-       },
-       {
-        "role": "M",
-        "en": "in this way",
-        "ja": "このやり方で"
-       }
-      ]
-     },
-     {
-      "role": "V",
-      "en": "shortened",
-      "ja": "短縮した"
-     },
-     {
-      "role": "O",
-      "en": "the time patients waited for results",
-      "ja": "患者が結果を待つ時間を",
-      "children": [
-       {
-        "role": "M",
-        "en": "patients waited for results",
-        "ja": "患者が検査結果を待った",
-        "note": "time を修飾する節(関係副詞の省略)",
-        "children": [
-         {
-          "role": "S",
-          "en": "patients",
-          "ja": "患者が"
-         },
-         {
-          "role": "V",
-          "en": "waited for",
-          "ja": "待った"
-         },
-         {
-          "role": "O",
-          "en": "results",
-          "ja": "結果を"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "role": "M",
-      "en": "by several days.",
-      "ja": "数日分"
-     }
-    ],
-    "structure": "動名詞句が主語。the time の直後の patients waited … は time を説明する節。by は差を表す。",
-    "ja": "いくつかの試験では、このように AI を使うことで、患者が検査結果を待つ期間が数日短くなった。",
-    "points": [
-     {
-      "label": "差を表す by",
-      "text": "「〜だけ」短くなった、の幅を示す",
-      "chapter": "preposition"
-     },
-     {
-      "label": "the time S V",
-      "text": "「S が V する時間」。時を表す名詞の後の関係詞は省かれることが多い",
-      "chapter": "relative"
-     }
-    ]
    }
   ],
   [
@@ -958,9 +960,10 @@
       "ja": "しかし、"
      },
      {
-      "role": "仮S",
+      "role": "M",
       "en": "there",
-      "ja": "(there 構文の形)"
+      "ja": "(there 構文の形)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -1182,9 +1185,10 @@
     "pattern": "第1文型(there + V + S)",
     "chunks": [
      {
-      "role": "仮S",
+      "role": "M",
       "en": "There",
-      "ja": "(there 構文の形)"
+      "ja": "(there 構文の形)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -1648,7 +1652,7 @@
    },
    {
     "en": "For this reason, many hospitals are using AI as a \"second opinion\" that assists doctors, while leaving final decisions to human professionals.",
-    "pattern": "第3文型(SVO)",
+    "pattern": "第3文型(SVO + as C)",
     "chunks": [
      {
       "role": "M",

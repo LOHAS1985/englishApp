@@ -998,13 +998,14 @@
     ]
    },
    {
-    "en": "In addition, drip systems can become blocked by minerals in the water, so they require regular cleaning.",
+    "en": "However, drip systems can also become blocked by minerals in the water, so they require regular cleaning.",
     "pattern": "SVC + SVO(重文)",
     "chunks": [
      {
       "role": "M",
-      "en": "In addition,",
-      "ja": "さらに"
+      "en": "However,",
+      "ja": "しかし",
+      "note": "接続副詞。節をつなぐ働きはなく、前の成功例との対比を示す"
      },
      {
       "role": "S",
@@ -1013,8 +1014,8 @@
      },
      {
       "role": "V",
-      "en": "can become blocked",
-      "ja": "詰まることがある"
+      "en": "can also become blocked",
+      "ja": "詰まることもある"
      },
      {
       "role": "M",
@@ -1049,8 +1050,8 @@
       "ja": "定期的な清掃を"
      }
     ],
-    "structure": "become blocked は「詰まった状態になる」で、受動に近い。so は結果。",
-    "ja": "また、点滴灌漑の装置は水に含まれる鉱物で詰まることがあるため、定期的な掃除が必要になる。",
+    "structure": "However はインドの成功例と対比して、別の問題点を示す。become blocked は「詰まった状態になる」で、受動に近い。so は結果。",
+    "ja": "ただし、点滴灌漑の装置は水に含まれる鉱物で詰まることもあるため、定期的な掃除が必要になる。",
     "points": [
      {
       "label": "become + 過去分詞",

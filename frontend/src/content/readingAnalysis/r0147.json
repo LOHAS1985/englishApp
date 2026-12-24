@@ -682,21 +682,14 @@
       "ja": "小規模な事業者も"
      },
      {
-      "role": "M",
-      "en": "have also raised concerns,",
-      "ja": "また懸念を示してきた",
-      "children": [
-       {
-        "role": "V",
-        "en": "have also raised",
-        "ja": "また表明してきた"
-       },
-       {
-        "role": "O",
-        "en": "concerns",
-        "ja": "懸念を"
-       }
-      ]
+      "role": "V",
+      "en": "have also raised",
+      "ja": "また示してきた"
+     },
+     {
+      "role": "O",
+      "en": "concerns,",
+      "ja": "懸念を"
      },
      {
       "role": "M",
@@ -811,47 +804,40 @@
       "ja": "一部の旅行者も"
      },
      {
-      "role": "M",
-      "en": "have also found it difficult to pay in countries where cash is rarely accepted.",
-      "ja": "現金がほとんど使えない国では支払いが難しいと感じてきた",
+      "role": "V",
+      "en": "have also found",
+      "ja": "また感じてきた"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "形式目的語"
+     },
+     {
+      "role": "C",
+      "en": "difficult",
+      "ja": "難しいと"
+     },
+     {
+      "role": "真O",
+      "en": "to pay in countries where cash is rarely accepted.",
+      "ja": "現金がまず受け付けられない国で支払うことを",
       "children": [
        {
         "role": "V",
-        "en": "have also found",
-        "ja": "また感じてきた"
+        "en": "to pay",
+        "ja": "支払うこと"
        },
        {
-        "role": "O",
-        "en": "it",
-        "ja": "形式目的語"
-       },
-       {
-        "role": "C",
-        "en": "difficult",
-        "ja": "難しいと"
-       },
-       {
-        "role": "真O",
-        "en": "to pay in countries where cash is rarely accepted",
-        "ja": "現金がまず受け付けられない国で支払うことを",
+        "role": "M",
+        "en": "in countries where cash is rarely accepted",
+        "ja": "現金がほぼ使えない国々で",
         "children": [
          {
-          "role": "V",
-          "en": "to pay",
-          "ja": "支払うこと"
-         },
-         {
           "role": "M",
-          "en": "in countries where cash is rarely accepted",
-          "ja": "現金がほぼ使えない国々で",
-          "children": [
-           {
-            "role": "M",
-            "en": "where cash is rarely accepted",
-            "ja": "現金がめったに受け付けられない",
-            "note": "countries を修飾する関係副詞節"
-           }
-          ]
+          "en": "where cash is rarely accepted",
+          "ja": "現金がめったに受け付けられない",
+          "note": "countries を修飾する関係副詞節"
          }
         ]
        }
@@ -880,9 +866,10 @@
     "pattern": "第1文型(there + V + S)",
     "chunks": [
      {
-      "role": "仮S",
+      "role": "M",
       "en": "There",
-      "ja": "(there 構文の形)"
+      "ja": "(there 構文の形)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -1455,9 +1442,9 @@
       "ja": "店が"
      },
      {
-      "role": "C",
+      "role": "M",
       "en": "from refusing cash.",
-      "ja": "現金を拒むことを",
+      "ja": "現金を拒むことを(禁じる)",
       "children": [
        {
         "role": "V",
@@ -1469,10 +1456,11 @@
         "en": "cash",
         "ja": "現金を"
        }
-      ]
+      ],
+      "note": "前置詞 from + 動名詞。ban O from doing の from 以下"
      }
     ],
-    "structure": "require O to do と ban O from doing の2つの型が並ぶ。どちらも「O の行動」を指定する。",
+    "structure": "require O to do と ban O from doing の2つの型が並ぶ。後半の from refusing cash は前置詞句(M)で、後半の文は SVO + M。",
     "ja": "スウェーデンは大手銀行に現金サービスの継続を義務づけ、アメリカのいくつかの都市は店が現金払いを拒むことを禁じている。",
     "points": [
      {
@@ -1635,31 +1623,24 @@
       "ja": "いくつかの中央銀行は"
      },
      {
-      "role": "M",
-      "en": "are also studying the possibility of issuing digital currencies of their own,",
-      "ja": "独自のデジタル通貨を発行する可能性も研究している",
+      "role": "V",
+      "en": "are also studying",
+      "ja": "また研究している"
+     },
+     {
+      "role": "O",
+      "en": "the possibility of issuing digital currencies of their own,",
+      "ja": "独自のデジタル通貨を発行する可能性を",
       "children": [
        {
-        "role": "V",
-        "en": "are also studying",
-        "ja": "また研究している"
-       },
-       {
-        "role": "O",
-        "en": "the possibility of issuing digital currencies of their own",
-        "ja": "独自のデジタル通貨を出す可能性を",
+        "role": "M",
+        "en": "of issuing digital currencies of their own",
+        "ja": "自前の電子通貨を発行するという",
         "children": [
          {
           "role": "M",
-          "en": "of issuing digital currencies of their own",
-          "ja": "自前の電子通貨を発行するという",
-          "children": [
-           {
-            "role": "M",
-            "en": "of their own",
-            "ja": "自分たち独自の"
-           }
-          ]
+          "en": "of their own",
+          "ja": "自分たち独自の"
          }
         ]
        }

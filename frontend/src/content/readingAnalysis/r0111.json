@@ -361,7 +361,7 @@
      },
      {
       "label": "関係詞節内の3つの並列",
-      "text": "先行詞 wetlands が複数なのでどれも原形",
+      "text": "先行詞 wetlands が複数なので、store / reduce / provide はどれも -s の付かない現在形",
       "chapter": "relative"
      }
     ]
@@ -381,15 +381,17 @@
       "ja": "そのダムは"
      },
      {
-      "role": "M",
-      "en": "can also",
-      "ja": "時に",
-      "note": "助動詞は V の前"
-     },
-     {
       "role": "V",
-      "en": "flood",
-      "ja": "水浸しにする"
+      "en": "can also flood",
+      "ja": "水浸しにすることもある",
+      "children": [
+       {
+        "role": "M",
+        "en": "also",
+        "ja": "〜も",
+        "note": "助動詞と動詞の間に置かれた副詞"
+       }
+      ]
      },
      {
       "role": "O",

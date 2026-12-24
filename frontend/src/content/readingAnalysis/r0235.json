@@ -311,7 +311,7 @@
      },
      {
       "label": "while doing",
-      "text": "while it keeps … の it を省いた形。2つの利点が両立することを示す",
+      "text": "while (it is) keeping … の it is を省いた形。接続詞の後で主語と be 動詞を省く。2つの利点が両立することを示す",
       "chapter": "participle"
      },
      {
@@ -646,9 +646,10 @@
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "Still,",
-      "ja": "それでもなお、"
+      "ja": "それでもなお、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -768,9 +769,10 @@
       "ja": "都市計画の担当者は"
      },
      {
-      "role": "接",
+      "role": "M",
       "en": "therefore",
-      "ja": "それゆえ"
+      "ja": "それゆえ",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "V",

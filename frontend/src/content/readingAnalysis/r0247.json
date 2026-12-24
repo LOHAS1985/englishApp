@@ -3,7 +3,7 @@
  "paragraphs": [
   [
    {
-    "en": "Many people carry wallets full of point cards or have smartphones filled with store apps.",
+    "en": "Many people carry wallets full of loyalty cards or have smartphones filled with store apps.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -19,12 +19,12 @@
      },
      {
       "role": "O",
-      "en": "wallets full of point cards",
+      "en": "wallets full of loyalty cards",
       "ja": "ポイントカードでいっぱいの財布を",
       "children": [
        {
         "role": "M",
-        "en": "full of point cards",
+        "en": "full of loyalty cards",
         "ja": "ポイントカードでいっぱいの",
         "note": "wallets を後ろから修飾する形容詞句"
        }
@@ -1425,7 +1425,7 @@
     ]
    },
    {
-    "en": "Rewards also represent a cost, and unused points can become a financial burden when companies must record them as debts on their accounts.",
+    "en": "Rewards also represent a cost, and unused points can become a financial burden when companies must record them as liabilities in their accounts.",
     "pattern": "SVO + SVC(重文)",
     "chunks": [
      {
@@ -1470,7 +1470,7 @@
      },
      {
       "role": "M",
-      "en": "when companies must record them as debts on their accounts.",
+      "en": "when companies must record them as liabilities in their accounts.",
       "ja": "企業がそれを会計上の負債として計上しなければならない場合には",
       "children": [
        {
@@ -1496,13 +1496,14 @@
        },
        {
         "role": "M",
-        "en": "as debts",
-        "ja": "負債として"
+        "en": "as liabilities",
+        "ja": "負債として",
+        "note": "liabilities は会計で「負債」"
        },
        {
         "role": "M",
-        "en": "on their accounts",
-        "ja": "帳簿の上で"
+        "en": "in their accounts",
+        "ja": "帳簿に"
        }
       ]
      }

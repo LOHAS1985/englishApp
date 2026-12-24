@@ -916,7 +916,7 @@
         "note": "questions の例",
         "children": [
          {
-          "role": "O",
+          "role": "S",
           "en": "What",
           "ja": "何が",
           "note": "will happen の主語にあたる疑問詞"
@@ -1207,48 +1207,36 @@
     "pattern": "第1文型(SV)(There is 構文)",
     "chunks": [
      {
-      "role": "S",
-      "en": "There",
-      "ja": "(〜がある)"
-     },
-     {
       "role": "V",
-      "en": "are",
-      "ja": "ある"
+      "en": "There are",
+      "ja": "ある",
+      "note": "there に意味はない。主語は後ろの limits"
      },
      {
-      "role": "C",
-      "en": "limits to what reading aloud can do.",
-      "ja": "読み聞かせにできることには限界がある",
+      "role": "S",
+      "en": "limits",
+      "ja": "限界が"
+     },
+     {
+      "role": "M",
+      "en": "to what reading aloud can do.",
+      "ja": "読み聞かせができることに対する",
       "children": [
        {
-        "role": "S",
-        "en": "limits",
-        "ja": "限界が",
-        "note": "意味の上の主語"
+        "role": "O",
+        "en": "what",
+        "ja": "こと",
+        "note": "関係代名詞。do の目的語"
        },
        {
-        "role": "M",
-        "en": "to what reading aloud can do",
-        "ja": "読み聞かせができることに対する",
-        "children": [
-         {
-          "role": "O",
-          "en": "what",
-          "ja": "こと",
-          "note": "関係代名詞。do の目的語"
-         },
-         {
-          "role": "S",
-          "en": "reading aloud",
-          "ja": "読み聞かせが"
-         },
-         {
-          "role": "V",
-          "en": "can do",
-          "ja": "できる"
-         }
-        ]
+        "role": "S",
+        "en": "reading aloud",
+        "ja": "読み聞かせが"
+       },
+       {
+        "role": "V",
+        "en": "can do",
+        "ja": "できる"
        }
       ]
      }
@@ -1363,6 +1351,91 @@
     ]
    },
    {
+    "en": "Libraries and community groups often lend books free of charge and train volunteers to read in this interactive way.",
+    "pattern": "SVO + SVOC",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Libraries and community groups",
+      "ja": "図書館や地域の団体は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "よく"
+     },
+     {
+      "role": "V",
+      "en": "lend",
+      "ja": "貸し出す"
+     },
+     {
+      "role": "O",
+      "en": "books",
+      "ja": "本を"
+     },
+     {
+      "role": "M",
+      "en": "free of charge",
+      "ja": "無料で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of charge",
+        "ja": "料金の",
+        "note": "free of charge で「料金なしで」"
+       }
+      ]
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "train",
+      "ja": "訓練する"
+     },
+     {
+      "role": "O",
+      "en": "volunteers",
+      "ja": "ボランティアを"
+     },
+     {
+      "role": "C",
+      "en": "to read in this interactive way.",
+      "ja": "このやり取りのある方法で読めるように",
+      "children": [
+       {
+        "role": "V",
+        "en": "to read",
+        "ja": "読むように"
+       },
+       {
+        "role": "M",
+        "en": "in this interactive way",
+        "ja": "この双方向的な方法で"
+       }
+      ]
+     }
+    ],
+    "structure": "lend と train の2つの動詞が and で並ぶ。train O to do は「O が〜できるように訓練する」。前の文の「図書館が隙間を埋める」取り組みを具体的に述べる。",
+    "ja": "図書館や地域団体は本を無料で貸し出し、ボランティアがこの対話的な方法で読み聞かせできるよう訓練していることが多い。",
+    "points": [
+     {
+      "label": "free of charge",
+      "text": "「無料で」。free 単独でもよいが、この形は公的な案内でよく使う",
+      "chapter": "preposition"
+     },
+     {
+      "label": "train O to do",
+      "text": "「O を〜できるように教える」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
     "en": "Digital storybooks that read aloud to children are sometimes proposed as a substitute.",
     "pattern": "第1文型(SV)(受動態)",
     "chunks": [
@@ -1407,9 +1480,10 @@
       "ja": "時に提案される"
      },
      {
-      "role": "C",
+      "role": "M",
       "en": "as a substitute.",
-      "ja": "代わりとして"
+      "ja": "代わりとして",
+      "note": "propose A as B の as 句"
      }
     ],
     "structure": "propose A as B の受動態。A にあたる主語が長く、as a substitute が役割を示す。",
@@ -1560,91 +1634,6 @@
       "label": "make O C",
       "text": "makes the activity valuable は「活動を価値あるものにする」",
       "chapter": "sentence"
-     }
-    ]
-   },
-   {
-    "en": "Libraries and community groups often lend books free of charge and train volunteers to read in this interactive way.",
-    "pattern": "SVO + SVOC",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Libraries and community groups",
-      "ja": "図書館や地域の団体は"
-     },
-     {
-      "role": "M",
-      "en": "often",
-      "ja": "よく"
-     },
-     {
-      "role": "V",
-      "en": "lend",
-      "ja": "貸し出す"
-     },
-     {
-      "role": "O",
-      "en": "books",
-      "ja": "本を"
-     },
-     {
-      "role": "M",
-      "en": "free of charge",
-      "ja": "無料で",
-      "children": [
-       {
-        "role": "M",
-        "en": "of charge",
-        "ja": "料金の",
-        "note": "free of charge で「料金なしで」"
-       }
-      ]
-     },
-     {
-      "role": "接",
-      "en": "and",
-      "ja": "そして"
-     },
-     {
-      "role": "V",
-      "en": "train",
-      "ja": "訓練する"
-     },
-     {
-      "role": "O",
-      "en": "volunteers",
-      "ja": "ボランティアを"
-     },
-     {
-      "role": "C",
-      "en": "to read in this interactive way.",
-      "ja": "このやり取りのある方法で読めるように",
-      "children": [
-       {
-        "role": "V",
-        "en": "to read",
-        "ja": "読むように"
-       },
-       {
-        "role": "M",
-        "en": "in this interactive way",
-        "ja": "この双方向的な方法で"
-       }
-      ]
-     }
-    ],
-    "structure": "lend と train の2つの動詞が and で並ぶ。train O to do は「O が〜できるように訓練する」。",
-    "ja": "図書館や地域団体は本を無料で貸し出し、ボランティアがこの対話的な方法で読み聞かせできるよう訓練していることが多い。",
-    "points": [
-     {
-      "label": "free of charge",
-      "text": "「無料で」。free 単独でもよいが、この形は公的な案内でよく使う",
-      "chapter": "preposition"
-     },
-     {
-      "label": "train O to do",
-      "text": "「O を〜できるように教える」",
-      "chapter": "infinitive"
      }
     ]
    }

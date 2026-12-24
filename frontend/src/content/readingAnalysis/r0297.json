@@ -502,7 +502,7 @@
     ]
    },
    {
-    "en": "Patients may also stop taking medicine as soon as they feel better, which can leave a few bacteria alive and more capable of resisting the next attack.",
+    "en": "Patients may also stop taking medicine earlier than their doctor advised, which some experts believe can leave a few bacteria alive and more capable of resisting the next attack.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -522,41 +522,42 @@
      },
      {
       "role": "M",
-      "en": "as soon as they feel better,",
-      "ja": "体調が良くなるとすぐに",
+      "en": "earlier than their doctor advised,",
+      "ja": "医師の指示より早く",
       "children": [
        {
         "role": "接",
-        "en": "as soon as",
-        "ja": "〜するとすぐに"
+        "en": "than",
+        "ja": "〜より"
        },
        {
         "role": "S",
-        "en": "they",
-        "ja": "彼らが"
+        "en": "their doctor",
+        "ja": "医師が"
        },
        {
         "role": "V",
-        "en": "feel",
-        "ja": "感じる"
-       },
-       {
-        "role": "C",
-        "en": "better",
-        "ja": "より良く"
+        "en": "advised",
+        "ja": "指示した"
        }
       ]
      },
      {
       "role": "M",
-      "en": "which can leave a few bacteria alive and more capable of resisting the next attack.",
-      "ja": "そうすると少数の細菌が生き残り、次の攻撃に抵抗しやすくなる",
+      "en": "which some experts believe can leave a few bacteria alive and more capable of resisting the next attack.",
+      "ja": "そうすると少数の細菌が生き残り、次の攻撃に抵抗しやすくなると考える専門家もいる",
       "children": [
        {
         "role": "S",
         "en": "which",
         "ja": "そのことが",
-        "note": "= 途中でやめること"
+        "note": "= 早めに服用をやめること"
+       },
+       {
+        "role": "挿入",
+        "en": "some experts believe",
+        "ja": "一部の専門家は考えている",
+        "note": "which と can leave の間に挟まる"
        },
        {
         "role": "V",
@@ -583,8 +584,8 @@
       ]
      }
     ],
-    "structure": "stop doing + as soon as 節。「, which」は前の内容全体を受け、leave O C の形を作る。",
-    "ja": "患者は気分が良くなるとすぐ服用をやめてしまうこともあり、そうすると一部の細菌が生き残り、次の攻撃に耐えやすくなってしまうことがある。",
+    "structure": "stop doing + earlier than 節。「, which」は前の内容全体を受け、which (some experts believe) can leave O C の形。some experts believe が挟まり、言い切りを避けている。",
+    "ja": "患者が医師の指示より早く服用をやめてしまうこともあり、そうすると一部の細菌が生き残り、次の攻撃に耐えやすくなってしまうと考える専門家もいる。",
     "points": [
      {
       "label": "stop doing",
@@ -595,6 +596,11 @@
       "label": "leave O C",
       "text": "「O を C のままにする」。alive と capable が C",
       "chapter": "sentence"
+     },
+     {
+      "label": "関係代名詞の後の挿入 some experts believe",
+      "text": "which some experts believe can leave … は which can leave … に some experts believe が挟まった形。「〜と一部の専門家は考える」",
+      "chapter": "relative"
      }
     ]
    },
@@ -1379,10 +1385,10 @@
       "ja": "新しい薬は"
      },
      {
-      "role": "M",
+      "role": "V",
       "en": "may therefore be used",
-      "ja": "そのため使われるかもしれない",
-      "note": "助動詞 + 受動態"
+      "ja": "(そのため)使われるかもしれない",
+      "note": "助動詞 + 受動態。therefore は文中に置かれた接続副詞"
      },
      {
       "role": "M",

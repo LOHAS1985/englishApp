@@ -88,22 +88,25 @@
     "chunks": [
      {
       "role": "M",
-      "en": "Why visit a building to borrow a book,",
-      "ja": "本を借りるためになぜ建物を訪れるのか",
-      "children": [
-       {
-        "role": "M",
-        "en": "Why visit a building",
-        "ja": "なぜ建物に行くのか",
-        "note": "Why + 原形の疑問文。「行く必要などない」の含み"
-       },
-       {
-        "role": "M",
-        "en": "to borrow a book",
-        "ja": "本を借りるために",
-        "note": "目的の不定詞"
-       }
-      ]
+      "en": "Why",
+      "ja": "なぜ"
+     },
+     {
+      "role": "V",
+      "en": "visit",
+      "ja": "訪れる",
+      "note": "主語・助動詞なしの原形。「行く必要などない」の含み"
+     },
+     {
+      "role": "O",
+      "en": "a building",
+      "ja": "建物を"
+     },
+     {
+      "role": "M",
+      "en": "to borrow a book,",
+      "ja": "本を借りるために",
+      "note": "目的の不定詞"
      },
      {
       "role": "挿入",
@@ -428,8 +431,8 @@
     ]
    },
    {
-    "en": "Some run classes in job skills and languages, and others offer quiet rooms where students can study, and people who do not borrow books are also welcome.",
-    "pattern": "SVO + SVO + SVC の重文",
+    "en": "Some run classes in job skills and languages, and others offer quiet rooms where students can study, and all of them welcome people who do not borrow books.",
+    "pattern": "SVO + SVO + SVO の重文",
     "chunks": [
      {
       "role": "S",
@@ -502,8 +505,19 @@
      },
      {
       "role": "S",
-      "en": "people who do not borrow books",
-      "ja": "本を借りない人も",
+      "en": "all of them",
+      "ja": "どの図書館も",
+      "note": "them = 前の Some と others を合わせた図書館"
+     },
+     {
+      "role": "V",
+      "en": "welcome",
+      "ja": "歓迎している"
+     },
+     {
+      "role": "O",
+      "en": "people who do not borrow books.",
+      "ja": "本を借りない人を",
       "children": [
        {
         "role": "M",
@@ -529,25 +543,10 @@
         ]
        }
       ]
-     },
-     {
-      "role": "V",
-      "en": "are",
-      "ja": "である"
-     },
-     {
-      "role": "M",
-      "en": "also",
-      "ja": "また"
-     },
-     {
-      "role": "C",
-      "en": "welcome.",
-      "ja": "歓迎される"
      }
     ],
-    "structure": "and が2回出て3つの文をつなぐ。Some ... others ... で図書館ごとの違いを示す。",
-    "ja": "職業技能や語学の講座を開く図書館もあれば、学生が勉強できる静かな部屋を設けるところもあり、本を借りない人も歓迎される。",
+    "structure": "and が2回出て3つの節をつなぐ。Some ... others ... で図書館ごとの違いを示し、最後の all of them でどの図書館にも共通する点をまとめる。",
+    "ja": "職業技能や語学の講座を開く図書館もあれば、学生が勉強できる静かな部屋を設けるところもあり、どの図書館も本を借りない人を歓迎している。",
     "points": [
      {
       "label": "Some ... others ...",
@@ -555,9 +554,9 @@
       "chapter": "pronoun"
      },
      {
-      "label": "welcome(形容詞)",
-      "text": "be welcome で「歓迎される」。受動態ではない",
-      "chapter": "adjective"
+      "label": "welcome(動詞)",
+      "text": "welcome O で「Oを歓迎する」。be welcome(歓迎される)の形容詞の用法と区別する",
+      "chapter": "verb"
      }
     ]
    },
@@ -702,7 +701,7 @@
     ]
    },
    {
-    "en": "Critics, however, question whether public money should be spent on services that private companies could provide, and the view on this point differs from person to person.",
+    "en": "Critics, however, question whether public money should be spent on services that private companies could provide, and opinions on this point differ from person to person.",
     "pattern": "SVO + SV の重文",
     "chunks": [
      {
@@ -780,8 +779,8 @@
      },
      {
       "role": "S",
-      "en": "the view on this point",
-      "ja": "この点についての見方は",
+      "en": "opinions on this point",
+      "ja": "この点についての意見は",
       "children": [
        {
         "role": "M",
@@ -792,7 +791,7 @@
      },
      {
       "role": "V",
-      "en": "differs",
+      "en": "differ",
       "ja": "異なる"
      },
      {
@@ -802,7 +801,7 @@
      }
     ],
     "structure": "question は「疑問視する」という他動詞で、目的語が whether 節。and の後は別の主語の文。",
-    "ja": "一方、批判派は民間企業でも提供できるサービスに公費を使うべきかどうかを疑問視しており、この点の見方は人によって異なる。",
+    "ja": "一方、批判派は民間企業でも提供できるサービスに公費を使うべきかどうかを疑問視しており、この点についての意見は人によって異なる。",
     "points": [
      {
       "label": "question whether",

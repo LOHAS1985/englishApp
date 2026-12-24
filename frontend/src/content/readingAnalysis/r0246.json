@@ -511,7 +511,7 @@
       ]
      }
     ],
-    "structure": "C の that 節の中に間接疑問、さらに if 節。if ... had been と would have で過去の事実の反対を仮定している。",
+    "structure": "C の that 節の中に間接疑問、さらに if 節。if ... had been と would have で過去の事実の反対を仮定している。1つの雲で「まく場合」と「まかない場合」を同時に試すことはできないので、効果を比べられない、という論理を読み取る。",
     "ja": "最大の問題は、種まきをしなかったら雲がどれほどの雨を降らせたかを、誰も確実には知りえないことだ。",
     "points": [
      {
@@ -523,10 +523,6 @@
       "label": "for certain",
       "text": "「確かに・確実に」。know とよく使う",
       "chapter": "preposition"
-     },
-     {
-      "label": "比較できない実験",
-      "text": "1つの雲は「まく場合」と「まかない場合」を同時に試せない、という論理を読み取る"
      }
     ]
    },
@@ -995,7 +991,7 @@
     ]
    },
    {
-    "en": "However, researchers emphasize that seeding cannot create clouds; it can only help clouds that already contain enough moisture to release it.",
+    "en": "However, researchers emphasize that seeding cannot create clouds; it can only help clouds that are already rich in moisture to release it.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -1015,8 +1011,8 @@
      },
      {
       "role": "O",
-      "en": "that seeding cannot create clouds; it can only help clouds that already contain enough moisture to release it.",
-      "ja": "種まきは雲を作れず、すでに十分な水分を含む雲がそれを放出するのを助けるだけだ、と",
+      "en": "that seeding cannot create clouds; it can only help clouds that are already rich in moisture to release it.",
+      "ja": "種まきは雲を作れず、すでに水分を豊富に含む雲がそれを放出するのを助けるだけだ、と",
       "children": [
        {
         "role": "接",
@@ -1051,13 +1047,13 @@
        },
        {
         "role": "O",
-        "en": "clouds that already contain enough moisture",
-        "ja": "十分な湿気をすでに持つ雲が",
+        "en": "clouds that are already rich in moisture",
+        "ja": "すでに水分を豊富に含む雲が",
         "children": [
          {
           "role": "M",
-          "en": "that already contain enough moisture",
-          "ja": "すでに水分を十分含む",
+          "en": "that are already rich in moisture",
+          "ja": "すでに水分に富んだ",
           "note": "clouds を限定",
           "children": [
            {
@@ -1067,13 +1063,19 @@
            },
            {
             "role": "V",
-            "en": "contain",
-            "ja": "含む"
+            "en": "are",
+            "ja": "である"
            },
            {
-            "role": "O",
-            "en": "enough moisture",
-            "ja": "十分な水分を"
+            "role": "M",
+            "en": "already",
+            "ja": "すでに"
+           },
+           {
+            "role": "C",
+            "en": "rich in moisture",
+            "ja": "水分に富んだ",
+            "note": "be rich in A で「A に富む」"
            }
           ]
          }
@@ -1089,7 +1091,7 @@
      }
     ],
     "structure": "セミコロンで2つの節を並べ、否定と限定を対にしている。help clouds ... to release it の O が長く、it は moisture。",
-    "ja": "ただし研究者は、種まきで雲を作ることはできず、すでに十分な水分を含む雲がその水分を放出するのを手助けできるだけだと強調している。",
+    "ja": "ただし研究者は、種まきで雲を作ることはできず、すでに水分を豊富に含む雲がその水分を放出するのを手助けできるだけだと強調している。",
     "points": [
      {
       "label": "セミコロン",
@@ -1105,6 +1107,11 @@
       "label": "only の限定",
       "text": "can only help は「助けるだけ」で、能力の限界を示す",
       "chapter": "adverb"
+     },
+     {
+      "label": "be rich in A",
+      "text": "「A に富む、A をたっぷり含む」。in の後に中身を置く",
+      "chapter": "adjective"
      }
     ]
    }
@@ -1276,9 +1283,10 @@
       ]
      },
      {
-      "role": "S",
+      "role": "M",
       "en": "there",
-      "ja": "(存在を表す there)"
+      "ja": "(存在を表す there)",
+      "note": "誘導副詞の there（主語ではない。訳さない）"
      },
      {
       "role": "V",
@@ -1286,7 +1294,7 @@
       "ja": "ある"
      },
      {
-      "role": "C",
+      "role": "S",
       "en": "questions about whether it could build up in soil and water over many years.",
       "ja": "長年の間に土や水に蓄積しないかという疑問が",
       "children": [
@@ -1451,8 +1459,14 @@
         "note": "that 省略",
         "children": [
          {
+          "role": "M",
+          "en": "there",
+          "ja": "(存在を表す)",
+          "note": "誘導副詞の there（主語ではない。訳さない）"
+         },
+         {
           "role": "V",
-          "en": "there is",
+          "en": "is",
           "ja": "ある"
          },
          {
@@ -1485,8 +1499,9 @@
       "chapter": "adjective"
      },
      {
-      "label": "引用符の \"steals\"",
-      "text": "比喩的な言い方、または相手の表現をそのまま引いて距離を置いている"
+      "label": "引用符付きの動詞 \"steals\"",
+      "text": "steals は「盗む」。主語 seeding が単数なので -s。引用符で、近隣地域の言い分をそのまま引いた比喩だと示している",
+      "chapter": "verb"
      }
     ]
    }

@@ -1131,7 +1131,7 @@
    },
    {
     "en": "Newly elected members also depend heavily on staff and lobbyists, who keep the institutional memory when the politicians themselves cannot.",
-    "pattern": "第1文型(SV)",
+    "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "S",
@@ -1153,80 +1153,70 @@
      },
      {
       "role": "V",
-      "en": "depend",
-      "ja": "頼る"
-     },
-     {
-      "role": "M",
-      "en": "heavily",
-      "ja": "大きく"
-     },
-     {
-      "role": "M",
-      "en": "on staff and lobbyists, who keep the institutional memory when the politicians themselves cannot.",
-      "ja": "政治家自身にできないとき、組織の記憶を保つ職員やロビイストに",
+      "en": "depend heavily on",
+      "ja": "大きく頼る",
+      "note": "depend on = 頼る。間に副詞 heavily(大きく)が入った形",
       "children": [
        {
-        "role": "接",
-        "en": "on",
-        "ja": "〜に",
-        "note": "depend on の on"
+        "role": "M",
+        "en": "heavily",
+        "ja": "大きく"
+       }
+      ]
+     },
+     {
+      "role": "O",
+      "en": "staff and lobbyists,",
+      "ja": "職員とロビイストに"
+     },
+     {
+      "role": "M",
+      "en": "who keep the institutional memory when the politicians themselves cannot.",
+      "ja": "組織の記憶を担う",
+      "note": "staff and lobbyists を補足する非制限用法の関係代名詞節",
+      "children": [
+       {
+        "role": "S",
+        "en": "who",
+        "ja": "その人々は"
+       },
+       {
+        "role": "V",
+        "en": "keep",
+        "ja": "保つ"
        },
        {
         "role": "O",
-        "en": "staff and lobbyists",
-        "ja": "職員とロビイスト"
+        "en": "the institutional memory",
+        "ja": "組織に蓄積された知識を"
        },
        {
         "role": "M",
-        "en": "who keep the institutional memory when the politicians themselves cannot",
-        "ja": "組織の記憶を担う",
-        "note": "staff and lobbyists を補足する関係代名詞節",
+        "en": "when the politicians themselves cannot",
+        "ja": "政治家自身にはそれができないときに",
         "children": [
          {
+          "role": "接",
+          "en": "when",
+          "ja": "〜するとき"
+         },
+         {
           "role": "S",
-          "en": "who",
-          "ja": "その人々は"
+          "en": "the politicians themselves",
+          "ja": "政治家本人が"
          },
          {
           "role": "V",
-          "en": "keep",
-          "ja": "保つ"
-         },
-         {
-          "role": "O",
-          "en": "the institutional memory",
-          "ja": "組織に蓄積された知識を"
-         },
-         {
-          "role": "M",
-          "en": "when the politicians themselves cannot",
-          "ja": "政治家自身にはそれができないときに",
-          "children": [
-           {
-            "role": "接",
-            "en": "when",
-            "ja": "〜するとき"
-           },
-           {
-            "role": "S",
-            "en": "the politicians themselves",
-            "ja": "政治家本人が"
-           },
-           {
-            "role": "V",
-            "en": "cannot",
-            "ja": "できない",
-            "note": "後ろの keep it が省略"
-           }
-          ]
+          "en": "cannot",
+          "ja": "できない",
+          "note": "後ろの keep it が省略"
          }
         ]
        }
       ]
      }
     ],
-    "structure": "depend (heavily) on A が骨格。コンマの後の who は A を補足し、cannot の後には keep the institutional memory を補う。",
+    "structure": "depend (heavily) on A が骨格で、depend on をひとまとまりの動詞、A(staff and lobbyists)を目的語と考える。コンマの後の who は A を補足し、cannot の後には keep the institutional memory を補う。",
     "ja": "また、当選したての議員は職員やロビイストに大きく頼る。政治家自身には保てない組織の記憶を、彼らが引き継ぐのである。",
     "points": [
      {
@@ -1342,9 +1332,10 @@
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "Thus",
-      "ja": "したがって"
+      "ja": "したがって",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -1430,7 +1421,7 @@
      },
      {
       "label": "形容詞 + for A to do",
-      "text": "A が do するのが〜。see の目的語は主語の that(形)",
+      "text": "A が do するのが〜。see の意味上の目的語は関係代名詞 that（= one = form）",
       "chapter": "infinitive"
      }
     ]
@@ -1987,13 +1978,21 @@
     ]
    },
    {
-    "en": "These results take years to show, and researchers still disagree about how to measure them.",
+    "en": "The effects of such reforms take years to show, and researchers still disagree about how to measure them.",
     "pattern": "SVO + SV(重文)",
     "chunks": [
      {
       "role": "S",
-      "en": "These results",
-      "ja": "こうした成果は"
+      "en": "The effects of such reforms",
+      "ja": "こうした改革の効果は",
+      "children": [
+       {
+        "role": "M",
+        "en": "of such reforms",
+        "ja": "こうした改革の",
+        "note": "前の文の選挙運動の規則の強化や予備選挙の開放を指す"
+       }
+      ]
      },
      {
       "role": "V",
@@ -2053,13 +2052,13 @@
         "role": "O",
         "en": "them",
         "ja": "それらを",
-        "note": "These results を指す"
+        "note": "The effects of such reforms を指す"
        }
       ]
      }
     ],
     "structure": "take + 時間 + to do(〜するのに時間がかかる)の文と、disagree about の文が and で並ぶ。",
-    "ja": "こうした効果が現れるには何年もかかり、研究者の間ではその測り方についてもまだ意見が一致していない。",
+    "ja": "こうした改革の効果が現れるには何年もかかり、研究者の間ではその測り方についてもまだ意見が一致していない。",
     "points": [
      {
       "label": "it takes と同じ take",

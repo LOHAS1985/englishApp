@@ -36,7 +36,7 @@
      }
     ],
     "structure": "For + 期間 + 過去形。「以前はそうだった」と述べ、後の段落の変化につなげる。",
-    "ja": "何十年もの間、多くのメーカーは「ジャスト・イン・タイム」の原則に従ってきた。",
+    "ja": "何十年もの間、多くのメーカーは「ジャスト・イン・タイム」の原則に従っていた。",
     "points": [
      {
       "label": "過去形と for",
@@ -276,7 +276,7 @@
    },
    {
     "en": "When a single supplier stopped, an entire production line could come to a halt within days.",
-    "pattern": "第3文型(SVO)",
+    "pattern": "第1文型(SV)",
     "chunks": [
      {
       "role": "M",
@@ -307,13 +307,14 @@
      },
      {
       "role": "V",
-      "en": "could come to",
-      "ja": "至ることがありえた"
+      "en": "could come",
+      "ja": "至りえた"
      },
      {
-      "role": "O",
-      "en": "a halt",
-      "ja": "停止に"
+      "role": "M",
+      "en": "to a halt",
+      "ja": "停止に",
+      "note": "come to a halt で「停止する」。come は自動詞で to a halt は前置詞句"
      },
      {
       "role": "M",
@@ -387,7 +388,7 @@
      {
       "label": "just in case",
       "text": "「念のため」。just in time をもじった表現",
-      "chapter": "conjunction"
+      "chapter": "noun"
      },
      {
       "label": "過去分詞の補足",
@@ -1649,9 +1650,15 @@
         "ja": "効率をすっかり手放すことではなく",
         "children": [
          {
+          "role": "接",
+          "en": "not",
+          "ja": "〜ではなく",
+          "note": "not A but B の not"
+         },
+         {
           "role": "V",
-          "en": "not to abandon",
-          "ja": "捨てないこと"
+          "en": "to abandon",
+          "ja": "捨てること"
          },
          {
           "role": "O",
@@ -1670,6 +1677,12 @@
         "en": "but to identify the few components whose loss would be most damaging",
         "ja": "失えば最も打撃となる少数の部品を見極めること",
         "children": [
+         {
+          "role": "接",
+          "en": "but",
+          "ja": "そうではなく",
+          "note": "not A but B の but"
+         },
          {
           "role": "V",
           "en": "to identify",
@@ -1693,7 +1706,7 @@
       ]
      }
     ],
-    "structure": "補語が not to A but to B。B の components に whose 節が付く。whose loss は「その部品の喪失」。",
+    "structure": "補語が not to A but to B(A することではなく B すること)。not は to abandon を打ち消すのではなく、but と組んで2つの不定詞を対比する。B の components に whose 節が付く。whose loss は「その部品の喪失」。",
     "ja": "多くの場合、正しい答えは効率を完全に捨てることではなく、失うと最も大きな打撃となる少数の部品を見極めることである。",
     "points": [
      {

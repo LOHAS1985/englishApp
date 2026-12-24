@@ -304,23 +304,25 @@
      },
      {
       "label": "短文の効果",
-      "text": "次の文の歴史的な例を目立たせる"
+      "text": "次の文の歴史的な例を目立たせる",
+      "chapter": "sentence"
      }
     ]
    },
    {
-    "en": "Thinkers in several centuries have proposed guaranteed incomes, and in the 1970s, a small town in Canada tested a similar program that gave payments to low-income families for several years.",
+    "en": "Thinkers over several centuries have proposed guaranteed incomes, and in the 1970s, a small town in Canada tested a similar program that gave payments to low-income families for several years.",
     "pattern": "SVO + SVO(重文)",
     "chunks": [
      {
       "role": "S",
-      "en": "Thinkers in several centuries",
-      "ja": "数世紀にわたる思想家たちは",
+      "en": "Thinkers over several centuries",
+      "ja": "何世紀にもわたる思想家たちは",
       "children": [
        {
         "role": "M",
-        "en": "in several centuries",
-        "ja": "いくつもの世紀の"
+        "en": "over several centuries",
+        "ja": "何世紀にもわたって",
+        "note": "Thinkers を後ろから修飾。over は期間全体にわたることを表す"
        }
       ]
      },
@@ -422,6 +424,11 @@
       "label": "low-income",
       "text": "ハイフンで結んで名詞の前に置く形容詞",
       "chapter": "adjective"
+     },
+     {
+      "label": "期間の over",
+      "text": "over several centuries は「何世紀にもわたって」。in several centuries は「数世紀のうちに・数世紀後に」と読まれやすい",
+      "chapter": "preposition"
      }
     ]
    }

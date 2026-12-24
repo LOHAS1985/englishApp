@@ -356,7 +356,7 @@
     ]
    },
    {
-    "en": "A visitor to a science museum may be encouraged to touch a model rather than simply look at it, so that the idea may stay in memory longer.",
+    "en": "A visitor to a science museum may be encouraged to touch a model rather than simply look at it, so that what they learn may stay in memory longer.",
     "pattern": "第2文型(SVC)(encourage O to do の受動態)",
     "chunks": [
      {
@@ -402,8 +402,8 @@
      },
      {
       "role": "M",
-      "en": "so that the idea may stay in memory longer.",
-      "ja": "内容がより長く記憶に残るように",
+      "en": "so that what they learn may stay in memory longer.",
+      "ja": "学んだことがより長く記憶に残るように",
       "children": [
        {
         "role": "接",
@@ -413,8 +413,28 @@
        },
        {
         "role": "S",
-        "en": "the idea",
-        "ja": "その考えが"
+        "en": "what they learn",
+        "ja": "学んだことが",
+        "note": "what 節が so that 節の主語",
+        "children": [
+         {
+          "role": "O",
+          "en": "what",
+          "ja": "〜こと",
+          "note": "learn の目的語"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "来館者が",
+          "note": "a visitor を受ける they"
+         },
+         {
+          "role": "V",
+          "en": "learn",
+          "ja": "学ぶ"
+         }
+        ]
        },
        {
         "role": "V",
@@ -434,8 +454,8 @@
       ]
      }
     ],
-    "structure": "be encouraged to A rather than B の形。so that ... may は目的。",
-    "ja": "科学博物館の来館者は、内容がより長く記憶に残るように、模型をただ眺めるのではなく触ってみるよう促されることがある。",
+    "structure": "be encouraged to A rather than B の形。so that ... may は目的で、その主語は what they learn(学んだこと)。",
+    "ja": "科学博物館の来館者は、学んだことがより長く記憶に残るように、模型をただ眺めるのではなく触ってみるよう促されることがある。",
     "points": [
      {
       "label": "rather than + 原形",
@@ -691,7 +711,7 @@
     ]
    },
    {
-    "en": "Visitors who are interested are more likely to remember what they see, and so they are more likely to take away what they learn.",
+    "en": "Visitors who are interested are more likely to remember what they see, and so engagement can support learning rather than replace it.",
     "pattern": "SVO + SVO の重文",
     "chunks": [
      {
@@ -759,40 +779,45 @@
      },
      {
       "role": "S",
-      "en": "they",
-      "ja": "彼らは"
+      "en": "engagement",
+      "ja": "関わることは"
      },
      {
       "role": "V",
-      "en": "are more likely to take away",
-      "ja": "持ち帰る可能性がより高い"
+      "en": "can support",
+      "ja": "支えうる"
      },
      {
       "role": "O",
-      "en": "what they learn.",
-      "ja": "学んだことを",
+      "en": "learning",
+      "ja": "学びを"
+     },
+     {
+      "role": "M",
+      "en": "rather than replace it.",
+      "ja": "それに代わるのではなく",
       "children": [
        {
-        "role": "O",
-        "en": "what",
-        "ja": "〜こと",
-        "note": "learn の目的語"
-       },
-       {
-        "role": "S",
-        "en": "they",
-        "ja": "彼らが"
+        "role": "接",
+        "en": "rather than",
+        "ja": "〜ではなく"
        },
        {
         "role": "V",
-        "en": "learn",
-        "ja": "学ぶ"
+        "en": "replace",
+        "ja": "代わる"
+       },
+       {
+        "role": "O",
+        "en": "it",
+        "ja": "それ(学び)に",
+        "note": "it = learning"
        }
       ]
      }
     ],
-    "structure": "be more likely to do が2回繰り返される。what節はそれぞれの目的語。",
-    "ja": "興味を持った来館者は見たものを覚えていやすく、そのため学んだことを持ち帰りやすい。",
+    "structure": "前半は be more likely to do で、what 節が remember の目的語。and so の後は engagement が主語で、rather than が support と replace を対比する。",
+    "ja": "興味を持った来館者は見たものを覚えていやすく、そのため、関わることは学びに代わるのではなく学びを支えうる。",
     "points": [
      {
       "label": "what 節(関係代名詞)",
@@ -800,9 +825,9 @@
       "chapter": "relative"
      },
      {
-      "label": "take away",
-      "text": "ここでは「(知識として)持ち帰る」",
-      "chapter": "verb"
+      "label": "rather than + 原形",
+      "text": "can support ... rather than replace で、助動詞の後の原形どうしを並べる",
+      "chapter": "comparison"
      }
     ]
    },

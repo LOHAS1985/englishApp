@@ -1219,7 +1219,7 @@
     ]
    },
    {
-    "en": "Brain scans have also shown that handwriting activates areas of the brain involved in learning more strongly than typing does.",
+    "en": "Brain scans have also shown that handwriting, more than typing, strongly activates areas of the brain involved in learning.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -1235,8 +1235,8 @@
      },
      {
       "role": "O",
-      "en": "that handwriting activates areas of the brain involved in learning more strongly than typing does.",
-      "ja": "手書きはタイピングよりも、学習に関わる脳の領域を強く活性化させる、と",
+      "en": "that handwriting, more than typing, strongly activates areas of the brain involved in learning.",
+      "ja": "手書きはタイピング以上に、学習に関わる脳の領域を強く活性化させる、と",
       "children": [
        {
         "role": "接",
@@ -1247,6 +1247,30 @@
         "role": "S",
         "en": "handwriting",
         "ja": "手書きは"
+       },
+       {
+        "role": "M",
+        "en": "more than typing,",
+        "ja": "タイピング以上に",
+        "note": "主語と動詞の間に割り込んだ比較の句",
+        "children": [
+         {
+          "role": "接",
+          "en": "than",
+          "ja": "〜よりも"
+         },
+         {
+          "role": "S",
+          "en": "typing",
+          "ja": "タイピング"
+         }
+        ]
+       },
+       {
+        "role": "M",
+        "en": "strongly",
+        "ja": "強く",
+        "note": "activates を修飾"
        },
        {
         "role": "V",
@@ -1265,50 +1289,22 @@
           "note": "areas を後ろから修飾する過去分詞"
          }
         ]
-       },
-       {
-        "role": "M",
-        "en": "more strongly",
-        "ja": "より強く"
-       },
-       {
-        "role": "M",
-        "en": "than typing does",
-        "ja": "タイピングがするよりも",
-        "children": [
-         {
-          "role": "接",
-          "en": "than",
-          "ja": "〜よりも"
-         },
-         {
-          "role": "S",
-          "en": "typing",
-          "ja": "タイピングが"
-         },
-         {
-          "role": "V",
-          "en": "does",
-          "ja": "する",
-          "note": "does = activates them"
-         }
-        ]
        }
       ]
      }
     ],
-    "structure": "more strongly は involved ではなく activates を修飾する。文末の typing does とセットで比較になる。",
-    "ja": "脳の画像からも、手書きはタイピングよりも、学習に関わる脳の領域を強く活性化させることが分かっている。",
+    "structure": "that 節の骨格は handwriting strongly activates areas。コンマで挟まれた more than typing は主語と動詞の間に割り込み、「タイピングよりも」と比べる相手を示す。involved in learning は areas を後ろから修飾する過去分詞。",
+    "ja": "脳の画像からも、手書きはタイピング以上に、学習に関わる脳の領域を強く活性化させることが分かっている。",
     "points": [
      {
-      "label": "修飾先の見きわめ",
-      "text": "「学習により強く関わる」と読まず、than typing does に注目して「より強く活性化する」と読む",
-      "chapter": "adverb"
+      "label": "割り込みの比較句",
+      "text": "S, more than A, V ... で「A 以上に S が V する」。コンマの間を飛ばすと骨格が見える",
+      "chapter": "comparison"
      },
      {
-      "label": "代動詞 does",
-      "text": "typing does = typing activates those areas",
-      "chapter": "verb"
+      "label": "過去分詞の後置修飾",
+      "text": "areas of the brain involved in learning = 学習に関わる脳の領域",
+      "chapter": "participle"
      }
     ]
    },
@@ -1752,7 +1748,7 @@
     ]
    },
    {
-    "en": "Some educators also point out that handwriting remains necessary in certain situations, such as many school examinations, filling in forms, and writing personal cards and letters.",
+    "en": "Some educators also point out that handwriting remains necessary in certain situations, such as taking school examinations, filling in forms, and writing personal cards and letters.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -1772,8 +1768,8 @@
      },
      {
       "role": "O",
-      "en": "that handwriting remains necessary in certain situations, such as many school examinations, filling in forms, and writing personal cards and letters.",
-      "ja": "手書きは、多くの学校の試験、書類への記入、個人的なカードや手紙を書くことなど、ある種の場面では依然必要だ、と",
+      "en": "that handwriting remains necessary in certain situations, such as taking school examinations, filling in forms, and writing personal cards and letters.",
+      "ja": "手書きは、学校の試験を受けること、書類への記入、個人的なカードや手紙を書くことなど、ある種の場面では依然必要だ、と",
       "children": [
        {
         "role": "接",
@@ -1802,15 +1798,15 @@
        },
        {
         "role": "M",
-        "en": "such as many school examinations, filling in forms, and writing personal cards and letters",
+        "en": "such as taking school examinations, filling in forms, and writing personal cards and letters",
         "ja": "たとえば〜のような",
         "note": "situations の具体例が3つ",
         "children": [
          {
           "role": "M",
-          "en": "many school examinations",
-          "ja": "多くの学校の試験",
-          "note": "名詞"
+          "en": "taking school examinations",
+          "ja": "学校の試験を受けること",
+          "note": "動名詞句"
          },
          {
           "role": "M",
@@ -1829,8 +1825,8 @@
       ]
      }
     ],
-    "structure": "that 節は S remain C。such as 以下は A(名詞), B(動名詞), and C(動名詞)の3つの例。",
-    "ja": "さらに、多くの学校の試験、書類の記入、個人的なカードや手紙を書くときなど、手書きが今も必要な場面があると指摘する教育者もいる。",
+    "structure": "that 節は S remain C。such as 以下は A, B, and C の3つの例で、どれも動名詞句(taking ..., filling ..., writing ...)にそろえてある。",
+    "ja": "さらに、学校の試験を受けるとき、書類に記入するとき、個人的なカードや手紙を書くときなど、手書きが今も必要な場面があると指摘する教育者もいる。",
     "points": [
      {
       "label": "remain + 形容詞",
@@ -1840,6 +1836,11 @@
      {
       "label": "fill in",
       "text": "「(用紙に)記入する」。such as の後ろなので filling と動名詞になる",
+      "chapter": "gerund"
+     },
+     {
+      "label": "並列の形をそろえる",
+      "text": "A, B, and C で並べる語句は同じ形にする。ここは3つとも動名詞句",
       "chapter": "gerund"
      }
     ]

@@ -83,6 +83,178 @@
     ]
    },
    {
+    "en": "People tend to remember music from their teenage years and early twenties especially well, a period when many important life events occur.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "People",
+      "ja": "人々は"
+     },
+     {
+      "role": "V",
+      "en": "tend to remember",
+      "ja": "覚えている傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "music from their teenage years and early twenties",
+      "ja": "十代や20代前半の音楽を",
+      "children": [
+       {
+        "role": "M",
+        "en": "from their teenage years and early twenties",
+        "ja": "十代と20代初めの頃の",
+        "note": "music の時期を示す"
+       }
+      ]
+     },
+     {
+      "role": "M",
+      "en": "especially well,",
+      "ja": "とりわけよく"
+     },
+     {
+      "role": "同格",
+      "en": "a period when many important life events occur.",
+      "ja": "それは人生の大切な出来事が多く起こる時期である",
+      "note": "前の時期の言い換え",
+      "children": [
+       {
+        "role": "M",
+        "en": "when many important life events occur",
+        "ja": "重要な出来事が多く起こる",
+        "note": "関係副詞節。a period を修飾",
+        "children": [
+         {
+          "role": "接",
+          "en": "when",
+          "ja": "その時に"
+         },
+         {
+          "role": "S",
+          "en": "many important life events",
+          "ja": "多くの大事な人生の出来事が"
+         },
+         {
+          "role": "V",
+          "en": "occur",
+          "ja": "起こる"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "tend to do の文。especially well は remember にかかる。コンマの後の a period は、teenage years and early twenties をまとめて言い換える同格。",
+    "ja": "人は、人生の重要な出来事が多く起こる十代や20代前半に聴いた音楽を、とりわけよく覚えている傾向がある。",
+    "points": [
+     {
+      "label": "関係副詞 when",
+      "text": "先行詞が時を表す a period なので when。in which に置き換えられる",
+      "chapter": "relative"
+     },
+     {
+      "label": "especially well",
+      "text": "well(よく)をさらに especially(特に)が修飾。副詞を副詞が強める",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists call this pattern the reminiscence bump.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "call",
+      "ja": "呼ぶ"
+     },
+     {
+      "role": "O",
+      "en": "this pattern",
+      "ja": "この傾向を",
+      "note": "前の文の「10代〜20代前半の音楽を特によく覚えている」傾向"
+     },
+     {
+      "role": "C",
+      "en": "the reminiscence bump.",
+      "ja": "レミニセンス・バンプと",
+      "note": "O の名前を示す補語"
+     }
+    ],
+    "structure": "call O C で「O を C と呼ぶ」。this pattern(O)= the reminiscence bump(C)の関係が成り立つ。this pattern は直前の文の内容を指す。",
+    "ja": "心理学者はこの傾向を「レミニセンス・バンプ」と呼んでいる。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "「O を C と呼ぶ」。O = C の関係になる第5文型。名前を紹介するときの定番",
+      "chapter": "sentence"
+     },
+     {
+      "label": "this + 名詞で前を受ける",
+      "text": "this pattern は直前の文で述べた傾向をまとめて指す。指す内容を前の文で確かめる",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "This effect has been observed in studies of people from many different cultures.",
+    "pattern": "第1文型(SV)の受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This effect",
+      "ja": "この効果は",
+      "note": "前の文の the reminiscence bump を指す"
+     },
+     {
+      "role": "V",
+      "en": "has been observed",
+      "ja": "確かめられてきた",
+      "note": "現在完了の受動態"
+     },
+     {
+      "role": "M",
+      "en": "in studies of people from many different cultures.",
+      "ja": "さまざまな文化の人々を対象にした研究で",
+      "children": [
+       {
+        "role": "M",
+        "en": "of people",
+        "ja": "人々についての",
+        "note": "studies を後ろから修飾"
+       },
+       {
+        "role": "M",
+        "en": "from many different cultures",
+        "ja": "さまざまな文化の",
+        "note": "people を後ろから修飾"
+       }
+      ]
+     }
+    ],
+    "structure": "S + have been + 過去分詞(受動態の現在完了)+ 場所の M。行為者(研究者)は言わなくても分かるので by 句がない。",
+    "ja": "この効果は、さまざまな文化の人々を対象にした研究で確かめられている。",
+    "points": [
+     {
+      "label": "現在完了の受動態",
+      "text": "has been observed で「(これまでに)観察されてきた」。have been + 過去分詞の形",
+      "chapter": "voice"
+     },
+     {
+      "label": "this + 名詞で前を受ける",
+      "text": "This effect は直前の文の the reminiscence bump を言い換えて指す",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
     "en": "Scientists have long been interested in the strong connection between music and memory, and recent research suggests that this connection may help people with memory problems.",
     "pattern": "SVO + SVO(重文)",
     "chunks": [
@@ -173,161 +345,6 @@
       "label": "人を助けるの help",
       "text": "help people は「人々の役に立つ」。後ろに不定詞がなくても目的語だけで成り立つ",
       "chapter": "verb"
-     }
-    ]
-   },
-   {
-    "en": "This phenomenon is so common that psychologists have given it a name: the reminiscence bump.",
-    "pattern": "第2文型(SVC)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "This phenomenon",
-      "ja": "この現象は"
-     },
-     {
-      "role": "V",
-      "en": "is",
-      "ja": "〜である"
-     },
-     {
-      "role": "C",
-      "en": "so common that psychologists have given it a name: the reminiscence bump.",
-      "ja": "とてもよくあることなので、心理学者は「レミニセンス・バンプ」という名前を付けた",
-      "children": [
-       {
-        "role": "M",
-        "en": "that psychologists have given it a name: the reminiscence bump",
-        "ja": "そのため心理学者が名前を付けた",
-        "note": "so ... that の結果節",
-        "children": [
-         {
-          "role": "接",
-          "en": "that",
-          "ja": "〜ほど・その結果"
-         },
-         {
-          "role": "S",
-          "en": "psychologists",
-          "ja": "心理学者は"
-         },
-         {
-          "role": "V",
-          "en": "have given",
-          "ja": "与えた"
-         },
-         {
-          "role": "O1",
-          "en": "it",
-          "ja": "それに"
-         },
-         {
-          "role": "O2",
-          "en": "a name",
-          "ja": "名前を"
-         },
-         {
-          "role": "同格",
-          "en": "the reminiscence bump",
-          "ja": "レミニセンス・バンプという",
-          "note": "コロンの後で name の中身を示す"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "so + 形容詞 + that S V は「とても〜なので…」。コロン以下の the reminiscence bump は、直前の a name の具体的な中身。",
-    "ja": "この現象はとてもよく起こるため、心理学者は「レミニセンス・バンプ」という名前を付けている。",
-    "points": [
-     {
-      "label": "so ... that 構文",
-      "text": "前半の程度が原因で後半の結果になる。it は this phenomenon",
-      "chapter": "conjunction"
-     },
-     {
-      "label": "give O1 O2",
-      "text": "give it a name は「それに名前を与える」の第4文型",
-      "chapter": "sentence"
-     }
-    ]
-   },
-   {
-    "en": "People tend to remember music from their teenage years and early twenties especially well, a period when many important life events occur.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "People",
-      "ja": "人々は"
-     },
-     {
-      "role": "V",
-      "en": "tend to remember",
-      "ja": "覚えている傾向がある"
-     },
-     {
-      "role": "O",
-      "en": "music from their teenage years and early twenties",
-      "ja": "十代や20代前半の音楽を",
-      "children": [
-       {
-        "role": "M",
-        "en": "from their teenage years and early twenties",
-        "ja": "十代と20代初めの頃の",
-        "note": "music の時期を示す"
-       }
-      ]
-     },
-     {
-      "role": "M",
-      "en": "especially well,",
-      "ja": "とりわけよく"
-     },
-     {
-      "role": "同格",
-      "en": "a period when many important life events occur.",
-      "ja": "それは人生の大切な出来事が多く起こる時期である",
-      "note": "前の時期の言い換え",
-      "children": [
-       {
-        "role": "M",
-        "en": "when many important life events occur",
-        "ja": "重要な出来事が多く起こる",
-        "note": "関係副詞節。a period を修飾",
-        "children": [
-         {
-          "role": "接",
-          "en": "when",
-          "ja": "その時に"
-         },
-         {
-          "role": "S",
-          "en": "many important life events",
-          "ja": "多くの大事な人生の出来事が"
-         },
-         {
-          "role": "V",
-          "en": "occur",
-          "ja": "起こる"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "tend to do の文。especially well は remember にかかる。コンマの後の a period は、teenage years and early twenties をまとめて言い換える同格。",
-    "ja": "人は、人生の重要な出来事が多く起こる十代や20代前半に聴いた音楽を、とりわけよく覚えている傾向がある。",
-    "points": [
-     {
-      "label": "関係副詞 when",
-      "text": "先行詞が時を表す a period なので when。in which に置き換えられる",
-      "chapter": "relative"
-     },
-     {
-      "label": "especially well",
-      "text": "well(よく)をさらに especially(特に)が修飾。副詞を副詞が強める",
-      "chapter": "adverb"
      }
     ]
    }
@@ -539,95 +556,6 @@
     ]
    },
    {
-    "en": "Brain-imaging studies have also shown that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Brain-imaging studies",
-      "ja": "脳の画像研究は"
-     },
-     {
-      "role": "V",
-      "en": "have also shown",
-      "ja": "また示している"
-     },
-     {
-      "role": "O",
-      "en": "that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
-      "ja": "聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的影響を受けていないと",
-      "children": [
-       {
-        "role": "接",
-        "en": "that",
-        "ja": "〜ということ"
-       },
-       {
-        "role": "S",
-        "en": "some regions that process familiar music",
-        "ja": "なじみの音楽を処理する一部の領域は",
-        "children": [
-         {
-          "role": "M",
-          "en": "that process familiar music",
-          "ja": "聞き慣れた音楽を処理する",
-          "note": "主格の関係代名詞節",
-          "children": [
-           {
-            "role": "V",
-            "en": "process",
-            "ja": "処理する"
-           },
-           {
-            "role": "O",
-            "en": "familiar music",
-            "ja": "なじみの音楽を"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "role": "V",
-        "en": "are",
-        "ja": "〜である"
-       },
-       {
-        "role": "C",
-        "en": "relatively unaffected",
-        "ja": "比較的影響を受けていない"
-       },
-       {
-        "role": "M",
-        "en": "in the early stages of Alzheimer's disease",
-        "ja": "アルツハイマー病の初期の段階では",
-        "children": [
-         {
-          "role": "M",
-          "en": "of Alzheimer's disease",
-          "ja": "アルツハイマー病の"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "show + that 節。that 節の中でさらに that(関係代名詞)が regions を説明するので、that が2回出る。最初の that は接続詞、次は関係代名詞。",
-    "ja": "脳画像の研究でも、聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的損なわれにくいことが示されている。",
-    "points": [
-     {
-      "label": "接続詞の that と関係代名詞の that",
-      "text": "前者は後ろに完全な文、後者は主語が欠けた形になる",
-      "chapter": "relative"
-     },
-     {
-      "label": "unaffected",
-      "text": "un + affected で「影響を受けていない」。分詞由来の形容詞",
-      "chapter": "adjective"
-     }
-    ]
-   },
-   {
     "en": "Music also has a regular rhythm and structure, which makes it easier for the brain to predict what comes next.",
     "pattern": "第3文型(SVO)",
     "chunks": [
@@ -824,6 +752,95 @@
       "label": "the same words spoken",
       "text": "spoken は過去分詞で「話された」。述語動詞ではない",
       "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Brain-imaging studies have also shown that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Brain-imaging studies",
+      "ja": "脳の画像研究は"
+     },
+     {
+      "role": "V",
+      "en": "have also shown",
+      "ja": "また示している"
+     },
+     {
+      "role": "O",
+      "en": "that some regions that process familiar music are relatively unaffected in the early stages of Alzheimer's disease.",
+      "ja": "聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的影響を受けていないと",
+      "children": [
+       {
+        "role": "接",
+        "en": "that",
+        "ja": "〜ということ"
+       },
+       {
+        "role": "S",
+        "en": "some regions that process familiar music",
+        "ja": "なじみの音楽を処理する一部の領域は",
+        "children": [
+         {
+          "role": "M",
+          "en": "that process familiar music",
+          "ja": "聞き慣れた音楽を処理する",
+          "note": "主格の関係代名詞節",
+          "children": [
+           {
+            "role": "V",
+            "en": "process",
+            "ja": "処理する"
+           },
+           {
+            "role": "O",
+            "en": "familiar music",
+            "ja": "なじみの音楽を"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "role": "V",
+        "en": "are",
+        "ja": "〜である"
+       },
+       {
+        "role": "C",
+        "en": "relatively unaffected",
+        "ja": "比較的影響を受けていない"
+       },
+       {
+        "role": "M",
+        "en": "in the early stages of Alzheimer's disease",
+        "ja": "アルツハイマー病の初期の段階では",
+        "children": [
+         {
+          "role": "M",
+          "en": "of Alzheimer's disease",
+          "ja": "アルツハイマー病の"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "show + that 節。that 節の中でさらに that(関係代名詞)が regions を説明するので、that が2回出る。最初の that は接続詞、次は関係代名詞。",
+    "ja": "脳画像の研究でも、聞き慣れた音楽を処理する一部の領域は、アルツハイマー病の初期段階では比較的損なわれにくいことが示されている。",
+    "points": [
+     {
+      "label": "接続詞の that と関係代名詞の that",
+      "text": "前者は後ろに完全な文、後者は主語が欠けた形になる",
+      "chapter": "relative"
+     },
+     {
+      "label": "unaffected",
+      "text": "un + affected で「影響を受けていない」。分詞由来の形容詞",
+      "chapter": "adjective"
      }
     ]
    }
@@ -1408,8 +1425,8 @@
     "ja": "気分の改善は一時的なことが多く、音楽は病気が脳に与える損傷を元に戻すことはできない。",
     "points": [
      {
-      "label": "cause A to B の形",
-      "text": "cause damage to the brain は「脳に損傷を与える」",
+      "label": "cause damage to 〜",
+      "text": "「〜に損害を与える」。to の後は損害を受けるもの",
       "chapter": "verb"
      },
      {

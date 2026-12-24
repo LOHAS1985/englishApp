@@ -149,54 +149,6 @@
     ]
    },
    {
-    "en": "However, many nutrition scientists are critical of the concept.",
-    "pattern": "第2文型(SVC)",
-    "chunks": [
-     {
-      "role": "M",
-      "en": "However,",
-      "ja": "しかし、"
-     },
-     {
-      "role": "S",
-      "en": "many nutrition scientists",
-      "ja": "多くの栄養学者は"
-     },
-     {
-      "role": "V",
-      "en": "are",
-      "ja": "である"
-     },
-     {
-      "role": "C",
-      "en": "critical of the concept.",
-      "ja": "この考え方に批判的",
-      "children": [
-       {
-        "role": "M",
-        "en": "of the concept",
-        "ja": "その概念に対して",
-        "note": "critical の対象"
-       }
-      ]
-     }
-    ],
-    "structure": "However で、宣伝の話から科学者の批判へ移る。the concept は「スーパーフード」という考え方。",
-    "ja": "しかし、多くの栄養学者はこの考え方に批判的である。",
-    "points": [
-     {
-      "label": "be critical of",
-      "text": "「〜に批判的だ」。of を伴う形容詞",
-      "chapter": "adjective"
-     },
-     {
-      "label": "the の指示",
-      "text": "the concept は前に出た話題を受ける",
-      "chapter": "article"
-     }
-    ]
-   },
-   {
     "en": "Social media has helped spread the popularity of these foods, with influencers sharing colorful photos of smoothie bowls and salads that feature them.",
     "pattern": "第3文型(SVO)",
     "chunks": [
@@ -349,6 +301,54 @@
       "label": "raise と rise",
       "text": "raise は「〜を上げる」という他動詞",
       "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "However, many nutrition scientists are critical of the concept.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "However,",
+      "ja": "しかし、"
+     },
+     {
+      "role": "S",
+      "en": "many nutrition scientists",
+      "ja": "多くの栄養学者は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "critical of the concept.",
+      "ja": "この考え方に批判的",
+      "children": [
+       {
+        "role": "M",
+        "en": "of the concept",
+        "ja": "その概念に対して",
+        "note": "critical の対象"
+       }
+      ]
+     }
+    ],
+    "structure": "However で、人気や値段の話から栄養学者の批判へ移り、次の段落の「問題点」につなぐ。the concept は「スーパーフード」という考え方。",
+    "ja": "しかし、多くの栄養学者はこの考え方に批判的である。",
+    "points": [
+     {
+      "label": "be critical of",
+      "text": "「〜に批判的だ」。of を伴う形容詞",
+      "chapter": "adjective"
+     },
+     {
+      "label": "the の指示",
+      "text": "the concept は前に出た話題を受ける",
+      "chapter": "article"
      }
     ]
    }
@@ -1055,8 +1055,8 @@
      },
      {
       "role": "O",
-      "en": "that expensive superfoods may give the impression that healthy eating is only for wealthy people,",
-      "ja": "高価なスーパーフードが、健康的な食事は裕福な人だけのものという印象を与えるかもしれないと",
+      "en": "that expensive superfoods may give the impression that healthy eating is only for wealthy people, discouraging families with limited budgets from trying to improve their diets.",
+      "ja": "高価なスーパーフードが、健康的な食事は裕福な人だけのものという印象を与え、予算の限られた家庭が食生活を改善しようとする意欲をそいでしまうかもしれないと",
       "children": [
        {
         "role": "接",
@@ -1102,52 +1102,53 @@
           ]
          }
         ]
-       }
-      ]
-     },
-     {
-      "role": "M",
-      "en": "discouraging families with limited budgets from trying to improve their diets.",
-      "ja": "予算の限られた家庭が食生活を改善しようとする意欲をそいで",
-      "children": [
-       {
-        "role": "V",
-        "en": "discouraging",
-        "ja": "やる気を失わせて"
-       },
-       {
-        "role": "O",
-        "en": "families with limited budgets",
-        "ja": "家計に余裕のない家族を",
-        "children": [
-         {
-          "role": "M",
-          "en": "with limited budgets",
-          "ja": "予算が限られた"
-         }
-        ]
        },
        {
         "role": "M",
-        "en": "from trying to improve their diets",
-        "ja": "食事を良くしようとすることから",
+        "en": "discouraging families with limited budgets from trying to improve their diets.",
+        "ja": "（その結果）予算の限られた家庭が食生活を改善しようとする意欲をそいで",
         "children": [
          {
           "role": "V",
-          "en": "trying",
-          "ja": "試みること"
+          "en": "discouraging",
+          "ja": "やる気を失わせて"
          },
          {
           "role": "O",
-          "en": "to improve their diets",
-          "ja": "食生活の改善を"
+          "en": "families with limited budgets",
+          "ja": "家計に余裕のない家族を",
+          "children": [
+           {
+            "role": "M",
+            "en": "with limited budgets",
+            "ja": "予算が限られた"
+           }
+          ]
+         },
+         {
+          "role": "M",
+          "en": "from trying to improve their diets",
+          "ja": "食事を良くしようとすることから",
+          "children": [
+           {
+            "role": "V",
+            "en": "trying",
+            "ja": "試みること"
+           },
+           {
+            "role": "O",
+            "en": "to improve their diets",
+            "ja": "食生活の改善を"
+           }
+          ]
          }
-        ]
+        ],
+        "note": "分詞構文。意味上の主語は前の内容（高価なスーパーフードがそういう印象を与えること）で、may give の結果を表す"
        }
       ]
      }
     ],
-    "structure": "worry [that …] の中に、the impression that … の同格節がある。discouraging 以下は印象を与えた結果を表す分詞構文。",
+    "structure": "worry の目的語は that 節で、文末の diets まで続く。その中に the impression that … の同格節がある。discouraging 以下は that 節の内側にあり、「高価なスーパーフードがそういう印象を与える」ことの結果を表す分詞構文（discourage するのは専門家ではない）。",
     "ja": "また、高価なスーパーフードのせいで健康的な食事は裕福な人だけのものという印象が生まれ、家計の厳しい家庭が食生活を改善する意欲を失うのではないか、と懸念する専門家もいる。",
     "points": [
      {

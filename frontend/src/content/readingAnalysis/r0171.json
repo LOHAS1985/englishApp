@@ -104,16 +104,10 @@
       "ja": "イスラエル、サウジアラビア、オーストラリアなどの国々で採用されてきた解決策の1つは",
       "children": [
        {
-        "role": "同格",
-        "en": "One solution",
-        "ja": "1つの解決策",
-        "note": "主語の中心語"
-       },
-       {
         "role": "M",
         "en": "that has been adopted in countries such as Israel, Saudi Arabia, and Australia",
         "ja": "〜などの国で採用されてきた",
-        "note": "One solution を修飾する関係代名詞節",
+        "note": "主語の中心語 One solution を修飾する関係代名詞節",
         "children": [
          {
           "role": "S",
@@ -394,16 +388,10 @@
       "ja": "逆浸透として知られる最も一般的な方法は",
       "children": [
        {
-        "role": "同格",
-        "en": "The most common method",
-        "ja": "最も一般的な方法",
-        "note": "主語の中心"
-       },
-       {
         "role": "M",
         "en": "known as reverse osmosis",
         "ja": "逆浸透という名で知られる",
-        "note": "過去分詞句がコンマで挿入され method を補足"
+        "note": "過去分詞句がコンマで挿入され、主語の中心語 The most common method を補足"
        }
       ]
      },
@@ -1363,8 +1351,8 @@
          {
           "role": "S",
           "en": "it",
-          "ja": "それが",
-          "note": "取り出した側の brine(または抽出物)を指す"
+          "ja": "それ(ブライン)が",
+          "note": "= brine。鉱物を取り出すことで、ブラインが捨てられずに売れる資源になる"
          },
          {
           "role": "V",

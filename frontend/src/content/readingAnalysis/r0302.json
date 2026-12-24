@@ -325,11 +325,6 @@
       "label": "offer a lesson",
       "text": "「教訓になる」。無生物や組織が主語でも使える",
       "chapter": "verb"
-     },
-     {
-      "label": "stewardship",
-      "text": "本来は「管理を任されること」。医療では抗菌薬を無駄なく適切に使う管理を指し、次の文の team の役目を表す",
-      "chapter": "noun"
      }
     ]
    },
@@ -438,16 +433,27 @@
       "label": "why S V",
       "text": "疑問文の語順にせず why an antibiotic would not … と続く",
       "chapter": "interrogative"
+     },
+     {
+      "label": "stewardship",
+      "text": "本来は「管理を任されること」。医療では抗菌薬を無駄なく適切に使う管理を指し、team の役目を表す",
+      "chapter": "noun"
      }
     ]
    },
    {
-    "en": "Staff reported that many patients left feeling cheated unless they received a prescription.",
+    "en": "Before the program, staff reported that many patients left feeling cheated unless they received a prescription.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
+      "role": "M",
+      "en": "Before the program,",
+      "ja": "この取り組みの前は、",
+      "note": "報告された内容が研修前の様子であることを示す"
+     },
+     {
       "role": "S",
-      "en": "Staff",
+      "en": "staff",
       "ja": "職員は"
      },
      {
@@ -523,8 +529,8 @@
       ]
      }
     ],
-    "structure": "reported that S left feeling C unless …。leave は「立ち去る」で、feeling cheated はそのときの気持ち。",
-    "ja": "職員の報告では、処方箋を出してもらえないと、多くの患者が「だまされた」という思いを抱えて帰っていったという。",
+    "structure": "Before the program, S reported that S left feeling C unless …。Before the program が、研修を始める前の状況であることを示す。leave は「立ち去る」で、feeling cheated はそのときの気持ち。",
+    "ja": "職員の報告では、この取り組みの前は、処方箋を出してもらえないと、多くの患者が「だまされた」という思いを抱えて帰っていったという。",
     "points": [
      {
       "label": "補語になる現在分詞",
@@ -865,9 +871,10 @@
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "However,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",

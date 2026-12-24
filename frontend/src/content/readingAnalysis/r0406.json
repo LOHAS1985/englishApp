@@ -505,7 +505,7 @@
     ]
    },
    {
-    "en": "Some also advise users not to charge to the full level every day, because keeping a battery at its highest charge for long periods puts additional stress on it.",
+    "en": "Some also advise users not to charge their batteries fully every day, because keeping a battery at its highest charge for long periods puts additional stress on it.",
     "pattern": "第5文型(SVOC)",
     "chunks": [
      {
@@ -531,7 +531,7 @@
      },
      {
       "role": "C",
-      "en": "not to charge to the full level every day,",
+      "en": "not to charge their batteries fully every day,",
       "ja": "毎日満充電にしないように",
       "children": [
        {
@@ -541,9 +541,15 @@
         "note": "to の前に not"
        },
        {
+        "role": "O",
+        "en": "their batteries",
+        "ja": "電池を"
+       },
+       {
         "role": "M",
-        "en": "to the full level",
-        "ja": "満タンの水準まで"
+        "en": "fully",
+        "ja": "満タンまで",
+        "note": "charge を修飾する副詞"
        },
        {
         "role": "M",

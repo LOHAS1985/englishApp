@@ -113,7 +113,7 @@
      },
      {
       "label": "the opposite",
-      "text": "形容詞に the を付けた形の名詞で「反対のこと」",
+      "text": "名詞 opposite「正反対のこと」。前に述べた予想と対になる特定のものなので the が付く",
       "chapter": "article"
      }
     ]
@@ -552,9 +552,10 @@
         "ja": "〜なので"
        },
        {
-        "role": "S",
+        "role": "M",
         "en": "there",
-        "ja": "(存在を表す)"
+        "ja": "(存在を表す)",
+        "note": "誘導副詞の there（主語ではない。訳さない）"
        },
        {
         "role": "V",
@@ -562,7 +563,7 @@
         "ja": "ある"
        },
        {
-        "role": "C",
+        "role": "S",
         "en": "only a limited number of factories that can press records",
         "ja": "プレスできる限られた数の工場だけが",
         "children": [

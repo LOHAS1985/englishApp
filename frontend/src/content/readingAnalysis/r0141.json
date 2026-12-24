@@ -167,7 +167,7 @@
      },
      {
       "label": "most + 名詞",
-      "text": "「大部分の」。the most of とは違う",
+      "text": "「大部分の」。特定のものの大部分は most of the + 名詞",
       "chapter": "adjective"
      }
     ]
@@ -267,7 +267,7 @@
      }
     ],
     "structure": "the stakes are high は「失敗すると影響が大きい」という決まった言い方。",
-    "ja": "企業にとって、これは非常に重要な問題である。",
+    "ja": "企業にとって、その影響は大きい。",
     "points": [
      {
       "label": "stake の慣用表現",
@@ -360,13 +360,38 @@
   ],
   [
    {
-    "en": "One reason is that the people who write reviews are not typical customers.",
+    "en": "One reason reviews can be misleading is that the people who write reviews are not typical customers.",
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
       "role": "S",
-      "en": "One reason",
-      "ja": "理由の一つは"
+      "en": "One reason reviews can be misleading",
+      "ja": "口コミが誤解を招く理由の一つは",
+      "children": [
+       {
+        "role": "M",
+        "en": "reviews can be misleading",
+        "ja": "口コミが誤解を招く(という)",
+        "note": "reason を後ろから説明する節(関係副詞 why の省略)",
+        "children": [
+         {
+          "role": "S",
+          "en": "reviews",
+          "ja": "口コミが"
+         },
+         {
+          "role": "V",
+          "en": "can be",
+          "ja": "〜でありうる"
+         },
+         {
+          "role": "C",
+          "en": "misleading",
+          "ja": "誤解を招く"
+         }
+        ]
+       }
+      ]
      },
      {
       "role": "V",
@@ -421,8 +446,8 @@
       ]
      }
     ],
-    "structure": "One reason is that ... の形。that 節の主語に who 節が付く。",
-    "ja": "その理由の一つは、口コミを書く人が典型的な客ではないということだ。",
+    "structure": "One reason (reviews can be misleading) is that ... の形。reason の後ろに why を省いた節が付き、何の理由かを示す。that 節の主語に who 節が付く。",
+    "ja": "口コミが誤解を招く理由の一つは、口コミを書く人が典型的な客ではないということだ。",
     "points": [
      {
       "label": "補語の that 節",
@@ -432,6 +457,11 @@
      {
       "label": "people who",
       "text": "主格の who。節の中の動詞は people に合わせて write",
+      "chapter": "relative"
+     },
+     {
+      "label": "reason + 節(why の省略)",
+      "text": "the reason (why) S V で「S が V する理由」。why はよく省かれる",
       "chapter": "relative"
      }
     ]
@@ -1017,7 +1047,7 @@
    },
    {
     "en": "In addition, some businesses have been caught paying for fake positive reviews or posting negative reviews of their competitors.",
-    "pattern": "第1文型(SV)の受動態",
+    "pattern": "第2文型(SVC)・受動態(catch O doing の受動態)",
     "chunks": [
      {
       "role": "M",
@@ -1035,7 +1065,7 @@
       "ja": "見つかっている"
      },
      {
-      "role": "M",
+      "role": "C",
       "en": "paying for fake positive reviews or posting negative reviews of their competitors.",
       "ja": "偽の好評に金を払ったり、競合の悪評を投稿したりしているところを",
       "children": [
@@ -1515,7 +1545,7 @@
      {
       "label": "a few",
       "text": "「いくつかの」。few(ほとんどない)と区別",
-      "chapter": "noun"
+      "chapter": "adjective"
      }
     ]
    },

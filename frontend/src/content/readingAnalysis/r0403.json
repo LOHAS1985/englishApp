@@ -1595,10 +1595,10 @@
         "ja": "確信がない"
        },
        {
-        "role": "O",
+        "role": "M",
         "en": "what their cars can do",
-        "ja": "自分の車が何をできるのか",
-        "note": "unsure の内容を示す間接疑問"
+        "ja": "自分の車に何ができるか",
+        "note": "unsure の内容。about が省かれた形の間接疑問"
        },
        {
         "role": "接",
@@ -1607,7 +1607,7 @@
         "note": "2つの疑問詞節を並べる"
        },
        {
-        "role": "O",
+        "role": "M",
         "en": "who is responsible when something goes wrong",
         "ja": "何かがうまくいかないとき誰に責任があるのか",
         "children": [
@@ -1631,7 +1631,8 @@
           "en": "when something goes wrong",
           "ja": "何かが起きた時"
          }
-        ]
+        ],
+        "note": "unsure の内容を示す2つ目の間接疑問"
        }
       ]
      },
@@ -1751,7 +1752,7 @@
     "points": [
      {
       "label": "仮定法過去",
-      "text": "実際にはそうなっていないことを if + 過去形、主節は would + 原形で述べる。複数主語なので were",
+      "text": "実際にはそうなっていないことを、if + 過去形(be 動詞は主語にかかわらず were)、主節は would + 原形で述べる。ここは were explained の受動態",
       "chapter": "mood"
      },
      {

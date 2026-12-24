@@ -158,6 +158,86 @@
     ]
    },
    {
+    "en": "Parents often repeat these phrases without noticing how often they use them.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents",
+      "ja": "親は"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "repeat",
+      "ja": "繰り返す"
+     },
+     {
+      "role": "O",
+      "en": "these phrases",
+      "ja": "こうした言葉を"
+     },
+     {
+      "role": "M",
+      "en": "without noticing how often they use them.",
+      "ja": "どれほど頻繁に使っているかに気づかないまま",
+      "children": [
+       {
+        "role": "V",
+        "en": "noticing",
+        "ja": "気づくこと",
+        "note": "without の目的語の動名詞"
+       },
+       {
+        "role": "O",
+        "en": "how often they use them",
+        "ja": "自分がそれをどれほどよく使うか",
+        "children": [
+         {
+          "role": "接",
+          "en": "how often",
+          "ja": "どれほど頻繁に"
+         },
+         {
+          "role": "S",
+          "en": "they",
+          "ja": "親たちが"
+         },
+         {
+          "role": "V",
+          "en": "use",
+          "ja": "使う"
+         },
+         {
+          "role": "O",
+          "en": "them",
+          "ja": "それらの言葉を"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "structure": "主節の後に without doing が付き、noticing の目的語に how often の間接疑問が入る。they は親、them は phrases。",
+    "ja": "親は、自分がどれほどよく口にしているかに気づかないまま、こうした言葉を繰り返すことが多い。",
+    "points": [
+     {
+      "label": "without noticing",
+      "text": "「気づかずに」。主語と同じ人の行為なので意味上の主語は示さない",
+      "chapter": "gerund"
+     },
+     {
+      "label": "they と them の指す先",
+      "text": "they は Parents、them は these phrases。指示内容を取り違えない",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
     "en": "However, psychologists studying motivation have found that the type of praise can shape how children react to difficulty later.",
     "pattern": "第3文型(SVO)",
     "chunks": [
@@ -436,86 +516,6 @@
       "label": "a different response",
       "text": "何と違うかは前文の「課題を避ける」反応。比較の相手は文脈で補う",
       "chapter": "adjective"
-     }
-    ]
-   },
-   {
-    "en": "Parents often repeat these phrases without noticing how often they use them.",
-    "pattern": "第3文型(SVO)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Parents",
-      "ja": "親は"
-     },
-     {
-      "role": "M",
-      "en": "often",
-      "ja": "しばしば"
-     },
-     {
-      "role": "V",
-      "en": "repeat",
-      "ja": "繰り返す"
-     },
-     {
-      "role": "O",
-      "en": "these phrases",
-      "ja": "こうした言葉を"
-     },
-     {
-      "role": "M",
-      "en": "without noticing how often they use them.",
-      "ja": "どれほど頻繁に使っているかに気づかないまま",
-      "children": [
-       {
-        "role": "V",
-        "en": "noticing",
-        "ja": "気づくこと",
-        "note": "without の目的語の動名詞"
-       },
-       {
-        "role": "O",
-        "en": "how often they use them",
-        "ja": "自分がそれをどれほどよく使うか",
-        "children": [
-         {
-          "role": "接",
-          "en": "how often",
-          "ja": "どれほど頻繁に"
-         },
-         {
-          "role": "S",
-          "en": "they",
-          "ja": "親たちが"
-         },
-         {
-          "role": "V",
-          "en": "use",
-          "ja": "使う"
-         },
-         {
-          "role": "O",
-          "en": "them",
-          "ja": "それらの言葉を"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "structure": "主節の後に without doing が付き、noticing の目的語に how often の間接疑問が入る。they は親、them は phrases。",
-    "ja": "親は、自分がどれほどよく口にしているかに気づかないまま、こうした言葉を繰り返すことが多い。",
-    "points": [
-     {
-      "label": "without noticing",
-      "text": "「気づかずに」。主語と同じ人の行為なので意味上の主語は示さない",
-      "chapter": "gerund"
-     },
-     {
-      "label": "they と them の指す先",
-      "text": "they は Parents、them は these phrases。指示内容を取り違えない",
-      "chapter": "pronoun"
      }
     ]
    }
@@ -1054,8 +1054,8 @@
   ],
   [
    {
-    "en": "The effect is sometimes explained by a fixed or growing view of ability.",
-    "pattern": "第1文型(SV)",
+    "en": "The effect is sometimes explained by the difference between a fixed view and a growth view of ability.",
+    "pattern": "第1文型(SV)の受動態",
     "chunks": [
      {
       "role": "S",
@@ -1063,36 +1063,45 @@
       "ja": "この効果は"
      },
      {
-      "role": "M",
+      "role": "V",
       "en": "is sometimes explained",
-      "ja": "時々説明される"
+      "ja": "説明されることがある",
+      "note": "受動態。sometimes が be と過去分詞の間に入る"
      },
      {
       "role": "M",
-      "en": "by a fixed or growing view of ability.",
-      "ja": "能力を固定的か成長するものと見る考え方によって",
+      "en": "by the difference between a fixed view and a growth view of ability.",
+      "ja": "能力を固定的と見る考え方と、伸びるものと見る考え方の違いによって",
       "children": [
        {
         "role": "M",
-        "en": "fixed or growing",
-        "ja": "固定的な、または成長する",
-        "note": "view を修飾(能力をどう捉えるか)"
-       },
-       {
-        "role": "M",
-        "en": "of ability",
-        "ja": "能力についての"
+        "en": "between a fixed view and a growth view of ability",
+        "ja": "固定的な見方と成長する見方の間の",
+        "note": "difference の中身。between A and B",
+        "children": [
+         {
+          "role": "M",
+          "en": "of ability",
+          "ja": "能力についての",
+          "note": "a fixed view と a growth view の両方にかかる"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "受動態の単文。by の後が説明の手段で、能力観の2種類を or で示す。",
-    "ja": "この効果は、能力を固定したものと見るか伸びるものと見るかという考え方の違いで説明されることがある。",
+    "structure": "受動態の単文。by の後が説明に使われるもので、between A and B で能力観の2種類を対比する。",
+    "ja": "この効果は、能力を固定したものと見る考え方と、伸びるものと見る考え方の違いで説明されることがある。",
     "points": [
      {
-      "label": "受動態 + by 手段",
-      "text": "is explained by は「〜で説明される」。能動態なら A fixed view explains the effect",
+      "label": "受動態 + by",
+      "text": "is explained by は「〜で説明される」。能動態なら The difference ... explains the effect",
       "chapter": "voice"
+     },
+     {
+      "label": "the difference between A and B",
+      "text": "「AとBの違い」。2つのものを比べるので between",
+      "chapter": "preposition"
      },
      {
       "label": "view of",
@@ -1460,15 +1469,11 @@
          {
           "role": "M",
           "en": "precise",
-          "ja": "的確な"
-         },
-         {
-          "role": "同格",
-          "en": "ones",
-          "ja": "もの",
-          "note": "compliments の代わり"
+          "ja": "的確な",
+          "note": "ones を修飾"
          }
-        ]
+        ],
+        "note": "比較の相手。ones は compliments の代わりの代名詞で、この句の中心"
        }
       ]
      },

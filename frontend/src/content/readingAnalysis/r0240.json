@@ -682,9 +682,10 @@
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "However,",
-      "ja": "しかし、"
+      "ja": "しかし、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -777,7 +778,7 @@
     ]
    },
    {
-    "en": "Many experts conclude that the problem can only be solved if many schools work together to set standards, rather than by individual institutions acting alone.",
+    "en": "Many experts conclude that the problem can only be solved if many schools work together to set standards, rather than if individual institutions act alone.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -792,7 +793,7 @@
      },
      {
       "role": "O",
-      "en": "that the problem can only be solved if many schools work together to set standards, rather than by individual institutions acting alone.",
+      "en": "that the problem can only be solved if many schools work together to set standards, rather than if individual institutions act alone.",
       "ja": "この問題は、個々の機関が単独で動くのではなく、多くの学校が協力して基準を作る場合にのみ解決できる、と",
       "children": [
        {
@@ -840,8 +841,8 @@
        },
        {
         "role": "M",
-        "en": "rather than by individual institutions acting alone",
-        "ja": "個々の学校が単独で行うことによってではなく",
+        "en": "rather than if individual institutions act alone",
+        "ja": "個々の機関が単独で動く場合ではなく",
         "children": [
          {
           "role": "接",
@@ -849,24 +850,31 @@
           "ja": "〜ではなく"
          },
          {
+          "role": "接",
+          "en": "if",
+          "ja": "もし〜なら"
+         },
+         {
+          "role": "S",
+          "en": "individual institutions",
+          "ja": "個々の機関が"
+         },
+         {
+          "role": "V",
+          "en": "act",
+          "ja": "動く"
+         },
+         {
           "role": "M",
-          "en": "by individual institutions acting alone",
-          "ja": "1校ずつがばらばらに動くことによって",
-          "children": [
-           {
-            "role": "M",
-            "en": "acting alone",
-            "ja": "単独で行動する",
-            "note": "現在分詞句が institutions を修飾(動名詞の意味上の主語とも読める)"
-           }
-          ]
+          "en": "alone",
+          "ja": "単独で"
          }
         ]
        }
       ]
      }
     ],
-    "structure": "can only be solved if A, rather than by B。「Aの場合にのみ解決できる(Bによってではなく)」という対比。",
+    "structure": "can only be solved if A, rather than if B。「A の場合にのみ解決できる(B の場合ではなく)」と、if 節どうしを rather than で対比している。",
     "ja": "多くの専門家は、この問題は個々の学校が単独で取り組むのではなく、多くの学校が協力して基準を定めて初めて解決できると結論づけている。",
     "points": [
      {
@@ -875,8 +883,8 @@
       "chapter": "conjunction"
      },
      {
-      "label": "rather than の後の by 句",
-      "text": "前の if 節(方法)と by 句(方法)を対比している",
+      "label": "rather than の前後をそろえる",
+      "text": "rather than の前後で if 節どうしをそろえる。if many schools ... と if individual institutions ... が対になる",
       "chapter": "comparison"
      }
     ]

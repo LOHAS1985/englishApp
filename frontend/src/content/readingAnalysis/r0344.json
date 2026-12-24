@@ -247,10 +247,10 @@
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "However,",
       "ja": "しかしながら、",
-      "note": "利点から問題点への転換"
+      "note": "接続副詞。利点から問題点への転換"
      },
      {
       "role": "S",
@@ -974,9 +974,10 @@
         "ja": "返すつもりの品を注文することを",
         "children": [
          {
-          "role": "接",
+          "role": "前",
           "en": "from",
-          "ja": "〜しないように"
+          "ja": "〜すること(から遠ざける)",
+          "note": "前置詞。後ろは動名詞 ordering"
          },
          {
           "role": "V",
@@ -996,7 +997,8 @@
            }
           ]
          }
-        ]
+        ],
+        "note": "前置詞 from + 動名詞"
        }
       ]
      }
@@ -1763,9 +1765,10 @@
       "ja": "ひそかに利益を削ることなく",
       "children": [
        {
-        "role": "接",
+        "role": "前",
         "en": "without",
-        "ja": "〜せずに"
+        "ja": "〜せずに",
+        "note": "前置詞。後ろは動名詞 draining"
        },
        {
         "role": "M",
@@ -1783,7 +1786,8 @@
         "en": "profit.",
         "ja": "利益を"
        }
-      ]
+      ],
+      "note": "前置詞 without + 動名詞"
      }
     ],
     "structure": "If 節に受動態が2つ(but で接続)。make returns easy の受動態が returns are made easy。",

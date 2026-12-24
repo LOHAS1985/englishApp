@@ -396,13 +396,21 @@
     ]
    },
    {
-    "en": "Land mines often require cutting down forests, and in some countries, they have been associated with child labor and poor working conditions.",
+    "en": "Mines on land often require cutting down forests, and in some countries, they have been associated with child labor and poor working conditions.",
     "pattern": "SVO + SV(受動態)の重文",
     "chunks": [
      {
       "role": "S",
-      "en": "Land mines",
-      "ja": "陸の鉱山は"
+      "en": "Mines on land",
+      "ja": "陸上の鉱山は",
+      "children": [
+       {
+        "role": "M",
+        "en": "on land",
+        "ja": "陸上の",
+        "note": "Mines を後ろから修飾"
+       }
+      ]
      },
      {
       "role": "M",
@@ -458,12 +466,12 @@
       "ja": "児童労働や劣悪な労働環境と"
      }
     ],
-    "structure": "and で前半は環境面、後半は社会面の問題を述べる。they は Land mines。land mines はここでは「陸上の鉱山」で、地雷ではない。",
-    "ja": "陸の鉱山は森林伐採を伴うことが多く、国によっては児童労働や劣悪な労働環境との関わりも指摘されてきた。",
+    "structure": "and で前半は環境面、後半は社会面の問題を述べる。they は Mines on land(陸上の鉱山)を指す。",
+    "ja": "陸上の鉱山は森林伐採を伴うことが多く、国によっては児童労働や劣悪な労働環境との関わりも指摘されてきた。",
     "points": [
      {
-      "label": "文脈で決まる mine",
-      "text": "mine は「鉱山」「地雷」の両方の意味があり、ここは陸の鉱山",
+      "label": "mine と land mine",
+      "text": "mine は「鉱山」。land mine は「地雷」なので区別する",
       "chapter": "noun"
      },
      {
@@ -695,12 +703,6 @@
       "ja": "自国の海域に広い海底を持つ政府の中には",
       "children": [
        {
-        "role": "同格",
-        "en": "Some governments",
-        "ja": "いくつかの政府は",
-        "note": "主語の中心"
-       },
-       {
         "role": "M",
         "en": "with large areas of seabed in their own waters",
         "ja": "自国の水域に広大な海底を抱える",
@@ -757,7 +759,7 @@
       ]
      }
     ],
-    "structure": "see A as B の形。文末の particularly 以下は離れた主語 governments の具体例。",
+    "structure": "see A as B の形。主語の中心は governments で、with 以下がそれを修飾する。文末の particularly 以下は離れた主語 governments の具体例。",
     "ja": "自国の海域に広い海底を持つ政府、特にほかに天然資源の乏しい小さな島国の中には、深海採掘を経済成長の好機とみる国もある。",
     "points": [
      {
@@ -1421,7 +1423,7 @@
     ]
    },
    {
-    "en": "Others argue that improved battery recycling and new battery technologies that do not require these metals could reduce the need for deep-sea mining altogether.",
+    "en": "Others argue that improved battery recycling and new battery technologies that do not require these metals could reduce or even eliminate the need for deep-sea mining.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -1436,8 +1438,8 @@
      },
      {
       "role": "O",
-      "en": "that improved battery recycling and new battery technologies that do not require these metals could reduce the need for deep-sea mining altogether.",
-      "ja": "改良された電池リサイクルと、これらの金属を必要としない新技術によって、深海採掘の必要性を完全に減らせる、と",
+      "en": "that improved battery recycling and new battery technologies that do not require these metals could reduce or even eliminate the need for deep-sea mining.",
+      "ja": "改良された電池リサイクルと、これらの金属を必要としない新技術によって、深海採掘の必要性を減らし、さらにはなくすことさえできる、と",
       "children": [
        {
         "role": "接",
@@ -1482,29 +1484,37 @@
        },
        {
         "role": "V",
-        "en": "could reduce",
-        "ja": "減らせるだろう"
+        "en": "could reduce or even eliminate",
+        "ja": "減らし、さらにはなくすことさえできるだろう",
+        "children": [
+         {
+          "role": "接",
+          "en": "or",
+          "ja": "または"
+         },
+         {
+          "role": "M",
+          "en": "even",
+          "ja": "〜さえ"
+         }
+        ],
+        "note": "could が reduce と eliminate の両方にかかる"
        },
        {
         "role": "O",
         "en": "the need for deep-sea mining",
         "ja": "深海採掘の必要性を"
-       },
-       {
-        "role": "M",
-        "en": "altogether",
-        "ja": "完全に"
        }
       ]
      }
     ],
-    "structure": "that 節の主語が2つの名詞の並列で、後ろの方に関係詞節が付く。節の動詞は require ではなく could reduce。",
-    "ja": "ほかにも、電池のリサイクルの改善や、これらの金属を使わない新しい電池技術により、深海採掘の必要性そのものをなくせる可能性があるという意見もある。",
+    "structure": "that 節の主語が2つの名詞の並列で、後ろの方に関係詞節が付く。節の動詞は require ではなく could reduce or even eliminate で、2つの動詞が the need を共通の目的語にとる。",
+    "ja": "ほかにも、電池のリサイクルの改善や、これらの金属を使わない新しい電池技術により、深海採掘の必要性を減らし、さらにはなくすことさえできるという意見もある。",
     "points": [
      {
-      "label": "reduce ... altogether",
-      "text": "altogether は「完全に」。必要性を丸ごとなくすという強い意味になる",
-      "chapter": "adverb"
+      "label": "reduce or even eliminate",
+      "text": "「減らす、さらにはなくす」。or even で段階を上げる",
+      "chapter": "conjunction"
      },
      {
       "label": "the need for",

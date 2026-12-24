@@ -90,7 +90,7 @@
     ]
    },
    {
-    "en": "One proposed remedy is preregistration: before collecting any data, researchers publicly record their hypotheses and the methods they will use to analyze them.",
+    "en": "One proposed remedy is preregistration: before collecting any data, researchers publicly record their hypotheses and the methods they will use to analyze the data.",
     "pattern": "SVC + SVO(コロンでつないだ2文)",
     "chunks": [
      {
@@ -156,8 +156,8 @@
      },
      {
       "role": "O",
-      "en": "their hypotheses and the methods they will use to analyze them.",
-      "ja": "仮説と、それを分析するのに使う手法を",
+      "en": "their hypotheses and the methods they will use to analyze the data.",
+      "ja": "仮説と、そのデータを分析するのに使う手法を",
       "children": [
        {
         "role": "O",
@@ -171,12 +171,12 @@
        },
        {
         "role": "O",
-        "en": "the methods they will use to analyze them",
-        "ja": "それを分析するのに使う予定の方法",
+        "en": "the methods they will use to analyze the data",
+        "ja": "そのデータを分析するのに使う予定の方法",
         "children": [
          {
           "role": "M",
-          "en": "they will use to analyze them",
+          "en": "they will use to analyze the data",
           "ja": "彼らが分析に使うことになる",
           "note": "methods を修飾。関係代名詞の省略",
           "children": [
@@ -192,8 +192,8 @@
            },
            {
             "role": "M",
-            "en": "to analyze them",
-            "ja": "それらを分析するために"
+            "en": "to analyze the data",
+            "ja": "そのデータを分析するために"
            }
           ]
          }
@@ -202,8 +202,8 @@
       ]
      }
     ],
-    "structure": "コロンの後が preregistration の定義。the methods の後に which/that が省略されている。最後の them は data を指すと読むのが自然。",
-    "ja": "提案されている対策の1つが事前登録である。研究者はデータを集め始める前に、仮説と分析に使う手法を公開の形で記録しておくのだ。",
+    "structure": "コロンの後が preregistration の定義。the methods の後に which/that が省略されている。",
+    "ja": "提案されている対策の1つが事前登録である。研究者はデータを集め始める前に、仮説と、そのデータの分析に使う手法を公開の形で記録しておくのだ。",
     "points": [
      {
       "label": "目的格の関係代名詞の省略",
@@ -916,7 +916,7 @@
    },
    {
     "en": "Without such checks, preregistration risks becoming an empty formality: a symbol of rigor that gives readers false confidence.",
-    "pattern": "第2文型(SVC)",
+    "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "M",
@@ -930,13 +930,26 @@
      },
      {
       "role": "V",
-      "en": "risks becoming",
-      "ja": "〜になる危険がある"
+      "en": "risks",
+      "ja": "〜する恐れがある"
      },
      {
-      "role": "C",
-      "en": "an empty formality:",
-      "ja": "中身のない形式に"
+      "role": "O",
+      "en": "becoming an empty formality:",
+      "ja": "中身のない形式になることを",
+      "note": "risk の目的語になる動名詞句",
+      "children": [
+       {
+        "role": "V",
+        "en": "becoming",
+        "ja": "なること"
+       },
+       {
+        "role": "C",
+        "en": "an empty formality",
+        "ja": "中身のない形式に"
+       }
+      ]
      },
      {
       "role": "同格",
@@ -981,7 +994,7 @@
       ]
      }
     ],
-    "structure": "risk の後は動名詞 becoming。コロンの後が「空虚な形式」の中身。",
+    "structure": "risk は他動詞で、目的語に動名詞 becoming をとる。コロンの後が「空虚な形式」の中身。",
     "ja": "こうした確認がなければ、事前登録は形だけの手続きになりかねない。読者に誤った信頼を抱かせる、厳密さの看板にすぎなくなるのだ。",
     "points": [
      {

@@ -129,7 +129,7 @@
     ]
    },
    {
-    "en": "For companies, the appeal is clear: a subscription provides steady income that is easier to predict than one-time sales, which means most of a firm's revenue can be expected each month.",
+    "en": "For companies, the appeal is clear: a subscription provides steady income that is easier to predict than one-time sales, which means a firm can count on receiving most of its revenue month after month.",
     "pattern": "第2文型(SVC)",
     "chunks": [
      {
@@ -201,8 +201,8 @@
      },
      {
       "role": "M",
-      "en": "which means most of a firm's revenue can be expected each month.",
-      "ja": "それはつまり会社の収益の大部分が毎月見込めるということ",
+      "en": "which means a firm can count on receiving most of its revenue month after month.",
+      "ja": "それはつまり企業が収益の大部分を毎月当てにできるということ",
       "children": [
        {
         "role": "S",
@@ -217,24 +217,46 @@
        },
        {
         "role": "O",
-        "en": "most of a firm's revenue can be expected each month",
-        "ja": "会社の収入の大半が毎月見込めること",
+        "en": "a firm can count on receiving most of its revenue month after month",
+        "ja": "企業が収益の大部分を毎月受け取れると当てにできること",
         "note": "means の後の that が省略",
         "children": [
          {
           "role": "S",
-          "en": "most of a firm's revenue",
-          "ja": "会社の収益の大部分は"
+          "en": "a firm",
+          "ja": "企業は"
          },
          {
           "role": "V",
-          "en": "can be expected",
-          "ja": "見込むことができる"
+          "en": "can count on",
+          "ja": "当てにできる",
+          "note": "count on = 〜を当てにする"
+         },
+         {
+          "role": "O",
+          "en": "receiving most of its revenue",
+          "ja": "収益の大部分を受け取ることを",
+          "note": "前置詞 on の目的語になる動名詞句",
+          "children": [
+           {
+            "role": "V",
+            "en": "receiving",
+            "ja": "受け取ること",
+            "note": "動名詞"
+           },
+           {
+            "role": "O",
+            "en": "most of its revenue",
+            "ja": "その収益の大部分を",
+            "note": "its = a firm's"
+           }
+          ]
          },
          {
           "role": "M",
-          "en": "each month",
-          "ja": "毎月"
+          "en": "month after month",
+          "ja": "毎月毎月",
+          "note": "同じことが続くことを表す"
          }
         ]
        }
@@ -242,7 +264,7 @@
      }
     ],
     "structure": "コロンの後が「魅力」の具体的な中身。最後の which は前の内容全体を受け、means の後は that が省略されている。",
-    "ja": "企業にとっての魅力は明らかである。定期購読は一回きりの販売より予測しやすい安定収入をもたらし、会社の収益の大部分を毎月見込めるようになる。",
+    "ja": "企業にとっての魅力は明らかである。定期購読は一回きりの販売より予測しやすい安定収入をもたらし、企業は収益の大部分を毎月当てにできるようになる。",
     "points": [
      {
       "label": "文を受ける which",
@@ -253,6 +275,11 @@
       "label": "不定詞の目的語が主語になる形",
       "text": "income is easy to predict は predict the income が下敷き",
       "chapter": "infinitive"
+     },
+     {
+      "label": "count on + 動名詞",
+      "text": "「〜を当てにする」。on は前置詞なので後ろは動名詞 receiving",
+      "chapter": "gerund"
      }
     ]
    },
@@ -542,7 +569,7 @@
     ]
    },
    {
-    "en": "Consumers may also forget about small monthly charges that they no longer use.",
+    "en": "Consumers may also forget about small monthly charges for services that they no longer use.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -557,42 +584,50 @@
      },
      {
       "role": "O",
-      "en": "small monthly charges that they no longer use.",
+      "en": "small monthly charges for services that they no longer use.",
       "ja": "もう使っていないサービスの少額の月額料金を",
       "children": [
        {
         "role": "M",
-        "en": "that they no longer use",
-        "ja": "自分がもう使っていない",
-        "note": "charges を限定する関係代名詞節",
+        "en": "for services that they no longer use",
+        "ja": "もう使っていないサービスの",
+        "note": "charges を修飾(何の料金か)",
         "children": [
          {
-          "role": "O",
-          "en": "that",
-          "ja": "それを",
-          "note": "目的格"
-         },
-         {
-          "role": "S",
-          "en": "they",
-          "ja": "消費者が"
-         },
-         {
           "role": "M",
-          "en": "no longer",
-          "ja": "もはや〜ない"
-         },
-         {
-          "role": "V",
-          "en": "use",
-          "ja": "使う"
+          "en": "that they no longer use",
+          "ja": "自分がもう使っていない",
+          "note": "services を限定する関係代名詞節",
+          "children": [
+           {
+            "role": "O",
+            "en": "that",
+            "ja": "それを",
+            "note": "目的格"
+           },
+           {
+            "role": "S",
+            "en": "they",
+            "ja": "消費者が"
+           },
+           {
+            "role": "M",
+            "en": "no longer",
+            "ja": "もはや〜ない"
+           },
+           {
+            "role": "V",
+            "en": "use",
+            "ja": "使う"
+           }
+          ]
          }
         ]
        }
       ]
      }
     ],
-    "structure": "目的語 charges に関係代名詞節がかかる。意味の上では「使っていないサービスの料金」。",
+    "structure": "目的語 charges に for services(サービスの)がかかり、関係代名詞節 that they no longer use は services を限定する。",
     "ja": "また消費者は、もう使っていないのに毎月引き落とされる少額の料金のことを忘れてしまうこともある。",
     "points": [
      {

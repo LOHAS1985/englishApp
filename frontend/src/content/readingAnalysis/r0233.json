@@ -571,9 +571,10 @@
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
-      "role": "接",
+      "role": "M",
       "en": "Nevertheless,",
-      "ja": "とはいえ、"
+      "ja": "とはいえ、",
+      "note": "接続副詞（文と文の意味をつなぐ副詞。接続詞ではない）"
      },
      {
       "role": "S",
@@ -766,7 +767,7 @@
     ]
    },
    {
-    "en": "For these reasons, experts suggest that assemblies work best when governments commit in advance to how they will respond to the recommendations before the process begins.",
+    "en": "For these reasons, experts suggest that assemblies work best when governments commit in advance to how they will respond to the recommendations.",
     "pattern": "第3文型(SVO)",
     "chunks": [
      {
@@ -782,12 +783,12 @@
      {
       "role": "V",
       "en": "suggest",
-      "ja": "提言している"
+      "ja": "指摘している"
      },
      {
       "role": "O",
-      "en": "that assemblies work best when governments commit in advance to how they will respond to the recommendations before the process begins.",
-      "ja": "市民議会は、手続きが始まる前に政府が提言への対応の仕方を前もって約束するときに最もうまくいく、と",
+      "en": "that assemblies work best when governments commit in advance to how they will respond to the recommendations.",
+      "ja": "市民議会は、政府が提言への対応の仕方を前もって約束するときに最もうまくいく、と",
       "children": [
        {
         "role": "接",
@@ -863,34 +864,12 @@
           ]
          }
         ]
-       },
-       {
-        "role": "M",
-        "en": "before the process begins",
-        "ja": "手続きが始まる前に",
-        "children": [
-         {
-          "role": "接",
-          "en": "before",
-          "ja": "〜する前に"
-         },
-         {
-          "role": "S",
-          "en": "the process",
-          "ja": "手続きが"
-         },
-         {
-          "role": "V",
-          "en": "begins",
-          "ja": "始まる"
-         }
-        ]
        }
       ]
      }
     ],
-    "structure": "suggest that S work best when S commit to how …, before …。suggest はここでは「示唆する」なので work は直説法。",
-    "ja": "こうした理由から専門家は、市民議会が最も力を発揮するのは、手続きが始まる前に、提言にどう対応するかを政府があらかじめ約束している場合だとしている。",
+    "structure": "suggest that S work best when S commit in advance to how …。suggest はここでは「指摘する・示唆する」の意味なので work は直説法。",
+    "ja": "こうした理由から専門家は、市民議会が最も力を発揮するのは、提言にどう対応するかを政府があらかじめ約束している場合だとしている。",
     "points": [
      {
       "label": "suggest の意味と法",

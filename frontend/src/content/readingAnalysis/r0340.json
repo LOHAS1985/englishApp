@@ -614,7 +614,7 @@
     "points": [
      {
       "label": "offer A to B",
-      "text": "offer B A とも言える。ここでは A が長いので前に置いている",
+      "text": "offer B A とも言える。to donors を文末に置き、誰に渡すかをはっきり示している",
       "chapter": "sentence"
      },
      {
@@ -625,13 +625,13 @@
     ]
    },
    {
-    "en": "Doctors also ask donors to fill in a short health form before each visit, which helps keep the blood safe.",
-    "pattern": "第5文型(SVOC)",
+    "en": "Many centers also explain each step of the process, which helps nervous first-time donors feel at ease.",
+    "pattern": "第3文型(SVO)",
     "chunks": [
      {
       "role": "S",
-      "en": "Doctors",
-      "ja": "医師は"
+      "en": "Many centers",
+      "ja": "多くのセンターは"
      },
      {
       "role": "M",
@@ -640,84 +640,85 @@
      },
      {
       "role": "V",
-      "en": "ask",
-      "ja": "依頼する"
+      "en": "explain",
+      "ja": "説明する"
      },
      {
       "role": "O",
-      "en": "donors",
-      "ja": "献血者に"
-     },
-     {
-      "role": "C",
-      "en": "to fill in a short health form",
-      "ja": "簡単な健康調査票に記入するように",
+      "en": "each step of the process,",
+      "ja": "手順の一つ一つを",
       "children": [
        {
-        "role": "V",
-        "en": "to fill in",
-        "ja": "記入する",
-        "note": "句動詞"
-       },
-       {
-        "role": "O",
-        "en": "a short health form",
-        "ja": "短い健康の用紙に"
+        "role": "M",
+        "en": "of the process",
+        "ja": "献血の手順の"
        }
       ]
      },
      {
       "role": "M",
-      "en": "before each visit,",
-      "ja": "毎回の訪問の前に"
-     },
-     {
-      "role": "M",
-      "en": "which helps keep the blood safe.",
-      "ja": "そしてそれは血液の安全を保つのに役立つ",
+      "en": "which helps nervous first-time donors feel at ease.",
+      "ja": "そしてそれは、緊張している初めての献血者が安心するのに役立つ",
       "children": [
        {
         "role": "S",
         "en": "which",
         "ja": "そのことは",
-        "note": "前の内容全体(記入を求めること)を指す"
+        "note": "前の内容全体(手順を説明すること)を指す"
        },
        {
         "role": "V",
-        "en": "helps keep",
-        "ja": "保つのに役立つ",
-        "note": "help + 動詞の原形"
+        "en": "helps",
+        "ja": "助ける"
        },
        {
         "role": "O",
-        "en": "the blood",
-        "ja": "血液を"
+        "en": "nervous first-time donors",
+        "ja": "緊張している初めての献血者が"
        },
        {
         "role": "C",
-        "en": "safe",
-        "ja": "安全に"
+        "en": "feel at ease",
+        "ja": "安心するのを",
+        "note": "help O + 動詞の原形",
+        "children": [
+         {
+          "role": "V",
+          "en": "feel",
+          "ja": "感じる"
+         },
+         {
+          "role": "C",
+          "en": "at ease",
+          "ja": "気が楽な"
+         }
+        ]
        }
       ]
      }
     ],
-    "structure": "ask O to do の形。コンマ+which は直前の名詞ではなく、前の文の内容を受ける。keep the blood safe は keep O C。",
-    "ja": "また医師は、毎回来所の前に簡単な健康調査票への記入を献血者に求めており、これは血液の安全確保に役立っている。",
+    "structure": "explain O の文に、コンマ+which で前の内容を受ける節が続く。節の中は help O do。第2段落の「手順を怖がる人が多い」への対策を述べている。",
+    "ja": "また多くのセンターでは手順を一つずつ説明しており、これが緊張している初めての献血者の安心につながっている。",
     "points": [
-     {
-      "label": "ask O to do",
-      "text": "「Oに〜するよう頼む」",
-      "chapter": "infinitive"
-     },
      {
       "label": "文の内容を受ける which",
       "text": "コンマの後の which が前の節全体を先行詞にし、動詞は三単現の helps",
       "chapter": "relative"
      },
      {
-      "label": "help do",
-      "text": "help の直後に原形を置いて「〜するのに役立つ」",
-      "chapter": "verb"
+      "label": "help O do",
+      "text": "help nervous first-time donors feel は「緊張した初めての献血者が〜と感じるのを助ける」。O の後は to のない原形",
+      "chapter": "infinitive"
+     },
+     {
+      "label": "each + 単数名詞",
+      "text": "each step と単数形で「一つ一つの手順」",
+      "chapter": "adjective"
+     },
+     {
+      "label": "feel at ease",
+      "text": "「安心する、気が楽になる」。at ease が feel の補語",
+      "chapter": "preposition"
      }
     ]
    },
