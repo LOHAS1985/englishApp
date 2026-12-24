@@ -150,6 +150,40 @@ class QuestionBanksTests {
   }
 
   /**
+   * リスニングの4択で、正解の長さが短いほうから何番目かを形式ごとに偏らせない(同じ長さが並べば等分)。
+   * どの順位も 32% まで、一番短いは 18% 以上(偶然ならどれも 25%)。2026-12-24 の調査では2番目に長い選択肢が
+   * 正解の 38% あり、一番短いは 13% だったので、223問を直して 約22 / 19 / 30 / 30% にした。
+   */
+  @Test
+  void listeningCorrectChoiceLengthRankIsNotSkewed() {
+    java.util.Map<String, double[]> byType = new java.util.TreeMap<>(); // {短い順の1〜4番目, 設問数}
+    for (QuestionSet s : new ListeningQuestionBank(MAPPER).all()) {
+      if (!LISTENING_FOUR_CHOICE.contains(s.type())) {
+        continue;
+      }
+      for (SetQuestion q : s.questions()) {
+        List<String> choices = q.choices();
+        int length = choices.get(LETTERS.indexOf(q.answer())).length();
+        int shorter = (int) choices.stream().filter(c -> c.length() < length).count();
+        int ties = (int) choices.stream().filter(c -> c.length() == length).count();
+        double[] c = byType.computeIfAbsent(s.type(), k -> new double[5]);
+        for (int rank = shorter; rank < shorter + ties; rank++) {
+          c[rank] += 1.0 / ties;
+        }
+        c[4]++;
+      }
+    }
+    assertThat(byType.keySet()).as("検査する形式の問題が無い").isNotEmpty();
+    byType.forEach((type, c) -> {
+      for (int rank = 0; rank < 4; rank++) {
+        assertThat(c[rank] * 100 / c[4]).as(type + ": 正解が短いほうから" + (rank + 1) + "番目の設問の割合(%)")
+            .isLessThanOrEqualTo(32.0);
+      }
+      assertThat(c[0] * 100 / c[4]).as(type + ": 正解が一番短い設問の割合(%)").isGreaterThanOrEqualTo(18.0);
+    });
+  }
+
+  /**
    * 正解の選択肢が一番長い割合の上限(形式ごと)。正解だけが長く詳しいと、本文を理解しなくても当たってしまい、
    * 正答率が実力より高く出る(docs/question-authoring.md の「4.1」で禁止している書き方)。
    * 偶然なら 4択 25%・3択(Part 2)33%。いまの割合に少し余裕を足した値で、これ以上悪化させないための上限。
