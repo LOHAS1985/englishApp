@@ -1,0 +1,929 @@
+{
+ "id": "r0443",
+ "paragraphs": [
+  [
+   {
+    "en": "Because clocks across an entire nation now agree, standardized time strikes most people as a self-evident convenience, even though the sun attains its highest point at perceptibly different moments across any extensive territory.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because clocks across an entire nation now agree,",
+      "ja": "国じゅうの時計がいま一致しているので"
+     },
+     {
+      "role": "S",
+      "en": "standardized time",
+      "ja": "標準時は"
+     },
+     {
+      "role": "V",
+      "en": "strikes",
+      "ja": "印象を与える"
+     },
+     {
+      "role": "O",
+      "en": "most people",
+      "ja": "たいていの人に"
+     },
+     {
+      "role": "M",
+      "en": "as a self-evident convenience,",
+      "ja": "自明の便利さとして"
+     },
+     {
+      "role": "M",
+      "en": "even though the sun attains its highest point at perceptibly different moments across any extensive territory.",
+      "ja": "広い国土では太陽が最も高くなる時刻が目に見えて違うのに"
+     }
+    ],
+    "structure": "理由の Because 節+主節(S=standardized time, V=strikes, O=most people)+譲歩の even though 節。strike A as B は「AにBという印象を与える」。",
+    "ja": "国じゅうの時計がいま一致しているので、太陽が最も高くなる時刻は広い国土では目に見えて違うのに、標準時はたいていの人には自明の便利さに思える。",
+    "points": []
+   },
+   {
+    "en": "For most of history, however, communities regulated their affairs according to local solar time.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For most of history, however,",
+      "ja": "しかし歴史の大半では"
+     },
+     {
+      "role": "S",
+      "en": "communities",
+      "ja": "共同体は"
+     },
+     {
+      "role": "V",
+      "en": "regulated",
+      "ja": "営んでいた"
+     },
+     {
+      "role": "O",
+      "en": "their affairs",
+      "ja": "生活を"
+     },
+     {
+      "role": "M",
+      "en": "according to local solar time.",
+      "ja": "地元の太陽時に従って"
+     }
+    ],
+    "structure": "文頭の M、however(しかし)、主語 communities、動詞 regulated、目的語 their affairs。",
+    "ja": "しかし歴史の大半では、共同体は地元の太陽時に従って生活を営んでいた。",
+    "points": []
+   },
+   {
+    "en": "A town situated some distance to the east of another might be several minutes in advance of it, a discrepancy that troubled almost no one so long as travel remained leisurely and communication slower still.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A town situated some distance to the east of another",
+      "ja": "別の町の東にいくらか離れた町は"
+     },
+     {
+      "role": "V",
+      "en": "might be",
+      "ja": "かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "several minutes in advance of it,",
+      "ja": "そこより数分進んでいる"
+     },
+     {
+      "role": "M",
+      "en": "a discrepancy that troubled almost no one",
+      "ja": "それはほとんど誰も困らせないずれだった"
+     },
+     {
+      "role": "M",
+      "en": "so long as travel remained leisurely and communication slower still.",
+      "ja": "移動がゆっくりで、通信がさらに遅いままである限り"
+     }
+    ],
+    "structure": "主語は A town と後ろの過去分詞句。文末の a discrepancy は前の内容全体の言い換えで、関係代名詞節が続く。",
+    "ja": "ある町より東に少し離れた町は数分進んでいたかもしれないが、移動がゆっくりで通信がさらに遅いうちは、そのずれに困る人はほとんどいなかった。",
+    "points": []
+   }
+  ],
+  [
+   {
+    "en": "The conventional explanation for the abandonment of this arrangement is that the railways compelled it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The conventional explanation for the abandonment of this arrangement",
+      "ja": "この仕組みが捨てられたことの通説は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that the railways compelled it.",
+      "ja": "鉄道がそうさせたということ"
+     }
+    ],
+    "structure": "S is that 節の形。that 節が補語。compel は「強いる」。",
+    "ja": "この仕組みが捨てられた理由の通説は、鉄道がそうさせた、というものだ。",
+    "points": []
+   },
+   {
+    "en": "A timetable is scarcely intelligible if every station observes its own clock, and collisions become a genuine hazard where single tracks are shared.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A timetable",
+      "ja": "時刻表は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "scarcely intelligible",
+      "ja": "ほとんど理解できない"
+     },
+     {
+      "role": "M",
+      "en": "if every station observes its own clock,",
+      "ja": "すべての駅が自分の時計に従うなら"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "collisions",
+      "ja": "衝突は"
+     },
+     {
+      "role": "V",
+      "en": "become",
+      "ja": "なる"
+     },
+     {
+      "role": "C",
+      "en": "a genuine hazard",
+      "ja": "本当の危険に"
+     },
+     {
+      "role": "M",
+      "en": "where single tracks are shared.",
+      "ja": "単線を共有する所では"
+     }
+    ],
+    "structure": "and で2つの節。2つ目の節に where 節がつく。",
+    "ja": "駅ごとに自分の時計を使えば時刻表はほとんど意味をなさず、単線を共有する所では衝突が本当の危険になる。",
+    "points": []
+   },
+   {
+    "en": "British railway companies accordingly began adopting Greenwich time in the 1840s, and in 1883 the railways of the United States and Canada replaced a bewildering multiplicity of local standards with a handful of broad zones.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "British railway companies",
+      "ja": "イギリスの鉄道会社は"
+     },
+     {
+      "role": "M",
+      "en": "accordingly",
+      "ja": "そこで"
+     },
+     {
+      "role": "V",
+      "en": "began adopting",
+      "ja": "採用し始めた"
+     },
+     {
+      "role": "O",
+      "en": "Greenwich time",
+      "ja": "グリニッジ時間を"
+     },
+     {
+      "role": "M",
+      "en": "in the 1840s,",
+      "ja": "1840年代に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in 1883",
+      "ja": "1883年には"
+     },
+     {
+      "role": "S",
+      "en": "the railways of the United States and Canada",
+      "ja": "アメリカとカナダの鉄道が"
+     },
+     {
+      "role": "V",
+      "en": "replaced",
+      "ja": "置き換えた"
+     },
+     {
+      "role": "O",
+      "en": "a bewildering multiplicity of local standards",
+      "ja": "戸惑うほど多くの地方時を"
+     },
+     {
+      "role": "M",
+      "en": "with a handful of broad zones.",
+      "ja": "少数の広い時間帯に"
+     }
+    ],
+    "structure": "and で2つの節。後半の replace A with B は「AをBに置き換える」。",
+    "ja": "そこでイギリスの鉄道会社は1840年代にグリニッジ時間を採用し始め、1883年にはアメリカとカナダの鉄道が、ばらばらの地方時を少数の広い時間帯に置き換えた。",
+    "points": []
+   },
+   {
+    "en": "The following year, delegates assembled in Washington recommended that the meridian passing through Greenwich serve as the reference point for longitude worldwide.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "The following year,",
+      "ja": "翌年"
+     },
+     {
+      "role": "S",
+      "en": "delegates assembled in Washington",
+      "ja": "ワシントンに集まった代表は"
+     },
+     {
+      "role": "V",
+      "en": "recommended",
+      "ja": "勧告した"
+     },
+     {
+      "role": "O",
+      "en": "that the meridian passing through Greenwich serve as the reference point for longitude worldwide.",
+      "ja": "グリニッジを通る子午線を世界の経度の基準にすることを"
+     }
+    ],
+    "structure": "O は that 節。提案・勧告の動詞の後なので、that 節の動詞は原形の serve(仮定法現在)。",
+    "ja": "翌年、ワシントンに集まった代表は、グリニッジを通る子午線を世界の経度の基準にするよう勧告した。",
+    "points": []
+   }
+  ],
+  [
+   {
+    "en": "Historians have nevertheless cautioned against treating this as the whole story.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Historians",
+      "ja": "歴史家は"
+     },
+     {
+      "role": "V",
+      "en": "have nevertheless cautioned",
+      "ja": "それでも注意してきた"
+     },
+     {
+      "role": "M",
+      "en": "against treating this as the whole story.",
+      "ja": "これを話のすべてと扱わないように"
+     }
+    ],
+    "structure": "caution against doing は「〜しないよう注意する」。",
+    "ja": "それでも歴史家は、これを話のすべてだと扱わないよう注意してきた。",
+    "points": []
+   },
+   {
+    "en": "What the railways introduced was, in the first instance, an operating convention for their own purposes, not a legal obligation upon anyone else.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "What the railways introduced",
+      "ja": "鉄道が導入したものは"
+     },
+     {
+      "role": "V",
+      "en": "was,",
+      "ja": "だった"
+     },
+     {
+      "role": "M",
+      "en": "in the first instance,",
+      "ja": "まず第一に"
+     },
+     {
+      "role": "C",
+      "en": "an operating convention for their own purposes,",
+      "ja": "自分たちの目的のための運行上の決まり"
+     },
+     {
+      "role": "M",
+      "en": "not a legal obligation upon anyone else.",
+      "ja": "他の誰かへの法的義務ではなく"
+     }
+    ],
+    "structure": "主語は関係代名詞 What の節。補語の an operating convention と、not A の形で打ち消される a legal obligation。",
+    "ja": "鉄道が導入したのは、まず自分たちの目的のための運行上の決まりであって、他の誰かへの法的な義務ではなかった。",
+    "points": []
+   },
+   {
+    "en": "Many municipalities continued to live by the sun, and some stations reportedly displayed two clocks, or a clock with two minute hands, so that passengers could reconcile the two systems.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many municipalities",
+      "ja": "多くの町は"
+     },
+     {
+      "role": "V",
+      "en": "continued to live",
+      "ja": "暮らし続けた"
+     },
+     {
+      "role": "M",
+      "en": "by the sun,",
+      "ja": "太陽に合わせて"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some stations",
+      "ja": "いくつかの駅は"
+     },
+     {
+      "role": "M",
+      "en": "reportedly",
+      "ja": "伝えられるところでは"
+     },
+     {
+      "role": "V",
+      "en": "displayed",
+      "ja": "掲げた"
+     },
+     {
+      "role": "O",
+      "en": "two clocks, or a clock with two minute hands,",
+      "ja": "2つの時計か、分針が2本ある時計を"
+     },
+     {
+      "role": "M",
+      "en": "so that passengers could reconcile the two systems.",
+      "ja": "乗客が2つの仕組みを照らし合わせられるように"
+     }
+    ],
+    "structure": "and で2つの節。後半は some stations reportedly displayed の SVO と、目的を表す so that 節。",
+    "ja": "多くの町は太陽に合わせて暮らし続け、乗客が2つの仕組みを照らし合わせられるように、時計を2つ、あるいは分針が2本ある時計を掲げた駅もあったという。",
+    "points": []
+   },
+   {
+    "en": "In Britain, standard time did not acquire statutory force until 1880, after disputes had exposed the awkwardness of courts and businesses reckoning time differently.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In Britain,",
+      "ja": "イギリスでは"
+     },
+     {
+      "role": "S",
+      "en": "standard time",
+      "ja": "標準時は"
+     },
+     {
+      "role": "V",
+      "en": "did not acquire",
+      "ja": "得なかった"
+     },
+     {
+      "role": "O",
+      "en": "statutory force",
+      "ja": "法的な効力を"
+     },
+     {
+      "role": "M",
+      "en": "until 1880,",
+      "ja": "1880年まで"
+     },
+     {
+      "role": "M",
+      "en": "after disputes had exposed the awkwardness of courts and businesses reckoning time differently.",
+      "ja": "裁判所と企業が違う時刻を使う不都合を争いが明らかにした後で"
+     }
+    ],
+    "structure": "after 節に had + 過去分詞。reckoning time differently は courts and businesses を意味上の主語とする動名詞。",
+    "ja": "イギリスでは、裁判所と企業が違う時刻を使う不都合が争いで明らかになった後、1880年になってようやく標準時が法的な効力を得た。",
+    "points": []
+   },
+   {
+    "en": "The United States waited longer still, enacting federal legislation only in 1918.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The United States",
+      "ja": "アメリカは"
+     },
+     {
+      "role": "V",
+      "en": "waited",
+      "ja": "待った"
+     },
+     {
+      "role": "M",
+      "en": "longer still,",
+      "ja": "さらに長く"
+     },
+     {
+      "role": "M",
+      "en": "enacting federal legislation only in 1918.",
+      "ja": "連邦法の制定は1918年になってから"
+     }
+    ],
+    "structure": "waited longer still は「さらに長く待った」。enacting 以下は分詞構文。",
+    "ja": "アメリカはさらに長く待ち、連邦法を制定したのはようやく1918年だった。",
+    "points": []
+   },
+   {
+    "en": "The international conference, for its part, could merely recommend; it had no authority to oblige any government to comply, and several countries delayed for decades.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The international conference,",
+      "ja": "国際会議は"
+     },
+     {
+      "role": "M",
+      "en": "for its part,",
+      "ja": "それ自体としては"
+     },
+     {
+      "role": "V",
+      "en": "could merely recommend;",
+      "ja": "勧告するだけだった"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それには"
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "持っていた"
+     },
+     {
+      "role": "O",
+      "en": "no authority to oblige any government to comply,",
+      "ja": "どの政府にも従わせる権限はまったくない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "several countries",
+      "ja": "いくつかの国は"
+     },
+     {
+      "role": "V",
+      "en": "delayed",
+      "ja": "遅れた"
+     },
+     {
+      "role": "M",
+      "en": "for decades.",
+      "ja": "何十年も"
+     }
+    ],
+    "structure": "セミコロンで2つの節。for its part は「それ自体としては」。have no authority to do は「〜する権限がない」。",
+    "ja": "国際会議のほうは勧告ができるだけで、どの政府にも従わせる権限はなく、いくつかの国は何十年も遅れた。",
+    "points": []
+   }
+  ],
+  [
+   {
+    "en": "It would be equally mistaken, however, to imagine that legislation settled the question the moment it was passed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "仮S",
+      "en": "It",
+      "ja": "(真の主語は to imagine 以下)"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "だろう"
+     },
+     {
+      "role": "C",
+      "en": "equally mistaken,",
+      "ja": "同じく誤り"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかしながら"
+     },
+     {
+      "role": "真S",
+      "en": "to imagine that legislation settled the question the moment it was passed.",
+      "ja": "法律が可決された瞬間に問題が片付いたと考えることは"
+     }
+    ],
+    "structure": "仮主語 It、真の主語は to imagine 以下。the moment は接続詞で「〜した瞬間に」。",
+    "ja": "しかし、法律が可決された瞬間に問題が片付いたと考えるのも同じく誤りだろう。",
+    "points": []
+   },
+   {
+    "en": "Statutes can prescribe which time an office must observe, but they cannot dictate the habits that people follow in their own homes and fields.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Statutes",
+      "ja": "法律は"
+     },
+     {
+      "role": "V",
+      "en": "can prescribe",
+      "ja": "定めることができる"
+     },
+     {
+      "role": "O",
+      "en": "which time an office must observe,",
+      "ja": "役所がどの時刻を守るべきかを"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "法律は"
+     },
+     {
+      "role": "V",
+      "en": "cannot dictate",
+      "ja": "命じることはできない"
+     },
+     {
+      "role": "O",
+      "en": "the habits that people follow in their own homes and fields.",
+      "ja": "人々が家や畑で従う習慣を"
+     }
+    ],
+    "structure": "can prescribe と cannot dictate の対比。which time は「どの時刻を」の名詞節。",
+    "ja": "法律は役所がどの時刻を守らなければならないかは定められても、人々が家や畑で従う習慣を命じることはできない。",
+    "points": []
+   },
+   {
+    "en": "Farmers, for instance, whose labor depended on daylight rather than on any timetable, had little reason to reorganize their day around a distant meridian, although they too were eventually obliged to reckon with markets and trains that ran by the official clock.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Farmers, for instance, whose labor depended on daylight rather than on any timetable,",
+      "ja": "たとえば、時刻表ではなく日の光に労働が左右される農家には"
+     },
+     {
+      "role": "V",
+      "en": "had",
+      "ja": "あった"
+     },
+     {
+      "role": "O",
+      "en": "little reason to reorganize their day around a distant meridian,",
+      "ja": "遠くの子午線に合わせて一日を組み直す理由はほとんど"
+     },
+     {
+      "role": "M",
+      "en": "although they too were eventually obliged to reckon with markets and trains that ran by the official clock.",
+      "ja": "彼らもやがて公式の時計で動く市場や列車を考慮せざるを得なくなったが"
+     }
+    ],
+    "structure": "主語 Farmers に whose の関係節。had little reason to do は「〜する理由がほとんどない」。although 節が続く。",
+    "ja": "たとえば、時刻表ではなく日の光に頼って働く農家には、遠くの子午線に合わせて一日を組み直す理由はほとんどなかった。もっとも彼らも、やがて公式の時計で動く市場や列車を考慮せざるを得なくなった。",
+    "points": []
+   },
+   {
+    "en": "Compliance, in other words, often arrived through practical dependence rather than through persuasion or command.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Compliance,",
+      "ja": "従うことは"
+     },
+     {
+      "role": "M",
+      "en": "in other words,",
+      "ja": "言い換えれば"
+     },
+     {
+      "role": "M",
+      "en": "often",
+      "ja": "しばしば"
+     },
+     {
+      "role": "V",
+      "en": "arrived",
+      "ja": "もたらされた"
+     },
+     {
+      "role": "M",
+      "en": "through practical dependence rather than through persuasion or command.",
+      "ja": "説得や命令ではなく、実際の依存を通じて"
+     }
+    ],
+    "structure": "in other words(言い換えると)。through A rather than through B の対比。",
+    "ja": "言い換えれば、従うようになるのは、説得や命令よりも、実際に頼らざるを得ないことを通じてであることが多かった。",
+    "points": []
+   }
+  ],
+  [
+   {
+    "en": "Nor was resistance simply a matter of stubbornness.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "接",
+      "en": "Nor",
+      "ja": "また〜でもない"
+     },
+     {
+      "role": "V",
+      "en": "was",
+      "ja": "だった"
+     },
+     {
+      "role": "S",
+      "en": "resistance",
+      "ja": "抵抗は"
+     },
+     {
+      "role": "M",
+      "en": "simply",
+      "ja": "単に"
+     },
+     {
+      "role": "C",
+      "en": "a matter of stubbornness.",
+      "ja": "頑固さの問題"
+     }
+    ],
+    "structure": "否定語 Nor が文頭に出たので was resistance と倒置。",
+    "ja": "また、抵抗は単に頑固さの問題でもなかった。",
+    "points": []
+   },
+   {
+    "en": "To its opponents, a uniform time imposed from elsewhere represented an encroachment on local autonomy, and there was something to the complaint: noon by the official clock no longer corresponded to noon in the sky, and in places near the edge of a zone the divergence could be considerable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To its opponents,",
+      "ja": "反対派にとって"
+     },
+     {
+      "role": "S",
+      "en": "a uniform time imposed from elsewhere",
+      "ja": "よそから押し付けられる統一時刻は"
+     },
+     {
+      "role": "V",
+      "en": "represented",
+      "ja": "意味した"
+     },
+     {
+      "role": "O",
+      "en": "an encroachment on local autonomy,",
+      "ja": "地方の自治への侵害を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "there was something to the complaint:",
+      "ja": "その不満には一理あった"
+     },
+     {
+      "role": "S",
+      "en": "noon by the official clock",
+      "ja": "公式の時計の正午は"
+     },
+     {
+      "role": "V",
+      "en": "no longer corresponded",
+      "ja": "もはや一致しなかった"
+     },
+     {
+      "role": "M",
+      "en": "to noon in the sky,",
+      "ja": "空の正午と"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "in places near the edge of a zone",
+      "ja": "時間帯の端に近い所では"
+     },
+     {
+      "role": "S",
+      "en": "the divergence",
+      "ja": "ずれが"
+     },
+     {
+      "role": "V",
+      "en": "could be",
+      "ja": "になりえた"
+     },
+     {
+      "role": "C",
+      "en": "considerable.",
+      "ja": "かなり大きく"
+     }
+    ],
+    "structure": "and で2つの節。後半は there is 構文と、コロン以下の具体化。no longer は「もはや〜ない」。",
+    "ja": "反対する人々にとって、よそから押し付けられる統一時刻は地方の自治への侵害を意味し、その不満には一理あった。公式の時計の正午はもはや空の正午と一致せず、時間帯の端に近い所ではずれが大きいこともあったのだ。",
+    "points": []
+   },
+   {
+    "en": "Such objections have never entirely evaporated, as recurring controversies over zone boundaries and daylight saving attest.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such objections",
+      "ja": "こうした異論は"
+     },
+     {
+      "role": "V",
+      "en": "have never entirely evaporated,",
+      "ja": "完全に消えたことはない"
+     },
+     {
+      "role": "M",
+      "en": "as recurring controversies over zone boundaries and daylight saving attest.",
+      "ja": "時間帯の境界や夏時間をめぐる繰り返しの論争が示すように"
+     }
+    ],
+    "structure": "as は「〜が示すように」。attest は「証明する」。",
+    "ja": "こうした異論は完全には消えておらず、時間帯の境界や夏時間をめぐる繰り返しの論争がそれを示している。",
+    "points": []
+   }
+  ],
+  [
+   {
+    "en": "The episode suggests that what appears to be a purely technical standard is better understood as a negotiated settlement.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The episode",
+      "ja": "この出来事は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that what appears to be a purely technical standard is better understood as a negotiated settlement.",
+      "ja": "純粋に技術的な基準に見えるものは、交渉による取り決めと理解する方がよいことを"
+     }
+    ],
+    "structure": "O は that 節。that 節の中は what の節が主語で、is better understood as〜。",
+    "ja": "この出来事は、純粋に技術的な基準に見えるものは、交渉で決まった取り決めと理解する方がよいことを示している。",
+    "points": []
+   },
+   {
+    "en": "Technology created a pressing need for coordination, but it could not by itself determine who would coordinate, on whose terms, or at what cost to established habits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Technology",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "created",
+      "ja": "生んだ"
+     },
+     {
+      "role": "O",
+      "en": "a pressing need for coordination,",
+      "ja": "調整の差し迫った必要を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "技術は"
+     },
+     {
+      "role": "V",
+      "en": "could not by itself determine",
+      "ja": "それだけでは決められなかった"
+     },
+     {
+      "role": "O",
+      "en": "who would coordinate, on whose terms, or at what cost to established habits.",
+      "ja": "誰が、誰の条件で、定着した習慣にどんな代償を払って調整するかを"
+     }
+    ],
+    "structure": "but で対比。determine の目的語は who / on whose terms / at what cost の疑問詞節。",
+    "ja": "技術は調整の差し迫った必要を生んだが、誰が、誰の条件で、定着した習慣にどんな代償を払って調整するかは、技術だけでは決められなかった。",
+    "points": []
+   },
+   {
+    "en": "Those questions were answered unevenly, through legislation, litigation, and gradual acquiescence, and the apparent inevitability of the outcome is largely a product of hindsight.",
+    "pattern": "受動態",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those questions",
+      "ja": "その問いは"
+     },
+     {
+      "role": "V",
+      "en": "were answered",
+      "ja": "答えられた"
+     },
+     {
+      "role": "M",
+      "en": "unevenly, through legislation, litigation, and gradual acquiescence,",
+      "ja": "立法、訴訟、少しずつの受け入れを通じて、ばらつきをもって"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the apparent inevitability of the outcome",
+      "ja": "結果が必然に見えることは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "M",
+      "en": "largely",
+      "ja": "大部分"
+     },
+     {
+      "role": "C",
+      "en": "a product of hindsight.",
+      "ja": "後知恵の産物"
+     }
+    ],
+    "structure": "and で2つの節。前半は受動態、後半は SVC。hindsight は「後知恵」。",
+    "ja": "その問いは立法、訴訟、少しずつの受け入れを通じて、ばらつきをもって答えられた。結果が必然に見えるのは、大部分が後知恵の産物である。",
+    "points": []
+   }
+  ]
+ ]
+}
