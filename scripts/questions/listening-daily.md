@@ -34,7 +34,7 @@ node scripts/questions/plan.js today 10   # 毎回実行し直す(前の回の p
 
 1. 新しい ID は、`backend/src/main/resources/questions/listening/*.json` の最大の ID の次から振る。ファイルは最後の `listening-NNN.json` の次の番号で新しく作る(形式ごとに1ファイルにしてよい)。
 2. 古いセットは場面の参考にしてよいが、題名・台本・設問・解説・和訳はすべて新しく書く。
-3. 各セットに `"difficulty"` を必ず書く。正解は必ず最初の選択肢(A)に書く。
+3. 各セットに `"difficulty"` を必ず書く。難易度は [docs/difficulty-criteria.md](../../docs/difficulty-criteria.md) で判定する(本番の形式の長さを超えない。`python3 scripts/questions/rate_difficulty.py <file.json>` で目安を確かめる)。正解は必ず最初の選択肢(A)に書く。
 4. 見本は同じ形式・同じレベルの既存セット(`node -e` などで difficulty が 4・5 のセットを探す)。
 5. 作り終えたら、古いセットを外す:
    ```bash
