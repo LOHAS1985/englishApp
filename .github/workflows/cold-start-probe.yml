@@ -4,9 +4,10 @@ name: Measure cold start
 # keep-alive は日本時間 6:00〜23:00 だけ動くので、23:15 ごろから朝まではサーバーが寝ている。
 # 1晩に1回、起こしてから約15分で再び寝るので、Render の無料枠(月750時間)の使用は月8時間ほど。
 # 結果は実行ログと実行の概要(Summary)に1行で出る。URL は secret のまま出さない。
+# GitHub の定期実行は約5時間遅れ、JST 1:30 の予定が毎回 6時台になって測れなかった(2026-12-22〜24)。
+# そこで定期実行はやめ、keep-alive が 23:00 に終わるときにこの実行を呼ぶ(workflow_dispatch は遅れない)。
+# 呼ばれたら JST 1:30 まで待ってから測る。
 on:
-  schedule:
-    - cron: "30 16 * * *" # UTC。JST 1:30
   workflow_dispatch:
 
 permissions: {}
@@ -14,7 +15,7 @@ permissions: {}
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 200 # 23:00 に呼ばれて 1:30 まで待つ分を含む
     steps:
       - name: Wake the backend once and time it
         env:
@@ -24,10 +25,18 @@ jobs:
             echo "secret VITE_API_BASE_URL is not set"; exit 1
           fi
           base="${API_BASE_URL%/}"
-          # GitHub の定期実行は数時間遅れることがある。日本時間 0:00〜5:00 の外なら測らない(起きている時間帯の値が混ざるため)
+          # 日本時間 23:00〜1:30 に呼ばれたら 1:30 まで待つ。1:30〜5:00 ならすぐ測る。それ以外は測らない(起きている時間帯の値が混ざるため)
           h=$((10#$(TZ=Asia/Tokyo date +%H)))
-          if [ "$h" -ge 5 ]; then
-            echo "日本時間 ${h}時。0:00〜5:00 の外なので測らない"; exit 0
+          if [ "$h" -ge 23 ]; then
+            target=$(TZ=Asia/Tokyo date -d "tomorrow 01:30" +%s)
+          elif [ "$h" -lt 5 ]; then
+            target=$(TZ=Asia/Tokyo date -d "today 01:30" +%s)
+          else
+            echo "日本時間 ${h}時。23:00〜5:00 の外なので測らない"; exit 0
+          fi
+          wait=$(( target - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then
+            echo "日本時間 1:30 まで ${wait} 秒待つ"; sleep "$wait"
           fi
           start=$(date +%s.%N); tries=0; code=000
           # 起動中は約60秒で 503 が返るので、200 が返るまで(最大5分)試し続ける

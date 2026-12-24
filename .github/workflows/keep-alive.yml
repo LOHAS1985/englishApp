@@ -39,9 +39,9 @@ jobs:
           start=$(date +%s)
           run_sec=$((330 * 60))     # この実行で叩き続ける長さ
           handoff_sec=$((315 * 60)) # 次の実行を呼ぶ時点
-          handed=0; ok=0; ng=0
+          handed=0; ok=0; ng=0; ended_by_hours=0
           while :; do
-            if ! in_hours; then echo "日本時間 6:00〜23:00 の外なので終了"; break; fi
+            if ! in_hours; then echo "日本時間 6:00〜23:00 の外なので終了"; ended_by_hours=1; break; fi
             tick=$(date +%s)
             # 起動中は 503 が返るので、全エラーで再試行して起動を待つ
             if curl -fsS --max-time 120 --retry 3 --retry-delay 10 --retry-all-errors "$url" -o /dev/null \
@@ -63,4 +63,10 @@ jobs:
             [ "$wait" -gt 0 ] && sleep "$wait"
           done
           echo "成功 ${ok} 回、失敗 ${ng} 回"
+          # 夜まで叩き続けた実行(1回以上叩いて 23:00 で終わった実行)だけが、深夜の寝起きの測定を呼ぶ。
+          # 時間外にすぐ終わる実行(成功 0 回)は呼ばないので、1晩に1回になる
+          if [ "$ended_by_hours" -eq 1 ] && [ "$ok" -gt 0 ]; then
+            gh api -X POST "repos/$REPO/actions/workflows/cold-start-probe.yml/dispatches" -f ref="$REF" \
+              && echo "深夜の寝起きの測定を呼んだ" || echo "::warning::深夜の寝起きの測定を呼べなかった"
+          fi
           [ "$ok" -gt 0 ] || [ "$ng" -eq 0 ]
