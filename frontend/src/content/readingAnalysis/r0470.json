@@ -1,0 +1,581 @@
+{
+ "id": "r0470",
+ "paragraphs": [
+  [
+   {
+    "en": "Few figures in modern business attract as much derision as the middle manager.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Few figures in modern business",
+      "ja": "現代の企業の人物でほとんど〜ない"
+     },
+     {
+      "role": "V",
+      "en": "attract",
+      "ja": "集める"
+     },
+     {
+      "role": "O",
+      "en": "as much derision as the middle manager.",
+      "ja": "中間管理職ほどの嘲り"
+     }
+    ],
+    "structure": "as much … as の比較を否定主語 Few で表し、「ほとんどいない」の意味になる。",
+    "ja": "現代の企業で中間管理職ほど嘲られる存在はあまりない。",
+    "points": [
+     {
+      "label": "Few … as much as",
+      "text": "「〜ほど…なものはほとんどない」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Consultants routinely advise companies to remove entire layers of supervision, arguing that such positions merely slow down decisions and inflate the payroll.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Consultants",
+      "ja": "コンサルタントは"
+     },
+     {
+      "role": "V",
+      "en": "routinely advise",
+      "ja": "決まって勧める"
+     },
+     {
+      "role": "O",
+      "en": "companies to remove entire layers of supervision,",
+      "ja": "企業に管理の階層を丸ごと削ることを"
+     },
+     {
+      "role": "M",
+      "en": "arguing that such positions merely slow down decisions and inflate the payroll.",
+      "ja": "そうした役職は決定を遅らせ人件費を増やすだけだと主張して"
+     }
+    ],
+    "structure": "advise O to do の後、arguing 以下は分詞構文で理由を述べる。",
+    "ja": "コンサルタントは、そうした役職は意思決定を遅らせ人件費を膨らませるだけだとして、管理の階層を丸ごと削るよう決まって勧める。",
+    "points": [
+     {
+      "label": "advise O to do",
+      "text": "「O に〜するよう助言する」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "When profits decline, these roles are frequently the first to disappear.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When profits decline,",
+      "ja": "利益が落ちると"
+     },
+     {
+      "role": "S",
+      "en": "these roles",
+      "ja": "これらの役職は"
+     },
+     {
+      "role": "V",
+      "en": "are frequently",
+      "ja": "しばしば〜である"
+     },
+     {
+      "role": "C",
+      "en": "the first to disappear.",
+      "ja": "最初に消えるもの"
+     }
+    ],
+    "structure": "When 節の後、the first to disappear は「最初に消えるもの」。",
+    "ja": "利益が落ちると、まずこれらの役職が消えることが多い。",
+    "points": [
+     {
+      "label": "the first to do",
+      "text": "「最初に〜するもの」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Recent research, however, suggests that the savings may be largely illusory.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Recent research, however,",
+      "ja": "しかし最近の研究は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that the savings may be largely illusory.",
+      "ja": "節約は大部分が幻かもしれないと"
+     }
+    ],
+    "structure": "however が逆接。suggest の目的語が that 節。",
+    "ja": "しかし最近の研究は、その節約は大部分が幻かもしれないと示している。",
+    "points": [
+     {
+      "label": "illusory",
+      "text": "「幻の・錯覚の」。illusion の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Studies of technology and retail firms have found that teams whose supervisors were eliminated did not become noticeably more independent.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies of technology and retail firms",
+      "ja": "技術・小売企業の研究は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that teams whose supervisors were eliminated did not become noticeably more independent.",
+      "ja": "上司を失ったチームは目立って自立しなかったと"
+     }
+    ],
+    "structure": "found that 節の中で teams whose … の所有格の関係代名詞。",
+    "ja": "技術企業や小売企業の研究では、上司がいなくなったチームは目立って自立的にはならなかった。",
+    "points": [
+     {
+      "label": "所有格の whose",
+      "text": "teams whose supervisors「上司が〜されたチーム」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Instead, employees were often left to improvise without guidance.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "むしろ"
+     },
+     {
+      "role": "S",
+      "en": "employees",
+      "ja": "従業員は"
+     },
+     {
+      "role": "V",
+      "en": "were often left to improvise",
+      "ja": "しばしば即興で対処させられた"
+     },
+     {
+      "role": "M",
+      "en": "without guidance.",
+      "ja": "指針なしで"
+     }
+    ],
+    "structure": "be left to do は「〜するままにされる」。",
+    "ja": "むしろ、従業員は指針のないまま行き当たりばったりにならざるを得ないことが多かった。",
+    "points": [
+     {
+      "label": "be left to do",
+      "text": "「〜する状態に置かれる」",
+      "chapter": "voice"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The explanation lies in the unglamorous nature of the work.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The explanation",
+      "ja": "その理由は"
+     },
+     {
+      "role": "V",
+      "en": "lies",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "in the unglamorous nature of the work.",
+      "ja": "仕事の地味な性質に"
+     }
+    ],
+    "structure": "lie in で「〜にある」。",
+    "ja": "その理由は、仕事の地味さにある。",
+    "points": [
+     {
+      "label": "lie in",
+      "text": "「〜にある」。lie - lay - lain",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A competent manager translates vague strategic ambitions into concrete tasks, notices that a new employee is struggling, and resolves quarrels before they become resignations.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A competent manager",
+      "ja": "有能な管理職は"
+     },
+     {
+      "role": "V",
+      "en": "translates",
+      "ja": "置き換える"
+     },
+     {
+      "role": "O",
+      "en": "vague strategic ambitions into concrete tasks,",
+      "ja": "あいまいな戦略目標を具体的作業に"
+     },
+     {
+      "role": "V",
+      "en": "notices",
+      "ja": "気づく"
+     },
+     {
+      "role": "O",
+      "en": "that a new employee is struggling,",
+      "ja": "新人が苦しんでいることに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "resolves",
+      "ja": "解決する"
+     },
+     {
+      "role": "O",
+      "en": "quarrels before they become resignations.",
+      "ja": "退職になる前にもめごとを"
+     }
+    ],
+    "structure": "translates, notices, resolves の3つの動詞が並ぶ。",
+    "ja": "有能な管理職は、あいまいな戦略目標を具体的な作業に置き換え、新人の苦戦に気づき、もめごとが退職になる前に解決する。",
+    "points": [
+     {
+      "label": "translate A into B",
+      "text": "「A を B に置き換える」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, such a person frequently absorbs pressure from senior executives, although subordinates may never be aware of it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "such a person",
+      "ja": "そうした人は"
+     },
+     {
+      "role": "V",
+      "en": "frequently absorbs",
+      "ja": "しばしば引き受ける"
+     },
+     {
+      "role": "O",
+      "en": "pressure from senior executives,",
+      "ja": "上層部からの圧力を"
+     },
+     {
+      "role": "M",
+      "en": "although subordinates may never be aware of it.",
+      "ja": "部下は決して気づかないかもしれないが"
+     }
+    ],
+    "structure": "although 節は譲歩。may never be aware of it の it は圧力を引き受けること。",
+    "ja": "さらに、そうした人は上層部の圧力をしばしば引き受けるが、部下はまったく気づかないかもしれない。",
+    "points": [
+     {
+      "label": "be aware of",
+      "text": "「〜に気づいている」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Because these activities rarely appear in any financial report, their value is easily overlooked until there is no longer anyone to perform them.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because these activities rarely appear in any financial report,",
+      "ja": "こうした活動は財務報告にほとんど現れないので"
+     },
+     {
+      "role": "S",
+      "en": "their value",
+      "ja": "その価値は"
+     },
+     {
+      "role": "V",
+      "en": "is easily overlooked",
+      "ja": "見過ごされやすい"
+     },
+     {
+      "role": "M",
+      "en": "until there is no longer anyone to perform them.",
+      "ja": "担う人がいなくなるまで"
+     }
+    ],
+    "structure": "Because 節が理由。until 節は「〜して初めて」の含み。",
+    "ja": "こうした活動は財務報告にほとんど現れないので、その価値は、担う人がいなくなるまで見過ごされやすい。",
+    "points": [
+     {
+      "label": "no longer",
+      "text": "「もはや〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics of hierarchy are not entirely mistaken.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics of hierarchy",
+      "ja": "階層の批判者は"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "entirely mistaken.",
+      "ja": "完全に間違っている"
+     }
+    ],
+    "structure": "not entirely は部分否定。",
+    "ja": "階層の批判者がまったく間違っているわけではない。",
+    "points": [
+     {
+      "label": "部分否定",
+      "text": "not entirely「まったく〜というわけではない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some organisations have accumulated so many levels of approval that a modest proposal must be endorsed by half a dozen people, each of whom has an incentive to delay it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some organisations",
+      "ja": "一部の組織は"
+     },
+     {
+      "role": "V",
+      "en": "have accumulated",
+      "ja": "積み重ねた"
+     },
+     {
+      "role": "O",
+      "en": "so many levels of approval",
+      "ja": "非常に多くの承認段階を"
+     },
+     {
+      "role": "M",
+      "en": "that a modest proposal must be endorsed by half a dozen people, each of whom has an incentive to delay it.",
+      "ja": "そのため提案に6人の承認が要り各人に遅らせる動機がある"
+     }
+    ],
+    "structure": "so many … that の構文。that 節の中で each of whom が関係代名詞。",
+    "ja": "承認の段階を積み重ねすぎて、ささやかな提案に6人の承認が要り、その誰もが先延ばしする理由を持つ組織もある。",
+    "points": [
+     {
+      "label": "each of whom",
+      "text": "「そのそれぞれが」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the appropriate remedy is seldom to abolish supervision altogether.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the appropriate remedy",
+      "ja": "適切な解決策は"
+     },
+     {
+      "role": "V",
+      "en": "is seldom",
+      "ja": "めったに〜でない"
+     },
+     {
+      "role": "C",
+      "en": "to abolish supervision altogether.",
+      "ja": "管理を完全に廃止すること"
+     }
+    ],
+    "structure": "seldom が否定の意味。to abolish が補語。",
+    "ja": "それでも、管理をすべて廃止することが適切な解決策であることはまれだ。",
+    "points": [
+     {
+      "label": "to 不定詞が補語",
+      "text": "the remedy is to do「解決策は〜することだ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Companies that have reorganised successfully tended to clarify what each manager was actually responsible for, and to give them genuine authority to act.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Companies that have reorganised successfully",
+      "ja": "再編に成功した企業は"
+     },
+     {
+      "role": "V",
+      "en": "tended to clarify",
+      "ja": "明確にする傾向があった"
+     },
+     {
+      "role": "O",
+      "en": "what each manager was actually responsible for,",
+      "ja": "各管理職が何に責任を持つかを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "to give",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "them genuine authority to act.",
+      "ja": "彼らに行動する本当の権限を"
+     }
+    ],
+    "structure": "tended to の後に clarify と to give が and で並ぶ。what 節は clarify の目的語。",
+    "ja": "組織再編に成功した企業は、各管理職が実際に何に責任を持つのかを明確にし、行動する本当の権限を与える傾向があった。",
+    "points": [
+     {
+      "label": "what … for",
+      "text": "前置詞 for が節の最後に残る形",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Consequently, supervisors spent less time on administration and more on the development of their staff, whereas firms that merely reduced headcount saw little improvement.",
+    "pattern": "第3文型(SVO)の対比",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Consequently,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "supervisors",
+      "ja": "管理職は"
+     },
+     {
+      "role": "V",
+      "en": "spent",
+      "ja": "費やした"
+     },
+     {
+      "role": "O",
+      "en": "less time on administration and more on the development of their staff,",
+      "ja": "事務に少なく育成に多くの時間を"
+     },
+     {
+      "role": "M",
+      "en": "whereas firms that merely reduced headcount saw little improvement.",
+      "ja": "一方、人数を減らしただけの企業は改善がほぼなかった"
+     }
+    ],
+    "structure": "spent less time on A and more on B の比較。whereas が対比。",
+    "ja": "その結果、管理職は事務に費やす時間が減り部下の育成にあてる時間が増えた。一方、人数を減らしただけの企業はほとんど改善しなかった。",
+    "points": [
+     {
+      "label": "spend time on",
+      "text": "「〜に時間を費やす」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "The lesson, according to the researchers, is that a role which looks redundant on an organisational chart may in fact be what holds the organisation together.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The lesson, according to the researchers,",
+      "ja": "研究者によれば教訓は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that a role which looks redundant on an organisational chart may in fact be what holds the organisation together.",
+      "ja": "余分に見える役割が実は組織をまとめているかもしれないということ"
+     }
+    ],
+    "structure": "that 節が補語。may in fact be の後の what 節。",
+    "ja": "研究者によれば教訓は、組織図で余分に見える役割が、実は組織をまとめているものかもしれないということだ。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "「〜するもの」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

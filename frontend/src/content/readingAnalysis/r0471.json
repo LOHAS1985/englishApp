@@ -1,0 +1,596 @@
+{
+ "id": "r0471",
+ "paragraphs": [
+  [
+   {
+    "en": "A common complaint against scientific models is that they do not describe the world as it really is.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A common complaint against scientific models",
+      "ja": "科学の模型へのよくある不満は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that they do not describe the world as it really is.",
+      "ja": "世界をありのままに描かないということ"
+     }
+    ],
+    "structure": "against scientific models が complaint を修飾し、that 節が補語。",
+    "ja": "科学の模型に対するよくある不満は、世界をありのままに描いていないというものだ。",
+    "points": [
+     {
+      "label": "as it is",
+      "text": "「ありのままに」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "An economist may assume that consumers possess complete information, a physicist may ignore friction, and an ecologist may treat thousands of distinct organisms as if they belonged to only three categories.",
+    "pattern": "重文(3つの節)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "An economist",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "may assume",
+      "ja": "仮定するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that consumers possess complete information,",
+      "ja": "消費者が完全な情報を持つと"
+     },
+     {
+      "role": "S",
+      "en": "a physicist",
+      "ja": "物理学者は"
+     },
+     {
+      "role": "V",
+      "en": "may ignore",
+      "ja": "無視するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "friction,",
+      "ja": "摩擦を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "an ecologist",
+      "ja": "生態学者は"
+     },
+     {
+      "role": "V",
+      "en": "may treat",
+      "ja": "扱うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "thousands of distinct organisms",
+      "ja": "何千もの異なる生物を"
+     },
+     {
+      "role": "M",
+      "en": "as if they belonged to only three categories.",
+      "ja": "3分類だけに属するかのように"
+     }
+    ],
+    "structure": "A, B, and C の形で3つの例。as if は仮定法。",
+    "ja": "経済学者は消費者が完全な情報を持つと仮定し、物理学者は摩擦を無視し、生態学者は何千もの異なる生物を3分類しかないかのように扱う。",
+    "points": [
+     {
+      "label": "as if + 仮定法過去",
+      "text": "「まるで〜かのように」",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Because each of these assumptions is plainly false, the criticism has a certain plausibility.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because each of these assumptions is plainly false,",
+      "ja": "どの仮定も明らかに誤りなので"
+     },
+     {
+      "role": "S",
+      "en": "the criticism",
+      "ja": "その批判は"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "a certain plausibility.",
+      "ja": "一定のもっともらしさを"
+     }
+    ],
+    "structure": "Because 節が理由。",
+    "ja": "これらの仮定はどれも明らかに誤りなので、この批判には一定のもっともらしさがある。",
+    "points": [
+     {
+      "label": "a certain",
+      "text": "「ある程度の」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "To a sceptical observer, conclusions drawn from such assumptions appear worthless.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To a sceptical observer,",
+      "ja": "懐疑的な人には"
+     },
+     {
+      "role": "S",
+      "en": "conclusions drawn from such assumptions",
+      "ja": "そうした仮定から引き出した結論は"
+     },
+     {
+      "role": "V",
+      "en": "appear",
+      "ja": "〜に見える"
+     },
+     {
+      "role": "C",
+      "en": "worthless.",
+      "ja": "価値がない"
+     }
+    ],
+    "structure": "drawn from … は過去分詞の後置修飾。appear + 形容詞。",
+    "ja": "懐疑的な人には、そうした仮定から引き出した結論は価値がないように見える。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "conclusions drawn from …「〜から引き出された結論」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Yet the objection misunderstands what a model is for.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Yet the objection",
+      "ja": "しかしその反論は"
+     },
+     {
+      "role": "V",
+      "en": "misunderstands",
+      "ja": "誤解している"
+     },
+     {
+      "role": "O",
+      "en": "what a model is for.",
+      "ja": "模型が何のためかを"
+     }
+    ],
+    "structure": "what 〜 for で「何のためか」。",
+    "ja": "しかしこの反論は、模型が何のためにあるかを取り違えている。",
+    "points": [
+     {
+      "label": "what … for",
+      "text": "「何のために」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "A map that reproduced every stone and blade of grass would be as large as the territory and therefore of no practical use whatsoever to a traveller.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A map that reproduced every stone and blade of grass",
+      "ja": "石や草まで再現した地図は"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "〜だろう"
+     },
+     {
+      "role": "C",
+      "en": "as large as the territory and therefore of no practical use whatsoever to a traveller.",
+      "ja": "土地と同じ大きさで旅人に無用"
+     }
+    ],
+    "structure": "that reproduced は仮定法で、would be が帰結。therefore は結果。",
+    "ja": "あらゆる石や草の葉を再現した地図は、土地と同じ大きさになり、したがって旅人にはまったく役立たないだろう。",
+    "points": [
+     {
+      "label": "of no use",
+      "text": "「役に立たない」。of + 名詞 = 形容詞の働き",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Simplification is valuable because it allows researchers to isolate the influence of one factor while holding others constant.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Simplification",
+      "ja": "単純化は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "valuable",
+      "ja": "貴重"
+     },
+     {
+      "role": "M",
+      "en": "because it allows researchers to isolate the influence of one factor while holding others constant.",
+      "ja": "他を一定にして1要因の影響を取り出せるので"
+     }
+    ],
+    "structure": "because 節が理由。while holding は分詞構文。",
+    "ja": "単純化が貴重なのは、他を一定にしながら1つの要因の影響を取り出せるからだ。",
+    "points": [
+     {
+      "label": "hold A constant",
+      "text": "「A を一定に保つ」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "If a prediction fails, the discrepancy itself can be instructive, since it indicates that something crucial has been omitted from it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If a prediction fails,",
+      "ja": "予測が外れれば"
+     },
+     {
+      "role": "S",
+      "en": "the discrepancy itself",
+      "ja": "その食い違い自体が"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "instructive,",
+      "ja": "教訓的"
+     },
+     {
+      "role": "M",
+      "en": "since it indicates that something crucial has been omitted from it.",
+      "ja": "何か重要なものが抜けたことを示すので"
+     }
+    ],
+    "structure": "If 節の条件。since 節が理由。",
+    "ja": "予測が外れれば、その食い違いそのものが教訓になる。何か重要なものが抜け落ちていたことを示すからだ。",
+    "points": [
+     {
+      "label": "再帰代名詞の強調",
+      "text": "the discrepancy itself「食い違いそのもの」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Some of the most important discoveries in astronomy, for instance, arose when the observed movement of a planet stubbornly refused to match the calculations.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some of the most important discoveries in astronomy, for instance,",
+      "ja": "たとえば天文学の重要な発見のいくつかは"
+     },
+     {
+      "role": "V",
+      "en": "arose",
+      "ja": "生まれた"
+     },
+     {
+      "role": "M",
+      "en": "when the observed movement of a planet stubbornly refused to match the calculations.",
+      "ja": "惑星の動きが計算と合わなかった時に"
+     }
+    ],
+    "structure": "for instance が例示。when 節が出来事の条件。",
+    "ja": "たとえば天文学の最も重要な発見のいくつかは、観測された惑星の動きが計算とどうしても合わなかったことから生まれた。",
+    "points": [
+     {
+      "label": "refuse to do",
+      "text": "物が主語で「どうしても〜しない」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The real danger, consequently, is not that models are incomplete but that their users forget that they are.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The real danger, consequently,",
+      "ja": "したがって本当の危険は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not that models are incomplete but that their users forget that they are.",
+      "ja": "不完全なことではなく忘れること"
+     }
+    ],
+    "structure": "not A but B で、that 節が2つ並ぶ。consequently が結論。",
+    "ja": "したがって本当の危険は、模型が不完全なことではなく、使う人がそれを忘れることだ。",
+    "points": [
+     {
+      "label": "代動詞の be",
+      "text": "forget that they are = are incomplete",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "During periods of stability, a formula that has performed reliably for years may come to be regarded as a law of nature.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "During periods of stability,",
+      "ja": "安定した時期には"
+     },
+     {
+      "role": "S",
+      "en": "a formula that has performed reliably for years",
+      "ja": "何年も当てになった式は"
+     },
+     {
+      "role": "V",
+      "en": "may come to be regarded",
+      "ja": "見なされるようになりうる"
+     },
+     {
+      "role": "M",
+      "en": "as a law of nature.",
+      "ja": "自然の法則として"
+     }
+    ],
+    "structure": "may come to be regarded as は「〜と見なされるようになる」。",
+    "ja": "安定した時期には、何年も当てになってきた式が自然の法則のように見なされるようになりうる。",
+    "points": [
+     {
+      "label": "come to do",
+      "text": "「〜するようになる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "When circumstances change, however, the neglected factors can suddenly become decisive.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When circumstances change, however,",
+      "ja": "しかし状況が変わると"
+     },
+     {
+      "role": "S",
+      "en": "the neglected factors",
+      "ja": "無視された要因は"
+     },
+     {
+      "role": "V",
+      "en": "can suddenly become",
+      "ja": "突然〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "decisive.",
+      "ja": "決定的"
+     }
+    ],
+    "structure": "When 節の後、become + 形容詞。",
+    "ja": "しかし状況が変わると、無視されていた要因が突然決定的になることがある。",
+    "points": [
+     {
+      "label": "分詞の形容詞用法",
+      "text": "the neglected factors「無視された要因」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Prudent scientists therefore state their assumptions openly and compare the results of several models that rest on different foundations.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Prudent scientists therefore",
+      "ja": "そのため慎重な科学者は"
+     },
+     {
+      "role": "V",
+      "en": "state",
+      "ja": "述べる"
+     },
+     {
+      "role": "O",
+      "en": "their assumptions openly",
+      "ja": "仮定を率直に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "compare",
+      "ja": "比べる"
+     },
+     {
+      "role": "O",
+      "en": "the results of several models that rest on different foundations.",
+      "ja": "異なる土台の模型の結果を"
+     }
+    ],
+    "structure": "state と compare が and で並ぶ。that rest on は models を修飾。",
+    "ja": "そのため慎重な科学者は仮定を明らかにし、異なる土台に立つ複数の模型の結果を比べる。",
+    "points": [
+     {
+      "label": "rest on",
+      "text": "「〜に基づく」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such comparison is particularly important when the conclusions will influence decisions about public health, the economy, or the environment.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such comparison",
+      "ja": "こうした比較は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "particularly important",
+      "ja": "とりわけ重要"
+     },
+     {
+      "role": "M",
+      "en": "when the conclusions will influence decisions about public health, the economy, or the environment.",
+      "ja": "結論が公衆衛生などの決定に影響する時"
+     }
+    ],
+    "structure": "when 節が条件。influence decisions about は他動詞。",
+    "ja": "結論が公衆衛生や経済や環境の決定に影響する場合、こうした比較はとりわけ重要だ。",
+    "points": [
+     {
+      "label": "influence + O",
+      "text": "他動詞。influence on は名詞のとき",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Where these disagree, the disagreement is not an embarrassment to be concealed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Where these disagree,",
+      "ja": "それらが食い違う場合"
+     },
+     {
+      "role": "S",
+      "en": "the disagreement",
+      "ja": "その不一致は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "an embarrassment to be concealed.",
+      "ja": "隠すべき恥"
+     }
+    ],
+    "structure": "Where は「〜する場合」。to be concealed は不定詞の受け身。",
+    "ja": "それらが食い違っても、その食い違いは隠すべき恥ではない。",
+    "points": [
+     {
+      "label": "to be + 過去分詞",
+      "text": "「〜されるべき」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "On the contrary, it offers a valuable indication about how much remains unknown.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On the contrary,",
+      "ja": "それどころか"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "offers",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "a valuable indication about how much remains unknown.",
+      "ja": "未知がどれほど残るかの貴重な手がかりを"
+     }
+    ],
+    "structure": "On the contrary が前を打ち消す。about how much は前置詞+疑問詞節。",
+    "ja": "それどころか、どれほど多くがまだ分かっていないかについて、貴重な手がかりを与えてくれる。",
+    "points": [
+     {
+      "label": "on the contrary",
+      "text": "「それどころか・逆に」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ]
+ ]
+}

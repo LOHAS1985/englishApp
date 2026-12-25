@@ -1,0 +1,631 @@
+{
+ "id": "r0475",
+ "paragraphs": [
+  [
+   {
+    "en": "Many teachers and students believe that individuals learn best when instruction matches their preferred style.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many teachers and students",
+      "ja": "多くの教師や生徒は"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "信じている"
+     },
+     {
+      "role": "O",
+      "en": "that individuals learn best when instruction matches their preferred style.",
+      "ja": "指導が好みの型に合う時に最もよく学ぶと"
+     }
+    ],
+    "structure": "believe that 節の中で when 節が条件。",
+    "ja": "多くの教師や生徒は、指導が好みの学び方に合うとき、人は最もよく学ぶと信じている。",
+    "points": [
+     {
+      "label": "match",
+      "text": "「〜に合う」。他動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "According to this view, so-called visual learners should be given diagrams, auditory learners should listen to explanations, and others should be allowed to handle objects.",
+    "pattern": "受け身の重文(3つの節)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "According to this view,",
+      "ja": "この考えによれば"
+     },
+     {
+      "role": "S",
+      "en": "so-called visual learners",
+      "ja": "いわゆる視覚型は"
+     },
+     {
+      "role": "V",
+      "en": "should be given",
+      "ja": "与えられるべきだ"
+     },
+     {
+      "role": "O",
+      "en": "diagrams,",
+      "ja": "図を"
+     },
+     {
+      "role": "S",
+      "en": "auditory learners",
+      "ja": "聴覚型は"
+     },
+     {
+      "role": "V",
+      "en": "should listen",
+      "ja": "聞くべきだ"
+     },
+     {
+      "role": "M",
+      "en": "to explanations,",
+      "ja": "説明を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの人は"
+     },
+     {
+      "role": "V",
+      "en": "should be allowed to handle",
+      "ja": "扱うことを許されるべきだ"
+     },
+     {
+      "role": "O",
+      "en": "objects.",
+      "ja": "物を"
+     }
+    ],
+    "structure": "should be given, should listen, should be allowed の3つが並ぶ。",
+    "ja": "この考えによれば、視覚型には図を与え、聴覚型には説明を聞かせ、ほかの人には物を手で扱わせるべきだ。",
+    "points": [
+     {
+      "label": "so-called",
+      "text": "「いわゆる」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The idea is intuitively attractive, and surveys conducted in a number of countries suggest that a large majority of educators accept it.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The idea",
+      "ja": "この考えは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "intuitively attractive,",
+      "ja": "直感的に魅力的"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "surveys conducted in a number of countries",
+      "ja": "多くの国で行われた調査は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that a large majority of educators accept it.",
+      "ja": "教育者の大多数が受け入れていると"
+     }
+    ],
+    "structure": "and surveys … suggest that の形。",
+    "ja": "この考えは直感的に魅力があり、多くの国の調査では教育者の大多数が受け入れているとうかがえる。",
+    "points": [
+     {
+      "label": "a number of",
+      "text": "「いくつもの」。複数扱い",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Researchers who have tested it rigorously, however, have discovered remarkably little evidence to support it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers who have tested it rigorously, however,",
+      "ja": "しかし厳密に検証した研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have discovered",
+      "ja": "見いだした"
+     },
+     {
+      "role": "O",
+      "en": "remarkably little evidence to support it.",
+      "ja": "裏づける証拠が驚くほど少ないと"
+     }
+    ],
+    "structure": "Researchers who have tested it が主語。",
+    "ja": "しかしこれを厳密に検証した研究者は、裏づける証拠をほとんど見いだしていない。",
+    "points": [
+     {
+      "label": "little evidence",
+      "text": "evidence は不可算なので little",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "In a well-designed experiment, students are first classified according to their preference and then randomly assigned to lessons in different formats.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a well-designed experiment,",
+      "ja": "よく設計された実験では"
+     },
+     {
+      "role": "S",
+      "en": "students",
+      "ja": "生徒は"
+     },
+     {
+      "role": "V",
+      "en": "are first classified",
+      "ja": "まず分類され"
+     },
+     {
+      "role": "M",
+      "en": "according to their preference",
+      "ja": "好みに従って"
+     },
+     {
+      "role": "接",
+      "en": "and then",
+      "ja": "次に"
+     },
+     {
+      "role": "V",
+      "en": "randomly assigned",
+      "ja": "無作為に割り当てられる"
+     },
+     {
+      "role": "M",
+      "en": "to lessons in different formats.",
+      "ja": "異なる形式の授業に"
+     }
+    ],
+    "structure": "are classified と are assigned が and then で並ぶ。",
+    "ja": "よく設計された実験では、生徒はまず好みで分類され、次に異なる形式の授業に無作為に割り当てられる。",
+    "points": [
+     {
+      "label": "according to",
+      "text": "「〜に従って」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "If the theory were correct, each group would perform best when the format suited it.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If the theory were correct,",
+      "ja": "理論が正しいなら"
+     },
+     {
+      "role": "S",
+      "en": "each group",
+      "ja": "各集団は"
+     },
+     {
+      "role": "V",
+      "en": "would perform",
+      "ja": "成績を上げるだろう"
+     },
+     {
+      "role": "M",
+      "en": "best when the format suited it.",
+      "ja": "形式が合う時に最もよく"
+     }
+    ],
+    "structure": "仮定法過去。If … were, would perform。",
+    "ja": "理論が正しければ、各集団は形式が合うときに最もよい成績を取るはずだ。",
+    "points": [
+     {
+      "label": "仮定法過去",
+      "text": "現在の事実と違うかもしれない仮定",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "This pattern has rarely appeared.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This pattern",
+      "ja": "このパターンは"
+     },
+     {
+      "role": "V",
+      "en": "has rarely appeared.",
+      "ja": "めったに現れていない"
+     }
+    ],
+    "structure": "rarely が否定の意味。",
+    "ja": "このパターンはめったに現れていない。",
+    "points": [
+     {
+      "label": "rarely",
+      "text": "「めったに〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Preferences are undoubtedly real, yet they do not determine how much information is subsequently retained.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Preferences",
+      "ja": "好みは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "undoubtedly real,",
+      "ja": "確かに実在する"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "do not determine",
+      "ja": "決めない"
+     },
+     {
+      "role": "O",
+      "en": "how much information is subsequently retained.",
+      "ja": "後で保持される情報量を"
+     }
+    ],
+    "structure": "are real, yet they do not determine の対比。how much 節は determine の目的語。",
+    "ja": "好みは確かに実在するが、後でどれだけ情報が残るかは決めない。",
+    "points": [
+     {
+      "label": "retain",
+      "text": "「保持する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "What matters far more is whether the format suits the nature of the material that is being taught.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "What matters far more",
+      "ja": "はるかに重要なのは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "whether the format suits the nature of the material that is being taught.",
+      "ja": "形式が教材の性質に合うかどうか"
+     }
+    ],
+    "structure": "What matters far more が主語、whether 節が補語。",
+    "ja": "はるかに重要なのは、形式が教える内容の性質に合っているかどうかだ。",
+    "points": [
+     {
+      "label": "進行形の受け身",
+      "text": "is being taught「教えられている」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "The shape of a country is best learned from a map, whatever the pupil's inclinations, and the pronunciation of a word must be heard.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The shape of a country",
+      "ja": "国の形は"
+     },
+     {
+      "role": "V",
+      "en": "is best learned",
+      "ja": "最もよく学ばれる"
+     },
+     {
+      "role": "M",
+      "en": "from a map, whatever the pupil's inclinations,",
+      "ja": "生徒の傾向が何であれ地図から"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the pronunciation of a word",
+      "ja": "単語の発音は"
+     },
+     {
+      "role": "V",
+      "en": "must be heard.",
+      "ja": "聞かなければならない"
+     }
+    ],
+    "structure": "is learned と must be heard の並列。whatever は譲歩。",
+    "ja": "国の形は生徒の傾向がどうであれ地図で学ぶのが一番で、単語の発音は耳で聞かなければならない。",
+    "points": [
+     {
+      "label": "whatever + 名詞",
+      "text": "「〜が何であろうと」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Similarly, a procedure such as tying a knot is acquired through demonstration and repetition, irrespective of any individual disposition.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Similarly,",
+      "ja": "同じように"
+     },
+     {
+      "role": "S",
+      "en": "a procedure such as tying a knot",
+      "ja": "結び目のような手順は"
+     },
+     {
+      "role": "V",
+      "en": "is acquired",
+      "ja": "身につく"
+     },
+     {
+      "role": "M",
+      "en": "through demonstration and repetition, irrespective of any individual disposition.",
+      "ja": "個人の傾向に関係なく実演と反復で"
+     }
+    ],
+    "structure": "such as が例示。irrespective of は「〜に関係なく」。",
+    "ja": "同じように、結び目の作り方のような手順は、個人の傾向に関係なく、実演と反復で身につく。",
+    "points": [
+     {
+      "label": "irrespective of",
+      "text": "「〜に関係なく」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The belief may persist partly because it contains a generous message: every child can succeed if only the right approach is found.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The belief",
+      "ja": "その信念は"
+     },
+     {
+      "role": "V",
+      "en": "may persist",
+      "ja": "根強いのかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "partly because it contains a generous message: every child can succeed if only the right approach is found.",
+      "ja": "正しい方法で誰もが成功できるという寛大な考えを含むため"
+     }
+    ],
+    "structure": "may persist partly because。コロン以下が message の中身。",
+    "ja": "この信念が根強いのは、正しい方法さえ見つかればどの子も成功できるという寛大なメッセージを含むことも一因かもしれない。",
+    "points": [
+     {
+      "label": "if only",
+      "text": "「〜しさえすれば」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Yet it can also do harm.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "can also do",
+      "ja": "与えうる"
+     },
+     {
+      "role": "O",
+      "en": "harm.",
+      "ja": "害も"
+     }
+    ],
+    "structure": "Yet が逆接。do harm は「害を与える」。",
+    "ja": "しかしそれは害にもなりうる。",
+    "points": [
+     {
+      "label": "do harm",
+      "text": "「害を及ぼす」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Students who are told that they are not the reading type may avoid precisely the practice they most need.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Students who are told that they are not the reading type",
+      "ja": "読むタイプでないと言われた生徒は"
+     },
+     {
+      "role": "V",
+      "en": "may avoid",
+      "ja": "避けるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "precisely the practice they most need.",
+      "ja": "最も必要な練習そのものを"
+     }
+    ],
+    "structure": "Students who are told that が主語。",
+    "ja": "読むタイプではないと言われた生徒は、まさに最も必要な練習を避けるかもしれない。",
+    "points": [
+     {
+      "label": "precisely",
+      "text": "「まさに」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, the considerable expense of diagnostic questionnaires and training courses diverts resources from more effective initiatives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "the considerable expense of diagnostic questionnaires and training courses",
+      "ja": "質問票や研修の多額の費用は"
+     },
+     {
+      "role": "V",
+      "en": "diverts",
+      "ja": "振り向けてしまう"
+     },
+     {
+      "role": "O",
+      "en": "resources from more effective initiatives.",
+      "ja": "より有効な取り組みから資源を"
+     }
+    ],
+    "structure": "the expense of … が主語。divert A from B。",
+    "ja": "さらに、診断の質問票や研修の多額の費用は、もっと効果のある取り組みから資源を奪う。",
+    "points": [
+     {
+      "label": "divert A from B",
+      "text": "「A を B からそらす」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists therefore advise teachers to present material in several complementary forms for everyone, and to devote the time saved to techniques whose benefits have been demonstrated, such as short quizzes that require recall.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists therefore",
+      "ja": "そのため心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "advise",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "teachers to present material in several complementary forms for everyone,",
+      "ja": "全員に複数の形で教材を示すよう教師に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "to devote the time saved to techniques whose benefits have been demonstrated, such as short quizzes that require recall.",
+      "ja": "浮いた時間を実証された方法にあてるように"
+     }
+    ],
+    "structure": "advise O to present … and to devote の2つの不定詞。such as が例。",
+    "ja": "そのため心理学者は、全員に複数の補い合う形で教材を示し、浮いた時間を、内容を思い出す小テストのような効果が実証された方法にあてるよう教師に勧めている。",
+    "points": [
+     {
+      "label": "devote A to B",
+      "text": "「A を B に充てる」。to は前置詞",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

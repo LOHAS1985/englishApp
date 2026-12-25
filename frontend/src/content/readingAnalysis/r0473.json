@@ -1,0 +1,591 @@
+{
+ "id": "r0473",
+ "paragraphs": [
+  [
+   {
+    "en": "A novel composed in the nineteenth century can be appreciated today in precisely the form that its author intended, provided that the reader comprehends the original language.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A novel composed in the nineteenth century",
+      "ja": "19世紀に書かれた小説は"
+     },
+     {
+      "role": "V",
+      "en": "can be appreciated",
+      "ja": "味わうことができる"
+     },
+     {
+      "role": "M",
+      "en": "today in precisely the form that its author intended,",
+      "ja": "作者が意図したそのままの形で今日も"
+     },
+     {
+      "role": "M",
+      "en": "provided that the reader comprehends the original language.",
+      "ja": "読者が原語を理解するなら"
+     }
+    ],
+    "structure": "composed in は過去分詞の後置修飾。provided that が条件。",
+    "ja": "19世紀に書かれた小説は、読者が原語を理解できれば、今でも作者の意図した形そのままで味わえる。",
+    "points": [
+     {
+      "label": "provided that",
+      "text": "「〜という条件で」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Its translations, by contrast, often begin to seem dated within a generation or two, and publishers regularly commission new ones.",
+    "pattern": "第2文型(SVC)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Its translations, by contrast,",
+      "ja": "一方その翻訳は"
+     },
+     {
+      "role": "V",
+      "en": "often begin to seem",
+      "ja": "しばしば〜に見え始める"
+     },
+     {
+      "role": "C",
+      "en": "dated within a generation or two,",
+      "ja": "1〜2世代で古めかしく"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "publishers",
+      "ja": "出版社は"
+     },
+     {
+      "role": "V",
+      "en": "regularly commission",
+      "ja": "定期的に依頼する"
+     },
+     {
+      "role": "O",
+      "en": "new ones.",
+      "ja": "新しい訳を"
+     }
+    ],
+    "structure": "by contrast が対比。begin to seem + 形容詞。",
+    "ja": "一方、その翻訳は1〜2世代で古めかしく感じられ始めることが多く、出版社は定期的に新訳を依頼する。",
+    "points": [
+     {
+      "label": "one の用法",
+      "text": "new ones = new translations",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "The difference is puzzling, since a translation is supposedly only a faithful copy.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The difference",
+      "ja": "その違いは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "puzzling,",
+      "ja": "不思議"
+     },
+     {
+      "role": "M",
+      "en": "since a translation is supposedly only a faithful copy.",
+      "ja": "翻訳は忠実な写しのはずなので"
+     }
+    ],
+    "structure": "since 節が理由。supposedly は「と考えられている」。",
+    "ja": "翻訳は忠実な写しにすぎないはずなので、この違いは不思議だ。",
+    "points": [
+     {
+      "label": "supposedly",
+      "text": "「〜と思われている」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In fact, every translator must make countless decisions about tone, idiom, and implication, and these decisions inevitably reflect the particular period in which they are made.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In fact,",
+      "ja": "実際には"
+     },
+     {
+      "role": "S",
+      "en": "every translator",
+      "ja": "どの翻訳者も"
+     },
+     {
+      "role": "V",
+      "en": "must make",
+      "ja": "しなければならない"
+     },
+     {
+      "role": "O",
+      "en": "countless decisions about tone, idiom, and implication,",
+      "ja": "語調・慣用句・含みの無数の決定を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "these decisions",
+      "ja": "これらの決定は"
+     },
+     {
+      "role": "V",
+      "en": "inevitably reflect",
+      "ja": "必然的に反映する"
+     },
+     {
+      "role": "O",
+      "en": "the particular period in which they are made.",
+      "ja": "決定がなされた時代を"
+     }
+    ],
+    "structure": "and these decisions で2つ目の節。in which は「そこで〜する時代」。",
+    "ja": "実際には、どの翻訳者も語調や慣用表現や含みについて数えきれない決定をしなければならず、その決定はそれがなされた時代を必然的に反映する。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "in which = when",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "An expression that struck readers of 1900 as natural and lively may strike their great-grandchildren as stiff or faintly ridiculous.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "An expression that struck readers of 1900 as natural and lively",
+      "ja": "1900年の読者に自然と感じられた表現は"
+     },
+     {
+      "role": "V",
+      "en": "may strike",
+      "ja": "印象を与えるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "their great-grandchildren",
+      "ja": "そのひ孫に"
+     },
+     {
+      "role": "C",
+      "en": "as stiff or faintly ridiculous.",
+      "ja": "堅苦しい、やや滑稽だと"
+     }
+    ],
+    "structure": "that struck … の関係代名詞節が主語を修飾。strike O as C。",
+    "ja": "1900年の読者に自然で生き生きと感じられた表現が、そのひ孫には堅苦しく、少し滑稽に感じられるかもしれない。",
+    "points": [
+     {
+      "label": "strike O as C",
+      "text": "「O に C という印象を与える」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the original text itself seldom provokes a comparable reaction, although its vocabulary is equally antiquated.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the original text itself",
+      "ja": "原文そのものは"
+     },
+     {
+      "role": "V",
+      "en": "seldom provokes",
+      "ja": "めったに引き起こさない"
+     },
+     {
+      "role": "O",
+      "en": "a comparable reaction,",
+      "ja": "同じような反応を"
+     },
+     {
+      "role": "M",
+      "en": "although its vocabulary is equally antiquated.",
+      "ja": "語彙は同じくらい古いのに"
+     }
+    ],
+    "structure": "although 節が譲歩。provoke a reaction。",
+    "ja": "それでも原文そのものは、語彙が同じくらい古くても、同じような反応を引き起こすことはめったにない。",
+    "points": [
+     {
+      "label": "comparable",
+      "text": "「同程度の」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Changing attitudes also play a part.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Changing attitudes",
+      "ja": "考え方の変化も"
+     },
+     {
+      "role": "V",
+      "en": "also play",
+      "ja": "果たす"
+     },
+     {
+      "role": "O",
+      "en": "a part.",
+      "ja": "一役を"
+     }
+    ],
+    "structure": "play a part は「一役買う」。",
+    "ja": "考え方の変化も一因だ。",
+    "points": [
+     {
+      "label": "play a part",
+      "text": "「一役買う」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Earlier translators frequently felt entitled to shorten lengthy descriptions, to soften passages that they considered improper, or to explain unfamiliar customs within the text itself.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Earlier translators",
+      "ja": "以前の翻訳者は"
+     },
+     {
+      "role": "V",
+      "en": "frequently felt",
+      "ja": "しばしば感じていた"
+     },
+     {
+      "role": "C",
+      "en": "entitled to shorten lengthy descriptions, to soften passages that they considered improper, or to explain unfamiliar customs within the text itself.",
+      "ja": "短縮・緩和・説明をする権利があると"
+     }
+    ],
+    "structure": "feel entitled to の後に to shorten, to soften, or to explain の3つの不定詞。",
+    "ja": "以前の翻訳者はしばしば、長い描写を短くし、不適切と考える箇所を和らげ、なじみのない習慣を本文中で説明してよいと考えていた。",
+    "points": [
+     {
+      "label": "be entitled to do",
+      "text": "「〜する権利がある」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Modern readers, however, generally expect to encounter the foreignness of a work and are suspicious of such well-intentioned interference with the original.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Modern readers, however,",
+      "ja": "しかし現代の読者は"
+     },
+     {
+      "role": "V",
+      "en": "generally expect",
+      "ja": "一般に期待する"
+     },
+     {
+      "role": "O",
+      "en": "to encounter the foreignness of a work",
+      "ja": "作品の異質さに出会うことを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "suspicious of such well-intentioned interference with the original.",
+      "ja": "原作への善意の干渉を疑う"
+     }
+    ],
+    "structure": "expect to と are suspicious of が and で並ぶ。",
+    "ja": "しかし現代の読者は一般に、作品の異質さに出会うことを期待し、原作へのそうした善意の手出しを疑う。",
+    "points": [
+     {
+      "label": "be suspicious of",
+      "text": "「〜を疑わしく思う」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Scholarship contributes as well, for the discovery of a more reliable manuscript may reveal errors that had been reproduced for decades.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Scholarship",
+      "ja": "学問も"
+     },
+     {
+      "role": "V",
+      "en": "contributes",
+      "ja": "寄与する"
+     },
+     {
+      "role": "M",
+      "en": "as well,",
+      "ja": "同様に"
+     },
+     {
+      "role": "M",
+      "en": "for the discovery of a more reliable manuscript may reveal errors that had been reproduced for decades.",
+      "ja": "信頼できる原稿の発見が誤りを明かすことがあるので"
+     }
+    ],
+    "structure": "for は理由の接続詞。may reveal errors that …。",
+    "ja": "学問も一役買う。より信頼できる原稿が発見されれば、何十年も繰り返されてきた誤りが明らかになることがある。",
+    "points": [
+     {
+      "label": "理由の for",
+      "text": "「というのは〜だから」。前の文の理由を添える",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Furthermore, advances in the understanding of history and culture may illuminate allusions that previous translators evidently misconstrued.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Furthermore,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "advances in the understanding of history and culture",
+      "ja": "歴史や文化の理解の進歩は"
+     },
+     {
+      "role": "V",
+      "en": "may illuminate",
+      "ja": "解き明かすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "allusions that previous translators evidently misconstrued.",
+      "ja": "以前の訳者が取り違えた言及を"
+     }
+    ],
+    "structure": "advances in … が主語。allusions を that 節が修飾。",
+    "ja": "さらに、歴史や文化の理解が進めば、以前の訳者が明らかに取り違えた言及の意味が分かることもある。",
+    "points": [
+     {
+      "label": "misconstrue",
+      "text": "「誤って解釈する」。mis- は「誤って」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "None of this implies that the older versions are worthless.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "None of this",
+      "ja": "このどれも"
+     },
+     {
+      "role": "V",
+      "en": "implies",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that the older versions are worthless.",
+      "ja": "古い訳が無価値だとは"
+     }
+    ],
+    "structure": "None of this が主語で全否定。",
+    "ja": "だからといって、古い訳に価値がないわけではない。",
+    "points": [
+     {
+      "label": "imply",
+      "text": "「暗に意味する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some are admired as literature in their own right, and a few have influenced the language into which they were translated so profoundly that later writers borrowed their phrases.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "ある訳は"
+     },
+     {
+      "role": "V",
+      "en": "are admired",
+      "ja": "称賛されている"
+     },
+     {
+      "role": "M",
+      "en": "as literature in their own right,",
+      "ja": "それ自体が文学として"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a few",
+      "ja": "いくつかは"
+     },
+     {
+      "role": "V",
+      "en": "have influenced",
+      "ja": "影響を与えた"
+     },
+     {
+      "role": "O",
+      "en": "the language into which they were translated",
+      "ja": "訳された言語に"
+     },
+     {
+      "role": "M",
+      "en": "so profoundly that later writers borrowed their phrases.",
+      "ja": "非常に深く、後の作家が表現を借りたほど"
+     }
+    ],
+    "structure": "are admired と have influenced が and で並び、so … that が結果。",
+    "ja": "それ自体が文学として称賛される訳もあり、訳先の言語に深い影響を与えたために後の作家が表現を借りた訳もいくつかある。",
+    "points": [
+     {
+      "label": "so … that",
+      "text": "「非常に〜なので…」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, a new translation is not necessarily a verdict on its predecessors.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "a new translation",
+      "ja": "新訳は"
+     },
+     {
+      "role": "V",
+      "en": "is not necessarily",
+      "ja": "必ずしも〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a verdict on its predecessors.",
+      "ja": "前の訳への判定"
+     }
+    ],
+    "structure": "not necessarily は部分否定。",
+    "ja": "それでも新訳は、必ずしも以前の訳への評価ではない。",
+    "points": [
+     {
+      "label": "not necessarily",
+      "text": "「必ずしも〜でない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "It may simply be one more interpretation of it, offering the same work to readers whose ears have been tuned differently.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "may simply be",
+      "ja": "単に〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "one more interpretation of it,",
+      "ja": "もう一つの解釈"
+     },
+     {
+      "role": "M",
+      "en": "offering the same work to readers whose ears have been tuned differently.",
+      "ja": "耳の慣れ方が違う読者に同じ作品を届けつつ"
+     }
+    ],
+    "structure": "offering 以下は分詞構文。whose は readers の所有格。",
+    "ja": "それは、耳の慣れ方が違う読者に同じ作品を届ける、もう一つの解釈にすぎないのかもしれない。",
+    "points": [
+     {
+      "label": "分詞構文の offering",
+      "text": "「そして〜を届ける」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

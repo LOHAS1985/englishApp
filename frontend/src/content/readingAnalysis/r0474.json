@@ -1,0 +1,546 @@
+{
+ "id": "r0474",
+ "paragraphs": [
+  [
+   {
+    "en": "Planting trees is one of the few environmental measures that almost everyone applauds.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Planting trees",
+      "ja": "植樹は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "one of the few environmental measures that almost everyone applauds.",
+      "ja": "誰もが称賛する数少ない対策の一つ"
+     }
+    ],
+    "structure": "that 節が measures を修飾。",
+    "ja": "植樹は、ほぼ誰もが称賛する数少ない環境対策の一つだ。",
+    "points": [
+     {
+      "label": "one of the few",
+      "text": "「数少ない〜の一つ」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Governments announce ambitious targets measured in billions of saplings, and companies advertise that a tree will be planted for every purchase.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Governments",
+      "ja": "政府は"
+     },
+     {
+      "role": "V",
+      "en": "announce",
+      "ja": "発表する"
+     },
+     {
+      "role": "O",
+      "en": "ambitious targets measured in billions of saplings,",
+      "ja": "何十億本の苗木という目標を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "companies",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "advertise",
+      "ja": "宣伝する"
+     },
+     {
+      "role": "O",
+      "en": "that a tree will be planted for every purchase.",
+      "ja": "購入ごとに1本植えると"
+     }
+    ],
+    "structure": "and で2つの節。measured in は過去分詞の後置修飾、that 節は advertise の目的語。",
+    "ja": "政府は何十億本という苗木で測る野心的な目標を発表し、企業は購入1件につき1本植えると宣伝する。",
+    "points": [
+     {
+      "label": "for every",
+      "text": "「〜ごとに」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Ecologists, however, have grown increasingly uneasy.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ecologists, however,",
+      "ja": "しかし生態学者は"
+     },
+     {
+      "role": "V",
+      "en": "have grown",
+      "ja": "〜になってきた"
+     },
+     {
+      "role": "C",
+      "en": "increasingly uneasy.",
+      "ja": "ますます不安"
+     }
+    ],
+    "structure": "grow + 形容詞で「〜になる」。",
+    "ja": "しかし生態学者はますます不安を募らせている。",
+    "points": [
+     {
+      "label": "grow + C",
+      "text": "「だんだん〜になる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Although the intentions behind such pledges are admirable, their design is frequently flawed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although the intentions behind such pledges are admirable,",
+      "ja": "約束の意図は立派だが"
+     },
+     {
+      "role": "S",
+      "en": "their design",
+      "ja": "その設計は"
+     },
+     {
+      "role": "V",
+      "en": "is frequently",
+      "ja": "しばしば〜である"
+     },
+     {
+      "role": "C",
+      "en": "flawed.",
+      "ja": "欠陥がある"
+     }
+    ],
+    "structure": "Although 節が譲歩。",
+    "ja": "こうした約束の意図は立派だが、その設計にはしばしば欠陥がある。",
+    "points": [
+     {
+      "label": "flawed",
+      "text": "「欠陥のある」。flaw の過去分詞形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A campaign that rewards the number of seedlings put into the ground provides little reason to ensure that they survive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A campaign that rewards the number of seedlings put into the ground",
+      "ja": "植えた苗の数に報いる運動は"
+     },
+     {
+      "role": "V",
+      "en": "provides",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "little reason to ensure that they survive.",
+      "ja": "生存を確かめる理由をほぼ与えない"
+     }
+    ],
+    "structure": "that 節が campaign を修飾。reason to ensure は不定詞の形容詞用法。",
+    "ja": "地面に植えた苗の数に報いる運動には、それを生き残らせる理由がほとんどない。",
+    "points": [
+     {
+      "label": "little",
+      "text": "「ほとんど〜ない」。不可算名詞を否定的に",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Inspections of several large projects have revealed that many young trees perished within a few years because nobody had been paid to care for them later.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Inspections of several large projects",
+      "ja": "大事業の調査は"
+     },
+     {
+      "role": "V",
+      "en": "have revealed",
+      "ja": "明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "that many young trees perished within a few years because nobody had been paid to care for them later.",
+      "ja": "世話役に報酬がなかったため多くの若木が枯れたと"
+     }
+    ],
+    "structure": "revealed that 節と because 節。",
+    "ja": "いくつかの大事業の調査では、後で世話をする人に誰も報酬を払っていなかったため、多くの若木が数年で枯れたと分かった。",
+    "points": [
+     {
+      "label": "大過去",
+      "text": "had been paid は枯れるより前の状態",
+      "chapter": "tense"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Location matters as much as care.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Location",
+      "ja": "場所は"
+     },
+     {
+      "role": "V",
+      "en": "matters",
+      "ja": "重要である"
+     },
+     {
+      "role": "M",
+      "en": "as much as care.",
+      "ja": "手入れと同じくらい"
+     }
+    ],
+    "structure": "as much as は同程度の比較。",
+    "ja": "場所も手入れと同じくらい重要だ。",
+    "points": [
+     {
+      "label": "matter",
+      "text": "動詞で「重要である」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Natural grasslands and peat bogs store enormous quantities of carbon in their soil, and covering them with plantations can release more than the new trees will absorb for decades.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Natural grasslands and peat bogs",
+      "ja": "草原や泥炭地は"
+     },
+     {
+      "role": "V",
+      "en": "store",
+      "ja": "蓄える"
+     },
+     {
+      "role": "O",
+      "en": "enormous quantities of carbon in their soil,",
+      "ja": "土に膨大な炭素を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "covering them with plantations",
+      "ja": "そこを植林で覆うことは"
+     },
+     {
+      "role": "V",
+      "en": "can release",
+      "ja": "放出しうる"
+     },
+     {
+      "role": "O",
+      "en": "more than the new trees will absorb for decades.",
+      "ja": "新しい木が何十年で吸う以上を"
+     }
+    ],
+    "structure": "store … and covering them … can release の2節。than の後は節。",
+    "ja": "自然の草原や泥炭地は土に膨大な炭素を蓄えており、そこを植林で覆うと、新しい木が何十年で吸収する以上の量が放出されうる。",
+    "points": [
+     {
+      "label": "動名詞が主語",
+      "text": "covering them … が主語",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Forests consisting of a single fast-growing species, moreover, support far less wildlife than mixed woodland and are vulnerable to disease, so that a single outbreak can destroy the whole plantation.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Forests consisting of a single fast-growing species, moreover,",
+      "ja": "さらに1種類だけの森は"
+     },
+     {
+      "role": "V",
+      "en": "support",
+      "ja": "養う"
+     },
+     {
+      "role": "O",
+      "en": "far less wildlife than mixed woodland",
+      "ja": "混交林よりずっと少ない生き物を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "vulnerable to disease,",
+      "ja": "病気に弱い"
+     },
+     {
+      "role": "M",
+      "en": "so that a single outbreak can destroy the whole plantation.",
+      "ja": "その結果、1度の発生で全滅しうる"
+     }
+    ],
+    "structure": "support … and are vulnerable の並列。so that が結果。",
+    "ja": "さらに、成長の速い1種類だけの森は、混ざった林よりはるかに生き物が少なく病気に弱いので、たった1度の発生で全体が壊滅しうる。",
+    "points": [
+     {
+      "label": "far + 比較級",
+      "text": "「はるかに〜」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Consequently, an apparently generous initiative may ultimately diminish the very biodiversity that it was intended to protect.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Consequently,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "an apparently generous initiative",
+      "ja": "一見寛大な取り組みは"
+     },
+     {
+      "role": "V",
+      "en": "may ultimately diminish",
+      "ja": "結局減らすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "the very biodiversity that it was intended to protect.",
+      "ja": "守るはずの多様性そのものを"
+     }
+    ],
+    "structure": "that it was intended to protect は biodiversity を修飾。",
+    "ja": "その結果、一見寛大な取り組みが、守るはずだった生物の多様性そのものを結局は減らしてしまうことがある。",
+    "points": [
+     {
+      "label": "the very",
+      "text": "「まさにその」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "None of this is an argument against reforestation.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "None of this",
+      "ja": "このどれも"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "an argument against reforestation.",
+      "ja": "再植林への反対論"
+     }
+    ],
+    "structure": "None of this が主語の全否定。",
+    "ja": "これは森林再生への反対論ではない。",
+    "points": [
+     {
+      "label": "against",
+      "text": "「〜に反対の」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Where forests have been cleared, allowing them to recover can protect rivers, shelter animals, and remove carbon from the atmosphere.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Where forests have been cleared,",
+      "ja": "森が切り払われた所では"
+     },
+     {
+      "role": "S",
+      "en": "allowing them to recover",
+      "ja": "回復させることは"
+     },
+     {
+      "role": "V",
+      "en": "can protect rivers, shelter animals, and remove",
+      "ja": "川を守り動物を住まわせ取り除ける"
+     },
+     {
+      "role": "O",
+      "en": "carbon from the atmosphere.",
+      "ja": "大気の炭素を"
+     }
+    ],
+    "structure": "Where 節が条件。protect, shelter, remove の3つの原形が can に続く。",
+    "ja": "森が切り払われた所では、回復させれば川を守り、動物を住まわせ、大気から炭素を取り除ける。",
+    "points": [
+     {
+      "label": "allow O to do",
+      "text": "「O が〜するのを許す」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "In some places the most effective policy is not to plant anything at all, but to fence off the land and let seeds from neighbouring woods establish themselves.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In some places",
+      "ja": "場所によっては"
+     },
+     {
+      "role": "S",
+      "en": "the most effective policy",
+      "ja": "最も効果的な政策は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not to plant anything at all, but to fence off the land and let seeds from neighbouring woods establish themselves.",
+      "ja": "植えずに囲って種が根づくのを待つこと"
+     }
+    ],
+    "structure": "not to plant … but to fence off の対比。",
+    "ja": "場所によって最も効果的な政策は、何も植えず、土地を柵で囲って隣の森の種が根づくのを待つことだ。",
+    "points": [
+     {
+      "label": "let O 原形",
+      "text": "「O に〜させる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Such methods are inexpensive, although they lack the visual appeal of volunteers holding spades.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such methods",
+      "ja": "こうした方法は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "inexpensive,",
+      "ja": "安価"
+     },
+     {
+      "role": "M",
+      "en": "although they lack the visual appeal of volunteers holding spades.",
+      "ja": "スコップのボランティアの見栄えはないが"
+     }
+    ],
+    "structure": "although 節が譲歩。volunteers holding は現在分詞の後置修飾。",
+    "ja": "こうした方法はスコップを持つボランティアのような見栄えはないが、費用は安い。",
+    "points": [
+     {
+      "label": "現在分詞の後置修飾",
+      "text": "volunteers holding spades",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Experts therefore recommend that funding should depend not on how many trees have been planted but on how many are still alive years later.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Experts therefore",
+      "ja": "そのため専門家は"
+     },
+     {
+      "role": "V",
+      "en": "recommend",
+      "ja": "勧める"
+     },
+     {
+      "role": "O",
+      "en": "that funding should depend not on how many trees have been planted but on how many are still alive years later.",
+      "ja": "植えた数でなく生き残った数で資金を決めるべきと"
+     }
+    ],
+    "structure": "recommend that 節は should を使う。not A but B。",
+    "ja": "そのため専門家は、資金は何本植えたかではなく、何年も後に何本生きているかで決めるべきだと勧めている。",
+    "points": [
+     {
+      "label": "recommend that S should",
+      "text": "提案・勧告の that 節は should か原形",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ]
+ ]
+}

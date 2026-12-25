@@ -1,0 +1,546 @@
+{
+ "id": "r0472",
+ "paragraphs": [
+  [
+   {
+    "en": "When a highway becomes congested, the intuitive response is to widen it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When a highway becomes congested,",
+      "ja": "高速道路が渋滞すると"
+     },
+     {
+      "role": "S",
+      "en": "the intuitive response",
+      "ja": "直感的な対応は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to widen it.",
+      "ja": "道を広げること"
+     }
+    ],
+    "structure": "When 節の後、to widen it が補語。",
+    "ja": "高速道路が渋滞すると、直感的な対応は道幅を広げることだ。",
+    "points": [
+     {
+      "label": "widen",
+      "text": "「広くする」。wide + -en で動詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Additional lanes, the reasoning goes, will allow the same number of vehicles to travel more freely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Additional lanes, the reasoning goes,",
+      "ja": "理屈によれば追加の車線は"
+     },
+     {
+      "role": "V",
+      "en": "will allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "the same number of vehicles to travel more freely.",
+      "ja": "同じ台数がより自由に走ることを"
+     }
+    ],
+    "structure": "the reasoning goes は挿入で「という理屈だ」。",
+    "ja": "車線を増やせば、同じ台数の車がより自由に走れるという理屈だ。",
+    "points": [
+     {
+      "label": "the reasoning goes",
+      "text": "「その理屈はこうだ」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Decades of evidence from several countries, however, indicate that the relief is usually temporary.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Decades of evidence from several countries, however,",
+      "ja": "しかし数か国の数十年の証拠は"
+     },
+     {
+      "role": "V",
+      "en": "indicate",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that the relief is usually temporary.",
+      "ja": "緩和は普通は一時的だと"
+     }
+    ],
+    "structure": "Decades of evidence が主語、indicate の目的語が that 節。",
+    "ja": "しかし数か国の数十年分の証拠は、その緩和は普通は一時的だと示している。",
+    "points": [
+     {
+      "label": "decades of",
+      "text": "「何十年分もの」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Within a few years, traffic on the expanded route tends to grow until it is almost as crowded as before.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Within a few years,",
+      "ja": "数年のうちに"
+     },
+     {
+      "role": "S",
+      "en": "traffic on the expanded route",
+      "ja": "拡張した道の交通は"
+     },
+     {
+      "role": "V",
+      "en": "tends to grow",
+      "ja": "増える傾向がある"
+     },
+     {
+      "role": "M",
+      "en": "until it is almost as crowded as before.",
+      "ja": "以前とほぼ同じ混雑になるまで"
+     }
+    ],
+    "structure": "tends to grow until … の構文。",
+    "ja": "数年のうちに、拡張した道の交通は、以前とほぼ同じくらい混むまで増える傾向がある。",
+    "points": [
+     {
+      "label": "as … as before",
+      "text": "「以前と同じくらい〜」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "The reason is that the number of journeys people wish to make is not fixed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The reason",
+      "ja": "その理由は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that the number of journeys people wish to make is not fixed.",
+      "ja": "移動したい数は固定でないこと"
+     }
+    ],
+    "structure": "that 節が補語。people wish to make は journeys を修飾(関係代名詞の省略)。",
+    "ja": "理由は、人がしたい移動の数は決まっていないからだ。",
+    "points": [
+     {
+      "label": "the reason is that",
+      "text": "「理由は〜ということだ」。because より標準的",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "On the contrary, demand depends heavily on the expense, convenience, and duration of each trip, although planners have often underestimated this sensitivity.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On the contrary,",
+      "ja": "それどころか"
+     },
+     {
+      "role": "S",
+      "en": "demand",
+      "ja": "需要は"
+     },
+     {
+      "role": "V",
+      "en": "depends",
+      "ja": "左右される"
+     },
+     {
+      "role": "M",
+      "en": "heavily on the expense, convenience, and duration of each trip,",
+      "ja": "各移動の費用・便利さ・時間に大きく"
+     },
+     {
+      "role": "M",
+      "en": "although planners have often underestimated this sensitivity.",
+      "ja": "計画者はこの感度をしばしば軽視したが"
+     }
+    ],
+    "structure": "On the contrary の後、depend on。although 節が譲歩。",
+    "ja": "それどころか、需要は移動の費用や便利さや所要時間に大きく左右されるが、計画を立てる側はこの反応を軽く見てきた。",
+    "points": [
+     {
+      "label": "underestimate",
+      "text": "「過小評価する」。under- は不足",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "When driving becomes quicker, some who previously travelled by train switch to their cars, others choose to live farther from their work, and businesses begin to dispatch a greater proportion of their deliveries by lorry.",
+    "pattern": "重文(3つの節)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When driving becomes quicker,",
+      "ja": "車が速くなると"
+     },
+     {
+      "role": "S",
+      "en": "some who previously travelled by train",
+      "ja": "以前電車だった人の一部は"
+     },
+     {
+      "role": "V",
+      "en": "switch",
+      "ja": "切り替える"
+     },
+     {
+      "role": "M",
+      "en": "to their cars,",
+      "ja": "車へ"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの人は"
+     },
+     {
+      "role": "V",
+      "en": "choose to live",
+      "ja": "住むことを選ぶ"
+     },
+     {
+      "role": "M",
+      "en": "farther from their work,",
+      "ja": "職場から遠くに"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "businesses",
+      "ja": "企業は"
+     },
+     {
+      "role": "V",
+      "en": "begin to dispatch",
+      "ja": "発送し始める"
+     },
+     {
+      "role": "O",
+      "en": "a greater proportion of their deliveries by lorry.",
+      "ja": "配送のより多くをトラックで"
+     }
+    ],
+    "structure": "some …, others …, and businesses … の並列。",
+    "ja": "車が速くなると、以前電車を使った人の一部は車に替え、職場からより遠くに住む人もおり、企業はより多くの配送をトラックで行い始める。",
+    "points": [
+     {
+      "label": "some … others",
+      "text": "「〜する人もいれば…する人もいる」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This phenomenon, known as induced demand, does not mean that road construction never brings benefits.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This phenomenon, known as induced demand,",
+      "ja": "誘発需要と呼ばれるこの現象は"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that road construction never brings benefits.",
+      "ja": "道路建設が利益をもたらさないとは"
+     }
+    ],
+    "structure": "known as の挿入。does not mean that … never は「決して〜ないという意味ではない」。",
+    "ja": "誘発需要と呼ばれるこの現象は、道路建設に利益がまったくないという意味ではない。",
+    "points": [
+     {
+      "label": "known as",
+      "text": "「〜として知られる」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "A wider highway may enable many more people to reach jobs or deliver goods, even if each of them spends just as long in a queue.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A wider highway",
+      "ja": "広い道路は"
+     },
+     {
+      "role": "V",
+      "en": "may enable",
+      "ja": "可能にするかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "many more people to reach jobs or deliver goods,",
+      "ja": "はるかに多くの人の通勤や配送を"
+     },
+     {
+      "role": "M",
+      "en": "even if each of them spends just as long in a queue.",
+      "ja": "各自が同じだけ待つとしても"
+     }
+    ],
+    "structure": "enable O to do。even if 節は譲歩。",
+    "ja": "広い道路のおかげで、たとえ各自が同じだけ渋滞で待つとしても、はるかに多くの人が通勤や配送をできるかもしれない。",
+    "points": [
+     {
+      "label": "many more",
+      "text": "「ずっと多くの」。複数名詞は many で強調",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "The difficulty is that projects are commonly justified by the promise of shorter travel times, which seldom prove to be durable for very long.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The difficulty",
+      "ja": "難しい点は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that projects are commonly justified by the promise of shorter travel times, which seldom prove to be durable for very long.",
+      "ja": "時間短縮の約束で正当化されるが長続きしないこと"
+     }
+    ],
+    "structure": "that 節の中の which は前の promise ではなく times を受ける。",
+    "ja": "難しいのは、事業が普通は移動時間の短縮の約束で正当化され、それがめったに長続きしないことだ。",
+    "points": [
+     {
+      "label": "seldom",
+      "text": "「めったに〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Officials who advertise such gains may consequently lose public trust.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Officials who advertise such gains",
+      "ja": "利益を宣伝する担当者は"
+     },
+     {
+      "role": "V",
+      "en": "may consequently lose",
+      "ja": "結果として失うかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "public trust.",
+      "ja": "市民の信頼を"
+     }
+    ],
+    "structure": "Officials who が主語、may consequently lose。",
+    "ja": "そうした利益を宣伝した担当者は、その結果、市民の信頼を失うことがある。",
+    "points": [
+     {
+      "label": "consequently",
+      "text": "「その結果」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some municipal authorities have therefore experimented with an alternative strategy, charging drivers a fee to enter the busiest areas at peak hours.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some municipal authorities",
+      "ja": "一部の自治体は"
+     },
+     {
+      "role": "V",
+      "en": "have therefore experimented",
+      "ja": "そのため試してきた"
+     },
+     {
+      "role": "M",
+      "en": "with an alternative strategy,",
+      "ja": "別の方法を"
+     },
+     {
+      "role": "M",
+      "en": "charging drivers a fee to enter the busiest areas at peak hours.",
+      "ja": "ピーク時に混雑地域に入る運転者に課金して"
+     }
+    ],
+    "structure": "charging 以下は分詞構文で方法の中身。",
+    "ja": "そこで一部の自治体は別の方法を試し、ピーク時に最も混む地域に入る運転者から料金を取っている。",
+    "points": [
+     {
+      "label": "charge A B",
+      "text": "「A に B(料金)を課す」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Critics contend that the imposition falls disproportionately on residents with modest incomes, particularly where public transportation is inadequate or unreliable.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "contend",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the imposition falls disproportionately on residents with modest incomes,",
+      "ja": "賦課金は低所得者に偏って重いと"
+     },
+     {
+      "role": "M",
+      "en": "particularly where public transportation is inadequate or unreliable.",
+      "ja": "特に公共交通が不十分な所で"
+     }
+    ],
+    "structure": "contend that 節。fall on は「負担がのしかかる」。",
+    "ja": "批判者は、特に公共交通が不十分な所では、この措置は収入の少ない住民に不相応に重くのしかかると主張する。",
+    "points": [
+     {
+      "label": "fall on",
+      "text": "「(負担が)〜にかかる」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Supporters nevertheless reply that the accumulated revenue can be allocated to the improvement and expansion of bus and rail services.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters nevertheless",
+      "ja": "支持者はそれでも"
+     },
+     {
+      "role": "V",
+      "en": "reply",
+      "ja": "答える"
+     },
+     {
+      "role": "O",
+      "en": "that the accumulated revenue can be allocated to the improvement and expansion of bus and rail services.",
+      "ja": "収入は公共交通の改善に回せると"
+     }
+    ],
+    "structure": "reply that 節の受け身。allocate A to B。",
+    "ja": "支持者はそれでも、たまった収入はバスや鉄道の改善と拡充に回せると答える。",
+    "points": [
+     {
+      "label": "allocate A to B",
+      "text": "「A を B に割り当てる」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Whatever one's view, the experience suggests that congestion is unlikely to be solved merely by supplying more space, so long as the use of that space imposes no direct cost upon the individual motorist.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Whatever one's view,",
+      "ja": "どんな見方であれ"
+     },
+     {
+      "role": "S",
+      "en": "the experience",
+      "ja": "この経験は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that congestion is unlikely to be solved merely by supplying more space,",
+      "ja": "空間を増やすだけでは解決しにくいと"
+     },
+     {
+      "role": "M",
+      "en": "so long as the use of that space imposes no direct cost upon the individual motorist.",
+      "ja": "その利用に直接の負担がない限り"
+     }
+    ],
+    "structure": "Whatever one's view は譲歩。so long as が条件。",
+    "ja": "どちらの見方でも、この経験は、その空間の利用に運転者の直接の負担がない限り、空間を増やすだけでは渋滞は解決しそうにないことを示している。",
+    "points": [
+     {
+      "label": "so long as",
+      "text": "「〜である限り」",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}
