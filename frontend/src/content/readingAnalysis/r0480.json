@@ -1,0 +1,591 @@
+{
+ "id": "r0480",
+ "paragraphs": [
+  [
+   {
+    "en": "A national census is often regarded as the most complete portrait a country can draw of itself.",
+    "pattern": "受け身の第2文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A national census",
+      "ja": "国勢調査は"
+     },
+     {
+      "role": "V",
+      "en": "is often regarded",
+      "ja": "しばしば見なされる"
+     },
+     {
+      "role": "C",
+      "en": "as the most complete portrait a country can draw of itself.",
+      "ja": "国が描ける最も完全な自画像と"
+     }
+    ],
+    "structure": "be regarded as。a country can draw は portrait を修飾。",
+    "ja": "国勢調査は、国が自らを描く最も完全な肖像と見なされることが多い。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "portrait (that) a country can draw",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Its figures determine how public money is distributed, where schools and hospitals are built, and in many democracies how seats in the legislature are allocated.",
+    "pattern": "重文(3つの疑問詞節)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Its figures",
+      "ja": "その数字は"
+     },
+     {
+      "role": "V",
+      "en": "determine",
+      "ja": "決める"
+     },
+     {
+      "role": "O",
+      "en": "how public money is distributed, where schools and hospitals are built, and in many democracies how seats in the legislature are allocated.",
+      "ja": "公金の配分、施設の場所、議席配分を"
+     }
+    ],
+    "structure": "determine の目的語が how, where, how の3つ。",
+    "ja": "その数字は、公金の配分、学校や病院の建設場所、多くの民主国家では議席の配分を決める。",
+    "points": [
+     {
+      "label": "間接疑問文",
+      "text": "how + S + V の語順",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Businesses, researchers, and charities likewise rely upon the results when they estimate demand or plan their activities.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Businesses, researchers, and charities likewise",
+      "ja": "企業・研究者・団体も同様に"
+     },
+     {
+      "role": "V",
+      "en": "rely",
+      "ja": "頼る"
+     },
+     {
+      "role": "M",
+      "en": "upon the results when they estimate demand or plan their activities.",
+      "ja": "需要推定や計画の時に結果に"
+     }
+    ],
+    "structure": "likewise は「同様に」。when 節。",
+    "ja": "企業や研究者や慈善団体も同じように、需要を見積もったり活動を計画したりするときにその結果に頼る。",
+    "points": [
+     {
+      "label": "rely upon",
+      "text": "「〜に頼る」。rely on より硬い",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "It is therefore troubling that no census manages to record everyone.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "is therefore",
+      "ja": "それゆえ〜である"
+     },
+     {
+      "role": "C",
+      "en": "troubling that no census manages to record everyone.",
+      "ja": "どの調査も全員を記録できないのは憂慮すべき"
+     }
+    ],
+    "structure": "It は形式主語で that 節。",
+    "ja": "したがって、全員を記録できる国勢調査がないことは憂慮すべきだ。",
+    "points": [
+     {
+      "label": "manage to do",
+      "text": "「何とか〜する」。否定で「できない」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The people who are missed, moreover, are not scattered at random.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The people who are missed, moreover,",
+      "ja": "しかも漏れる人は"
+     },
+     {
+      "role": "V",
+      "en": "are not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "scattered at random.",
+      "ja": "無作為に散らばって"
+     }
+    ],
+    "structure": "who are missed が people を修飾。not … at random。",
+    "ja": "しかも、漏れる人は無作為に散らばっているのではない。",
+    "points": [
+     {
+      "label": "at random",
+      "text": "「無作為に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Young adults who move frequently, families in overcrowded housing, recent arrivals, and those who distrust officials are all more likely to be absent, which means that the neediest districts are the ones that are undercounted.",
+    "pattern": "受け身でない第2文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Young adults who move frequently, families in overcrowded housing, recent arrivals, and those who distrust officials",
+      "ja": "引っ越す若者・過密世帯・新参者・役人不信の人は"
+     },
+     {
+      "role": "V",
+      "en": "are all more likely to be",
+      "ja": "より〜でありやすい"
+     },
+     {
+      "role": "C",
+      "en": "absent,",
+      "ja": "漏れた状態"
+     },
+     {
+      "role": "M",
+      "en": "which means that the neediest districts are the ones that are undercounted.",
+      "ja": "つまり支援の必要な地区が過少に数えられる"
+     }
+    ],
+    "structure": "A, B, C, and those who の4つの主語。which は前の文を受ける。",
+    "ja": "よく引っ越す若者、過密な住宅の家族、最近来た人、役人を信用しない人は漏れやすく、つまり最も支援の必要な地域が少なく数えられる。",
+    "points": [
+     {
+      "label": "which means that",
+      "text": "前の内容を受け「つまり〜」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Statisticians can estimate the size of the gap by conducting a second, smaller survey with particular care and comparing its results with the original returns.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Statisticians",
+      "ja": "統計の専門家は"
+     },
+     {
+      "role": "V",
+      "en": "can estimate",
+      "ja": "推定できる"
+     },
+     {
+      "role": "O",
+      "en": "the size of the gap",
+      "ja": "漏れの大きさを"
+     },
+     {
+      "role": "M",
+      "en": "by conducting a second, smaller survey with particular care and comparing its results with the original returns.",
+      "ja": "念入りな小調査を行い元の回答と比べて"
+     }
+    ],
+    "structure": "by conducting … and comparing が方法。",
+    "ja": "統計の専門家は、特に念入りな小規模の2回目の調査の結果を元の回答と比べれば、漏れの大きさを推定できる。",
+    "points": [
+     {
+      "label": "compare A with B",
+      "text": "「A を B と比べる」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Some have proposed adjusting the official totals on the basis of such estimates.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some",
+      "ja": "一部の人は"
+     },
+     {
+      "role": "V",
+      "en": "have proposed",
+      "ja": "提案してきた"
+     },
+     {
+      "role": "O",
+      "en": "adjusting the official totals on the basis of such estimates.",
+      "ja": "推定に基づき公式の合計を直すことを"
+     }
+    ],
+    "structure": "propose doing の形。",
+    "ja": "そうした推定をもとに公式の合計を修正しようと提案する人もいる。",
+    "points": [
+     {
+      "label": "propose doing",
+      "text": "propose の後は動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The suggestion sounds reasonable, yet it has proved politically explosive.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The suggestion",
+      "ja": "その提案は"
+     },
+     {
+      "role": "V",
+      "en": "sounds",
+      "ja": "〜に聞こえる"
+     },
+     {
+      "role": "C",
+      "en": "reasonable,",
+      "ja": "もっともらしい"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "has proved",
+      "ja": "〜となった"
+     },
+     {
+      "role": "C",
+      "en": "politically explosive.",
+      "ja": "政治的に一触即発"
+     }
+    ],
+    "structure": "sounds reasonable, yet it has proved …。",
+    "ja": "提案はもっともらしく聞こえるが、政治的に大きな火種になってきた。",
+    "points": [
+     {
+      "label": "sound + C",
+      "text": "「〜に聞こえる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Critics point out that every method of estimation depends upon assumptions that can legitimately be disputed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that every method of estimation depends upon assumptions that can legitimately be disputed.",
+      "ja": "どの方法も異論のある前提に頼ると"
+     }
+    ],
+    "structure": "point out that 節。that can … が assumptions を修飾。",
+    "ja": "批判する人は、どの推定方法も、正当に異論が出うる前提に依存していると指摘する。",
+    "points": [
+     {
+      "label": "legitimately",
+      "text": "「正当に」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Because any correction entails a redistribution of representation and expenditure from one region to another, those who expect to lose argue that the estimates are too open to manipulation to be trusted.",
+    "pattern": "受け身でない第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because any correction entails a redistribution of representation and expenditure from one region to another,",
+      "ja": "修正は配分の組み替えになるので"
+     },
+     {
+      "role": "S",
+      "en": "those who expect to lose",
+      "ja": "損を予想する人は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that the estimates are too open to manipulation to be trusted.",
+      "ja": "推定は操作されやすすぎて信用できないと"
+     }
+    ],
+    "structure": "Because 節の後、those who expect to lose argue that。",
+    "ja": "修正は議席や支出をある地域から別の地域へ移すことになるので、損を予想する側は、推定はいじられやすすぎて信用できないと主張する。",
+    "points": [
+     {
+      "label": "too … to be done",
+      "text": "「…すぎて〜されえない」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Although participation is a legal obligation in many nations, enforcement is rarely practical, and the imposition of penalties may provoke additional suspicion of the authorities.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although participation is a legal obligation in many nations,",
+      "ja": "多くの国で回答は義務だが"
+     },
+     {
+      "role": "S",
+      "en": "enforcement",
+      "ja": "取り締まりは"
+     },
+     {
+      "role": "V",
+      "en": "is rarely",
+      "ja": "めったに〜でない"
+     },
+     {
+      "role": "C",
+      "en": "practical,",
+      "ja": "現実的"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the imposition of penalties",
+      "ja": "罰則を科すことは"
+     },
+     {
+      "role": "V",
+      "en": "may provoke",
+      "ja": "引き起こすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "additional suspicion of the authorities.",
+      "ja": "当局へのさらなる不信を"
+     }
+    ],
+    "structure": "Although 節の後、enforcement is … and the imposition may provoke。",
+    "ja": "多くの国で回答は法的義務だが、取り締まりはほとんど現実的でなく、罰則は当局への不信をさらに招くかもしれない。",
+    "points": [
+     {
+      "label": "imposition",
+      "text": "impose の名詞形「課すこと」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Consequently, the most effective remedy is to make participation easier and less intimidating.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Consequently,",
+      "ja": "したがって"
+     },
+     {
+      "role": "S",
+      "en": "the most effective remedy",
+      "ja": "最も効果的な対策は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to make participation easier and less intimidating.",
+      "ja": "参加を易しく怖くないものにすること"
+     }
+    ],
+    "structure": "to make O C の形。",
+    "ja": "したがって最も効果的な対策は、参加をより簡単で威圧感の少ないものにすることだ。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「O を C にする」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Forms can be offered in several languages and completed online, and local organisations that residents already trust can explain why the exercise matters.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Forms",
+      "ja": "用紙は"
+     },
+     {
+      "role": "V",
+      "en": "can be offered in several languages and completed online,",
+      "ja": "多言語で提供しオンライン記入できる"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "local organisations that residents already trust",
+      "ja": "住民が信頼する地域団体は"
+     },
+     {
+      "role": "V",
+      "en": "can explain",
+      "ja": "説明できる"
+     },
+     {
+      "role": "O",
+      "en": "why the exercise matters.",
+      "ja": "なぜ調査が大事かを"
+     }
+    ],
+    "structure": "can be offered and completed と local organisations can explain。",
+    "ja": "用紙は複数の言語で用意しオンラインで記入でき、住民がすでに信頼する地域団体が調査の大切さを説明できる。",
+    "points": [
+     {
+      "label": "why + S + V",
+      "text": "「なぜ〜か」",
+      "chapter": "interrogative"
+     }
+    ]
+   },
+   {
+    "en": "Strict guarantees that individual answers will not be passed to other agencies are equally important.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Strict guarantees that individual answers will not be passed to other agencies",
+      "ja": "回答が他機関に渡らないという保証も"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "equally important.",
+      "ja": "同じく重要"
+     }
+    ],
+    "structure": "that 節は guarantees の中身。equally important が補語。",
+    "ja": "個人の回答がほかの機関に渡らないという厳格な保証も同じく重要だ。",
+    "points": [
+     {
+      "label": "同格の that",
+      "text": "guarantees that …「〜という保証」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Such efforts are costly, but the expense is modest compared with the consequences of an entire decade of misguided public decisions.",
+    "pattern": "第2文型(SVC)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such efforts",
+      "ja": "こうした取り組みは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "costly,",
+      "ja": "費用がかかる"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the expense",
+      "ja": "その費用は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "modest compared with the consequences of an entire decade of misguided public decisions.",
+      "ja": "10年の誤った決定の代償に比べれば小さい"
+     }
+    ],
+    "structure": "but が逆接。compared with が比較。",
+    "ja": "こうした取り組みは費用がかかるが、10年分の誤った公的決定の結果に比べればささやかだ。",
+    "points": [
+     {
+      "label": "an entire decade",
+      "text": "「まる10年」",
+      "chapter": "article"
+     }
+    ]
+   }
+  ]
+ ]
+}

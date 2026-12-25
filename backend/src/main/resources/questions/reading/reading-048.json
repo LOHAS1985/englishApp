@@ -274,51 +274,5 @@
         "explanation": "第3段落に、例外として「if the user ignored warnings, failed to maintain the vehicle, or modified the software, responsibility may return to the user」とある。"
       }
     ]
-  },
-  {
-    "difficulty": 4,
-    "id": "r0408",
-    "type": "eiken-cloze",
-    "title": "Why Vaccines Sometimes Need Booster Doses",
-    "theme": "医療・健康",
-    "passage": "When a person is vaccinated, the body learns to recognize a disease without actually suffering from it. The immune system produces antibodies and, more importantly, memory cells that can react quickly if the real germ appears. For some vaccines, one or two doses give protection that lasts for many years, [1]. For others, however, protection gradually declines, and a \"booster\" dose is needed to restore it.\n\nScientists explain the difference in several ways. Some germs change their shape over time, [2]. A vaccine designed for last year's version of the germ may therefore work less well against this year's. In other cases, the germ stays the same but the immune response simply fades, so that the body's memory needs to be refreshed.\n\nBooster schedules are decided by studying how long protection lasts in large groups of people. Doctors recommend boosters only when the evidence shows a clear benefit, [3]. Because each dose carries a small risk of side effects, extra injections that add little protection are not considered worthwhile.",
-    "script": null,
-    "situation": null,
-    "translation": "ワクチンを接種すると、体は、実際にその病気にかからずに、その病気を見分けることを学ぶ。免疫系は抗体を作り、さらに重要なことに、本物の病原体が現れたときにすばやく反応できる記憶細胞を作る。一部のワクチンは、1回か2回の接種で、長年続く防御が得られ、再び接種する必要がほとんどない。しかし、ほかのワクチンでは、防御が次第に弱まり、それを回復させるために「追加接種(ブースター)」が必要になる。\n\n科学者は、その違いをいくつかの方法で説明する。ある病原体は、時間がたつと形を変えるため、免疫系が新しい型を見分けにくくなる。したがって、昨年の型の病原体のために作られたワクチンは、今年の型には効きにくいかもしれない。ほかの場合には、病原体は変わらなくても、免疫の反応が単に弱まり、体の記憶を新たにする必要がある。\n\n追加接種の予定は、多くの人々で防御がどれくらい続くかを調べて決められる。医師は、明らかな利点を示す証拠があるときにだけ追加接種を勧め、希望する人全員に勧めるわけではない。1回ごとの接種には、副作用の小さな危険があるので、防御をほとんど増やさない追加の注射は、価値があるとはみなされない。",
-    "questions": [
-      {
-        "question": "[1]",
-        "choices": [
-          "although the body forgets the disease at once",
-          "so that repeated vaccination is rarely necessary",
-          "which is why boosters are always required",
-          "because the vaccine does not work"
-        ],
-        "answer": "B",
-        "explanation": "直後の「For others, however, protection gradually declines, and a \"booster\" dose is needed」と対比して、1〜2回で長く続く場合は、再接種がほとんど必要ない、という内容が入る。boosters が常に必要という内容は、However 以下の対比と合わない。"
-      },
-      {
-        "question": "[2]",
-        "choices": [
-          "which means that vaccines always work better",
-          "because they never change after infection",
-          "although the immune system is unnecessary",
-          "so that the immune system may recognize the new form less easily"
-        ],
-        "answer": "D",
-        "explanation": "次の文の「A vaccine designed for last year's version of the germ may therefore work less well against this year's」から、形を変える病原体は、免疫系が新しい型を見分けにくくなる、という流れ。"
-      },
-      {
-        "question": "[3]",
-        "choices": [
-          "so every adult must receive several",
-          "although they are always required",
-          "and not simply for everyone who asks for one",
-          "because extra doses have no risks at all"
-        ],
-        "answer": "C",
-        "explanation": "次の文の「Because each dose carries a small risk of side effects, extra injections that add little protection are not considered worthwhile」から、利点が明らかなときだけ勧める、すべての人に勧めるわけではない、という内容。副作用の危険がまったくないという内容は、次の文と矛盾する。"
-      }
-    ]
   }
 ]

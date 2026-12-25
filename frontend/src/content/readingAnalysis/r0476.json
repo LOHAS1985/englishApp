@@ -1,0 +1,531 @@
+{
+ "id": "r0476",
+ "paragraphs": [
+  [
+   {
+    "en": "Weather forecasts have improved remarkably over the past half century.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Weather forecasts",
+      "ja": "天気予報は"
+     },
+     {
+      "role": "V",
+      "en": "have improved",
+      "ja": "向上した"
+     },
+     {
+      "role": "M",
+      "en": "remarkably over the past half century.",
+      "ja": "過去半世紀で目覚ましく"
+     }
+    ],
+    "structure": "have improved が動詞。over は期間。",
+    "ja": "天気予報は過去半世紀で目覚ましく向上した。",
+    "points": [
+     {
+      "label": "over the past …",
+      "text": "「過去〜の間に」。現在完了と使う",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "A prediction for five days ahead is now about as reliable as a prediction for the following day once was.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A prediction for five days ahead",
+      "ja": "5日先の予報は"
+     },
+     {
+      "role": "V",
+      "en": "is now",
+      "ja": "今や〜である"
+     },
+     {
+      "role": "C",
+      "en": "about as reliable as a prediction for the following day once was.",
+      "ja": "かつての翌日予報と同じくらい信頼できる"
+     }
+    ],
+    "structure": "as reliable as の比較で、後ろの節に once was。",
+    "ja": "今の5日先の予報は、かつての翌日の予報とほぼ同じくらい信頼できる。",
+    "points": [
+     {
+      "label": "as … as S once was",
+      "text": "「かつての S と同じくらい〜」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "It would be natural to suppose that further investment in satellites and computers will eventually allow meteorologists to foresee conditions months in advance.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "〜だろう"
+     },
+     {
+      "role": "C",
+      "en": "natural to suppose that further investment in satellites and computers will eventually allow meteorologists to foresee conditions months in advance.",
+      "ja": "投資でいずれ数か月先を見通せると考えるのは自然"
+     }
+    ],
+    "structure": "It は形式主語で to suppose 以下が中身。",
+    "ja": "衛星や計算機への投資を続ければ、いずれ何か月も先の天候を見通せると考えるのは自然だろう。",
+    "points": [
+     {
+      "label": "It is natural to do",
+      "text": "「〜するのは当然だ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Most atmospheric scientists, however, believe that there is a limit that no technology will overcome for daily forecasts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most atmospheric scientists, however,",
+      "ja": "しかし大気研究者の多くは"
+     },
+     {
+      "role": "V",
+      "en": "believe",
+      "ja": "考えている"
+     },
+     {
+      "role": "O",
+      "en": "that there is a limit that no technology will overcome for daily forecasts.",
+      "ja": "日々の予報には超えられない限界があると"
+     }
+    ],
+    "structure": "however が逆接。that 節が believe の目的語。",
+    "ja": "しかし大気の研究者の多くは、毎日の予報にはどんな技術も越えられない限界があると考えている。",
+    "points": [
+     {
+      "label": "Most + 名詞",
+      "text": "「たいていの」。most of the は特定の集団",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Their scepticism is not a reflection of pessimism about technology, although it is occasionally misinterpreted as such.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Their scepticism",
+      "ja": "彼らの懐疑は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a reflection of pessimism about technology,",
+      "ja": "技術への悲観の表れ"
+     },
+     {
+      "role": "M",
+      "en": "although it is occasionally misinterpreted as such.",
+      "ja": "時にそう誤解されるが"
+     }
+    ],
+    "structure": "not a reflection of と although 節。it は scepticism。",
+    "ja": "この懐疑は技術への悲観の表れではないが、時にそう誤解される。",
+    "points": [
+     {
+      "label": "as such",
+      "text": "「そのようなものとして」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The reason lies in the behaviour of the atmosphere itself.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The reason",
+      "ja": "その理由は"
+     },
+     {
+      "role": "V",
+      "en": "lies",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "in the behaviour of the atmosphere itself.",
+      "ja": "大気自体の振る舞いに"
+     }
+    ],
+    "structure": "lie in で「〜にある」。",
+    "ja": "その理由は大気そのものの振る舞いにある。",
+    "points": [
+     {
+      "label": "再帰代名詞の強調",
+      "text": "the atmosphere itself「大気そのもの」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Tiny differences in temperature or wind, far too small for any instrument to detect, grow rapidly until they produce entirely different patterns of weather.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Tiny differences in temperature or wind, far too small for any instrument to detect,",
+      "ja": "計器で捉えられないほど小さな違いが"
+     },
+     {
+      "role": "V",
+      "en": "grow",
+      "ja": "大きくなる"
+     },
+     {
+      "role": "M",
+      "en": "rapidly until they produce entirely different patterns of weather.",
+      "ja": "急速に、まったく別の天気を生むまで"
+     }
+    ],
+    "structure": "far too small … to の挿入の後に動詞 grow。until 節。",
+    "ja": "どんな計器でも捉えられないほど小さな気温や風の違いが急速に大きくなり、まったく異なる天気の型を生む。",
+    "points": [
+     {
+      "label": "too … for A to do",
+      "text": "「A が〜するには…すぎる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Consequently, two simulations that begin from almost identical conditions may agree closely for several days and then diverge completely.",
+    "pattern": "第1文型(SV)の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Consequently,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "two simulations that begin from almost identical conditions",
+      "ja": "ほぼ同条件から始めた2つの計算は"
+     },
+     {
+      "role": "V",
+      "en": "may agree closely for several days and then diverge completely.",
+      "ja": "数日は一致した後、完全に分かれうる"
+     }
+    ],
+    "structure": "two simulations が may agree and then diverge。that begin は修飾。",
+    "ja": "その結果、ほぼ同じ条件から始めた2つの模擬計算は、数日間はよく一致した後、完全に分かれていくことがある。",
+    "points": [
+     {
+      "label": "diverge",
+      "text": "「分かれる・食い違う」。converge の反対",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "This sensitivity is not a deficiency of the calculations; instead, it is a genuine property of the system that they describe.",
+    "pattern": "第2文型(SVC)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This sensitivity",
+      "ja": "この敏感さは"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a deficiency of the calculations;",
+      "ja": "計算の欠陥"
+     },
+     {
+      "role": "接",
+      "en": "instead,",
+      "ja": "むしろ"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "a genuine property of the system that they describe.",
+      "ja": "計算が描く仕組みの本物の性質"
+     }
+    ],
+    "structure": "instead が前を打ち消す。that they describe は system を修飾。",
+    "ja": "この敏感さは計算の欠陥ではなく、計算が描く仕組みそのものの本当の性質である。",
+    "points": [
+     {
+      "label": "instead",
+      "text": "「そうではなくて」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Improving the measurements postpones the divergence, but each additional day of accuracy demands a disproportionately greater effort, so that the returns on such investment diminish steadily.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Improving the measurements",
+      "ja": "観測の改善は"
+     },
+     {
+      "role": "V",
+      "en": "postpones",
+      "ja": "遅らせる"
+     },
+     {
+      "role": "O",
+      "en": "the divergence,",
+      "ja": "分岐を"
+     },
+     {
+      "role": "接",
+      "en": "but",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "each additional day of accuracy",
+      "ja": "精度を1日延ばすごとに"
+     },
+     {
+      "role": "V",
+      "en": "demands",
+      "ja": "要求する"
+     },
+     {
+      "role": "O",
+      "en": "a disproportionately greater effort,",
+      "ja": "不釣り合いに大きな労力を"
+     },
+     {
+      "role": "M",
+      "en": "so that the returns on such investment diminish steadily.",
+      "ja": "結果、投資の見返りは着実に減る"
+     }
+    ],
+    "structure": "but each … demands、so that が結果。",
+    "ja": "観測を改善すれば分かれるのは遅くなるが、精度を1日延ばすたびに不釣り合いに大きな労力が要るので、見返りは着実に減る。",
+    "points": [
+     {
+      "label": "postpone + 名詞/動名詞",
+      "text": "「〜を先延ばしする」",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "This does not mean that nothing useful can be said about the distant future.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "does not mean",
+      "ja": "意味しない"
+     },
+     {
+      "role": "O",
+      "en": "that nothing useful can be said about the distant future.",
+      "ja": "遠い将来に役立つことは言えないとは"
+     }
+    ],
+    "structure": "This does not mean that 節。",
+    "ja": "これは遠い将来について役立つことが何も言えないという意味ではない。",
+    "points": [
+     {
+      "label": "nothing + 形容詞",
+      "text": "形容詞は後ろに置く",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Forecasters can often estimate that a coming season is likely to be warmer or wetter than usual, because slowly changing features such as ocean temperatures influence the average conditions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Forecasters",
+      "ja": "予報官は"
+     },
+     {
+      "role": "V",
+      "en": "can often estimate",
+      "ja": "しばしば推定できる"
+     },
+     {
+      "role": "O",
+      "en": "that a coming season is likely to be warmer or wetter than usual,",
+      "ja": "次の季節が暖かいか雨がちになりそうだと"
+     },
+     {
+      "role": "M",
+      "en": "because slowly changing features such as ocean temperatures influence the average conditions.",
+      "ja": "海水温などが平均状態に影響するので"
+     }
+    ],
+    "structure": "estimate that 節。because 節が理由。",
+    "ja": "海水温のようなゆっくり変わる要素が平均状態に影響するので、予報官は次の季節が例年より暖かい、または雨が多そうだとしばしば推定できる。",
+    "points": [
+     {
+      "label": "be likely to do",
+      "text": "「〜しそうだ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, they increasingly express their predictions as probabilities, which allows farmers and emergency planners to weigh risks according to their own circumstances.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "increasingly express",
+      "ja": "ますます表す"
+     },
+     {
+      "role": "O",
+      "en": "their predictions as probabilities,",
+      "ja": "予測を確率で"
+     },
+     {
+      "role": "M",
+      "en": "which allows farmers and emergency planners to weigh risks according to their own circumstances.",
+      "ja": "それで農家や防災担当者が事情に応じ危険を比較できる"
+     }
+    ],
+    "structure": "which は前の文全体を受け、allows O to do。",
+    "ja": "さらに、予報を確率で表すことが増えており、農家や防災担当者はそれぞれの事情に応じて危険を比べられる。",
+    "points": [
+     {
+      "label": "非制限の which",
+      "text": "前の内容全体を受ける",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Critics sometimes complain that such statements are evasive.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "sometimes complain",
+      "ja": "時に不満を言う"
+     },
+     {
+      "role": "O",
+      "en": "that such statements are evasive.",
+      "ja": "そうした言い方は逃げだと"
+     }
+    ],
+    "structure": "complain that 節。",
+    "ja": "そうした言い方は逃げだと批判する人もいる。",
+    "points": [
+     {
+      "label": "evasive",
+      "text": "「はぐらかしの」。evade の形容詞",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "On the contrary, a forecast that acknowledges its uncertainty is considerably more honest and useful to its audience than one that offers a confident answer which the evidence cannot support.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "On the contrary,",
+      "ja": "それどころか"
+     },
+     {
+      "role": "S",
+      "en": "a forecast that acknowledges its uncertainty",
+      "ja": "不確かさを認める予報は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "considerably more honest and useful to its audience than one that offers a confident answer which the evidence cannot support.",
+      "ja": "根拠のない自信ある予報よりずっと正直で役立つ"
+     }
+    ],
+    "structure": "more … than の比較。than の後の one は a forecast。",
+    "ja": "それどころか、不確かさを認める予報は、証拠が支えられない自信ある答えを示す予報より、聞き手にはるかに正直で役に立つ。",
+    "points": [
+     {
+      "label": "one の代用",
+      "text": "one = a forecast",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ]
+ ]
+}

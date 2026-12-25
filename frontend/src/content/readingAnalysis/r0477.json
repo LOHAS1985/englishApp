@@ -1,0 +1,571 @@
+{
+ "id": "r0477",
+ "paragraphs": [
+  [
+   {
+    "en": "When people speak of cultural heritage, they usually picture cathedrals, palaces, and ancient ruins.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When people speak of cultural heritage,",
+      "ja": "文化遺産と言うとき"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "人は"
+     },
+     {
+      "role": "V",
+      "en": "usually picture",
+      "ja": "たいてい思い浮かべる"
+     },
+     {
+      "role": "O",
+      "en": "cathedrals, palaces, and ancient ruins.",
+      "ja": "大聖堂・宮殿・遺跡を"
+     }
+    ],
+    "structure": "When 節の後、picture O で「〜を思い浮かべる」。",
+    "ja": "人が文化遺産と言うとき、たいてい大聖堂や宮殿や古代の遺跡を思い浮かべる。",
+    "points": [
+     {
+      "label": "picture の動詞用法",
+      "text": "「心に描く」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Such monuments receive generous funding and attract visitors from around the world.",
+    "pattern": "第3文型(SVO)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such monuments",
+      "ja": "そうした記念物は"
+     },
+     {
+      "role": "V",
+      "en": "receive",
+      "ja": "受ける"
+     },
+     {
+      "role": "O",
+      "en": "generous funding",
+      "ja": "潤沢な資金を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "attract",
+      "ja": "引きつける"
+     },
+     {
+      "role": "O",
+      "en": "visitors from around the world.",
+      "ja": "世界中の訪問者を"
+     }
+    ],
+    "structure": "receive と attract が and で並ぶ。",
+    "ja": "こうした記念物は潤沢な資金を受け、世界中から訪問者を引きつける。",
+    "points": [
+     {
+      "label": "from around the world",
+      "text": "「世界中から」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In recent decades, however, the meaning of the term has broadened considerably.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent decades, however,",
+      "ja": "しかしここ数十年で"
+     },
+     {
+      "role": "S",
+      "en": "the meaning of the term",
+      "ja": "この言葉の意味は"
+     },
+     {
+      "role": "V",
+      "en": "has broadened considerably.",
+      "ja": "大きく広がった"
+     }
+    ],
+    "structure": "現在完了で近年の変化。",
+    "ja": "しかしここ数十年で、この言葉の意味は大きく広がった。",
+    "points": [
+     {
+      "label": "broaden",
+      "text": "「広がる・広げる」。broad + -en",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "International agreements now recognise traditions that cannot be locked in a museum, including songs, seasonal festivals, and methods of cooking or weaving.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "International agreements",
+      "ja": "国際的な取り決めは"
+     },
+     {
+      "role": "V",
+      "en": "now recognise",
+      "ja": "今では認める"
+     },
+     {
+      "role": "O",
+      "en": "traditions that cannot be locked in a museum, including songs, seasonal festivals, and methods of cooking or weaving.",
+      "ja": "歌や祭りなど博物館にしまえない伝統を"
+     }
+    ],
+    "structure": "that 節が traditions を修飾。including は前置詞。",
+    "ja": "今では国際的な取り決めが、歌や季節の祭り、料理や機織りの方法など、博物館に閉じ込められない伝統も認めている。",
+    "points": [
+     {
+      "label": "including",
+      "text": "「〜を含めて」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "This development reflects a growing recognition that identity is expressed through behaviour and knowledge as well as through objects.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This development",
+      "ja": "この動きは"
+     },
+     {
+      "role": "V",
+      "en": "reflects",
+      "ja": "反映する"
+     },
+     {
+      "role": "O",
+      "en": "a growing recognition that identity is expressed through behaviour and knowledge as well as through objects.",
+      "ja": "帰属意識は行動や知識でも表されるという認識を"
+     }
+    ],
+    "structure": "recognition that 節は同格。as well as で「〜だけでなく」。",
+    "ja": "この動きは、帰属意識は物だけでなく行動や知識を通しても表されるという認識の広がりを反映している。",
+    "points": [
+     {
+      "label": "A as well as B",
+      "text": "「B だけでなく A も」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Supporters argue that these practices deserve protection every bit as much as stone buildings.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that these practices deserve protection every bit as much as stone buildings.",
+      "ja": "石の建物と同じく保護に値すると"
+     }
+    ],
+    "structure": "argue that 節。every bit as much as は強調の同等比較。",
+    "ja": "支持者は、こうした営みは石の建物とまったく同じくらい保護に値すると主張する。",
+    "points": [
+     {
+      "label": "every bit as … as",
+      "text": "「まったく同じくらい〜」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The change has not been without controversy.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The change",
+      "ja": "この変化は"
+     },
+     {
+      "role": "V",
+      "en": "has not been",
+      "ja": "〜でなかったわけではない"
+     },
+     {
+      "role": "C",
+      "en": "without controversy.",
+      "ja": "異論なし"
+     }
+    ],
+    "structure": "not without は二重否定。",
+    "ja": "この変化に異論がなかったわけではない。",
+    "points": [
+     {
+      "label": "not without",
+      "text": "「〜がないわけではない」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Once a custom is officially listed, it may be promoted as a tourist attraction, and performances that were originally intended for neighbours can gradually be reshaped to suit paying audiences.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Once a custom is officially listed,",
+      "ja": "習わしが登録されると"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "may be promoted",
+      "ja": "宣伝されうる"
+     },
+     {
+      "role": "M",
+      "en": "as a tourist attraction,",
+      "ja": "観光の呼び物として"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "performances that were originally intended for neighbours",
+      "ja": "もとは近所向けの演技が"
+     },
+     {
+      "role": "V",
+      "en": "can gradually be reshaped",
+      "ja": "次第に作り替えられうる"
+     },
+     {
+      "role": "M",
+      "en": "to suit paying audiences.",
+      "ja": "客に合うように"
+     }
+    ],
+    "structure": "Once 節の後、may be promoted と can be reshaped が and で並ぶ。",
+    "ja": "習わしが公式に登録されると観光の呼び物として宣伝され、もとは近所の人向けの演技が客に合わせて次第に作り替えられることがある。",
+    "points": [
+     {
+      "label": "once + SV",
+      "text": "「いったん〜すると」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some communities have consequently found that the recognition which was meant to protect their tradition has in practice ended up distorting it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some communities",
+      "ja": "一部の地域は"
+     },
+     {
+      "role": "V",
+      "en": "have consequently found",
+      "ja": "その結果知った"
+     },
+     {
+      "role": "O",
+      "en": "that the recognition which was meant to protect their tradition has in practice ended up distorting it.",
+      "ja": "守るはずの認定が結局ゆがめたと"
+     }
+    ],
+    "structure": "found that 節の中の which was meant to は recognition を説明。",
+    "ja": "その結果、伝統を守るはずの認定が、実際にはゆがめてしまったと感じる地域もある。",
+    "points": [
+     {
+      "label": "end up doing",
+      "text": "「結局〜することになる」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Others point out that a living practice naturally evolves, and they question whether anyone should have the authority to declare which version is authentic.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Others",
+      "ja": "ほかの人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that a living practice naturally evolves,",
+      "ja": "生きた営みは自然に変化すると"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "question",
+      "ja": "問う"
+     },
+     {
+      "role": "O",
+      "en": "whether anyone should have the authority to declare which version is authentic.",
+      "ja": "どれが本物か宣言する権限を誰かが持つべきかと"
+     }
+    ],
+    "structure": "point out that … and question whether …。",
+    "ja": "生きた営みは自然に変化すると指摘し、どの形が本物かを宣言する権限を誰かが持つべきか問う人もいる。",
+    "points": [
+     {
+      "label": "question whether",
+      "text": "「〜かどうか疑問に思う」",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "A more promising approach, many specialists suggest, is to concentrate on the people rather than the performance.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A more promising approach, many specialists suggest,",
+      "ja": "専門家によればより有望な方法は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "to concentrate on the people rather than the performance.",
+      "ja": "演技でなく人に集中すること"
+     }
+    ],
+    "structure": "many specialists suggest は挿入。",
+    "ja": "多くの専門家は、演技ではなく人に焦点を当てるほうが有望だと言う。",
+    "points": [
+     {
+      "label": "rather than",
+      "text": "「〜ではなく」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Funding can support apprentices who wish to learn from older practitioners, or provide access to materials that have become scarce.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Funding",
+      "ja": "資金は"
+     },
+     {
+      "role": "V",
+      "en": "can support",
+      "ja": "支えられる"
+     },
+     {
+      "role": "O",
+      "en": "apprentices who wish to learn from older practitioners,",
+      "ja": "年長者に学びたい弟子を"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "または"
+     },
+     {
+      "role": "V",
+      "en": "provide",
+      "ja": "提供する"
+     },
+     {
+      "role": "O",
+      "en": "access to materials that have become scarce.",
+      "ja": "乏しくなった材料の入手手段を"
+     }
+    ],
+    "structure": "support … or provide access の2つの can。",
+    "ja": "資金は、年長の担い手から学びたい弟子を支えたり、手に入りにくくなった材料を使えるようにしたりできる。",
+    "points": [
+     {
+      "label": "scarce",
+      "text": "「不足した」。scarcely(ほとんど〜ない)と区別",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Schools, moreover, can invite experienced performers into classrooms, although such arrangements require patience and a long-term commitment from the authorities.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Schools, moreover,",
+      "ja": "さらに学校は"
+     },
+     {
+      "role": "V",
+      "en": "can invite",
+      "ja": "招くことができる"
+     },
+     {
+      "role": "O",
+      "en": "experienced performers into classrooms,",
+      "ja": "熟練の担い手を教室に"
+     },
+     {
+      "role": "M",
+      "en": "although such arrangements require patience and a long-term commitment from the authorities.",
+      "ja": "ただし行政の忍耐と長期の関与が要る"
+     }
+    ],
+    "structure": "although 節が条件を付ける。",
+    "ja": "さらに学校は経験豊かな担い手を教室に招くこともできるが、そうした仕組みには行政の忍耐と長期の取り組みが要る。",
+    "points": [
+     {
+      "label": "commitment",
+      "text": "「継続的な関与」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Such measures are less spectacular than the restoration of a famous building, yet they address the most serious threat to many traditions.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such measures",
+      "ja": "こうした措置は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "less spectacular than the restoration of a famous building,",
+      "ja": "有名な建物の修復ほど華々しくない"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "address",
+      "ja": "対処する"
+     },
+     {
+      "role": "O",
+      "en": "the most serious threat to many traditions.",
+      "ja": "多くの伝統の最大の脅威に"
+     }
+    ],
+    "structure": "less … than の比較、yet が逆接。",
+    "ja": "こうした措置は有名な建物の修復ほど華やかではないが、多くの伝統にとって最も深刻な脅威に対処する。",
+    "points": [
+     {
+      "label": "address の意味",
+      "text": "「(問題に)取り組む」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A skill that is no longer taught will disappear, however carefully it has been documented, because written instructions and recordings are no substitute for a living teacher.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A skill that is no longer taught",
+      "ja": "教えられなくなった技は"
+     },
+     {
+      "role": "V",
+      "en": "will disappear,",
+      "ja": "消える"
+     },
+     {
+      "role": "M",
+      "en": "however carefully it has been documented,",
+      "ja": "どれほど丁寧に記録されても"
+     },
+     {
+      "role": "M",
+      "en": "because written instructions and recordings are no substitute for a living teacher.",
+      "ja": "説明や録画は生きた教師の代わりにならないので"
+     }
+    ],
+    "structure": "however carefully は譲歩。because 節が理由。",
+    "ja": "教えられなくなった技は、どれほど丁寧に記録されていても消える。書かれた説明や録画は生きた教師の代わりにならないからだ。",
+    "points": [
+     {
+      "label": "however + 副詞",
+      "text": "「どんなに〜でも」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

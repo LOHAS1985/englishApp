@@ -1,0 +1,581 @@
+{
+ "id": "r0478",
+ "paragraphs": [
+  [
+   {
+    "en": "Across many health systems, a substantial proportion of outpatient appointments are never attended.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Across many health systems,",
+      "ja": "多くの医療制度で"
+     },
+     {
+      "role": "S",
+      "en": "a substantial proportion of outpatient appointments",
+      "ja": "外来予約のかなりの割合は"
+     },
+     {
+      "role": "V",
+      "en": "are never attended.",
+      "ja": "受診されない"
+     }
+    ],
+    "structure": "a proportion of … が主語。",
+    "ja": "多くの医療制度で、外来予約のかなりの割合は受診されないままになる。",
+    "points": [
+     {
+      "label": "a proportion of + 複数",
+      "text": "動詞は of の後の名詞に合わせる",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Each empty slot represents wasted staff time and a longer wait for somebody else.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Each empty slot",
+      "ja": "空いた枠はどれも"
+     },
+     {
+      "role": "V",
+      "en": "represents",
+      "ja": "意味する"
+     },
+     {
+      "role": "O",
+      "en": "wasted staff time and a longer wait for somebody else.",
+      "ja": "時間の無駄と他人の長い待ち時間を"
+     }
+    ],
+    "structure": "Each empty slot が主語で represent O and O。",
+    "ja": "空いた枠はどれも、職員の時間の無駄と、ほかの誰かの長い待ち時間を意味する。",
+    "points": [
+     {
+      "label": "each + 単数",
+      "text": "単数扱い",
+      "chapter": "agreement"
+     }
+    ]
+   },
+   {
+    "en": "Administrators have often responded by treating the problem as one of personal irresponsibility, and some clinics charge a fee to patients who fail to appear.",
+    "pattern": "受け身でない第3文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Administrators",
+      "ja": "管理者は"
+     },
+     {
+      "role": "V",
+      "en": "have often responded",
+      "ja": "しばしば対応してきた"
+     },
+     {
+      "role": "M",
+      "en": "by treating the problem as one of personal irresponsibility,",
+      "ja": "個人の無責任の問題と扱うことで"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some clinics",
+      "ja": "一部の診療所は"
+     },
+     {
+      "role": "V",
+      "en": "charge",
+      "ja": "課す"
+     },
+     {
+      "role": "O",
+      "en": "a fee to patients who fail to appear.",
+      "ja": "来ない患者に料金を"
+     }
+    ],
+    "structure": "by treating … は方法。and some clinics charge。",
+    "ja": "管理者はしばしばこれを個人の無責任の問題として扱い、来なかった患者に料金を課す診療所もある。",
+    "points": [
+     {
+      "label": "fail to do",
+      "text": "「〜しない・できない」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The assumption behind such a penalty is that absence is essentially a deliberate choice, which a sufficient financial inducement would discourage.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The assumption behind such a penalty",
+      "ja": "罰則の背後の前提は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that absence is essentially a deliberate choice, which a sufficient financial inducement would discourage.",
+      "ja": "欠席は意図的で金銭で抑えられるということ"
+     }
+    ],
+    "structure": "that 節が補語、which 節が choice を説明。",
+    "ja": "こうした罰則の背後には、欠席は本質的に意図的な選択で、十分な金銭的誘因で抑えられるという前提がある。",
+    "points": [
+     {
+      "label": "inducement",
+      "text": "「誘因」。induce の名詞形",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Investigations into the causes, however, suggest that this explanation is considerably too simple.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Investigations into the causes, however,",
+      "ja": "しかし原因の調査は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that this explanation is considerably too simple.",
+      "ja": "この説明は単純すぎると"
+     }
+    ],
+    "structure": "Investigations into … が主語、however が逆接。",
+    "ja": "しかし原因の調査は、この説明があまりに単純すぎることを示している。",
+    "points": [
+     {
+      "label": "investigation into",
+      "text": "「〜の調査」。into を使う",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Many absent patients did not simply forget.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many absent patients",
+      "ja": "欠席した患者の多くは"
+     },
+     {
+      "role": "V",
+      "en": "did not simply forget.",
+      "ja": "単に忘れたのではない"
+     }
+    ],
+    "structure": "did not simply forget で部分否定。",
+    "ja": "来なかった患者の多くは、単に忘れたのではなかった。",
+    "points": [
+     {
+      "label": "not simply",
+      "text": "「単に〜ではない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "A considerable number had never received the letter informing them of the date, others could not obtain leave from work, and some found the journey too expensive or physically exhausting.",
+    "pattern": "重文(3つの節)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A considerable number",
+      "ja": "かなりの数の人は"
+     },
+     {
+      "role": "V",
+      "en": "had never received",
+      "ja": "受け取っていなかった"
+     },
+     {
+      "role": "O",
+      "en": "the letter informing them of the date,",
+      "ja": "日時を知らせる手紙を"
+     },
+     {
+      "role": "S",
+      "en": "others",
+      "ja": "ほかの人は"
+     },
+     {
+      "role": "V",
+      "en": "could not obtain",
+      "ja": "取れなかった"
+     },
+     {
+      "role": "O",
+      "en": "leave from work,",
+      "ja": "仕事の休みを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some",
+      "ja": "一部は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "感じた"
+     },
+     {
+      "role": "O",
+      "en": "the journey",
+      "ja": "通院が"
+     },
+     {
+      "role": "C",
+      "en": "too expensive or physically exhausting.",
+      "ja": "高すぎるか体につらいと"
+     }
+    ],
+    "structure": "A, others …, and some … の並列。had never received は過去完了。",
+    "ja": "かなりの人は日時を知らせる手紙を受け取っておらず、仕事を休めない人もいれば、通院が高すぎる、または体につらいと感じた人もいた。",
+    "points": [
+     {
+      "label": "inform A of B",
+      "text": "「A に B を知らせる」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "These obstacles fall most heavily on people with low incomes or several chronic illnesses, who are frequently those with the greatest medical need.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These obstacles",
+      "ja": "これらの障害は"
+     },
+     {
+      "role": "V",
+      "en": "fall",
+      "ja": "降りかかる"
+     },
+     {
+      "role": "M",
+      "en": "most heavily on people with low incomes or several chronic illnesses, who are frequently those with the greatest medical need.",
+      "ja": "低所得や慢性病の人に最も重く、彼らは必要が最大のことが多い"
+     }
+    ],
+    "structure": "fall on は「〜にのしかかる」。who 節が people を説明。",
+    "ja": "こうした障害は収入の低い人や複数の慢性病の人に最も重くのしかかるが、そうした人は医療の必要が最も大きいことが多い。",
+    "points": [
+     {
+      "label": "非制限の who",
+      "text": "前の people に説明を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "A financial penalty, therefore, may deter precisely the people who are most in need of care.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A financial penalty, therefore,",
+      "ja": "そのため金銭の罰則は"
+     },
+     {
+      "role": "V",
+      "en": "may deter",
+      "ja": "遠ざけるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "precisely the people who are most in need of care.",
+      "ja": "最も医療を必要とする人をこそ"
+     }
+    ],
+    "structure": "therefore が挿入。precisely は「まさに」。",
+    "ja": "そのため金銭の罰則は、最も助けを必要とする人をこそ遠ざけるかもしれない。",
+    "points": [
+     {
+      "label": "be in need of",
+      "text": "「〜を必要としている」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Services that have examined their own procedures have often achieved better results.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Services that have examined their own procedures",
+      "ja": "手順を見直した機関は"
+     },
+     {
+      "role": "V",
+      "en": "have often achieved",
+      "ja": "しばしば達成した"
+     },
+     {
+      "role": "O",
+      "en": "better results.",
+      "ja": "よりよい結果を"
+     }
+    ],
+    "structure": "Services that have … が主語。",
+    "ja": "自分たちの手順を見直した医療機関は、しばしばよい結果を得ている。",
+    "points": [
+     {
+      "label": "examine",
+      "text": "「調べる・吟味する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A brief text message sent a few days beforehand, with a simple means of cancelling or rearranging, reduces the number of empty slots considerably.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A brief text message sent a few days beforehand, with a simple means of cancelling or rearranging,",
+      "ja": "数日前の簡単な連絡は"
+     },
+     {
+      "role": "V",
+      "en": "reduces",
+      "ja": "減らす"
+     },
+     {
+      "role": "O",
+      "en": "the number of empty slots considerably.",
+      "ja": "空き枠の数を大きく"
+     }
+    ],
+    "structure": "with 以下は方法の説明。",
+    "ja": "数日前に短い携帯メッセージを送り、取り消しや変更の簡単な手段を添えると、空き枠はかなり減る。",
+    "points": [
+     {
+      "label": "means of doing",
+      "text": "「〜する手段」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Offering consultations by telephone or outside ordinary working hours helps those whose circumstances are inflexible.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Offering consultations by telephone or outside ordinary working hours",
+      "ja": "電話や時間外の診察は"
+     },
+     {
+      "role": "V",
+      "en": "helps",
+      "ja": "助ける"
+     },
+     {
+      "role": "O",
+      "en": "those whose circumstances are inflexible.",
+      "ja": "都合のつかない人を"
+     }
+    ],
+    "structure": "Offering … が主語で helps those。",
+    "ja": "電話や通常の勤務時間外の診察を設けると、都合のつかない人の助けになる。",
+    "points": [
+     {
+      "label": "those whose",
+      "text": "「〜が…な人々」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, no single measure succeeds everywhere, and clinics need to discover which barriers affect their own patients.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "no single measure",
+      "ja": "どの単一の方法も"
+     },
+     {
+      "role": "V",
+      "en": "succeeds",
+      "ja": "うまくいかない"
+     },
+     {
+      "role": "M",
+      "en": "everywhere,",
+      "ja": "どこでも"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "clinics",
+      "ja": "診療所は"
+     },
+     {
+      "role": "V",
+      "en": "need to discover",
+      "ja": "突き止める必要がある"
+     },
+     {
+      "role": "O",
+      "en": "which barriers affect their own patients.",
+      "ja": "どの障壁が患者に影響するかを"
+     }
+    ],
+    "structure": "no single measure が主語の否定と need to discover。",
+    "ja": "それでも、どこでも効く単一の方法はなく、診療所は自分の患者を妨げているものを突き止める必要がある。",
+    "points": [
+     {
+      "label": "no single",
+      "text": "「どれ一つ〜ない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Asking them directly is inexpensive, although surprisingly few organisations do so.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Asking them directly",
+      "ja": "直接尋ねることは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "inexpensive,",
+      "ja": "安上がり"
+     },
+     {
+      "role": "M",
+      "en": "although surprisingly few organisations do so.",
+      "ja": "そうする組織は驚くほど少ないが"
+     }
+    ],
+    "structure": "Asking が主語。although 節。",
+    "ja": "患者に直接尋ねるのは費用がかからないが、そうする組織は意外なほど少ない。",
+    "points": [
+     {
+      "label": "do so",
+      "text": "前の動詞の内容を受ける",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Furthermore, staff who understand the circumstances of their patients are considerably less inclined to interpret an absence as a sign of indifference.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Furthermore,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "staff who understand the circumstances of their patients",
+      "ja": "患者の事情を理解する職員は"
+     },
+     {
+      "role": "V",
+      "en": "are considerably less inclined to interpret",
+      "ja": "解釈する傾向がずっと弱い"
+     },
+     {
+      "role": "O",
+      "en": "an absence as a sign of indifference.",
+      "ja": "欠席を無関心のしるしと"
+     }
+    ],
+    "structure": "who understand が staff を修飾。be inclined to の比較級。",
+    "ja": "さらに、患者の事情を理解する職員は、欠席を無関心の表れと受け取ることがずっと少ない。",
+    "points": [
+     {
+      "label": "be inclined to do",
+      "text": "「〜しがちだ」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The evidence indicates that attendance improves when institutions regard absence not as a moral failing but as a problem to be investigated and solved.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The evidence",
+      "ja": "証拠は"
+     },
+     {
+      "role": "V",
+      "en": "indicates",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that attendance improves when institutions regard absence not as a moral failing but as a problem to be investigated and solved.",
+      "ja": "欠席を解くべき問題と見る組織で受診が増えると"
+     }
+    ],
+    "structure": "indicates that 節。regard A not as B but as C。",
+    "ja": "証拠からは、欠席を道徳的な失敗ではなく、調べて解決すべき問題と見なす組織で受診率が上がるとうかがえる。",
+    "points": [
+     {
+      "label": "regard A as B",
+      "text": "「A を B と見なす」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

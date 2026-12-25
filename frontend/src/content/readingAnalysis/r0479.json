@@ -1,0 +1,526 @@
+{
+ "id": "r0479",
+ "paragraphs": [
+  [
+   {
+    "en": "Customers who buy an appliance or an electronic device are frequently offered an extended warranty at the moment of payment.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Customers who buy an appliance or an electronic device",
+      "ja": "家電を買う客は"
+     },
+     {
+      "role": "V",
+      "en": "are frequently offered",
+      "ja": "しばしば勧められる"
+     },
+     {
+      "role": "O",
+      "en": "an extended warranty at the moment of payment.",
+      "ja": "支払い時に延長保証を"
+     }
+    ],
+    "structure": "be offered で「勧められる」。at the moment of。",
+    "ja": "家電や電子機器を買う客は、支払いの場で延長保証を勧められることが多い。",
+    "points": [
+     {
+      "label": "SVOO の受け身",
+      "text": "be offered + 物",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "The arrangement promises to cover repairs after the manufacturer's guarantee has expired, and for a modest sum it appears to offer peace of mind.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The arrangement",
+      "ja": "その仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "promises to cover",
+      "ja": "引き受けると約束する"
+     },
+     {
+      "role": "O",
+      "en": "repairs after the manufacturer's guarantee has expired,",
+      "ja": "保証切れ後の修理を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "for a modest sum",
+      "ja": "わずかな金額で"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "appears to offer",
+      "ja": "与えるように見える"
+     },
+     {
+      "role": "O",
+      "en": "peace of mind.",
+      "ja": "安心を"
+     }
+    ],
+    "structure": "promises to cover と appears to offer が and で並ぶ。",
+    "ja": "その仕組みはメーカー保証の切れた後の修理を引き受けると約束し、わずかな金額で安心が得られるように見える。",
+    "points": [
+     {
+      "label": "appear to do",
+      "text": "「〜するように見える」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "For retailers, however, such contracts can be remarkably lucrative, sometimes earning more than the sale of the product itself.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For retailers, however,",
+      "ja": "しかし小売業者には"
+     },
+     {
+      "role": "S",
+      "en": "such contracts",
+      "ja": "そうした契約は"
+     },
+     {
+      "role": "V",
+      "en": "can be",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "remarkably lucrative,",
+      "ja": "とてももうかる"
+     },
+     {
+      "role": "M",
+      "en": "sometimes earning more than the sale of the product itself.",
+      "ja": "時に製品の販売より稼ぎつつ"
+     }
+    ],
+    "structure": "sometimes earning 以下は分詞構文。",
+    "ja": "しかし小売業者には、こうした契約は非常にもうかり、製品自体の販売より多くの利益を生むこともある。",
+    "points": [
+     {
+      "label": "分詞構文の earning",
+      "text": "「そして〜を稼ぐ」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "It is therefore hardly surprising that sales staff are often encouraged, and occasionally rewarded, for persuading customers to add one.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "is therefore hardly",
+      "ja": "それゆえほとんど〜ない"
+     },
+     {
+      "role": "C",
+      "en": "surprising that sales staff are often encouraged, and occasionally rewarded, for persuading customers to add one.",
+      "ja": "店員が勧誘を奨励され報酬を得るのは驚くことではない"
+     }
+    ],
+    "structure": "It は形式主語で that 節。persuade O to do。",
+    "ja": "だから店員が、客に追加を勧めるよう促され、時に報酬を受けるのも驚くことではない。",
+    "points": [
+     {
+      "label": "hardly",
+      "text": "「ほとんど〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "This is possible because the claims that are paid out are small compared with the sums collected.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This",
+      "ja": "これは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "possible",
+      "ja": "可能"
+     },
+     {
+      "role": "M",
+      "en": "because the claims that are paid out are small compared with the sums collected.",
+      "ja": "支払う請求が集金額より少ないので"
+     }
+    ],
+    "structure": "because 節が補語。paid out は句動詞の受け身。",
+    "ja": "これが可能なのは、支払われる請求が集めた額に比べて少ないからだ。",
+    "points": [
+     {
+      "label": "compared with",
+      "text": "「〜と比べて」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Most modern appliances rarely break down during the period covered, and when they do, the repair often costs less than the warranty.",
+    "pattern": "受け身でない第1文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most modern appliances",
+      "ja": "今の家電の多くは"
+     },
+     {
+      "role": "V",
+      "en": "rarely break down",
+      "ja": "めったに壊れない"
+     },
+     {
+      "role": "M",
+      "en": "during the period covered,",
+      "ja": "保証期間中"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "when they do,",
+      "ja": "壊れる場合も"
+     },
+     {
+      "role": "S",
+      "en": "the repair",
+      "ja": "修理費は"
+     },
+     {
+      "role": "V",
+      "en": "often costs",
+      "ja": "しばしばかかる"
+     },
+     {
+      "role": "O",
+      "en": "less than the warranty.",
+      "ja": "保証料より少なく"
+     }
+    ],
+    "structure": "when they do の do は break down の代わり。",
+    "ja": "今の家電の多くは保証期間中にめったに壊れず、壊れても修理費は保証料より安いことが多い。",
+    "points": [
+     {
+      "label": "break down",
+      "text": "「故障する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Buyers nevertheless tend to overestimate the likelihood of failure, particularly when a salesperson invites them to imagine a breakdown just as they are spending a large amount of money.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Buyers nevertheless",
+      "ja": "それでも買い手は"
+     },
+     {
+      "role": "V",
+      "en": "tend to overestimate",
+      "ja": "高く見積もりがち"
+     },
+     {
+      "role": "O",
+      "en": "the likelihood of failure,",
+      "ja": "故障の可能性を"
+     },
+     {
+      "role": "M",
+      "en": "particularly when a salesperson invites them to imagine a breakdown just as they are spending a large amount of money.",
+      "ja": "特に大金を払う最中に故障を想像させられる時"
+     }
+    ],
+    "structure": "tend to overestimate。particularly when 節。",
+    "ja": "それでも買い手は故障の可能性を高く見積もりがちで、店員が多額の支払いの最中に故障を想像させると特にそうである。",
+    "points": [
+     {
+      "label": "just as",
+      "text": "「ちょうど〜するときに」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In addition, many people already enjoy similar protection through consumer law or their credit card, although surprisingly few of them are actually aware of it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In addition,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "many people",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "already enjoy",
+      "ja": "すでに受けている"
+     },
+     {
+      "role": "O",
+      "en": "similar protection through consumer law or their credit card,",
+      "ja": "法やカードで似た保護を"
+     },
+     {
+      "role": "M",
+      "en": "although surprisingly few of them are actually aware of it.",
+      "ja": "気づく人は驚くほど少ないが"
+     }
+    ],
+    "structure": "although 節の中の few が否定。it は protection。",
+    "ja": "さらに、多くの人は消費者法やクレジットカードで似た保護をすでに受けているが、それに気づいている人は意外なほど少ない。",
+    "points": [
+     {
+      "label": "few of them",
+      "text": "「〜はほとんどいない」",
+      "chapter": "pronoun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Economists do not claim that insurance is always a poor bargain.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "do not claim",
+      "ja": "主張しない"
+     },
+     {
+      "role": "O",
+      "en": "that insurance is always a poor bargain.",
+      "ja": "保険はいつも損だとは"
+     }
+    ],
+    "structure": "do not claim that。always は部分否定。",
+    "ja": "経済学者は、保険はいつも損だと主張しているわけではない。",
+    "points": [
+     {
+      "label": "not always",
+      "text": "「いつも〜とは限らない」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "It makes sense to insure against losses that would be catastrophic, such as the destruction of a house, even if the premiums exceed the expected payments on average.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "(形式主語)"
+     },
+     {
+      "role": "V",
+      "en": "makes sense",
+      "ja": "理にかなう"
+     },
+     {
+      "role": "M",
+      "en": "to insure against losses that would be catastrophic, such as the destruction of a house,",
+      "ja": "家の全壊など壊滅的な損失に備えるのは"
+     },
+     {
+      "role": "M",
+      "en": "even if the premiums exceed the expected payments on average.",
+      "ja": "掛け金が平均の受取を超えても"
+     }
+    ],
+    "structure": "make sense to do。even if 節。",
+    "ja": "家の全壊のような壊滅的な損失には、掛け金が平均の受取額を上回っても保険をかけるのは理にかなう。",
+    "points": [
+     {
+      "label": "make sense",
+      "text": "「道理にかなう」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The explanation is that most people would willingly accept a small, certain cost in order to avoid the possibility of financial disaster.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The explanation",
+      "ja": "その理由は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that most people would willingly accept a small, certain cost in order to avoid the possibility of financial disaster.",
+      "ja": "破局を避けるため小さな確実な費用を喜んで払うこと"
+     }
+    ],
+    "structure": "that 節が補語。in order to が目的。",
+    "ja": "ほとんどの人は、経済的破局の可能性を避けるためなら、小さくて確実な費用を進んで受け入れるからである。",
+    "points": [
+     {
+      "label": "in order to",
+      "text": "「〜するために」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "The case is much weaker when the potential loss is small enough to be absorbed from ordinary savings.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The case",
+      "ja": "その根拠は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "much weaker",
+      "ja": "ずっと弱い"
+     },
+     {
+      "role": "M",
+      "en": "when the potential loss is small enough to be absorbed from ordinary savings.",
+      "ja": "損失が貯金で吸収できるほど小さい時"
+     }
+    ],
+    "structure": "比較級 much weaker。when 節は small enough to。",
+    "ja": "起こりうる損失が、ふだんの貯金でまかなえるほど小さい場合は、その理由はずっと弱くなる。",
+    "points": [
+     {
+      "label": "enough to be done",
+      "text": "「〜されうるほど…」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the arguments rarely receive careful consideration amid the excitement and fatigue of a significant purchase.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the arguments",
+      "ja": "こうした議論は"
+     },
+     {
+      "role": "V",
+      "en": "rarely receive",
+      "ja": "めったに受けない"
+     },
+     {
+      "role": "O",
+      "en": "careful consideration amid the excitement and fatigue of a significant purchase.",
+      "ja": "大きな買い物の興奮と疲れの中で熟考を"
+     }
+    ],
+    "structure": "rarely が否定。amid は前置詞。",
+    "ja": "それでも、大きな買い物の高揚と疲れの中では、こうした議論がじっくり検討されることはめったにない。",
+    "points": [
+     {
+      "label": "amid",
+      "text": "「〜の最中に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A household that declined every such offer and set the money aside instead would, over many years, almost certainly end up better off financially.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A household that declined every such offer and set the money aside instead",
+      "ja": "勧めを断り貯める家庭は"
+     },
+     {
+      "role": "V",
+      "en": "would, over many years, almost certainly end up",
+      "ja": "長年でほぼ確実に結局〜だろう"
+     },
+     {
+      "role": "C",
+      "en": "better off financially.",
+      "ja": "経済的に得"
+     }
+    ],
+    "structure": "仮定法。that declined … and set が household を修飾。",
+    "ja": "こうした勧めをすべて断って代わりに金を取っておく家庭は、長年のうちに、ほぼ確実に経済的に得をするだろう。",
+    "points": [
+     {
+      "label": "end up + 形容詞",
+      "text": "「結局〜の状態になる」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}
