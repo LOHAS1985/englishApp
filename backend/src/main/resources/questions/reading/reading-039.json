@@ -56,62 +56,6 @@
     ]
   },
   {
-    "difficulty": 4,
-    "id": "r0372",
-    "type": "toeic-part7",
-    "title": "Double passage: Advertisement and customer reply",
-    "passage": "【Document 1: Advertisement】\nHARBOR VIEW CAFÉ — Catering for Your Next Event\nOur catering team prepares lunches and snacks for groups of 10 to 80. Choose from three menus: Classic (sandwiches and salads), Garden (vegetarian dishes), and Deluxe (hot dishes and dessert). Orders must be placed at least five business days before your event. Cancellations made within two business days of the event cannot be refunded. Delivery is free within the city center; a fee applies elsewhere.\n\n【Document 2: E-mail】\nTo: Harbor View Café\nFrom: Tom Reyes\nDate: June 3\nSubject: Order for June 12\n\nI would like to order the Garden menu for 25 guests at our company's workshop on June 12. My office is in the Riverside district, just outside the city center. I also need to ask whether you can include two nut-free dishes, since a few of our guests have allergies. Please also tell me the delivery fee for Riverside.",
-    "script": null,
-    "situation": null,
-    "translation": "【文書1:広告】\nハーバービュー・カフェ — 次のイベントにケータリングを\n当店のケータリングチームは、10人から80人までのグループ向けに昼食と軽食をご用意します。メニューは3種類からお選びください。クラシック(サンドイッチとサラダ)、ガーデン(ベジタリアン料理)、デラックス(温かい料理とデザート)。ご注文は、イベントの少なくとも5営業日前までにお願いします。イベントの2営業日前以内のキャンセルは、返金できません。配達は市の中心部なら無料です。それ以外の地域では手数料がかかります。\n\n【文書2:メール】\n宛先:ハーバービュー・カフェ\n差出人:トム・レイエス\n日付:6月3日\n件名:6月12日のご注文\n\n6月12日の当社のワークショップで、25人分のガーデンメニューを注文したいと思います。私のオフィスは、市の中心部のすぐ外のリバーサイド地区にあります。また、数人の参加者にアレルギーがあるため、ナッツを使わない料理を2品入れられるかどうかもお尋ねしたいです。リバーサイドへの配達手数料も教えてください。",
-    "questions": [
-      {
-        "question": "What is true about Mr. Reyes's order?",
-        "choices": [
-          "It was placed in time for the event.",
-          "It includes hot dishes.",
-          "It will be delivered to the city center.",
-          "It is for fewer than 10 people."
-        ],
-        "answer": "A",
-        "explanation": "広告の条件は「at least five business days before your event」で、6月3日の注文は6月12日の行事の9日前なので、期限に間に合っている。人数は25人、ガーデンは野菜料理、届け先は中心部の外なので、ほかの選択肢は合わない。"
-      },
-      {
-        "question": "Why will Mr. Reyes probably be charged a delivery fee?",
-        "choices": [
-          "He ordered the Deluxe menu.",
-          "His office is outside the city center.",
-          "He changed his order.",
-          "He asked for nut-free dishes."
-        ],
-        "answer": "B",
-        "explanation": "広告は無料配達を「within the city center」に限り、メールではオフィスが「just outside the city center」のリバーサイド地区。"
-      },
-      {
-        "question": "What does Mr. Reyes ask about?",
-        "choices": [
-          "Whether the café serves breakfast",
-          "Whether he can cancel for a refund",
-          "Whether special dishes can be made",
-          "Whether the menu has dessert"
-        ],
-        "answer": "C",
-        "explanation": "メールに「include two nut-free dishes, since a few of our guests have allergies」とある。"
-      },
-      {
-        "question": "Which menu did Mr. Reyes choose, and for what type of food?",
-        "choices": [
-          "Classic — salads",
-          "Garden — vegetarian dishes",
-          "Classic — sandwiches",
-          "Deluxe — hot dishes"
-        ],
-        "answer": "B",
-        "explanation": "メールに「the Garden menu」とあり、広告でガーデンは「vegetarian dishes」。"
-      }
-    ]
-  },
-  {
     "difficulty": 3,
     "id": "r0373",
     "type": "toeic-part7",
@@ -164,62 +108,6 @@
         ],
         "answer": "C",
         "explanation": "3.1は14日以内、3.4は期限後の請求は経理部長の承認がある場合のみ支払うとある。"
-      }
-    ]
-  },
-  {
-    "difficulty": 4,
-    "id": "r0374",
-    "type": "toeic-part7",
-    "title": "Double passage: Job posting and cover letter",
-    "passage": "【Document 1: Job posting】\nGreenfield Logistics — Warehouse Coordinator\nGreenfield Logistics is looking for a coordinator to manage inbound shipments at our Tacoma facility. The successful candidate will track deliveries, update the inventory system, and lead a team of six. Requirements: two years of warehouse experience and strong communication skills. Experience with inventory software is preferred but not required. Applications must be submitted by July 15, and interviews will take place during the last week of July.\n\n【Document 2: Cover letter】\nDear Hiring Manager,\n\nI am applying for the Warehouse Coordinator position. For three years I have worked as a shipping clerk at Dalton Freight, where I recently helped introduce a new inventory system for our team. Although I have not formally supervised anyone, I trained four new employees last year. I am available for an interview at any time after July 24.\nSincerely,\nMaria Santos",
-    "script": null,
-    "situation": null,
-    "translation": "【文書1:求人広告】\nグリーンフィールド・ロジスティクス — 倉庫コーディネーター\nグリーンフィールド・ロジスティクスは、タコマの施設で入荷を管理するコーディネーターを募集しています。採用された方は、配送の追跡、在庫システムの更新、6人のチームの指導を行います。必要条件:倉庫での2年の経験と、優れたコミュニケーション能力。在庫ソフトの経験があれば望ましいですが、必須ではありません。応募は7月15日までに提出してください。面接は7月の最終週に行います。\n\n【文書2:応募書類の添え状】\n採用ご担当者様\n\n倉庫コーディネーターの職に応募いたします。私は3年間、ダルトン・フレイトで出荷係として働き、最近はチームのために新しい在庫システムの導入を手伝いました。正式に人を監督した経験はありませんが、昨年、4人の新入社員を教育しました。7月24日以降なら、いつでも面接を受けられます。\nマリア・サントス",
-    "questions": [
-      {
-        "question": "What is one duty of the Warehouse Coordinator?",
-        "choices": [
-          "Selling products to customers",
-          "Designing a new warehouse",
-          "Driving delivery trucks",
-          "Leading a group of workers"
-        ],
-        "answer": "D",
-        "explanation": "求人に「lead a team of six」とある。"
-      },
-      {
-        "question": "How does Ms. Santos's experience compare with the job requirements?",
-        "choices": [
-          "She has more than the required warehouse experience.",
-          "She has less experience than required.",
-          "She lacks any inventory software experience.",
-          "She has supervised a large team."
-        ],
-        "answer": "A",
-        "explanation": "求人は経験2年以上を求め、添え状は出荷係として3年と書いている。"
-      },
-      {
-        "question": "What can be inferred about Ms. Santos's application?",
-        "choices": [
-          "It was submitted after the deadline.",
-          "It mentions a skill the employer prefers.",
-          "It was sent to Dalton Freight.",
-          "It lists her salary request."
-        ],
-        "answer": "B",
-        "explanation": "求人は在庫ソフトの経験を「preferred」とし、添え状に「helped introduce a new inventory system」とある。"
-      },
-      {
-        "question": "When will Ms. Santos most likely be interviewed?",
-        "choices": [
-          "In early August",
-          "During the last week of July",
-          "Between July 15 and July 23",
-          "Before July 15"
-        ],
-        "answer": "B",
-        "explanation": "面接は7月の最終週。彼女は「after July 24」なら可能で、最終週と重なる。"
       }
     ]
   },
