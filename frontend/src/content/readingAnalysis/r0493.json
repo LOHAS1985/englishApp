@@ -1,0 +1,843 @@
+{
+ "id": "r0493",
+ "paragraphs": [
+  [
+   {
+    "en": "Shortly after birth, babies in many countries have a few drops of blood taken from the heel to be tested for a small number of serious disorders.",
+    "pattern": "第3文型(SVO)の have",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Shortly after birth,",
+      "ja": "生後まもなく"
+     },
+     {
+      "role": "S",
+      "en": "babies in many countries",
+      "ja": "多くの国の赤ちゃんは"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "してもらう"
+     },
+     {
+      "role": "O",
+      "en": "a few drops of blood",
+      "ja": "数滴の血を"
+     },
+     {
+      "role": "C",
+      "en": "taken from the heel",
+      "ja": "かかとから採られて"
+     },
+     {
+      "role": "M",
+      "en": "to be tested for a small number of serious disorders.",
+      "ja": "少数の重い病気を調べるために"
+     }
+    ],
+    "structure": "have + O + 過去分詞で「〜してもらう」。to be tested は目的。",
+    "ja": "多くの国で、赤ちゃんは生後まもなくかかとから数滴の血を採られ、少数の重い病気を調べられる。",
+    "points": [
+     {
+      "label": "have + O + 過去分詞",
+      "text": "「Oを〜される・してもらう」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The programme is widely regarded as one of the great successes of public health, because conditions that would otherwise cause irreversible damage can often be managed if they are detected within days.",
+    "pattern": "受け身と because 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The programme",
+      "ja": "この制度は"
+     },
+     {
+      "role": "V",
+      "en": "is widely regarded",
+      "ja": "広く見なされている"
+     },
+     {
+      "role": "C",
+      "en": "as one of the great successes of public health,",
+      "ja": "公衆衛生の大きな成功の一つと"
+     },
+     {
+      "role": "M",
+      "en": "because conditions that would otherwise cause irreversible damage",
+      "ja": "放置すれば取り返しのつかない害を及ぼす病気も"
+     },
+     {
+      "role": "M",
+      "en": "can often be managed if they are detected within days.",
+      "ja": "数日以内に見つければ管理できることが多いので"
+     }
+    ],
+    "structure": "regard A as B の受け身。that 節内は仮定の would。",
+    "ja": "この制度は公衆衛生の大きな成功と広く見なされている。放置すれば取り返しのつかない害を及ぼす病気も数日以内に見つければ管理できることが多いからだ。",
+    "points": [
+     {
+      "label": "otherwise",
+      "text": "「そうでなければ」の意味で仮定を表す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "As the cost of sequencing an entire genome has fallen sharply, researchers have begun to ask whether every newborn should have one read, which could in theory reveal hundreds of additional diseases.",
+    "pattern": "第3文型(SVO)と as 節",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As the cost of sequencing an entire genome has fallen sharply,",
+      "ja": "全ゲノムを読む費用が急落するにつれ"
+     },
+     {
+      "role": "S",
+      "en": "researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have begun to ask",
+      "ja": "問い始めた"
+     },
+     {
+      "role": "O",
+      "en": "whether every newborn should have one read,",
+      "ja": "すべての新生児が読んでもらうべきかを"
+     },
+     {
+      "role": "M",
+      "en": "which could in theory reveal hundreds of additional diseases.",
+      "ja": "それは理論上さらに何百もの病気を明らかにしうる"
+     }
+    ],
+    "structure": "As は「〜につれて」。whether 以下が ask の目的語。",
+    "ja": "全ゲノムを読む費用が急落するにつれ、研究者はすべての新生児のゲノムを読むべきかを問い始めた。理論上は何百もの病気がさらに分かる。",
+    "points": [
+     {
+      "label": ", which",
+      "text": "前の内容を受ける非制限用法",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "The proposition has an intuitive appeal, inasmuch as the sample is already being collected and the laboratory procedure would impose no additional discomfort upon the infant.",
+    "pattern": "第3文型(SVO)と inasmuch as",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The proposition",
+      "ja": "この提案は"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持っている"
+     },
+     {
+      "role": "O",
+      "en": "an intuitive appeal,",
+      "ja": "直感的な魅力を"
+     },
+     {
+      "role": "M",
+      "en": "inasmuch as the sample is already being collected",
+      "ja": "検体はすでに採られていて"
+     },
+     {
+      "role": "M",
+      "en": "and the laboratory procedure would impose no additional discomfort upon the infant.",
+      "ja": "解読の作業は赤ちゃんに追加の苦痛を与えないので"
+     }
+    ],
+    "structure": "inasmuch as は「〜なので」。and で理由が2つ。",
+    "ja": "検体はすでに採られており、解読で赤ちゃんに追加の苦痛は生じないので、この提案は直感的に魅力がある。",
+    "points": [
+     {
+      "label": "inasmuch as",
+      "text": "「〜であるので」の堅い言い方",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Early studies offer grounds for enthusiasm.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Early studies",
+      "ja": "初期の研究は"
+     },
+     {
+      "role": "V",
+      "en": "offer",
+      "ja": "与える"
+     },
+     {
+      "role": "O",
+      "en": "grounds for enthusiasm.",
+      "ja": "期待する根拠を"
+     }
+    ],
+    "structure": "grounds for は「〜の根拠」。",
+    "ja": "初期の研究には期待できる根拠がある。",
+    "points": [
+     {
+      "label": "grounds for",
+      "text": "「〜の根拠」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "In a proportion of apparently healthy infants, sequencing has uncovered treatable conditions that standard tests did not detect, sparing families the long and distressing search for a diagnosis that often follows the first symptoms.",
+    "pattern": "第3文型(SVO)と分詞構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a proportion of apparently healthy infants,",
+      "ja": "一見健康な乳児の一部では"
+     },
+     {
+      "role": "S",
+      "en": "sequencing",
+      "ja": "ゲノム解読は"
+     },
+     {
+      "role": "V",
+      "en": "has uncovered",
+      "ja": "見つけた"
+     },
+     {
+      "role": "O",
+      "en": "treatable conditions that standard tests did not detect,",
+      "ja": "標準検査が見逃した治療可能な病気を"
+     },
+     {
+      "role": "M",
+      "en": "sparing families the long and distressing search for a diagnosis",
+      "ja": "家族に長くつらい診断探しを免れさせて"
+     },
+     {
+      "role": "M",
+      "en": "that often follows the first symptoms.",
+      "ja": "最初の症状の後にしばしば続く"
+     }
+    ],
+    "structure": "that 節が conditions を説明する。sparing 以下は結果。",
+    "ja": "一見健康な乳児の一部で解読は標準検査が見逃した治療可能な病気を見つけ、長くつらい診断探しを家族に免れさせた。",
+    "points": [
+     {
+      "label": "spare 人 物",
+      "text": "「人に物を免れさせる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The information might also guide the choice of medicines later in life, since some people process particular drugs unusually quickly or slowly.",
+    "pattern": "第3文型(SVO)と since 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The information",
+      "ja": "その情報は"
+     },
+     {
+      "role": "V",
+      "en": "might also guide",
+      "ja": "参考にもなりうる"
+     },
+     {
+      "role": "O",
+      "en": "the choice of medicines later in life,",
+      "ja": "後の人生の薬の選択の"
+     },
+     {
+      "role": "M",
+      "en": "since some people process particular drugs unusually quickly or slowly.",
+      "ja": "一部の人は特定の薬を異常に速くまたは遅く処理するので"
+     }
+    ],
+    "structure": "might also guide。since は理由。",
+    "ja": "一部の人は特定の薬を異常に速くまたは遅く処理するので、その情報は後の薬の選択の参考にもなりうる。",
+    "points": [
+     {
+      "label": "since",
+      "text": "理由を表す接続詞",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "To its advocates, delaying such knowledge until a child falls ill is difficult to justify when it could be obtained at the outset.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "To its advocates,",
+      "ja": "支持者にとっては"
+     },
+     {
+      "role": "S",
+      "en": "delaying such knowledge until a child falls ill",
+      "ja": "子どもが病気になるまでその知識を遅らせることは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "difficult to justify",
+      "ja": "正当化しにくい"
+     },
+     {
+      "role": "M",
+      "en": "when it could be obtained at the outset.",
+      "ja": "最初から得られるのに"
+     }
+    ],
+    "structure": "delaying 以下が主語。it could be obtained は仮定。",
+    "ja": "支持者にとって、最初から得られる知識を子どもが病気になるまで遅らせるのは正当化しにくい。",
+    "points": [
+     {
+      "label": "at the outset",
+      "text": "「最初に」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The difficulties, however, are considerable.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The difficulties,",
+      "ja": "難点は"
+     },
+     {
+      "role": "M",
+      "en": "however,",
+      "ja": "しかし"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "considerable.",
+      "ja": "かなり大きい"
+     }
+    ],
+    "structure": "however は挿入の逆接。",
+    "ja": "しかし難点は大きい。",
+    "points": [
+     {
+      "label": ", however,",
+      "text": "文の途中に入る逆接",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "A genetic variant that is associated with a disease does not guarantee that the disease will develop, and many variants are so poorly understood that specialists disagree about their significance.",
+    "pattern": "重文と so 〜 that",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A genetic variant that is associated with a disease",
+      "ja": "病気に関連する遺伝子の変異は"
+     },
+     {
+      "role": "V",
+      "en": "does not guarantee",
+      "ja": "保証しない"
+     },
+     {
+      "role": "O",
+      "en": "that the disease will develop,",
+      "ja": "発症することを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "many variants",
+      "ja": "多くの変異は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "so poorly understood",
+      "ja": "あまりによく分かっていないので"
+     },
+     {
+      "role": "M",
+      "en": "that specialists disagree about their significance.",
+      "ja": "専門家の意味づけが分かれる"
+     }
+    ],
+    "structure": "does not guarantee の後に that 節。後半は so poorly understood that。",
+    "ja": "病気に関連する変異があっても必ず発症するわけではなく、多くの変異はよく分かっておらず専門家の意見が分かれる。",
+    "points": [
+     {
+      "label": "so 〜 that",
+      "text": "「とても〜なので…」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Parents told that their child carries one may spend years in anxious monitoring for an illness that never arrives.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Parents told that their child carries one",
+      "ja": "子どもがそれを持つと告げられた親は"
+     },
+     {
+      "role": "V",
+      "en": "may spend",
+      "ja": "費やすかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "years",
+      "ja": "何年も"
+     },
+     {
+      "role": "M",
+      "en": "in anxious monitoring for an illness that never arrives.",
+      "ja": "決して来ない病気の不安な監視に"
+     }
+    ],
+    "structure": "told that 節は Parents を説明する過去分詞句。",
+    "ja": "子どもがそれを持つと告げられた親は、決して来ない病気を何年も不安に監視し続けるかもしれない。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "told 以下が Parents を説明する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "This predicament is compounded by the composition of existing genetic databases, which draw disproportionately on people of European ancestry; consequently, the interpretation of a variant tends to be considerably less reliable for children from other backgrounds, and the ambiguity falls most heavily on families who may already encounter obstacles in obtaining specialist care.",
+    "pattern": "受け身と重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This predicament",
+      "ja": "この困難は"
+     },
+     {
+      "role": "V",
+      "en": "is compounded",
+      "ja": "深刻にされる"
+     },
+     {
+      "role": "M",
+      "en": "by the composition of existing genetic databases,",
+      "ja": "既存の遺伝データベースの構成によって"
+     },
+     {
+      "role": "M",
+      "en": "which draw disproportionately on people of European ancestry;",
+      "ja": "それはヨーロッパ系の人々に偏って頼っている"
+     },
+     {
+      "role": "M",
+      "en": "consequently, the interpretation of a variant tends to be considerably less reliable",
+      "ja": "その結果、変異の解釈の信頼性はかなり低くなりがちで"
+     },
+     {
+      "role": "M",
+      "en": "for children from other backgrounds,",
+      "ja": "他の背景を持つ子どもでは"
+     },
+     {
+      "role": "M",
+      "en": "and the ambiguity falls most heavily on families",
+      "ja": "その曖昧さは家族に最も重くのしかかる"
+     },
+     {
+      "role": "M",
+      "en": "who may already encounter obstacles in obtaining specialist care.",
+      "ja": "専門医療を受けるのにすでに苦労しているかもしれない家族に"
+     }
+    ],
+    "structure": "which 節が databases を説明し、consequently 以下と and 以下が続く。",
+    "ja": "この困難は既存データベースがヨーロッパ系に偏ることで深刻になる。他の背景の子では解釈の信頼性が低く、曖昧さは専門医療に苦労しうる家族に重くのしかかる。",
+    "points": [
+     {
+      "label": "draw on",
+      "text": "「〜に頼る・〜を利用する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Health services, which are already short of genetic counsellors, would have to explain these uncertain results to enormous numbers of families.",
+    "pattern": "第3文型(SVO)の仮定",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Health services, which are already short of genetic counsellors,",
+      "ja": "すでに遺伝カウンセラーが不足している医療機関は"
+     },
+     {
+      "role": "V",
+      "en": "would have to explain",
+      "ja": "説明しなければならなくなる"
+     },
+     {
+      "role": "O",
+      "en": "these uncertain results",
+      "ja": "こうした不確かな結果を"
+     },
+     {
+      "role": "M",
+      "en": "to enormous numbers of families.",
+      "ja": "膨大な数の家族に"
+     }
+    ],
+    "structure": "which are 以下は Health services の補足。",
+    "ja": "すでに遺伝カウンセラーが不足している医療機関は、こうした不確かな結果を膨大な数の家族に説明しなければならなくなる。",
+    "points": [
+     {
+      "label": "be short of",
+      "text": "「〜が不足している」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "There is also the question of consent.",
+    "pattern": "There 構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "There",
+      "ja": ""
+     },
+     {
+      "role": "V",
+      "en": "is also",
+      "ja": "もまたある"
+     },
+     {
+      "role": "S",
+      "en": "the question of consent.",
+      "ja": "同意の問題"
+     }
+    ],
+    "structure": "There is + 主語。also は「さらに」。",
+    "ja": "同意の問題もある。",
+    "points": [
+     {
+      "label": "There is",
+      "text": "「〜がある」",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "A newborn cannot agree to have information recorded that might affect his or her insurance or employment in adulthood, or that reveals something about relatives who never asked to know.",
+    "pattern": "第3文型(SVO)と or",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A newborn",
+      "ja": "新生児は"
+     },
+     {
+      "role": "V",
+      "en": "cannot agree",
+      "ja": "同意できない"
+     },
+     {
+      "role": "M",
+      "en": "to have information recorded",
+      "ja": "情報を記録されることに"
+     },
+     {
+      "role": "M",
+      "en": "that might affect his or her insurance or employment in adulthood,",
+      "ja": "大人になって保険や雇用に影響しうる"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "または"
+     },
+     {
+      "role": "M",
+      "en": "that reveals something about relatives who never asked to know.",
+      "ja": "知りたいと言っていない親族について何かを明かす"
+     }
+    ],
+    "structure": "information を that 節が説明し、or that reveals が並ぶ。",
+    "ja": "新生児は、大人になって保険や雇用に影響しうる情報や、知りたいと言っていない親族について明かす情報の記録に同意できない。",
+    "points": [
+     {
+      "label": "agree to do",
+      "text": "「〜することに同意する」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For these reasons, several research programmes have adopted a restricted approach.",
+    "pattern": "第3文型(SVO)の現在完了",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For these reasons,",
+      "ja": "こうした理由で"
+     },
+     {
+      "role": "S",
+      "en": "several research programmes",
+      "ja": "いくつかの研究事業は"
+     },
+     {
+      "role": "V",
+      "en": "have adopted",
+      "ja": "採っている"
+     },
+     {
+      "role": "O",
+      "en": "a restricted approach.",
+      "ja": "限定的な方法を"
+     }
+    ],
+    "structure": "For these reasons で前の段落を受ける。",
+    "ja": "そのため、いくつかの研究事業は限定的な方法を採っている。",
+    "points": [
+     {
+      "label": "for these reasons",
+      "text": "「こうした理由で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Rather than reporting everything that can be found, they look only for conditions that usually appear in childhood and for which early action makes a clear difference.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Rather than reporting everything that can be found,",
+      "ja": "分かるものをすべて報告するのではなく"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "look only for",
+      "ja": "だけを探す"
+     },
+     {
+      "role": "O",
+      "en": "conditions that usually appear in childhood",
+      "ja": "普通は子ども時代に現れる病気を"
+     },
+     {
+      "role": "M",
+      "en": "and for which early action makes a clear difference.",
+      "ja": "早い対応で明らかな違いが出る病気を"
+     }
+    ],
+    "structure": "Rather than + 動名詞。for which は関係代名詞の前に前置詞。",
+    "ja": "分かるものをすべて報告するのではなく、子ども時代に現れ早い対応で明らかな違いが出る病気だけを調べる。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "for which は for the conditions の意味",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Other findings are not disclosed, although the data may be stored so that they can be examined again if the individual later wishes.",
+    "pattern": "受け身と譲歩",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Other findings",
+      "ja": "他の結果は"
+     },
+     {
+      "role": "V",
+      "en": "are not disclosed,",
+      "ja": "知らされない"
+     },
+     {
+      "role": "M",
+      "en": "although the data may be stored",
+      "ja": "ただしデータは保管されることがある"
+     },
+     {
+      "role": "M",
+      "en": "so that they can be examined again if the individual later wishes.",
+      "ja": "本人が後で望めば調べ直せるように"
+     }
+    ],
+    "structure": "although 節と so that 節。",
+    "ja": "他の結果は知らせないが、本人が後で望めば調べ直せるようデータを保管することがある。",
+    "points": [
+     {
+      "label": "so that 〜 can",
+      "text": "「〜できるように」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Critics point out that even this compromise requires someone to decide where the line should fall, and that a database holding the genomes of a whole population would be a tempting target.",
+    "pattern": "第3文型(SVO)の2つの that",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that even this compromise requires someone to decide where the line should fall,",
+      "ja": "この妥協でさえ線引きを決める人が必要だと"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that a database holding the genomes of a whole population would be a tempting target.",
+      "ja": "全国民のゲノムを持つデータベースは格好の標的になるだろうと"
+     }
+    ],
+    "structure": "point out の目的語が that 節2つ。",
+    "ja": "批判者は、この妥協にも線引きを決める人が必要で、全国民のゲノムを持つデータベースは格好の標的になると指摘する。",
+    "points": [
+     {
+      "label": "require O to do",
+      "text": "「Oに〜することを必要とする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, any assurance regarding confidentiality given today may be undermined by legislation or commercial acquisitions that nobody can presently anticipate.",
+    "pattern": "受け身の可能性",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "any assurance regarding confidentiality given today",
+      "ja": "今日与えられる秘密保持のどんな約束も"
+     },
+     {
+      "role": "V",
+      "en": "may be undermined",
+      "ja": "損なわれるかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "by legislation or commercial acquisitions that nobody can presently anticipate.",
+      "ja": "今は誰も予想できない法律や企業買収によって"
+     }
+    ],
+    "structure": "that nobody can presently anticipate が legislation or acquisitions を説明する。",
+    "ja": "さらに、今日の秘密保持の約束は、今は誰も予想できない法律や企業買収によって損なわれるかもしれない。",
+    "points": [
+     {
+      "label": "regarding",
+      "text": "「〜に関する」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Whether the benefits outweigh these burdens is unlikely to be settled by technology alone, because it depends on what a society believes parents are entitled to learn on behalf of their children.",
+    "pattern": "第2文型(SVC)と because 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether the benefits outweigh these burdens",
+      "ja": "利益がこれらの負担を上回るかは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "unlikely to be settled by technology alone,",
+      "ja": "技術だけでは決着しそうにない"
+     },
+     {
+      "role": "M",
+      "en": "because it depends on what a society believes",
+      "ja": "社会がどう考えるかによるから"
+     },
+     {
+      "role": "M",
+      "en": "parents are entitled to learn on behalf of their children.",
+      "ja": "親が子に代わって何を知る権利があると"
+     }
+    ],
+    "structure": "Whether 節が主語。be unlikely to do。",
+    "ja": "利益が負担を上回るかは技術だけでは決着しそうにない。親が子に代わって何を知る権利があると社会が考えるかによるからだ。",
+    "points": [
+     {
+      "label": "on behalf of",
+      "text": "「〜に代わって」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ]
+ ]
+}

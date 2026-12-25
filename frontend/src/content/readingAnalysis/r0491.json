@@ -1,0 +1,888 @@
+{
+ "id": "r0491",
+ "paragraphs": [
+  [
+   {
+    "en": "In many democracies, the newspapers that once reported on town councils, local courts, and school boards have disappeared or dwindled to a handful of exhausted staff.",
+    "pattern": "第3文型(SVO)の現在完了",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In many democracies,",
+      "ja": "多くの民主国家で"
+     },
+     {
+      "role": "S",
+      "en": "the newspapers that once reported on town councils, local courts, and school boards",
+      "ja": "かつて町議会や地方裁判所や教育委員会を報じた新聞は"
+     },
+     {
+      "role": "V",
+      "en": "have disappeared or dwindled",
+      "ja": "消えるか、縮んだ"
+     },
+     {
+      "role": "M",
+      "en": "to a handful of exhausted staff.",
+      "ja": "疲れ切ったわずかな職員に"
+     }
+    ],
+    "structure": "主語 the newspapers を that 節が後ろから説明し、動詞は have disappeared or dwindled の2つ。",
+    "ja": "多くの民主国家で、町議会や裁判所や教育委員会を報じた新聞は消えるか、ごくわずかな職員にまで縮んだ。",
+    "points": [
+     {
+      "label": "dwindle to",
+      "text": "「(減って)〜になる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Advertising, which formerly subsidised this unglamorous work, has migrated to online platforms, and relatively few readers have proved willing to pay enough to replace it.",
+    "pattern": "重文(第1文型と第3文型)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Advertising, which formerly subsidised this unglamorous work,",
+      "ja": "かつてこの地味な仕事を支えた広告は"
+     },
+     {
+      "role": "V",
+      "en": "has migrated",
+      "ja": "移った"
+     },
+     {
+      "role": "M",
+      "en": "to online platforms,",
+      "ja": "オンラインのサービスへ"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "relatively few readers",
+      "ja": "比較的少数の読者しか"
+     },
+     {
+      "role": "V",
+      "en": "have proved willing",
+      "ja": "進んで〜すると分からなかった"
+     },
+     {
+      "role": "M",
+      "en": "to pay enough to replace it.",
+      "ja": "それを埋めるほど払うことを"
+     }
+    ],
+    "structure": "Advertising を which 節が補足説明する。後半は and でつなぎ、have proved willing と続く。",
+    "ja": "かつてこの地味な仕事を支えた広告はオンラインに移り、それを埋めるほど払う読者は比較的少ないと分かった。",
+    "points": [
+     {
+      "label": "prove + 形容詞",
+      "text": "「〜だと分かる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Researchers who have followed communities after a local paper closed report that fewer candidates stand for office, that voter participation tends to decline, and that the cost of public borrowing may even rise, presumably because officials are scrutinised less closely.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers who have followed communities after a local paper closed",
+      "ja": "地方紙の廃刊後の地域を追った研究者は"
+     },
+     {
+      "role": "V",
+      "en": "report",
+      "ja": "報告する"
+     },
+     {
+      "role": "O",
+      "en": "that fewer candidates stand for office,",
+      "ja": "立候補者が減り"
+     },
+     {
+      "role": "O",
+      "en": "that voter participation tends to decline,",
+      "ja": "投票率が下がる傾向があり"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "O",
+      "en": "that the cost of public borrowing may even rise,",
+      "ja": "公的な借り入れ費用が上がることさえあると"
+     },
+     {
+      "role": "M",
+      "en": "presumably because officials are scrutinised less closely.",
+      "ja": "おそらく役人への監視が緩むために"
+     }
+    ],
+    "structure": "report の目的語が that 節3つ。presumably because は推測の理由。",
+    "ja": "地方紙の廃刊後の地域を追った研究者は、立候補者が減り、投票率が下がり、借り入れ費用が上がることさえあると報告する。役人への監視が緩むためとみられる。",
+    "points": [
+     {
+      "label": "stand for office",
+      "text": "「公職に立候補する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "These findings have persuaded some policymakers that journalism resembles a public good, whose benefits extend well beyond those who purchase it, and therefore deserves public support.",
+    "pattern": "第3文型(SVO)と人+that節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These findings",
+      "ja": "こうした結果は"
+     },
+     {
+      "role": "V",
+      "en": "have persuaded",
+      "ja": "納得させた"
+     },
+     {
+      "role": "O",
+      "en": "some policymakers",
+      "ja": "一部の政策立案者を"
+     },
+     {
+      "role": "O",
+      "en": "that journalism resembles a public good,",
+      "ja": "報道は公共財に似ていると"
+     },
+     {
+      "role": "M",
+      "en": "whose benefits extend well beyond those who purchase it,",
+      "ja": "その利益は買う人をはるかに超えて及ぶ"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "therefore deserves",
+      "ja": "したがって値する"
+     },
+     {
+      "role": "O",
+      "en": "public support.",
+      "ja": "公的支援に"
+     }
+    ],
+    "structure": "persuade + 人 + that 節。a public good を whose 節が説明し、therefore 以下が並ぶ。",
+    "ja": "こうした結果から一部の政策立案者は、報道は買う人を超えて利益が及ぶ公共財に似ており、公的支援に値すると考えた。",
+    "points": [
+     {
+      "label": "whose benefits",
+      "text": "関係代名詞の所有格。先行詞は a public good",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The obvious objection is that whoever pays the piper calls the tune.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The obvious objection",
+      "ja": "明らかな反論は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "that whoever pays the piper calls the tune.",
+      "ja": "金を出す者が指図もするということ"
+     }
+    ],
+    "structure": "補語が that 節。whoever pays the piper calls the tune は「金を出す者が口も出す」ということわざ。",
+    "ja": "明らかな反論は、金を出す者が口も出すというものだ。",
+    "points": [
+     {
+      "label": "whoever",
+      "text": "「〜する人はだれでも」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "A government that finances reporters could reward flattering coverage and punish criticism, and history offers abundant examples of state media that served as little more than a mouthpiece.",
+    "pattern": "重文(第3文型2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A government that finances reporters",
+      "ja": "記者に資金を出す政府は"
+     },
+     {
+      "role": "V",
+      "en": "could reward",
+      "ja": "報いることがありうる"
+     },
+     {
+      "role": "O",
+      "en": "flattering coverage",
+      "ja": "おもねる報道に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "punish",
+      "ja": "罰する"
+     },
+     {
+      "role": "O",
+      "en": "criticism,",
+      "ja": "批判を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "また"
+     },
+     {
+      "role": "S",
+      "en": "history",
+      "ja": "歴史は"
+     },
+     {
+      "role": "V",
+      "en": "offers",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "abundant examples of state media that served as little more than a mouthpiece.",
+      "ja": "単なる代弁者にすぎなかった国営メディアの多くの例を"
+     }
+    ],
+    "structure": "前半は could reward and punish、後半は history offers。that served 以下が state media を説明する。",
+    "ja": "記者に資金を出す政府は好意的な報道に報い批判を罰しうるし、代弁者にすぎなかった国営メディアの例は歴史に多い。",
+    "points": [
+     {
+      "label": "little more than",
+      "text": "「〜にすぎない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Advocates of support respond that the danger depends largely on how the money is distributed.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Advocates of support",
+      "ja": "支援の賛成者は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "答える"
+     },
+     {
+      "role": "O",
+      "en": "that the danger depends largely on how the money is distributed.",
+      "ja": "危険は主に金の配り方次第だと"
+     }
+    ],
+    "structure": "respond の目的語が that 節。how 節は前置詞 on の目的語。",
+    "ja": "支援の賛成者は、危険は主に金の配り方で決まると答える。",
+    "points": [
+     {
+      "label": "depend on how",
+      "text": "how 節が前置詞の目的語になる",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Grants awarded at the discretion of a minister invite interference, whereas assistance calculated by a published formula, such as a tax credit for each journalist employed, leaves officials with few opportunities to favour their friends.",
+    "pattern": "whereas でつなぐ対比",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Grants awarded at the discretion of a minister",
+      "ja": "大臣の裁量で与える補助金は"
+     },
+     {
+      "role": "V",
+      "en": "invite",
+      "ja": "招く"
+     },
+     {
+      "role": "O",
+      "en": "interference,",
+      "ja": "干渉を"
+     },
+     {
+      "role": "接",
+      "en": "whereas",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "assistance calculated by a published formula,",
+      "ja": "公表された計算式で算定する支援は"
+     },
+     {
+      "role": "M",
+      "en": "such as a tax credit for each journalist employed,",
+      "ja": "雇う記者1人ごとの税額控除のような"
+     },
+     {
+      "role": "V",
+      "en": "leaves",
+      "ja": "残す"
+     },
+     {
+      "role": "O",
+      "en": "officials",
+      "ja": "役人に"
+     },
+     {
+      "role": "C",
+      "en": "with few opportunities to favour their friends.",
+      "ja": "仲間を優遇する機会がほとんどない状態を"
+     }
+    ],
+    "structure": "前半は SVO。whereas 以下の主語は assistance で、動詞は leaves。",
+    "ja": "大臣の裁量の補助金は干渉を招くが、公表された計算式の支援は役人が仲間を優遇する余地をほとんど残さない。",
+    "points": [
+     {
+      "label": "at the discretion of",
+      "text": "「〜の裁量で」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Longevity matters as well, because a scheme that must be renewed every year encourages recipients to avoid offending whoever controls the renewal, whereas funding guaranteed for a longer period affords them considerably greater latitude.",
+    "pattern": "第1文型と because 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Longevity",
+      "ja": "期間の長さは"
+     },
+     {
+      "role": "V",
+      "en": "matters",
+      "ja": "重要である"
+     },
+     {
+      "role": "M",
+      "en": "as well,",
+      "ja": "同じく"
+     },
+     {
+      "role": "M",
+      "en": "because a scheme that must be renewed every year",
+      "ja": "毎年更新が必要な制度は"
+     },
+     {
+      "role": "M",
+      "en": "encourages recipients to avoid offending whoever controls the renewal,",
+      "ja": "受け手に更新を握る者を怒らせないよう促すから"
+     },
+     {
+      "role": "M",
+      "en": "whereas funding guaranteed for a longer period affords them considerably greater latitude.",
+      "ja": "一方、長期間保証された資金はかなり大きな自由を与える"
+     }
+    ],
+    "structure": "Longevity matters(重要だ)の後に理由。whereas 以下が対比。",
+    "ja": "期間の長さも重要だ。毎年更新が必要な制度では受け手は更新を握る者を怒らせないようになりがちだが、長く保証された資金は自由の幅を大きくする。",
+    "points": [
+     {
+      "label": "matter",
+      "text": "動詞で「重要である」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Some countries have additionally created independent bodies, whose members cannot easily be dismissed, to administer the funds.",
+    "pattern": "第3文型(SVO)の現在完了",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some countries",
+      "ja": "一部の国は"
+     },
+     {
+      "role": "V",
+      "en": "have additionally created",
+      "ja": "さらに設けている"
+     },
+     {
+      "role": "O",
+      "en": "independent bodies,",
+      "ja": "独立した機関を"
+     },
+     {
+      "role": "M",
+      "en": "whose members cannot easily be dismissed,",
+      "ja": "その委員は簡単には解任できない"
+     },
+     {
+      "role": "M",
+      "en": "to administer the funds.",
+      "ja": "資金を管理するために"
+     }
+    ],
+    "structure": "bodies を whose 節が説明し、to administer は目的。",
+    "ja": "さらに、簡単には解任できない委員からなる独立機関を作り、資金を管理させる国もある。",
+    "points": [
+     {
+      "label": "administer",
+      "text": "「(資金や制度を)管理・運営する」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Nevertheless, even carefully designed schemes raise difficult questions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "even carefully designed schemes",
+      "ja": "慎重に設計した制度でさえ"
+     },
+     {
+      "role": "V",
+      "en": "raise",
+      "ja": "引き起こす"
+     },
+     {
+      "role": "O",
+      "en": "difficult questions.",
+      "ja": "難しい問題を"
+     }
+    ],
+    "structure": "Nevertheless で反対の内容を導く。",
+    "ja": "それでも、慎重に設計した制度にも難しい問題がある。",
+    "points": [
+     {
+      "label": "even + 名詞",
+      "text": "「〜でさえ」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Someone must decide what counts as journalism, and any definition may exclude the small websites and unconventional newcomers that are often most willing to challenge established institutions.",
+    "pattern": "重文(第3文型2つ)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Someone",
+      "ja": "誰かが"
+     },
+     {
+      "role": "V",
+      "en": "must decide",
+      "ja": "決めなければならない"
+     },
+     {
+      "role": "O",
+      "en": "what counts as journalism,",
+      "ja": "何が報道にあたるかを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "any definition",
+      "ja": "どんな定義も"
+     },
+     {
+      "role": "V",
+      "en": "may exclude",
+      "ja": "締め出しかねない"
+     },
+     {
+      "role": "O",
+      "en": "the small websites and unconventional newcomers that are often most willing to challenge established institutions.",
+      "ja": "既存の組織に最も進んで挑むことの多い小さなサイトや型破りな新規参入者を"
+     }
+    ],
+    "structure": "decide の目的語が what 節。後半は any definition may exclude。",
+    "ja": "何が報道かを誰かが決めねばならず、どんな定義も、既存の組織に進んで挑む小さなサイトや新規参入者を締め出しかねない。",
+    "points": [
+     {
+      "label": "count as",
+      "text": "「〜と見なされる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Subsidies linked to existing employment tend to favour older organisations, some of which belong to large chains that have been cutting newsrooms for years.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Subsidies linked to existing employment",
+      "ja": "今の雇用に結びついた補助金は"
+     },
+     {
+      "role": "V",
+      "en": "tend to favour",
+      "ja": "有利になりがちである"
+     },
+     {
+      "role": "O",
+      "en": "older organisations,",
+      "ja": "古い組織に"
+     },
+     {
+      "role": "M",
+      "en": "some of which belong to large chains that have been cutting newsrooms for years.",
+      "ja": "その一部は何年も編集部を削ってきた大きなチェーンに属する"
+     }
+    ],
+    "structure": "some of which で organisations を説明する。",
+    "ja": "今の雇用に結びついた補助金は古い組織に有利で、その中には何年も編集部を削ってきた大きなチェーンに属するものもある。",
+    "points": [
+     {
+      "label": "some of which",
+      "text": "数量 + of + 関係代名詞",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Critics argue that public money could simply swell the profits of such owners without producing a single additional story.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that public money could simply swell the profits of such owners",
+      "ja": "公金はそうした所有者の利益を膨らませるだけかもしれないと"
+     },
+     {
+      "role": "M",
+      "en": "without producing a single additional story.",
+      "ja": "記事を1本も増やさずに"
+     }
+    ],
+    "structure": "argue の目的語が that 節。without + 動名詞。",
+    "ja": "批判者は、公金は記事を1本も増やさず所有者の利益を膨らませるだけかもしれないと主張する。",
+    "points": [
+     {
+      "label": "without + 動名詞",
+      "text": "「〜することなしに」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Conversely, attaching stringent conditions, such as a requirement that the money be spent exclusively on local reporting, would necessitate inspections that could themselves become an instrument of pressure.",
+    "pattern": "分詞構文を含む第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Conversely,",
+      "ja": "逆に"
+     },
+     {
+      "role": "S",
+      "en": "attaching stringent conditions,",
+      "ja": "厳しい条件を付けることは"
+     },
+     {
+      "role": "M",
+      "en": "such as a requirement that the money be spent exclusively on local reporting,",
+      "ja": "資金を地域報道だけに使うという要件のような"
+     },
+     {
+      "role": "V",
+      "en": "would necessitate",
+      "ja": "必要にするだろう"
+     },
+     {
+      "role": "O",
+      "en": "inspections that could themselves become an instrument of pressure.",
+      "ja": "それ自体が圧力の手段になりうる検査を"
+     }
+    ],
+    "structure": "attaching 以下が主語。a requirement that の後は原形(be spent)。",
+    "ja": "逆に、資金を地域報道だけに使うといった厳しい条件を付ければ検査が必要になり、その検査が圧力の手段になりかねない。",
+    "points": [
+     {
+      "label": "requirement that + 原形",
+      "text": "要求を表す名詞の後の that 節は動詞が原形",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Policymakers are consequently obliged to choose between generosity that may be squandered and supervision that may be abused.",
+    "pattern": "受け身の第3文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Policymakers",
+      "ja": "政策立案者は"
+     },
+     {
+      "role": "V",
+      "en": "are consequently obliged",
+      "ja": "したがって強いられる"
+     },
+     {
+      "role": "M",
+      "en": "to choose between generosity that may be squandered",
+      "ja": "浪費されるかもしれない寛大さと"
+     },
+     {
+      "role": "M",
+      "en": "and supervision that may be abused.",
+      "ja": "悪用されるかもしれない監督のどちらかを選ぶことを"
+     }
+    ],
+    "structure": "be obliged to do は「〜せざるを得ない」。between A and B。",
+    "ja": "したがって政策立案者は、浪費されうる寛大さと、悪用されうる監督のどちらかを選ばざるを得ない。",
+    "points": [
+     {
+      "label": "be obliged to",
+      "text": "「〜せざるを得ない」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "For this reason, several economists suggest directing support towards citizens rather than companies.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "For this reason,",
+      "ja": "このため"
+     },
+     {
+      "role": "S",
+      "en": "several economists",
+      "ja": "数人の経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "提案する"
+     },
+     {
+      "role": "O",
+      "en": "directing support towards citizens rather than companies.",
+      "ja": "支援を会社ではなく市民に向けることを"
+     }
+    ],
+    "structure": "suggest + 動名詞。rather than で対比。",
+    "ja": "このため、支援を会社ではなく市民に向けることを提案する経済学者もいる。",
+    "points": [
+     {
+      "label": "suggest + 動名詞",
+      "text": "suggest は to 不定詞をとらない",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Under one proposal, every adult would receive a voucher of modest value to assign to the news organisation of his or her choice.",
+    "pattern": "第3文型(SVO)の仮定",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Under one proposal,",
+      "ja": "ある案では"
+     },
+     {
+      "role": "S",
+      "en": "every adult",
+      "ja": "すべての成人が"
+     },
+     {
+      "role": "V",
+      "en": "would receive",
+      "ja": "受け取る"
+     },
+     {
+      "role": "O",
+      "en": "a voucher of modest value",
+      "ja": "少額の利用券を"
+     },
+     {
+      "role": "M",
+      "en": "to assign to the news organisation of his or her choice.",
+      "ja": "自分の選ぶ報道機関に割り当てるための"
+     }
+    ],
+    "structure": "would receive。to assign 以下が voucher を説明する。",
+    "ja": "ある案では、すべての成人が少額の利用券を受け取り、選んだ報道機関に割り当てる。",
+    "points": [
+     {
+      "label": "of one's choice",
+      "text": "「自分が選んだ」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such a system would be far harder for politicians to manipulate, although it would offer little to publications whose readers are too few or too indifferent to participate.",
+    "pattern": "第2文型(SVC)と譲歩",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such a system",
+      "ja": "こうした仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "would be",
+      "ja": "だろう"
+     },
+     {
+      "role": "C",
+      "en": "far harder for politicians to manipulate,",
+      "ja": "政治家が操作するのがはるかに難しい"
+     },
+     {
+      "role": "M",
+      "en": "although it would offer little",
+      "ja": "ただしほとんど役立たない"
+     },
+     {
+      "role": "M",
+      "en": "to publications whose readers are too few or too indifferent to participate.",
+      "ja": "読者が少なすぎるか無関心すぎて参加しない媒体には"
+     }
+    ],
+    "structure": "far は比較級を強調。too A to do が最後に来る。",
+    "ja": "こうした仕組みは政治家が操作するのがはるかに難しいが、読者が少なすぎるか無関心すぎて参加しない媒体にはほとんど役立たない。",
+    "points": [
+     {
+      "label": "too 〜 to do",
+      "text": "「〜すぎて…できない」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "No arrangement, in other words, eliminates every risk.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "No arrangement,",
+      "ja": "どんな仕組みも〜ない"
+     },
+     {
+      "role": "M",
+      "en": "in other words,",
+      "ja": "言い換えれば"
+     },
+     {
+      "role": "V",
+      "en": "eliminates",
+      "ja": "取り除く"
+     },
+     {
+      "role": "O",
+      "en": "every risk.",
+      "ja": "すべての危険を"
+     }
+    ],
+    "structure": "in other words は言い換えの挿入。",
+    "ja": "つまり、どんな仕組みもすべての危険は取り除けない。",
+    "points": [
+     {
+      "label": "no + 名詞",
+      "text": "主語を否定して全否定になる",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "The realistic question is not whether public support can be made perfectly safe, but whether its hazards are smaller than those of allowing whole regions to go unreported.",
+    "pattern": "第2文型(SVC)の not A but B",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The realistic question",
+      "ja": "現実的な問いは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not whether public support can be made perfectly safe,",
+      "ja": "公的支援を完全に安全にできるかではなく"
+     },
+     {
+      "role": "C",
+      "en": "but whether its hazards are smaller than those of allowing whole regions to go unreported.",
+      "ja": "その危険が地域全体を報じないままにする危険より小さいかどうか"
+     }
+    ],
+    "structure": "補語が not whether A, but whether B。",
+    "ja": "現実的な問いは公的支援を完全に安全にできるかではなく、その危険が地域全体が報じられない危険より小さいかである。",
+    "points": [
+     {
+      "label": "go + un 過去分詞",
+      "text": "「〜されないままになる」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

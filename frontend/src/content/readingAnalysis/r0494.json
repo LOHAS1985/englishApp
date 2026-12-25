@@ -1,0 +1,923 @@
+{
+ "id": "r0494",
+ "paragraphs": [
+  [
+   {
+    "en": "Discussing salaries has long been considered impolite, and some employers have actively discouraged it.",
+    "pattern": "重文の現在完了",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Discussing salaries",
+      "ja": "給与の話をすることは"
+     },
+     {
+      "role": "V",
+      "en": "has long been considered",
+      "ja": "長く見なされてきた"
+     },
+     {
+      "role": "C",
+      "en": "impolite,",
+      "ja": "無作法だと"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "some employers",
+      "ja": "一部の雇用主は"
+     },
+     {
+      "role": "V",
+      "en": "have actively discouraged",
+      "ja": "積極的にやめさせてきた"
+     },
+     {
+      "role": "O",
+      "en": "it.",
+      "ja": "それを"
+     }
+    ],
+    "structure": "consider O C の受け身。and で2つ目の文。",
+    "ja": "給与の話は長く無作法とされ、積極的にやめさせる雇用主もいた。",
+    "points": [
+     {
+      "label": "consider O C の受け身",
+      "text": "be considered + 形容詞",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In recent years, however, a growing number of governments have required companies to disclose the pay range attached to advertised positions, or to publish the average earnings of men and women.",
+    "pattern": "第3文型(SVO)の現在完了",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In recent years, however,",
+      "ja": "しかし近年"
+     },
+     {
+      "role": "S",
+      "en": "a growing number of governments",
+      "ja": "ますます多くの政府が"
+     },
+     {
+      "role": "V",
+      "en": "have required",
+      "ja": "求めている"
+     },
+     {
+      "role": "O",
+      "en": "companies",
+      "ja": "企業に"
+     },
+     {
+      "role": "C",
+      "en": "to disclose the pay range attached to advertised positions,",
+      "ja": "求人の役職の給与幅を公開するよう"
+     },
+     {
+      "role": "接",
+      "en": "or",
+      "ja": "または"
+     },
+     {
+      "role": "C",
+      "en": "to publish the average earnings of men and women.",
+      "ja": "男女の平均収入を公表するよう"
+     }
+    ],
+    "structure": "require + 人 + to do。to disclose と to publish が or で並ぶ。",
+    "ja": "しかし近年、求人の役職の給与幅を公開するか男女の平均収入を公表するよう企業に求める政府が増えている。",
+    "points": [
+     {
+      "label": "a growing number of",
+      "text": "「ますます多くの」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A few organisations have gone further and made every individual salary visible to all staff.",
+    "pattern": "重文と make O C",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A few organisations",
+      "ja": "少数の組織は"
+     },
+     {
+      "role": "V",
+      "en": "have gone further and made",
+      "ja": "さらに進んで〜にした"
+     },
+     {
+      "role": "O",
+      "en": "every individual salary",
+      "ja": "全員の個人の給与を"
+     },
+     {
+      "role": "C",
+      "en": "visible to all staff.",
+      "ja": "全社員に見えるように"
+     }
+    ],
+    "structure": "have gone further and made。",
+    "ja": "さらに進み、全員の給与を全社員に見えるようにした組織も少数ある。",
+    "points": [
+     {
+      "label": "make O C",
+      "text": "「OをCにする」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The underlying argument is straightforward: inequities that remain concealed cannot easily be challenged, and applicants who know what a job is worth are less likely to accept an unjustifiably low offer.",
+    "pattern": "コロンで中身を示す文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The underlying argument",
+      "ja": "根本の論拠は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "straightforward:",
+      "ja": "単純だ"
+     },
+     {
+      "role": "M",
+      "en": "inequities that remain concealed cannot easily be challenged,",
+      "ja": "隠れたままの不公平は簡単には異議を唱えられず"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "applicants who know what a job is worth are less likely to accept an unjustifiably low offer.",
+      "ja": "仕事の価値を知る応募者は不当に低い提示を受け入れにくい"
+     }
+    ],
+    "structure": "コロンの後に that 節のある主語と動詞、and でもう1文。",
+    "ja": "根本の論拠は単純だ。隠れた不公平は簡単には異議を唱えられず、仕事の価値を知る応募者は不当に低い提示を受け入れにくい。",
+    "points": [
+     {
+      "label": "what a job is worth",
+      "text": "「その仕事の価値がいくらか」という名詞節",
+      "chapter": "noun"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Evidence from several countries suggests that transparency does narrow some gaps.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Evidence from several countries",
+      "ja": "数か国の証拠は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that transparency does narrow some gaps.",
+      "ja": "透明性がいくつかの格差を確かに縮めると"
+     }
+    ],
+    "structure": "suggests の目的語が that 節。does narrow は強調の do。",
+    "ja": "数か国の証拠は、透明性がいくつかの格差を確かに縮めることを示唆している。",
+    "points": [
+     {
+      "label": "does + 動詞の原形",
+      "text": "動詞を強調する do",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Where employers have been obliged to report differences between the sexes, the disparity has often diminished, and job advertisements that state a salary tend to attract applications from a wider range of candidates.",
+    "pattern": "where 節と重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Where employers have been obliged to report differences between the sexes,",
+      "ja": "男女差の報告を雇用主に義務づけた所では"
+     },
+     {
+      "role": "S",
+      "en": "the disparity",
+      "ja": "その差は"
+     },
+     {
+      "role": "V",
+      "en": "has often diminished,",
+      "ja": "しばしば縮まった"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "job advertisements that state a salary",
+      "ja": "給与を明記した求人は"
+     },
+     {
+      "role": "V",
+      "en": "tend to attract",
+      "ja": "集める傾向がある"
+     },
+     {
+      "role": "O",
+      "en": "applications from a wider range of candidates.",
+      "ja": "より幅広い候補者からの応募を"
+     }
+    ],
+    "structure": "Where は「〜の場所では」。and の後は job advertisements が主語。",
+    "ja": "男女差の報告を義務づけた所では差がしばしば縮まり、給与を明記した求人はより幅広い応募者を集める傾向がある。",
+    "points": [
+     {
+      "label": "be obliged to",
+      "text": "「〜する義務がある」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Yet the mechanism is not always what reformers anticipated.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the mechanism",
+      "ja": "その仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "not always what reformers anticipated.",
+      "ja": "改革者の予想どおりとは限らない"
+     }
+    ],
+    "structure": "what reformers anticipated は「改革者が予想したもの」。",
+    "ja": "しかしその仕組みは改革者の予想どおりとは限らない。",
+    "points": [
+     {
+      "label": "not always",
+      "text": "「いつも〜とは限らない」の部分否定",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Some studies find that the gap shrinks partly because the pay of higher earners rises more slowly, rather than because lower-paid employees receive substantial increases.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some studies",
+      "ja": "一部の研究は"
+     },
+     {
+      "role": "V",
+      "en": "find",
+      "ja": "見いだす"
+     },
+     {
+      "role": "O",
+      "en": "that the gap shrinks",
+      "ja": "格差が縮むと"
+     },
+     {
+      "role": "M",
+      "en": "partly because the pay of higher earners rises more slowly,",
+      "ja": "一つには高収入者の賃金の伸びが鈍るからで"
+     },
+     {
+      "role": "M",
+      "en": "rather than because lower-paid employees receive substantial increases.",
+      "ja": "低賃金の社員が大きく昇給するからではなく"
+     }
+    ],
+    "structure": "that 節内で partly because と rather than because が対比。",
+    "ja": "格差が縮むのは、低賃金の社員の大幅昇給ではなく、高収入者の賃金の伸びが鈍ることが一因だとする研究もある。",
+    "points": [
+     {
+      "label": "partly because",
+      "text": "「一つには〜なので」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Managers who know that any concession to one worker will be noticed by others may become reluctant to grant raises at all.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Managers who know that any concession to one worker will be noticed by others",
+      "ja": "1人への譲歩は他の人に気づかれると知る管理職は"
+     },
+     {
+      "role": "V",
+      "en": "may become",
+      "ja": "なるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "reluctant to grant raises at all.",
+      "ja": "そもそも昇給に消極的に"
+     }
+    ],
+    "structure": "Managers を who 節が説明し、become reluctant to do。",
+    "ja": "1人への譲歩が他の人に気づかれると分かっている管理職は、昇給そのものをためらうかもしれない。",
+    "points": [
+     {
+      "label": "reluctant to do",
+      "text": "「〜したがらない」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Economists describe this as a redistribution of bargaining power, which may diminish the leverage of individuals even as it strengthens the position of the workforce collectively.",
+    "pattern": "第3文型(SVO)と which 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "describe",
+      "ja": "説明する"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを"
+     },
+     {
+      "role": "C",
+      "en": "as a redistribution of bargaining power,",
+      "ja": "交渉力の再配分だと"
+     },
+     {
+      "role": "M",
+      "en": "which may diminish the leverage of individuals",
+      "ja": "それは個人の交渉力を弱めうる"
+     },
+     {
+      "role": "M",
+      "en": "even as it strengthens the position of the workforce collectively.",
+      "ja": "労働者全体の立場を強める一方で"
+     }
+    ],
+    "structure": "describe A as B。even as は「〜する一方で」。",
+    "ja": "経済学者はこれを交渉力の再配分と呼び、労働者全体の立場を強める一方で個人の交渉力を弱めうるとする。",
+    "points": [
+     {
+      "label": "even as",
+      "text": "「〜すると同時に」",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Full disclosure raises a further problem.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Full disclosure",
+      "ja": "全面公開は"
+     },
+     {
+      "role": "V",
+      "en": "raises",
+      "ja": "生む"
+     },
+     {
+      "role": "O",
+      "en": "a further problem.",
+      "ja": "さらなる問題を"
+     }
+    ],
+    "structure": "raise a problem は「問題を生む」。",
+    "ja": "全面公開にはさらに問題がある。",
+    "points": [
+     {
+      "label": "further",
+      "text": "「さらなる」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Employees who discover that colleagues doing similar work earn more frequently report lower satisfaction, whereas those who learn that they are comparatively well paid do not become correspondingly happier.",
+    "pattern": "whereas の対比",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Employees who discover that colleagues doing similar work earn more",
+      "ja": "似た仕事の同僚がより稼いでいると知った社員は"
+     },
+     {
+      "role": "V",
+      "en": "frequently report",
+      "ja": "しばしば訴える"
+     },
+     {
+      "role": "O",
+      "en": "lower satisfaction,",
+      "ja": "満足度の低下を"
+     },
+     {
+      "role": "接",
+      "en": "whereas",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "those who learn that they are comparatively well paid",
+      "ja": "自分が比較的高給だと知った人は"
+     },
+     {
+      "role": "V",
+      "en": "do not become",
+      "ja": "ならない"
+     },
+     {
+      "role": "C",
+      "en": "correspondingly happier.",
+      "ja": "その分幸せに"
+     }
+    ],
+    "structure": "Employees を who 節が説明。後半の those は社員。",
+    "ja": "似た仕事の同僚がより稼いでいると知った社員は満足度が下がることが多いが、自分が高給だと知った社員がその分幸せになるわけではない。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Differences that reflect experience or performance may be resented unless the criteria are explained convincingly.",
+    "pattern": "受け身と unless",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Differences that reflect experience or performance",
+      "ja": "経験や成果を反映した差は"
+     },
+     {
+      "role": "V",
+      "en": "may be resented",
+      "ja": "反感を買うかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "unless the criteria are explained convincingly.",
+      "ja": "基準を納得できるように説明しない限り"
+     }
+    ],
+    "structure": "may be resented unless。",
+    "ja": "経験や成果を反映した差も、基準を納得できるように説明しなければ反感を買うことがある。",
+    "points": [
+     {
+      "label": "unless",
+      "text": "「〜しない限り」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some companies respond by compressing their pay scales, which reduces friction but can prompt their most productive staff to seek positions elsewhere.",
+    "pattern": "第1文型と which 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some companies",
+      "ja": "一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "対応する"
+     },
+     {
+      "role": "M",
+      "en": "by compressing their pay scales,",
+      "ja": "給与の幅を圧縮することで"
+     },
+     {
+      "role": "M",
+      "en": "which reduces friction",
+      "ja": "それは摩擦を減らすが"
+     },
+     {
+      "role": "M",
+      "en": "but can prompt their most productive staff to seek positions elsewhere.",
+      "ja": "最も生産性の高い社員に他の職を探させることがある"
+     }
+    ],
+    "structure": "respond by + 動名詞。but can prompt 人 to do。",
+    "ja": "給与の幅を圧縮して対応する企業もあるが、摩擦は減るものの、最も生産性の高い社員が他へ移るきっかけになりうる。",
+    "points": [
+     {
+      "label": "prompt 人 to do",
+      "text": "「人に〜させるきっかけになる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Newcomers, meanwhile, may interpret a published figure near the bottom of a band as a judgement on their competence rather than a consequence of their limited tenure.",
+    "pattern": "第3文型(SVO)の可能性",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Newcomers,",
+      "ja": "新入社員は"
+     },
+     {
+      "role": "M",
+      "en": "meanwhile,",
+      "ja": "一方"
+     },
+     {
+      "role": "V",
+      "en": "may interpret",
+      "ja": "受け取るかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a published figure near the bottom of a band",
+      "ja": "幅の下端に近い公表額を"
+     },
+     {
+      "role": "C",
+      "en": "as a judgement on their competence",
+      "ja": "能力への評価だと"
+     },
+     {
+      "role": "M",
+      "en": "rather than a consequence of their limited tenure.",
+      "ja": "勤続の短さの結果ではなく"
+     }
+    ],
+    "structure": "interpret A as B。rather than で対比。",
+    "ja": "一方、新入社員は幅の下端に近い公表額を、勤続の短さの結果ではなく能力への評価と受け取るかもしれない。",
+    "points": [
+     {
+      "label": "interpret A as B",
+      "text": "「AをBと解釈する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Transparency thus converts private uncertainty into public comparison, a transformation whose psychological repercussions are by no means uniformly benign.",
+    "pattern": "第3文型(SVO)と同格",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Transparency",
+      "ja": "透明性は"
+     },
+     {
+      "role": "V",
+      "en": "thus converts",
+      "ja": "こうして変える"
+     },
+     {
+      "role": "O",
+      "en": "private uncertainty",
+      "ja": "個人の不確かさを"
+     },
+     {
+      "role": "M",
+      "en": "into public comparison,",
+      "ja": "公の比較に"
+     },
+     {
+      "role": "M",
+      "en": "a transformation whose psychological repercussions are by no means uniformly benign.",
+      "ja": "その心理的影響は決して一様に穏やかではない変化である"
+     }
+    ],
+    "structure": "convert A into B。コンマ以下は前の内容の言い換え。",
+    "ja": "こうして透明性は個人の不確かさを公の比較に変えるが、その心理的影響は決して一様に穏やかではない。",
+    "points": [
+     {
+      "label": "by no means",
+      "text": "「決して〜ない」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Supporters of openness contend that these difficulties are not arguments for secrecy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters of openness",
+      "ja": "公開の支持者は"
+     },
+     {
+      "role": "V",
+      "en": "contend",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that these difficulties are not arguments for secrecy.",
+      "ja": "これらの難点は秘密にする論拠ではないと"
+     }
+    ],
+    "structure": "contend の目的語が that 節。",
+    "ja": "公開の支持者は、これらの難点は秘密にする理由にはならないと主張する。",
+    "points": [
+     {
+      "label": "contend that",
+      "text": "「〜だと強く主張する」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "In their view, a firm that cannot justify its salaries probably ought to change them, and the discomfort of disclosure is a price worth paying for fairness.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In their view,",
+      "ja": "彼らの考えでは"
+     },
+     {
+      "role": "S",
+      "en": "a firm that cannot justify its salaries",
+      "ja": "給与を正当化できない会社は"
+     },
+     {
+      "role": "V",
+      "en": "probably ought to change",
+      "ja": "おそらく変えるべきだ"
+     },
+     {
+      "role": "O",
+      "en": "them,",
+      "ja": "それを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the discomfort of disclosure",
+      "ja": "公開の居心地の悪さは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a price worth paying for fairness.",
+      "ja": "公平さのために払う価値のある代償"
+     }
+    ],
+    "structure": "a firm that 節が主語。後半は a price worth paying。",
+    "ja": "彼らの考えでは、給与を正当化できない会社はおそらく変えるべきで、公開の居心地の悪さは公平さのために払う価値のある代償だ。",
+    "points": [
+     {
+      "label": "worth + 動名詞",
+      "text": "「〜する価値がある」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Many specialists nevertheless recommend an intermediate course, publishing the range for each role together with clear rules for moving within it, while leaving individual figures private.",
+    "pattern": "第3文型(SVO)と分詞構文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many specialists",
+      "ja": "多くの専門家は"
+     },
+     {
+      "role": "V",
+      "en": "nevertheless recommend",
+      "ja": "それでも勧める"
+     },
+     {
+      "role": "O",
+      "en": "an intermediate course,",
+      "ja": "中間の方法を"
+     },
+     {
+      "role": "M",
+      "en": "publishing the range for each role together with clear rules for moving within it,",
+      "ja": "役職ごとの幅と昇給の明確な規則を公開し"
+     },
+     {
+      "role": "M",
+      "en": "while leaving individual figures private.",
+      "ja": "個人の金額は非公開のままにする"
+     }
+    ],
+    "structure": "publishing と while leaving が中間案の中身。",
+    "ja": "それでも多くの専門家は中間の方法を勧める。役職ごとの給与幅と昇給の規則を公開し、個人の金額は非公開にする。",
+    "points": [
+     {
+      "label": "while + 分詞",
+      "text": "「〜しながら」",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Advocates of this compromise argue that such arrangements enable people to judge whether they are being treated consistently without turning every salary into a subject of office gossip.",
+    "pattern": "第3文型(SVO)と whether 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Advocates of this compromise",
+      "ja": "この妥協案の支持者は"
+     },
+     {
+      "role": "V",
+      "en": "argue",
+      "ja": "主張する"
+     },
+     {
+      "role": "O",
+      "en": "that such arrangements enable people to judge",
+      "ja": "こうした仕組みで人々は判断できると"
+     },
+     {
+      "role": "M",
+      "en": "whether they are being treated consistently",
+      "ja": "一貫した扱いを受けているかを"
+     },
+     {
+      "role": "M",
+      "en": "without turning every salary into a subject of office gossip.",
+      "ja": "全員の給与を職場のうわさ話の種にせずに"
+     }
+    ],
+    "structure": "judge の目的語が whether 節。without + 動名詞。",
+    "ja": "この中間案の支持者は、給与を職場のうわさ話にせず一貫した扱いを受けているか判断できると主張する。",
+    "points": [
+     {
+      "label": "enable 人 to do",
+      "text": "「人が〜できるようにする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Whichever model a government or employer ultimately adopts, the research indicates that transparency, however well intentioned, should not be mistaken for a remedy in itself.",
+    "pattern": "第3文型(SVO)と譲歩の挿入",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Whichever model a government or employer ultimately adopts,",
+      "ja": "政府や雇用主が最終的にどの方式を採るにせよ"
+     },
+     {
+      "role": "S",
+      "en": "the research",
+      "ja": "研究は"
+     },
+     {
+      "role": "V",
+      "en": "indicates",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that transparency,",
+      "ja": "透明性は"
+     },
+     {
+      "role": "M",
+      "en": "however well intentioned,",
+      "ja": "どれほど善意であっても"
+     },
+     {
+      "role": "O",
+      "en": "should not be mistaken for a remedy in itself.",
+      "ja": "それ自体を解決策と取り違えてはならないと"
+     }
+    ],
+    "structure": "however well intentioned は「どれほど善意でも」。should not be mistaken for。",
+    "ja": "どの方式を採るにせよ、研究は、透明性はどれほど善意でもそれ自体を解決策と取り違えてはならないと示している。",
+    "points": [
+     {
+      "label": "however + 形容詞・分詞",
+      "text": "「どれほど〜でも」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "It merely exposes decisions, and its eventual effects depend largely on whether those decisions were defensible to begin with and whether managers are prepared to explain them.",
+    "pattern": "重文と whether 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "merely exposes",
+      "ja": "明るみに出すだけである"
+     },
+     {
+      "role": "O",
+      "en": "decisions,",
+      "ja": "決定を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "its eventual effects",
+      "ja": "その最終的な効果は"
+     },
+     {
+      "role": "V",
+      "en": "depend largely",
+      "ja": "主に左右される"
+     },
+     {
+      "role": "M",
+      "en": "on whether those decisions were defensible to begin with",
+      "ja": "決定がそもそも正当だったか"
+     },
+     {
+      "role": "M",
+      "en": "and whether managers are prepared to explain them.",
+      "ja": "管理職に説明する用意があるかに"
+     }
+    ],
+    "structure": "depend on whether A and whether B。",
+    "ja": "透明性は決定を明るみに出すだけで、その効果は主に、決定がそもそも正当だったか、管理職に説明する用意があるかによる。",
+    "points": [
+     {
+      "label": "to begin with",
+      "text": "「そもそも」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ]
+ ]
+}

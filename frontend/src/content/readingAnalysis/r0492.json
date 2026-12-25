@@ -1,0 +1,893 @@
+{
+ "id": "r0492",
+ "paragraphs": [
+  [
+   {
+    "en": "Malaria is transmitted by mosquitoes and continues to kill several hundred thousand people every year, a large proportion of them young children.",
+    "pattern": "受け身と第3文型を and でつなぐ",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Malaria",
+      "ja": "マラリアは"
+     },
+     {
+      "role": "V",
+      "en": "is transmitted",
+      "ja": "媒介される"
+     },
+     {
+      "role": "M",
+      "en": "by mosquitoes",
+      "ja": "蚊によって"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "continues to kill",
+      "ja": "命を奪い続けている"
+     },
+     {
+      "role": "O",
+      "en": "several hundred thousand people every year,",
+      "ja": "毎年数十万人の"
+     },
+     {
+      "role": "M",
+      "en": "a large proportion of them young children.",
+      "ja": "その大部分は幼い子ども"
+     }
+    ],
+    "structure": "is transmitted と continues to kill。a large proportion of them は補足。",
+    "ja": "マラリアは蚊が媒介し、今も毎年数十万人の命を奪い、その多くは幼い子どもである。",
+    "points": [
+     {
+      "label": "名詞 + 名詞の付け足し",
+      "text": "them を意味上の主語にした独立分詞構文の being が省略された形",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Bed nets, insecticides, and medicines have saved millions of lives, yet progress has slowed as mosquitoes become resistant to the chemicals and parasites to the drugs.",
+    "pattern": "重文と as 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Bed nets, insecticides, and medicines",
+      "ja": "蚊帳、殺虫剤、薬は"
+     },
+     {
+      "role": "V",
+      "en": "have saved",
+      "ja": "救ってきた"
+     },
+     {
+      "role": "O",
+      "en": "millions of lives,",
+      "ja": "何百万もの命を"
+     },
+     {
+      "role": "接",
+      "en": "yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "progress",
+      "ja": "進展は"
+     },
+     {
+      "role": "V",
+      "en": "has slowed",
+      "ja": "鈍った"
+     },
+     {
+      "role": "M",
+      "en": "as mosquitoes become resistant to the chemicals and parasites to the drugs.",
+      "ja": "蚊が化学物質に、寄生虫が薬に耐性を持つにつれて"
+     }
+    ],
+    "structure": "yet が逆接。as 以下は「〜するにつれて」。and parasites to the drugs は resistant の省略。",
+    "ja": "蚊帳や殺虫剤や薬は何百万もの命を救ったが、蚊が化学物質に、寄生虫が薬に耐性を持つにつれ進展は鈍った。",
+    "points": [
+     {
+      "label": "省略",
+      "text": "parasites の後の become resistant が省かれている",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Against this background, some scientists are developing a radically different weapon known as a gene drive.",
+    "pattern": "現在進行形の第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Against this background,",
+      "ja": "こうした背景で"
+     },
+     {
+      "role": "S",
+      "en": "some scientists",
+      "ja": "一部の科学者は"
+     },
+     {
+      "role": "V",
+      "en": "are developing",
+      "ja": "開発している"
+     },
+     {
+      "role": "O",
+      "en": "a radically different weapon known as a gene drive.",
+      "ja": "遺伝子ドライブと呼ばれる根本的に異なる武器を"
+     }
+    ],
+    "structure": "known as 以下が weapon を説明する。",
+    "ja": "こうした背景で、一部の科学者は遺伝子ドライブという根本的に異なる武器を開発している。",
+    "points": [
+     {
+      "label": "known as",
+      "text": "「〜として知られる」が後ろから名詞を説明する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Ordinarily, a genetic alteration carried by one parent is passed on to roughly half of the offspring.",
+    "pattern": "受け身の第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Ordinarily,",
+      "ja": "通常"
+     },
+     {
+      "role": "S",
+      "en": "a genetic alteration carried by one parent",
+      "ja": "片方の親が持つ遺伝子の変化は"
+     },
+     {
+      "role": "V",
+      "en": "is passed on",
+      "ja": "伝えられる"
+     },
+     {
+      "role": "M",
+      "en": "to roughly half of the offspring.",
+      "ja": "子の約半分に"
+     }
+    ],
+    "structure": "carried by 以下が alteration を説明する。",
+    "ja": "通常、片方の親が持つ遺伝子の変化は子の約半分に伝わる。",
+    "points": [
+     {
+      "label": "pass on",
+      "text": "「次の世代に伝える」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A gene drive distorts this rule, copying itself onto the partner chromosome so that nearly every descendant inherits it.",
+    "pattern": "第3文型(SVO)と分詞構文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A gene drive",
+      "ja": "遺伝子ドライブは"
+     },
+     {
+      "role": "V",
+      "en": "distorts",
+      "ja": "ゆがめる"
+     },
+     {
+      "role": "O",
+      "en": "this rule,",
+      "ja": "この規則を"
+     },
+     {
+      "role": "M",
+      "en": "copying itself onto the partner chromosome",
+      "ja": "相手の染色体に自らをコピーして"
+     },
+     {
+      "role": "M",
+      "en": "so that nearly every descendant inherits it.",
+      "ja": "ほぼすべての子孫がそれを受け継ぐように"
+     }
+    ],
+    "structure": "copying 以下は方法の説明。so that は結果。",
+    "ja": "遺伝子ドライブはこの規則をゆがめ、相手の染色体に自らをコピーしてほぼすべての子孫が受け継ぐようにする。",
+    "points": [
+     {
+      "label": "so that",
+      "text": "目的・結果を表す",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The consequences could be dramatic.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The consequences",
+      "ja": "その影響は"
+     },
+     {
+      "role": "V",
+      "en": "could be",
+      "ja": "かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "dramatic.",
+      "ja": "劇的である"
+     }
+    ],
+    "structure": "could は可能性。",
+    "ja": "その影響は劇的かもしれない。",
+    "points": [
+     {
+      "label": "could be",
+      "text": "現在の可能性を控えめに言う",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "In laboratory cages, a drive that renders female mosquitoes unable to reproduce has spread through entire populations within about a year, eventually causing them to collapse.",
+    "pattern": "第1文型の現在完了と分詞構文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In laboratory cages,",
+      "ja": "実験室のかごでは"
+     },
+     {
+      "role": "S",
+      "en": "a drive that renders female mosquitoes unable to reproduce",
+      "ja": "雌の蚊を繁殖できなくするドライブは"
+     },
+     {
+      "role": "V",
+      "en": "has spread",
+      "ja": "広がった"
+     },
+     {
+      "role": "M",
+      "en": "through entire populations within about a year,",
+      "ja": "約1年で集団全体に"
+     },
+     {
+      "role": "M",
+      "en": "eventually causing them to collapse.",
+      "ja": "最終的に集団を崩壊させて"
+     }
+    ],
+    "structure": "a drive を that 節が説明し、eventually causing は結果。",
+    "ja": "実験室のかごでは、雌を繁殖できなくするドライブが約1年で集団全体に広がり、最終的に集団を崩壊させた。",
+    "points": [
+     {
+      "label": "render O C",
+      "text": "「OをCの状態にする」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Because the modification propagates itself, releasing a comparatively small number of insects might, in principle, suppress a species across vast areas, including remote villages that health workers struggle to reach.",
+    "pattern": "第3文型(SVO)と because 節",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because the modification propagates itself,",
+      "ja": "改変は自ら広がるので"
+     },
+     {
+      "role": "S",
+      "en": "releasing a comparatively small number of insects",
+      "ja": "比較的少数の虫を放すことで"
+     },
+     {
+      "role": "V",
+      "en": "might, in principle, suppress",
+      "ja": "原理上は抑えられるかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "a species across vast areas,",
+      "ja": "広い地域の種を"
+     },
+     {
+      "role": "M",
+      "en": "including remote villages that health workers struggle to reach.",
+      "ja": "医療従事者が行くのに苦労する遠隔の村も含めて"
+     }
+    ],
+    "structure": "releasing 以下が主語の動名詞。including で例を加える。",
+    "ja": "改変は自ら広がるので、比較的少数の虫を放すだけで、原理上は、行くのが難しい遠隔の村を含む広い地域で種を抑えられるかもしれない。",
+    "points": [
+     {
+      "label": "struggle to do",
+      "text": "「〜するのに苦労する」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Supporters emphasise that the technique would target only a few of the thousands of mosquito species, namely those that are chiefly responsible for transmission.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "emphasise",
+      "ja": "強調する"
+     },
+     {
+      "role": "O",
+      "en": "that the technique would target only a few of the thousands of mosquito species,",
+      "ja": "この技術は何千種のうち数種だけを狙うと"
+     },
+     {
+      "role": "M",
+      "en": "namely those that are chiefly responsible for transmission.",
+      "ja": "つまり主に感染を担う種を"
+     }
+    ],
+    "structure": "namely 以下で few の中身を言い直す。",
+    "ja": "支持者は、この技術は何千種もの蚊のうち主に感染を担う数種だけを狙うと強調する。",
+    "points": [
+     {
+      "label": "namely",
+      "text": "「すなわち」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The very property that makes gene drives attractive also makes them unsettling.",
+    "pattern": "第3文型(SVO)と make O C",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The very property that makes gene drives attractive",
+      "ja": "遺伝子ドライブを魅力的にするまさにその性質が"
+     },
+     {
+      "role": "V",
+      "en": "also makes",
+      "ja": "同時に〜にもする"
+     },
+     {
+      "role": "O",
+      "en": "them",
+      "ja": "それを"
+     },
+     {
+      "role": "C",
+      "en": "unsettling.",
+      "ja": "不安なものに"
+     }
+    ],
+    "structure": "The very property that 節が主語。also makes them unsettling。",
+    "ja": "遺伝子ドライブを魅力的にするその性質が、同時に不安にもさせる。",
+    "points": [
+     {
+      "label": "the very + 名詞",
+      "text": "「まさにその」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A conventional intervention can be halted if it goes wrong, whereas an organism designed to spread through wild populations may prove impossible to recall, and it will not respect national borders.",
+    "pattern": "whereas の対比と重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A conventional intervention",
+      "ja": "従来の対策は"
+     },
+     {
+      "role": "V",
+      "en": "can be halted",
+      "ja": "止められる"
+     },
+     {
+      "role": "M",
+      "en": "if it goes wrong,",
+      "ja": "問題が起きれば"
+     },
+     {
+      "role": "接",
+      "en": "whereas",
+      "ja": "一方で"
+     },
+     {
+      "role": "S",
+      "en": "an organism designed to spread through wild populations",
+      "ja": "野生集団に広がるよう設計された生物は"
+     },
+     {
+      "role": "V",
+      "en": "may prove",
+      "ja": "となるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "impossible to recall,",
+      "ja": "回収不可能"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "will not respect",
+      "ja": "守らない"
+     },
+     {
+      "role": "O",
+      "en": "national borders.",
+      "ja": "国境を"
+     }
+    ],
+    "structure": "an organism designed to spread が主語。prove impossible to recall。",
+    "ja": "従来の対策は問題があれば止められるが、野生に広がるよう設計された生物は回収できないかもしれず、国境も守らない。",
+    "points": [
+     {
+      "label": "prove + 形容詞",
+      "text": "「〜だと分かる」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "A decision taken by one government would therefore affect its neighbours, who may never have been consulted.",
+    "pattern": "第3文型(SVO)と非制限の who",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A decision taken by one government",
+      "ja": "ある政府の決定は"
+     },
+     {
+      "role": "V",
+      "en": "would therefore affect",
+      "ja": "したがって影響する"
+     },
+     {
+      "role": "O",
+      "en": "its neighbours,",
+      "ja": "その隣国に"
+     },
+     {
+      "role": "M",
+      "en": "who may never have been consulted.",
+      "ja": "相談を受けていないかもしれない"
+     }
+    ],
+    "structure": "may never have been consulted は過去の可能性。",
+    "ja": "したがって、ある政府の決定は、相談を受けていないかもしれない隣国に影響する。",
+    "points": [
+     {
+      "label": "may have been + 過去分詞",
+      "text": "過去の受け身の推量",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Ecologists add that the disappearance of a species might have repercussions for the animals that feed on it, although the few studies available suggest that other insects would probably fill the gap.",
+    "pattern": "第3文型(SVO)と譲歩",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Ecologists",
+      "ja": "生態学者は"
+     },
+     {
+      "role": "V",
+      "en": "add",
+      "ja": "付け加える"
+     },
+     {
+      "role": "O",
+      "en": "that the disappearance of a species might have repercussions for the animals that feed on it,",
+      "ja": "種の消滅はそれを食べる動物に影響するかもしれないと"
+     },
+     {
+      "role": "M",
+      "en": "although the few studies available suggest",
+      "ja": "ただし少ない研究は示唆する"
+     },
+     {
+      "role": "M",
+      "en": "that other insects would probably fill the gap.",
+      "ja": "おそらく他の虫が穴を埋めると"
+     }
+    ],
+    "structure": "add の目的語が that 節。although 以下は反対の研究結果。",
+    "ja": "生態学者は、種の消滅はそれを食べる動物に影響しうると付け加えるが、少ない研究はおそらく他の虫が穴を埋めると示唆している。",
+    "points": [
+     {
+      "label": "the few + 名詞",
+      "text": "「わずかながらある〜」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Resistance is a further complication, since mosquitoes carrying a fortuitous mutation that obstructs the drive could gradually supplant the others, leaving the authorities with a depleted budget and an undiminished disease.",
+    "pattern": "第2文型(SVC)と since 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Resistance",
+      "ja": "耐性は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "である"
+     },
+     {
+      "role": "C",
+      "en": "a further complication,",
+      "ja": "さらなる厄介の種"
+     },
+     {
+      "role": "M",
+      "en": "since mosquitoes carrying a fortuitous mutation that obstructs the drive",
+      "ja": "ドライブを妨げる偶然の変異を持つ蚊が"
+     },
+     {
+      "role": "M",
+      "en": "could gradually supplant the others,",
+      "ja": "次第に他に取って代わりうるので"
+     },
+     {
+      "role": "M",
+      "en": "leaving the authorities with a depleted budget and an undiminished disease.",
+      "ja": "当局には減った予算と衰えない病気が残る"
+     }
+    ],
+    "structure": "since は理由。leaving 以下は結果を表す分詞構文。",
+    "ja": "耐性もさらに厄介だ。ドライブを妨げる偶然の変異を持つ蚊が次第に他に取って代わり、当局には減った予算と減らない病気が残りかねない。",
+    "points": [
+     {
+      "label": "leave A with B",
+      "text": "「AにBを残す」",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Researchers have proposed cautious, staged trials, beginning with small releases on isolated islands, together with safeguards such as drives engineered to fade out after a number of generations.",
+    "pattern": "第3文型(SVO)の現在完了",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have proposed",
+      "ja": "提案している"
+     },
+     {
+      "role": "O",
+      "en": "cautious, staged trials,",
+      "ja": "慎重な段階的試験を"
+     },
+     {
+      "role": "M",
+      "en": "beginning with small releases on isolated islands,",
+      "ja": "孤立した島での小規模な放出から始め"
+     },
+     {
+      "role": "M",
+      "en": "together with safeguards such as drives engineered to fade out after a number of generations.",
+      "ja": "何世代か後に消えるよう作るなどの安全策とともに"
+     }
+    ],
+    "structure": "beginning with と together with で試験の中身を足す。",
+    "ja": "研究者は、孤立した島での小規模な放出から始める段階的試験と、数世代後に消えるように作るなどの安全策を提案している。",
+    "points": [
+     {
+      "label": "together with",
+      "text": "「〜と一緒に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such precautions would nevertheless diminish the principal attraction of the method, namely that it continues to operate without repeated expenditure.",
+    "pattern": "第3文型(SVO)と namely 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such precautions",
+      "ja": "こうした予防策は"
+     },
+     {
+      "role": "V",
+      "en": "would nevertheless diminish",
+      "ja": "それでも減らすことになる"
+     },
+     {
+      "role": "O",
+      "en": "the principal attraction of the method,",
+      "ja": "この方法の最大の魅力を"
+     },
+     {
+      "role": "M",
+      "en": "namely that it continues to operate without repeated expenditure.",
+      "ja": "つまり繰り返し費用をかけずに働き続けることを"
+     }
+    ],
+    "structure": "namely that で「つまり〜ということ」。",
+    "ja": "ただしこうした予防策は、繰り返し費用なしに効き続けるというこの方法の最大の魅力を減らす。",
+    "points": [
+     {
+      "label": "namely that",
+      "text": "前の名詞の中身を that 節で言い直す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Yet the decisive obstacle may not be technical.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Yet",
+      "ja": "しかし"
+     },
+     {
+      "role": "S",
+      "en": "the decisive obstacle",
+      "ja": "決定的な障害は"
+     },
+     {
+      "role": "V",
+      "en": "may not be",
+      "ja": "ではないかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "technical.",
+      "ja": "技術的なもの"
+     }
+    ],
+    "structure": "Yet は逆接。",
+    "ja": "しかし決定的な障害は技術ではないかもしれない。",
+    "points": [
+     {
+      "label": "may not",
+      "text": "「〜ではないかもしれない」",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Communities where the insects would be released have their own views about who is entitled to alter their environment, and past projects imposed from outside have left a legacy of distrust.",
+    "pattern": "重文と第3文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Communities where the insects would be released",
+      "ja": "虫が放される地域の住民は"
+     },
+     {
+      "role": "V",
+      "en": "have",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "their own views about who is entitled to alter their environment,",
+      "ja": "誰が環境を変える権利を持つかについての独自の考えを"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "past projects imposed from outside",
+      "ja": "外から押し付けられた過去の事業は"
+     },
+     {
+      "role": "V",
+      "en": "have left",
+      "ja": "残した"
+     },
+     {
+      "role": "O",
+      "en": "a legacy of distrust.",
+      "ja": "不信という遺産を"
+     }
+    ],
+    "structure": "who is entitled 以下が about の目的語。imposed from outside が projects を説明する。",
+    "ja": "虫が放される地域の住民には、誰が環境を変える権利を持つかについて独自の考えがあり、外から押し付けられた過去の事業は不信を残した。",
+    "points": [
+     {
+      "label": "be entitled to do",
+      "text": "「〜する権利がある」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Consultation is moreover complicated by the difficulty of determining who is entitled to speak for a community, and by the fact that an insect released in one village will inevitably reach others that were never invited to the discussion.",
+    "pattern": "受け身と2つの by",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Consultation",
+      "ja": "協議は"
+     },
+     {
+      "role": "V",
+      "en": "is moreover complicated",
+      "ja": "さらに複雑にされる"
+     },
+     {
+      "role": "M",
+      "en": "by the difficulty of determining who is entitled to speak for a community,",
+      "ja": "誰が地域を代表して発言できるかを決める難しさによって"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "by the fact that an insect released in one village will inevitably reach others",
+      "ja": "ある村で放した虫は必ず他の村に届くという事実によって"
+     },
+     {
+      "role": "M",
+      "en": "that were never invited to the discussion.",
+      "ja": "話し合いに招かれなかった村に"
+     }
+    ],
+    "structure": "by the difficulty と by the fact that が並ぶ。",
+    "ja": "誰が地域を代表できるかを決める難しさと、ある村で放した虫が招かれなかった村にも届く事実によって、協議は一層複雑になる。",
+    "points": [
+     {
+      "label": "the fact that",
+      "text": "that 節が fact の中身を示す同格",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Some groups oppose the research outright, while many residents simply want to understand it before giving their consent.",
+    "pattern": "重文と while 節",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some groups",
+      "ja": "一部の団体は"
+     },
+     {
+      "role": "V",
+      "en": "oppose",
+      "ja": "反対する"
+     },
+     {
+      "role": "O",
+      "en": "the research outright,",
+      "ja": "研究に全面的に"
+     },
+     {
+      "role": "接",
+      "en": "while",
+      "ja": "一方"
+     },
+     {
+      "role": "S",
+      "en": "many residents",
+      "ja": "多くの住民は"
+     },
+     {
+      "role": "V",
+      "en": "simply want to understand",
+      "ja": "ただ理解したがっている"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "before giving their consent.",
+      "ja": "同意する前に"
+     }
+    ],
+    "structure": "outright は「全面的に」。",
+    "ja": "全面的に反対する団体もあれば、同意する前に理解したいだけの住民も多い。",
+    "points": [
+     {
+      "label": "before + 動名詞",
+      "text": "「〜する前に」",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Whether gene drives are ever deployed will probably depend less on what laboratories can achieve than on whether the people most affected are persuaded that the decision is genuinely theirs.",
+    "pattern": "第1文型と whether 節の主語",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Whether gene drives are ever deployed",
+      "ja": "遺伝子ドライブがいつか使われるかどうかは"
+     },
+     {
+      "role": "V",
+      "en": "will probably depend",
+      "ja": "おそらく左右される"
+     },
+     {
+      "role": "M",
+      "en": "less on what laboratories can achieve",
+      "ja": "研究室に何ができるかよりも"
+     },
+     {
+      "role": "M",
+      "en": "than on whether the people most affected are persuaded",
+      "ja": "最も影響を受ける人々が納得するかどうかに"
+     },
+     {
+      "role": "M",
+      "en": "that the decision is genuinely theirs.",
+      "ja": "決定は本当に自分たちのものだと"
+     }
+    ],
+    "structure": "Whether 節が主語。depend less on A than on B。",
+    "ja": "遺伝子ドライブが使われるかは、研究室の成果より、最も影響を受ける人々が決定は自分たちのものだと納得するかにかかるだろう。",
+    "points": [
+     {
+      "label": "less A than B",
+      "text": "「AというよりB」",
+      "chapter": "comparison"
+     }
+    ]
+   }
+  ]
+ ]
+}
