@@ -224,6 +224,7 @@ LENGTHS = {
     "eiken-part3": [80, 88, 95, 105],
     "eiken-cloze": [220, 250, 275, 295],
     "eiken-long": [380, 440, 480, 530],
+    "toeic-part6": [110, 130, 145, 165],
 }
 NOT_RATED = {"toeic-part1", "toeic-part2"}
 
