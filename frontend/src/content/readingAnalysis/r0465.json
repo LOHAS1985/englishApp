@@ -1,0 +1,526 @@
+{
+ "id": "r0465",
+ "paragraphs": [
+  [
+   {
+    "en": "Economists have long maintained that money already spent should have no bearing on future decisions.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Economists",
+      "ja": "経済学者は"
+     },
+     {
+      "role": "V",
+      "en": "have long maintained",
+      "ja": "長く主張してきた"
+     },
+     {
+      "role": "O",
+      "en": "that money already spent should have no bearing on future decisions.",
+      "ja": "使った金は将来の判断に影響すべきでないと"
+     }
+    ],
+    "structure": "have long maintained の目的語が that 節。should have no bearing on で「影響すべきでない」。",
+    "ja": "経済学者は長く、すでに使った金は将来の決定に影響すべきではないと主張してきた。",
+    "points": [
+     {
+      "label": "have a bearing on",
+      "text": "「〜に関係する・影響する」。no を付けて否定",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "If a venture is unlikely to earn more than it will cost to complete, a rational organisation ought to abandon it, however much has been invested so far.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "If a venture is unlikely to earn more than it will cost to complete,",
+      "ja": "完成費用以上を稼げそうにないなら"
+     },
+     {
+      "role": "S",
+      "en": "a rational organisation",
+      "ja": "合理的な組織は"
+     },
+     {
+      "role": "V",
+      "en": "ought to abandon",
+      "ja": "中止すべきだ"
+     },
+     {
+      "role": "O",
+      "en": "it,",
+      "ja": "それを"
+     },
+     {
+      "role": "M",
+      "en": "however much has been invested so far.",
+      "ja": "これまでどれだけ投じていても"
+     }
+    ],
+    "structure": "If 節の条件、主節 ought to abandon it、however much は譲歩。",
+    "ja": "ある事業が完成までの費用以上を稼げそうにないなら、合理的な組織は、これまでどれだけ投じていても中止すべきだ。",
+    "points": [
+     {
+      "label": "however much + SV",
+      "text": "「どれだけ〜でも」。譲歩を表す複合関係副詞",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Managers, however, frequently do the reverse.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Managers, however,",
+      "ja": "しかし経営者は"
+     },
+     {
+      "role": "V",
+      "en": "frequently do",
+      "ja": "しばしば行う"
+     },
+     {
+      "role": "O",
+      "en": "the reverse.",
+      "ja": "逆のことを"
+     }
+    ],
+    "structure": "do the reverse の do は前文の内容の反対を行うこと。",
+    "ja": "ところが経営者はしばしば逆のことをする。",
+    "points": [
+     {
+      "label": "the reverse",
+      "text": "「その逆」。前に述べた行動の反対",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Confronted with a software system that is years behind schedule, or a product that early customers have rejected, they often respond by committing still more resources to the troubled undertaking.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Confronted with a software system that is years behind schedule, or a product that early customers have rejected,",
+      "ja": "遅れたソフトや拒まれた製品に直面すると"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "often respond",
+      "ja": "しばしば対応する"
+     },
+     {
+      "role": "M",
+      "en": "by committing still more resources to the troubled undertaking.",
+      "ja": "苦境の事業にさらに資源を投じることで"
+     }
+    ],
+    "structure": "文頭の Confronted with は過去分詞の分詞構文。by + 動名詞が空所。",
+    "ja": "何年も遅れたソフトウェアや初期の客に拒まれた製品に直面すると、経営者はしばしば、問題の事業にさらに資源を注ぎ込むことで対応する。",
+    "points": [
+     {
+      "label": "Confronted with …",
+      "text": "「〜に直面して」。過去分詞で始まる分詞構文",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "The tendency, commonly known as the sunk cost fallacy, has been observed in businesses, governments, and private households alike.",
+    "pattern": "第3文型(SVO)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The tendency, commonly known as the sunk cost fallacy,",
+      "ja": "埋没費用の誤りと呼ばれるこの傾向は"
+     },
+     {
+      "role": "V",
+      "en": "has been observed",
+      "ja": "観察されてきた"
+     },
+     {
+      "role": "M",
+      "en": "in businesses, governments, and private households alike.",
+      "ja": "企業・政府・家庭を問わず"
+     }
+    ],
+    "structure": "commonly known as は主語を説明する挿入句。",
+    "ja": "一般に埋没費用の誤りと呼ばれるこの傾向は、企業でも政府でも個人の家庭でも観察されてきた。",
+    "points": [
+     {
+      "label": "A, B, and C alike",
+      "text": "「A も B も C も同じように」",
+      "chapter": "adverb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "One explanation is psychological, for cancelling a project amounts to admitting that the original judgement was mistaken.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One explanation",
+      "ja": "一つの説明は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "psychological,",
+      "ja": "心理的"
+     },
+     {
+      "role": "M",
+      "en": "for cancelling a project amounts to admitting that the original judgement was mistaken.",
+      "ja": "中止は判断の誤りを認めるに等しいので"
+     }
+    ],
+    "structure": "for 以下は理由を後から説明する等位接続詞。amounts to doing で「〜するのに等しい」。",
+    "ja": "一つの説明は心理的なもので、事業の中止は最初の判断が誤りだったと認めるに等しいからだ。",
+    "points": [
+     {
+      "label": "amount to doing",
+      "text": "「結局〜することになる」。to は前置詞で後ろは動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The difficulty is particularly acute when the person who must decide whether to continue is the same person who championed the idea in the first place.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The difficulty",
+      "ja": "その難しさは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "particularly acute",
+      "ja": "とりわけ深刻"
+     },
+     {
+      "role": "M",
+      "en": "when the person who must decide whether to continue is the same person who championed the idea in the first place.",
+      "ja": "決める人が推した本人である場合に"
+     }
+    ],
+    "structure": "when 節の中で the person と the same person が is で結ばれ、who 節が2つある。",
+    "ja": "続けるかを決める人が、そもそもその案を推した本人である場合、難しさは特に大きい。",
+    "points": [
+     {
+      "label": "in the first place",
+      "text": "「そもそも・最初に」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Such a manager has every incentive to interpret ambiguous evidence favourably and to believe that success is merely a little further away.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such a manager",
+      "ja": "そうした管理職には"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "every incentive to interpret ambiguous evidence favourably and to believe that success is merely a little further away.",
+      "ja": "証拠を好意的に読み成功は近いと信じる強い動機が"
+     }
+    ],
+    "structure": "every incentive to の後に不定詞が2つ(to interpret と to believe)並ぶ。",
+    "ja": "そうした管理職には、あいまいな証拠を好意的に解釈し、成功はもうすぐだと信じる理由がいくらでもある。",
+    "points": [
+     {
+      "label": "incentive to do",
+      "text": "「〜する動機」。名詞を不定詞が説明する",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Colleagues who harbour doubts may hesitate to voice them, lest they appear disloyal.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Colleagues who harbour doubts",
+      "ja": "疑いを抱く同僚は"
+     },
+     {
+      "role": "V",
+      "en": "may hesitate",
+      "ja": "ためらうかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "to voice them,",
+      "ja": "それを口にするのを"
+     },
+     {
+      "role": "M",
+      "en": "lest they appear disloyal.",
+      "ja": "不忠に見えないように"
+     }
+    ],
+    "structure": "lest 節は「〜しないように」。仮定法現在か should を使う硬い言い方。",
+    "ja": "疑いを抱く同僚も、不忠に見えないように、口にするのをためらうかもしれない。",
+    "points": [
+     {
+      "label": "lest + S + 原形",
+      "text": "「〜しないように」。否定語は使わない",
+      "chapter": "mood"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some firms therefore separate the two roles.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some firms therefore",
+      "ja": "そのため一部の企業は"
+     },
+     {
+      "role": "V",
+      "en": "separate",
+      "ja": "分ける"
+     },
+     {
+      "role": "O",
+      "en": "the two roles.",
+      "ja": "2つの役割を"
+     }
+    ],
+    "structure": "Therefore が前の段落を受ける。",
+    "ja": "そのため、2つの役割を分ける企業もある。",
+    "points": [
+     {
+      "label": "therefore",
+      "text": "「それゆえ」。原因から結論を導く",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Proposals are evaluated at fixed intervals by a committee whose members had no part in launching them, and the criteria for continuation are agreed before any money is released.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Proposals",
+      "ja": "提案は"
+     },
+     {
+      "role": "V",
+      "en": "are evaluated",
+      "ja": "評価される"
+     },
+     {
+      "role": "M",
+      "en": "at fixed intervals by a committee whose members had no part in launching them,",
+      "ja": "立ち上げに関わらない委員会によって定期的に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "the criteria for continuation",
+      "ja": "継続の基準は"
+     },
+     {
+      "role": "V",
+      "en": "are agreed",
+      "ja": "合意される"
+     },
+     {
+      "role": "M",
+      "en": "before any money is released.",
+      "ja": "資金を出す前に"
+     }
+    ],
+    "structure": "are evaluated と are agreed の2つの受け身が and で並ぶ。whose は committee の関係代名詞。",
+    "ja": "提案は、立ち上げに関わっていない委員で構成する委員会が一定の間隔で評価し、継続の基準は資金を出す前に合意しておく。",
+    "points": [
+     {
+      "label": "所有格の whose",
+      "text": "a committee whose members「委員が〜である委員会」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Such arrangements are not infallible, and they can terminate promising work prematurely.",
+    "pattern": "第2文型(SVC)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such arrangements",
+      "ja": "こうした仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not infallible,",
+      "ja": "万全ではない"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "can terminate",
+      "ja": "打ち切ることがある"
+     },
+     {
+      "role": "O",
+      "en": "promising work prematurely.",
+      "ja": "有望な仕事を早すぎる段階で"
+     }
+    ],
+    "structure": "and they can と主語を繰り返して欠点を足す。",
+    "ja": "こうした仕組みは万能ではなく、有望な仕事を早く打ち切ることもある。",
+    "points": [
+     {
+      "label": "can の「〜ことがある」",
+      "text": "可能性・傾向を表す",
+      "chapter": "modal"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, they make it considerably harder for enthusiasm to masquerade as analysis.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "make",
+      "ja": "〜にする"
+     },
+     {
+      "role": "O",
+      "en": "it",
+      "ja": "(形式目的語)"
+     },
+     {
+      "role": "C",
+      "en": "considerably harder",
+      "ja": "ずっと難しく"
+     },
+     {
+      "role": "M",
+      "en": "for enthusiasm to masquerade as analysis.",
+      "ja": "熱意が分析を装うのを"
+     }
+    ],
+    "structure": "make it harder for A to do の形。it は形式目的語。",
+    "ja": "それでも、熱意が分析のふりをするのはずっと難しくなる。",
+    "points": [
+     {
+      "label": "make it C for A to do",
+      "text": "「A が〜するのを C にする」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Just as importantly, they allow staff to treat cancellation as an ordinary outcome rather than a personal humiliation, which in turn encourages people to report problems candidly while there is still time to act.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Just as importantly,",
+      "ja": "同じくらい重要なことに"
+     },
+     {
+      "role": "S",
+      "en": "they",
+      "ja": "それらは"
+     },
+     {
+      "role": "V",
+      "en": "allow",
+      "ja": "可能にする"
+     },
+     {
+      "role": "O",
+      "en": "staff to treat cancellation as an ordinary outcome rather than a personal humiliation,",
+      "ja": "職員が中止を屈辱でなく普通の結果と扱うことを"
+     },
+     {
+      "role": "M",
+      "en": "which in turn encourages people to report problems candidly while there is still time to act.",
+      "ja": "それが今度は率直な報告を促す"
+     }
+    ],
+    "structure": "allow O to do の後、which 節が前の内容全体を受け、encourages O to do が続く。",
+    "ja": "同じくらい重要なのは、職員が中止を個人の屈辱ではなく普通の結果として扱えるようになり、まだ手を打てるうちに問題を率直に報告しやすくなることだ。",
+    "points": [
+     {
+      "label": ", which in turn",
+      "text": "前の内容全体を受け「それが今度は」",
+      "chapter": "relative"
+     }
+    ]
+   }
+  ]
+ ]
+}

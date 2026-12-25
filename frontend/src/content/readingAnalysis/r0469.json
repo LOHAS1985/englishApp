@@ -1,0 +1,546 @@
+{
+ "id": "r0469",
+ "paragraphs": [
+  [
+   {
+    "en": "One might expect that once a well-designed study had shown a treatment to be ineffective, doctors would promptly stop offering it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One",
+      "ja": "人は"
+     },
+     {
+      "role": "V",
+      "en": "might expect",
+      "ja": "予想するかもしれない"
+     },
+     {
+      "role": "O",
+      "en": "that once a well-designed study had shown a treatment to be ineffective, doctors would promptly stop offering it.",
+      "ja": "研究が無効と示せば医師はすぐやめると"
+     }
+    ],
+    "structure": "expect that 節の中で once が「いったん〜すれば」。過去完了 had shown。",
+    "ja": "よく設計された研究がある治療に効果がないと示せば、医師はすぐに行うのをやめると思うかもしれない。",
+    "points": [
+     {
+      "label": "stop doing",
+      "text": "「〜するのをやめる」。stop to do とは意味が違う",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The historical record suggests otherwise.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The historical record",
+      "ja": "歴史の記録は"
+     },
+     {
+      "role": "V",
+      "en": "suggests",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "otherwise.",
+      "ja": "そうではないと"
+     }
+    ],
+    "structure": "otherwise は「そうではない」。",
+    "ja": "歴史の記録はそうではないことを示している。",
+    "points": [
+     {
+      "label": "otherwise",
+      "text": "ここでは「そうではなく」という意味の副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Several procedures continued to be performed for years after rigorous trials had failed to find any advantage over a simpler alternative, or even over a placebo.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several procedures",
+      "ja": "いくつかの処置は"
+     },
+     {
+      "role": "V",
+      "en": "continued to be performed",
+      "ja": "行われ続けた"
+     },
+     {
+      "role": "M",
+      "en": "for years",
+      "ja": "何年も"
+     },
+     {
+      "role": "M",
+      "en": "after rigorous trials had failed to find any advantage over a simpler alternative, or even over a placebo.",
+      "ja": "試験で利点が見つからなかった後も"
+     }
+    ],
+    "structure": "continued to be performed は不定詞の受け身。after 節は過去完了。",
+    "ja": "いくつかの処置は、厳密な試験で、より簡単な代替策や偽の治療にも勝る点が見つからなかった後も、何年も行われ続けた。",
+    "points": [
+     {
+      "label": "不定詞の受け身",
+      "text": "to be performed「行われること」",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Physicians are not necessarily being careless or self-interested when this happens, although it is tempting to suppose so.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Physicians",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "are not necessarily being",
+      "ja": "必ずしも〜しているのではない"
+     },
+     {
+      "role": "C",
+      "en": "careless or self-interested",
+      "ja": "不注意や利己的"
+     },
+     {
+      "role": "M",
+      "en": "when this happens, although it is tempting to suppose so.",
+      "ja": "そうなる時、そう考えたくなるが"
+     }
+    ],
+    "structure": "although 節が譲歩を後ろに加える。it is tempting to は形式主語。",
+    "ja": "こうしたとき、医師が不注意だったり利己的だったりするとは限らない。そう考えたくはなるが。",
+    "points": [
+     {
+      "label": "進行形の be",
+      "text": "are being careless は「(その時)不注意に振る舞っている」",
+      "chapter": "tense"
+     }
+    ]
+   },
+   {
+    "en": "A clinician who has watched patients improve after an operation has vivid, personal evidence that appears to confirm its value, even though the recovery might have occurred without it.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A clinician who has watched patients improve after an operation",
+      "ja": "手術後の回復を見てきた臨床医には"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "ある"
+     },
+     {
+      "role": "O",
+      "en": "vivid, personal evidence that appears to confirm its value,",
+      "ja": "価値を裏づけるように見える鮮明な証拠が"
+     },
+     {
+      "role": "M",
+      "en": "even though the recovery might have occurred without it.",
+      "ja": "手術なしでも回復したかもしれないのに"
+     }
+    ],
+    "structure": "A clinician who 節が主語。evidence を that 節が修飾し、even though が続く。",
+    "ja": "手術後に患者がよくなるのを見てきた臨床医には、その価値を裏づけるように見える鮮明な個人的証拠がある。手術がなくても回復は起きたかもしれないのだが。",
+    "points": [
+     {
+      "label": "might have + 過去分詞",
+      "text": "過去のことの推量「〜だったかもしれない」",
+      "chapter": "modal"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Institutional habits reinforce the problem.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Institutional habits",
+      "ja": "組織の習慣は"
+     },
+     {
+      "role": "V",
+      "en": "reinforce",
+      "ja": "強める"
+     },
+     {
+      "role": "O",
+      "en": "the problem.",
+      "ja": "この問題を"
+     }
+    ],
+    "structure": "reinforce は「強める」。",
+    "ja": "組織の習慣がこの問題を強める。",
+    "points": [
+     {
+      "label": "reinforce の意味",
+      "text": "「強化する」。re + in + force",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Medical students learn techniques from senior colleagues who acquired them a generation earlier, hospitals purchase expensive equipment that they are then anxious to use, and payment systems frequently reward activity rather than restraint.",
+    "pattern": "重文(3つの節)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Medical students",
+      "ja": "医学生は"
+     },
+     {
+      "role": "V",
+      "en": "learn",
+      "ja": "学ぶ"
+     },
+     {
+      "role": "O",
+      "en": "techniques from senior colleagues who acquired them a generation earlier,",
+      "ja": "一世代前に習得した先輩から技術を"
+     },
+     {
+      "role": "S",
+      "en": "hospitals",
+      "ja": "病院は"
+     },
+     {
+      "role": "V",
+      "en": "purchase",
+      "ja": "購入する"
+     },
+     {
+      "role": "O",
+      "en": "expensive equipment that they are then anxious to use,",
+      "ja": "使いたくなる高価な機器を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "payment systems",
+      "ja": "支払制度は"
+     },
+     {
+      "role": "V",
+      "en": "frequently reward",
+      "ja": "しばしば報いる"
+     },
+     {
+      "role": "O",
+      "en": "activity rather than restraint.",
+      "ja": "控えることより行うことに"
+     }
+    ],
+    "structure": "A, B, and C の形で3つの節が並ぶ。that they are then anxious to use が equipment を修飾。",
+    "ja": "医学生は一世代前に技術を身につけた先輩から学び、病院は高価な機器を買うと使いたくなり、支払制度はしばしば控えることより行うことに報いる。",
+    "points": [
+     {
+      "label": "A rather than B",
+      "text": "「B よりむしろ A」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Patients, too, may feel neglected if a doctor recommends merely waiting.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Patients, too,",
+      "ja": "患者もまた"
+     },
+     {
+      "role": "V",
+      "en": "may feel",
+      "ja": "感じるかもしれない"
+     },
+     {
+      "role": "C",
+      "en": "neglected",
+      "ja": "放置されたと"
+     },
+     {
+      "role": "M",
+      "en": "if a doctor recommends merely waiting.",
+      "ja": "医師がただ待つことを勧めると"
+     }
+    ],
+    "structure": "may feel neglected は「放っておかれたと感じる」。if 節の recommends に続く動名詞。",
+    "ja": "患者も、医師がただ様子を見るよう勧めると、放っておかれたと感じるかもしれない。",
+    "points": [
+     {
+      "label": "recommend doing",
+      "text": "recommend の後ろは動名詞",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "Under these circumstances, publishing another article is unlikely to accomplish much, because the obstacle is not a shortage of information.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Under these circumstances,",
+      "ja": "こうした状況では"
+     },
+     {
+      "role": "S",
+      "en": "publishing another article",
+      "ja": "論文をもう1本出すことは"
+     },
+     {
+      "role": "V",
+      "en": "is unlikely to accomplish",
+      "ja": "成し遂げそうにない"
+     },
+     {
+      "role": "O",
+      "en": "much,",
+      "ja": "多くを"
+     },
+     {
+      "role": "M",
+      "en": "because the obstacle is not a shortage of information.",
+      "ja": "障害は情報不足ではないので"
+     }
+    ],
+    "structure": "be unlikely to do は「〜しそうにない」。because 節の空所が理由。",
+    "ja": "こうした状況では、論文をもう1本出しても大した成果はありそうにない。障害は情報の不足ではないからだ。",
+    "points": [
+     {
+      "label": "動名詞が主語",
+      "text": "publishing … 全体が単数の主語",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Some health systems have therefore tried to change the environment rather than relying on individuals to keep up with the literature.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some health systems",
+      "ja": "一部の医療制度は"
+     },
+     {
+      "role": "V",
+      "en": "have therefore tried to change",
+      "ja": "そのため変えようとしてきた"
+     },
+     {
+      "role": "O",
+      "en": "the environment",
+      "ja": "環境を"
+     },
+     {
+      "role": "M",
+      "en": "rather than relying on individuals to keep up with the literature.",
+      "ja": "個人が文献を追うことに頼るのではなく"
+     }
+    ],
+    "structure": "tried to change の後、rather than relying on は対比。keep up with は「ついていく」。",
+    "ja": "そこで一部の医療制度は、個人が文献を追うことに頼るのではなく、環境を変えようとしてきた。",
+    "points": [
+     {
+      "label": "keep up with",
+      "text": "「〜に遅れずについていく」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Electronic ordering systems can display a warning when a physician requests a test of doubtful value, and departments can receive regular reports comparing their practice with that of others.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Electronic ordering systems",
+      "ja": "電子発注の仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "can display",
+      "ja": "表示できる"
+     },
+     {
+      "role": "O",
+      "en": "a warning when a physician requests a test of doubtful value,",
+      "ja": "疑わしい検査の依頼時に警告を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "departments",
+      "ja": "各部門は"
+     },
+     {
+      "role": "V",
+      "en": "can receive",
+      "ja": "受け取れる"
+     },
+     {
+      "role": "O",
+      "en": "regular reports comparing their practice with that of others.",
+      "ja": "他と比べる定期報告を"
+     }
+    ],
+    "structure": "can display と can receive が and で並ぶ。comparing は現在分詞の後置修飾。",
+    "ja": "電子発注の仕組みは、価値の疑わしい検査を依頼すると警告を出せ、各部門は自分の診療を他と比べる報告を定期的に受け取れる。",
+    "points": [
+     {
+      "label": "代名詞の that",
+      "text": "that of others = the practice of others",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "These measures are not without drawbacks.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "These measures",
+      "ja": "こうした手段は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "not without drawbacks.",
+      "ja": "欠点がないわけではない"
+     }
+    ],
+    "structure": "not without は二重否定で「欠点もある」。",
+    "ja": "こうした手段には欠点もある。",
+    "points": [
+     {
+      "label": "not without",
+      "text": "「〜がないわけではない」。控えめな肯定",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "Doctors complain that they are already overwhelmed by automated prompts, and a rule that is sensible for most patients may be wrong for a particular one.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Doctors",
+      "ja": "医師は"
+     },
+     {
+      "role": "V",
+      "en": "complain",
+      "ja": "訴える"
+     },
+     {
+      "role": "O",
+      "en": "that they are already overwhelmed by automated prompts,",
+      "ja": "自動通知に圧倒されていると"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "a rule that is sensible for most patients",
+      "ja": "大半に妥当な規則は"
+     },
+     {
+      "role": "V",
+      "en": "may be",
+      "ja": "〜かもしれない"
+     },
+     {
+      "role": "C",
+      "en": "wrong for a particular one.",
+      "ja": "ある患者には誤り"
+     }
+    ],
+    "structure": "complain that 節が2つ並び、後半は may be wrong。",
+    "ja": "医師は自動の通知にすでに圧倒されていると訴え、大半の患者に妥当な規則が特定の患者には誤りであることもある。",
+    "points": [
+     {
+      "label": "one の用法",
+      "text": "a particular one = a particular patient",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the experience indicates that evidence alone seldom changes behaviour, and that knowing what works is only part of the challenge.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the experience",
+      "ja": "この経験は"
+     },
+     {
+      "role": "V",
+      "en": "indicates",
+      "ja": "示す"
+     },
+     {
+      "role": "O",
+      "en": "that evidence alone seldom changes behaviour, and that knowing what works is only part of the challenge.",
+      "ja": "証拠だけでは行動は変わりにくく、知ることは一部にすぎないと"
+     }
+    ],
+    "structure": "indicate の目的語が that 節2つ。and that で並ぶ。",
+    "ja": "それでも経験は、証拠だけで行動が変わることはまれで、何が効くかを知ることは課題の一部にすぎないことを示している。",
+    "points": [
+     {
+      "label": "名詞 + alone",
+      "text": "「〜だけ」。evidence alone は「証拠だけ」",
+      "chapter": "adjective"
+     }
+    ]
+   }
+  ]
+ ]
+}

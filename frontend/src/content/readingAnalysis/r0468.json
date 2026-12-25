@@ -1,0 +1,496 @@
+{
+ "id": "r0468",
+ "paragraphs": [
+  [
+   {
+    "en": "Legislation is usually presumed to remain in force until a parliament takes the trouble to repeal it.",
+    "pattern": "第2文型(SVC)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Legislation",
+      "ja": "法律は"
+     },
+     {
+      "role": "V",
+      "en": "is usually presumed to remain",
+      "ja": "普通は〜のままと見なされる"
+     },
+     {
+      "role": "C",
+      "en": "in force",
+      "ja": "有効"
+     },
+     {
+      "role": "M",
+      "en": "until a parliament takes the trouble to repeal it.",
+      "ja": "議会がわざわざ廃止するまで"
+     }
+    ],
+    "structure": "is presumed to remain は「〜と見なされる」。until 節の take the trouble to は「わざわざ〜する」。",
+    "ja": "法律は、議会がわざわざ廃止するまで効力を持ち続けると見なされるのが普通だ。",
+    "points": [
+     {
+      "label": "take the trouble to do",
+      "text": "「わざわざ〜する」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "As a result, statute books accumulate rules that were adopted to meet circumstances which have long since disappeared.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "As a result,",
+      "ja": "その結果"
+     },
+     {
+      "role": "S",
+      "en": "statute books",
+      "ja": "法令集には"
+     },
+     {
+      "role": "V",
+      "en": "accumulate",
+      "ja": "たまる"
+     },
+     {
+      "role": "O",
+      "en": "rules that were adopted to meet circumstances which have long since disappeared.",
+      "ja": "とうに消えた事情向けに作られた規則が"
+     }
+    ],
+    "structure": "rules を that 節が、circumstances を which 節が修飾する二重の修飾。",
+    "ja": "その結果、とうに消えた事情に対応するために採択された規則が法令集にたまる。",
+    "points": [
+     {
+      "label": "long since",
+      "text": "「ずっと前に」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "One proposed corrective is the sunset clause, a provision stating that a law will lapse automatically on a specified date unless it is deliberately renewed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "One proposed corrective",
+      "ja": "提案される対策の一つは"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "the sunset clause,",
+      "ja": "サンセット条項"
+     },
+     {
+      "role": "M",
+      "en": "a provision stating that a law will lapse automatically on a specified date unless it is deliberately renewed.",
+      "ja": "更新されなければ自動失効と定める規定"
+     }
+    ],
+    "structure": "コンマの後の a provision stating that 節が sunset clause の言い換え。unless が条件。",
+    "ja": "提案されている対策の一つがサンセット条項で、意図的に更新されなければ指定の日に自動的に失効すると定める規定である。",
+    "points": [
+     {
+      "label": "同格",
+      "text": "the sunset clause, a provision … のように名詞を言い換える",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "The device reverses the usual burden.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The device",
+      "ja": "この仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "reverses",
+      "ja": "逆にする"
+     },
+     {
+      "role": "O",
+      "en": "the usual burden.",
+      "ja": "通常の負担を"
+     }
+    ],
+    "structure": "reverse の目的語が the usual burden。",
+    "ja": "この仕組みは通常の負担を逆にする。",
+    "points": [
+     {
+      "label": "device の意味",
+      "text": "ここでは「仕組み・工夫」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Instead of requiring opponents to mobilise support for abolishing a measure, it obliges its defenders to demonstrate afresh that it is still worthwhile.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead of requiring opponents to mobilise support for abolishing a measure,",
+      "ja": "反対派に廃止への支持集めを求める代わりに"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "obliges",
+      "ja": "義務づける"
+     },
+     {
+      "role": "O",
+      "en": "its defenders to demonstrate afresh that it is still worthwhile.",
+      "ja": "擁護派に今も価値があると改めて示すことを"
+     }
+    ],
+    "structure": "Instead of doing が対比、obliges O to do が主節。",
+    "ja": "廃止への支持を反対派に集めさせる代わりに、擁護派に、その法律がまだ価値を持つことを改めて示すよう義務づける。",
+    "points": [
+     {
+      "label": "oblige O to do",
+      "text": "「O に〜を義務づける」",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Sunset clauses have proved especially attractive during emergencies, when governments seek powers that citizens would not tolerate in ordinary times.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Sunset clauses",
+      "ja": "サンセット条項は"
+     },
+     {
+      "role": "V",
+      "en": "have proved",
+      "ja": "分かってきた"
+     },
+     {
+      "role": "C",
+      "en": "especially attractive",
+      "ja": "特に魅力的"
+     },
+     {
+      "role": "M",
+      "en": "during emergencies, when governments seek powers that citizens would not tolerate in ordinary times.",
+      "ja": "政府が平時なら許されない権限を求める非常時に"
+     }
+    ],
+    "structure": "have proved + 形容詞。when は非制限の関係副詞。that 節が powers を修飾。",
+    "ja": "サンセット条項は、政府が平時なら市民が許さない権限を求める非常時に、特に魅力的だと分かっている。",
+    "points": [
+     {
+      "label": "非制限用法の when",
+      "text": "前の emergencies に説明を足す",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Lawmakers who are reluctant to grant sweeping authority indefinitely may consent to grant it for a year.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Lawmakers who are reluctant to grant sweeping authority indefinitely",
+      "ja": "無期限の権限をためらう議員は"
+     },
+     {
+      "role": "V",
+      "en": "may consent",
+      "ja": "同意するかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "to grant it for a year.",
+      "ja": "1年間与えることに"
+     }
+    ],
+    "structure": "Lawmakers who are reluctant to が主語。",
+    "ja": "広い権限を無期限に与えることをためらう議員も、1年間なら与えることに同意するかもしれない。",
+    "points": [
+     {
+      "label": "be reluctant to do",
+      "text": "「〜したがらない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Critics, however, point out that the safeguard is often weaker than it looks.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics, however,",
+      "ja": "しかし批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "point out",
+      "ja": "指摘する"
+     },
+     {
+      "role": "O",
+      "en": "that the safeguard is often weaker than it looks.",
+      "ja": "安全装置は見かけより弱いことが多いと"
+     }
+    ],
+    "structure": "point out that 節。weaker than it looks の it は safeguard。",
+    "ja": "しかし批判する人は、この安全装置は見かけより弱いことが多いと指摘する。",
+    "points": [
+     {
+      "label": "比較級 + than it looks",
+      "text": "「見かけより〜」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "Renewal can become a routine formality, passed with little debate at the end of a crowded session, so that no genuine reconsideration of it ever takes place.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Renewal",
+      "ja": "更新は"
+     },
+     {
+      "role": "V",
+      "en": "can become",
+      "ja": "〜になりうる"
+     },
+     {
+      "role": "C",
+      "en": "a routine formality,",
+      "ja": "形式的な手続き"
+     },
+     {
+      "role": "M",
+      "en": "passed with little debate at the end of a crowded session,",
+      "ja": "会期末にほぼ議論なく可決され"
+     },
+     {
+      "role": "M",
+      "en": "so that no genuine reconsideration of it ever takes place.",
+      "ja": "その結果、本当の再検討は行われない"
+     }
+    ],
+    "structure": "passed with 以下は過去分詞の説明、so that は結果。",
+    "ja": "更新は決まりきった手続きになりがちで、混み合った会期末にほとんど議論もなく可決され、結果として本当の再検討は一度も行われない。",
+    "points": [
+     {
+      "label": "結果の so that",
+      "text": "「その結果〜」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Measures introduced as temporary have in some countries survived for decades in precisely this manner.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Measures introduced as temporary",
+      "ja": "一時的として導入された措置は"
+     },
+     {
+      "role": "V",
+      "en": "have in some countries survived",
+      "ja": "一部の国では生き延びた"
+     },
+     {
+      "role": "M",
+      "en": "for decades in precisely this manner.",
+      "ja": "まさにこの方法で何十年も"
+     }
+    ],
+    "structure": "Measures introduced as temporary の introduced は過去分詞の後置修飾。",
+    "ja": "一時的なものとして導入された措置が、まさにこのようにして何十年も生き延びた国もある。",
+    "points": [
+     {
+      "label": "過去分詞の後置修飾",
+      "text": "measures (which were) introduced as temporary",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The device can also impose costs of its own.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The device",
+      "ja": "この仕組みは"
+     },
+     {
+      "role": "V",
+      "en": "can also impose",
+      "ja": "また課すことがある"
+     },
+     {
+      "role": "O",
+      "en": "costs of its own.",
+      "ja": "独自の費用を"
+     }
+    ],
+    "structure": "can also で「〜こともある」。",
+    "ja": "この仕組みは独自の費用を生むこともある。",
+    "points": [
+     {
+      "label": "of its own",
+      "text": "「それ自身の」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Businesses deciding whether to build a factory, or charities planning a long programme, may hesitate if the rules governing them might vanish within a few years.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Businesses deciding whether to build a factory, or charities planning a long programme,",
+      "ja": "工場を検討する企業や長期事業を計画する団体は"
+     },
+     {
+      "role": "V",
+      "en": "may hesitate",
+      "ja": "ためらうかもしれない"
+     },
+     {
+      "role": "M",
+      "en": "if the rules governing them might vanish within a few years.",
+      "ja": "規則が数年で消えるかもしれないなら"
+     }
+    ],
+    "structure": "whether to build の疑問詞+不定詞。if 節の vanish は条件。",
+    "ja": "工場を建てるか決める企業や、長期の事業を計画する慈善団体は、適用される規則が数年で消えるかもしれないなら、ためらうことがある。",
+    "points": [
+     {
+      "label": "whether to do",
+      "text": "「〜すべきかどうか」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Supporters respond that these difficulties can be reduced by reserving expiry dates for measures that are untested or unusually intrusive, and by requiring an independent assessment before any renewal.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "respond",
+      "ja": "答える"
+     },
+     {
+      "role": "O",
+      "en": "that these difficulties can be reduced by reserving expiry dates for measures that are untested or unusually intrusive, and by requiring an independent assessment before any renewal.",
+      "ja": "期限を限定し評価を義務づければ減らせると"
+     }
+    ],
+    "structure": "respond that 節の中で by reserving と by requiring が and で並ぶ。",
+    "ja": "支持者は、期限は未検証の措置や特に立ち入りの大きい措置に限り、更新前に独立した評価を義務づければ、こうした難点は減らせると答える。",
+    "points": [
+     {
+      "label": "reserve A for B",
+      "text": "「A を B のために限る」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A sunset clause, they argue, is not a substitute for careful scrutiny.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A sunset clause, they argue,",
+      "ja": "彼らの主張ではサンセット条項は"
+     },
+     {
+      "role": "V",
+      "en": "is not",
+      "ja": "〜ではない"
+     },
+     {
+      "role": "C",
+      "en": "a substitute for careful scrutiny.",
+      "ja": "丁寧な審査の代用品"
+     }
+    ],
+    "structure": "they argue が文中に挿入される。",
+    "ja": "サンセット条項は丁寧な審査の代わりではない、と彼らは主張する。",
+    "points": [
+     {
+      "label": "挿入の they argue",
+      "text": "主節の間に「と彼らは言う」を差し込む",
+      "chapter": "sentence"
+     }
+    ]
+   },
+   {
+    "en": "Its real value lies in the fact that it compels legislators to make the judgement again at a moment when the original sense of urgency has faded.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Its real value",
+      "ja": "その本当の価値は"
+     },
+     {
+      "role": "V",
+      "en": "lies",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "in the fact that it compels legislators to make the judgement again at a moment when the original sense of urgency has faded.",
+      "ja": "切迫感が薄れた時に再判断を強いる点に"
+     }
+    ],
+    "structure": "lies in the fact that 節の中で compels O to do が使われる。",
+    "ja": "その本当の価値は、当初の切迫感が薄れた時点で、立法者に判断のし直しを強いることにある。",
+    "points": [
+     {
+      "label": "lie in",
+      "text": "「〜にある」。lies in the fact that …",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ]
+ ]
+}

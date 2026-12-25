@@ -1,0 +1,481 @@
+{
+ "id": "r0466",
+ "paragraphs": [
+  [
+   {
+    "en": "Local authorities are frequently required to consult residents before approving new housing, altering traffic routes, or closing a facility.",
+    "pattern": "第3文型(SVO)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Local authorities",
+      "ja": "地方自治体は"
+     },
+     {
+      "role": "V",
+      "en": "are frequently required to consult",
+      "ja": "しばしば意見を聞くことを義務づけられる"
+     },
+     {
+      "role": "O",
+      "en": "residents",
+      "ja": "住民に"
+     },
+     {
+      "role": "M",
+      "en": "before approving new housing, altering traffic routes, or closing a facility.",
+      "ja": "認可・経路変更・閉鎖の前に"
+     }
+    ],
+    "structure": "are required to consult の後、before の後ろに動名詞が3つ並ぶ。",
+    "ja": "地方自治体は、新しい住宅の認可、道路の経路変更、施設の閉鎖の前に、住民に意見を聞くことをしばしば義務づけられる。",
+    "points": [
+     {
+      "label": "before doing",
+      "text": "前置詞の後ろは動名詞。A, B, or C で3つ並ぶ",
+      "chapter": "gerund"
+     }
+    ]
+   },
+   {
+    "en": "The principle seems unobjectionable: those who will live with a decision should be able to influence it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The principle",
+      "ja": "その原則は"
+     },
+     {
+      "role": "V",
+      "en": "seems",
+      "ja": "〜に見える"
+     },
+     {
+      "role": "C",
+      "en": "unobjectionable:",
+      "ja": "異論のない"
+     },
+     {
+      "role": "M",
+      "en": "those who will live with a decision should be able to influence it.",
+      "ja": "決定と暮らす人は影響を与えられるべきだ"
+     }
+    ],
+    "structure": "コロン以下が the principle の中身。those who は「〜する人々」。",
+    "ja": "その原則は異論のないものに見える。決定と共に暮らす人は、それに影響を与えられるべきだ。",
+    "points": [
+     {
+      "label": "those who",
+      "text": "「〜する人々」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "In reality, however, the people who attend evening meetings or submit written comments are seldom a representative sample of the community.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In reality, however,",
+      "ja": "しかし現実には"
+     },
+     {
+      "role": "S",
+      "en": "the people who attend evening meetings or submit written comments",
+      "ja": "会合に出たり意見書を出す人は"
+     },
+     {
+      "role": "V",
+      "en": "are seldom",
+      "ja": "めったに〜でない"
+     },
+     {
+      "role": "C",
+      "en": "a representative sample of the community.",
+      "ja": "地域の代表的な標本"
+     }
+    ],
+    "structure": "the people を who 節が修飾し、動詞は are。",
+    "ja": "しかし現実には、夜の会合に出たり意見書を出したりする人が、地域の代表的な縮図であることはまれだ。",
+    "points": [
+     {
+      "label": "seldom",
+      "text": "「めったに〜ない」。否定の頻度副詞",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Studies of planning hearings have shown that participants are disproportionately older, more prosperous, and more likely to own property than their neighbours.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Studies of planning hearings",
+      "ja": "公聴会の研究は"
+     },
+     {
+      "role": "V",
+      "en": "have shown",
+      "ja": "示している"
+     },
+     {
+      "role": "O",
+      "en": "that participants are disproportionately older, more prosperous, and more likely to own property than their neighbours.",
+      "ja": "参加者は高齢で裕福で持ち家が多いと"
+     }
+    ],
+    "structure": "have shown の目的語が that 節。be likely to の比較級が3つ並ぶ。",
+    "ja": "都市計画の公聴会の研究では、参加者は近隣の人より不相応に高齢で裕福で、不動産を持つことが多いと示されている。",
+    "points": [
+     {
+      "label": "more likely to do than",
+      "text": "「〜より…しがちだ」",
+      "chapter": "comparison"
+     }
+    ]
+   },
+   {
+    "en": "They are also far more likely to oppose whatever is proposed.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "They",
+      "ja": "彼らは"
+     },
+     {
+      "role": "V",
+      "en": "are also",
+      "ja": "また〜である"
+     },
+     {
+      "role": "C",
+      "en": "far more likely to oppose whatever is proposed.",
+      "ja": "提案は何でも反対する傾向がずっと強い"
+     }
+    ],
+    "structure": "far more の far が比較級を強める。whatever は「何であれ〜もの」。",
+    "ja": "また、提案されるものには何であれ反対する傾向もずっと強い。",
+    "points": [
+     {
+      "label": "whatever + V",
+      "text": "「〜するものは何でも」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "This imbalance arises partly because the costs are concentrated and visible to a few, whereas the benefits of a new development are spread thinly across many households, including people who have not yet moved to the area.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "This imbalance",
+      "ja": "この偏りは"
+     },
+     {
+      "role": "V",
+      "en": "arises",
+      "ja": "生じる"
+     },
+     {
+      "role": "M",
+      "en": "partly because the costs are concentrated and visible to a few,",
+      "ja": "一つには損失が少数に集中して見えるため"
+     },
+     {
+      "role": "M",
+      "en": "whereas the benefits of a new development are spread thinly across many households, including people who have not yet moved to the area.",
+      "ja": "一方で利益は多くの世帯に薄く広がる"
+     }
+    ],
+    "structure": "partly because の because 節と、対比の whereas 節。including は前置詞。",
+    "ja": "この偏りが生じる一因は、損失は少数の人に集中して目に見えるのに対し、新しい開発の利益は、まだ越してきていない人も含めた多くの世帯に薄く広がることだ。",
+    "points": [
+     {
+      "label": "対比の whereas",
+      "text": "「〜である一方で」",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Officials who treat such meetings as a measure of general opinion may therefore be seriously misled.",
+    "pattern": "第3文型(SVO)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Officials who treat such meetings as a measure of general opinion",
+      "ja": "会合を世論の尺度と扱う職員は"
+     },
+     {
+      "role": "V",
+      "en": "may therefore be seriously misled.",
+      "ja": "そのため大きく誤るかもしれない"
+     }
+    ],
+    "structure": "Officials who 節が主語で、may therefore be misled が動詞。",
+    "ja": "そのため、こうした会合を世論の尺度と扱う職員は、大きく誤る可能性がある。",
+    "points": [
+     {
+      "label": "treat A as B",
+      "text": "「A を B として扱う」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A scheme that most residents would welcome can be abandoned because a few dozen determined opponents filled the hall.",
+    "pattern": "受け身の第1文型",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A scheme that most residents would welcome",
+      "ja": "住民の大半が歓迎する計画が"
+     },
+     {
+      "role": "V",
+      "en": "can be abandoned",
+      "ja": "放棄されることがある"
+     },
+     {
+      "role": "M",
+      "en": "because a few dozen determined opponents filled the hall.",
+      "ja": "数十人の反対者が会場を埋めたために"
+     }
+    ],
+    "structure": "A scheme を that 節が修飾。because 節が理由。",
+    "ja": "大半の住民が歓迎する計画が、数十人の強硬な反対者が会場を埋めたために放棄されることもある。",
+    "points": [
+     {
+      "label": "a few dozen",
+      "text": "「数十の」。dozens of と近い",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "Some councils have experimented with an alternative in which a panel is selected by lottery, paid for its time, and given access to independent experts.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Some councils",
+      "ja": "一部の自治体は"
+     },
+     {
+      "role": "V",
+      "en": "have experimented",
+      "ja": "試している"
+     },
+     {
+      "role": "M",
+      "en": "with an alternative in which a panel is selected by lottery, paid for its time, and given access to independent experts.",
+      "ja": "くじで選び報酬を払い専門家に相談できる別の方式を"
+     }
+    ],
+    "structure": "in which 以下で3つの受け身(is selected, paid, given)が並ぶ。",
+    "ja": "一部の自治体は、委員をくじで選び、時間に対して報酬を払い、独立した専門家の話を聞けるようにする別の方式を試している。",
+    "points": [
+     {
+      "label": "前置詞 + 関係代名詞",
+      "text": "in which は「その方式では」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Because members do not volunteer, the panel resembles the wider population far more closely.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Because members do not volunteer,",
+      "ja": "委員は志願しないので"
+     },
+     {
+      "role": "S",
+      "en": "the panel",
+      "ja": "委員会は"
+     },
+     {
+      "role": "V",
+      "en": "resembles",
+      "ja": "似ている"
+     },
+     {
+      "role": "O",
+      "en": "the wider population far more closely.",
+      "ja": "住民全体にはるかに近く"
+     }
+    ],
+    "structure": "Because 節が理由。空所が the panel の動詞。",
+    "ja": "委員は自ら志願するのではないので、委員会は住民全体にずっと近い構成になる。",
+    "points": [
+     {
+      "label": "resemble + O",
+      "text": "他動詞。with や to は付けない",
+      "chapter": "verb"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Such exercises are considerably more expensive than a conventional hearing, and supporters concede that their recommendations carry no legal force.",
+    "pattern": "重文(SVC + SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Such exercises",
+      "ja": "こうした取り組みは"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "considerably more expensive than a conventional hearing,",
+      "ja": "従来の公聴会よりかなり高くつく"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "supporters",
+      "ja": "支持者は"
+     },
+     {
+      "role": "V",
+      "en": "concede",
+      "ja": "認める"
+     },
+     {
+      "role": "O",
+      "en": "that their recommendations carry no legal force.",
+      "ja": "提言に法的拘束力がないことを"
+     }
+    ],
+    "structure": "and で2つの節が並び、concede の目的語が that 節。",
+    "ja": "こうした取り組みは従来の公聴会よりかなり費用がかかり、支持者もその提言に法的な力がないことは認めている。",
+    "points": [
+     {
+      "label": "concede that",
+      "text": "「(しぶしぶ)認める」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Critics also argue that elected representatives already exist to weigh competing interests.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "also argue",
+      "ja": "また主張する"
+     },
+     {
+      "role": "O",
+      "en": "that elected representatives already exist to weigh competing interests.",
+      "ja": "利害を比べる代表がすでにいると"
+     }
+    ],
+    "structure": "argue that 節の中に exist to do(〜するために存在する)。",
+    "ja": "批判する人は、対立する利害を比べるために、すでに選挙で選ばれた代表がいるとも主張する。",
+    "points": [
+     {
+      "label": "目的の to do",
+      "text": "「〜するために」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the experiments suggest that the problem is not public indifference.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the experiments",
+      "ja": "実験は"
+     },
+     {
+      "role": "V",
+      "en": "suggest",
+      "ja": "示唆する"
+     },
+     {
+      "role": "O",
+      "en": "that the problem is not public indifference.",
+      "ja": "問題は無関心ではないと"
+     }
+    ],
+    "structure": "suggest that 節。the problem is not A で、次の文が B を示す。",
+    "ja": "それでも実験からは、問題は住民の無関心ではないことがうかがえる。",
+    "points": [
+     {
+      "label": "suggest that",
+      "text": "「〜と示唆する」。事実を述べるときは直説法",
+      "chapter": "mood"
+     }
+    ]
+   },
+   {
+    "en": "Many residents who never attend meetings turn out to hold thoughtful views, provided that they are given a genuinely realistic opportunity to express them.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many residents who never attend meetings",
+      "ja": "会合に出ない住民の多くは"
+     },
+     {
+      "role": "V",
+      "en": "turn out to hold",
+      "ja": "持っていると分かる"
+     },
+     {
+      "role": "O",
+      "en": "thoughtful views,",
+      "ja": "よく考えた意見を"
+     },
+     {
+      "role": "M",
+      "en": "provided that they are given a genuinely realistic opportunity to express them.",
+      "ja": "意見を述べる現実的な機会があれば"
+     }
+    ],
+    "structure": "turn out to hold は「持っていると分かる」。provided that が条件。",
+    "ja": "会合に一度も出ない住民の多くは、意見を述べる現実的な機会さえ与えられれば、よく考えた意見を持っていると分かる。",
+    "points": [
+     {
+      "label": "provided that",
+      "text": "「〜という条件で」。if より硬い",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ]
+ ]
+}

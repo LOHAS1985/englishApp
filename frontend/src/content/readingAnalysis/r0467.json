@@ -1,0 +1,596 @@
+{
+ "id": "r0467",
+ "paragraphs": [
+  [
+   {
+    "en": "Most people are confident that they understand how a zip fastener, a flush toilet, or a bicycle operates.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Most people",
+      "ja": "ほとんどの人は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "confident that they understand how a zip fastener, a flush toilet, or a bicycle operates.",
+      "ja": "仕組みを理解していると確信している"
+     }
+    ],
+    "structure": "are confident that 節。how 節が understand の目的語。",
+    "ja": "ほとんどの人は、ファスナーや水洗トイレや自転車がどう動くかを理解していると自信を持っている。",
+    "points": [
+     {
+      "label": "be confident that",
+      "text": "「〜と確信している」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Psychologists have discovered, however, that this confidence is largely unfounded.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Psychologists",
+      "ja": "心理学者は"
+     },
+     {
+      "role": "V",
+      "en": "have discovered, however,",
+      "ja": "しかし発見した"
+     },
+     {
+      "role": "O",
+      "en": "that this confidence is largely unfounded.",
+      "ja": "この自信はほぼ根拠がないと"
+     }
+    ],
+    "structure": "discovered の目的語が that 節。however が逆接。",
+    "ja": "しかし心理学者は、この自信にはほとんど根拠がないことを発見した。",
+    "points": [
+     {
+      "label": "largely",
+      "text": "「大部分は」",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "In a series of experiments, volunteers first rated how well they understood various everyday objects and were then asked to write a detailed, step-by-step account of how each one worked.",
+    "pattern": "受け身の重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a series of experiments,",
+      "ja": "一連の実験で"
+     },
+     {
+      "role": "S",
+      "en": "volunteers",
+      "ja": "参加者は"
+     },
+     {
+      "role": "V",
+      "en": "first rated",
+      "ja": "まず評価した"
+     },
+     {
+      "role": "O",
+      "en": "how well they understood various everyday objects",
+      "ja": "身の回りの物の理解度を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "V",
+      "en": "were then asked to write",
+      "ja": "次に書くよう求められた"
+     },
+     {
+      "role": "O",
+      "en": "a detailed, step-by-step account of how each one worked.",
+      "ja": "仕組みの詳しい段階的な説明を"
+     }
+    ],
+    "structure": "rated と were asked が and then で並ぶ。how well 節は rated の目的語。",
+    "ja": "一連の実験で、参加者はまず身の回りの物をどれほど理解しているかを自己評価し、次にそれぞれの仕組みを段階を追って詳しく書くよう求められた。",
+    "points": [
+     {
+      "label": "be asked to do",
+      "text": "「〜するよう求められる」",
+      "chapter": "infinitive"
+     }
+    ]
+   },
+   {
+    "en": "Many found that they could scarcely begin.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Many",
+      "ja": "多くの人は"
+     },
+     {
+      "role": "V",
+      "en": "found",
+      "ja": "気づいた"
+     },
+     {
+      "role": "O",
+      "en": "that they could scarcely begin.",
+      "ja": "ほとんど書き出せないと"
+     }
+    ],
+    "structure": "found that 節。scarcely は「ほとんど〜ない」。",
+    "ja": "多くの人は、ほとんど書き始めることもできないと気づいた。",
+    "points": [
+     {
+      "label": "scarcely",
+      "text": "「ほとんど〜ない」。hardly と同じ準否定",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "When they assessed their understanding again, their ratings fell considerably short of their original estimates.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "When they assessed their understanding again,",
+      "ja": "理解度を評価し直すと"
+     },
+     {
+      "role": "S",
+      "en": "their ratings",
+      "ja": "彼らの評点は"
+     },
+     {
+      "role": "V",
+      "en": "fell considerably short of their original estimates.",
+      "ja": "最初の評価を大きく下回った"
+     }
+    ],
+    "structure": "When 節の後、their ratings の動詞が空所。",
+    "ja": "理解度をもう一度評価すると、評点は最初の見積もりを大きく下回った。",
+    "points": [
+     {
+      "label": "fall short of",
+      "text": "「〜に届かない」",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The researchers called this the illusion of explanatory depth.",
+    "pattern": "第5文型(SVOC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "called",
+      "ja": "呼んだ"
+     },
+     {
+      "role": "O",
+      "en": "this",
+      "ja": "これを"
+     },
+     {
+      "role": "C",
+      "en": "the illusion of explanatory depth.",
+      "ja": "説明の深さの錯覚と"
+     }
+    ],
+    "structure": "call O C の形。",
+    "ja": "研究者はこれを「説明の深さの錯覚」と呼んだ。",
+    "points": [
+     {
+      "label": "call O C",
+      "text": "「O を C と呼ぶ」",
+      "chapter": "sentence"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The illusion appears to arise because we confuse familiarity with comprehension.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The illusion",
+      "ja": "この錯覚は"
+     },
+     {
+      "role": "V",
+      "en": "appears to arise",
+      "ja": "生じるようだ"
+     },
+     {
+      "role": "M",
+      "en": "because we confuse familiarity with comprehension.",
+      "ja": "なじみと理解を混同するので"
+     }
+    ],
+    "structure": "appears to arise で「生じるようだ」。because 節が理由。",
+    "ja": "この錯覚は、なじみがあることを理解と取り違えるために生じるようだ。",
+    "points": [
+     {
+      "label": "confuse A with B",
+      "text": "「A を B と混同する」",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "We use these devices daily, and we can recognise their parts at a glance, so it is easy to assume that the underlying mechanism is equally clear to us.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "We",
+      "ja": "私たちは"
+     },
+     {
+      "role": "V",
+      "en": "use",
+      "ja": "使う"
+     },
+     {
+      "role": "O",
+      "en": "these devices daily,",
+      "ja": "これらを毎日"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "we",
+      "ja": "私たちは"
+     },
+     {
+      "role": "V",
+      "en": "can recognise",
+      "ja": "見分けられる"
+     },
+     {
+      "role": "O",
+      "en": "their parts at a glance,",
+      "ja": "部品をひと目で"
+     },
+     {
+      "role": "M",
+      "en": "so it is easy to assume that the underlying mechanism is equally clear to us.",
+      "ja": "そのため仕組みも明らかだと思いがちだ"
+     }
+    ],
+    "structure": "2つの節が and でつながり、so の後は it is easy to assume that。",
+    "ja": "私たちは毎日これらを使い、部品もひと目で分かるので、仕組みも同じくらいはっきり分かっていると思い込みやすい。",
+    "points": [
+     {
+      "label": "形式主語の it",
+      "text": "it is easy to do「〜するのは簡単だ」",
+      "chapter": "pronoun"
+     }
+    ]
+   },
+   {
+    "en": "Moreover, much of the knowledge we rely upon is not actually stored in our own heads.",
+    "pattern": "受け身の第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Moreover,",
+      "ja": "さらに"
+     },
+     {
+      "role": "S",
+      "en": "much of the knowledge we rely upon",
+      "ja": "私たちが頼る知識の多くは"
+     },
+     {
+      "role": "V",
+      "en": "is not actually stored",
+      "ja": "実は蓄えられていない"
+     },
+     {
+      "role": "M",
+      "en": "in our own heads.",
+      "ja": "自分の頭の中に"
+     }
+    ],
+    "structure": "much of the knowledge を we rely upon が修飾(関係代名詞の省略)。",
+    "ja": "さらに、私たちが頼る知識の多くは、実は自分の頭の中には蓄えられていない。",
+    "points": [
+     {
+      "label": "関係代名詞の省略",
+      "text": "knowledge (that) we rely upon",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Instead, it resides in manuals, in specialists, and in the objects themselves, and because it is so readily available, we mistake it for something we possess ourselves.",
+    "pattern": "重文",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Instead,",
+      "ja": "むしろ"
+     },
+     {
+      "role": "S",
+      "en": "it",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "resides",
+      "ja": "ある"
+     },
+     {
+      "role": "M",
+      "en": "in manuals, in specialists, and in the objects themselves,",
+      "ja": "説明書・専門家・物の中に"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "M",
+      "en": "because it is so readily available,",
+      "ja": "とても手軽に手に入るので"
+     },
+     {
+      "role": "S",
+      "en": "we",
+      "ja": "私たちは"
+     },
+     {
+      "role": "V",
+      "en": "mistake it for something we possess ourselves.",
+      "ja": "自分の持つものと取り違える"
+     }
+    ],
+    "structure": "and because 節が後半の節の理由。so readily available は「とても手軽に使える」。",
+    "ja": "むしろそれは説明書や専門家や物そのものの中にあり、あまりに手軽に手に入るので、自分のものと取り違える。",
+    "points": [
+     {
+      "label": "mistake A for B",
+      "text": "「A を B と間違える」",
+      "chapter": "preposition"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Nevertheless, the finding has important implications for education, communication, and political discussion, far beyond household gadgets.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the finding",
+      "ja": "この発見は"
+     },
+     {
+      "role": "V",
+      "en": "has",
+      "ja": "持つ"
+     },
+     {
+      "role": "O",
+      "en": "important implications for education, communication, and political discussion,",
+      "ja": "教育や政治の議論への重要な示唆を"
+     },
+     {
+      "role": "M",
+      "en": "far beyond household gadgets.",
+      "ja": "家庭の道具をはるかに超えて"
+     }
+    ],
+    "structure": "far beyond は「はるかに超えて」。",
+    "ja": "それでもこの発見は、家庭の道具をはるかに超えて、教育や意思疎通や政治の議論に重要な意味を持つ。",
+    "points": [
+     {
+      "label": "implications for",
+      "text": "「〜への影響・示唆」",
+      "chapter": "noun"
+     }
+    ]
+   },
+   {
+    "en": "In a subsequent study, people who held strong opinions on complex policies were asked to explain precisely how those policies would produce their effects.",
+    "pattern": "受け身の第3文型",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In a subsequent study,",
+      "ja": "その後の研究で"
+     },
+     {
+      "role": "S",
+      "en": "people who held strong opinions on complex policies",
+      "ja": "政策に強い意見を持つ人は"
+     },
+     {
+      "role": "V",
+      "en": "were asked to explain",
+      "ja": "説明を求められた"
+     },
+     {
+      "role": "O",
+      "en": "precisely how those policies would produce their effects.",
+      "ja": "政策がどう効果を生むかを"
+     }
+    ],
+    "structure": "people who 節が主語。how 節が explain の目的語。",
+    "ja": "その後の研究で、複雑な政策に強い意見を持つ人は、その政策がどのように効果を生むのかを正確に説明するよう求められた。",
+    "points": [
+     {
+      "label": "subsequent",
+      "text": "「その後の」。later より硬い",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "Those who attempted to do so subsequently expressed more moderate views, whereas those who were merely asked to list reasons for their position did not.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Those who attempted to do so",
+      "ja": "そうしようとした人は"
+     },
+     {
+      "role": "V",
+      "en": "subsequently expressed",
+      "ja": "その後述べた"
+     },
+     {
+      "role": "O",
+      "en": "more moderate views,",
+      "ja": "より穏健な意見を"
+     },
+     {
+      "role": "M",
+      "en": "whereas those who were merely asked to list reasons for their position did not.",
+      "ja": "一方、理由を挙げるだけの人は述べなかった"
+     }
+    ],
+    "structure": "Those who 節が主語、whereas で対比し、did not は express の省略。",
+    "ja": "説明を試みた人はその後より穏健な意見を述べたが、理由を挙げるよう求められただけの人はそうならなかった。",
+    "points": [
+     {
+      "label": "代動詞の did",
+      "text": "did not = did not express more moderate views",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "The exercise did not supply any new information.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The exercise",
+      "ja": "この作業は"
+     },
+     {
+      "role": "V",
+      "en": "did not supply",
+      "ja": "与えなかった"
+     },
+     {
+      "role": "O",
+      "en": "any new information.",
+      "ja": "どんな新しい情報も"
+     }
+    ],
+    "structure": "supply が目的語 any new information を取る。",
+    "ja": "この作業は新しい情報を何も与えていない。",
+    "points": [
+     {
+      "label": "not any",
+      "text": "「まったく〜ない」",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "It simply exposed the narrow limits of what they understood.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "It",
+      "ja": "それは"
+     },
+     {
+      "role": "V",
+      "en": "simply exposed",
+      "ja": "ただ明らかにした"
+     },
+     {
+      "role": "O",
+      "en": "the narrow limits of what they understood.",
+      "ja": "彼らの理解の限界を"
+     }
+    ],
+    "structure": "expose は「明らかにする」。what 節が limits の内容。",
+    "ja": "ただ、彼らの理解の狭い限界を明らかにしたのだ。",
+    "points": [
+     {
+      "label": "関係代名詞 what",
+      "text": "「〜するもの・こと」",
+      "chapter": "relative"
+     }
+    ]
+   },
+   {
+    "en": "Teachers have drawn a similar conclusion about the difference between recognition and comprehension, noting that students often discover what they have failed to grasp only when they try to explain it to someone else.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Teachers",
+      "ja": "教師は"
+     },
+     {
+      "role": "V",
+      "en": "have drawn",
+      "ja": "引き出した"
+     },
+     {
+      "role": "O",
+      "en": "a similar conclusion about the difference between recognition and comprehension,",
+      "ja": "認識と理解の違いについて似た結論を"
+     },
+     {
+      "role": "M",
+      "en": "noting that students often discover what they have failed to grasp only when they try to explain it to someone else.",
+      "ja": "生徒は説明して初めて理解不足に気づくと指摘しつつ"
+     }
+    ],
+    "structure": "drawn a similar conclusion の後、noting 以下は分詞構文。only when で限定。",
+    "ja": "教師も、見て分かることと理解の違いについて同様の結論を得ており、生徒は人に説明しようとして初めて、何を理解できていないかに気づくことが多いと指摘する。",
+    "points": [
+     {
+      "label": "分詞構文の noting",
+      "text": "「〜と指摘しながら」",
+      "chapter": "participle"
+     }
+    ]
+   }
+  ]
+ ]
+}

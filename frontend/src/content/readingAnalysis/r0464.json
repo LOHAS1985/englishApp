@@ -1,0 +1,541 @@
+{
+ "id": "r0464",
+ "paragraphs": [
+  [
+   {
+    "en": "Modern hospital wards are saturated with electronic alarms.",
+    "pattern": "第3文型(SVO)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Modern hospital wards",
+      "ja": "現代の病棟は"
+     },
+     {
+      "role": "V",
+      "en": "are saturated",
+      "ja": "満たされている"
+     },
+     {
+      "role": "M",
+      "en": "with electronic alarms.",
+      "ja": "電子警報で"
+     }
+    ],
+    "structure": "be saturated with で「〜であふれている」。受け身だが状態を表す。",
+    "ja": "現代の病棟は電子警報であふれている。",
+    "points": [
+     {
+      "label": "be saturated with",
+      "text": "「〜で飽和している」。be filled with より程度が強い",
+      "chapter": "voice"
+     }
+    ]
+   },
+   {
+    "en": "Monitors that track heart rhythm, oxygen saturation, and blood pressure are designed to alert nurses the moment a patient's condition deteriorates.",
+    "pattern": "第3文型(SVO)の受け身",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Monitors that track heart rhythm, oxygen saturation, and blood pressure",
+      "ja": "心拍・血中酸素・血圧を追う監視装置は"
+     },
+     {
+      "role": "V",
+      "en": "are designed",
+      "ja": "設計されている"
+     },
+     {
+      "role": "M",
+      "en": "to alert nurses",
+      "ja": "看護師に知らせるように"
+     },
+     {
+      "role": "M",
+      "en": "the moment a patient's condition deteriorates.",
+      "ja": "患者の容体が悪化した瞬間に"
+     }
+    ],
+    "structure": "主語 Monitors を that 節が後ろから修飾し、動詞は are designed to。the moment 節は接続詞の働き。",
+    "ja": "心拍、血中酸素、血圧を追う監視装置は、患者の容体が悪化した瞬間に看護師に知らせるよう設計されている。",
+    "points": [
+     {
+      "label": "the moment + SV",
+      "text": "「〜した瞬間に」。as soon as と同じ接続詞の働き",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "In practice, however, the overwhelming majority of these signals require no intervention whatsoever.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "In practice, however,",
+      "ja": "しかし実際には"
+     },
+     {
+      "role": "S",
+      "en": "the overwhelming majority of these signals",
+      "ja": "これらの信号の圧倒的多数は"
+     },
+     {
+      "role": "V",
+      "en": "require",
+      "ja": "必要とする"
+     },
+     {
+      "role": "O",
+      "en": "no intervention whatsoever.",
+      "ja": "いかなる対応も(必要としない)"
+     }
+    ],
+    "structure": "require の目的語が no intervention。whatsoever が否定を強める。",
+    "ja": "しかし実際には、これらの信号の圧倒的多数は何の対応も必要としない。",
+    "points": [
+     {
+      "label": "no 〜 whatsoever",
+      "text": "「まったく〜ない」。否定語の後ろで強調する",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "A loose sensor, a patient turning over in bed, or a threshold set too conservatively can each trigger a shrill warning.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A loose sensor, a patient turning over in bed, or a threshold set too conservatively",
+      "ja": "外れかけたセンサー、寝返り、慎重すぎる設定値は"
+     },
+     {
+      "role": "V",
+      "en": "can each trigger",
+      "ja": "それぞれ鳴らしうる"
+     },
+     {
+      "role": "O",
+      "en": "a shrill warning.",
+      "ja": "甲高い警告を"
+     }
+    ],
+    "structure": "3つの主語が A, B, or C で並び、each が「どれもが」と受ける。",
+    "ja": "外れかけたセンサー、寝返り、慎重すぎる設定値は、どれも甲高い警告を鳴らしうる。",
+    "points": [
+     {
+      "label": "名詞 + 分詞",
+      "text": "a patient turning over、a threshold set のように分詞が後ろから名詞を説明する",
+      "chapter": "participle"
+     }
+    ]
+   },
+   {
+    "en": "Researchers have found that staff exposed to such a relentless stream of false alerts gradually become desensitised to the very signals intended to protect patients.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Researchers",
+      "ja": "研究者は"
+     },
+     {
+      "role": "V",
+      "en": "have found",
+      "ja": "発見した"
+     },
+     {
+      "role": "O",
+      "en": "that staff exposed to such a relentless stream of false alerts gradually become desensitised to the very signals intended to protect patients.",
+      "ja": "絶え間ない誤警報にさらされた職員が次第に合図に鈍くなることを"
+     }
+    ],
+    "structure": "that 節の主語 staff を exposed to 以下が修飾し、動詞は gradually の後の空所。",
+    "ja": "研究者は、こうした絶え間ない誤警報にさらされた職員が、次第に患者を守るはずの合図に鈍くなることを発見した。",
+    "points": [
+     {
+      "label": "the very + 名詞",
+      "text": "「まさにその〜」。守るはずの合図そのものに鈍くなる、という皮肉を強める",
+      "chapter": "adjective"
+     }
+    ]
+   },
+   {
+    "en": "The consequences are occasionally catastrophic, since a genuine emergency sounds precisely like the hundreds of trivial ones that preceded it.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The consequences",
+      "ja": "その結果は"
+     },
+     {
+      "role": "V",
+      "en": "are",
+      "ja": "〜になる"
+     },
+     {
+      "role": "C",
+      "en": "occasionally catastrophic,",
+      "ja": "時に破局的"
+     },
+     {
+      "role": "M",
+      "en": "since a genuine emergency sounds precisely like the hundreds of trivial ones that preceded it.",
+      "ja": "本物の緊急事態もその前の些細な警報とそっくりに鳴るので"
+     }
+    ],
+    "structure": "since 節が理由。the hundreds of trivial ones の後ろを that 節が修飾する。",
+    "ja": "本物の緊急事態は、その前にあった何百もの取るに足りない警報とまったく同じ音で鳴るため、結果は時に取り返しのつかないものになる。",
+    "points": [
+     {
+      "label": "理由の since",
+      "text": "「〜なので」。相手も分かる理由を添える",
+      "chapter": "conjunction"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "The obvious remedy, which is to add further safeguards, has proved counterproductive.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The obvious remedy, which is to add further safeguards,",
+      "ja": "安全装置を足すという当然の対策は"
+     },
+     {
+      "role": "V",
+      "en": "has proved",
+      "ja": "〜だと分かった"
+     },
+     {
+      "role": "C",
+      "en": "counterproductive.",
+      "ja": "逆効果"
+     }
+    ],
+    "structure": "主語と動詞の間に which 節が挟まる。prove + 形容詞で「〜だと分かる」。",
+    "ja": "安全装置をさらに足すという分かりやすい対策は、逆効果だと分かった。",
+    "points": [
+     {
+      "label": "prove + C",
+      "text": "「〜だと判明する」。turn out (to be) と近い",
+      "chapter": "verb"
+     }
+    ]
+   },
+   {
+    "en": "Although each addition is well intentioned, every new device contributes its own distinctive tones, and manufacturers, anxious to avoid liability, tend to calibrate equipment so that even the most insignificant irregularity is duly announced.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Although each addition is well intentioned,",
+      "ja": "どの追加も善意からだが"
+     },
+     {
+      "role": "S",
+      "en": "every new device",
+      "ja": "新しい装置はどれも"
+     },
+     {
+      "role": "V",
+      "en": "contributes",
+      "ja": "加える"
+     },
+     {
+      "role": "O",
+      "en": "its own distinctive tones,",
+      "ja": "独自の音を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "manufacturers, anxious to avoid liability,",
+      "ja": "責任を避けたい製造業者は"
+     },
+     {
+      "role": "V",
+      "en": "tend to calibrate",
+      "ja": "調整しがちだ"
+     },
+     {
+      "role": "O",
+      "en": "equipment",
+      "ja": "装置を"
+     },
+     {
+      "role": "M",
+      "en": "so that even the most insignificant irregularity is duly announced.",
+      "ja": "ごくわずかな異常も知らせるように"
+     }
+    ],
+    "structure": "Although 節、主節 every new device contributes、and の後に2つ目の節 manufacturers tend to。anxious 以下は挿入。",
+    "ja": "どの追加も善意からではあるが、新しい装置はそれぞれ独自の音を加え、責任を問われたくない製造業者は、最もわずかな異常でも知らせるように装置を調整しがちである。",
+    "points": [
+     {
+      "label": "so that + SV",
+      "text": "「〜するように」。ここでは目的・結果を表す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Several hospitals have consequently adopted the opposite strategy.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Several hospitals",
+      "ja": "いくつかの病院は"
+     },
+     {
+      "role": "V",
+      "en": "have consequently adopted",
+      "ja": "その結果採用した"
+     },
+     {
+      "role": "O",
+      "en": "the opposite strategy.",
+      "ja": "逆の戦略を"
+     }
+    ],
+    "structure": "consequently が前文を受けた結果を表す。",
+    "ja": "そのため、いくつかの病院は逆の戦略を採った。",
+    "points": [
+     {
+      "label": "consequently",
+      "text": "「その結果」。as a result より硬い",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Nurses are permitted to adjust the limits for individual patients, and notifications that merely report routine information have been silenced altogether.",
+    "pattern": "SV(受け身)の重文",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Nurses",
+      "ja": "看護師は"
+     },
+     {
+      "role": "V",
+      "en": "are permitted to adjust",
+      "ja": "調整を認められている"
+     },
+     {
+      "role": "O",
+      "en": "the limits for individual patients,",
+      "ja": "患者ごとの基準値を"
+     },
+     {
+      "role": "接",
+      "en": "and",
+      "ja": "そして"
+     },
+     {
+      "role": "S",
+      "en": "notifications that merely report routine information",
+      "ja": "日常の情報を知らせるだけの通知は"
+     },
+     {
+      "role": "V",
+      "en": "have been silenced",
+      "ja": "消された"
+     },
+     {
+      "role": "M",
+      "en": "altogether.",
+      "ja": "完全に"
+     }
+    ],
+    "structure": "are permitted to do と have been silenced の2つの受け身が and で並ぶ。",
+    "ja": "看護師は患者ごとに基準値を調整することを認められ、日常的な情報を知らせるだけの通知は完全に消された。",
+    "points": [
+     {
+      "label": "be permitted to do",
+      "text": "「〜することを許される」。permit O to do の受け身",
+      "chapter": "infinitive"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "en": "Critics caution that reducing alarms carries risks of its own, and that a silenced monitor might one day miss something vital.",
+    "pattern": "第3文型(SVO)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "Critics",
+      "ja": "批判する人は"
+     },
+     {
+      "role": "V",
+      "en": "caution",
+      "ja": "注意を促す"
+     },
+     {
+      "role": "O",
+      "en": "that reducing alarms carries risks of its own, and that a silenced monitor might one day miss something vital.",
+      "ja": "警報を減らす危険と、見逃しの可能性を"
+     }
+    ],
+    "structure": "that 節が2つ、and で並んで caution の内容になる。",
+    "ja": "批判する人は、警報を減らすことにも危険があり、消された監視装置がいつか重大なことを見逃すかもしれないと注意を促す。",
+    "points": [
+     {
+      "label": "that 節の並列",
+      "text": "and that と that を繰り返して、2つ目も caution の内容だと示す",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "Nevertheless, the early evidence is encouraging.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Nevertheless,",
+      "ja": "それでも"
+     },
+     {
+      "role": "S",
+      "en": "the early evidence",
+      "ja": "初期の証拠は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "encouraging.",
+      "ja": "心強い"
+     }
+    ],
+    "structure": "Nevertheless が譲歩のつながりを示す。",
+    "ja": "それでも、初期の結果は心強い。",
+    "points": [
+     {
+      "label": "nevertheless",
+      "text": "「それにもかかわらず」。前の懸念を認めたうえで反対の事実を出す",
+      "chapter": "adverb"
+     }
+    ]
+   },
+   {
+    "en": "Where the changes have been introduced carefully, and accompanied by regular training, the number of alerts has fallen dramatically without any measurable increase in harm to patients.",
+    "pattern": "第1文型(SV)",
+    "chunks": [
+     {
+      "role": "M",
+      "en": "Where the changes have been introduced carefully, and accompanied by regular training,",
+      "ja": "変更が慎重に研修とともに導入された所では"
+     },
+     {
+      "role": "S",
+      "en": "the number of alerts",
+      "ja": "警報の数は"
+     },
+     {
+      "role": "V",
+      "en": "has fallen",
+      "ja": "減った"
+     },
+     {
+      "role": "M",
+      "en": "dramatically without any measurable increase in harm to patients.",
+      "ja": "害が目に見えて増えることなく大きく"
+     }
+    ],
+    "structure": "Where 節は場所・場合を表し、分詞 accompanied が and で introduced と並ぶ。",
+    "ja": "変更を慎重に導入し定期的な研修を伴った所では、患者への害が目立って増えることなく、警報の数が大きく減った。",
+    "points": [
+     {
+      "label": "接続詞の where",
+      "text": "「〜する所では・〜する場合には」",
+      "chapter": "conjunction"
+     }
+    ]
+   },
+   {
+    "en": "The broader lesson is that safety does not depend simply on how much information a system supplies.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "The broader lesson",
+      "ja": "より広い教訓は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "that safety does not depend simply on how much information a system supplies.",
+      "ja": "安全は情報量だけで決まらないということ"
+     }
+    ],
+    "structure": "that 節が補語。depend on の間に simply が入り「単に〜だけではない」。",
+    "ja": "より広い教訓は、安全は仕組みがどれだけ多くの情報を出すかだけでは決まらないということだ。",
+    "points": [
+     {
+      "label": "on + 疑問詞節",
+      "text": "前置詞の後ろに how much … の節がそのまま続く",
+      "chapter": "preposition"
+     }
+    ]
+   },
+   {
+    "en": "A warning is valuable only if the person receiving it still believes that it is worth heeding.",
+    "pattern": "第2文型(SVC)",
+    "chunks": [
+     {
+      "role": "S",
+      "en": "A warning",
+      "ja": "警告は"
+     },
+     {
+      "role": "V",
+      "en": "is",
+      "ja": "〜である"
+     },
+     {
+      "role": "C",
+      "en": "valuable",
+      "ja": "価値がある"
+     },
+     {
+      "role": "M",
+      "en": "only if the person receiving it still believes that it is worth heeding.",
+      "ja": "受け手がまだ聞く価値があると信じる場合にだけ"
+     }
+    ],
+    "structure": "only if 節が条件を限定する。the person receiving it は現在分詞の後置修飾。",
+    "ja": "警告は、受け取る人がそれはまだ耳を傾けるに値すると信じている場合にだけ価値がある。",
+    "points": [
+     {
+      "label": "be worth doing",
+      "text": "「〜する価値がある」。it は warning を指し、heeding の目的語にあたる",
+      "chapter": "gerund"
+     }
+    ]
+   }
+  ]
+ ]
+}
