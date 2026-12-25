@@ -69,8 +69,12 @@ function apportion(weights, n) {
   return out;
 }
 
+// 本番の形式だとレベル5に届かない形式は、4を最高にして5の分を1〜4に元の比で配る(docs/difficulty-criteria.md の 4)
+const MAX4_RATIO = { 1: 22, 2: 43, 3: 64, 4: 43, 5: 0 };
+const MAX4_TYPES = ["eiken-part1"];
+
 /** 形式ごとの、レベル別の目標数(総数 total を比率で配る) */
-const levelTargets = (total) => apportion(RATIO, total);
+const levelTargets = (type, total) => apportion(MAX4_TYPES.includes(type) ? MAX4_RATIO : RATIO, total);
 
 function loadRewrites() {
   return fs.existsSync(REWRITE_FILE) ? JSON.parse(fs.readFileSync(REWRITE_FILE, "utf8")) : [];
@@ -88,12 +92,12 @@ function summary() {
   const ids = new Set(sets.map((s) => s.id));
   const rewrites = loadRewrites();
   const left = rewrites.filter((r) => ids.has(r.old)).length;
-  console.log(`リスニング ${sets.length} / ${FINAL_TOTAL} セット  比率の目標 1〜5 = 10/20/30/20/20%`);
+  console.log(`リスニング ${sets.length} / ${FINAL_TOTAL} セット  比率の目標 1〜5 = 10/20/30/20/20%(英検 Part 1 は4が最高で 12.5/25/37.5/25%)`);
   console.log(`書き直し: 残り ${left} / ${rewrites.length} セット\n`);
   console.log("形式          現在(L1〜L5)                   比率                     最終目標(L1〜L5)               あと");
   for (const type of Object.keys(TYPE_TOTALS)) {
     const c = counts[type] ?? emptyCounts();
-    const t = levelTargets(TYPE_TOTALS[type]);
+    const t = levelTargets(type, TYPE_TOTALS[type]);
     const n = LEVELS.reduce((s, l) => s + c[l], 0);
     console.log(`${type.padEnd(12)}${row(c)}   ${pct(c)}   ${row(t)}   ${String(TYPE_TOTALS[type] - n).padStart(4)}`);
   }
@@ -115,7 +119,7 @@ function today(n) {
   const counts = countByType(sets);
   const deficits = {};
   for (const type of Object.keys(TYPE_TOTALS)) {
-    const t = levelTargets(TYPE_TOTALS[type]);
+    const t = levelTargets(type, TYPE_TOTALS[type]);
     const c = counts[type] ?? emptyCounts();
     for (const l of LEVELS) {
       const d = t[l] - c[l];
@@ -151,7 +155,7 @@ function select(historyFile) {
   for (const type of Object.keys(TYPE_TOTALS)) {
     const c = counts[type];
     const total = LEVELS.reduce((s, l) => s + c[l], 0);
-    const t = levelTargets(total);
+    const t = levelTargets(type, total);
     // 余っているレベル1・2から、解答の少ないもの(同数なら ID 順)を選び、足りないレベルに振る
     const from = [];
     for (const l of [1, 2]) {
