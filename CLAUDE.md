@@ -89,6 +89,7 @@
 - 解答は `*Record` と学習ログ(`study_logs`)に保存する。新しい機能には学習ログも書く。
 - 出題は画面側の `picker.ts` が選ぶ(一巡・重複なし・間違えた問題の出し直し)。問題集の JSON が正。
 - 難易度は 1〜5(`Difficulty`)。リスニングと長文読解の基準は [docs/difficulty-criteria.md](docs/difficulty-criteria.md)、文法・語彙は [docs/question-authoring.md](docs/question-authoring.md) の 4。
+- **問題は TOEIC・英検の出題の範囲内にする(最優先)。範囲を超えないと届かない難易度の問題は作らない。** 範囲の目安は [docs/difficulty-criteria.md](docs/difficulty-criteria.md) の 0 章。
 - 模試は本番の区切り・制限時間で解き、推定点には「推定・参考値」と書く。
 - 単語帳・文法の教科書・経験値(レベル)・端末登録・PWA・通信の待ち・画面の決まりは、詳細を learning-design.md に書く。
 

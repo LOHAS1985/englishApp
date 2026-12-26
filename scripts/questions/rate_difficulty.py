@@ -5,6 +5,7 @@
     python3 scripts/questions/rate_difficulty.py                 # 問題集全体の集計
     python3 scripts/questions/rate_difficulty.py <file.json> ... # セットごとの点と、difficulty との差
     python3 scripts/questions/rate_difficulty.py --csv out.csv   # 全セットの項目別の点
+    python3 scripts/questions/rate_difficulty.py --gap           # 形式ごとに、ラベル・判定の分布と目標の差(不足するレベル)
 
 必要なもの: pip install wordfreq(単語の頻度)。
 語の重なりや設問の型から当てる簡易な判定で、人の判断の代わりにはならない。
@@ -245,7 +246,45 @@ def rate_set(s):
     return round(m, 2), level(round(m + 1e-9, 4)), f
 
 
+# --- 目標の比率(--gap 用)。リスニングは plan.js と同じ。読解は docs に数値が無いので次のとおり仮定している ---
+#   5 まで作れる形式は 10/20/30/20/20%、作れない形式(英検 Part 1、TOEIC Part 6・7)は 4 を最高にして 12.5/25/37.5/25%
+RATIO5 = [0.10, 0.20, 0.30, 0.20, 0.20]
+RATIO4 = [0.125, 0.25, 0.375, 0.25, 0.0]
+TARGET_RATIO = {
+    "toeic-part3": RATIO5, "toeic-part4": RATIO5, "eiken-part1": RATIO4, "eiken-part2": RATIO5, "eiken-part3": RATIO5,
+    "toeic-part6": RATIO4, "toeic-part7": RATIO4, "eiken-cloze": RATIO5, "eiken-long": RATIO5,
+}
+
+
+def apportion(ratio, n):
+    """合計が n になるように比率で配る(最大剰余法)"""
+    raw = [r * n for r in ratio]
+    out = [int(v) for v in raw]
+    for i in sorted(range(len(raw)), key=lambda i: -(raw[i] - out[i]))[: n - sum(out)]:
+        out[i] += 1
+    return out
+
+
+def gap(sets):
+    """形式ごとに、ラベルの分布・機械判定の分布・目標を並べ、判定ベースの不足(+は多い、-は足りない)を出す"""
+    print("形式          n    ラベル L1〜L5       判定 L1〜L5         目標 L1〜L5         判定-目標")
+    fmt = lambda xs: " ".join(f"{x:3}" for x in xs)
+    for t, ratio in TARGET_RATIO.items():
+        rs = [(s.get("difficulty"), rate_set(s)[1]) for s in sets if s["type"] == t]
+        if not rs:
+            continue
+        n = len(rs)
+        label = [sum(1 for a, _ in rs if a == l) for l in range(1, 6)]
+        judged = [sum(1 for _, b in rs if b == l) for l in range(1, 6)]
+        target = apportion(ratio, n)
+        diff = " ".join(f"{j - g:+4}" for j, g in zip(judged, target))
+        print(f"{t:12} {n:4}   {fmt(label)}   {fmt(judged)}   {fmt(target)}   {diff}")
+    print("\n判定-目標 が負のレベルが、新しく作る(または書き直す)べきセット数の目安。")
+
+
 def main(args):
+    if args[:1] == ["--gap"]:
+        return gap(L + P)
     out_csv = None
     if args[:1] == ["--csv"]:
         out_csv, args = args[1], args[2:]
