@@ -18,8 +18,13 @@ public class QuestionSetBank {
 
   private static final Logger logger = LoggerFactory.getLogger(QuestionSetBank.class);
 
+  /**
+   * @param difficulty 設問ごとの難易度(1〜5)。付いているのは TOEIC Part 2 だけで、無ければ null(セットの難易度を使う)。
+   *                   Part 2 は設問が1問ずつ独立しているので、セットではなく設問ごとに決める(docs/difficulty-criteria.md の 6)
+   */
   public record SetQuestion(
       String question,
+      Integer difficulty,
       List<String> choices,
       String answer,
       String explanation) {

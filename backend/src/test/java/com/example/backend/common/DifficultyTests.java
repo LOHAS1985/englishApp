@@ -45,6 +45,22 @@ class DifficultyTests {
    * リスニングは従来どおり、基礎を1割以上、標準・発展を2割以上とする(目標の分布 10/20/30/20/20%。
    * docs/question-authoring.md の 1.1)。
    */
+  /** TOEIC Part 2 は設問が1問ずつ独立しているので、難易度は設問ごとに付ける(docs/difficulty-criteria.md の 6)。ほかの形式は付けない */
+  @Test
+  void toeicPart2QuestionsEachHaveTheirOwnDifficulty() {
+    ListeningQuestionBank listening = new ListeningQuestionBank(MAPPER);
+    for (QuestionSet set : listening.all()) {
+      boolean part2 = "toeic-part2".equals(set.type());
+      set.questions().forEach(q -> {
+        if (part2) {
+          assertThat(q.difficulty()).as(set.id() + " の設問").isNotNull().isBetween(1, Difficulty.MAX_LEVEL);
+        } else {
+          assertThat(q.difficulty()).as(set.id() + " の設問(Part 2 以外は付けない)").isNull();
+        }
+      });
+    }
+  }
+
   @Test
   void eachBankHasAllThreeLevels() {
     GrammarQuestionBank grammar = new GrammarQuestionBank(MAPPER);

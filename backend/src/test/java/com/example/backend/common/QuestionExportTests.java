@@ -3,6 +3,7 @@ package com.example.backend.common;
 import com.example.backend.common.ChoiceQuestionBank.ChoiceQuestion;
 import com.example.backend.common.QuestionSetBank.QuestionSet;
 import com.example.backend.common.QuestionSetBank.SetQuestion;
+import com.fasterxml.jackson.annotation.JsonInclude;
 import com.example.backend.grammar.GrammarQuestionBank;
 import com.example.backend.grammar.dto.GrammarChoice;
 import com.example.backend.listening.ListeningQuestionBank;
@@ -49,7 +50,9 @@ class QuestionExportTests {
   record ChoiceAnswerExport(String id, String answer, String explanation, String translation) {
   }
 
-  record SetQuestionExport(String question, List<String> choices) {
+  /** difficulty は設問ごとの難易度(Part 2 だけ。無ければ書き出さない) */
+  @JsonInclude(JsonInclude.Include.NON_NULL)
+  record SetQuestionExport(String question, Integer difficulty, List<String> choices) {
   }
 
   /** セット問題(読解・リスニング)の出題分。script は Part 2 も組み立て済みのもの */
@@ -119,7 +122,7 @@ class QuestionExportTests {
    */
   private static SetExport set(QuestionSetBank bank, QuestionSet s, boolean bundleTranscript) {
     List<SetQuestionExport> questions = s.questions().stream()
-        .map((SetQuestion q) -> new SetQuestionExport(q.question(), q.choices()))
+        .map((SetQuestion q) -> new SetQuestionExport(q.question(), q.difficulty(), q.choices()))
         .toList();
     return new SetExport(s.id(), s.type(), s.title(), s.passage(), s.situation(), s.graphic(),
         bundleTranscript ? s.script() : null, questions, bank.difficulty(s.id()), s.theme(), s.image());
