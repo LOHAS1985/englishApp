@@ -45,19 +45,16 @@ class DifficultyTests {
    * リスニングは従来どおり、基礎を1割以上、標準・発展を2割以上とする(目標の分布 10/20/30/20/20%。
    * docs/question-authoring.md の 1.1)。
    */
-  /** TOEIC Part 2 は設問が1問ずつ独立しているので、難易度は設問ごとに付ける(docs/difficulty-criteria.md の 6)。ほかの形式は付けない */
+  /** 設問ごとの難易度(docs/difficulty-criteria.md の 6)。リスニングは全形式、読解は読解問題(Part 6・7、英検の大問2・3)の設問すべてに付く */
   @Test
-  void toeicPart2QuestionsEachHaveTheirOwnDifficulty() {
-    ListeningQuestionBank listening = new ListeningQuestionBank(MAPPER);
-    for (QuestionSet set : listening.all()) {
-      boolean part2 = "toeic-part2".equals(set.type());
-      set.questions().forEach(q -> {
-        if (part2) {
-          assertThat(q.difficulty()).as(set.id() + " の設問").isNotNull().isBetween(1, Difficulty.MAX_LEVEL);
-        } else {
-          assertThat(q.difficulty()).as(set.id() + " の設問(Part 2 以外は付けない)").isNull();
-        }
-      });
+  void everyListeningAndReadingQuestionHasItsOwnDifficulty() {
+    for (QuestionSet set : new ListeningQuestionBank(MAPPER).all()) {
+      set.questions().forEach(q -> assertThat(q.difficulty()).as(set.id() + " の設問").isNotNull()
+          .isBetween(1, Difficulty.MAX_LEVEL));
+    }
+    for (QuestionSet set : new ReadingQuestionBank(MAPPER).all()) {
+      set.questions().forEach(q -> assertThat(q.difficulty()).as(set.id() + " の設問").isNotNull()
+          .isBetween(1, Difficulty.MAX_LEVEL));
     }
   }
 

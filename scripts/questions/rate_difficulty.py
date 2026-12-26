@@ -126,6 +126,7 @@ def choice_score(q,text,right,wrong,best,lure):
     lu=1 if lure>=0.66 else 0
     voc=rare_rate(' '.join([q['question']]+q['choices']))
     return min(5,1+para+lu+(1 if voc>8 else 0))
+QSCORES={}  # セットID → {'推論':[…], '設問選択肢':[…], '情報配置':[…]}(設問ごとの点。rate_questions.py が使う)
 def listening(s):
     t=s['type']; script=s.get('script') or ''
     qs=s['questions']
@@ -163,6 +164,7 @@ def listening(s):
         right,wrong,best,lure=qinfo(q,clean(script)+' '+(s.get('graphic') or ''))
         infs.append(infer_score(q,body,best,rev>=2 or bool(s.get('graphic'))))
         chs.append(choice_score(q,body,right,wrong,best,lure))
+    QSCORES[s['id']]={'推論':list(infs),'設問選択肢':list(chs)}
     f['推論']=round(st.mean(infs)+0.01)
     f['設問選択肢']=round(st.mean(chs)+0.01)
     f['解答条件']={'toeic-part1':2,'toeic-part2':2,'toeic-part3':3,'toeic-part4':3,'eiken-part1':2,'eiken-part2':3,'eiken-part3':3}[t]
@@ -207,6 +209,7 @@ def reading(s):
         _,_,best,lure=qinfo(q,text)
         infs.append(infer_score(q,text,best,best_para<0.66 or docs>1))
         chs.append(choice_score(q,text,right,wrong,best,lure))
+    QSCORES[s['id']]={'情報配置':list(disp),'推論':list(infs),'設問選択肢':list(chs)}
     f['情報配置']=round(st.mean(disp)+0.01)
     f['推論']=round(st.mean(infs)+0.01)
     f['設問選択肢']=round(st.mean(chs)+0.01)

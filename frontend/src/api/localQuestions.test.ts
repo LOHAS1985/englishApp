@@ -66,7 +66,7 @@ describe("出題分と答え側のファイルの分割", () => {
       id: string;
       questions: object[];
     }[];
-    expect(Object.keys(sets[0].questions[0]).sort()).toEqual(["choices", "question"]);
+    expect(Object.keys(sets[0].questions[0]).sort()).toEqual(["choices", "difficulty", "question"]);
     expect(setAnswers.map((x) => [x.id, x.questions.length])).toEqual(sets.map((x) => [x.id, x.questions.length]));
   });
 
