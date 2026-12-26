@@ -1,61 +1,5 @@
 [
   {
-    "difficulty": 2,
-    "id": "r0412",
-    "type": "toeic-part7",
-    "title": "Double passage: Apartment listing and inquiry e-mail",
-    "passage": "【Document 1: Listing】\nParkview Apartments — Unit 3B\nBright one-bedroom apartment on the third floor. Monthly rent: $1,350, including water. Available June 1. Heating and electricity are paid by the tenant. Pets: cats allowed with a one-time $200 deposit; dogs are not permitted. A one-year lease is required. Showings by appointment only.\n\n【Document 2: E-mail】\nTo: Parkview Apartments\nFrom: Leah Brooks\nDate: May 4\nSubject: Unit 3B\n\nI am interested in Unit 3B. I have a small dog that weighs about five kilograms, and I wonder if there is any flexibility in the pet policy. I can move in on June 1, but I am hoping to sign a six-month lease because I may be transferred next year. I would like to see the apartment on Saturday morning.",
-    "script": null,
-    "situation": null,
-    "translation": "【文書1:物件情報】\nパークビュー・アパートメンツ — 3B号室\n3階の明るい1ベッドルームの部屋。月額の家賃は、水道代込みで1,350ドル。6月1日から入居できます。暖房と電気は借り主の負担です。ペット:猫は、1回限りの200ドルの敷金で可。犬は不可です。契約期間は1年が必要です。内見は予約制です。\n\n【文書2:メール】\n宛先:パークビュー・アパートメンツ\n差出人:リア・ブルックス\n日付:5月4日\n件名:3B号室について\n\n3B号室に関心があります。体重約5キロの小型犬を飼っているので、ペットの規則に融通がきくかどうかを知りたいです。6月1日に入居できますが、来年転勤するかもしれないので、6か月の契約を希望しています。土曜日の午前に部屋を見たいです。",
-    "questions": [
-      {
-        "question": "Which of Ms. Brooks's requests conflicts with the listing?",
-        "choices": [
-          "Moving in on June 1",
-          "Seeing the apartment by appointment",
-          "Keeping a small dog",
-          "Asking about the pet policy"
-        ],
-        "answer": "C",
-        "explanation": "文書1は「dogs are not permitted」。ブルックスさんは犬を飼いたいと述べている。入居日は6月1日で、内見も予約制の範囲内。"
-      },
-      {
-        "question": "What lease length does Ms. Brooks prefer?",
-        "choices": [
-          "Month to month",
-          "One year",
-          "Two years",
-          "Six months"
-        ],
-        "answer": "D",
-        "explanation": "文書2に「hoping to sign a six-month lease」とあるが、文書1は「A one-year lease is required」と述べており、希望は掲載条件と合わない。"
-      },
-      {
-        "question": "What is included in the monthly rent?",
-        "choices": [
-          "Heating",
-          "Water",
-          "Electricity",
-          "Parking"
-        ],
-        "answer": "B",
-        "explanation": "文書1に「Monthly rent: $1,350, including water」とあり、暖房と電気は借り主の負担。"
-      },
-      {
-        "question": "Why does Ms. Brooks want a shorter lease?",
-        "choices": [
-          "She might be transferred next year.",
-          "She plans to buy a house.",
-          "She dislikes the neighborhood.",
-          "The rent is too high."
-        ],
-        "answer": "A",
-        "explanation": "文書2に「I may be transferred next year」とある。"
-      }
-    ]
-  },
-  {
     "difficulty": 3,
     "id": "r0413",
     "type": "toeic-part7",
@@ -276,62 +220,6 @@
         ],
         "answer": "B",
         "explanation": "文書2の最後に「Please bring this e-mail with you」とある。"
-      }
-    ]
-  },
-  {
-    "difficulty": 3,
-    "id": "r0417",
-    "type": "toeic-part7",
-    "title": "Double passage: Restaurant review and owner's reply",
-    "passage": "【Document 1: Review】\nThe Copper Spoon — A Mixed Experience\nReviewed by Elaine Foster\nThe Copper Spoon has been praised for its seasonal menu, and my roasted vegetable dish was indeed excellent. However, the service was slow; we waited 40 minutes for our main courses, and the dining room was far from full. Prices are reasonable, and the dessert menu is worth exploring. I would return, but only if the kitchen can improve its timing.\n\n【Document 2: Letter】\nDear Ms. Foster,\nThank you for your honest review. I regret that your dinner on Saturday was delayed. Our head chef was away that night, and a new cook was handling the kitchen. Since then, we have added a second person to the evening shift. I would be pleased to offer you and a guest dessert on the house the next time you visit.\nSincerely,\nMarco Bellini, Owner",
-    "script": null,
-    "situation": null,
-    "translation": "【文書1:レビュー】\nカッパー・スプーン — 評価が分かれる体験\n評者:エレイン・フォスター\nカッパー・スプーンは、季節のメニューが評判で、私のロースト野菜の料理は確かにすばらしかった。しかし、サービスは遅く、メインの料理を40分待たされ、しかも客席は満席にはほど遠かった。価格は手ごろで、デザートのメニューは試す価値がある。また行きたいが、それは、厨房が時間の配分を改善できればの話だ。\n\n【文書2:手紙】\nフォスター様\n率直なレビューをありがとうございます。土曜日のお食事が遅くなりましたことを、遺憾に思います。その夜は、料理長が不在で、新しい調理人が厨房を担当していました。それ以降、夜の勤務に、もう1人を加えました。次にお越しの際は、お連れ様とご一緒に、デザートを無料で提供させていただきます。\nオーナー マルコ・ベリーニ",
-    "questions": [
-      {
-        "question": "What did the reviewer like about the restaurant?",
-        "choices": [
-          "The speed of service",
-          "The quiet music",
-          "The low prices only",
-          "The roasted vegetable dish"
-        ],
-        "answer": "D",
-        "explanation": "文書1に「my roasted vegetable dish was indeed excellent」とある。サービスの速さは不満の点。"
-      },
-      {
-        "question": "Why was the dinner delayed, according to the owner?",
-        "choices": [
-          "A new cook was handling the kitchen.",
-          "There was a power failure.",
-          "The dessert menu was changed.",
-          "The restaurant was too full."
-        ],
-        "answer": "A",
-        "explanation": "文書2に「a new cook was handling the kitchen」とある。文書1は「the dining room was far from full」と書いており、混雑が理由ではない。"
-      },
-      {
-        "question": "What has the restaurant done since the review?",
-        "choices": [
-          "Replaced the head chef",
-          "Closed on Saturdays",
-          "Added a second person to the evening shift",
-          "Lowered its prices"
-        ],
-        "answer": "C",
-        "explanation": "文書2に「we have added a second person to the evening shift」とある。"
-      },
-      {
-        "question": "What does Mr. Bellini offer Ms. Foster?",
-        "choices": [
-          "A refund of her dinner",
-          "A discount on main courses",
-          "Free desserts on her next visit",
-          "A cooking class"
-        ],
-        "answer": "C",
-        "explanation": "文書2に「dessert on the house the next time you visit」とある。"
       }
     ]
   },
