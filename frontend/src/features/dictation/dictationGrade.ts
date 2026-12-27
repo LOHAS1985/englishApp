@@ -33,17 +33,29 @@ export function tokens(text: string): Token[] {
 }
 
 export interface Graded {
-  /** 英文の語ごとに、書き取れたか */
-  expected: { token: Token; ok: boolean }[];
-  /** 書き取った語ごとに、英文と合ったか(合わない語は余分・綴りの誤り) */
-  typed: { token: Token; ok: boolean }[];
+  /** 英文の語ごとに、書き取れたか。skipped は採点しない語(人名・会社名・地名など。ok は true) */
+  expected: { token: Token; ok: boolean; skipped?: boolean }[];
+  /** 書き取った語ごとに、英文と合ったか(合わない語は余分・綴りの誤り)。skipped は採点しない語 */
+  typed: { token: Token; ok: boolean; skipped?: boolean }[];
   correctWords: number;
   totalWords: number;
 }
 
-export function grade(expectedText: string, typedText: string): Graded {
-  const a = tokens(expectedText);
-  const b = tokens(typedText);
+/** 採点しない語か。names は小文字(バックエンドの DictationNames と同じ規則で、所有の「's」は除いて比べる) */
+function isSkipped(token: Token, names: ReadonlySet<string>): boolean {
+  return names.has(token.key) || names.has(token.key.replace(/'s$/, ""));
+}
+
+/**
+ * 英文と書き取った文を比べる。names(採点しない語。人名・会社名・地名)は、英文からも書き取った文からも除いて数える。
+ * バックエンドの DictationGrader と同じ規則。
+ */
+export function grade(expectedText: string, typedText: string, names: readonly string[] = []): Graded {
+  const skip = new Set(names);
+  const allA = tokens(expectedText);
+  const allB = tokens(typedText);
+  const a = allA.filter((t) => !isSkipped(t, skip));
+  const b = allB.filter((t) => !isSkipped(t, skip));
   const dp: number[][] = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) {
     for (let j = b.length - 1; j >= 0; j--) {
@@ -64,9 +76,12 @@ export function grade(expectedText: string, typedText: string): Graded {
       j++;
     }
   }
+  // 採点しない語は、元の位置に戻して返す(画面では灰色で出す)
+  let ia = 0;
+  let ib = 0;
   return {
-    expected: a.map((token, k) => ({ token, ok: okA[k] })),
-    typed: b.map((token, k) => ({ token, ok: okB[k] })),
+    expected: allA.map((token) => (isSkipped(token, skip) ? { token, ok: true, skipped: true } : { token, ok: okA[ia++] })),
+    typed: allB.map((token) => (isSkipped(token, skip) ? { token, ok: true, skipped: true } : { token, ok: okB[ib++] })),
     correctWords: dp[0][0],
     totalWords: a.length,
   };
@@ -97,11 +112,16 @@ export function pickSet(
 }
 
 /** 最近の解答から、聞き取れなかった語を多い順に数える(冠詞などの短い機能語も、聞き落としやすいので含める) */
-export function missedWords(history: DictationHistoryItem[], limit = 20): { word: string; count: number }[] {
+export function missedWords(
+  history: DictationHistoryItem[],
+  limit = 20,
+  /** セットごとの採点しない語(セットID → 語)。人名・地名が「聞き取れなかった語」に並ばないようにする */
+  namesOf: ReadonlyMap<string, readonly string[]> = new Map(),
+): { word: string; count: number }[] {
   const counts = new Map<string, { word: string; count: number }>();
   for (const h of history) {
-    for (const e of grade(h.expected, h.typed).expected) {
-      if (e.ok) continue;
+    for (const e of grade(h.expected, h.typed, namesOf.get(h.setId)).expected) {
+      if (e.ok || e.skipped) continue;
       const c = counts.get(e.token.key) ?? { word: e.token.display.toLowerCase(), count: 0 };
       c.count++;
       counts.set(e.token.key, c);

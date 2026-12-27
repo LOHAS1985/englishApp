@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   fetchDictationHistory,
@@ -73,8 +73,9 @@ export default function Dictation() {
       .then((list) => !cancelled && setSets(list))
       .catch((e) => !cancelled && setError(messageOf(e, "ディクテーションの問題を読み込めませんでした")));
     // 聞き取れなかった語は参考の表示なので、取れなくても出題は続ける
-    fetchDictationHistory()
-      .then((h) => !cancelled && setMissed(missedWords(h)))
+    // 人名・地名などの採点しない語は、聞き取れなかった語に数えない(セットごとの names で除く)
+    Promise.all([loadDictationSets(), fetchDictationHistory()])
+      .then(([list, h]) => !cancelled && setMissed(missedWords(h, 20, new Map(list.map((s) => [s.setId, s.names ?? []])))))
       .catch(() => {});
     return () => {
       cancelled = true;
@@ -115,6 +116,13 @@ export default function Dictation() {
     if (!graded) inputRef.current?.focus();
   };
 
+  /** 入力欄で Tab を押したら、フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る */
+  const onInputKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Tab" || e.shiftKey || e.nativeEvent.isComposing || graded) return;
+    e.preventDefault();
+    playSentence();
+  };
+
   // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
   useEffect(() => {
     if (graded) nextButtonRef.current?.focus();
@@ -124,7 +132,7 @@ export default function Dictation() {
   const submit = (e?: FormEvent) => {
     e?.preventDefault();
     if (!set || !sentence || graded || !typed.trim()) return;
-    const g = grade(sentence.text, typed);
+    const g = grade(sentence.text, typed, set.names);
     const seconds = timerRef.current?.stop() ?? 0;
     recordDictation(set.setId, index, typed.trim(), plays, seconds);
     session.record(isAllCorrect(g), seconds);
@@ -218,6 +226,9 @@ export default function Dictation() {
                 >
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
+                <span className="basis-full text-xs text-slate-500">
+                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名は採点しません。
+                </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
                   ゆっくり(0.75倍)
@@ -234,6 +245,7 @@ export default function Dictation() {
                   ref={inputRef}
                   value={typed}
                   onChange={(e) => setTyped(e.target.value)}
+                  onKeyDown={onInputKeyDown}
                   disabled={!!graded}
                   autoComplete="off"
                   autoCapitalize="off"
@@ -260,10 +272,21 @@ export default function Dictation() {
                       : `${graded.totalWords} 語のうち ${graded.correctWords} 語を書き取れました`}
                   </p>
                   <section className="rounded border border-slate-200 bg-white p-4 space-y-2">
-                    <p className="text-xs font-semibold text-slate-500">英文(赤は書き取れなかった語)</p>
+                    <p className="text-xs font-semibold text-slate-500">
+                      英文(赤は書き取れなかった語{graded.expected.some((e) => e.skipped) ? "、灰色の下線は採点しない名前" : ""})
+                    </p>
                     <p className="font-serif text-base">
                       {graded.expected.map((e, i) => (
-                        <span key={i} className={e.ok ? "text-slate-900" : "rounded bg-[#fbeceb] px-0.5 font-semibold text-[#c0392b]"}>
+                        <span
+                          key={i}
+                          className={
+                            e.skipped
+                              ? "text-slate-500 underline decoration-dotted"
+                              : e.ok
+                                ? "text-slate-900"
+                                : "rounded bg-[#fbeceb] px-0.5 font-semibold text-[#c0392b]"
+                          }
+                        >
                           {e.token.display}{" "}
                         </span>
                       ))}
@@ -271,7 +294,7 @@ export default function Dictation() {
                     <p className="border-t border-slate-100 pt-2 text-xs font-semibold text-slate-500">あなたの答え(取り消し線は合わなかった語)</p>
                     <p className="font-serif text-base">
                       {graded.typed.map((t, i) => (
-                        <span key={i} className={t.ok ? "text-slate-700" : "text-slate-400 line-through"}>
+                        <span key={i} className={t.skipped ? "text-slate-500" : t.ok ? "text-slate-700" : "text-slate-400 line-through"}>
                           {t.token.display}{" "}
                         </span>
                       ))}

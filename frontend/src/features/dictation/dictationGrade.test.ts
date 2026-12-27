@@ -21,6 +21,17 @@ describe("grade", () => {
     expect(grade("Not great.", "").correctWords).toBe(0);
   });
 
+  it("名前(採点しない語)は、英文からも書き取った文からも除いて数え、位置は残す", () => {
+    const names = ["daniel", "park"];
+    // つづりを間違えても、書かなくても、英文の語の数から外れている
+    expect(isAllCorrect(grade("Hi, Daniel.", "hi", names))).toBe(true);
+    expect(grade("Hi, Daniel.", "hi daniel", names)).toMatchObject({ correctWords: 1, totalWords: 1 });
+    expect(grade("Ms. Park's car is here.", "ms car is here", names).totalWords).toBe(4);
+    const g = grade("Hi, Daniel.", "hi", names);
+    expect(g.expected.map((e) => [e.token.display, e.skipped ?? false])).toEqual([["Hi", false], ["Daniel", true]]);
+    expect(grade("Hi, Daniel.", "hello", names).correctWords).toBe(0);
+  });
+
   it("表示用の語は元の形のまま残す", () => {
     expect(tokens("Hi, Daniel. It's 3.5 percent.").map((t) => t.display)).toEqual(["Hi", "Daniel", "It's", "3.5", "percent"]);
   });
@@ -45,5 +56,13 @@ describe("missedWords", () => {
     const list = missedWords([h("I can't go.", "I go"), h("We can't stay.", "we stay"), h("Go now.", "go")]);
     expect(list[0]).toEqual({ word: "can't", count: 2 });
     expect(list).toContainEqual({ word: "now", count: 1 });
+  });
+
+  it("採点しない語(名前)は数えない", () => {
+    const item: DictationHistoryItem = {
+      setId: "l1", sentenceIndex: 0, expected: "Hi, Daniel.", typed: "", correctWords: 0, totalWords: 1, plays: 1, answeredAt: "",
+    };
+    expect(missedWords([item], 20, new Map([["l1", ["daniel"]]])).map((m) => m.word)).toEqual(["hi"]);
+    expect(missedWords([item]).map((m) => m.word).sort()).toEqual(["daniel", "hi"]);
   });
 });

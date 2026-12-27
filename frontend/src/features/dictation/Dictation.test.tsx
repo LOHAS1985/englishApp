@@ -27,6 +27,7 @@ const set: DictationSet = {
     { text: "Hi, Daniel.", start: 0, end: 1.25 },
     { text: "They have their quarterly review then.", start: 10.22, end: 12.3 },
   ],
+  names: ["daniel"],
 };
 
 beforeEach(() => {
@@ -61,9 +62,10 @@ describe("Dictation", () => {
     expect(play).toHaveBeenLastCalledWith(expect.stringContaining("l0001.mp3"), 0, 1.25, 1, "Hi, Daniel.");
     expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
 
-    await user.type(screen.getByLabelText("聞こえた英文"), "hi daniel{Enter}");
+    await user.type(screen.getByLabelText("聞こえた英文"), "hi{Enter}"); // 名前(Daniel)は書かなくても採点しない
     expect(screen.getByText("✓ 全部書き取れました")).toBeTruthy();
-    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi daniel", 1, expect.any(Number));
+    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi", 1, expect.any(Number));
+    expect(screen.getByText("Daniel")).toBeTruthy();
 
     await user.click(screen.getByRole("button", { name: "次の文" }));
     expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 1, set.sentences[1].text);
@@ -77,11 +79,36 @@ describe("Dictation", () => {
     await user.type(screen.getByLabelText("聞こえた英文"), "they have the quarter review then");
     await user.click(screen.getByRole("button", { name: "答え合わせ" }));
     expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();
-    expect(screen.getByText("このセットは 2 文中 1 文を全部書き取れました(語の正答率 75%)。")).toBeTruthy();
+    expect(screen.getByText("このセットは 2 文中 1 文を全部書き取れました(語の正答率 71%)。")).toBeTruthy();
     expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they have the quarter review then", 2, expect.any(Number));
 
     // セットを出し切ったら、ホームに戻るまで出さない
     await user.click(screen.getByRole("button", { name: "次のセット" }));
     expect(screen.getByText(/すべて出しました/)).toBeTruthy();
+  });
+
+  it("入力欄で Tab を押すと、もう一度聞く(フォーカスは動かさない)。Shift+Tab と答え合わせ後は動かさない", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(await screen.findByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    const input = screen.getByLabelText("聞こえた英文");
+    expect(screen.getByText("再生 1 回")).toBeTruthy();
+
+    await user.click(input);
+    await user.keyboard("{Tab}");
+    expect(screen.getByText("再生 2 回")).toBeTruthy();
+    expect(document.activeElement).toBe(input);
+
+    await user.keyboard("{Shift>}{Tab}{/Shift}");
+    expect(screen.getByText("再生 2 回")).toBeTruthy();
+  });
+
+  it("名前は、聞き取れなかった語の一覧にも並べない", async () => {
+    vi.mocked(api.fetchDictationHistory).mockResolvedValue([
+      { setId: "l0001", sentenceIndex: 0, expected: "Hi, Daniel.", typed: "", correctWords: 0, totalWords: 1, plays: 1, answeredAt: "2026-12-13T10:00:00" },
+    ]);
+    renderPage();
+    expect(await screen.findByText("hi")).toBeTruthy();
+    expect(screen.queryByText("daniel")).toBeNull();
   });
 });

@@ -44,7 +44,7 @@ class DictationApiTests {
       mvc.perform(post("/api/dictation/answer").contentType(MediaType.APPLICATION_JSON)
           .content(body(set.setId(), 0, typed, "dict-req-1")))
           .andExpect(status().isOk())
-          .andExpect(jsonPath("$.totalWords").value(DictationGrader.words(expected).size()));
+          .andExpect(jsonPath("$.totalWords").value(DictationGrader.grade(expected, typed, set.names()).totalWords()));
     }
     // 再送では記録を増やさない
     assertThat(records.count()).isEqualTo(before + 1);

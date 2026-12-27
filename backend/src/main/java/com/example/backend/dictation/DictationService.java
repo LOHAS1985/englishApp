@@ -49,7 +49,7 @@ public class DictationService {
     if (typed.length() > MAX_TYPED) {
       typed = typed.substring(0, MAX_TYPED);
     }
-    Score score = DictationGrader.grade(expected, typed);
+    Score score = DictationGrader.grade(expected, typed, set.names());
     // 同じ clientRequestId の再送は、記録を追加せず採点結果だけ返す
     if (!studyLogService.isRecorded(request.clientRequestId())) {
       LocalDateTime at = StudyLogService.answeredAt(request.answeredAt());

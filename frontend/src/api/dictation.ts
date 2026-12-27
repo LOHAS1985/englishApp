@@ -20,6 +20,8 @@ export interface DictationSet {
   difficulty: number | null;
   title: string | null;
   sentences: DictationSentence[];
+  /** 採点しない語(人名・会社名・地名など、つづりを聞き取れない固有名詞。小文字。バックエンドの DictationNames が決める) */
+  names?: string[];
 }
 
 export interface DictationHistoryItem {

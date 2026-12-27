@@ -34,8 +34,12 @@ public class DictationBank {
   public record Sentence(String text, double start, double end) {
   }
 
-  /** 1セット。type・difficulty・title はリスニング問題集のもの */
-  public record DictationSet(String setId, String type, Integer difficulty, String title, List<Sentence> sentences) {
+  /**
+   * 1セット。type・difficulty・title はリスニング問題集のもの。
+   * names は採点しない語(人名・会社名・地名など。{@link DictationNames})
+   */
+  public record DictationSet(String setId, String type, Integer difficulty, String title, List<Sentence> sentences,
+      List<String> names) {
   }
 
   private final Map<String, DictationSet> byId = new LinkedHashMap<>();
@@ -56,7 +60,9 @@ public class DictationBank {
         continue;
       }
       QuestionSet s = set.get();
-      byId.put(s.id(), new DictationSet(s.id(), s.type(), s.difficulty(), s.title(), List.copyOf(e.getValue())));
+      List<Sentence> sentences = List.copyOf(e.getValue());
+      byId.put(s.id(), new DictationSet(s.id(), s.type(), s.difficulty(), s.title(), sentences,
+          DictationNames.of(sentences.stream().map(Sentence::text).toList())));
     }
     logger.info("dictation: loaded {} sets", byId.size());
   }

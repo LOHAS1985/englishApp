@@ -1,9 +1,11 @@
 package com.example.backend.dictation;
 
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 
 /**
  * ディクテーションの採点。英文と書き取った文を語に分け、順番を保って一致する語の数(最長共通部分列)を数える。
@@ -53,8 +55,14 @@ public final class DictationGrader {
   }
 
   public static Score grade(String expected, String typed) {
-    List<String> a = words(expected);
-    List<String> b = words(typed);
+    return grade(expected, typed, Set.of());
+  }
+
+  /** names は採点しない語(DictationNames。小文字)。英文からも書き取った文からも除いて数える */
+  public static Score grade(String expected, String typed, Collection<String> names) {
+    Set<String> skip = Set.copyOf(names);
+    List<String> a = words(expected).stream().filter(w -> !DictationNames.isName(w, skip)).toList();
+    List<String> b = words(typed).stream().filter(w -> !DictationNames.isName(w, skip)).toList();
     int[][] dp = new int[a.size() + 1][b.size() + 1];
     for (int i = a.size() - 1; i >= 0; i--) {
       for (int j = b.size() - 1; j >= 0; j--) {
