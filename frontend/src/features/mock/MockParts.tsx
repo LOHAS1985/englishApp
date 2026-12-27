@@ -1,7 +1,8 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import Header from "../../shared/components/Header";
 import { LETTERS } from "../../shared/shuffle";
+import ChoiceToggle from "../../shared/components/ChoiceToggle";
 
 /** 模試の各画面の枠(ヘッダー・カード・ホームへの戻り) */
 export function MockPage({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
@@ -31,19 +32,28 @@ export function QuestionBlock({
   choices,
   value,
   onChange,
+  collapsible = false,
 }: {
+  /** 長文読解の設問は、PC の幅で選択肢を開閉できる */
+  collapsible?: boolean;
   no: number;
   question: string;
   choices: string[];
   value: string;
   onChange: (letter: string) => void;
 }) {
+  const [open, setOpen] = useState(true);
   return (
     <div className="border border-slate-200 rounded-md p-4">
-      <p className="text-sm font-semibold text-slate-900 mb-3">
-        {question ? `No. ${no}. ${question}` : `No. ${no}`}
-      </p>
-      <div className="space-y-2">
+      <div className="flex items-start justify-between gap-3 mb-3">
+        <p className="text-sm font-semibold text-slate-900">
+          {question ? `No. ${no}. ${question}` : `No. ${no}`}
+        </p>
+        {collapsible && (
+          <ChoiceToggle label={`No. ${no}`} open={open} selected={value} onToggle={() => setOpen((o) => !o)} />
+        )}
+      </div>
+      <div className={`space-y-2 ${open ? "" : "lg:hidden"}`}>
         {choices.map((text, ci) => {
           const letter = LETTERS[ci];
           const selected = value === letter;

@@ -15,8 +15,18 @@ test.describe("長文読解の並べ方", () => {
     await page.setViewportSize({ width: 1280, height: 720 });
     await mockApi(page);
     await page.goto(PATH);
-    const { passage, p, q } = await boxes(page);
+    const { passage, question, p, q } = await boxes(page);
     expect(q.x).toBeGreaterThanOrEqual(p.x + p.width);
+
+    // 解答のボタンは、下まで送らなくても画面の中にある
+    await expect(page.getByRole("button", { name: "すべての設問に答えてください" })).toBeInViewport({ ratio: 1 });
+
+    // 選択肢は最初は開いていて、設問ごとに閉じて開ける
+    await expect(question).toBeVisible();
+    await page.getByRole("button", { name: "設問1の選択肢を閉じる" }).click();
+    await expect(question).toBeHidden();
+    await page.getByRole("button", { name: "設問1の選択肢を開く" }).click();
+    await expect(question).toBeVisible();
 
     await page.mouse.wheel(0, 700);
     await page.waitForTimeout(300);
@@ -28,6 +38,8 @@ test.describe("長文読解の並べ方", () => {
     const groups = page.getByRole("group", { name: /の選択肢/ });
     for (let i = 0; i < (await groups.count()); i++) await groups.nth(i).getByRole("button").first().click();
     await page.getByRole("button", { name: "解答する" }).click();
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await expect(page.getByRole("button", { name: /次の問題/ })).toBeInViewport({ ratio: 1 });
     await page.getByRole("button", { name: /次の問題/ }).click();
     await expect(page.getByRole("button", { name: "すべての設問に答えてください" })).toBeVisible();
     expect(await page.evaluate(() => window.scrollY)).toBe(0);

@@ -18,6 +18,7 @@ import NextButton from "./NextButton";
 import SessionSummary from "./SessionSummary";
 import EndButton from "./EndButton";
 import PassageSplit from "./PassageSplit";
+import ChoiceToggle from "./ChoiceToggle";
 import { useSessionXp } from "../useSessionXp";
 import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
@@ -94,6 +95,8 @@ export default function PracticeSetPage({
   /** 設問ごとの選択肢の表示順(元の位置の並び)。正解の位置を覚えないよう毎回並べ替える */
   const [order, setOrder] = useState<number[][]>([]);
   const [result, setResult] = useState<SetAnswerResult | null>(null);
+  /** 選択肢を閉じた設問の番号(PC の幅の長文読解だけ)。次の問題と解答のときは、全部開き直す */
+  const [closed, setClosed] = useState<number[]>([]);
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -140,6 +143,7 @@ export default function PracticeSetPage({
         : [],
     );
     setResult(null);
+    setClosed([]);
     setTimedSummary(null);
     setError(
       data
@@ -206,6 +210,8 @@ export default function PracticeSetPage({
         if (shownSetIdRef.current === submittedId) setResult((prev) => (prev ? { ...prev, ...reveal } : prev));
       });
       setResult(data);
+      // 正誤は選択肢に印を付けて示すので、閉じていた設問も開く
+      setClosed([]);
       const promise = fetchPracticeSet(feature, type, set.id, level, review).catch(() => null);
       nextRef.current = { key: nextKey, promise };
       void promise.then((next) => next && onNextPicked?.(next));
@@ -260,6 +266,13 @@ export default function PracticeSetPage({
   };
   /** 左右に並べる画面は、問題を出している間だけカードを広げる(まとめやエラーの文は、いつもの幅) */
   const wide = splitOnWide && !finished && !error;
+  /**
+   * 左右に並べる画面では、解答・次の問題のボタンを画面の下端に貼り付けて、いつも見えるようにする
+   * (単語の登録バーが出ている間は、その上に置く)。bg-white は、ダークの色の置き換えが効くよう lg: を付けない
+   */
+  const actionBar = splitOnWide
+    ? "bg-white lg:sticky lg:bottom-[var(--word-bar-height,0px)] lg:z-10 lg:border-t lg:border-slate-200 lg:py-3"
+    : "";
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
@@ -374,11 +387,27 @@ export default function PracticeSetPage({
                         LETTERS[qOrder.indexOf(LETTERS.indexOf(original))];
                       return (
                         <div key={qi} className="border border-slate-200 rounded-md p-4">
-                          <p className="text-sm font-semibold text-slate-900 mb-3">
-                            {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
-                            {q.question || revealed?.question ? `Q${qi + 1}. ${q.question || revealed?.question}` : `No. ${qi + 1}`}
-                          </p>
-                          <div className="space-y-2" role="group" aria-label={`設問${qi + 1}の選択肢`}>
+                          <div className="flex items-start justify-between gap-3 mb-3">
+                            <p className="text-sm font-semibold text-slate-900">
+                              {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
+                              {q.question || revealed?.question ? `Q${qi + 1}. ${q.question || revealed?.question}` : `No. ${qi + 1}`}
+                            </p>
+                            {splitOnWide && (
+                              <ChoiceToggle
+                                label={`設問${qi + 1}`}
+                                open={!closed.includes(qi)}
+                                selected={answers[qi] ? toDisplay(answers[qi]) : ""}
+                                onToggle={() =>
+                                  setClosed((prev) => (prev.includes(qi) ? prev.filter((n) => n !== qi) : [...prev, qi]))
+                                }
+                              />
+                            )}
+                          </div>
+                          <div
+                            className={`space-y-2 ${closed.includes(qi) ? "lg:hidden" : ""}`}
+                            role="group"
+                            aria-label={`設問${qi + 1}の選択肢`}
+                          >
                             {qOrder.map((originalIndex, ci) => {
                               const letter = LETTERS[ci];
                               const original = LETTERS[originalIndex];
@@ -430,19 +459,21 @@ export default function PracticeSetPage({
                   </div>
 
                   {!result && (
-                    <button
-                      onClick={handleSubmit}
-                      disabled={!allAnswered || submitting}
-                      className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                                 hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
-                    >
-                      {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
-                    </button>
+                    <div className={`mt-6 ${actionBar}`}>
+                      <button
+                        onClick={handleSubmit}
+                        disabled={!allAnswered || submitting}
+                        className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                                   hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
+                      >
+                        {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
+                      </button>
+                    </div>
                   )}
 
                   {result && (
-                    <div className="mt-6">
-                      <p className="font-mono text-lg font-semibold text-slate-900 mb-4">
+                    <div className={`mt-6 ${actionBar} ${splitOnWide ? "lg:flex lg:flex-wrap lg:items-center lg:gap-4" : ""}`}>
+                      <p className={`font-mono text-lg font-semibold text-slate-900 mb-4 ${splitOnWide ? "lg:mb-0" : ""}`}>
                         {result.score} / {result.total}
                       </p>
                       {renderAfterAnswer?.(set, result)}

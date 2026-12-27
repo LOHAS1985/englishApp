@@ -433,6 +433,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
               {item.questions.map((q, qi) => (
                 <QuestionBlock
                   key={qi}
+                  collapsible={split}
                   no={offsets[idx] + qi + 1}
                   question={q.question}
                   choices={q.choices}
