@@ -225,6 +225,8 @@ export default function PracticeSetPage({
   };
 
   const allAnswered = answers.length > 0 && answers.every((a) => a !== "");
+  /** 答えていない設問の数。分からない設問があっても解答できる(未回答は不正解として数える) */
+  const unanswered = answers.filter((a) => a === "").length;
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   useEffect(() => {
@@ -462,12 +464,15 @@ export default function PracticeSetPage({
                     <div className={`mt-6 ${actionBar}`}>
                       <button
                         onClick={handleSubmit}
-                        disabled={!allAnswered || submitting}
+                        disabled={answers.length === 0 || submitting}
                         className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
                                    hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
                       >
-                        {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
+                        {submitting ? "採点中…" : "解答する"}
                       </button>
+                      {unanswered > 0 && !submitting && (
+                        <span className="ml-3 text-xs text-slate-500">未回答の {unanswered} 問は、不正解として数えます</span>
+                      )}
                     </div>
                   )}
 

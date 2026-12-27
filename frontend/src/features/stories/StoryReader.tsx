@@ -113,7 +113,8 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
 
   const allJa = current.paragraphs.every((_, i) => shownJa[i]);
   const nextPart = story.parts.find((p) => p.no === partNo + 1)?.no ?? null;
-  const allAnswered = current.questions.every((_, i) => !!answers[i]);
+  /** 答えていない設問の数。分からない設問があっても解答できる(未回答は不正解として数える) */
+  const unanswered = current.questions.filter((_, i) => !answers[i]).length;
 
   const setBookmark = (paragraph: number) => {
     movedBookmark.current = true;
@@ -264,13 +265,15 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
         </div>
 
         {!graded ? (
-          <button
-            onClick={submit}
-            disabled={!allAnswered}
-            className="mt-6 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:bg-slate-400 transition-colors"
-          >
-            解答する
-          </button>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <button
+              onClick={submit}
+              className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
+            >
+              解答する
+            </button>
+            {unanswered > 0 && <span className="text-xs text-slate-500">未回答の {unanswered} 問は、不正解として数えます</span>}
+          </div>
         ) : (
           <div className="mt-6">
             <p className="text-sm text-slate-900">

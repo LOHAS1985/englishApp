@@ -139,15 +139,28 @@ describe("理解確認", () => {
     await user.click(screen.getByRole("button", { name: /\(A\)Here/ }));
   }
 
-  it("全部答えるまで解答できず、解答すると採点・解説・記録の送信を行う", async () => {
+  it("答えていない設問があっても解答でき(不正解として数える)、空の答えで記録を送る", async () => {
+    const user = userEvent.setup();
+    renderReader();
+    await screen.findByText("Part 1 first paragraph.");
+    expect(screen.getByText("未回答の 2 問は、不正解として数えます")).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: /\(B\)Bob/ }));
+    expect(screen.getByText("未回答の 1 問は、不正解として数えます")).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "解答する" }));
+
+    // 1問目は正解、2問目は未回答(不正解)
+    expect(await screen.findByText("1 / 2")).toBeTruthy();
+    expect(api.completeStoryPart).toHaveBeenCalledWith("st900", 1, ["B", ""], expect.any(Number), expect.any(String));
+  });
+
+  it("解答すると採点・解説・記録の送信を行う", async () => {
     const user = userEvent.setup();
     renderReader();
     await screen.findByText("Part 1 first paragraph.");
     const submit = screen.getByRole("button", { name: "解答する" }) as HTMLButtonElement;
-    expect(submit.disabled).toBe(true);
 
     await answerAll(user);
-    expect(submit.disabled).toBe(false);
+    expect(screen.queryByText(/不正解として数えます/)).toBeNull();
     await user.click(submit);
 
     // 1問目は正解、2問目は不正解(正解は C)

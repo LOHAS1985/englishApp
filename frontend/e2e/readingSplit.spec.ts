@@ -19,7 +19,7 @@ test.describe("長文読解の並べ方", () => {
     expect(q.x).toBeGreaterThanOrEqual(p.x + p.width);
 
     // 解答のボタンは、下まで送らなくても画面の中にある
-    await expect(page.getByRole("button", { name: "すべての設問に答えてください" })).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole("button", { name: "解答する" })).toBeInViewport({ ratio: 1 });
 
     // 選択肢は最初は開いていて、設問ごとに閉じて開ける
     await expect(question).toBeVisible();
@@ -41,7 +41,7 @@ test.describe("長文読解の並べ方", () => {
     await page.evaluate(() => window.scrollTo(0, 0));
     await expect(page.getByRole("button", { name: /次の問題/ })).toBeInViewport({ ratio: 1 });
     await page.getByRole("button", { name: /次の問題/ }).click();
-    await expect(page.getByRole("button", { name: "すべての設問に答えてください" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "解答する" })).toBeVisible();
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
     expect(await passage.evaluate((el) => el.scrollTop)).toBe(0);
   });

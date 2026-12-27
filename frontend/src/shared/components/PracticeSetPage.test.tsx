@@ -34,6 +34,32 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
+describe("セット問題: 答えていない設問があっても解答できる", () => {
+  it("分からない設問は空のまま解答でき、未回答の数を案内する(解答ボタンは最初から押せる)", async () => {
+    const two = { ...set("l0003"), questions: [set("l0003").questions[0], { question: "Second question", choices: ["a1", "a2", "a3", "a4"] }] };
+    vi.mocked(fetchPracticeSet).mockResolvedValueOnce(two).mockReturnValue(new Promise(() => {}));
+    render(
+      <MemoryRouter initialEntries={["/listening?type=toeic-part3"]}>
+        <PracticeSetPage feature="listening" types={["toeic-part3"]} showTitle={false} renderMaterial={() => null} />
+      </MemoryRouter>,
+    );
+    await screen.findByText("Q1. Question of l0003");
+    const submit = screen.getByRole("button", { name: "解答する" }) as HTMLButtonElement;
+    expect(submit.disabled).toBe(false);
+    expect(screen.getByText("未回答の 2 問は、不正解として数えます")).toBeTruthy();
+
+    await userEvent.click(screen.getByRole("button", { name: /one/ }));
+    expect(screen.getByText("未回答の 1 問は、不正解として数えます")).toBeTruthy();
+    await userEvent.click(submit);
+
+    // 答えた設問は記号、答えていない設問は空の文字列で送る
+    await waitFor(() => expect(submitPracticeAnswers).toHaveBeenCalled());
+    const sent = vi.mocked(submitPracticeAnswers).mock.calls[0]?.[2] as string[];
+    expect(sent).toHaveLength(2);
+    expect(sent.filter((a) => a === "")).toHaveLength(1);
+  });
+});
+
 describe("セット問題: 次のセットの先読み", () => {
   it("解答した時点で次のセットを選んで知らせ、「次の問題」では選び直さない", async () => {
     vi.mocked(fetchPracticeSet)
