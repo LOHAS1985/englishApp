@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { fetchDifficultyStats } from "../api/client";
+import { fetchDifficultyStats, type DifficultyStat } from "../api/client";
 import DifficultySection from "./DifficultySection";
 
 vi.mock("../api/client", async (importOriginal) => ({
@@ -11,31 +11,50 @@ vi.mock("../api/client", async (importOriginal) => ({
 
 afterEach(cleanup);
 
-describe("MyPage の難易度4の正答率", () => {
-  it("正答率と目標までの差を出し、問題のない形式はそう書く", async () => {
-    vi.mocked(fetchDifficultyStats).mockResolvedValue([
-      { feature: "grammar", available: 0, answered: 0, correct: 0 },
-      { feature: "listening", available: 120, answered: 40, correct: 30 },
-      { feature: "reading", available: 0, answered: 0, correct: 0 },
-      { feature: "vocab", available: 0, answered: 0, correct: 0 },
-    ]);
+/** [設問数, 解いた数, 正解数] をレベル1〜5の順に並べる */
+const row = (feature: DifficultyStat["feature"], type: string, counts: number[][]): DifficultyStat => ({
+  feature,
+  type,
+  levels: counts.map(([available, answered, correct], i) => ({ level: i + 1, available, answered, correct })),
+});
+
+const empty = [0, 0, 0];
+
+describe("MyPage の難易度別の正答率", () => {
+  it("技能ごとにレベル別の正答率を足して出し、解いていないマスと問題のないマスを分ける", async () => {
+    vi.mocked(fetchDifficultyStats).mockResolvedValue({
+      items: [
+        row("listening", "toeic-part2", [[10, 10, 9], [10, 0, 0], empty, empty, empty]),
+        row("listening", "toeic-part3", [[10, 10, 5], empty, empty, empty, empty]),
+      ],
+      uncounted: 0,
+    });
 
     render(<DifficultySection />);
 
-    expect(await screen.findByText("75%")).toBeTruthy();
-    expect(screen.getByText("あと 10 点")).toBeTruthy();
-    expect(screen.getAllByText("練習できません")).toHaveLength(3);
+    const listening = (await screen.findByText("リスニング")).closest("tr")!;
+    expect(within(listening).getByText("70%")).toBeTruthy();
+    expect(within(listening).getByText("14/20")).toBeTruthy();
+    expect(within(listening).getByText("—")).toBeTruthy();
+    expect(within(listening).getAllByText("なし")).toHaveLength(3);
+    expect(screen.queryByText("TOEIC Part 2")).toBeNull();
+    expect(screen.queryByText(/数えていません/)).toBeNull();
   });
 
-  it("目標に届いたら「到達」と出す", async () => {
-    vi.mocked(fetchDifficultyStats).mockResolvedValue([
-      { feature: "listening", available: 120, answered: 20, correct: 18 },
-      { feature: "grammar", available: 1, answered: 0, correct: 0 },
-    ]);
+  it("形式ごとの内訳を開ける。数えられない解答があれば数を出す", async () => {
+    vi.mocked(fetchDifficultyStats).mockResolvedValue({
+      items: [
+        row("listening", "toeic-part2", [[10, 10, 9], empty, empty, empty, empty]),
+        row("listening", "toeic-part3", [[10, 10, 5], empty, empty, empty, empty]),
+      ],
+      uncounted: 12,
+    });
 
     render(<DifficultySection />);
+    fireEvent.click(await screen.findByRole("button", { name: "形式ごとに見る" }));
 
-    expect(await screen.findByText("到達")).toBeTruthy();
-    expect(screen.getByText("まだ解いていません")).toBeTruthy();
+    expect(within(screen.getByText("TOEIC Part 2").closest("tr")!).getByText("90%")).toBeTruthy();
+    expect(within(screen.getByText("TOEIC Part 3").closest("tr")!).getByText("50%")).toBeTruthy();
+    expect(screen.getByText(/解答 12問は、数えていません/)).toBeTruthy();
   });
 });

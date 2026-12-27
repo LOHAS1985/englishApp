@@ -2,6 +2,7 @@ package com.example.backend.stats;
 
 import com.example.backend.common.PracticeRecord;
 import com.example.backend.common.PracticeRecordRepository;
+import com.example.backend.common.QuestionSetBank.QuestionSet;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.listening.ListeningQuestionBank;
 import com.example.backend.stats.dto.DifficultyItem;
@@ -9,11 +10,9 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
-import java.util.Optional;
-
 import static org.assertj.core.api.Assertions.assertThat;
 
-/** 難易度4の成績: 問題集の難易度4の数と、解いた設問の正誤(難易度4以外は数えない) */
+/** 難易度レベル別の成績: 問題集の設問数と、解いた設問の正誤をレベルごとに数える */
 @SpringBootTest
 class DifficultyStatsTests {
 
@@ -26,43 +25,43 @@ class DifficultyStatsTests {
   @Autowired
   private CurrentUserProvider currentUserProvider;
 
-  private DifficultyItem listening() {
-    return service.summary().stream().filter(i -> i.feature().equals("listening")).findFirst().orElseThrow();
+  private DifficultyItem.Level level(String type, int level) {
+    return service.summary().items().stream().filter(i -> i.type().equals(type)).findFirst().orElseThrow()
+        .levels().get(level - 1);
   }
 
   @Test
-  void countsLevelFourAnswersOnly() {
-    String level4 = listeningBank.all().stream().filter(s -> listeningBank.difficulty(s.id()) == 4).findFirst()
-        .orElseThrow().id();
-    DifficultyItem before = listening();
-    assertThat(before.available()).isPositive();
+  void countsAnswersByTheDifficultyOfEachQuestion() {
+    // Part 2 はセットと設問で難易度が違うので、設問の値で数えることを確かめられる
+    QuestionSet set = listeningBank.all().stream()
+        .filter(s -> "toeic-part2".equals(s.type()))
+        .filter(s -> s.questions().get(0).difficulty() != null
+            && s.questions().get(0).difficulty() != listeningBank.difficulty(s.id()))
+        .findFirst().orElseThrow();
+    int level = set.questions().get(0).difficulty();
+    DifficultyItem.Level before = level("toeic-part2", level);
+    DifficultyItem.Level beforeSet = level("toeic-part2", listeningBank.difficulty(set.id()));
 
-    Long userId = currentUserProvider.getCurrentUserId();
-    records.save(new PracticeRecord(userId, "listening", level4, 1, "A", true));
-    records.save(new PracticeRecord(userId, "listening", level4, 2, "B", false));
-    DifficultyItem after = listening();
+    records.save(new PracticeRecord(currentUserProvider.getCurrentUserId(), "listening", set.id(), 1, "A", true));
 
-    assertThat(after.answered()).isEqualTo(before.answered() + 2);
-    assertThat(after.correct()).isEqualTo(before.correct() + 1);
-    assertThat(after.available()).isEqualTo(before.available());
+    assertThat(level("toeic-part2", level).answered()).isEqualTo(before.answered() + 1);
+    assertThat(level("toeic-part2", level).correct()).isEqualTo(before.correct() + 1);
+    assertThat(level("toeic-part2", listeningBank.difficulty(set.id())).answered()).isEqualTo(beforeSet.answered());
   }
 
   @Test
-  void aLevelOneToThreeAnswerIsNotCounted() {
-    String other = listeningBank.all().stream().filter(s -> listeningBank.difficulty(s.id()) != 4).findFirst()
-        .orElseThrow().id();
-    DifficultyItem before = listening();
+  void anAnswerToARemovedSetIsReportedAsUncounted() {
+    int before = service.summary().uncounted();
 
-    records.save(new PracticeRecord(currentUserProvider.getCurrentUserId(), "listening", other, 1, "A", true));
+    records.save(new PracticeRecord(currentUserProvider.getCurrentUserId(), "listening", "l0000", 1, "A", true));
 
-    assertThat(listening().answered()).isEqualTo(before.answered());
+    assertThat(service.summary().uncounted()).isEqualTo(before + 1);
   }
 
-  /** 文法は倒置・高度な接続表現などに難易度4を付けた。難易度4の問題があれば練習できる */
+  /** 画面は5件を順に並べるので、問題がないレベルも省かない */
   @Test
-  void grammarHasLevelFourQuestions() {
-    Optional<DifficultyItem> grammar = service.summary().stream().filter(i -> i.feature().equals("grammar")).findFirst();
-    assertThat(grammar).isPresent();
-    assertThat(grammar.get().available()).isPositive();
+  void everyRowHasFiveLevels() {
+    assertThat(service.summary().items()).isNotEmpty()
+        .allSatisfy(i -> assertThat(i.levels()).extracting(DifficultyItem.Level::level).containsExactly(1, 2, 3, 4, 5));
   }
 }

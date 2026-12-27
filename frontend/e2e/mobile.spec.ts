@@ -132,3 +132,46 @@ test.describe("スマホの押しやすさ", () => {
     }
   });
 });
+
+/** 難易度別の正答率の表。桁が多いとき(解いた数が4桁)でも幅に収まることを確かめる */
+const difficultyReport = {
+  items: [
+    ["grammar", "toeic-part5"],
+    ["vocab", "vocab"],
+    ["reading", "toeic-part7"],
+    ["reading", "eiken-cloze"],
+    ["listening", "toeic-part2"],
+    ["listening", "eiken-part3"],
+  ].map(([feature, type]) => ({
+    feature,
+    type,
+    levels: [1, 2, 3, 4, 5].map((level) => ({
+      level,
+      available: level === 5 && type === "eiken-cloze" ? 0 : 1200,
+      answered: level === 5 ? 0 : 1100,
+      correct: level === 5 ? 0 : 1100,
+    })),
+  })),
+  uncounted: 1234,
+};
+
+for (const width of WIDTHS) {
+  test.describe(`難易度別の正答率 ${width}px`, () => {
+    test.use({ viewport: { width, height: 800 } });
+
+    test("形式ごとの内訳を開いても横にはみ出さない", async ({ page }) => {
+      await mockApi(page, {
+        "GET /api/stats/summary": statsSummary,
+        "GET /api/stats/difficulty-levels": difficultyReport,
+      });
+      await page.goto(`${BASE}/mypage`);
+      await page.getByRole("tab", { name: "弱点" }).click();
+      await page.getByRole("button", { name: "形式ごとに見る" }).click();
+      await expect(page.getByRole("rowheader", { name: "TOEIC Part 7" })).toBeVisible();
+
+      expect(await overflowing(page)).toEqual([]);
+      const table = page.getByRole("region", { name: "難易度別の正答率" }).locator("table");
+      expect(await table.evaluate((t) => t.parentElement!.scrollWidth - t.parentElement!.clientWidth)).toBeLessThanOrEqual(0);
+    });
+  });
+}

@@ -1,6 +1,6 @@
 package com.example.backend.stats;
 
-import com.example.backend.stats.dto.DifficultyItem;
+import com.example.backend.stats.dto.DifficultyReport;
 import com.example.backend.stats.dto.StatsSummary;
 import com.example.backend.stats.dto.StudyLogItem;
 import com.example.backend.stats.dto.WeaknessItem;
@@ -42,9 +42,9 @@ public class StatsController {
     return weaknessService.summary();
   }
 
-  /** 難易度4(難関)の成績。目標の正答率は DifficultyStatsService.TARGET_PERCENT */
-  @GetMapping("/difficulty")
-  public List<DifficultyItem> difficulty() {
+  /** 難易度レベル別の成績(全期間)。画面と形を合わせて変えるので、古い /difficulty とはパスを分ける */
+  @GetMapping("/difficulty-levels")
+  public DifficultyReport difficultyLevels() {
     return difficultyStatsService.summary();
   }
 }

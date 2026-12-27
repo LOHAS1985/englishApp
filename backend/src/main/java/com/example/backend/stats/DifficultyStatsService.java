@@ -1,35 +1,36 @@
 package com.example.backend.stats;
 
-import com.example.backend.common.ChoiceQuestionBank;
 import com.example.backend.common.PracticeRecord;
 import com.example.backend.common.PracticeRecordRepository;
 import com.example.backend.common.QuestionSetBank;
 import com.example.backend.common.SignatureCache;
+import com.example.backend.common.QuestionSetBank.QuestionSet;
 import com.example.backend.common.TableSignature;
+import com.example.backend.common.Difficulty;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.grammar.GrammarQuestionBank;
 import com.example.backend.grammar.GrammarRecordRepository;
 import com.example.backend.listening.ListeningQuestionBank;
 import com.example.backend.reading.ReadingQuestionBank;
 import com.example.backend.stats.dto.DifficultyItem;
+import com.example.backend.stats.dto.DifficultyReport;
 import com.example.backend.vocab.VocabQuestionBank;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
- * 難易度4(難関)の成績。難易度4は、目標の水準(英検準1級・TOEIC 930 の手前の難しさ)の問題。
- * 自動の難易度の調整は、正答率が85%以上なら1つ上に上げる(QuestionPicker)ので、その基準と同じ85%を目標にする。
+ * 難易度レベル(1〜5)別の成績。形式ごとに、問題集の設問数・解いた設問数・正解数を数える。
+ * レベルは、セット問題では設問ごとの難易度(docs/difficulty-criteria.md の 6)、無ければセットの難易度。
+ * 記録には解いた時点のレベルを持たないので、今の問題集の値で数える。
  */
 @Service
 public class DifficultyStatsService {
 
-  /** 難易度4の目標の正答率(%)。難易度の自動調整で、1つ上に上げる基準と同じ */
-  public static final int TARGET_PERCENT = 85;
-  static final int LEVEL = 4;
-
-  /** 難易度4の成績を見る機能(セット問題は設問単位で数える) */
+  /** 成績を見る機能(文法は別の記録表) */
   private static final List<String> PRACTICE_FEATURES = List.of("vocab", "reading", "listening");
 
   private final GrammarRecordRepository grammarRecordRepository;
@@ -40,7 +41,7 @@ public class DifficultyStatsService {
   private final ListeningQuestionBank listeningBank;
   private final CurrentUserProvider currentUserProvider;
   /** 記録が増えるまでは使い回す(弱点分析と同じ方式) */
-  private final SignatureCache<List<DifficultyItem>> cache = new SignatureCache<>();
+  private final SignatureCache<DifficultyReport> cache = new SignatureCache<>();
 
   public DifficultyStatsService(GrammarRecordRepository grammarRecordRepository,
       PracticeRecordRepository practiceRecordRepository, GrammarQuestionBank grammarBank,
@@ -55,7 +56,7 @@ public class DifficultyStatsService {
     this.currentUserProvider = currentUserProvider;
   }
 
-  public List<DifficultyItem> summary() {
+  public DifficultyReport summary() {
     Long userId = currentUserProvider.getCurrentUserId();
     TableSignature grammar = grammarRecordRepository.signature(userId);
     TableSignature practice = practiceRecordRepository.signature(userId, PRACTICE_FEATURES);
@@ -63,51 +64,98 @@ public class DifficultyStatsService {
         practice.getMaxId()), () -> compute(userId));
   }
 
-  private List<DifficultyItem> compute(Long userId) {
+  private DifficultyReport compute(Long userId) {
     List<DifficultyItem> items = new ArrayList<>();
-    items.add(choice("grammar", grammarBank, grammarRecordRepository.findByUserIdOrderByIdDesc(userId)
-        .stream().filter(r -> r.getQuestionId() != null)
-        .map(r -> new Answer(r.getQuestionId(), r.isCorrect())).toList()));
-    items.add(choice("vocab", vocabBank, practiceAnswers(userId, "vocab")));
-    items.add(sets("reading", readingBank, practiceAnswers(userId, "reading")));
-    items.add(sets("listening", listeningBank, practiceAnswers(userId, "listening")));
-    return items;
+    int uncounted = 0;
+
+    Tally grammar = new Tally();
+    grammarBank.all().forEach(q -> grammar.question("toeic-part5", grammarBank.difficulty(q.id())));
+    for (var r : grammarRecordRepository.findByUserIdOrderByIdDesc(userId)) {
+      if (r.getQuestionId() != null && grammarBank.findById(r.getQuestionId()).isPresent()) {
+        grammar.answer("toeic-part5", grammarBank.difficulty(r.getQuestionId()), r.isCorrect());
+      } else {
+        uncounted++;
+      }
+    }
+    items.addAll(grammar.items("grammar"));
+
+    Tally vocab = new Tally();
+    vocabBank.all().forEach(q -> vocab.question("vocab", vocabBank.difficulty(q.id())));
+    for (PracticeRecord r : answered(userId, "vocab")) {
+      if (vocabBank.findById(r.getItemId()).isPresent()) {
+        vocab.answer("vocab", vocabBank.difficulty(r.getItemId()), r.getCorrect());
+      } else {
+        uncounted++;
+      }
+    }
+    items.addAll(vocab.items("vocab"));
+
+    uncounted += sets(items, "reading", readingBank, answered(userId, "reading"));
+    uncounted += sets(items, "listening", listeningBank, answered(userId, "listening"));
+    return new DifficultyReport(items, uncounted);
   }
 
-  private List<Answer> practiceAnswers(Long userId, String feature) {
+  private List<PracticeRecord> answered(Long userId, String feature) {
     return practiceRecordRepository.findByUserIdAndFeatureOrderByIdDesc(userId, feature).stream()
         .filter(r -> r.getCorrect() != null)
-        .map(r -> new Answer(r.getItemId(), Boolean.TRUE.equals(r.getCorrect())))
         .toList();
   }
 
-  private record Answer(String itemId, boolean correct) {
-  }
-
-  private static DifficultyItem choice(String feature, ChoiceQuestionBank bank, List<Answer> answers) {
-    int available = (int) bank.all().stream().filter(q -> bank.difficulty(q.id()) == LEVEL).count();
-    int answered = 0;
-    int correct = 0;
-    for (Answer a : answers) {
-      if (bank.findById(a.itemId()).isPresent() && bank.difficulty(a.itemId()) == LEVEL) {
-        answered++;
-        if (a.correct()) correct++;
+  /** @return 数えられなかった解答の数 */
+  private static int sets(List<DifficultyItem> items, String feature, QuestionSetBank bank,
+      List<PracticeRecord> answers) {
+    Tally tally = new Tally();
+    for (QuestionSet set : bank.all()) {
+      for (int i = 0; i < set.questions().size(); i++) {
+        tally.question(set.type(), level(bank, set, i));
       }
     }
-    return new DifficultyItem(feature, available, answered, correct);
-  }
-
-  private static DifficultyItem sets(String feature, QuestionSetBank bank, List<Answer> answers) {
-    int available = (int) bank.all().stream().filter(s -> bank.difficulty(s.id()) == LEVEL)
-        .mapToInt(s -> s.questions().size()).sum();
-    int answered = 0;
-    int correct = 0;
-    for (Answer a : answers) {
-      if (bank.findById(a.itemId()).isPresent() && bank.difficulty(a.itemId()) == LEVEL) {
-        answered++;
-        if (a.correct()) correct++;
+    int uncounted = 0;
+    for (PracticeRecord r : answers) {
+      QuestionSet set = bank.findById(r.getItemId()).orElse(null);
+      int index = r.getQuestionNo() - 1;
+      if (set == null || index < 0 || index >= set.questions().size()) {
+        uncounted++;
+      } else {
+        tally.answer(set.type(), level(bank, set, index), r.getCorrect());
       }
     }
-    return new DifficultyItem(feature, available, answered, correct);
+    items.addAll(tally.items(feature));
+    return uncounted;
+  }
+
+  private static int level(QuestionSetBank bank, QuestionSet set, int index) {
+    Integer own = set.questions().get(index).difficulty();
+    return own == null ? bank.difficulty(set.id()) : Math.max(Difficulty.EASY, Math.min(Difficulty.MAX_LEVEL, own));
+  }
+
+  /** 形式ごと・レベルごとの数え上げ。counts の添字は [レベル-1][設問数, 解いた数, 正解数] */
+  private static final class Tally {
+    private final Map<String, int[][]> byType = new LinkedHashMap<>();
+
+    private int[] counts(String type, int level) {
+      return byType.computeIfAbsent(type, k -> new int[Difficulty.MAX_LEVEL][3])[level - 1];
+    }
+
+    void question(String type, int level) {
+      counts(type, level)[0]++;
+    }
+
+    void answer(String type, int level, boolean correct) {
+      int[] c = counts(type, level);
+      c[1]++;
+      if (correct) c[2]++;
+    }
+
+    List<DifficultyItem> items(String feature) {
+      return byType.entrySet().stream().sorted(Map.Entry.comparingByKey()).map(e -> {
+        List<DifficultyItem.Level> levels = new ArrayList<>();
+        for (int i = 0; i < e.getValue().length; i++) {
+          int[] c = e.getValue()[i];
+          levels.add(new DifficultyItem.Level(i + 1, c[0], c[1], c[2]));
+        }
+        return new DifficultyItem(feature, e.getKey(), levels);
+      }).toList();
+    }
   }
 }
