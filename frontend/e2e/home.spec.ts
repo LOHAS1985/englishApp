@@ -87,6 +87,27 @@ test.describe("ホームの今週の学習", () => {
     await section.screenshot({ path: "test-results/weekly-desktop.png" });
   });
 
+  test("日を押すと、その日の記録を出す(スマホの幅)", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    const day = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    await mockApi(page, {
+      "GET /api/stats/summary": statsSummary(),
+      "GET /api/review/summary": {},
+      "GET /api/stats/day": [
+        { id: 7, feature: "listening", type: "toeic-part3", itemId: "l1", correct: 3, total: 3, durationSeconds: 600, createdAt: `${day}T20:10:00` },
+      ],
+    });
+    await page.goto(`${BASE}/?tab=week`);
+
+    const section = page.getByRole("region", { name: "今週の学習" });
+    await section.getByRole("button", { name: /の記録$/ }).last().click();
+    const panel = section.getByLabel(/の記録一覧$/);
+    await expect(panel).toContainText("TOEIC Part 3");
+    await expect(panel).toContainText("3/3・10分");
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+
   test("スマホの幅でも横にはみ出さず、ダークでも見える", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
     await mockApi(page, { "GET /api/stats/summary": statsSummary(), "GET /api/review/summary": {} });

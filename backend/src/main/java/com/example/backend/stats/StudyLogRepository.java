@@ -17,6 +17,10 @@ public interface StudyLogRepository extends JpaRepository<StudyLog, Long> {
 
   List<StudyLog> findTop50ByUserIdOrderByIdDesc(Long userId);
 
+  /** 1日分の記録(新しい順)。from 以上・to 未満 */
+  List<StudyLog> findByUserIdAndCreatedAtGreaterThanEqualAndCreatedAtLessThanOrderByIdDesc(Long userId,
+      LocalDateTime from, LocalDateTime to);
+
   /** 直近の解答(新しい順)。形式(item_type)で絞る。イディオムの「最近の解答」用 */
   List<StudyLog> findTop10ByUserIdAndItemTypeInOrderByIdDesc(Long userId, Collection<String> itemTypes);
 

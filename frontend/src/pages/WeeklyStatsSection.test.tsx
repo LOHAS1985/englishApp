@@ -2,11 +2,11 @@
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { fetchStatsSummary, type Skill, type StatsSummary, type StudyTotals } from "../api/client";
+import { fetchStatsSummary, fetchStudyDay, type Skill, type StatsSummary, type StudyTotals } from "../api/client";
 import { buildWeeklyReport, jstDate, saveWeeklyReport } from "../shared/weeklyReport";
 import WeeklyStatsSection from "./WeeklyStatsSection";
 
-vi.mock("../api/client", () => ({ fetchStatsSummary: vi.fn() }));
+vi.mock("../api/client", () => ({ fetchStatsSummary: vi.fn(), fetchStudyDay: vi.fn() }));
 
 const SKILLS: Skill[] = ["listening", "reading", "writing", "speaking", "vocab"];
 const totals = (sessions = 0, seconds = 0, correct = 0, total = 0): StudyTotals => ({ sessions, seconds, correct, total });
@@ -50,6 +50,7 @@ const show = () =>
 beforeEach(() => {
   localStorage.clear();
   vi.mocked(fetchStatsSummary).mockReset();
+  vi.mocked(fetchStudyDay).mockReset();
 });
 afterEach(cleanup);
 
@@ -84,6 +85,50 @@ describe("今週の学習", () => {
     const opinion = within(table).getByText("英検 意見論述").closest("tr")!;
     expect(within(opinion).getByText("2題")).toBeTruthy();
     expect(within(opinion).getByText("-")).toBeTruthy();
+  });
+
+  it("日を押すと、その日の記録(時刻・形式・正答・時間)を新しい順に出し、もう一度押すと閉じる", async () => {
+    vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
+    const today = jstDate();
+    vi.mocked(fetchStudyDay).mockResolvedValue([
+      { id: 2, feature: "writing", type: "eiken-opinion", itemId: "w1", correct: null, total: null, durationSeconds: 1800, createdAt: `${today}T21:05:33` },
+      { id: 1, feature: "listening", type: "toeic-part2", itemId: "l1", correct: 4, total: 5, durationSeconds: 120, createdAt: `${today}T07:30:00` },
+    ]);
+
+    show();
+
+    const button = await waitFor(() => screen.getByRole("button", { pressed: false, name: /の記録$/ }));
+    fireEvent.click(button);
+
+    const panel = await waitFor(() => screen.getByLabelText(/の記録一覧$/));
+    expect(fetchStudyDay).toHaveBeenCalledWith(today);
+    await waitFor(() => expect(within(panel).getByText("TOEIC Part 2")).toBeTruthy());
+    expect(within(panel).getByText("21:05")).toBeTruthy();
+    expect(within(panel).getByText("英検 意見論述")).toBeTruthy();
+    expect(within(panel).getByText("4/5・2分")).toBeTruthy();
+    expect(within(panel).getByText("2件・合計 32分")).toBeTruthy();
+    // 新しい順(21:05 が 07:30 より上)
+    const rows = within(panel).getAllByRole("listitem");
+    expect(rows[0]?.textContent).toContain("21:05");
+    expect(rows[1]?.textContent).toContain("07:30");
+
+    fireEvent.click(screen.getByRole("button", { pressed: true, name: /の記録$/ }));
+    expect(screen.queryByLabelText(/の記録一覧$/)).toBeNull();
+  });
+
+  it("日を選んで記録がないときと、取得に失敗したときは、その旨を出す", async () => {
+    vi.mocked(fetchStatsSummary).mockResolvedValue(summary());
+    vi.mocked(fetchStudyDay).mockResolvedValueOnce([]).mockRejectedValueOnce(new Error("x"));
+
+    show();
+
+    const button = await waitFor(() => screen.getByRole("button", { name: /の記録$/ }));
+    fireEvent.click(button);
+    await waitFor(() => expect(screen.getByText("この日は、記録がありません。")).toBeTruthy());
+    // 閉じて開き直すと、取り直す(今度は失敗)
+    fireEvent.click(button);
+    fireEvent.click(button);
+    await waitFor(() => expect(screen.getByText("この日の記録を取得できませんでした。")).toBeTruthy());
   });
 
   it("弱点として、5問以上解いて正答率が80%未満の形式を、練習へのリンク付きで出す", async () => {

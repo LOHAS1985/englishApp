@@ -113,6 +113,14 @@ public class StatsService {
     return new Totals(sessions, seconds, correct, total);
   }
 
+  /** その日(日本時間)の記録を新しい順に。ホームの「今週の学習」で、日を選んだときに出す */
+  public List<StudyLogItem> day(LocalDate date) {
+    return repository.findByUserIdAndCreatedAtGreaterThanEqualAndCreatedAtLessThanOrderByIdDesc(
+        currentUserProvider.getCurrentUserId(), date.atStartOfDay(), date.plusDays(1).atStartOfDay()).stream()
+        .map(StudyLogItem::from)
+        .toList();
+  }
+
   public List<StudyLogItem> recent() {
     return repository.findTop50ByUserIdOrderByIdDesc(currentUserProvider.getCurrentUserId()).stream()
         .map(StudyLogItem::from)

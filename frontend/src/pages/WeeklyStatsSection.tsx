@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Otter from "../shared/components/Otter";
-import { fetchStatsSummary, type Skill } from "../api/client";
-import { practicePathOf, SKILL_COLORS, SKILL_LABELS } from "../shared/exams";
+import { fetchStatsSummary, fetchStudyDay, type Skill, type StudyLogItem } from "../api/client";
+import { practicePathOf, SKILL_COLORS, SKILL_LABELS, TYPE_LABELS } from "../shared/exams";
 import {
   buildWeeklyReport,
   jstDate,
@@ -14,6 +14,7 @@ import {
   weakTypes,
   type WeakPeriod,
   type WeeklyAmount,
+  type WeeklyDay,
   type WeeklyReport,
 } from "../shared/weeklyReport";
 
@@ -37,6 +38,8 @@ const formatCount = (a: WeeklyAmount) => (a.count > 0 ? `${a.count}${a.unit}` : 
 export default function WeeklyStatsSection() {
   const [report, setReport] = useState<WeeklyReport | null>(() => loadSavedWeeklyReport(jstDate()));
   const [status, setStatus] = useState<Status>("loading");
+  /** 記録を開いている日(yyyy-MM-dd)。同じ日をもう一度押すと閉じる */
+  const [openDate, setOpenDate] = useState<string | null>(null);
 
   useEffect(() => {
     fetchStatsSummary()
@@ -113,10 +116,21 @@ export default function WeeklyStatsSection() {
             </tbody>
           </table>
 
-          <h3 className="text-sm font-semibold text-slate-700 mb-2">日ごとの学習時間(分)</h3>
+          <h3 className="text-sm font-semibold text-slate-700 mb-2">
+            日ごとの学習時間(分)<span className="ml-2 text-xs font-normal text-slate-500">日を押すと、その日の記録を見られます</span>
+          </h3>
           <div className="flex items-end gap-2">
             {report.days.map((d) => (
-              <div key={d.date} className="flex-1 min-w-0 flex flex-col items-center">
+              <button
+                key={d.date}
+                type="button"
+                aria-pressed={openDate === d.date}
+                aria-label={`${d.label}(${d.weekday})の記録`}
+                onClick={() => setOpenDate(openDate === d.date ? null : d.date)}
+                className={`flex-1 min-w-0 flex flex-col items-center rounded-md border p-1 transition-colors hover:bg-slate-100 ${
+                  openDate === d.date ? "border-[#16233d] bg-slate-100" : "border-transparent"
+                }`}
+              >
                 <span className="h-4 text-xs text-slate-600">{d.totalSeconds > 0 ? Math.round(d.totalSeconds / 60) : ""}</span>
                 <div className="h-24 w-full flex flex-col-reverse rounded bg-slate-100 overflow-hidden">
                   {SKILLS.map((skill) => {
@@ -137,9 +151,10 @@ export default function WeeklyStatsSection() {
                   {d.label}
                   <span className="block">({d.weekday})</span>
                 </span>
-              </div>
+              </button>
             ))}
           </div>
+          {openDate && <DayRecords key={openDate} day={report.days.find((d) => d.date === openDate)!} />}
           <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500">
             {SKILLS.map((skill) => (
               <li key={skill} className="flex items-center gap-1">
@@ -184,6 +199,54 @@ export default function WeeklyStatsSection() {
         </>
       )}
     </section>
+  );
+}
+
+/** 時刻(HH:mm)。createdAt は日本時間のまま来る(例: 2026-11-20T21:05:33) */
+const timeOf = (createdAt: string) => createdAt.slice(11, 16);
+
+/** 選んだ日の記録。何を・いつ・どれだけ・何問中何問できたかを、新しい順に出す */
+function DayRecords({ day }: { day: WeeklyDay }) {
+  const [items, setItems] = useState<StudyLogItem[] | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    fetchStudyDay(day.date)
+      .then(setItems)
+      .catch(() => setFailed(true));
+  }, [day.date]);
+
+  return (
+    <div className="mt-4 rounded-md border border-slate-200 p-3" aria-label={`${day.label}の記録一覧`} aria-live="polite">
+      <h3 className="mb-2 text-sm font-semibold text-slate-700">
+        {day.label}({day.weekday})の記録
+        {items && items.length > 0 && (
+          <span className="ml-2 text-xs font-normal text-slate-500">
+            {items.length}件・合計 {formatMinutes(items.reduce((sum, i) => sum + i.durationSeconds, 0))}
+          </span>
+        )}
+      </h3>
+      {failed ? (
+        <p className="text-sm text-[#c0392b]">この日の記録を取得できませんでした。</p>
+      ) : items === null ? (
+        <p className="text-sm text-slate-400">読み込み中…</p>
+      ) : items.length === 0 ? (
+        <p className="text-sm text-slate-600">この日は、記録がありません。</p>
+      ) : (
+        <ul className="divide-y divide-slate-100">
+          {items.map((i) => (
+            <li key={i.id} className="flex items-center justify-between gap-3 py-1.5 text-sm">
+              <span className="shrink-0 font-mono text-xs text-slate-400">{timeOf(i.createdAt)}</span>
+              <span className="min-w-0 flex-1 truncate text-slate-900">{TYPE_LABELS[i.type] ?? i.type}</span>
+              <span className="shrink-0 font-mono text-xs text-slate-600">
+                {i.correct !== null && i.total !== null ? `${i.correct}/${i.total}・` : ""}
+                {formatMinutes(i.durationSeconds)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   );
 }
 

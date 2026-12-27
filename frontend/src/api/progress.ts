@@ -53,6 +53,11 @@ export async function fetchStudyHistory() {
   return getJson<StudyLogItem[]>("/api/stats/history", "履歴の取得に失敗しました");
 }
 
+/** 1日分の記録(日本時間の日付 yyyy-MM-dd。新しい順)。ホームの「今週の学習」で、日を選んだときに使う */
+export async function fetchStudyDay(date: string) {
+  return getJson<StudyLogItem[]>(`/api/stats/day?date=${encodeURIComponent(date)}`, "この日の記録の取得に失敗しました");
+}
+
 /** 文法の分野・語彙の品詞・読解/リスニングの設問タイプ別の成績(全期間) */
 export interface WeaknessItem {
   feature: "grammar" | "vocab" | "reading" | "listening";
