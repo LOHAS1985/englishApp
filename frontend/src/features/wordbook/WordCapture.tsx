@@ -25,6 +25,21 @@ export default function WordCapture({ children }: { children: ReactNode }) {
   const [wordInput, setWordInput] = useState("");
   const [notice, setNotice] = useState<Notice | null>(null);
   const [saving, setSaving] = useState(false);
+  const barRef = useRef<HTMLDivElement>(null);
+  const barOpen = pending !== null;
+
+  // 下のバーの高さを CSS 変数に出す。左右に並べた本文(PassageSplit)が、その分だけ高さを縮めるため
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!barOpen || !bar || typeof ResizeObserver === "undefined") return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(() => root.style.setProperty("--word-bar-height", `${bar.offsetHeight}px`));
+    observer.observe(bar);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--word-bar-height");
+    };
+  }, [barOpen]);
 
   useEffect(() => {
     const onSelectionChange = () => {
@@ -83,7 +98,7 @@ export default function WordCapture({ children }: { children: ReactNode }) {
     <>
       <div ref={areaRef}>{children}</div>
       {pending && (
-        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-300 bg-white px-4 py-3 shadow-lg">
+        <div ref={barRef} className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-300 bg-white px-4 py-3 shadow-lg">
           <div className="max-w-[840px] mx-auto mb-3 max-h-[35vh] overflow-y-auto">
             <DictionaryEntries term={toHeadword(wordInput) ?? ""} />
           </div>

@@ -11,6 +11,7 @@ export default function ReadingPractice() {
       feature="reading"
       types={TYPES}
       showTitle
+      splitOnWide
       timedSecondsPerQuestion={READING_SECONDS_PER_QUESTION}
       renderMaterial={(set, result) => (
         <>

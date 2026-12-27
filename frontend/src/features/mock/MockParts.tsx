@@ -4,12 +4,16 @@ import Header from "../../shared/components/Header";
 import { LETTERS } from "../../shared/shuffle";
 
 /** 模試の各画面の枠(ヘッダー・カード・ホームへの戻り) */
-export function MockPage({ children }: { children: ReactNode }) {
+export function MockPage({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
       <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
-        <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+        <div
+          className={`w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8 ${
+            wide ? "lg:max-w-[90rem]" : ""
+          }`}
+        >
           {children}
           <p className="mt-10 text-xs text-slate-400">
             <Link to="/" className="underline">ホームに戻る</Link>

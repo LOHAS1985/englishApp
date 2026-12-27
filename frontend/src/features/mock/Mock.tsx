@@ -13,6 +13,7 @@ import {
 import ListeningPlayer from "../listening/ListeningPlayer";
 import { warmUpListeningAudio } from "../listening/audioPrepare";
 import { MockPage, QuestionBlock, WritingBlock } from "./MockParts";
+import PassageSplit from "../../shared/components/PassageSplit";
 import MockResultView from "./MockResultView";
 import { formatClock, itemKey, MOCK_LABELS, numberOffsets, PART_TITLES, sectionLabel } from "./mockFormat";
 import { clearMockSession, loadMockSession, saveMockSession, type MockSession } from "./mockSession";
@@ -387,7 +388,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
   const readingIsLast = lastSection === "reading";
   const readingLabel = sectionLabel("reading", kind);
   return (
-    <MockPage>
+    <MockPage wide>
       <div className="sticky top-0 z-10 -mx-5 sm:-mx-8 px-5 sm:px-8 py-3 bg-white/95 border-b border-slate-200 flex items-center justify-between mb-6">
         <p className="text-sm font-semibold text-slate-700">
           {readingLabel}(未解答 {unansweredReading} 問)
@@ -409,8 +410,40 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
       <div className="space-y-10">
         {items.map((item, idx) => {
           const heading = idx === 0 || items[idx - 1].type !== item.type ? PART_TITLES[item.type] : null;
+          /** 長文読解は PC の幅で本文と設問を左右に並べる。ほかの問題は、広げたカードの中でもいつもの幅にする */
+          const split = item.feature === "reading" && !!item.passage;
+          const passage = item.passage && (
+            <div
+              className={`mb-4 text-slate-800 whitespace-pre-wrap ${
+                item.feature === "grammar" || item.feature === "vocab"
+                  ? "text-base"
+                  : "font-serif text-[0.9375rem] leading-7 border border-slate-200 rounded-md p-4 bg-slate-50"
+              }`}
+            >
+              {item.passage}
+            </div>
+          );
+          const graphic = item.graphic && (
+            <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
+              {item.graphic}
+            </pre>
+          );
+          const questions = (
+            <div className="space-y-4">
+              {item.questions.map((q, qi) => (
+                <QuestionBlock
+                  key={qi}
+                  no={offsets[idx] + qi + 1}
+                  question={q.question}
+                  choices={q.choices}
+                  value={answers[itemKey(item)]?.[qi] ?? ""}
+                  onChange={(letter) => choose(item, qi, letter)}
+                />
+              ))}
+            </div>
+          );
           return (
-            <div key={itemKey(item)}>
+            <div key={itemKey(item)} className={split ? undefined : "lg:mx-auto lg:max-w-[43.5rem]"}>
               {heading && <h2 className="font-bold text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">{heading}</h2>}
               {item.feature === "writing" ? (
                 <WritingBlock
@@ -422,36 +455,23 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
                   value={answers[itemKey(item)]?.[0] ?? ""}
                   onChange={(text) => writeEssay(item, text)}
                 />
+              ) : split ? (
+                <PassageSplit
+                  belowToolbar
+                  passage={
+                    <>
+                      {passage}
+                      {graphic}
+                    </>
+                  }
+                >
+                  {questions}
+                </PassageSplit>
               ) : (
                 <>
-                  {item.passage && (
-                    <div
-                      className={`mb-4 text-slate-800 whitespace-pre-wrap ${
-                        item.feature === "grammar" || item.feature === "vocab"
-                          ? "text-base"
-                          : "font-serif text-[0.9375rem] leading-7 border border-slate-200 rounded-md p-4 bg-slate-50"
-                      }`}
-                    >
-                      {item.passage}
-                    </div>
-                  )}
-                  {item.graphic && (
-                    <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
-                      {item.graphic}
-                    </pre>
-                  )}
-                  <div className="space-y-4">
-                    {item.questions.map((q, qi) => (
-                      <QuestionBlock
-                        key={qi}
-                        no={offsets[idx] + qi + 1}
-                        question={q.question}
-                        choices={q.choices}
-                        value={answers[itemKey(item)]?.[qi] ?? ""}
-                        onChange={(letter) => choose(item, qi, letter)}
-                      />
-                    ))}
-                  </div>
+                  {passage}
+                  {graphic}
+                  {questions}
                 </>
               )}
             </div>

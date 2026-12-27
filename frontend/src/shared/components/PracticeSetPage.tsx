@@ -17,6 +17,7 @@ import QuestionNumber from "./QuestionNumber";
 import NextButton from "./NextButton";
 import SessionSummary from "./SessionSummary";
 import EndButton from "./EndButton";
+import PassageSplit from "./PassageSplit";
 import { useSessionXp } from "../useSessionXp";
 import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
@@ -50,6 +51,8 @@ interface PracticeSetPageProps {
   showTitle: boolean;
   /** 時間制限モードを出すとき、1問あたりの目安の秒数(読解だけ。リスニングは音声の長さで決まるので出さない) */
   timedSecondsPerQuestion?: number;
+  /** PC の幅で、教材(読解の本文)を左、設問を右に並べる */
+  splitOnWide?: boolean;
   /** 設問の上に表示する教材(読解の本文、リスニングの再生ボタンなど) */
   renderMaterial: (set: QuestionSetView, result: SetAnswerResult | null) => ReactNode;
   /** 解答後に、設問ごとに表示する教材(TOEIC Part 2 の各問題の台本など) */
@@ -71,6 +74,7 @@ export default function PracticeSetPage({
   types,
   showTitle,
   timedSecondsPerQuestion,
+  splitOnWide = false,
   renderMaterial,
   renderQuestionNote,
   revealText,
@@ -158,6 +162,8 @@ export default function PracticeSetPage({
 
   // 「次の問題」用。表示中のセットは候補から外す
   const loadNext = async () => {
+    // 左右に並べる画面では、ページの位置も先頭に戻す(下まで送ったままだと、次の本文の上が切れて見える)
+    if (splitOnWide && window.matchMedia?.("(min-width: 1024px)").matches) window.scrollTo(0, 0);
     setLoading(true);
     const prefetched = nextRef.current?.key === nextKey ? nextRef.current.promise : null;
     nextRef.current = null;
@@ -252,11 +258,17 @@ export default function PracticeSetPage({
     setFinished(false);
     if (result) void loadNext();
   };
+  /** 左右に並べる画面は、問題を出している間だけカードを広げる(まとめやエラーの文は、いつもの幅) */
+  const wide = splitOnWide && !finished && !error;
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
-      <div className="flex justify-center px-4 py-8 sm:px-5 sm:py-12">
-        <div className="w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8">
+      <div className={`flex justify-center px-4 py-8 sm:px-5 sm:py-12 ${wide ? "lg:py-4" : ""}`}>
+        <div
+          className={`w-full max-w-[47.5rem] question-card bg-white border border-slate-200 rounded-md p-5 sm:p-8 ${
+            wide ? "lg:max-w-[90rem] lg:p-6" : ""
+          }`}
+        >
           <div className="mb-4">
             <button onClick={() => navigate("/")} className="text-sm text-[#2463a8] hover:underline">
               ← ホームへ戻る
@@ -308,12 +320,6 @@ export default function PracticeSetPage({
                 </figure>
               )}
 
-              {set.graphic && (
-                <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
-                  {set.graphic}
-                </pre>
-              )}
-
               {timedSecondsPerQuestion !== undefined && (
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   {timed && result && timedSummary ? (
@@ -345,96 +351,121 @@ export default function PracticeSetPage({
                 </div>
               )}
 
-              {renderMaterial(set, result)}
-
-              <div className="space-y-5 mt-6">
-                {set.questions.map((q, qi) => {
-                  const r = result?.results[qi];
-                  const qOrder = order[qi] ?? q.choices.map((_, i) => i);
-                  const revealed = result ? revealText?.(set, result, qi) : null;
-                  // 正解・選択は元の記号なので、画面上の記号に読み替えて表示する
-                  const toDisplay = (original: string) =>
-                    LETTERS[qOrder.indexOf(LETTERS.indexOf(original))];
-                  return (
-                    <div key={qi} className="border border-slate-200 rounded-md p-4">
-                      <p className="text-sm font-semibold text-slate-900 mb-3">
-                        {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
-                        {q.question || revealed?.question ? `Q${qi + 1}. ${q.question || revealed?.question}` : `No. ${qi + 1}`}
-                      </p>
-                      <div className="space-y-2" role="group" aria-label={`設問${qi + 1}の選択肢`}>
-                        {qOrder.map((originalIndex, ci) => {
-                          const letter = LETTERS[ci];
-                          const original = LETTERS[originalIndex];
-                          const choice = q.choices[originalIndex];
-                          const isSelected = answers[qi] === original;
-                          let style = isSelected
-                            ? "border-[#8fae4e] bg-[#f2f7ea]"
-                            : "border-slate-200 hover:border-[#8fae4e]";
-                          if (r) {
-                            if (original === r.answer) style = "border-[#8fae4e] bg-[#f2f7ea]";
-                            else if (isSelected) style = "border-[#c0392b] bg-[#fbeceb]";
-                            else style = "border-slate-200 opacity-60";
-                          }
-                          return (
-                            <button
-                              key={letter}
-                              disabled={!!result}
-                              aria-pressed={isSelected}
-                              onClick={() =>
-                                setAnswers((prev) => prev.map((a, i) => (i === qi ? original : a)))
-                              }
-                              className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${style}`}
-                            >
-                              <span className="font-mono font-semibold mr-2">({letter})</span>
-                              {choice || revealed?.choices?.[originalIndex]}
-                              {/* 正誤を色だけで伝えないよう、文字でも示す */}
-                              {r && original === r.answer && (
-                                <span className="ml-2 text-xs font-semibold text-[#6a8a3e]">✓ 正解</span>
-                              )}
-                              {r && isSelected && original !== r.answer && (
-                                <span className="ml-2 text-xs font-semibold text-[#c0392b]">✕ あなたの選択</span>
-                              )}
-                            </button>
-                          );
-                        })}
-                      </div>
-                      {r && (
-                        <div className="mt-3 text-sm leading-relaxed" role="status" aria-live="polite">
-                          <p className={`font-semibold ${r.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
-                            {r.correct ? "正解" : `不正解(正解: ${toDisplay(r.answer)})`}
+              {(() => {
+                const material = (
+                  <>
+                  {set.graphic && (
+                    <pre className="text-xs sm:text-sm font-mono text-slate-800 bg-white border border-slate-300 rounded p-3 mb-4 overflow-x-auto">
+                      {set.graphic}
+                    </pre>
+                  )}
+                    {renderMaterial(set, result)}
+                  </>
+                );
+                const answerArea = (
+                  <>
+                  <div className={`space-y-5 mt-6 ${splitOnWide ? "lg:mt-0" : ""}`}>
+                    {set.questions.map((q, qi) => {
+                      const r = result?.results[qi];
+                      const qOrder = order[qi] ?? q.choices.map((_, i) => i);
+                      const revealed = result ? revealText?.(set, result, qi) : null;
+                      // 正解・選択は元の記号なので、画面上の記号に読み替えて表示する
+                      const toDisplay = (original: string) =>
+                        LETTERS[qOrder.indexOf(LETTERS.indexOf(original))];
+                      return (
+                        <div key={qi} className="border border-slate-200 rounded-md p-4">
+                          <p className="text-sm font-semibold text-slate-900 mb-3">
+                            {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
+                            {q.question || revealed?.question ? `Q${qi + 1}. ${q.question || revealed?.question}` : `No. ${qi + 1}`}
                           </p>
-                          <p className="text-slate-600 mt-1">{r.explanation}</p>
+                          <div className="space-y-2" role="group" aria-label={`設問${qi + 1}の選択肢`}>
+                            {qOrder.map((originalIndex, ci) => {
+                              const letter = LETTERS[ci];
+                              const original = LETTERS[originalIndex];
+                              const choice = q.choices[originalIndex];
+                              const isSelected = answers[qi] === original;
+                              let style = isSelected
+                                ? "border-[#8fae4e] bg-[#f2f7ea]"
+                                : "border-slate-200 hover:border-[#8fae4e]";
+                              if (r) {
+                                if (original === r.answer) style = "border-[#8fae4e] bg-[#f2f7ea]";
+                                else if (isSelected) style = "border-[#c0392b] bg-[#fbeceb]";
+                                else style = "border-slate-200 opacity-60";
+                              }
+                              return (
+                                <button
+                                  key={letter}
+                                  disabled={!!result}
+                                  aria-pressed={isSelected}
+                                  onClick={() =>
+                                    setAnswers((prev) => prev.map((a, i) => (i === qi ? original : a)))
+                                  }
+                                  className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${style}`}
+                                >
+                                  <span className="font-mono font-semibold mr-2">({letter})</span>
+                                  {choice || revealed?.choices?.[originalIndex]}
+                                  {/* 正誤を色だけで伝えないよう、文字でも示す */}
+                                  {r && original === r.answer && (
+                                    <span className="ml-2 text-xs font-semibold text-[#6a8a3e]">✓ 正解</span>
+                                  )}
+                                  {r && isSelected && original !== r.answer && (
+                                    <span className="ml-2 text-xs font-semibold text-[#c0392b]">✕ あなたの選択</span>
+                                  )}
+                                </button>
+                              );
+                            })}
+                          </div>
+                          {r && (
+                            <div className="mt-3 text-sm leading-relaxed" role="status" aria-live="polite">
+                              <p className={`font-semibold ${r.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
+                                {r.correct ? "正解" : `不正解(正解: ${toDisplay(r.answer)})`}
+                              </p>
+                              <p className="text-slate-600 mt-1">{r.explanation}</p>
+                            </div>
+                          )}
+                          {result && renderQuestionNote?.(set, result, qi)}
                         </div>
-                      )}
-                      {result && renderQuestionNote?.(set, result, qi)}
-                    </div>
-                  );
-                })}
-              </div>
-
-              {!result && (
-                <button
-                  onClick={handleSubmit}
-                  disabled={!allAnswered || submitting}
-                  className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
-                             hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
-                >
-                  {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
-                </button>
-              )}
-
-              {result && (
-                <div className="mt-6">
-                  <p className="font-mono text-lg font-semibold text-slate-900 mb-4">
-                    {result.score} / {result.total}
-                  </p>
-                  {renderAfterAnswer?.(set, result)}
-                  <div className="flex flex-wrap gap-3">
-                    <NextButton buttonRef={nextButtonRef} onClick={loadNext} />
-                    <EndButton onClick={handleEnd} />
+                      );
+                    })}
                   </div>
-                </div>
-              )}
+
+                  {!result && (
+                    <button
+                      onClick={handleSubmit}
+                      disabled={!allAnswered || submitting}
+                      className="mt-6 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
+                                 hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
+                    >
+                      {submitting ? "採点中…" : allAnswered ? "解答する" : "すべての設問に答えてください"}
+                    </button>
+                  )}
+
+                  {result && (
+                    <div className="mt-6">
+                      <p className="font-mono text-lg font-semibold text-slate-900 mb-4">
+                        {result.score} / {result.total}
+                      </p>
+                      {renderAfterAnswer?.(set, result)}
+                      <div className="flex flex-wrap gap-3">
+                        <NextButton buttonRef={nextButtonRef} onClick={loadNext} />
+                        <EndButton onClick={handleEnd} />
+                      </div>
+                    </div>
+                  )}
+                  </>
+                );
+                // key はセットごとに変え、次の問題で本文のスクロール位置が先頭に戻るようにする
+                return splitOnWide ? (
+                  <PassageSplit key={set.id} passage={material}>
+                    {answerArea}
+                  </PassageSplit>
+                ) : (
+                  <>
+                    {material}
+                    {answerArea}
+                  </>
+                );
+              })()}
             </div>
           )}
         </div>
