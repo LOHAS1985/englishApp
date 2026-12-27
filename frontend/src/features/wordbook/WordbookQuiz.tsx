@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import Otter from "../../shared/components/Otter";
 import { otterMoodFor } from "../../shared/otterMood";
 import { useNavigate, useSearchParams } from "react-router-dom";
@@ -168,6 +168,13 @@ export default function WordbookQuiz() {
 
   const reveal = () => submit("", { reveal: true });
 
+  /** 何も入力していない入力欄で Enter を押したら「答えを見る」(回答のボタンは空のあいだ押せず、Enter では送信されないため) */
+  const onInputKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter" || e.repeat || e.nativeEvent.isComposing || typed.trim() !== "") return;
+    e.preventDefault();
+    void reveal();
+  };
+
   const revealButton = !result && (
     <button
       type="button"
@@ -210,7 +217,7 @@ export default function WordbookQuiz() {
     }
   };
 
-  // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)。解答後は 1〜4 で色
+  // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)。Enter は答えを見る(解答前)・次の問題(解答後)。解答後は 1〜4 で色
   const keyActions = useRef<QuizKeyActions>({});
   useEffect(() => {
     keyActions.current = {
@@ -219,8 +226,10 @@ export default function WordbookQuiz() {
         const choice = question.data.choices[index];
         if (choice !== undefined) void answerChoice(choice);
       },
+      // Enter: 解答前は「答えを見る」、解答後は次の問題
       onEnter: () => {
         if (result) void nextQuestion();
+        else void reveal();
       },
       // 解答後は 1〜4 で色を切り替える(色のボタンと同じ並び: 無色・赤・黄・青)
       onNumber: (n) => {
@@ -331,6 +340,7 @@ export default function WordbookQuiz() {
                     aria-label="英単語"
                     value={typed}
                     onChange={(e) => setTyped(e.target.value)}
+                    onKeyDown={onInputKeyDown}
                     disabled={submitting}
                     autoCapitalize="none"
                     autoCorrect="off"

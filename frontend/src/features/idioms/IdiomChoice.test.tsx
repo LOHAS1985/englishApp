@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -94,6 +94,26 @@ describe("イディオムの4択(読み上げとキー操作)", () => {
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
     await user.keyboard("{Enter}");
     expect(screen.queryByRole("status")).toBeNull();
+  });
+});
+
+describe("イディオムの4択(Enter で答えを見る)", () => {
+  it("解答前に Enter で答えを見て(空の答えで記録)、もう一度 Enter で次の問題へ進む。押しっぱなしでは動かない", async () => {
+    open();
+    const user = userEvent.setup();
+    await screen.findAllByText(/^(come up with|put off|carry out|give up)$/);
+    fireEvent.keyDown(window, { key: "Enter", repeat: true });
+    expect(vi.mocked(api.recordIdiomChoice)).not.toHaveBeenCalled();
+
+    await user.keyboard("{Enter}");
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledWith(expect.any(String), "", expect.any(Number));
+    expect(screen.getByRole("status")).toBeTruthy();
+    expect(screen.queryByText("✗ 不正解")).toBeNull();
+
+    await user.keyboard("{Enter}");
+    expect(screen.queryByRole("status")).toBeNull();
+    expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
   });
 });
 

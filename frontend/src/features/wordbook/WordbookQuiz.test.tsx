@@ -336,6 +336,40 @@ describe("単語帳: 答えを見る", () => {
     expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
   });
 
+  it("Enter キーでも答えを見られる(4択はどこにも触れずに、穴埋めは空の入力欄で)", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce(question(1, "defer"))
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(submitWordbookChoice).mockResolvedValue({ ...RESULT, correct: false });
+    renderQuiz();
+    await screen.findByText("defer");
+    await userEvent.keyboard("{Enter}");
+    expect(vi.mocked(submitWordbookChoice).mock.calls[0]?.slice(0, 2)).toEqual([1, ""]);
+    expect(await screen.findByRole("button", { name: "次の問題" })).toBeTruthy();
+    cleanup();
+
+    vi.mocked(fetchWordbookFill)
+      .mockResolvedValueOnce({
+        wordId: 3,
+        sentence: "Attendance is _____ for all new employees.",
+        translation: "出席は、すべての新入社員に義務づけられている。",
+        hint: "m________ (9文字)",
+        level: null,
+      })
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(submitWordbookFill).mockReset().mockResolvedValue({ ...RESULT, correct: false, word: "mandatory", meaningJa: "義務的な", correctAnswer: "mandatory" });
+    render(
+      <MemoryRouter initialEntries={["/wordbook/quiz?type=fill"]}>
+        <WordbookQuiz />
+      </MemoryRouter>,
+    );
+    await screen.findByText("Attendance is _____ for all new employees.");
+    await userEvent.click(screen.getByRole("textbox", { name: "英単語" }));
+    await userEvent.keyboard("{Enter}");
+    expect(vi.mocked(submitWordbookFill).mock.calls[0]?.slice(0, 2)).toEqual([3, ""]);
+    expect(await screen.findByRole("button", { name: "次の問題" })).toBeTruthy();
+  });
+
   it("4択も、選ばずに答えを見られる", async () => {
     vi.mocked(fetchWordbookChoice)
       .mockResolvedValueOnce(question(1, "defer"))

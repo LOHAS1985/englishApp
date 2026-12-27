@@ -85,6 +85,26 @@ describe("イディオムの穴埋め", () => {
     expect(vi.mocked(api.recordIdiomFill)).toHaveBeenCalledWith("i003", "", expect.any(Number));
   });
 
+  it("何も入力していない入力欄で Enter を押すと答えを見る。入力があれば回答する", async () => {
+    open();
+    const user = userEvent.setup();
+    const box = await screen.findByRole("textbox", { name: "空欄に入る語句" });
+    await user.type(box, "came up with{Enter}");
+    expect(vi.mocked(api.recordIdiomFill)).toHaveBeenCalledWith("i003", "came up with", expect.any(Number));
+    expect(screen.getByText("✓ 正解")).toBeTruthy();
+  });
+
+  it("空の入力欄で Enter を押すと、不正解とは出さず答えを出す", async () => {
+    open();
+    const user = userEvent.setup();
+    await user.click(await screen.findByRole("textbox", { name: "空欄に入る語句" }));
+    await user.keyboard("{Enter}");
+
+    expect(vi.mocked(api.recordIdiomFill)).toHaveBeenCalledWith("i003", "", expect.any(Number));
+    expect(screen.queryByText("✗ 不正解")).toBeNull();
+    expect(screen.getByRole("button", { name: "次の問題" })).toBeTruthy();
+  });
+
   it("出せるイディオムをすべて出したら、ホームに戻るよう案内する", async () => {
     open();
     const user = userEvent.setup();

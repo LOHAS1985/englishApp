@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { loadIdioms, recordIdiomFill, type Idiom } from "../../api/client";
 import QuestionNumber from "../../shared/components/QuestionNumber";
@@ -116,6 +116,13 @@ export default function IdiomFill() {
     if (typed.trim() !== "") submit(typed, false);
   };
 
+  /** 何も入力していない入力欄で Enter を押したら「答えを見る」(回答のボタンは空のあいだ押せず、Enter では送信されないため) */
+  const onInputKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter" || e.repeat || e.nativeEvent.isComposing || typed.trim() !== "") return;
+    e.preventDefault();
+    submit("", true);
+  };
+
   const blank = current ? splitAtBlank(current.example) : null;
 
   return (
@@ -185,6 +192,7 @@ export default function IdiomFill() {
                     aria-label="空欄に入る語句"
                     value={typed}
                     onChange={(e) => setTyped(e.target.value)}
+                    onKeyDown={onInputKeyDown}
                     autoCapitalize="none"
                     autoCorrect="off"
                     className="flex-1 min-w-[10rem] border border-slate-300 rounded px-4 py-3 text-base"

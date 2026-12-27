@@ -106,7 +106,7 @@ export default function IdiomChoice() {
     setResult({ correct, picked: pickedId, revealed });
   };
 
-  // キーボード: 1〜4 / A〜D で選択、解答後は Enter で次の問題(単語帳の4択と同じ)
+  // キーボード: 1〜4 / A〜D で選択、Enter で答えを見る(解答前)・次の問題(解答後)。単語帳の4択と同じ
   const keyActions = useRef<QuizKeyActions>({});
   useEffect(() => {
     keyActions.current = {
@@ -114,8 +114,13 @@ export default function IdiomChoice() {
         const option = options[index];
         if (option) submit(option.id);
       },
+      // Enter: 解答前は「答えを見る」、解答後は次の問題
       onEnter: () => {
-        if (result && idioms) show(idioms);
+        if (result) {
+          if (idioms) show(idioms);
+        } else {
+          submit("", true);
+        }
       },
       // 解答後は 1〜4 で色を切り替える(単語帳と同じ)
       onNumber: (n) => {

@@ -3,7 +3,7 @@ import { useEffect, type RefObject } from "react";
 /**
  * 問題画面のキーボード操作。
  * - 1〜9 / a〜z で選択肢を選ぶ(1 = A、2 = B …。選択肢の数を超えるキーは無視する)
- * - Enter で「解答する」「次の問題」
+ * - Enter で「答えを見る」「次の問題」
  * - 数字キーを選択肢より先に受け取る処理(onNumber)。単語帳・イディオムの解答後の色の切り替えに使う
  */
 
@@ -25,7 +25,7 @@ export function isTypingTarget(target: EventTarget | null): boolean {
 export interface QuizKeyActions {
   /** 選択肢のキー。index は 0 始まりの表示順 */
   onChoice?: (index: number) => void;
-  /** Enter。ボタンにフォーカスがあるときは、そのボタン自身の動作に任せるので呼ばれない */
+  /** Enter(押しっぱなしの繰り返しは除く)。ボタンにフォーカスがあるときは、そのボタン自身の動作に任せるので呼ばれない */
   onEnter?: () => void;
   /** 1〜9 の数字キー。true を返したら処理済みとして、onChoice には渡さない */
   onNumber?: (n: number) => boolean;
@@ -41,6 +41,8 @@ export function useQuizKeys(enabled: boolean, actions: RefObject<QuizKeyActions>
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing || isTypingTarget(e.target)) return;
       if (e.key === "Enter") {
+        // 押しっぱなしの繰り返しでは動かさない(「答えを見る」が続けて動き、問題を飛ばしてしまうため)
+        if (e.repeat) return;
         // ボタンで Enter を押したときは、そのボタンのクリックが動くので二重に動かさない
         if (e.target instanceof HTMLElement && ["BUTTON", "A", "SUMMARY"].includes(e.target.tagName)) return;
         const onEnter = actions.current.onEnter;
