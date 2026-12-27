@@ -62,10 +62,15 @@ describe("Dictation", () => {
     expect(play).toHaveBeenLastCalledWith(expect.stringContaining("l0001.mp3"), 0, 1.25, 1, "Hi, Daniel.");
     expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
 
-    await user.type(screen.getByLabelText("聞こえた英文"), "hi{Enter}"); // 名前(Daniel)は書かなくても採点しない
+    // 採点しない語(名前の Daniel)は、回答欄に最初から入っている。それだけでは答え合わせできない
+    const input = screen.getByLabelText<HTMLInputElement>("聞こえた英文");
+    expect(input.value).toBe("Daniel ");
+    expect((screen.getByRole("button", { name: "答え合わせ" }) as HTMLButtonElement).disabled).toBe(true);
+    await user.type(input, "hi{Enter}");
     expect(screen.getByText("✓ 全部書き取れました")).toBeTruthy();
-    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi", 1, expect.any(Number));
-    expect(screen.getByText("Daniel")).toBeTruthy();
+    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "Daniel hi", 1, expect.any(Number));
+    // 英文と、あなたの答えの両方に出る(どちらも採点しない語として灰色)
+    expect(screen.getAllByText("Daniel")).toHaveLength(2);
 
     await user.click(screen.getByRole("button", { name: "次の文" }));
     expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 1, set.sentences[1].text);
@@ -76,6 +81,8 @@ describe("Dictation", () => {
     expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 0.75, set.sentences[1].text);
     expect(screen.getByText("再生 2 回")).toBeTruthy();
 
+    // 採点しない語が無い文は、回答欄が空から始まる
+    expect(screen.getByLabelText<HTMLInputElement>("聞こえた英文").value).toBe("");
     await user.type(screen.getByLabelText("聞こえた英文"), "they have the quarter review then");
     await user.click(screen.getByRole("button", { name: "答え合わせ" }));
     expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();

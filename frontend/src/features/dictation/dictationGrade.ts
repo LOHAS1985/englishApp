@@ -63,6 +63,19 @@ function isSkipped(token: Token, names: ReadonlySet<string>): boolean {
 }
 
 /**
+ * 回答欄に最初から入れておく文字列。英文のうち採点しない語(人名・会社名・地名・数・略語・言いよどみなど)を、
+ * 英文の順に空白で並べ、最後に空白を足す(続けて書き取れるように)。採点しない語が無ければ空。
+ * 採点は採点しない語を英文からも答えからも除くので、語の位置は点に影響しない。
+ */
+export function skippedPrefill(expectedText: string, names: readonly string[] = []): string {
+  const skip = new Set(names);
+  const words = tokens(expectedText)
+    .filter((t) => isSkipped(t, skip))
+    .map((t) => t.display);
+  return words.length > 0 ? `${words.join(" ")} ` : "";
+}
+
+/**
  * 英文と書き取った文を比べる。names(採点しない語。人名・会社名・地名)は、英文からも書き取った文からも除いて数える。
  * バックエンドの DictationGrader と同じ規則。
  */

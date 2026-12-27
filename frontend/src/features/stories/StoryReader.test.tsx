@@ -143,9 +143,9 @@ describe("理解確認", () => {
     const user = userEvent.setup();
     renderReader();
     await screen.findByText("Part 1 first paragraph.");
-    expect(screen.getByText("未回答の 2 問は、不正解として数えます")).toBeTruthy();
+    // 未回答の数の案内は出さない
+    expect(screen.queryByText(/不正解として数えます/)).toBeNull();
     await user.click(screen.getByRole("button", { name: /\(B\)Bob/ }));
-    expect(screen.getByText("未回答の 1 問は、不正解として数えます")).toBeTruthy();
     await user.click(screen.getByRole("button", { name: "解答する" }));
 
     // 1問目は正解、2問目は未回答(不正解)

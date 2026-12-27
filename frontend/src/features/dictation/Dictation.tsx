@@ -24,6 +24,7 @@ import {
   isAllCorrect,
   missedWords,
   pickSet,
+  skippedPrefill,
   type DictationGroupKey,
   type Graded,
 } from "./dictationGrade";
@@ -58,6 +59,9 @@ export default function Dictation() {
   const { play } = useSegmentAudio();
 
   const sentence = set?.sentences[index] ?? null;
+  /** 採点しない語は、回答欄に最初から入れてある。それだけでは、書き取ったことにしない */
+  const prefill = set && sentence ? skippedPrefill(sentence.text, set.names) : "";
+  const nothingTyped = !typed.trim() || typed.trim() === prefill.trim();
   const setDone = !!set && !!graded && index === set.sentences.length - 1;
 
   useEffect(
@@ -86,9 +90,9 @@ export default function Dictation() {
   const startSentence = (s: DictationSet, i: number) => {
     timerRef.current?.stop();
     timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
-    setTyped("");
-    setGraded(null);
     const target = s.sentences[i];
+    setTyped(skippedPrefill(target.text, s.names));
+    setGraded(null);
     play(pregeneratedAudioUrl(s.setId), target.start, target.end, slow ? SLOW_RATE : 1, target.text);
     setPlays(1);
   };
@@ -125,13 +129,19 @@ export default function Dictation() {
 
   // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
   useEffect(() => {
-    if (graded) nextButtonRef.current?.focus();
-    else if (set) inputRef.current?.focus();
+    if (graded) {
+      nextButtonRef.current?.focus();
+    } else if (set) {
+      const input = inputRef.current;
+      input?.focus();
+      // 最初から入れてある語の後ろから書き始められるよう、カーソルを末尾に置く
+      input?.setSelectionRange(input.value.length, input.value.length);
+    }
   }, [graded, set, index]);
 
   const submit = (e?: FormEvent) => {
     e?.preventDefault();
-    if (!set || !sentence || graded || !typed.trim()) return;
+    if (!set || !sentence || graded || nothingTyped) return;
     const g = grade(sentence.text, typed, set.names);
     const seconds = timerRef.current?.stop() ?? 0;
     recordDictation(set.setId, index, typed.trim(), plays, seconds);
@@ -227,7 +237,7 @@ export default function Dictation() {
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
                 <span className="basis-full text-xs text-slate-500">
-                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点しません。
+                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
                 </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
@@ -256,7 +266,7 @@ export default function Dictation() {
                 {!graded && (
                   <button
                     type="submit"
-                    disabled={!typed.trim()}
+                    disabled={nothingTyped}
                     className="mt-3 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:opacity-50 transition-colors"
                   >
                     答え合わせ

@@ -113,8 +113,6 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
 
   const allJa = current.paragraphs.every((_, i) => shownJa[i]);
   const nextPart = story.parts.find((p) => p.no === partNo + 1)?.no ?? null;
-  /** 答えていない設問の数。分からない設問があっても解答できる(未回答は不正解として数える) */
-  const unanswered = current.questions.filter((_, i) => !answers[i]).length;
 
   const setBookmark = (paragraph: number) => {
     movedBookmark.current = true;
@@ -272,7 +270,6 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
             >
               解答する
             </button>
-            {unanswered > 0 && <span className="text-xs text-slate-500">未回答の {unanswered} 問は、不正解として数えます</span>}
           </div>
         ) : (
           <div className="mt-6">

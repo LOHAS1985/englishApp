@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { DictationHistoryItem, DictationSet } from "../../api/dictation";
-import { grade, isAllCorrect, missedWords, pickSet, tokens } from "./dictationGrade";
+import { grade, isAllCorrect, missedWords, pickSet, skippedPrefill, tokens } from "./dictationGrade";
 
 // バックエンドの DictationGraderTests と同じ例
 describe("grade", () => {
@@ -68,6 +68,17 @@ describe("missedWords", () => {
     const list = missedWords([h("I can't go.", "I go"), h("We can't stay.", "we stay"), h("Go now.", "go")]);
     expect(list[0]).toEqual({ word: "can't", count: 2 });
     expect(list).toContainEqual({ word: "now", count: 1 });
+  });
+
+  it("採点しない語は、英文の順に回答欄へ入れておく文字列にする(無ければ空)", () => {
+    // 名前・数・略語・言いよどみ・1文字を、英文の語の形のまま並べる。最後に空白を足す
+    expect(skippedPrefill("Hi, Daniel.", ["daniel"])).toBe("Daniel ");
+    expect(skippedPrefill("Hmm, call Daniel at 3 p.m. in Room B.", ["daniel"])).toBe("Hmm Daniel 3 p.m B ");
+    expect(skippedPrefill("They have their quarterly review then.", ["daniel"])).toBe("");
+    // 入れた語は採点しない(回答欄に入っていても、英文の語の数にも正答にも数えない)
+    const g = grade("Hi, Daniel.", `${skippedPrefill("Hi, Daniel.", ["daniel"])}hi`, ["daniel"]);
+    expect(g).toMatchObject({ correctWords: 1, totalWords: 1 });
+    expect(isAllCorrect(g)).toBe(true);
   });
 
   it("採点しない語(名前)は数えない", () => {

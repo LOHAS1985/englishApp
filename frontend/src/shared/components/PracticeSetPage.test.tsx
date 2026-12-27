@@ -46,10 +46,10 @@ describe("セット問題: 答えていない設問があっても解答でき�
     await screen.findByText("Q1. Question of l0003");
     const submit = screen.getByRole("button", { name: "解答する" }) as HTMLButtonElement;
     expect(submit.disabled).toBe(false);
-    expect(screen.getByText("未回答の 2 問は、不正解として数えます")).toBeTruthy();
+    // 未回答の数の案内は出さない
+    expect(screen.queryByText(/不正解として数えます/)).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    expect(screen.getByText("未回答の 1 問は、不正解として数えます")).toBeTruthy();
     await userEvent.click(submit);
 
     // 答えた設問は記号、答えていない設問は空の文字列で送る

@@ -249,10 +249,10 @@ test.describe("物語", () => {
     expect((await bookmark).postDataJSON()).toEqual({ partNo: 1, paragraphNo: 1 });
     await expect(page.getByRole("button", { name: "2段落目にしおりを付ける" })).toHaveAttribute("aria-pressed", "true");
 
-    // 理解確認(3問)。答えていない設問があっても「解答する」は押せ、未回答の数を案内する
+    // 理解確認(3問)。答えていない設問があっても「解答する」は押せる(未回答の数の案内は出さない)
     const submit = page.getByRole("button", { name: "解答する" });
     await expect(submit).toBeEnabled();
-    await expect(page.getByText("未回答の 3 問は、不正解として数えます")).toBeVisible();
+    await expect(page.getByText(/不正解として数えます/)).toHaveCount(0);
     for (let q = 0; q < 3; q++) {
       await page.getByRole("button", { name: /^\(A\)/ }).nth(q).click();
     }
