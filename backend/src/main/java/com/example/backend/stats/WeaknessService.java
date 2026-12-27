@@ -73,9 +73,9 @@ public class WeaknessService {
 
   private List<WeaknessItem> compute(Long userId) {
     List<TaggedAnswer> answers = new ArrayList<>();
-    grammarRecordRepository.findByUserIdOrderByIdDesc(userId).forEach(r -> grammarBank.findById(r.getQuestionId())
+    grammarRecordRepository.answersNewestFirst(userId).forEach(r -> grammarBank.findById(r.questionId())
         .ifPresent(q -> answers.add(new TaggedAnswer("grammar", "toeic-part5",
-            QuestionTags.grammarCategory(q.point()), r.isCorrect()))));
+            QuestionTags.grammarCategory(q.point()), r.correct()))));
     for (PracticeRecord r : practiceRecordRepository.findByUserIdAndFeatureOrderByIdDesc(userId, "vocab")) {
       vocabBank.findById(r.getItemId()).map(ChoiceQuestion::point).ifPresent(point -> answers.add(
           new TaggedAnswer("vocab", "vocab", QuestionTags.vocabCategory(point), Boolean.TRUE.equals(r.getCorrect()))));

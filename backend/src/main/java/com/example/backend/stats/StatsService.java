@@ -1,5 +1,7 @@
 package com.example.backend.stats;
 
+import com.example.backend.common.SignatureCache;
+import com.example.backend.common.TableSignature;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.review.ReviewService;
 import com.example.backend.review.ReviewService.ReviewSummary;
@@ -34,6 +36,11 @@ public class StatsService {
   private final StudyLogRepository repository;
   private final CurrentUserProvider currentUserProvider;
   private final ReviewService reviewService;
+  /**
+   * 直近30日の学習ログ。ホーム・マイページが開くたびに呼ぶので、ログが増える(か日付が変わる)までは読み直さない
+   * (毎回読むと、外部 DB の転送量を使う)。中のログは読むだけに使い、変えないこと
+   */
+  private final SignatureCache<List<StudyLog>> logsCache = new SignatureCache<>();
 
   public StatsService(StudyLogRepository repository, CurrentUserProvider currentUserProvider,
       ReviewService reviewService) {
@@ -48,8 +55,13 @@ public class StatsService {
 
   public StatsSummary summary() {
     LocalDate today = LocalDate.now(StudyLogService.JST);
-    List<StudyLog> logs = repository.findByUserIdAndCreatedAtGreaterThanEqual(
-        currentUserProvider.getCurrentUserId(), today.minusDays(29).atStartOfDay());
+    Long userId = currentUserProvider.getCurrentUserId();
+    // 印を先に読んでから学習ログを読む(読む間にログが増えても、次の呼び出しで印が変わって読み直される)。
+    // 直近30日の範囲は日付で変わるので、印に今日の日付も入れる。復習の件数は毎回読む(学習ログとは別の表)
+    TableSignature signature = repository.signature(userId);
+    List<StudyLog> logs = logsCache.get(List.of(userId, today, signature.getCount(), signature.getMaxId()),
+        () -> List.copyOf(repository.findByUserIdAndCreatedAtGreaterThanEqual(userId,
+            today.minusDays(29).atStartOfDay())));
     return summarize(logs, today, reviewService.summary());
   }
 

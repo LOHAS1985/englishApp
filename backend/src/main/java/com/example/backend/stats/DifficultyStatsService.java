@@ -70,9 +70,9 @@ public class DifficultyStatsService {
 
     Tally grammar = new Tally();
     grammarBank.all().forEach(q -> grammar.question("toeic-part5", grammarBank.difficulty(q.id())));
-    for (var r : grammarRecordRepository.findByUserIdOrderByIdDesc(userId)) {
-      if (r.getQuestionId() != null && grammarBank.findById(r.getQuestionId()).isPresent()) {
-        grammar.answer("toeic-part5", grammarBank.difficulty(r.getQuestionId()), r.isCorrect());
+    for (var r : grammarRecordRepository.answersNewestFirst(userId)) {
+      if (r.questionId() != null && grammarBank.findById(r.questionId()).isPresent()) {
+        grammar.answer("toeic-part5", grammarBank.difficulty(r.questionId()), r.correct());
       } else {
         uncounted++;
       }

@@ -55,5 +55,8 @@ class GrammarAnswerTests {
         grammarRecords.findAll().get(0).getUserId()).get(0);
     assertThat(saved.getSelectedChoice()).isEqualTo(q.answer());
     assertThat(saved.isCorrect()).isTrue();
+    // 全件を読む集計は、問題ID・正誤の2列だけを新しい順に読む(問題文・解説は読まない)
+    assertThat(grammarRecords.answersNewestFirst(saved.getUserId()).get(0))
+        .isEqualTo(new GrammarAnswer(id, true));
   }
 }

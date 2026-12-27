@@ -59,9 +59,9 @@ public class QuestionSelector {
     }
     Long userId = currentUserProvider.getCurrentUserId();
     if ("grammar".equals(feature)) {
-      return grammarRecordRepository.findByUserIdOrderByIdDesc(userId).stream()
-          .filter(r -> r.getQuestionId() != null)
-          .map(r -> new AnswerRow(r.getQuestionId(), 1, r.isCorrect()))
+      return grammarRecordRepository.answersNewestFirst(userId).stream()
+          .filter(r -> r.questionId() != null)
+          .map(r -> new AnswerRow(r.questionId(), 1, r.correct()))
           .toList();
     }
     return practiceRecordRepository.findByUserIdAndFeatureOrderByIdDesc(userId, feature).stream()
@@ -73,9 +73,9 @@ public class QuestionSelector {
   private List<Attempt> history(String feature) {
     Long userId = currentUserProvider.getCurrentUserId();
     return switch (feature) {
-      case "grammar" -> grammarRecordRepository.findByUserIdOrderByIdDesc(userId).stream()
-          .filter(r -> r.getQuestionId() != null)
-          .map(r -> new Attempt(r.getQuestionId(), r.isCorrect()))
+      case "grammar" -> grammarRecordRepository.answersNewestFirst(userId).stream()
+          .filter(r -> r.questionId() != null)
+          .map(r -> new Attempt(r.questionId(), r.correct()))
           .toList();
       case "writing" -> writingRecordRepository.findByUserIdOrderByIdDesc(userId).stream()
           // prompt 列は "opinion:w0003" のように形式とお題IDを保存している

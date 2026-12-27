@@ -14,6 +14,8 @@ import org.springframework.test.context.bean.override.mockito.MockitoSpyBean;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.clearInvocations;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
@@ -28,6 +30,8 @@ class SummaryCacheTests {
   private LevelService levelService;
   @Autowired
   private WeaknessService weaknessService;
+  @Autowired
+  private StatsService statsService;
   @Autowired
   private StudyLogService studyLogService;
   @Autowired
@@ -66,13 +70,30 @@ class SummaryCacheTests {
 
     // 変化が無ければ、全件を読み直さない
     assertThat(weaknessService.summary()).isEqualTo(before);
-    verify(grammarRecordRepository, times(0)).findByUserIdOrderByIdDesc(userId);
+    verify(grammarRecordRepository, times(0)).answersNewestFirst(userId);
 
-    // 語彙の解答が増えたら計算し直し、結果に反映する
+    // 語彙の解答が増えたら計算し直し、結果に反映する(文法は問題文などを読まず、問題ID・正誤だけを読む)
     practiceRecordRepository.save(new PracticeRecord(userId, "vocab", "v0001", 1, "A", false));
     List<WeaknessItem> after = weaknessService.summary();
-    verify(grammarRecordRepository, times(1)).findByUserIdOrderByIdDesc(userId);
+    verify(grammarRecordRepository, times(1)).answersNewestFirst(userId);
+    verify(grammarRecordRepository, times(0)).findByUserIdOrderByIdDesc(userId);
     assertThat(after.stream().mapToInt(WeaknessItem::total).sum())
         .isEqualTo(before.stream().mapToInt(WeaknessItem::total).sum() + 1);
+  }
+
+  @Test
+  void statsAreNotReadAgainUntilANewStudyLogArrives() {
+    Long userId = currentUserProvider.getCurrentUserId();
+    int before = statsService.summary().today().sessions();
+    clearInvocations(studyLogRepository);
+
+    // 変化が無ければ、学習ログを読み直さない
+    assertThat(statsService.summary().today().sessions()).isEqualTo(before);
+    verify(studyLogRepository, times(0)).findByUserIdAndCreatedAtGreaterThanEqual(eq(userId), any());
+
+    // 学習ログが増えたらすぐ読み直し、結果に反映する
+    studyLogService.log("grammar", "toeic-part5", "g-stats-cache-test", 1, 1, 60);
+    assertThat(statsService.summary().today().sessions()).isEqualTo(before + 1);
+    verify(studyLogRepository, times(1)).findByUserIdAndCreatedAtGreaterThanEqual(eq(userId), any());
   }
 }
