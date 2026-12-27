@@ -37,6 +37,22 @@ class DictationNamesTests {
   }
 
   @Test
+  void numbersLettersAbbreviationsAddressesAndFillersAreNotGraded() {
+    Set<String> none = Set.of();
+    // 数は、数字でも数を表す語でも採点しない。a と I は語なので採点する
+    assertThat(DictationGrader.grade("Meet me at 3:30 in Room B.", "meet me at in room", none).totalWords()).isEqualTo(5);
+    assertThat(DictationGrader.grade("Meet me at three thirty.", "meet me at", none).totalWords()).isEqualTo(3);
+    assertThat(DictationGrader.grade("It costs $1,000 a month.", "it costs a month", none).allCorrect()).isTrue();
+    assertThat(DictationGrader.grade("I spell it B-O-B.", "i spell it", none).totalWords()).isEqualTo(3);
+    assertThat(DictationGrader.grade("It starts at 10 A.M. sharp.", "it starts at sharp", none).totalWords()).isEqualTo(4);
+    assertThat(DictationGrader.grade("Oh, hmm. I see.", "i see", none).totalWords()).isEqualTo(2);
+    // 大文字の略語とアドレスは、セットの names になる。it・us などの語は、大文字でも名前にしない
+    List<String> names = DictationNames.of(List.of("Call the HR desk and the IT desk.", "Write to info@abc.com.",
+        "Do you want it? The US team will do it."));
+    assertThat(names).contains("hr", "info", "abc.com").doesNotContain("it", "us", "the");
+  }
+
+  @Test
   void excludedWordsDoNotCountForOrAgainstTheScore() {
     Set<String> names = Set.of("daniel");
     // つづりを間違えても、英文の語の数から外れているので正答になる。書き取った文の名前も数えない

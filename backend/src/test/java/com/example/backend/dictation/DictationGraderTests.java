@@ -9,7 +9,8 @@ class DictationGraderTests {
 
   @Test
   void ignoresCasePunctuationAndNumberStyle() {
-    assertThat(DictationGrader.grade("About twelve.", "about 12").correctWords()).isEqualTo(2);
+    // 数は採点しないので、書き方(twelve と 12)は問わず、英文の語の数にも入らない
+    assertThat(DictationGrader.grade("About twelve.", "about 12")).isEqualTo(new DictationGrader.Score(1, 1));
     assertThat(DictationGrader.grade("Hi, Daniel.", "hi daniel").allCorrect()).isTrue();
     assertThat(DictationGrader.grade("I’m trying.", "I'm trying").allCorrect()).isTrue();
     assertThat(DictationGrader.grade("It costs $1,000.", "it costs 1000").allCorrect()).isTrue();

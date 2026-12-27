@@ -227,7 +227,7 @@ export default function Dictation() {
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
                 <span className="basis-full text-xs text-slate-500">
-                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名は採点しません。
+                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点しません。
                 </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
@@ -273,7 +273,7 @@ export default function Dictation() {
                   </p>
                   <section className="rounded border border-slate-200 bg-white p-4 space-y-2">
                     <p className="text-xs font-semibold text-slate-500">
-                      英文(赤は書き取れなかった語{graded.expected.some((e) => e.skipped) ? "、灰色の下線は採点しない名前" : ""})
+                      英文(赤は書き取れなかった語{graded.expected.some((e) => e.skipped) ? "、灰色の点線は採点しない語" : ""})
                     </p>
                     <p className="font-serif text-base">
                       {graded.expected.map((e, i) => (

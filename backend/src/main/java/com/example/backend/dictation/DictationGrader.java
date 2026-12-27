@@ -61,8 +61,8 @@ public final class DictationGrader {
   /** names は採点しない語(DictationNames。小文字)。英文からも書き取った文からも除いて数える */
   public static Score grade(String expected, String typed, Collection<String> names) {
     Set<String> skip = Set.copyOf(names);
-    List<String> a = words(expected).stream().filter(w -> !DictationNames.isName(w, skip)).toList();
-    List<String> b = words(typed).stream().filter(w -> !DictationNames.isName(w, skip)).toList();
+    List<String> a = words(expected).stream().filter(w -> !DictationNames.isSkipped(w, skip)).toList();
+    List<String> b = words(typed).stream().filter(w -> !DictationNames.isSkipped(w, skip)).toList();
     int[][] dp = new int[a.size() + 1][b.size() + 1];
     for (int i = a.size() - 1; i >= 0; i--) {
       for (int j = b.size() - 1; j >= 0; j--) {

@@ -41,9 +41,25 @@ export interface Graded {
   totalWords: number;
 }
 
-/** 採点しない語か。names は小文字(バックエンドの DictationNames と同じ規則で、所有の「's」は除いて比べる) */
+/** 言いよどみの音(つづりが決まっていない) */
+const FILLERS = new Set(["hmm", "hm", "mm", "mmm", "uh", "um", "er", "erm", "ah", "oh", "ooh", "huh", "aha"]);
+
+/**
+ * 採点しない語か。バックエンドの DictationNames.isSkipped と同じ規則。
+ * names は、セットごとの採点しない語(人名・会社名・地名・大文字の略語・アドレス。小文字。所有の「's」は除いて比べる)。
+ * それに加えて、数(数字・数を表す語。key は数字になっている)、1文字(a と I 以外。B-O-B や Room B)、
+ * P.M. のような略語、言いよどみの音を採点しない。
+ */
 function isSkipped(token: Token, names: ReadonlySet<string>): boolean {
-  return names.has(token.key) || names.has(token.key.replace(/'s$/, ""));
+  const key = token.key;
+  return (
+    names.has(key) ||
+    names.has(key.replace(/'s$/, "")) ||
+    /^[0-9]/.test(key) ||
+    (key.length === 1 && key !== "a" && key !== "i") ||
+    FILLERS.has(key) ||
+    /^[a-z](\.[a-z])+$/.test(key)
+  );
 }
 
 /**

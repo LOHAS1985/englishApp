@@ -9,11 +9,19 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * ディクテーションで採点しない語(人名・会社名・地名・通りの名前など、つづりを聞き取れない固有名詞)の判定。
- * 文の中ほどで大文字で始まる語を固有名詞とし、文頭の語は、人名の一覧にあるか、同じセットの別の文で固有名詞と判定された語だけを固有名詞とする。
- * 曜日・月・言語や国籍・呼び名(Mom など)・Mr/Ms・大文字だけの略語(ID・IT)は、一般の語なので採点する。
+ * ディクテーションで採点しない語の判定。次のものを採点しない。
+ * <ul>
+ * <li>人名・会社名・地名・通りの名前など、つづりを聞き取れない固有名詞(下記)</li>
+ * <li>数(数字・数を表す語。番号・時刻・金額・数量。書き方が何通りもあるため)</li>
+ * <li>1文字ずつ読む文字(B-O-B、Room B)、P.M. のような略語、大文字だけの略語(ID・HR・CEO)</li>
+ * <li>メールアドレス・ウェブのアドレス</li>
+ * <li>言いよどみの音(Hmm・Uh・Oh)</li>
+ * </ul>
+ * 固有名詞は、文の中ほどで大文字で始まる語とし、文頭の語は、人名の一覧にあるか、同じセットの別の文で固有名詞と判定された語だけとする。
+ * 曜日・月・言語や国籍・呼び名(Mom など)・Mr/Ms は、一般の語なので採点する。
  * 判定を誤っても、採点から外れる語が増えるだけで、点が下がることはない。
- * 画面の features/dictation/dictationGrade.ts は、ここで決めた語の一覧(セットごと。書き出しの names)を受けて採点する。
+ * 固有名詞と大文字の略語、アドレスは、セットごとの一覧(書き出しの names)にして、画面の features/dictation/dictationGrade.ts が受けて採点する。
+ * 数・1文字・言いよどみは、語の形から決める({@link #isSkipped})ので、画面にも同じ規則を持つ。
  */
 public final class DictationNames {
 
@@ -21,6 +29,18 @@ public final class DictationNames {
   }
 
   private static final Pattern TOKEN = Pattern.compile("[A-Za-z0-9'’.]+");
+  private static final Pattern ACRONYM = Pattern.compile("^[A-Z]{2,}(?:'s)?$");
+  private static final Pattern ADDRESS = Pattern
+      .compile("\\S+@\\S+|(?:https?://|www\\.)\\S+|\\b[\\w-]+\\.(?:com|org|net|jp|edu|gov)\\b");
+  private static final Pattern DOTTED_ABBREVIATION = Pattern.compile("^[a-z](?:\\.[a-z])+$");
+
+  /** 言いよどみの音(つづりが決まっていない) */
+  private static final Set<String> FILLERS = Set.of("hmm", "hm", "mm", "mmm", "uh", "um", "er", "erm", "ah", "oh", "ooh",
+      "huh", "aha");
+
+  /** 大文字だけで書かれていても、ふつうの語として採点する語(IT のあとに出る it を、セットごと採点から外さないため) */
+  private static final Set<String> SHORT_WORDS = Set.of("it", "us", "or", "as", "is", "be", "am", "an", "in", "on", "at",
+      "to", "so", "no", "he", "me", "we", "do", "go", "my", "by", "up", "if", "of", "ok");
   private static final Pattern CAPITALIZED = Pattern.compile("^[A-Z][a-z]+(?:'s)?$");
 
   /** 大文字で始まっても、固有名詞ではない語(曜日・月・祝日・言語や国籍・呼び名・敬称・その他) */
@@ -63,11 +83,23 @@ public final class DictationNames {
           continue;
         }
         String base = base(raw);
+        if (ACRONYM.matcher(raw).matches() && !SHORT_WORDS.contains(base)) {
+          names.add(base);
+        }
         if (CAPITALIZED.matcher(raw).matches() && !isCommon(base) && (!atStart || FIRST_NAMES.contains(base))) {
           names.add(base);
         }
         // 文の終わりの記号(. ! ?)のあとが次の文頭。敬称の「Ms.」は文の終わりではない
         atStart = endsSentence && !ABBREVIATIONS.contains(base);
+      }
+    }
+    for (String sentence : sentences) {
+      // メールアドレス・ウェブのアドレスは、含まれる語をすべて採点しない
+      Matcher a = ADDRESS.matcher(sentence);
+      while (a.find()) {
+        for (String w : DictationGrader.words(a.group())) {
+          names.add(w);
+        }
       }
     }
     return new ArrayList<>(names);
@@ -84,8 +116,13 @@ public final class DictationNames {
     return lower.endsWith("'s") ? lower.substring(0, lower.length() - 2) : lower;
   }
 
-  /** 採点しない語か。names は {@link #of} の結果(小文字) */
-  public static boolean isName(String key, Set<String> names) {
-    return names.contains(key) || names.contains(base(key));
+  /**
+   * 採点しない語か。key は {@link DictationGrader#words} の形(小文字。数を表す語は数字)、names は {@link #of} の結果。
+   * 画面の dictationGrade.ts の isSkipped と同じ規則にする。
+   */
+  public static boolean isSkipped(String key, Set<String> names) {
+    return names.contains(key) || names.contains(base(key)) || Character.isDigit(key.charAt(0))
+        || (key.length() == 1 && !key.equals("a") && !key.equals("i")) || FILLERS.contains(key)
+        || DOTTED_ABBREVIATION.matcher(key).matches();
   }
 }

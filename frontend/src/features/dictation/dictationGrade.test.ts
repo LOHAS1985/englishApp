@@ -5,7 +5,8 @@ import { grade, isAllCorrect, missedWords, pickSet, tokens } from "./dictationGr
 // バックエンドの DictationGraderTests と同じ例
 describe("grade", () => {
   it("大文字・小文字、句読点、数字の書き方を区別しない", () => {
-    expect(grade("About twelve.", "about 12").correctWords).toBe(2);
+    // 数は採点しないので、書き方(twelve と 12)は問わず、英文の語の数にも入らない
+    expect(grade("About twelve.", "about 12")).toMatchObject({ correctWords: 1, totalWords: 1 });
     expect(isAllCorrect(grade("Hi, Daniel.", "hi daniel"))).toBe(true);
     expect(isAllCorrect(grade("I’m trying.", "I'm trying"))).toBe(true);
     expect(isAllCorrect(grade("It costs $1,000.", "it costs 1000"))).toBe(true);
@@ -30,6 +31,17 @@ describe("grade", () => {
     const g = grade("Hi, Daniel.", "hi", names);
     expect(g.expected.map((e) => [e.token.display, e.skipped ?? false])).toEqual([["Hi", false], ["Daniel", true]]);
     expect(grade("Hi, Daniel.", "hello", names).correctWords).toBe(0);
+  });
+
+  it("数・1文字・略語・言いよどみの音は、語の形から採点しない", () => {
+    // 数は書き方(3:30・three thirty)を問わず外す。a と I は語なので採点する
+    expect(grade("Meet me at 3:30 in Room B.", "meet me at in room").totalWords).toBe(5);
+    expect(grade("Meet me at three thirty.", "meet me at").totalWords).toBe(3);
+    expect(grade("It costs $1,000 a month.", "it costs a month")).toMatchObject({ correctWords: 4, totalWords: 4 });
+    expect(grade("I spell it B-O-B.", "i spell it").totalWords).toBe(3);
+    expect(grade("The meeting is at 10 A.M. sharp.", "the meeting is at sharp").totalWords).toBe(5);
+    expect(grade("Oh, hmm. I see.", "i see").totalWords).toBe(2);
+    expect(grade("Oh, hmm. I see.", "").expected.filter((e) => e.skipped).map((e) => e.token.display)).toEqual(["Oh", "hmm"]);
   });
 
   it("表示用の語は元の形のまま残す", () => {
