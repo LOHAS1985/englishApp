@@ -16,6 +16,8 @@ class WordbookOwnedCacheTests {
   private WordbookService wordService;
   @Autowired
   private WordbookQuizService quizService;
+  @Autowired
+  private org.springframework.jdbc.core.JdbcTemplate jdbc;
 
   @Test
   void returnsTheSameListUntilAWordChanges() {
@@ -55,6 +57,42 @@ class WordbookOwnedCacheTests {
         question.answer(), 3));
 
     assertThat(asked(question.wordId())).isEqualTo(askedBefore + 1);
+  }
+
+  @Test
+  void onlyChangedWordsAreReloaded() {
+    List<WordbookWord> before = wordService.ownedWords();
+    var question = quizService.choiceQuestion(java.util.Set.of());
+
+    quizService.answerChoice(new com.example.backend.wordbook.dto.ChoiceAnswerRequest(question.wordId(),
+        question.answer(), 3));
+    List<WordbookWord> after = wordService.ownedWords();
+
+    // 答えた語だけが読み直され、ほかの語はキャッシュのまま(全語を読み直さない)
+    assertThat(after).hasSameSizeAs(before);
+    for (int i = 0; i < after.size(); i++) {
+      if (after.get(i).getId().equals(question.wordId())) {
+        assertThat(after.get(i)).isNotSameAs(before.get(i));
+      } else {
+        assertThat(after.get(i)).isSameAs(before.get(i));
+      }
+    }
+  }
+
+  @Test
+  void changesFromOutsideThisServerReloadEveryWord() {
+    List<WordbookWord> before = wordService.ownedWords();
+    // 別のサーバーや DB の画面からの変更の代わりに、JPA の控えを通らない SQL で直す
+    Long id = before.getFirst().getId();
+    jdbc.update("update wordbook_words set meaning_ja = ?, updated_at = ? where id = ?", "外からの訳",
+        java.time.LocalDateTime.now().plusYears(1), id);
+    try {
+      assertThat(wordService.ownedWords()).filteredOn(w -> w.getId().equals(id)).singleElement()
+          .extracting(WordbookWord::getMeaningJa).isEqualTo("外からの訳");
+    } finally {
+      jdbc.update("update wordbook_words set meaning_ja = ?, updated_at = ? where id = ?",
+          before.getFirst().getMeaningJa(), before.getFirst().getUpdatedAt(), id);
+    }
   }
 
   private int asked(Long id) {

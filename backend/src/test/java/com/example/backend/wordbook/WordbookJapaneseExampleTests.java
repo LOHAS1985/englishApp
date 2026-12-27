@@ -36,6 +36,10 @@ class WordbookJapaneseExampleTests {
   void wire() {
     when(user.getCurrentUserId()).thenReturn(USER);
     when(repository.findByUserIdOrderByIdAsc(USER)).thenReturn(stored);
+    when(repository.findByUserIdAndBundledIdIsNullAndExampleEnIsNotNullOrderByIdAsc(USER)).thenAnswer(i -> stored.stream()
+        .filter(w -> w.getBundledId() == null && w.getExampleEn() != null).toList());
+    WordbookWordRepository.Signature signature = mock(WordbookWordRepository.Signature.class);
+    when(repository.signature(USER)).thenReturn(signature);
     when(repository.save(any(WordbookWord.class))).thenAnswer(i -> i.getArgument(0));
   }
 

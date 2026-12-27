@@ -35,7 +35,6 @@ public class WordbookQuizService {
 
   /** 4択の誤答の数(正解と合わせて4つ) */
   static final int WRONG_CHOICES = 3;
-  private static final int HISTORY_LIMIT = 30;
   private static final String FEATURE = "wordbook";
   /** 復習の段階がこれ以上の語を「定着」とみなす(段階 2 は、3日後の復習のあと7日以上空けて正解した語) */
   private static final int MASTERED_STAGE = 2;
@@ -138,8 +137,7 @@ public class WordbookQuizService {
     Map<Long, String> words = wordService.ownedWords().stream()
         .collect(Collectors.toMap(WordbookWord::getId, WordbookWord::getWord));
     Long userId = currentUserProvider.getCurrentUserId();
-    return recordRepository.findByUserIdAndFeatureOrderByIdDesc(userId, FEATURE).stream()
-        .limit(HISTORY_LIMIT)
+    return recordRepository.findTop30ByUserIdAndFeatureOrderByIdDesc(userId, FEATURE).stream()
         .filter(r -> words.containsKey(Long.valueOf(r.getItemId())))
         .map(r -> new HistoryItem(Long.valueOf(r.getItemId()), words.get(Long.valueOf(r.getItemId())),
             Boolean.TRUE.equals(r.getCorrect()), r.getCreatedAt()))

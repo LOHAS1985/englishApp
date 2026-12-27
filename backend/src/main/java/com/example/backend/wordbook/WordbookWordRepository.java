@@ -10,6 +10,16 @@ import java.util.List;
 public interface WordbookWordRepository extends JpaRepository<WordbookWord, Long> {
   List<WordbookWord> findByUserIdOrderByIdAsc(Long userId);
 
+  /** 手動・読解から登録した語のうち、例文がある語(起動時の例文の修正。全語を読まない) */
+  List<WordbookWord> findByUserIdAndBundledIdIsNullAndExampleEnIsNotNullOrderByIdAsc(Long userId);
+
+  /** まだ例文などを補っていない登録した語(WordbookEnrichmentService) */
+  List<WordbookWord> findByUserIdAndBundledIdIsNullAndEnrichedAtIsNullOrderByIdAsc(Long userId);
+
+  /** 訳が揃っていない語(WordbookTranslationService) */
+  List<WordbookWord> findByUserIdAndTranslationStatusNotOrderByIdAsc(Long userId,
+      WordbookWord.TranslationStatus status);
+
   /** 解放前の語が残っているか(全語を読まずに確かめる。WordbookUnlockService) */
   boolean existsByUserIdAndUnlockedFalse(Long userId);
 

@@ -126,7 +126,7 @@ class WordbookEnrichmentTests {
   void geminiFailureLeavesTheWordToBeRetried() {
     WordbookWord word = manual("defer");
     when(repository.findById(5L)).thenReturn(Optional.of(word));
-    when(repository.findByUserIdOrderByIdAsc(USER)).thenReturn(List.of(word));
+    when(repository.findByUserIdAndBundledIdIsNullAndEnrichedAtIsNullOrderByIdAsc(USER)).thenReturn(List.of(word));
     when(gemini.generate(anyString(), eq(Response.class))).thenThrow(new IllegalStateException("429"));
 
     assertThat(service.enrichPending()).isZero();
@@ -139,7 +139,7 @@ class WordbookEnrichmentTests {
   void bundledWordsAreNotEnriched() {
     WordbookWord bundled = manual("abandon");
     bundled.linkBundled("w0001", false);
-    when(repository.findByUserIdOrderByIdAsc(USER)).thenReturn(List.of(bundled));
+    when(repository.findByUserIdAndBundledIdIsNullAndEnrichedAtIsNullOrderByIdAsc(USER)).thenReturn(List.of());
 
     assertThat(service.enrichPending()).isZero();
     verify(gemini, never()).generate(anyString(), any());

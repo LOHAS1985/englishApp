@@ -82,8 +82,8 @@ public class WordbookEnrichmentService {
 
   /** まだ補っていない語を補う。@return 補った語の数 */
   public synchronized int enrichPending() {
-    List<Long> targets = words.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId()).stream()
-        .filter(WordbookWord::needsEnrichment)
+    List<Long> targets = words
+        .findByUserIdAndBundledIdIsNullAndEnrichedAtIsNullOrderByIdAsc(currentUserProvider.getCurrentUserId()).stream()
         .map(WordbookWord::getId)
         .limit(MAX_PER_RUN)
         .toList();

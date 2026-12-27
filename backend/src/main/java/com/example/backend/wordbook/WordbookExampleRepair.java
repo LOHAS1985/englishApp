@@ -34,11 +34,9 @@ public class WordbookExampleRepair {
   public int run() {
     LocalDateTime now = LocalDateTime.now(StudyLogService.JST);
     int repaired = 0;
-    for (WordbookWord word : words.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId())) {
+    for (WordbookWord word : words
+        .findByUserIdAndBundledIdIsNullAndExampleEnIsNotNullOrderByIdAsc(currentUserProvider.getCurrentUserId())) {
       // 同梱語は問題集で検査済み(BundledWordsTests)。登録した語で、例文が1文になっていないものだけ直す
-      if (word.getBundledId() != null || word.getExampleEn() == null) {
-        continue;
-      }
       String part = WordbookSentences.englishPart(word.getExampleEn(), word.getExampleAnswer());
       if (word.getExampleEn().equals(part)) {
         continue;

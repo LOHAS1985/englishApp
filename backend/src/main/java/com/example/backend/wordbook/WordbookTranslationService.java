@@ -31,10 +31,8 @@ public class WordbookTranslationService {
   /** @return 今回の調査で訳が揃った語数 */
   public int translatePending() {
     int completed = 0;
-    for (WordbookWord word : repository.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId())) {
-      if (word.isTranslated()) {
-        continue;
-      }
+    for (WordbookWord word : repository.findByUserIdAndTranslationStatusNotOrderByIdAsc(
+        currentUserProvider.getCurrentUserId(), WordbookWord.TranslationStatus.DONE)) {
       LocalDateTime now = LocalDateTime.now(StudyLogService.JST);
       String meaningJa = isBlank(word.getMeaningJa()) ? deepLApiClient.translateToJapanese(word.getWord()) : null;
       String exampleJa = isBlank(word.getExampleEn()) || !isBlank(word.getExampleJa()) ? null

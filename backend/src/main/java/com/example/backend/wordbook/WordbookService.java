@@ -1,6 +1,5 @@
 package com.example.backend.wordbook;
 
-import com.example.backend.common.SignatureCache;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.wordbook.BundledWordBank.Sense;
 import com.example.backend.wordbook.WordbookWord.Source;
@@ -16,6 +15,8 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Locale;
+import java.util.Objects;
+import java.util.TreeMap;
 
 import static com.example.backend.stats.StudyLogService.JST;
 
@@ -31,15 +32,25 @@ public class WordbookService {
   private final CurrentUserProvider currentUserProvider;
   private final BundledWordBank bundledWords;
   private final WordbookEnrichmentService enrichment;
+  /** 一度に読み直す語の上限。これより多く変わったときは全語を読む */
+  private static final int MAX_PARTIAL_RELOAD = 1_000;
+
   /**
-   * 出せる単語の一覧のキャッシュ。出題1問ごと・一覧・統計のたびに全語(約6,000語)を DB から読むと、
-   * CPU 0.1 の本番で待ちが長くなるので、語が変わるまで読み直さない。中の語は読むだけに使い、変えないこと
+   * 単語のキャッシュ。全語(約6,000語)は数 MB あり、読むたびに外部 DB の転送量を使うので、
+   * 起動後は変わった語だけを読み直す。中の語は読むだけに使い、変えないこと
    * (変えるときは owned(id) で読み直した語を変えて保存する)
    */
-  private final SignatureCache<List<WordbookWord>> ownedCache = new SignatureCache<>();
+  private volatile Snapshot snapshot;
+  private final Object snapshotLock = new Object();
 
-  /** キャッシュの印。DB の件数・最大 ID・最大の更新日時と、この実行での保存・削除の回数 */
-  private record OwnedKey(Long userId, long count, long maxId, LocalDateTime maxUpdatedAt, long changes) {
+  /** DB の件数・最大 ID・最大の更新日時と、この実行での変更の番号。all は ID 順の全語、unlocked はそのうち解放済みの語 */
+  private record Snapshot(Long userId, long count, long maxId, LocalDateTime maxUpdatedAt, long seq,
+      List<WordbookWord> all, List<WordbookWord> unlocked) {
+
+    boolean isCurrent(Long userId, WordbookWordRepository.Signature signature, long seq) {
+      return this.userId.equals(userId) && this.seq == seq && count == signature.getCount()
+          && maxId == signature.getMaxId() && Objects.equals(maxUpdatedAt, signature.getMaxUpdatedAt());
+    }
   }
 
   public WordbookService(WordbookWordRepository repository, DeletedBundledWordRepository deletedBundled,
@@ -72,19 +83,73 @@ public class WordbookService {
    */
   public List<WordbookWord> ownedWords() {
     unlocks.releaseIfDue();
-    Long userId = currentUserProvider.getCurrentUserId();
-    // 印を先に読んでから全件を読む(読む間に語が変わっても、次の呼び出しで印が変わって読み直される)
-    long changes = WordbookWord.changeCount();
-    WordbookWordRepository.Signature signature = repository.signature(userId);
-    OwnedKey key = new OwnedKey(userId, signature.getCount(), signature.getMaxId(), signature.getMaxUpdatedAt(),
-        changes);
-    return ownedCache.get(key, () -> List.copyOf(
-        repository.findByUserIdOrderByIdAsc(userId).stream().filter(WordbookWord::isUnlocked).toList()));
+    return snapshot().unlocked();
   }
 
-  /** 利用者の語すべて(解放前の同梱語を含む)。重複の確認や、同梱語の投入に使う */
+  /** 利用者の語すべて(解放前の同梱語を含む)。重複の確認に使う */
   List<WordbookWord> allOwnedWords() {
-    return repository.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId());
+    return snapshot().all();
+  }
+
+  private Snapshot snapshot() {
+    Long userId = currentUserProvider.getCurrentUserId();
+    // 変更の番号と印を先に読んでから語を読む(読む間に語が変わっても、次の呼び出しで読み直される)
+    long seq = WordbookChanges.seq();
+    WordbookWordRepository.Signature signature = repository.signature(userId);
+    Snapshot current = snapshot;
+    if (current != null && current.isCurrent(userId, signature, seq)) {
+      return current;
+    }
+    // 同時に何度も読まない(起動直後のウォームアップと画面の呼び出しが重なる)
+    synchronized (snapshotLock) {
+      seq = WordbookChanges.seq();
+      signature = repository.signature(userId);
+      current = snapshot;
+      if (current != null && current.isCurrent(userId, signature, seq)) {
+        return current;
+      }
+      Snapshot next = current == null ? null : reloadChanged(current, userId, signature, seq);
+      if (next == null) {
+        next = toSnapshot(userId, signature, seq, repository.findByUserIdOrderByIdAsc(userId));
+      }
+      snapshot = next;
+      return next;
+    }
+  }
+
+  /**
+   * この実行で変えた語だけを読み直す。それで DB の印と合わないとき(DB を直接直したとき、
+   * デプロイ中の古いサーバーが書いたときなど)は null を返し、全語を読み直させる
+   */
+  private Snapshot reloadChanged(Snapshot current, Long userId, WordbookWordRepository.Signature signature,
+      long seq) {
+    if (!current.userId().equals(userId)) {
+      return null;
+    }
+    List<Long> changed = WordbookChanges.changedAfter(current.seq());
+    if (changed.isEmpty() || changed.size() > MAX_PARTIAL_RELOAD) {
+      return null;
+    }
+    TreeMap<Long, WordbookWord> all = new TreeMap<>();
+    current.all().forEach(w -> all.put(w.getId(), w));
+    changed.forEach(all::remove);
+    repository.findAllById(changed).stream()
+        .filter(w -> w.getUserId().equals(userId))
+        .forEach(w -> all.put(w.getId(), w));
+    long maxId = all.isEmpty() ? 0 : all.lastKey();
+    LocalDateTime maxUpdatedAt = all.values().stream().map(WordbookWord::getUpdatedAt)
+        .max(LocalDateTime::compareTo).orElse(null);
+    if (all.size() != signature.getCount() || maxId != signature.getMaxId()
+        || !Objects.equals(maxUpdatedAt, signature.getMaxUpdatedAt())) {
+      return null;
+    }
+    return toSnapshot(userId, signature, seq, List.copyOf(all.values()));
+  }
+
+  private static Snapshot toSnapshot(Long userId, WordbookWordRepository.Signature signature, long seq,
+      List<WordbookWord> all) {
+    return new Snapshot(userId, signature.getCount(), signature.getMaxId(), signature.getMaxUpdatedAt(), seq,
+        List.copyOf(all), all.stream().filter(WordbookWord::isUnlocked).toList());
   }
 
   public List<WordView> list(WordbookColor color, String query) {
