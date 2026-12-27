@@ -18,9 +18,14 @@ class StudyLogDayQueryTests {
 
   @Autowired
   private StudyLogRepository repository;
+  @Autowired
+  private org.springframework.jdbc.core.JdbcTemplate jdbc;
 
   @Test
   void returnsOnlyThatDayNewestFirst() {
+    // 本番の表は study_logs.user_id が users を参照するので、先に利用者を作る
+    addUser(USER);
+    addUser(USER + 1);
     repository.deleteAll(repository.findByUserIdOrderByIdAsc(USER));
     repository.save(new StudyLog(USER, "vocab", "vocab", "a", 1, 1, 30, DAY.minusDays(1).atTime(23, 59)));
     repository.save(new StudyLog(USER, "listening", "toeic-part2", "b", 4, 5, 120, DAY.atStartOfDay()));
@@ -34,5 +39,13 @@ class StudyLogDayQueryTests {
     assertThat(day).extracting(StudyLog::getItemId).containsExactly("c", "b");
     repository.deleteAll(repository.findByUserIdOrderByIdAsc(USER));
     repository.deleteAll(repository.findByUserIdOrderByIdAsc(USER + 1));
+  }
+
+  private void addUser(long id) {
+    Integer found = jdbc.queryForObject("select count(*) from users where id = ?", Integer.class, id);
+    if (found == null || found == 0) {
+      jdbc.update("insert into users (id, username, password_hash, created_at, roles) values (?, ?, 'x', current_timestamp, 'USER')",
+          id, "test-" + id);
+    }
   }
 }
