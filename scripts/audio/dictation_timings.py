@@ -5,10 +5,12 @@
 なぜ: 音声は1セット1ファイルで置いてあり、文ごとの音声はない。文ごとに作り直すとファイルが数千に増えるので、
 既存の mp3 の無音の位置から各文の開始・終了の時刻を求め、画面は同じ mp3 のその区間だけを再生する。
 
-しくみ: 台本を文に分け(話者名は読まれないので除く)、ffmpeg の silencedetect で無音の区間を取る。
-無音は文の切れ目だけでなくカンマでも入るので、「文の長さ(文字数)に比例した長さになる切れ目の組み合わせ」を
-動的計画法で選ぶ。行(話者)の切れ目は generate_tts.py が長めの無音を入れるので、長い無音に必ず合わせる。
-文の長さと区間の長さが大きくずれたセットは、区切りを信用できないので出力しない(ディクテーションに出さない)。
+しくみ: 台本を文に分け(話者名は読まれないので除く)、音声の包絡から音節の山を数える(音節数が台本とほぼ一致する)。
+読点や電話番号の息継ぎも無音になるので、無音の長さや文字数の比例では文の切れ目を取り違える(2026-12-28 に、
+Part 4 の l0243 で最後の3文がずれていて気づいた)。そこで「台本の音節数に比例した数の山が各文に入る切れ目の組み合わせ」を
+動的計画法で選ぶ。数字は読み上げの形(電話番号は1桁ずつ)で音節を数える。話者が替わる所は長い谷(generate_tts.py が長めの間を入れる)、
+行の途中は短い谷を選びやすくする。文ごとの山の数が台本の音節数と大きく違うセット(台本と音声が合っていない)は、
+区切りを信用できないので出力しない(ディクテーションに出さない)。
 
 出力: backend/src/main/resources/questions/dictation/timings.json
   { "<セットID>": [ { "text": "文", "start": 秒, "end": 秒 }, ... ], ... }
@@ -20,7 +22,9 @@
   python scripts/audio/dictation_timings.py --ids l0001  # 指定したセットだけ作り直す
 """
 import argparse
+import array
 import json
+import math
 import re
 import subprocess
 import sys
@@ -35,11 +39,12 @@ RELEASE_BASE = "https://github.com/LOHAS1985/englishApp/releases/download"
 
 # 1文ずつ書き取る形式。Part 1・2 は短い選択肢の読み上げなので対象にしない
 TYPES = {"toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"}
-# 行(話者)の切れ目の無音はこれ以上ある(generate_tts.py の行間の無音 + 前後に残した無音)
-LINE_GAP = 0.42
-# 区間の長さが文字数からの見込みとこれ以上ずれたら、区切りを信用しない
-MAX_DEVIATION = 0.6
+# 数字の読み上げの音節数(0 は zero、7 は seven)
+DIGIT_SYLLABLES = {"0": 2, "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 2, "8": 1, "9": 1}
 PAD = 0.08
+# 1つの区間の最短の長さと、そのために足す余白の上限(秒)
+MIN_SPAN = 0.45
+MAX_EXTRA = 0.12
 
 # 文末に見えても文が終わらない略語
 ABBREV = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|Prof|Inc|Ltd|Co|vs|etc|No)|\b[A-Za-z](?:\.[A-Za-z])+|\b[ap]\.m)\.$")
@@ -95,94 +100,166 @@ def sentences_of(script):
     return out
 
 
-def silences(mp3):
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp3), "-af", "silencedetect=noise=-40dB:d=0.12",
-                        "-f", "null", "-"], capture_output=True, text=True)
-    starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r.stderr)]
-    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    dur = float(re.search(r"Duration: (\d+):(\d+):([\d.]+)", r.stderr).group(3)) + \
-        60 * float(re.search(r"Duration: (\d+):(\d+)", r.stderr).group(2))
-    sil = list(zip(starts, ends))
-    if len(starts) > len(ends):  # 末尾の無音が最後まで続く
-        sil.append((starts[-1], dur))
-    return [(max(0.0, s), e) for s, e in sil], dur
+def syllables(text):
+    """読み上げの音節数の見込み。数字は読み上げの形にして数える(電話番号は1桁ずつ、短い数は英語の数の読み方)"""
+    n = 0
+    for tok in re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.,:\-$%]*", text):
+        if re.search(r"\d", tok):
+            digits = re.sub(r"\D", "", tok)
+            if len(digits) >= 5 or ("-" in tok and len(digits) >= 4):
+                n += sum(DIGIT_SYLLABLES[d] for d in digits)
+            else:
+                n += {1: 1.3, 2: 3, 3: 5, 4: 6}.get(len(digits), 7)
+            if "$" in tok or "%" in tok:
+                n += 2
+        else:
+            w = re.sub(r"[.,'’:\-]", "", tok).lower()
+            if not w.isalpha():
+                n += 1
+            elif len(w) <= 3:
+                n += 1
+            else:
+                w = re.sub(r"(?:[^laeiouy]es|ed|[^laeiouy]e)$", "", w)
+                w = re.sub(r"^y", "", w)
+                n += max(1, len(re.findall(r"[aeiouy]{1,2}", w)))
+    return max(1, round(n))
 
 
-def weight(s):
-    # 読み上げの長さの見込み。文字数に、文末・カンマの間を少し足す
-    return len(s) + 6 + 4 * s.count(",")
+def envelope(mp3):
+    """音声の包絡(100Hz。250〜3500Hz の帯域の 10ms ごとの RMS)"""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-af", "highpass=f=250,lowpass=f=3500",
+                        "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True)
+    a = array.array("h")
+    a.frombytes(r.stdout[: len(r.stdout) // 2 * 2])
+    n = 160
+    env = [math.sqrt(sum(x * x for x in a[i:i + n]) / n) for i in range(0, len(a) - n, n)]
+    return env
 
 
-def align(sents, sil, dur):
-    """文の切れ目に使う無音を選ぶ。返り値は [(start, end)] か、信用できなければ None"""
-    n = len(sents)
-    # 音声の頭と終わりの無音を除いた、話している範囲
-    speech_start = sil[0][1] if sil and sil[0][0] <= 0.05 else 0.0
-    speech_end = sil[-1][0] if sil and sil[-1][1] >= dur - 0.05 else dur
-    inner = [x for x in sil if x[0] > speech_start + 0.05 and x[1] < speech_end - 0.05]
-    if len(inner) < n - 1:
+def smooth(x, w):
+    h = w // 2
+    return [sum(x[max(0, i - h):i + h + 1]) / len(x[max(0, i - h):i + h + 1]) for i in range(len(x))]
+
+
+def syllable_peaks(e):
+    """音節の山(包絡の局所最大)の位置(10ms 単位)。谷が浅い隣の山は1つにまとめる"""
+    top = sorted(e)[int(len(e) * 0.98)]
+    floor = top * 0.12
+    pk = [i for i in range(2, len(e) - 2)
+          if e[i] >= e[i - 1] and e[i] > e[i + 1] and e[i] > floor and e[i] == max(e[max(0, i - 6):i + 7])]
+    out = []
+    for i in pk:
+        if out:
+            j = out[-1]
+            if min(e[j:i + 1]) > min(e[i], e[j]) * 0.82:
+                if e[i] > e[j]:
+                    out[-1] = i
+                continue
+        out.append(i)
+    return out, floor
+
+
+def align(sents, mp3):
+    """文の切れ目を選ぶ。返り値は [(start, end)] か、信用できなければ None。
+    台本の音節数に比例した数の音節の山が各文に入るように、山と山の間の谷から切れ目を動的計画法で選ぶ
+    (読点・電話番号の息継ぎも谷になるので、文字数や無音の長さだけでは文の切れ目を取り違える)。
+    話者が替わる所は長い谷、行の途中は短い谷を選びやすくする"""
+    e = smooth(envelope(mp3), 5)
+    pk, floor = syllable_peaks(e)
+    n, N = len(sents), len(pk)
+    if N < n * 2:
         return None
-    total_w = sum(weight(s) for s, _ in sents)
-    k = (speech_end - speech_start) / total_w
-    # dp[i][j]: i 番目の文の終わりを inner[j] に合わせたときの最小コスト
+    syl = [syllables(s) for s, _ in sents]
+    total_ratio = N / sum(syl)
+    if not 0.7 <= total_ratio <= 1.3:  # 台本と音声が合っていない(台本を直して音声を作り直していない)
+        return None
+    # 山 g と山 g+1 の間の谷: (谷が低い範囲の始まり, 終わり, 最小点)(10ms 単位)
+    gaps = []
+    for a, b in zip(pk, pk[1:]):
+        seg = e[a:b + 1]
+        m = min(seg)
+        mi = a + seg.index(m)
+        thr = m + 0.12 * (min(e[a], e[b]) - m)
+        lo = mi
+        while lo > a and e[lo] <= thr:
+            lo -= 1
+        hi = mi
+        while hi < b and e[hi] <= thr:
+            hi += 1
+        gaps.append((lo, hi, mi))
+    width = lambda g: (gaps[g][1] - gaps[g][0]) * 0.01
     INF = float("inf")
-    m = len(inner)
-    bound = lambda j: inner[j][1] if j >= 0 else speech_start  # 次の文の開始
-    def seg_cost(i, a, b_start):
-        d = b_start - bound(a)
-        exp = k * weight(sents[i][0])
-        return ((d - exp) / exp) ** 2
-    def cut_penalty(i, j):
-        long_gap = inner[j][1] - inner[j][0] >= LINE_GAP
-        kind = sents[i][1]
-        if kind == "change" and not long_gap:
-            return 50.0
-        if kind == "none" and long_gap:
-            return 50.0
-        return 0.0
+    m = len(gaps)
+    if m < n - 1:
+        return None
+
+    def cost(i, a, b):  # 文 i が山 a+1..b を持つ(a=-1 なら先頭から)
+        exp = syl[i] * total_ratio
+        return ((b - a) - exp) ** 2 / max(exp, 2.0)
+
+    def bonus(g, i):
+        w = width(g)
+        c = -2.0 * min(w, 0.4)
+        if sents[i][1] == "change" and w < 0.35:
+            c += 4.0
+        if sents[i][1] == "none" and w >= 0.45:
+            c += 3.0
+        return c
+
     dp = [[INF] * m for _ in range(n - 1)]
     back = [[-1] * m for _ in range(n - 1)]
-    for j in range(m):
-        dp[0][j] = seg_cost(0, -1, inner[j][0]) + cut_penalty(0, j)
+    for g in range(m):
+        dp[0][g] = cost(0, -1, g) + bonus(g, 0)
     for i in range(1, n - 1):
-        for j in range(i, m):
+        for g in range(i, m):
             best, arg = INF, -1
-            for p in range(i - 1, j):
-                if dp[i - 1][p] == INF:
-                    continue
-                c = dp[i - 1][p] + seg_cost(i, p, inner[j][0])
-                if c < best:
-                    best, arg = c, p
+            for p in range(i - 1, g):
+                if dp[i - 1][p] < INF and dp[i - 1][p] + cost(i, p, g) < best:
+                    best, arg = dp[i - 1][p] + cost(i, p, g), p
             if arg >= 0:
-                dp[i][j] = best + cut_penalty(i, j)
-                back[i][j] = arg
+                dp[i][g] = best + bonus(g, i)
+                back[i][g] = arg
     if n == 1:
         cuts = []
     else:
         best, last = INF, -1
-        for j in range(m):
-            if dp[n - 2][j] == INF:
-                continue
-            c = dp[n - 2][j] + seg_cost(n - 1, j, speech_end)
-            if c < best:
-                best, last = c, j
+        for g in range(m):
+            if dp[n - 2][g] < INF and dp[n - 2][g] + cost(n - 1, g, N - 1) < best:
+                best, last = dp[n - 2][g] + cost(n - 1, g, N - 1), g
         if last < 0:
             return None
         cuts = [last]
         for i in range(n - 2, 0, -1):
             cuts.append(back[i][cuts[-1]])
         cuts.reverse()
-        # 行の切れ目に合わない選び方しかないなら信用しない
-        if any(cut_penalty(i, j) > 0 for i, j in enumerate(cuts)):
+    # 山の数が台本の音節数と大きく違う文があるなら、区切りを信用しない
+    bounds = [-1] + cuts + [N - 1]
+    for i in range(n):
+        cnt = bounds[i + 1] - bounds[i]
+        exp = syl[i] * total_ratio
+        if abs(cnt - exp) > max(4.0, 0.6 * exp):
             return None
+    dur = len(e) * 0.01
+    voiced = [i for i, x in enumerate(e) if x > floor]
+    start, end = voiced[0] * 0.01, voiced[-1] * 0.01
     spans = []
     for i in range(n):
-        st = speech_start if i == 0 else inner[cuts[i - 1]][1]
-        en = speech_end if i == n - 1 else inner[cuts[i]][0]
-        exp = k * weight(sents[i][0])
-        if abs((en - st) - exp) / exp > MAX_DEVIATION:
-            return None
-        spans.append((round(max(0.0, st - PAD), 2), round(min(dur, en + PAD), 2)))
+        if i == 0:
+            a = start
+        else:
+            lo, hi, _ = gaps[cuts[i - 1]]
+            a = hi * 0.01 - min(PAD, (hi - lo) * 0.005)
+        if i == n - 1:
+            b = end
+        else:
+            lo, hi, _ = gaps[cuts[i]]
+            b = lo * 0.01 + min(PAD, (hi - lo) * 0.005)
+        a, b = max(0.0, a - (PAD if i == 0 else 0.0)), min(dur, b + (PAD if i == n - 1 else 0.0))
+        # 「Yes.」のような1語の文は区間が短すぎて聞き取りにくいので、前後の間の分だけ余白を足す(隣の文の頭に少し重なってもよい)
+        if b - a < MIN_SPAN:
+            pad = min(MAX_EXTRA, (MIN_SPAN - (b - a)) / 2)
+            a, b = max(0.0, a - pad), min(dur, b + pad)
+        spans.append((round(a, 2), round(b, 2)))
     return spans
 
 
@@ -221,8 +298,7 @@ def main():
                     skipped.append((sid, f"download: {e}"))
                     continue
             sents = sentences_of(s["script"])
-            sil, dur = silences(mp3)
-            spans = align(sents, sil, dur)
+            spans = align(sents, mp3)
             if mp3.parent == Path(tmp):
                 mp3.unlink()
             if spans is None:

@@ -30,8 +30,11 @@ public class DictationBank {
   private static final Logger logger = LoggerFactory.getLogger(DictationBank.class);
   static final String LOCATION = "questions/dictation/timings.json";
 
-  /** 1文。start・end は音声の中での開始・終了(秒) */
-  public record Sentence(String text, double start, double end) {
+  /**
+   * 1文。start・end は音声の中での開始・終了(秒)。
+   * ja は日本語訳(セット全体の訳を文に割り当てたもの。{@link DictationTranslations}。対応できなければ null)
+   */
+  public record Sentence(String text, double start, double end, String ja) {
   }
 
   /**
@@ -60,7 +63,14 @@ public class DictationBank {
         continue;
       }
       QuestionSet s = set.get();
-      List<Sentence> sentences = List.copyOf(e.getValue());
+      List<Sentence> timed = e.getValue();
+      List<String> ja = DictationTranslations.align(timed.stream().map(Sentence::text).toList(), s.translation());
+      List<Sentence> sentences = new ArrayList<>();
+      for (int i = 0; i < timed.size(); i++) {
+        Sentence t = timed.get(i);
+        sentences.add(new Sentence(t.text(), t.start(), t.end(), ja.get(i)));
+      }
+      sentences = List.copyOf(sentences);
       byId.put(s.id(), new DictationSet(s.id(), s.type(), s.difficulty(), s.title(), sentences,
           DictationNames.of(sentences.stream().map(Sentence::text).toList())));
     }

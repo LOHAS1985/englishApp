@@ -11,6 +11,8 @@ export interface DictationSentence {
   /** 音声の中での開始・終了(秒) */
   start: number;
   end: number;
+  /** 日本語訳(セット全体の訳を文に割り当てたもの。バックエンドの DictationTranslations)。無ければ null */
+  ja?: string | null;
 }
 
 export interface DictationSet {

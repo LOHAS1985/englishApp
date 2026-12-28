@@ -24,8 +24,8 @@ const set: DictationSet = {
   difficulty: 3,
   title: "会議室の予約",
   sentences: [
-    { text: "Hi, Daniel.", start: 0, end: 1.25 },
-    { text: "They have their quarterly review then.", start: 10.22, end: 12.3 },
+    { text: "Hi, Daniel.", start: 0, end: 1.25, ja: "こんにちは、ダニエル。" },
+    { text: "They have their quarterly review then.", start: 10.22, end: 12.3, ja: "その時間に四半期の報告会があります。" },
   ],
   names: ["daniel"],
 };
@@ -71,6 +71,9 @@ describe("Dictation", () => {
     expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "Daniel hi", 1, expect.any(Number));
     // 英文と、あなたの答えの両方に出る(どちらも採点しない語として灰色)
     expect(screen.getAllByText("Daniel")).toHaveLength(2);
+    // 答え合わせのあとに、その文の日本語訳を出す(答える前は出さない)
+    expect(screen.getByText("こんにちは、ダニエル。")).toBeTruthy();
+    expect(screen.queryByText("その時間に四半期の報告会があります。")).toBeNull();
 
     await user.click(screen.getByRole("button", { name: "次の文" }));
     expect(play).toHaveBeenLastCalledWith(expect.any(String), 10.22, 12.3, 1, set.sentences[1].text);

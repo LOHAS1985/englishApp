@@ -309,6 +309,12 @@ export default function Dictation() {
                         </span>
                       ))}
                     </p>
+                    {sentence.ja && (
+                      <>
+                        <p className="border-t border-slate-100 pt-2 text-xs font-semibold text-slate-500">日本語訳</p>
+                        <p className="text-sm text-slate-700">{sentence.ja}</p>
+                      </>
+                    )}
                   </section>
                   {setDone && <SetSummary results={setResults} />}
                   <div className="flex flex-wrap gap-3">

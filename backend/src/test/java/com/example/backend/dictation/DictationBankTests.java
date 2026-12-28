@@ -54,6 +54,7 @@ class DictationBankTests {
       double prevEnd = 0;
       for (Sentence s : set.sentences()) {
         assertThat(s.text()).as(set.setId()).isNotBlank();
+        assertThat(s.ja()).as(set.setId() + " の文の日本語訳").isNotBlank();
         assertThat(s.start()).as(set.setId() + " の開始").isGreaterThanOrEqualTo(prevEnd - 0.2);
         assertThat(s.end() - s.start()).as(set.setId() + " の区間の長さ").isBetween(0.3, 30.0);
         prevEnd = s.end();
