@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   fetchDictationHistory,
@@ -54,7 +54,7 @@ export default function Dictation() {
   const [missed, setMissed] = useState<{ word: string; count: number }[]>([]);
   const [error, setError] = useState("");
   const timerRef = useRef<AnswerTimer | null>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
   const { play } = useSegmentAudio();
 
@@ -120,12 +120,34 @@ export default function Dictation() {
     if (!graded) inputRef.current?.focus();
   };
 
-  /** 入力欄で Tab を押したら、フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る */
-  const onInputKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
-    if (e.key !== "Tab" || e.shiftKey || e.nativeEvent.isComposing || graded) return;
-    e.preventDefault();
-    playSentence();
+  /**
+   * 入力欄のキー操作。
+   * - Tab: フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る
+   * - Enter: 答え合わせ(日本語入力の変換を確定する Enter は除く)。Shift+Enter は改行
+   */
+  const onInputKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.shiftKey || e.nativeEvent.isComposing || graded) return;
+    if (e.key === "Tab") {
+      e.preventDefault();
+      playSentence();
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      if (!e.repeat) submit();
+    }
   };
+
+  // 入力欄は、書いた分だけ縦に伸ばす(長い文でも全部見えるように)。画面の幅が変わったら折り返しが変わるので測り直す
+  useLayoutEffect(() => {
+    const fit = () => {
+      const el = inputRef.current;
+      if (!el) return;
+      el.style.height = "auto";
+      el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`;
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [typed, set, index]);
 
   // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
   useEffect(() => {
@@ -237,7 +259,7 @@ export default function Dictation() {
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
                 <span className="basis-full text-xs text-slate-500">
-                  入力欄で Tab キーを押してももう一度聞けます。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
+                  入力欄で Tab キーを押してももう一度聞けます。Enter で答え合わせ、Shift+Enter で改行します。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
                 </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
@@ -250,9 +272,10 @@ export default function Dictation() {
                 <label htmlFor="dictation-input" className="block text-xs text-slate-500 mb-1">
                   聞こえた英文
                 </label>
-                <input
+                <textarea
                   id="dictation-input"
                   ref={inputRef}
+                  rows={2}
                   value={typed}
                   onChange={(e) => setTyped(e.target.value)}
                   onKeyDown={onInputKeyDown}
@@ -261,7 +284,7 @@ export default function Dictation() {
                   autoCapitalize="off"
                   autoCorrect="off"
                   spellCheck={false}
-                  className="w-full rounded border border-slate-300 px-3 py-3 font-serif text-base text-slate-900 disabled:opacity-70"
+                  className="w-full rounded border border-slate-300 px-3 py-3 font-serif text-base text-slate-900 resize-none disabled:opacity-70"
                 />
                 {!graded && (
                   <button

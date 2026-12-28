@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -63,7 +63,7 @@ describe("Dictation", () => {
     expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
 
     // 採点しない語(名前の Daniel)は、回答欄に最初から入っている。それだけでは答え合わせできない
-    const input = screen.getByLabelText<HTMLInputElement>("聞こえた英文");
+    const input = screen.getByLabelText<HTMLTextAreaElement>("聞こえた英文");
     expect(input.value).toBe("Daniel ");
     expect((screen.getByRole("button", { name: "答え合わせ" }) as HTMLButtonElement).disabled).toBe(true);
     await user.type(input, "hi{Enter}");
@@ -85,7 +85,7 @@ describe("Dictation", () => {
     expect(screen.getByText("再生 2 回")).toBeTruthy();
 
     // 採点しない語が無い文は、回答欄が空から始まる
-    expect(screen.getByLabelText<HTMLInputElement>("聞こえた英文").value).toBe("");
+    expect(screen.getByLabelText<HTMLTextAreaElement>("聞こえた英文").value).toBe("");
     await user.type(screen.getByLabelText("聞こえた英文"), "they have the quarter review then");
     await user.click(screen.getByRole("button", { name: "答え合わせ" }));
     expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();
@@ -111,6 +111,32 @@ describe("Dictation", () => {
 
     await user.keyboard("{Shift>}{Tab}{/Shift}");
     expect(screen.getByText("再生 2 回")).toBeTruthy();
+  });
+
+  it("入力欄は改行できる。Shift+Enter は改行、Enter は答え合わせで、改行は語の区切りになる", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(await screen.findByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    const input = screen.getByLabelText<HTMLTextAreaElement>("聞こえた英文");
+    expect(input.tagName).toBe("TEXTAREA");
+
+    await user.type(input, "one{Shift>}{Enter}{/Shift}hi");
+    expect(input.value).toBe("Daniel one\nhi");
+    expect(api.recordDictation).not.toHaveBeenCalled();
+
+    await user.keyboard("{Enter}");
+    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "Daniel one\nhi", 1, expect.any(Number));
+    expect(screen.getByText("✓ 全部書き取れました")).toBeTruthy();
+  });
+
+  it("日本語入力の変換を確定する Enter では、答え合わせをしない", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(await screen.findByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    const input = screen.getByLabelText("聞こえた英文");
+    await user.type(input, "hi");
+    fireEvent.keyDown(input, { key: "Enter", isComposing: true });
+    expect(api.recordDictation).not.toHaveBeenCalled();
   });
 
   it("名前は、聞き取れなかった語の一覧にも並べない", async () => {
