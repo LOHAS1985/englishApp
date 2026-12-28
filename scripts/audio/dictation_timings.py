@@ -16,6 +16,8 @@ pip のパッケージに同梱)して、各文の最初の語と最後の語が
   { "<セットID>": [ { "text": "文", "start": 秒, "end": 秒 }, ... ], ... }
 台本を直したら、そのセットの音声を作り直して(pregenerate.py --ids)から、これも --ids で作り直す。
 文の text が台本と合っているかは DictationBankTests が CI で確かめる。
+区間を足したセットで、1行の英文と日本語訳の文の数が合わない行があると DictationBankTests が失敗するので、
+questions/dictation/translation-groups.json に対応を書く(docs/question-authoring.md)。
 
 使い方(リポジトリのルートで。ffmpeg と `pip install pocketsphinx` が要る):
   python scripts/audio/dictation_timings.py              # 対象の全セット(既にあるセットは飛ばす)

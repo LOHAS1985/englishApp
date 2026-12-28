@@ -9,10 +9,13 @@ import tools.jackson.databind.json.JsonMapper;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
+import java.util.TreeSet;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
+import java.util.stream.IntStream;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -39,6 +42,41 @@ class DictationBankTests {
           return (m.matches() ? m.group(2) : l).strip();
         })
         .collect(Collectors.joining(" "));
+  }
+
+  @Test
+  void everyLineWithDifferentSentenceCountsIsInTheTranslationTable() {
+    ListeningQuestionBank listening = new ListeningQuestionBank(MAPPER);
+    var groups = DictationBank.loadGroups(MAPPER);
+    var needed = new TreeSet<String>();
+    var listed = new TreeSet<String>();
+    groups.forEach((id, lines) -> lines.keySet().forEach(line -> listed.add(id + ":" + line)));
+    for (DictationSet set : new DictationBank(MAPPER, listening).all()) {
+      QuestionSet q = listening.findById(set.setId()).orElseThrow();
+      var en = DictationTranslations.byLine(set.sentences().stream().map(Sentence::text).toList(), q.script());
+      var ja = DictationTranslations.split(q.translation());
+      assertThat(ja).as(set.setId() + " の訳の行数は台本と同じにする").hasSameSizeAs(en);
+      for (int line = 0; line < en.size(); line++) {
+        int e = en.get(line).size();
+        int j = ja.get(line).size();
+        if (e < 2 || j < 2 || e == j) {
+          continue;
+        }
+        String key = set.setId() + ":" + line;
+        needed.add(key);
+        List<List<Integer>> group = groups.getOrDefault(set.setId(), Map.of()).get(line);
+        if (group == null) {
+          continue;
+        }
+        assertThat(group).as(key + " は英文の文ごとに1つ").hasSize(e);
+        assertThat(group.stream().flatMap(List::stream).distinct().sorted())
+            .as(key + " は日本語の文をすべて、順に使う")
+            .containsExactlyElementsOf(IntStream.rangeClosed(1, j).boxed().toList());
+        assertThat(group.stream().flatMap(List::stream)).as(key + " の順").isSorted();
+      }
+    }
+    assertThat(listed).as("translation-groups.json の過不足(1行の英文と日本語の文の数が合わない行を書く)")
+        .containsExactlyElementsOf(needed);
   }
 
   @Test

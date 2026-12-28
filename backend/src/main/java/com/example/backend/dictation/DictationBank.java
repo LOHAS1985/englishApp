@@ -29,6 +29,8 @@ public class DictationBank {
 
   private static final Logger logger = LoggerFactory.getLogger(DictationBank.class);
   static final String LOCATION = "questions/dictation/timings.json";
+  /** 1行の英文と日本語の文の数が合わないところの対応表。{@link DictationTranslations#align} */
+  static final String GROUPS_LOCATION = "questions/dictation/translation-groups.json";
 
   /**
    * 1文。start・end は音声の中での開始・終了(秒)。
@@ -55,6 +57,7 @@ public class DictationBank {
     } catch (IOException e) {
       throw new UncheckedIOException("ディクテーションの区間を読み込めません: " + LOCATION, e);
     }
+    Map<String, Map<Integer, List<List<Integer>>>> groups = loadGroups(jsonMapper);
     for (Map.Entry<String, List<Sentence>> e : timings.entrySet()) {
       Optional<QuestionSet> set = listening.findById(e.getKey());
       if (set.isEmpty()) {
@@ -64,7 +67,8 @@ public class DictationBank {
       }
       QuestionSet s = set.get();
       List<Sentence> timed = e.getValue();
-      List<String> ja = DictationTranslations.align(timed.stream().map(Sentence::text).toList(), s.translation());
+      List<String> ja = DictationTranslations.align(timed.stream().map(Sentence::text).toList(), s.script(),
+          s.translation(), groups.getOrDefault(s.id(), Map.of()));
       List<Sentence> sentences = new ArrayList<>();
       for (int i = 0; i < timed.size(); i++) {
         Sentence t = timed.get(i);
@@ -75,6 +79,15 @@ public class DictationBank {
           DictationNames.of(sentences.stream().map(Sentence::text).toList())));
     }
     logger.info("dictation: loaded {} sets", byId.size());
+  }
+
+  static Map<String, Map<Integer, List<List<Integer>>>> loadGroups(JsonMapper jsonMapper) {
+    try (InputStream in = new ClassPathResource(GROUPS_LOCATION).getInputStream()) {
+      return jsonMapper.readValue(in, new TypeReference<LinkedHashMap<String, Map<Integer, List<List<Integer>>>>>() {
+      });
+    } catch (IOException e) {
+      throw new UncheckedIOException("ディクテーションの訳の対応表を読み込めません: " + GROUPS_LOCATION, e);
+    }
   }
 
   public Optional<DictationSet> findById(String setId) {

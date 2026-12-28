@@ -3,48 +3,66 @@ package com.example.backend.dictation;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
+import java.util.Map;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-/** 文ごとの日本語訳。セット全体の訳を日本語の文に分け、英文の文に割り当てる */
+/** 文ごとの日本語訳。台本の行と訳の行を対応させ、行の中の文を割り当てる */
 class DictationTranslationsTests {
 
+  private static List<String> align(List<String> english, String script, String translation) {
+    return DictationTranslations.align(english, script, translation, Map.of());
+  }
+
   @Test
-  void splitsIntoSentencesAndDropsSpeakerLabels() {
-    String translation = "女性:こんにちは、ダニエル。予約したいのですが、できますか?\n男性2:はい。大丈夫です!";
+  void splitsIntoLinesAndSentencesAndDropsSpeakerLabels() {
+    String translation = "女性:こんにちは、ダニエル。予約したいのですが、できますか?\n\n男性2:はい。大丈夫です!";
     assertThat(DictationTranslations.split(translation))
-        .containsExactly("こんにちは、ダニエル。", "予約したいのですが、できますか?", "はい。", "大丈夫です!");
+        .containsExactly(List.of("こんにちは、ダニエル。", "予約したいのですが、できますか?"), List.of("はい。", "大丈夫です!"));
   }
 
   @Test
-  void sameCountMapsOneToOne() {
-    List<String> english = List.of("Hi, Daniel.", "I'd like to book a room.");
-    assertThat(DictationTranslations.align(english, "女性:こんにちは、ダニエル。\n男性:部屋を予約したいのです。"))
-        .containsExactly("こんにちは、ダニエル。", "部屋を予約したいのです。");
+  void splitsEnglishSentencesByScriptLine() {
+    assertThat(DictationTranslations.byLine(List.of("Sure.", "Sure.", "Bye."), "Man: Sure.\nWoman: Sure. Bye."))
+        .containsExactly(List.of("Sure."), List.of("Sure.", "Bye."));
+    assertThat(DictationTranslations.byLine(List.of("Hello."), "Man: Sure.")).isEmpty();
   }
 
   @Test
-  void aJapaneseSentenceCoveringTwoEnglishSentencesIsShownForBoth() {
-    // 英文3文を、日本語2文にまとめた訳(1文目が英文の1文目と2文目にまたがる)
-    List<String> english = List.of("Hello everyone.", "Welcome to the tour.", "Please follow me to the main hall now.");
-    List<String> ja = DictationTranslations.align(english, "皆さん、ツアーへようこそ。ではメインホールへお進みください。");
-    assertThat(ja).hasSize(3);
-    assertThat(ja.get(0)).isEqualTo("皆さん、ツアーへようこそ。");
-    assertThat(ja.get(1)).isEqualTo("皆さん、ツアーへようこそ。");
-    assertThat(ja.get(2)).isEqualTo("ではメインホールへお進みください。");
+  void aSentenceNeverTakesTheTranslationOfAnotherLine() {
+    // 不具合の再現(l1738): 文字数の比で割り振ると、短い文に前の行の訳が付いた
+    String script = "Narrator: The lounge is occupied until six, so your reception would begin half an hour later.\n"
+        + "Narrator: The price stays as quoted. Could you let me know by Friday, before someone else asks?";
+    String translation = "談話室は6時まで使われているので、会の開始は予定より30分遅くなります。\n"
+        + "料金はお見積もりのままです。金曜までにお知らせいただけますか。";
+    List<String> english = List.of("The lounge is occupied until six, so your reception would begin half an hour later.",
+        "The price stays as quoted.", "Could you let me know by Friday, before someone else asks?");
+    assertThat(align(english, script, translation)).containsExactly(
+        "談話室は6時まで使われているので、会の開始は予定より30分遅くなります。",
+        "料金はお見積もりのままです。", "金曜までにお知らせいただけますか。");
   }
 
   @Test
-  void anEnglishSentenceMayGetSeveralJapaneseSentences() {
-    List<String> english = List.of("This is a very long sentence that was translated into two sentences in Japanese.", "Thank you.");
-    List<String> ja = DictationTranslations.align(english, "これはとても長い文です。日本語では2つの文に訳されました。ありがとう。");
-    assertThat(ja.get(0)).isEqualTo("これはとても長い文です。日本語では2つの文に訳されました。");
-    assertThat(ja.get(1)).isEqualTo("ありがとう。");
+  void oneSentenceOnEitherSideTakesTheWholeLine() {
+    assertThat(align(List.of("This was long.", "Hi.", "Bye."), "This was long.\nHi. Bye.", "長かった。本当に。\nやあ、またね。"))
+        .containsExactly("長かった。本当に。", "やあ、またね。", "やあ、またね。");
+  }
+
+  @Test
+  void theTableDecidesWhenTheCountsDiffer() {
+    List<String> english = List.of("Hello everyone.", "Welcome to the tour.");
+    String script = "Hello everyone. Welcome to the tour.";
+    String translation = "皆さん。こんにちは。ツアーへようこそ。";
+    assertThat(DictationTranslations.align(english, script, translation,
+        Map.of(0, List.of(List.of(1, 2), List.of(3)))))
+        .containsExactly("皆さん。こんにちは。", "ツアーへようこそ。");
+    // 対応表に無ければ推測せず、行の訳全体を出す
+    assertThat(align(english, script, translation)).containsExactly(translation, translation);
   }
 
   @Test
   void noTranslationGivesNothing() {
-    assertThat(DictationTranslations.align(List.of("Hi.", "Bye."), null)).containsExactly(null, null);
-    assertThat(DictationTranslations.align(List.of("Hi."), " ")).containsExactly((String) null);
+    assertThat(align(List.of("Hi.", "Bye."), "Hi. Bye.", null)).containsExactly(null, null);
+    assertThat(align(List.of("Hi."), "Hi.", " ")).containsExactly((String) null);
   }
 }
