@@ -263,8 +263,11 @@ class Aligner:
         self.decoder.start_utt()
         self.decoder.process_raw(pad + pcm + pad, full_utt=True)
         self.decoder.end_utt()
+        found = self.decoder.seg()
+        if found is None:  # 台本と音声が合わず、アライメントが1語も求まらないと None になる
+            return None
         segs = [(max(0.0, g.start_frame / 100 - FA_PAD), max(0.0, (g.end_frame + 1) / 100 - FA_PAD))
-                for g in self.decoder.seg() if g.word[0] not in "<["]
+                for g in found if g.word[0] not in "<["]
         # 音声の最後の語だけ結果から落ちることがある。文の区切りには影響しない(最後の文の終わりは無音から決める)
         if len(segs) == len(flat) - 1 and len(words[-1]) > 1:
             segs.append(segs[-1])

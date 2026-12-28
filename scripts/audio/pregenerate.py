@@ -186,6 +186,12 @@ def main():
         ids = ids[: args.limit]
     state = load_state()
     WORK.mkdir(parents=True, exist_ok=True)
+    # 作り直すときは、手元のバックエンドに残っている音声を消す。残っていると同じ台本はそれが返り、
+    # 文が欠けた音声などを直せない
+    if args.force:
+        for i in ids:
+            if i in state:
+                (GENERATED / f"{state[i]}.mp3").unlink(missing_ok=True)
     # すでにリリースにあるセットは飛ばす。台本を直したあとの作り直しは --ids か --force で行う(内容の変化までは見ない)
     if not args.ids and not args.force and not args.no_upload:
         present = existing_assets(sorted({release_tag(i) for i in ids}))

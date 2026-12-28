@@ -3,9 +3,11 @@
 # 失敗したセットがあれば、置いていない分だけ続きから作り直す(最大3回)。
 # 結果は build/audio/run-<日時>.log と build/audio/LAST_RESULT.txt に残る。
 #
-# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload]
+# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload] [-Ids l1732]
+# -Ids は指定したセットの音声を作り直して置き換える(音声の欠けなどを直すとき)
 param(
   [int]$Limit = 0,
+  [string[]]$Ids = @(),
   [switch]$NoUpload
 )
 $ErrorActionPreference = "Stop"
@@ -68,6 +70,7 @@ for ($pass = 1; $pass -le 3 -and $code -ne 0; $pass++) {
   $pyArgs = @("scripts/audio/pregenerate.py", "--log-file", $log)
   if ($Limit -gt 0) { $pyArgs += @("--limit", $Limit) }
   if ($NoUpload) { $pyArgs += "--no-upload" }
+  if ($Ids.Count -gt 0) { $pyArgs += @("--ids", ($Ids -join ","), "--force") }
   & python @pyArgs *> $null
   $code = $LASTEXITCODE
   if ($code -ne 0 -and $pass -lt 3) { Log "失敗があったので 2 分待って続きから作り直す"; Start-Sleep -Seconds 120 }
