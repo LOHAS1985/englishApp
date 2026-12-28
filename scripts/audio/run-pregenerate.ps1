@@ -27,7 +27,8 @@ Add-Type -Namespace Win32 -Name Power -MemberDefinition '[DllImport("kernel32.dl
 [Win32.Power]::SetThreadExecutionState([uint32]2147483649) | Out-Null
 
 # バックエンドは JDK 25 でないとビルドできない
-$jdk = Get-ChildItem "C:\Program Files\Java" -Directory -Filter "jdk-25*" -ErrorAction SilentlyContinue | Select-Object -First 1
+# 入れ方で置き場所が違う(Oracle は Java、Temurin は Eclipse Adoptium)ので、両方を探す
+$jdk = Get-ChildItem "C:\Program Files\Java", "C:\Program Files\Eclipse Adoptium" -Directory -Filter "jdk-25*" -ErrorAction SilentlyContinue | Select-Object -First 1
 if (-not $jdk) { Log "JDK 25 が見つからない"; exit 2 }
 $env:JAVA_HOME = $jdk.FullName
 $env:PATH = "$($jdk.FullName)\bin;$env:PATH"

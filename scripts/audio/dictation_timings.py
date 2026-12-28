@@ -5,30 +5,30 @@
 なぜ: 音声は1セット1ファイルで置いてあり、文ごとの音声はない。文ごとに作り直すとファイルが数千に増えるので、
 既存の mp3 の無音の位置から各文の開始・終了の時刻を求め、画面は同じ mp3 のその区間だけを再生する。
 
-しくみ: 台本を文に分け(話者名は読まれないので除く)、音声の包絡から音節の山を数える(音節数が台本とほぼ一致する)。
-読点や電話番号の息継ぎも無音になるので、無音の長さや文字数の比例では文の切れ目を取り違える(2026-12-28 に、
-Part 4 の l0243 で最後の3文がずれていて気づいた)。そこで「台本の音節数に比例した数の山が各文に入る切れ目の組み合わせ」を
-動的計画法で選ぶ。数字は読み上げの形(電話番号は1桁ずつ)で音節を数える。話者が替わる所は長い谷(generate_tts.py が長めの間を入れる)、
-行の途中は短い谷を選びやすくする。文ごとの山の数が台本の音節数と大きく違うセット(台本と音声が合っていない)は、
-区切りを信用できないので出力しない(ディクテーションに出さない)。
+しくみ: 台本を文に分け(話者名は読まれないので除く)、台本の語を音声に強制アライメント(pocketsphinx。モデルは
+pip のパッケージに同梱)して、各文の最初の語と最後の語がどこで読まれているかを求め、その間の無音で区切る。
+区切りは必ず無音の中に置く(声の途中では切らない)。音声は generate_tts.py が行ごとに作ってつなぐので、
+話者が替わる所の無音は約0.5秒、それ以外の文の切れ目は約0.25秒になる。この長さに合わない区切りが1つでもあるセット
+(台本と音声が合っていない・アライメントを取り違えた)は出力しない(ディクテーションに出さない)。
+以前の方法(2026-12-28 の v1.42.10。音節の山を数える)は無音を使わず、536セット中406セットで声の途中を切っていた。
 
 出力: backend/src/main/resources/questions/dictation/timings.json
   { "<セットID>": [ { "text": "文", "start": 秒, "end": 秒 }, ... ], ... }
 台本を直したら、そのセットの音声を作り直して(pregenerate.py --ids)から、これも --ids で作り直す。
 文の text が台本と合っているかは DictationBankTests が CI で確かめる。
 
-使い方(リポジトリのルートで。ffmpeg が要る):
+使い方(リポジトリのルートで。ffmpeg と `pip install pocketsphinx` が要る):
   python scripts/audio/dictation_timings.py              # 対象の全セット(既にあるセットは飛ばす)
   python scripts/audio/dictation_timings.py --ids l0001  # 指定したセットだけ作り直す
+  python scripts/audio/dictation_timings.py --all        # 全セットを作り直す(区切り方を変えたとき)
 """
 import argparse
-import array
 import json
-import math
 import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -39,9 +39,17 @@ RELEASE_BASE = "https://github.com/LOHAS1985/englishApp/releases/download"
 
 # 1文ずつ書き取る形式。Part 1・2 は短い選択肢の読み上げなので対象にしない
 TYPES = {"toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"}
-# 数字の読み上げの音節数(0 は zero、7 は seven)
-DIGIT_SYLLABLES = {"0": 2, "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 2, "8": 1, "9": 1}
 PAD = 0.08
+# 無音とみなす音量と、最短の長さ(秒)
+SILENCE_DB = -40
+SILENCE_MIN = 0.06
+# 区切りに使う無音の長さ(秒)。話者が替わる所と、それ以外(generate_tts.py の間の長さに合わせる)
+CHANGE_GAP_MIN = 0.4
+SENTENCE_GAP = (0.15, 0.45)
+# アライメントで求めた語の端と、無音の位置のずれの許容(秒)
+SNAP = 0.15
+# 音声の前後に足す無音(秒)。端の語を取りこぼさないため
+FA_PAD = 0.3
 # 1つの区間の最短の長さと、そのために足す余白の上限(秒)
 MIN_SPAN = 0.45
 MAX_EXTRA = 0.12
@@ -100,161 +108,213 @@ def sentences_of(script):
     return out
 
 
-def syllables(text):
-    """読み上げの音節数の見込み。数字は読み上げの形にして数える(電話番号は1桁ずつ、短い数は英語の数の読み方)"""
-    n = 0
-    for tok in re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.,:\-$%]*", text):
-        if re.search(r"\d", tok):
-            digits = re.sub(r"\D", "", tok)
-            if len(digits) >= 5 or ("-" in tok and len(digits) >= 4):
-                n += sum(DIGIT_SYLLABLES[d] for d in digits)
-            else:
-                n += {1: 1.3, 2: 3, 3: 5, 4: 6}.get(len(digits), 7)
-            if "$" in tok or "%" in tok:
-                n += 2
-        else:
-            w = re.sub(r"[.,'’:\-]", "", tok).lower()
-            if not w.isalpha():
-                n += 1
-            elif len(w) <= 3:
-                n += 1
-            else:
-                w = re.sub(r"(?:[^laeiouy]es|ed|[^laeiouy]e)$", "", w)
-                w = re.sub(r"^y", "", w)
-                n += max(1, len(re.findall(r"[aeiouy]{1,2}", w)))
-    return max(1, round(n))
+ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+        "sixteen seventeen eighteen nineteen").split()
+TENS = "x x twenty thirty forty fifty sixty seventy eighty ninety".split()
+ORDINALS = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth",
+            "nine": "ninth", "twelve": "twelfth"}
+# 辞書に無い母音の無い短い語(略語)の読み
+LETTERS = dict(zip("abcdefghijklmnopqrstuvwxyz", (
+    "EY,B IY,S IY,D IY,IY,EH F,JH IY,EY CH,AY,JH EY,K EY,EH L,EH M,EH N,OW,P IY,K Y UW,AA R,EH S,T IY,Y UW,V IY,"
+    "D AH B AH L Y UW,EH K S,W AY,Z IY").split(",")))
+# 辞書に無い語(固有名詞など)の読みの見当。先に長いつづりを当てる
+G2P = [("tion", "SH AH N"), ("sion", "ZH AH N"), ("ch", "CH"), ("sh", "SH"), ("th", "TH"), ("ph", "F"), ("ck", "K"),
+       ("ng", "NG"), ("qu", "K W"), ("ee", "IY"), ("ea", "IY"), ("oo", "UW"), ("ou", "AW"), ("ow", "OW"),
+       ("ai", "EY"), ("ay", "EY"), ("oa", "OW"), ("oi", "OY"), ("oy", "OY"), ("au", "AO"), ("aw", "AO"),
+       ("er", "ER"), ("ir", "ER"), ("ur", "ER"), ("ar", "AA R"), ("or", "AO R"), ("a", "AE"), ("b", "B"),
+       ("c", "K"), ("d", "D"), ("e", "EH"), ("f", "F"), ("g", "G"), ("h", "HH"), ("i", "IH"), ("j", "JH"),
+       ("k", "K"), ("l", "L"), ("m", "M"), ("n", "N"), ("o", "AA"), ("p", "P"), ("q", "K"), ("r", "R"),
+       ("s", "S"), ("t", "T"), ("u", "AH"), ("v", "V"), ("w", "W"), ("x", "K S"), ("y", "IY"), ("z", "Z")]
 
 
-def envelope(mp3):
-    """音声の包絡(100Hz。250〜3500Hz の帯域の 10ms ごとの RMS)"""
-    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-af", "highpass=f=250,lowpass=f=3500",
-                        "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True)
-    a = array.array("h")
-    a.frombytes(r.stdout[: len(r.stdout) // 2 * 2])
-    n = 160
-    env = [math.sqrt(sum(x * x for x in a[i:i + n]) / n) for i in range(0, len(a) - n, n)]
-    return env
+def cardinal(n):
+    """整数の読み(英単語の並び)"""
+    if n < 20:
+        return [ONES[n]]
+    if n < 100:
+        return [TENS[n // 10]] + ([ONES[n % 10]] if n % 10 else [])
+    if n < 1000:
+        return [ONES[n // 100], "hundred"] + (cardinal(n % 100) if n % 100 else [])
+    for value, name in ((10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand")):
+        if n >= value:
+            return cardinal(n // value) + [name] + (cardinal(n % value) if n % value else [])
 
 
-def smooth(x, w):
-    h = w // 2
-    return [sum(x[max(0, i - h):i + h + 1]) / len(x[max(0, i - h):i + h + 1]) for i in range(len(x))]
-
-
-def syllable_peaks(e):
-    """音節の山(包絡の局所最大)の位置(10ms 単位)。谷が浅い隣の山は1つにまとめる"""
-    top = sorted(e)[int(len(e) * 0.98)]
-    floor = top * 0.12
-    pk = [i for i in range(2, len(e) - 2)
-          if e[i] >= e[i - 1] and e[i] > e[i + 1] and e[i] > floor and e[i] == max(e[max(0, i - 6):i + 7])]
+def number_words(tok):
+    """数字を含む語の読み。金額・割合・時刻・電話番号・序数・西暦を読み上げの形にする"""
+    money = tok.startswith("$")
+    t = tok.lstrip("$")
+    percent = t.endswith("%")
+    t = t.rstrip("%")
+    m = re.fullmatch(r"([\d,]+)(st|nd|rd|th)", t)
+    if m:
+        w = cardinal(int(m[1].replace(",", "")))
+        last = w[-1]
+        w[-1] = ORDINALS.get(last) or (last[:-1] + "ieth" if last.endswith("y") else last + "th")
+        return w
+    t = t.rstrip("s")
     out = []
-    for i in pk:
-        if out:
-            j = out[-1]
-            if min(e[j:i + 1]) > min(e[i], e[j]) * 0.82:
-                if e[i] > e[j]:
-                    out[-1] = i
-                continue
-        out.append(i)
-    return out, floor
-
-
-def align(sents, mp3):
-    """文の切れ目を選ぶ。返り値は [(start, end)] か、信用できなければ None。
-    台本の音節数に比例した数の音節の山が各文に入るように、山と山の間の谷から切れ目を動的計画法で選ぶ
-    (読点・電話番号の息継ぎも谷になるので、文字数や無音の長さだけでは文の切れ目を取り違える)。
-    話者が替わる所は長い谷、行の途中は短い谷を選びやすくする"""
-    e = smooth(envelope(mp3), 5)
-    pk, floor = syllable_peaks(e)
-    n, N = len(sents), len(pk)
-    if N < n * 2:
-        return None
-    syl = [syllables(s) for s, _ in sents]
-    total_ratio = N / sum(syl)
-    if not 0.7 <= total_ratio <= 1.3:  # 台本と音声が合っていない(台本を直して音声を作り直していない)
-        return None
-    # 山 g と山 g+1 の間の谷: (谷が低い範囲の始まり, 終わり, 最小点)(10ms 単位)
-    gaps = []
-    for a, b in zip(pk, pk[1:]):
-        seg = e[a:b + 1]
-        m = min(seg)
-        mi = a + seg.index(m)
-        thr = m + 0.12 * (min(e[a], e[b]) - m)
-        lo = mi
-        while lo > a and e[lo] <= thr:
-            lo -= 1
-        hi = mi
-        while hi < b and e[hi] <= thr:
-            hi += 1
-        gaps.append((lo, hi, mi))
-    width = lambda g: (gaps[g][1] - gaps[g][0]) * 0.01
-    INF = float("inf")
-    m = len(gaps)
-    if m < n - 1:
-        return None
-
-    def cost(i, a, b):  # 文 i が山 a+1..b を持つ(a=-1 なら先頭から)
-        exp = syl[i] * total_ratio
-        return ((b - a) - exp) ** 2 / max(exp, 2.0)
-
-    def bonus(g, i):
-        w = width(g)
-        c = -2.0 * min(w, 0.4)
-        if sents[i][1] == "change" and w < 0.35:
-            c += 4.0
-        if sents[i][1] == "none" and w >= 0.45:
-            c += 3.0
-        return c
-
-    dp = [[INF] * m for _ in range(n - 1)]
-    back = [[-1] * m for _ in range(n - 1)]
-    for g in range(m):
-        dp[0][g] = cost(0, -1, g) + bonus(g, 0)
-    for i in range(1, n - 1):
-        for g in range(i, m):
-            best, arg = INF, -1
-            for p in range(i - 1, g):
-                if dp[i - 1][p] < INF and dp[i - 1][p] + cost(i, p, g) < best:
-                    best, arg = dp[i - 1][p] + cost(i, p, g), p
-            if arg >= 0:
-                dp[i][g] = best + bonus(g, i)
-                back[i][g] = arg
-    if n == 1:
-        cuts = []
+    if ":" in t:
+        hour, minute = t.split(":")[:2]
+        out = cardinal(int(hour))
+        if int(minute):
+            out += (["oh"] if int(minute) < 10 else []) + cardinal(int(minute))
+    elif "-" in t and len(re.sub(r"\D", "", t)) >= 6:
+        out = [ONES[int(d)] for d in re.sub(r"\D", "", t)]
+    elif "-" in t:
+        for i, part in enumerate(p for p in t.split("-") if re.search(r"\d", p)):
+            out += (["to"] if i else []) + cardinal(int(re.sub(r"\D", "", part)))
+    elif "." in t:
+        whole, frac = t.split(".", 1)
+        out = cardinal(int(whole.replace(",", "")))
+        if money:
+            out += ["dollars"] + cardinal(int(frac))
+            money = False
+        else:
+            out += ["point"] + [ONES[int(d)] for d in frac]
     else:
-        best, last = INF, -1
-        for g in range(m):
-            if dp[n - 2][g] < INF and dp[n - 2][g] + cost(n - 1, g, N - 1) < best:
-                best, last = dp[n - 2][g] + cost(n - 1, g, N - 1), g
-        if last < 0:
+        n = int(re.sub(r"\D", "", t))
+        if 1900 <= n <= 2099 and "," not in t and not money and not 2000 <= n < 2010:
+            high, low = divmod(n, 100)
+            out = cardinal(high) + (["hundred"] if low == 0 else (["oh"] if low < 10 else []) + cardinal(low))
+        else:
+            out = cardinal(n)
+    if money:
+        out.append("dollars")
+    if percent:
+        out.append("percent")
+    return out
+
+
+def words_of(sentence):
+    """1文を、アライメントに渡す語の並びにする"""
+    s = "".join(c for c in unicodedata.normalize("NFKD", sentence) if not unicodedata.combining(c))
+    s = s.replace("’", "'").replace("—", " ").replace("–", " ")
+    s = re.sub(r"\b([ap])\.m\.", r"\1 m", s, flags=re.I)
+    out = []
+    for tok in re.findall(r"\$?\d[\d,.:\-]*(?:st|nd|rd|th|s|%)?|[A-Za-z][A-Za-z'.]*|&|%", s):
+        if re.search(r"\d", tok):
+            out += number_words(tok.rstrip(".,:-"))
+        elif tok == "&":
+            out.append("and")
+        elif tok == "%":
+            out.append("percent")
+        else:
+            w = tok.lower().strip("'.")
+            out += [c for c in w.split(".") if c]
+    return out
+
+
+def guess_phones(word):
+    """辞書に無い語の読み(音素)の見当。区切りの位置は前後の語と無音で決まるので、おおよそでよい"""
+    if len(word) <= 4 and not re.search("[aeiouy]", word):
+        return " ".join(LETTERS[c] for c in word if c in LETTERS)
+    w = re.sub(r"(.)\1", r"\1", word.replace("'", ""))
+    if len(w) > 3 and w.endswith("e") and w[-2] not in "aeiou":
+        w = w[:-1]
+    out, i = [], 0
+    while i < len(w):
+        for spelling, phones in G2P:
+            if w.startswith(spelling, i):
+                out.append(phones)
+                i += len(spelling)
+                break
+        else:
+            i += 1
+    return " ".join(out) or "AH"
+
+
+def pcm_of(mp3):
+    """16kHz モノラル 16bit の生の音声"""
+    return subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                          capture_output=True, check=True).stdout
+
+
+def silences_of(mp3):
+    """無音の区間 [(開始, 終了)](秒)"""
+    log = subprocess.run(["ffmpeg", "-v", "info", "-i", str(mp3), "-af",
+                          f"silencedetect=noise={SILENCE_DB}dB:d={SILENCE_MIN}", "-f", "null", "-"],
+                         capture_output=True, text=True, errors="replace", check=True).stderr
+    starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", log)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    ends += [float("inf")] * (len(starts) - len(ends))
+    return list(zip(starts, ends))
+
+
+class Aligner:
+    def __init__(self):
+        try:
+            from pocketsphinx import Decoder
+        except ImportError:
+            sys.exit("pocketsphinx が無い。`python -m pip install pocketsphinx` を実行する")
+        self.decoder = Decoder(lm=None, loglevel="FATAL", beam=1e-100, pbeam=1e-100, wbeam=1e-80)
+
+    def align(self, sentences, pcm):
+        """文ごとの (最初の語の開始, 最後の語の終了)(秒)。失敗は None"""
+        words = [words_of(s) for s in sentences]
+        flat = [w for ws in words for w in ws]
+        if not all(words):
             return None
-        cuts = [last]
-        for i in range(n - 2, 0, -1):
-            cuts.append(back[i][cuts[-1]])
-        cuts.reverse()
-    # 山の数が台本の音節数と大きく違う文があるなら、区切りを信用しない
-    bounds = [-1] + cuts + [N - 1]
-    for i in range(n):
-        cnt = bounds[i + 1] - bounds[i]
-        exp = syl[i] * total_ratio
-        if abs(cnt - exp) > max(4.0, 0.6 * exp):
+        for w in flat:
+            if self.decoder.lookup_word(w) is None:
+                self.decoder.add_word(w, guess_phones(w), True)
+        pad = bytes(int(16000 * FA_PAD) * 2)
+        self.decoder.set_align_text(" ".join(flat))
+        self.decoder.start_utt()
+        self.decoder.process_raw(pad + pcm + pad, full_utt=True)
+        self.decoder.end_utt()
+        segs = [(max(0.0, g.start_frame / 100 - FA_PAD), max(0.0, (g.end_frame + 1) / 100 - FA_PAD))
+                for g in self.decoder.seg() if g.word[0] not in "<["]
+        # 音声の最後の語だけ結果から落ちることがある。文の区切りには影響しない(最後の文の終わりは無音から決める)
+        if len(segs) == len(flat) - 1 and len(words[-1]) > 1:
+            segs.append(segs[-1])
+        if len(segs) != len(flat):
             return None
-    dur = len(e) * 0.01
-    voiced = [i for i, x in enumerate(e) if x > floor]
-    start, end = voiced[0] * 0.01, voiced[-1] * 0.01
+        out, i = [], 0
+        for ws in words:
+            out.append((segs[i][0], segs[i + len(ws) - 1][1]))
+            i += len(ws)
+        return out
+
+
+def align(sents, mp3, aligner):
+    """文の区間を決める。返り値は [(start, end)] か、信用できなければ None"""
+    pcm = pcm_of(mp3)
+    dur = len(pcm) / 32000
+    spoken = aligner.align([s for s, _ in sents], pcm)
+    if spoken is None:
+        return None
+    silences = silences_of(mp3)
+    cuts = []
+    for i in range(len(sents) - 1):
+        last_end, next_start = spoken[i][1], spoken[i + 1][0]
+        near = [(s, e) for s, e in silences if e > last_end - SNAP and s < next_start + SNAP]
+        if not near:
+            return None
+        s, e = max(near, key=lambda g: g[1] - g[0])
+        width = e - s
+        if sents[i][1] == "change":
+            if width < CHANGE_GAP_MIN:
+                return None
+        elif not SENTENCE_GAP[0] <= width < SENTENCE_GAP[1]:
+            return None
+        cuts.append((s, e))
+    # 全体の前後の無音を除いた、声のある範囲
+    start = silences[0][1] if silences and silences[0][0] <= 0.01 else 0.0
+    end = silences[-1][0] if silences and silences[-1][1] >= dur - 0.03 else dur
     spans = []
-    for i in range(n):
+    for i in range(len(sents)):
         if i == 0:
-            a = start
+            a = start - PAD
         else:
-            lo, hi, _ = gaps[cuts[i - 1]]
-            a = hi * 0.01 - min(PAD, (hi - lo) * 0.005)
-        if i == n - 1:
-            b = end
+            s, e = cuts[i - 1]
+            a = e - min(PAD, (e - s) / 2)
+        if i == len(sents) - 1:
+            b = end + PAD
         else:
-            lo, hi, _ = gaps[cuts[i]]
-            b = lo * 0.01 + min(PAD, (hi - lo) * 0.005)
-        a, b = max(0.0, a - (PAD if i == 0 else 0.0)), min(dur, b + (PAD if i == n - 1 else 0.0))
+            s, e = cuts[i]
+            b = s + min(PAD, (e - s) / 2)
+        a, b = max(0.0, a), min(dur, b)
         # 「Yes.」のような1語の文は区間が短すぎて聞き取りにくいので、前後の間の分だけ余白を足す(隣の文の頭に少し重なってもよい)
         if b - a < MIN_SPAN:
             pad = min(MAX_EXTRA, (MIN_SPAN - (b - a)) / 2)
@@ -266,6 +326,7 @@ def align(sents, mp3):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ids", nargs="*")
+    ap.add_argument("--all", action="store_true", help="区間があるセットも作り直す")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--audio-dir", help="mp3 を置いたフォルダ(無ければ Releases から取る)")
     args = ap.parse_args()
@@ -278,12 +339,13 @@ def main():
     data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     if args.ids:
         sets = [s for s in sets if s["id"] in args.ids]
-    else:
+    elif not args.all:
         sets = [s for s in sets if s["id"] not in data]
     if args.limit:
         sets = sets[: args.limit]
 
     skipped = []
+    aligner = Aligner()
     with tempfile.TemporaryDirectory() as tmp:
         for idx, s in enumerate(sets, 1):
             sid = s["id"]
@@ -298,7 +360,11 @@ def main():
                     skipped.append((sid, f"download: {e}"))
                     continue
             sents = sentences_of(s["script"])
-            spans = align(sents, mp3)
+            try:
+                spans = align(sents, mp3, aligner)
+            except (subprocess.CalledProcessError, RuntimeError) as e:  # 音声が壊れている・アライメントできない
+                print(f"  {sid}: {e}", flush=True)
+                spans = None
             if mp3.parent == Path(tmp):
                 mp3.unlink()
             if spans is None:
