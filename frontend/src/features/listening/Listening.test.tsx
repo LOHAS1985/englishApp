@@ -20,7 +20,11 @@ vi.mock("../../api/client", () => ({
 }));
 // 音声の再生そのものは ListeningPlayer のテストで見る。ここでは、どのセットのプレーヤーを出したかだけを見る
 vi.mock("./ListeningPlayer", () => ({
-  default: ({ setId }: { setId: string }) => <div data-testid="listening-player">{setId}</div>,
+  default: ({ setId, autoPlayDelayMs }: { setId: string; autoPlayDelayMs?: number }) => (
+    <div data-testid="listening-player" data-delay={autoPlayDelayMs}>
+      {setId}
+    </div>
+  ),
 }));
 vi.mock("./audioPrepare", () => ({ warmUpListeningAudio: vi.fn() }));
 
@@ -195,4 +199,17 @@ describe("リスニング: 次のセットの音声の準備", () => {
 
     await waitFor(() => expect(warmUpListeningAudio).toHaveBeenCalledWith("l0002"));
   });
+});
+
+describe("リスニング: 音声を自動で流すまでの間", () => {
+  for (const [type, delay] of [
+    ["toeic-part2", "1000"],
+    ["toeic-part3", "0"],
+  ] as const) {
+    it(`${type} は ${delay} ミリ秒`, async () => {
+      firstSet(listeningSet({ type }));
+      renderAt(`/listening?type=${type}`);
+      expect((await screen.findByTestId("listening-player")).getAttribute("data-delay")).toBe(delay);
+    });
+  }
 });

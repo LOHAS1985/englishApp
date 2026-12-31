@@ -12,6 +12,7 @@ import {
 } from "../../api/client";
 import ListeningPlayer from "../listening/ListeningPlayer";
 import { warmUpListeningAudio } from "../listening/audioPrepare";
+import { PART2_AUTO_PLAY_DELAY_MS, PART2_TYPE } from "../listening/part2Units";
 import { MockPage, QuestionBlock, WritingBlock } from "./MockParts";
 import { LETTERS } from "../../shared/shuffle";
 import ActionBar from "../../shared/components/ActionBar";
@@ -424,7 +425,14 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
             className="w-full max-w-md mx-auto rounded border border-slate-200 mb-4"
           />
         )}
-        <ListeningPlayer key={item.id} setId={item.id} allowReplay={false} autoPlay hotkey />
+        <ListeningPlayer
+          key={item.id}
+          setId={item.id}
+          allowReplay={false}
+          autoPlay
+          autoPlayDelayMs={item.type === PART2_TYPE ? PART2_AUTO_PLAY_DELAY_MS : 0}
+          hotkey
+        />
         <div className="space-y-5 mt-6">
           {item.questions.map((q, qi) => (
             <QuestionBlock

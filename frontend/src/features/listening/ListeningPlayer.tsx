@@ -21,17 +21,20 @@ const SPEAKER_STYLE: Record<string, { pitch: number; rate: number }> = {
  * それも失敗したときはブラウザの読み上げ機能(Web Speech API)で台本を読み上げる。
  * allowReplay=false のときは1回聞いたら聞き直せない(模試の本番と同じ条件)。
  * autoPlay のときは、問題が出たら自動で流す(ブラウザが自動再生を止めたら、何も出さずに再生ボタンで待つ)。
+ * autoPlayDelayMs は、問題が出てから自動で流すまでの間。待つ間に再生ボタンか P を押したら、すぐ流して自動の分は取り消す。
  * hotkey のときは、P キーで再生・停止・もう一度(1画面に1つのプレーヤーだけに付ける)。
  */
 export default function ListeningPlayer({
   setId,
   allowReplay = true,
   autoPlay = false,
+  autoPlayDelayMs = 0,
   hotkey = false,
 }: {
   setId: string;
   allowReplay?: boolean;
   autoPlay?: boolean;
+  autoPlayDelayMs?: number;
   hotkey?: boolean;
 }) {
   const [status, setStatus] = useState<"idle" | "loading" | "playing" | "browser" | "error">("idle");
@@ -41,6 +44,8 @@ export default function ListeningPlayer({
   const generationRef = useRef(0);
   /** 問題を出した時点で始めた、音声の準備(先読み) */
   const preparedRef = useRef<Promise<Prepared> | null>(null);
+  /** 自動で流すのを待つタイマー */
+  const autoTimerRef = useRef<number | undefined>(undefined);
 
   /** 区間の指定(TOEIC Part 2 の1問)があれば、その間だけ鳴らす。終わりは requestAnimationFrame で見る */
   const playOne = (audio: HTMLAudioElement, segment: [number, number] | undefined, generation: number) =>
@@ -126,6 +131,8 @@ export default function ListeningPlayer({
   };
 
   const handlePlay = async (auto = false) => {
+    // 待っている間に押して流したときに、あとから自動の再生が重ならないようにする
+    window.clearTimeout(autoTimerRef.current);
     const generation = ++generationRef.current;
     setPlayed(true);
     setStatus("loading");
@@ -152,9 +159,9 @@ export default function ListeningPlayer({
   useEffect(() => {
     preparedRef.current = takePreparedAudio(setId);
     // 表示の更新が終わってから流す(エフェクトの中で直接 state を変えない)
-    const autoTimer = autoPlay ? window.setTimeout(() => void handlePlay(true), 0) : undefined;
+    autoTimerRef.current = autoPlay ? window.setTimeout(() => void handlePlay(true), autoPlayDelayMs) : undefined;
     return () => {
-      window.clearTimeout(autoTimer);
+      window.clearTimeout(autoTimerRef.current);
       // eslint-disable-next-line react-hooks/exhaustive-deps
       generationRef.current++;
       audioRef.current?.pause();

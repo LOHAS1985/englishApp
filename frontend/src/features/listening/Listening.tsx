@@ -3,9 +3,9 @@ import WordCapture from "../wordbook/WordCapture";
 import ListeningPlayer from "./ListeningPlayer";
 import { warmUpListeningAudio } from "./audioPrepare";
 import { parsePart2Block, splitPart2Script } from "./part2Script";
+import { PART2_AUTO_PLAY_DELAY_MS, PART2_TYPE } from "./part2Units";
 
 const TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
-const PART2 = "toeic-part2";
 
 export default function Listening() {
   return (
@@ -15,18 +15,26 @@ export default function Listening() {
       showTitle={false}
       // 練習では音声を何度でも聞き直せる(利用者の要望。本番と同じ1回だけの条件は模試で練習する)。問題が出たら自動で流す。
       // 英検 Part 1・2 は本番では設問も放送で読まれるが、音声(台本)に設問が入っていないので、設問文は最初から画面に出す
-      renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} autoPlay hotkey />}
+      renderMaterial={(set) => (
+        <ListeningPlayer
+          key={set.id}
+          setId={set.id}
+          autoPlay
+          autoPlayDelayMs={set.type === PART2_TYPE ? PART2_AUTO_PLAY_DELAY_MS : 0}
+          hotkey
+        />
+      )}
       // 解答した時点で次のセットの音声を読み込んでおき、「次の問題」の後すぐ再生できるようにする
       onNextPicked={(next) => warmUpListeningAudio(next.id)}
       // TOEIC Part 2 は選択肢が音声だけなので、解答後は問いかけと応答の英文を、選択肢の位置に出す
       revealText={(set, result, qi) => {
-        if (set.type !== PART2 || !result.script) return null;
+        if (set.type !== PART2_TYPE || !result.script) return null;
         const block = splitPart2Script(result.script)[qi];
         return block ? parsePart2Block(block) : null;
       }}
       // TOEIC Part 2 は問題ごとに台本を、その問題の解答の下に書く
       renderQuestionNote={(set, result, qi) => {
-        if (set.type !== PART2 || !result.script) return null;
+        if (set.type !== PART2_TYPE || !result.script) return null;
         const text = splitPart2Script(result.script)[qi];
         return text ? (
           <WordCapture>
@@ -38,7 +46,7 @@ export default function Listening() {
         ) : null;
       }}
       renderAfterAnswer={(set, result) =>
-        set.type === PART2 ? null : (
+        set.type === PART2_TYPE ? null : (
           <>
             {result.script && (
               <WordCapture>

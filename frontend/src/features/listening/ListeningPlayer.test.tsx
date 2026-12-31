@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fetchListeningScript } from "../../api/client";
@@ -101,5 +101,52 @@ describe("ListeningPlayer: 聞き直し", () => {
 
     const done = (await screen.findByRole("button", { name: /再生済み/ })) as HTMLButtonElement;
     expect(done.disabled).toBe(true);
+  });
+});
+
+describe("ListeningPlayer: 間を置いた自動再生(TOEIC Part 2)", () => {
+  const play = vi.fn(() => Promise.resolve());
+  class CountingAudio {
+    currentTime = 0;
+    onended: (() => void) | null = null;
+    onerror: (() => void) | null = null;
+    play = play;
+    pause() {}
+  }
+  const wait = (ms: number) => act(() => vi.advanceTimersByTimeAsync(ms));
+  const player = () => <ListeningPlayer setId="l1-1" autoPlay autoPlayDelayMs={1000} />;
+
+  beforeEach(() => {
+    vi.useFakeTimers();
+    play.mockClear();
+    prepared({ kind: "audio", urls: ["https://example.test/a.mp3"], first: null });
+    vi.stubGlobal("Audio", CountingAudio);
+  });
+  afterEach(() => vi.useRealTimers());
+
+  it("問題が出てから1秒たつまでは流さず、1秒後に流す", async () => {
+    render(player());
+    await wait(999);
+    expect(play).not.toHaveBeenCalled();
+    await wait(1);
+    expect(play).toHaveBeenCalledTimes(1);
+  });
+
+  it("待つ間に再生ボタンを押したら、すぐ流して、あとから重ねて流さない", async () => {
+    render(player());
+    await wait(500);
+    fireEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await wait(0);
+    expect(play).toHaveBeenCalledTimes(1);
+    await wait(2000);
+    expect(play).toHaveBeenCalledTimes(1);
+  });
+
+  it("待つ間に次の問題へ移ったら、前の問題の音声は流さない", async () => {
+    const view = render(player());
+    await wait(500);
+    view.unmount();
+    await wait(2000);
+    expect(play).not.toHaveBeenCalled();
   });
 });
