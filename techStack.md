@@ -34,7 +34,7 @@ english-app/
 - 単語帳の読み方の再生:ブラウザの読み上げ(Web Speech API の `speechSynthesis`。無料。米国英語の声を優先)で1語ずつ読む(`features/wordbook/pronounce.ts`)。サーバーの音声は使わない(新しい API は無い)
 - 英検二次の通し模試(`/speaking/mock`):既存の `GET /api/speaking/question`・`POST /api/speaking/score` だけで動く(`features/speaking/InterviewMock.tsx`)。新しい API・テーブルは無い
 - 間違えた問題の一覧(`/mistakes`):ブラウザに保存している解答履歴と同梱の問題集から、最後に間違えた問題を出す(`features/mistakes/`)。リスニングの台本だけ `GET /api/listening/practice/{setId}/reveal` で取る。新しい API は無い
-- 文法の教科書(`/grammar-book`):章の本文(`content/grammarBook/chapters/<章>.json`)を画面に同梱し、章ごとに読み込む(`features/grammarBook/loadChapter.ts`)。読了・しおり・確認問題の最高点は端末ごとにブラウザへ保存する(`features/grammarBook/bookProgress.ts`)。内容の書き方は `docs/grammar-book.md`。新しい API は無い
+- 文法の教科書(`/grammar-book`):章の本文(`content/grammarBook/chapters/<章>.json`)を画面に同梱し、章ごとに読み込む(`features/grammarBook/loadChapter.ts`)。読了・しおり・確認問題の最高点は端末ごとにブラウザへ保存する(`features/grammarBook/bookProgress.ts`)。項目の保存(☆)だけはサーバー(`grammar_book_saved_items`、`GET`・`PUT /api/grammar-book/saved`)に置き、端末をまたいで同じ一覧(`/grammar-book/saved`)を出す(`features/grammarBook/savedItems.ts`。ブラウザに控えてから裏で送り、サーバーからの取り直しは5分に1回まで)。内容の書き方は `docs/grammar-book.md`
 
 ## バックエンド
 

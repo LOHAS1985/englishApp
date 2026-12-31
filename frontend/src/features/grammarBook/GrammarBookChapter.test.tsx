@@ -5,8 +5,13 @@ import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Chapter, Item } from "../../content/grammarBook/types";
 import GrammarBookChapter from "./GrammarBookChapter";
+import { resetSavedItemsForTest } from "./savedItems";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
+vi.mock("../../api/grammarBook", () => ({
+  fetchSavedItems: vi.fn(async () => []),
+  putSavedItem: vi.fn(async () => {}),
+}));
 
 const item = (heading: string): Item => ({
   heading,
@@ -63,6 +68,7 @@ vi.mock("./loadChapter", () => ({
 
 beforeEach(() => {
   localStorage.clear();
+  resetSavedItemsForTest();
   window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
 });
 afterEach(cleanup);
@@ -248,3 +254,17 @@ function renderUnmountable(path: string) {
   );
   return { unmount: result.unmount };
 }
+
+describe("項目の保存", () => {
+  it("項目のボタンで保存し、もう一度押すと外す", async () => {
+    renderAt("/grammar-book/relative?section=adverb");
+    const button = await screen.findByRole("button", { name: "「where」を保存" });
+    expect(button.getAttribute("aria-pressed")).toBe("false");
+
+    await userEvent.click(button);
+    expect(button.getAttribute("aria-pressed")).toBe("true");
+
+    await userEvent.click(button);
+    expect(button.getAttribute("aria-pressed")).toBe("false");
+  });
+});

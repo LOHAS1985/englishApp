@@ -192,6 +192,7 @@ function ChapterReader({
 
           {page.kind === "section" && (
             <SectionPage
+              chapterId={chapter.id}
               section={chapter.sections[page.sectionIndex]}
               items={itemsOnPage(chapter.sections[page.sectionIndex], page)}
               showIntro={page.part === 0}

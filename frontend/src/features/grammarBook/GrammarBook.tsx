@@ -5,6 +5,7 @@ import type { Chapter } from "../../content/grammarBook/types";
 import FeatureShell from "../../shared/components/FeatureShell";
 import { BOOK_PARTS, type BookPart, chaptersOf, nextChapter, summarize, type BookSummary, type NextChapter } from "./bookOverview";
 import { loadProgress, type Progress } from "./bookProgress";
+import { useSavedItems } from "./savedItems";
 import { hasChapter, loadChapter } from "./loadChapter";
 import { SEARCH_LIMIT, highlightParts, queryTerms, searchBook, type BookHit } from "./search";
 
@@ -17,6 +18,7 @@ export default function GrammarBook() {
   // 書けている章の本文。検索を始めたときに一度だけ読む(目次だけを開くときは読まない)
   const [books, setBooks] = useState<Chapter[] | null>(null);
   const searching = query.trim().length > 0;
+  const { items: savedItems } = useSavedItems();
 
   useEffect(() => {
     if (!searching || books !== null) return;
@@ -52,6 +54,13 @@ export default function GrammarBook() {
           <>
             <Hero next={next} />
             <Summary summary={summary} />
+            <Link
+              to="/grammar-book/saved"
+              className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 transition-colors hover:bg-slate-50"
+            >
+              <span className="font-semibold text-slate-900">★ 保存した項目</span>
+              <span className="font-mono text-sm text-slate-600">{savedItems.length}件 →</span>
+            </Link>
             {BOOK_PARTS.map((part) => (
               <PartList key={part.name} part={part} progress={progress} />
             ))}
