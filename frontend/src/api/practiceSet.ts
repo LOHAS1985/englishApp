@@ -2,6 +2,8 @@
 
 import { getJson } from "./http";
 import { gradeQuestionSet, localScript, pickQuestionSet } from "./localQuestions";
+import { parsePart2Unit } from "../features/listening/part2Units";
+import { splitPart2Script } from "../features/listening/part2Script";
 
 // セット問題(読解・リスニング):文章や音声1つに複数の設問が付く
 interface SetQuestionView {
@@ -91,12 +93,19 @@ export async function synthesizeListeningAudio(setId: string) {
   );
 }
 
+/** TOEIC Part 2 の1問の ID なら、セットの台本からその問題の分だけを切り出す */
+function scriptOfUnit(id: string, script: string | null): string | null {
+  const unit = parsePart2Unit(id);
+  return unit && script ? (splitPart2Script(script)[unit.questionNo - 1] ?? null) : script;
+}
+
 /** 解答後に見せる台本と和訳(リスニングは問題集に同梱していない) */
-export async function fetchListeningReveal(setId: string) {
-  return getJson<{ script: string | null; translation: string | null }>(
-    `/api/listening/practice/${setId}/reveal`,
+export async function fetchListeningReveal(id: string) {
+  const reveal = await getJson<{ script: string | null; translation: string | null }>(
+    `/api/listening/practice/${parsePart2Unit(id)?.setId ?? id}/reveal`,
     "台本の取得に失敗しました",
   );
+  return { ...reveal, script: scriptOfUnit(id, reveal.script) };
 }
 
 /** ブラウザの読み上げ機能で再生するための台本(画面には表示しない)。音声は解答の前に聞くので、解答前にもサーバーから取る */
@@ -104,8 +113,8 @@ export async function fetchListeningScript(setId: string) {
   const script = await localScript(setId);
   if (script) return script;
   const body = await getJson<{ script: string }>(
-    `/api/listening/practice/${setId}/script`,
+    `/api/listening/practice/${parsePart2Unit(setId)?.setId ?? setId}/script`,
     "台本の取得に失敗しました",
   );
-  return body.script;
+  return scriptOfUnit(setId, body.script) ?? body.script;
 }

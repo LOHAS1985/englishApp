@@ -95,6 +95,27 @@ class ListeningApiTests {
   }
 
   @Test
+  void aSingleQuestionOfASetIsScoredAndRecordedAlone() throws Exception {
+    QuestionSet s = setOfType("toeic-part2");
+    String answer = s.questions().get(2).answer();
+    String body = "{\"setId\":\"" + s.id() + "\",\"answers\":[\"" + answer + "\"],\"questionNo\":3"
+        + ",\"clientRequestId\":\"listening-api-" + UUID.randomUUID() + "\"}";
+    long before = records.count();
+
+    mvc.perform(post("/api/listening/practice/answer-question").contentType(MediaType.APPLICATION_JSON).content(body))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.score").value(1))
+        .andExpect(jsonPath("$.total").value(1));
+    assertThat(records.count()).isEqualTo(before + 1);
+
+    // 設問番号が無いと、全問の解答と取り違えないように断る
+    mvc.perform(post("/api/listening/practice/answer-question").contentType(MediaType.APPLICATION_JSON)
+            .content("{\"setId\":\"" + s.id() + "\",\"answers\":[\"A\"]}"))
+        .andExpect(status().isBadRequest());
+    assertThat(records.count()).isEqualTo(before + 1);
+  }
+
+  @Test
   void anUnknownSetIsRejectedOnEveryEndpoint() throws Exception {
     long before = records.count();
 

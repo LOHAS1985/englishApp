@@ -16,6 +16,9 @@ import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
 import { blankOf, fillHint, isFillCorrect, splitAtBlank } from "./idiomRules";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
+import { pronounce } from "../wordbook/pronounce";
 
 /** ホームに戻るまでに出したイディオム(同じイディオムは、ホームに戻るまで出し直さない) */
 const SEEN_SCOPE = "idiom-fill";
@@ -40,6 +43,8 @@ export default function IdiomFill() {
   /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 正解した解答(自動で次へ進む設定のとき使う) */
+  const [solved, setSolved] = useState<object | null>(null);
 
   // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
   useEffect(
@@ -63,6 +68,8 @@ export default function IdiomFill() {
     setCount((c) => c + 1);
     setTyped("");
     setResult(null);
+    setSolved(null);
+    scrollToQuestionTop();
   };
 
   useEffect(() => {
@@ -83,8 +90,12 @@ export default function IdiomFill() {
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
+
+  useAutoNext(session.finished ? null : solved, () => {
+    if (idioms) show(idioms);
+  });
 
   // キーボード: 解答後は 1〜4 で色を切り替える(単語帳と同じ。解答前は入力欄なので数字は入力に使う)
   const keyActions = useRef<QuizKeyActions>({});
@@ -96,9 +107,15 @@ export default function IdiomFill() {
         idiomProgress.changeColor(current.id, next);
         return true;
       },
+      onEnter: () => {
+        if (idioms) show(idioms);
+      },
+      // 解答前は答え(語句)が分かるので、読み上げは解答後だけ
+      onPlay: current ? () => void pronounce(current.phrase) : undefined,
+      onEnd: session.end,
     };
   });
-  useQuizKeys(!!current && !!result, keyActions);
+  useQuizKeys(!!current && !!result && !session.finished, keyActions);
 
   /** 採点は画面で行い、記録は裏で送る。答えを見るときは空の答えを送る(不正解として記録する) */
   const submit = (answer: string, revealed: boolean) => {
@@ -109,6 +126,7 @@ export default function IdiomFill() {
     recordIdiomFill(current.id, answer, seconds);
     session.record(correct, seconds);
     setResult({ correct, revealed });
+    if (correct) setSolved({ correct, revealed });
   };
 
   const onSubmit = (e: FormEvent) => {

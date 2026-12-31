@@ -21,6 +21,8 @@ import { COLOR_ORDER, LEVEL_LABELS } from "./wordbookRules";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import { markSeen, seenIn } from "../../shared/sessionSeen";
 import { messageOf } from "../../shared/errorMessage";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
 import SessionSummary from "../../shared/components/SessionSummary";
 import { useQuizSession } from "../../shared/useQuizSession";
 
@@ -49,6 +51,8 @@ export default function WordbookQuiz() {
   const [selected, setSelected] = useState<string | null>(null);
   /** 答えずに「答えを見る」を押した(結果を「不正解」ではなく「答え」と出す) */
   const [revealed, setRevealed] = useState(false);
+  /** 正解した解答(自動で次へ進む設定のとき使う) */
+  const [solved, setSolved] = useState<WordbookAnswerResult | null>(null);
   const [color, setColor] = useState<WordbookColor>("NONE");
   /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
   const timerRef = useRef<AnswerTimer | null>(null);
@@ -108,6 +112,8 @@ export default function WordbookQuiz() {
   }, [kind]);
 
   const nextQuestion = async () => {
+    scrollToQuestionTop();
+    setSolved(null);
     setError("");
     setActionError("");
     setResult(null);
@@ -148,6 +154,7 @@ export default function WordbookQuiz() {
       setRevealed(options.reveal === true);
       session.record(data.correct, seconds);
       setResult(data);
+      if (data.correct) setSolved(data);
       setColor(data.color);
     } catch (e) {
       // 4択は選び直せるよう選択を外す。穴埋めは入力した答えを残す
@@ -189,8 +196,10 @@ export default function WordbookQuiz() {
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   const nextButtonRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
+
+  useAutoNext(session.finished ? null : solved, () => void nextQuestion());
 
   // 4択は、問題が出たときに英単語を自動で読み上げる(穴埋めは答えが分かるので対象外)
   useEffect(() => {
@@ -238,9 +247,16 @@ export default function WordbookQuiz() {
         void changeColor(next);
         return true;
       },
+      // P: 単語の読み上げ(穴埋めは答えが分かるので解答後だけ)
+      onPlay: result
+        ? () => void pronounce(result.word)
+        : question?.kind === "choice"
+          ? () => void pronounce(question.data.word)
+          : undefined,
+      onEnd: result ? session.end : undefined,
     };
   });
-  useQuizKeys(!loading && !error && question !== null && !submitting, keyActions);
+  useQuizKeys(!loading && !error && question !== null && !submitting && !session.finished, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">

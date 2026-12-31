@@ -1,4 +1,7 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { isOnScreen } from "../../shared/scroll";
+import { ACTIVE_QUESTION_CLASS, QUESTION_SCROLL_CLASS, useQuestionCursor } from "../../shared/useQuestionCursor";
 import type { QuizQuestion } from "../../content/grammarBook/types";
 import { recordQuiz } from "./bookProgress";
 import { Inline } from "./RichText";
@@ -19,6 +22,7 @@ export default function ChapterQuiz({ chapterId, questions, onRecorded }: Chapte
 
   const correctCount = questions.filter((q, i) => selected[i] === q.answer).length;
   const finished = selected.every((s) => s !== null);
+  const cursor = useQuestionCursor(questions.length);
 
   const choose = (index: number, label: string) => {
     if (selected[index] !== null) return;
@@ -29,7 +33,28 @@ export default function ChapterQuiz({ chapterId, questions, onRecorded }: Chapte
       recordQuiz(chapterId, questions.filter((q, i) => next[i] === q.answer).length, questions.length);
       onRecorded?.();
     }
+    cursor.advance(
+      index,
+      selected.map((s) => s !== null),
+    );
   };
+
+  // キーボード: 章末の問題が画面に見えているときだけ、1〜4 で解答、↑↓で設問を移る(本文を読んでいる間は何もしない)
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (i) => {
+        const q = questions[cursor.active];
+        const choice = q?.choices[i];
+        if (choice && isOnScreen(cursor.element(cursor.active))) choose(cursor.active, choice.label);
+      },
+      onMove: (delta) => {
+        if (!isOnScreen(cursor.element(cursor.active))) return false;
+        cursor.move(delta);
+      },
+    };
+  });
+  useQuizKeys(!finished, keyActions);
 
   return (
     <div>
@@ -37,7 +62,13 @@ export default function ChapterQuiz({ chapterId, questions, onRecorded }: Chapte
         {questions.map((q, qi) => {
           const chosen = selected[qi];
           return (
-            <li key={q.id} className="rounded-lg border border-slate-200 bg-white p-5">
+            <li
+              key={q.id}
+              ref={cursor.setElement(qi)}
+              className={`rounded-lg border border-slate-200 bg-white p-5 ${QUESTION_SCROLL_CLASS} ${
+                !finished && questions.length > 1 && cursor.active === qi ? ACTIVE_QUESTION_CLASS : ""
+              }`}
+            >
               <p className="mb-1 text-xs font-semibold text-slate-500">問題 {qi + 1}</p>
               <p className="mb-4 whitespace-pre-line font-serif text-base leading-relaxed text-slate-900">{q.sentence}</p>
               <div className="space-y-2" role="group" aria-label={`問題 ${qi + 1} の選択肢`}>

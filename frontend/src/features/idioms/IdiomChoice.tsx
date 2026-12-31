@@ -18,6 +18,8 @@ import IdiomResultPanel from "./IdiomResultPanel";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
 import { buildChoiceOptions } from "./idiomRules";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
 
 /** ホームに戻るまでに出したイディオム(同じイディオムは、ホームに戻るまで出し直さない) */
 const SEEN_SCOPE = "idiom-choice";
@@ -44,6 +46,8 @@ export default function IdiomChoice() {
   /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 正解した解答(自動で次へ進む設定のとき使う) */
+  const [solved, setSolved] = useState<Result | null>(null);
 
   // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
   useEffect(
@@ -67,6 +71,8 @@ export default function IdiomChoice() {
     setCount((c) => c + 1);
     setOptions(buildChoiceOptions(list, next));
     setResult(null);
+    setSolved(null);
+    scrollToQuestionTop();
   };
 
   useEffect(() => {
@@ -87,8 +93,12 @@ export default function IdiomChoice() {
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
+
+  useAutoNext(session.finished ? null : solved, () => {
+    if (idioms) show(idioms);
+  });
 
   // 問題が出たときに語句を自動で読み上げる(単語帳の4択と同じ)
   useEffect(() => {
@@ -104,6 +114,7 @@ export default function IdiomChoice() {
     recordIdiomChoice(current.id, pickedId, seconds);
     session.record(correct, seconds);
     setResult({ correct, picked: pickedId, revealed });
+    if (correct) setSolved({ correct, picked: pickedId, revealed });
   };
 
   // キーボード: 1〜4 / A〜D で選択、Enter で答えを見る(解答前)・次の問題(解答後)。単語帳の4択と同じ
@@ -129,6 +140,8 @@ export default function IdiomChoice() {
         idiomProgress.changeColor(current.id, next);
         return true;
       },
+      onPlay: current ? () => void pronounce(current.phrase) : undefined,
+      onEnd: result ? session.end : undefined,
     };
   });
   useQuizKeys(!!current && !error && !session.finished, keyActions);

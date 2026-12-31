@@ -57,7 +57,7 @@ export default function DictionaryDock() {
             if (selected) setQuery(selected);
           }}
           onClick={() => setOpen(true)}
-          className="fixed right-3 bottom-3 z-30 rounded-full border border-slate-300 bg-[#16233d] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#23365c]"
+          className="fixed right-3 bottom-[calc(var(--action-bar-height,0px)+0.75rem)] lg:bottom-3 z-30 rounded-full border border-slate-300 bg-[#16233d] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#23365c]"
         >
           📖 辞書
         </button>

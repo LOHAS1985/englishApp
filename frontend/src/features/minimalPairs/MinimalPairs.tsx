@@ -11,6 +11,9 @@ import SessionSummary from "../../shared/components/SessionSummary";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
+import ActionBar from "../../shared/components/ActionBar";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { useQuizSession } from "../../shared/useQuizSession";
 import {
@@ -49,6 +52,8 @@ export default function MinimalPairs() {
   const countRef = useRef(0);
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 正解した解答(自動で次へ進む設定のとき使う) */
+  const [solved, setSolved] = useState<Result | null>(null);
 
   // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
   useEffect(
@@ -75,6 +80,8 @@ export default function MinimalPairs() {
     setCount(no);
     setQuestion(next);
     setResult(null);
+    setSolved(null);
+    scrollToQuestionTop();
   };
 
   useEffect(() => {
@@ -104,8 +111,12 @@ export default function MinimalPairs() {
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
+
+  useAutoNext(session.finished ? null : solved, () => {
+    if (pairs) show(pairs);
+  });
 
   /** 採点は画面で行い、記録は裏で送る */
   const submit = (picked: PairSide) => {
@@ -117,6 +128,7 @@ export default function MinimalPairs() {
     // 間違えたペアは、何問か後にもう一度出す
     if (!correct) retriesRef.current = [...retriesRef.current, { pairId: question.pair.id, dueNo: count + RETRY_AFTER }];
     setResult({ correct, picked });
+    if (correct) setSolved({ correct, picked });
   };
 
   // キーボード: 1・2 / A・B で選択、解答後は Enter で次の問題
@@ -130,6 +142,8 @@ export default function MinimalPairs() {
       onEnter: () => {
         if (result && pairs) show(pairs);
       },
+      onPlay: playSpoken,
+      onEnd: result ? session.end : undefined,
     };
   });
   useQuizKeys(!!question && !error && !session.finished, keyActions);
@@ -280,10 +294,10 @@ function ResultPanel({
           {pair.tipJa}
         </p>
       </section>
-      <div className="flex flex-wrap gap-3">
+      <ActionBar>
         <NextButton onClick={onNext} buttonRef={nextButtonRef} />
         <EndButton onClick={onEnd} />
-      </div>
+      </ActionBar>
     </div>
   );
 }

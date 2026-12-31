@@ -3,6 +3,7 @@ import type { WordbookAnswerResult, WordbookColor } from "../../api/client";
 import ColorButtons from "./ColorButtons";
 import EndButton from "../../shared/components/EndButton";
 import NextButton from "../../shared/components/NextButton";
+import ActionBar from "../../shared/components/ActionBar";
 import PronounceButton from "./PronounceButton";
 import SenseList from "./SenseList";
 
@@ -73,10 +74,10 @@ export default function AnswerResultPanel({ result, kind, revealed, color, onCol
         <ColorButtons value={color} onChange={onColorChange} />
       </section>
 
-      <div className="flex flex-wrap gap-3">
+      <ActionBar>
         <NextButton buttonRef={nextButtonRef} onClick={onNext} />
         <EndButton onClick={onEnd} />
-      </div>
+      </ActionBar>
     </div>
   );
 }

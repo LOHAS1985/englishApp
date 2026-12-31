@@ -43,7 +43,7 @@ interface TaskDef {
 /** 課題の一覧。1セットを解く時間の見積もりから、1課題が5〜10分前後になる量にしてある。amount の問数は、形式ごとに決まっている1セットの設問数から数える */
 const CATALOG: TaskDef[] = [
   { skill: "listening", type: "toeic-part1", label: "TOEIC Part 1 写真描写", amount: "6セット(6問)", minutes: 5, path: "/listening?type=toeic-part1" },
-  { skill: "listening", type: "toeic-part2", label: "TOEIC Part 2 応答問題", amount: "4セット(20問)", minutes: 8, path: "/listening?type=toeic-part2" },
+  { skill: "listening", type: "toeic-part2", label: "TOEIC Part 2 応答問題", amount: "20セット(20問)", minutes: 8, path: "/listening?type=toeic-part2" },
   { skill: "listening", type: "toeic-part3", label: "TOEIC Part 3 会話問題", amount: "3セット(9問)", minutes: 8, path: "/listening?type=toeic-part3" },
   { skill: "listening", type: "toeic-part4", label: "TOEIC Part 4 説明文問題", amount: "3セット(9問)", minutes: 8, path: "/listening?type=toeic-part4" },
   { skill: "listening", type: "eiken-part1", label: "英検 リスニング Part 1", amount: "6セット(6問)", minutes: 7, path: "/listening?type=eiken-part1" },

@@ -126,7 +126,6 @@ describe("リスニング: 解答後の台本・和訳", () => {
     expect(screen.queryByText("スクリプト")).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     expect(await screen.findByText("Man: I'd like to book a room.")).toBeTruthy();
     expect(screen.getByText("スクリプト")).toBeTruthy();
@@ -193,7 +192,6 @@ describe("リスニング: 次のセットの音声の準備", () => {
     expect(warmUpListeningAudio).not.toHaveBeenCalled();
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     await waitFor(() => expect(warmUpListeningAudio).toHaveBeenCalledWith("l0002"));
   });

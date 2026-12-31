@@ -5,6 +5,8 @@ import { fetchSpeakingSet, scoreSpeakingAnswer, type SpeakingScoreResult, type S
 import Header from "../../shared/components/Header";
 import { messageOf } from "../../shared/errorMessage";
 import Recorder from "./Recorder";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import { recordingToWavBase64 } from "./audioWav";
 import { getRecognitionConstructor } from "./speechRecognition";
 import {
@@ -142,6 +144,21 @@ export default function InterviewMock() {
     else void scoreAll(set);
   };
 
+  // キーボード: Enter で始める・次へ、R で録音、P で質問をもう一度聞く
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onEnter: () => {
+        if (stage === "intro") {
+          if (!loading) void start();
+        } else if (stage === "prep") setStage(0);
+        else if (typeof stage === "number") next();
+      },
+      onPlay: currentQuestion ? () => speak(currentQuestion.question) : undefined,
+    };
+  });
+  useQuizKeys(stage !== "scoring" && stage !== "result", keyActions);
+
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
@@ -235,6 +252,7 @@ export default function InterviewMock() {
                 </div>
               )}
               <Recorder
+                hotkey
                 key={currentPart}
                 maxSeconds={currentPart === 1 ? NARRATION_SECONDS : QUESTION_SECONDS}
                 onTranscript={(text) => patch(currentPart, { transcript: text })}
@@ -248,16 +266,23 @@ export default function InterviewMock() {
                 id="mock-transcript"
                 value={answerOf(currentPart).transcript}
                 onChange={(e) => patch(currentPart, { transcript: e.target.value })}
+                onKeyDown={(e) => {
+                  if (e.key !== "Enter" || !(e.ctrlKey || e.metaKey) || e.nativeEvent.isComposing) return;
+                  e.preventDefault();
+                  next();
+                }}
                 rows={4}
                 placeholder={recordingSupported ? "録音すると、ここに文字起こしされます" : "音声認識に対応していないため、ここに入力してください"}
                 className="w-full font-serif text-[0.9375rem] leading-7 text-slate-900 border border-slate-200 rounded px-3 py-2 resize-y focus:outline-2 focus:outline-[#8fae4e] focus:outline-offset-1"
               />
-              <button
-                onClick={next}
-                className="mt-4 text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-              >
-                {index + 1 < parts.length ? "次へ" : "終わって、採点する"}
-              </button>
+              <ActionBar>
+                <button
+                  onClick={next}
+                  className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+                >
+                  {index + 1 < parts.length ? "次へ" : "終わって、採点する"}
+                </button>
+              </ActionBar>
               {answerOf(currentPart).transcript.trim() === "" && (
                 <p className="mt-2 text-xs text-slate-500">答えが空のまま進むと、このパートは未回答(0点)になります。</p>
               )}

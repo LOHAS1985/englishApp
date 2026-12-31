@@ -10,6 +10,9 @@ import {
 import Header from "../../shared/components/Header";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import NextButton from "../../shared/components/NextButton";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { scrollToQuestionTop } from "../../shared/scroll";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import SessionSummary from "../../shared/components/SessionSummary";
 import EndButton from "../../shared/components/EndButton";
@@ -146,6 +149,7 @@ export default function Writing() {
       clearDraft(draftFeature);
       setRestoreFailed(false);
     }
+    scrollToQuestionTop();
     setLoading(true);
     setResult(null);
     setAttempts([]);
@@ -189,6 +193,29 @@ export default function Writing() {
       setScoring(false);
     }
   };
+
+  // PC(マウスのある端末)では、お題が出たら答案の欄にカーソルを置く。スマホはキーボードが急に開かないようにしない
+  useEffect(() => {
+    if (question && window.matchMedia?.("(pointer: fine)").matches) answerRef.current?.focus({ preventScroll: true });
+  }, [question]);
+
+  // 採点したら「次のお題」にフォーカスを移す(Enter で続けられる)。画面は動かさない
+  const nextButtonRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
+  }, [result]);
+
+  // キーボード(入力欄の外): Enter で出題・次のお題、E で終了。採点は答案の欄で Ctrl(⌘)+Enter
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onEnter: () => {
+        if (!loading && (!question || result)) void handleFetch();
+      },
+      onEnd: result ? session.end : undefined,
+    };
+  });
+  useQuizKeys(!session.finished, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
@@ -274,6 +301,11 @@ export default function Writing() {
                   readOnly={result !== null}
                   value={answer}
                   onChange={(e) => setAnswer(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key !== "Enter" || !(e.ctrlKey || e.metaKey) || e.nativeEvent.isComposing) return;
+                    e.preventDefault();
+                    if (!result && !scoring && wordCount > 0) void handleScore();
+                  }}
                   placeholder="ここに解答を入力してください"
                   rows={10}
                   className="w-full font-serif text-[0.9375rem] leading-9 text-slate-900
@@ -322,15 +354,17 @@ export default function Writing() {
                 )}
 
                 {!result && (
+                  <ActionBar>
                   <button
                     onClick={handleScore}
                     disabled={scoring || wordCount === 0}
-                    className="mt-5 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
+                    className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
                              hover:bg-[#7a9843] disabled:bg-slate-400 disabled:cursor-default
                              transition-colors"
                   >
                     {scoring ? "採点中…" : previous ? "再採点する" : "採点する"}
                   </button>
+                  </ActionBar>
                 )}
 
                 {result && (
@@ -381,7 +415,11 @@ export default function Writing() {
                         );
                       })}
                     </div>
-                    <div className="mt-6 flex flex-wrap gap-3">
+                  </div>
+                )}
+
+                {result && (
+                  <ActionBar>
                       <button
                         onClick={handleRewrite}
                         className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3
@@ -389,12 +427,11 @@ export default function Writing() {
                       >
                         書き直して再採点
                       </button>
-                      <NextButton onClick={handleFetch} disabled={loading}>
+                      <NextButton buttonRef={nextButtonRef} onClick={handleFetch} disabled={loading}>
                         {loading ? "出題中…" : "次のお題"}
                       </NextButton>
                       <EndButton onClick={session.end} />
-                    </div>
-                  </div>
+                  </ActionBar>
                 )}
               </div>
             </>

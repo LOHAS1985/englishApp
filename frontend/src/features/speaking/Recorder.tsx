@@ -1,3 +1,4 @@
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { getRecognitionConstructor, joinTranscript, type Recognition } from "./speechRecognition";
 
@@ -9,10 +10,12 @@ interface Props {
   onStop?: (seconds: number) => void;
   /** 録音データが出来たとき(採点で発音を聞かせるため)。録り始めるときは null を渡して、前の録音を消す */
   onRecorded?: (audio: Blob | null) => void;
+  /** R キーで録音を始める・止める(1画面に録音機が複数あるときは、いまのパートの1つだけに付ける) */
+  hotkey?: boolean;
 }
 
 /** 録音して聞き直すための小さな録音機。録音データは聞き直しと採点に使うだけで、保存はしない。同時に音声認識で文字起こしする */
-export default function Recorder({ maxSeconds, onTranscript, onStop, onRecorded }: Props) {
+export default function Recorder({ maxSeconds, onTranscript, onStop, onRecorded, hotkey = false }: Props) {
   const [url, setUrl] = useState<string | null>(null);
   const [recording, setRecording] = useState(false);
   const [seconds, setSeconds] = useState(0);
@@ -129,6 +132,12 @@ export default function Recorder({ maxSeconds, onTranscript, onStop, onRecorded 
     }
   };
 
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = { onRecord: () => void (recording ? stop() : start()) };
+  });
+  useQuizKeys(hotkey, keyActions);
+
   return (
     <div className="flex flex-wrap items-center gap-3">
       <button
@@ -139,6 +148,7 @@ export default function Recorder({ maxSeconds, onTranscript, onStop, onRecorded 
       >
         {recording ? `■ 録音停止 (${seconds}/${maxSeconds}秒)` : url ? "● 録り直す" : "● 録音開始"}
       </button>
+      {hotkey && <span className="hidden sm:inline text-xs text-slate-400">R キー</span>}
       {url && <audio controls src={url} className="max-w-full" />}
     </div>
   );

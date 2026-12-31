@@ -11,6 +11,10 @@ import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import EndButton from "../../shared/components/EndButton";
 import Header from "../../shared/components/Header";
 import NextButton from "../../shared/components/NextButton";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
 import Otter from "../../shared/components/Otter";
 import SessionSummary from "../../shared/components/SessionSummary";
 import { TYPE_LABELS } from "../../shared/exams";
@@ -80,7 +84,7 @@ export default function Shadowing() {
   }, []);
 
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
 
   /** 文を出して1回再生する(ボタンを押した処理の中で呼ぶ) */
@@ -140,6 +144,7 @@ export default function Shadowing() {
 
   const next = () => {
     if (!set) return;
+    scrollToQuestionTop();
     if (setDone) {
       startSet();
       return;
@@ -147,6 +152,32 @@ export default function Shadowing() {
     setIndex(index + 1);
     startSentence(set, index + 1);
   };
+
+  // 「言えた」判定なら自動で次の文へ(設定がオンのとき)
+  useAutoNext(!session.finished && result && isPassed(result) ? result : null, next);
+
+  // キーボード: 始める前は数字で形式。P で聞き直し、R で録音、Enter で結果を見る・次の文、E で終了
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = set
+      ? {
+          onPlay: playSentence,
+          onEnter: () => {
+            if (result) next();
+            else if (audio && canRecognize) showResult();
+          },
+          onEnd: result ? session.end : undefined,
+        }
+      : {
+          onChoice: (index) => {
+            const g = DICTATION_GROUPS[index];
+            if (!g) return;
+            setGroup(g.key);
+            startSet(g.key);
+          },
+        };
+  });
+  useQuizKeys(!!sets && !error && !session.finished, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
@@ -258,6 +289,7 @@ export default function Shadowing() {
                 <div className="mb-4 space-y-3">
                   <p className="text-xs text-slate-500">聞いたら録音を始めて、原音のあとについて言い、終わったら止めます。</p>
                   <Recorder
+                    hotkey
                     key={`${set.setId}-${index}`}
                     maxSeconds={maxRecordSeconds(sentence)}
                     onTranscript={setTranscript}
@@ -312,7 +344,7 @@ export default function Shadowing() {
                 </div>
               )}
 
-              <div className="flex flex-wrap items-center gap-3">
+              <ActionBar>
                 {result ? (
                   <NextButton onClick={next} buttonRef={nextButtonRef}>
                     {setDone ? "次のセット" : "次の文"}
@@ -323,7 +355,7 @@ export default function Shadowing() {
                   </button>
                 )}
                 <EndButton onClick={session.end} />
-              </div>
+              </ActionBar>
             </div>
           )}
         </div>

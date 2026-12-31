@@ -1,5 +1,7 @@
-import { describe, expect, it } from "vitest";
-import { choiceIndexFromKey } from "./quizKeys";
+// @vitest-environment jsdom
+import { renderHook } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { choiceIndexFromKey, useQuizKeys, type QuizKeyActions } from "./quizKeys";
 
 describe("choiceIndexFromKey", () => {
   it("数字と英字のどちらでも同じ選択肢を指す", () => {
@@ -22,5 +24,49 @@ describe("choiceIndexFromKey", () => {
   it("3択(TOEIC Part 2)では C までが有効", () => {
     expect(choiceIndexFromKey("c", 3)).toBe(2);
     expect(choiceIndexFromKey("d", 3)).toBeNull();
+  });
+});
+
+describe("useQuizKeys", () => {
+  afterEach(() => {
+    document.body.innerHTML = "";
+  });
+
+  const press = (key: string, target: Element = document.body) => {
+    const event = new KeyboardEvent("keydown", { key, bubbles: true, cancelable: true });
+    target.dispatchEvent(event);
+    return event;
+  };
+  const setup = (actions: QuizKeyActions) => renderHook(() => useQuizKeys(true, { current: actions }));
+
+  it("ボタンにフォーカスがあっても、Enter は解答・次へになる(ヘッダーやダイアログの中は除く)", () => {
+    const onEnter = vi.fn();
+    const hook = setup({ onEnter });
+    document.body.innerHTML = '<button id="play">play</button><div role="dialog"><button id="close">x</button></div>';
+
+    expect(press("Enter", document.getElementById("play")!).defaultPrevented).toBe(true);
+    press("Enter", document.getElementById("close")!);
+
+    expect(onEnter).toHaveBeenCalledTimes(1);
+    hook.unmount();
+  });
+
+  it("P・E などは、操作があるときだけ効き、選択肢には渡さない", () => {
+    const onPlay = vi.fn();
+    const onChoice = vi.fn();
+    const hook = setup({ onPlay, onChoice });
+
+    press("p");
+    expect(press("e").defaultPrevented).toBe(false);
+
+    expect(onPlay).toHaveBeenCalledTimes(1);
+    expect(onChoice).not.toHaveBeenCalled();
+    hook.unmount();
+  });
+
+  it("onMove が false を返したら、矢印キーはページのスクロールに任せる", () => {
+    const hook = setup({ onMove: () => false });
+    expect(press("ArrowDown").defaultPrevented).toBe(false);
+    hook.unmount();
   });
 });

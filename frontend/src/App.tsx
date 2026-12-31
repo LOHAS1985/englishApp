@@ -9,6 +9,7 @@ import Listening from "./features/listening/Listening";
 import Vocab from "./features/vocab/Vocab";
 import ReadingPractice from "./features/reading/ReadingPractice";
 import DictionaryDock from "./features/dictionary/DictionaryDock";
+import KeyHelpDock from "./features/keyhelp/KeyHelpDock";
 import DeviceGate from "./features/device/DeviceGate";
 import StatusNotice from "./shared/components/StatusNotice";
 
@@ -94,6 +95,7 @@ export default function App() {
       </Routes>
       </Suspense>
       <DictionaryDock />
+      <KeyHelpDock />
     </BrowserRouter>
   );
 }

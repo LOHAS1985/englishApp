@@ -20,6 +20,7 @@ export default function PassageSplit({
       <div
         role="region"
         aria-label="本文"
+        data-passage
         className={`lg:sticky lg:overflow-y-auto lg:pr-2 ${
           belowToolbar
             ? "lg:top-20 lg:max-h-[calc(100vh-6rem-var(--word-bar-height,0px))]"
@@ -28,7 +29,8 @@ export default function PassageSplit({
       >
         {passage}
       </div>
-      <div className="min-w-0">{children}</div>
+      {/* 狭い画面では箱を作らない(下端に固定する「解答する」などが、本文を読んでいる間も見えるように) */}
+      <div className="min-w-0 max-lg:contents">{children}</div>
     </div>
   );
 }

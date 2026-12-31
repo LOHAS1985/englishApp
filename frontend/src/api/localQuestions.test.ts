@@ -124,3 +124,24 @@ describe("語彙の問題を ID から引く", () => {
     expect(await gradeChoiceQuestion("vocab", "v-none", "A")).toBeNull();
   });
 });
+
+describe("TOEIC Part 2 は1問ずつ", () => {
+  beforeEach(() => {
+    vi.mocked(enqueueAnswer).mockClear();
+    resetSeen();
+  });
+
+  it("出題するのは1問で、ID は「セットID-設問番号」。採点と記録もその1問だけ", async () => {
+    const unit = await pickQuestionSet("listening", "toeic-part2");
+    const m = /^(l\d+)-([1-5])$/.exec(unit.id);
+    expect(m).not.toBeNull();
+    expect(unit.questions).toHaveLength(1);
+
+    const result = await gradeQuestionSet("listening", unit.id, ["A"], 10);
+
+    expect(result.total).toBe(1);
+    expect(vi.mocked(enqueueAnswer).mock.calls[0]?.[1]).toBe("/api/listening/practice/answer-question");
+    expect(vi.mocked(enqueueAnswer).mock.calls[0]?.[2]).toMatchObject({ setId: m![1], questionNo: Number(m![2]) });
+    expect(vi.mocked(enqueueAnswer).mock.calls[0]?.[3]).toMatchObject([{ itemId: m![1], questionNo: Number(m![2]) }]);
+  });
+});

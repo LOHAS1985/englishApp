@@ -85,7 +85,6 @@ describe("セット問題: 次のセットの先読み", () => {
     expect(fetchPracticeSet).toHaveBeenCalledTimes(1);
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     await waitFor(() => expect(onNextPicked).toHaveBeenCalledWith(expect.objectContaining({ id: "l0002" })));
     // 表示中のセットは候補から外している
@@ -116,7 +115,6 @@ describe("セット問題: リスニングの台本", () => {
 
     await screen.findByText("Q1. Question of l0001");
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     // 台本はまだ届いていないが、採点結果は出る
     expect(await screen.findByText("1 / 1")).toBeTruthy();
@@ -171,7 +169,6 @@ describe("セット問題: 写真の出典", () => {
     expect(screen.queryByText(/Mechanic repairing car engine/)).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     expect(await screen.findByText(/Mechanic repairing car engine/)).toBeTruthy();
   });
@@ -252,7 +249,6 @@ describe("セット問題: 時間制限モード", () => {
 
     await screen.findByText("Q1. Question of r0001");
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     expect(await screen.findByText(/解答まで .*制限 0:45内/)).toBeTruthy();
     expect(screen.queryByRole("timer")).toBeNull();
@@ -272,7 +268,6 @@ describe("セット問題: 終了する", () => {
     expect(screen.queryByRole("button", { name: "終了する" })).toBeNull();
 
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     const end = await screen.findByRole("button", { name: "終了する" });
     expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);

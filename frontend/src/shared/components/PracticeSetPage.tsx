@@ -24,6 +24,10 @@ import SetTimer from "./SetTimer";
 import { formatClock, timeLimitSeconds } from "../timedPractice";
 import { ALL_SEEN_MESSAGE } from "../sessionSeen";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../answerTimer";
+import ActionBar from "./ActionBar";
+import { useAutoNext } from "../autoNext";
+import { scrollPassage, scrollToQuestionTop } from "../scroll";
+import { ACTIVE_QUESTION_CLASS, QUESTION_SCROLL_CLASS, useQuestionCursor } from "../useQuestionCursor";
 
 /** 時間制限モードのオン・オフ(端末に残す。次に開いたときも同じにする) */
 const TIMED_MODE_KEY = "practiceTimedMode";
@@ -120,6 +124,11 @@ export default function PracticeSetPage({
   /** 解答までにかかった秒数と、制限時間(解答後に、制限内だったかを出す) */
   const [timedSummary, setTimedSummary] = useState<{ seconds: number; limit: number } | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 全問正解した採点の結果(自動で次へ進む設定のとき使う。台本が後から届いても変わらない) */
+  const [perfect, setPerfect] = useState<SetAnswerResult | null>(null);
+  const questionCount = set?.questions.length ?? 0;
+  /** 設問が複数あるとき、数字キーが効く設問。↑↓で移り、選んだら次へ進む */
+  const cursor = useQuestionCursor(questionCount, set?.id);
   /** いま表示しているセットの ID。遅れて届いた台本を、別のセットの結果に付けないために使う */
   const shownSetIdRef = useRef<string | null>(null);
 
@@ -143,6 +152,7 @@ export default function PracticeSetPage({
         : [],
     );
     setResult(null);
+    setPerfect(null);
     setClosed([]);
     setTimedSummary(null);
     setError(
@@ -166,8 +176,8 @@ export default function PracticeSetPage({
 
   // 「次の問題」用。表示中のセットは候補から外す
   const loadNext = async () => {
-    // 左右に並べる画面では、ページの位置も先頭に戻す(下まで送ったままだと、次の本文の上が切れて見える)
-    if (splitOnWide && window.matchMedia?.("(min-width: 1024px)").matches) window.scrollTo(0, 0);
+    // ページの位置を先頭に戻す(下まで送ったままだと、次の問題の上が切れて見える)
+    scrollToQuestionTop();
     setLoading(true);
     const prefetched = nextRef.current?.key === nextKey ? nextRef.current.promise : null;
     nextRef.current = null;
@@ -196,8 +206,9 @@ export default function PracticeSetPage({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [feature, type, level, review]);
 
-  const handleSubmit = async () => {
-    if (!set) return;
+  /** @param given 解答。設問が1問のセットは、選んだ瞬間にその値で解答する */
+  const handleSubmit = async (given: string[] = answers) => {
+    if (!set || submitting) return;
     setSubmitting(true);
     try {
       const seconds = timerRef.current?.stop() ?? 0;
@@ -205,11 +216,12 @@ export default function PracticeSetPage({
         setTimedSummary({ seconds, limit: timeLimitSeconds(set.questions.length, timedSecondsPerQuestion) });
       }
       const submittedId = set.id;
-      const data = await submitPracticeAnswers(feature, submittedId, answers, seconds, (reveal) => {
+      const data = await submitPracticeAnswers(feature, submittedId, given, seconds, (reveal) => {
         // 採点結果は先に出していて、台本と和訳は遅れて届く
         if (shownSetIdRef.current === submittedId) setResult((prev) => (prev ? { ...prev, ...reveal } : prev));
       });
       setResult(data);
+      if (data.total > 0 && data.score === data.total) setPerfect(data);
       // 正誤は選択肢に印を付けて示すので、閉じていた設問も開く
       setClosed([]);
       const promise = fetchPracticeSet(feature, type, set.id, level, review).catch(() => null);
@@ -226,32 +238,21 @@ export default function PracticeSetPage({
 
   const allAnswered = answers.length > 0 && answers.every((a) => a !== "");
 
-  // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
+  /** 設問 qi の選択肢を選ぶ。設問が1問のセットはそのまま解答し、複数なら次の未解答の設問へ移る */
+  const choose = (qi: number, original: string) => {
+    if (result || submitting) return;
+    const next = answers.map((a, i) => (i === qi ? original : a));
+    setAnswers(next);
+    if (next.length === 1) void handleSubmit(next);
+    else cursor.advance(qi, answers.map((a) => a !== ""));
+  };
+
+  // 解答したら「次の問題」にフォーカスを移す(読み上げでも次の操作が分かる)。画面は動かさない
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
 
-  // キーボード: 1〜4 / A〜D で、まだ答えていない先頭の設問の選択肢を選ぶ。Enter で解答・次の問題
-  const keyActions = useRef<QuizKeyActions>({});
-  useEffect(() => {
-    keyActions.current = {
-      onChoice: (index) => {
-        if (result || !set) return;
-        const qi = answers.findIndex((a) => a === "");
-        if (qi === -1) return;
-        const qOrder = order[qi] ?? set.questions[qi].choices.map((_, i) => i);
-        if (index >= qOrder.length) return;
-        const original = LETTERS[qOrder[index]];
-        setAnswers((prev) => prev.map((a, i) => (i === qi ? original : a)));
-      },
-      onEnter: () => {
-        if (result) void loadNext();
-        else if (allAnswered && !submitting) void handleSubmit();
-      },
-    };
-  });
-  const keysEnabled = !loading && !finished && set !== null;
-  useQuizKeys(keysEnabled, keyActions);
+  useAutoNext(finished ? null : perfect, () => void loadNext());
 
   const handleEnd = () => {
     // 1問も解いていなければ、まとめは出さずにホームへ戻る
@@ -260,19 +261,38 @@ export default function PracticeSetPage({
     void measureXp();
   };
 
+  // キーボード: 1〜4 / A〜D でいまの設問の選択肢を選ぶ。↑↓で設問を移る。Enter で解答・次の問題
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (index) => {
+        if (result || !set) return;
+        const qi = cursor.active;
+        const qOrder = order[qi] ?? set.questions[qi]?.choices.map((_, i) => i) ?? [];
+        if (index >= qOrder.length) return;
+        choose(qi, LETTERS[qOrder[index]!]!);
+      },
+      onEnter: () => {
+        if (result) void loadNext();
+        else if (allAnswered && !submitting) void handleSubmit();
+      },
+      onEnd: result ? handleEnd : undefined,
+      onMove: questionCount > 1 ? cursor.move : undefined,
+      onScroll: (delta) => scrollPassage(delta, document.querySelector<HTMLElement>("[data-passage]")),
+    };
+  });
+  const keysEnabled = !loading && !finished && set !== null;
+  useQuizKeys(keysEnabled, keyActions);
+
   const handleContinue = () => {
     setFinished(false);
+    setPerfect(null);
     if (result) void loadNext();
   };
   /** 左右に並べる画面は、問題を出している間だけカードを広げる(まとめやエラーの文は、いつもの幅) */
   const wide = splitOnWide && !finished && !error;
-  /**
-   * 左右に並べる画面では、解答・次の問題のボタンを画面の下端に貼り付けて、いつも見えるようにする
-   * (単語の登録バーが出ている間は、その上に置く)。bg-white は、ダークの色の置き換えが効くよう lg: を付けない
-   */
-  const actionBar = splitOnWide
-    ? "bg-white lg:sticky lg:bottom-[var(--word-bar-height,0px)] lg:z-10 lg:border-t lg:border-slate-200 lg:py-3"
-    : "";
+  /** 左右に並べる画面は、PC の幅でも解答・次の問題のボタンを下端に固定して、いつも見えるようにする */
+  const barClass = splitOnWide ? "lg:border-t lg:border-slate-200" : "";
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
       <Header />
@@ -386,7 +406,14 @@ export default function PracticeSetPage({
                       const toDisplay = (original: string) =>
                         LETTERS[qOrder.indexOf(LETTERS.indexOf(original))];
                       return (
-                        <div key={qi} className="border border-slate-200 rounded-md p-4">
+                        <div
+                          key={qi}
+                          ref={cursor.setElement(qi)}
+                          aria-current={questionCount > 1 && !result && cursor.active === qi ? "true" : undefined}
+                          className={`border border-slate-200 rounded-md p-4 ${QUESTION_SCROLL_CLASS} ${
+                            questionCount > 1 && !result && cursor.active === qi ? ACTIVE_QUESTION_CLASS : ""
+                          }`}
+                        >
                           <div className="flex items-start justify-between gap-3 mb-3">
                             <p className="text-sm font-semibold text-slate-900">
                               {/* 設問文が無いのは、音声だけで出す TOEIC Part 2(問いかけは音声で流れる) */}
@@ -426,9 +453,7 @@ export default function PracticeSetPage({
                                   key={letter}
                                   disabled={!!result}
                                   aria-pressed={isSelected}
-                                  onClick={() =>
-                                    setAnswers((prev) => prev.map((a, i) => (i === qi ? original : a)))
-                                  }
+                                  onClick={() => choose(qi, original)}
                                   className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${style}`}
                                 >
                                   <span className="font-mono font-semibold mr-2">({letter})</span>
@@ -458,30 +483,31 @@ export default function PracticeSetPage({
                     })}
                   </div>
 
-                  {!result && (
-                    <div className={`mt-6 ${actionBar}`}>
+                  {/* 設問が1問のセットは選んだ瞬間に解答するので、ボタンは送れなかったときのやり直しにだけ出す */}
+                  {!result && (questionCount > 1 || answers[0] !== "") && (
+                    <ActionBar stickyOnWide={splitOnWide} className={barClass}>
                       <button
-                        onClick={handleSubmit}
+                        onClick={() => void handleSubmit()}
                         disabled={answers.length === 0 || submitting}
                         className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3
                                    hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
                       >
                         {submitting ? "採点中…" : "解答する"}
                       </button>
-                    </div>
+                    </ActionBar>
                   )}
 
                   {result && (
-                    <div className={`mt-6 ${actionBar} ${splitOnWide ? "lg:flex lg:flex-wrap lg:items-center lg:gap-4" : ""}`}>
-                      <p className={`font-mono text-lg font-semibold text-slate-900 mb-4 ${splitOnWide ? "lg:mb-0" : ""}`}>
-                        {result.score} / {result.total}
-                      </p>
-                      {renderAfterAnswer?.(set, result)}
-                      <div className="flex flex-wrap gap-3">
+                    <>
+                      {renderAfterAnswer && <div className="mt-6">{renderAfterAnswer(set, result)}</div>}
+                      <ActionBar stickyOnWide={splitOnWide} className={barClass}>
+                        <p className="font-mono text-lg font-semibold text-slate-900">
+                          {result.score} / {result.total}
+                        </p>
                         <NextButton buttonRef={nextButtonRef} onClick={loadNext} />
                         <EndButton onClick={handleEnd} />
-                      </div>
-                    </div>
+                      </ActionBar>
+                    </>
                   )}
                   </>
                 );

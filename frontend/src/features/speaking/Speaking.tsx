@@ -9,7 +9,11 @@ import QuestionNumber from "../../shared/components/QuestionNumber";
 import NextButton from "../../shared/components/NextButton";
 import { clearDraft, loadDraft, saveDraft } from "../../shared/draft";
 import { AnswerTimer, SPEAKING_SECONDS_LIMIT } from "../../shared/answerTimer";
-import PartPractice from "./PartPractice";
+import PartPractice, { type PartHandle } from "./PartPractice";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { scrollIntoViewIfNeeded, scrollToQuestionTop } from "../../shared/scroll";
+import { ACTIVE_QUESTION_CLASS, QUESTION_SCROLL_CLASS, useQuestionCursor } from "../../shared/useQuestionCursor";
 import { officialTotal } from "./officialTotal";
 
 /** 質問文を読み上げる(本番では面接委員が読み上げるため) */
@@ -55,7 +59,12 @@ export default function Speaking() {
     timerRef.current?.stop();
   }, []);
 
+  /** キー操作が効くパート(0 = ナレーション、1〜 = 質問)。↑↓で移る */
+  const cursor = useQuestionCursor(set ? 1 + set.questions.length : 0, set?.id);
+  const handles = useRef<(PartHandle | null)[]>([]);
+
   const load = useCallback(async () => {
+    scrollToQuestionTop();
     setLoading(true);
     setShown({});
     setPrepLeft(null);
@@ -140,6 +149,25 @@ export default function Speaking() {
   /** 模範解答を開いたか、AI の採点が出たか(「終了する」は解答が出た後だけ出す) */
   const answered = Object.keys(shown).length > 0 || (set !== null && scored.setId === set.id);
 
+  // キーボード: ↑↓でパートを移る。R で録音、Enter で AI 採点(採点済みなら次のパートへ)、P で質問の読み上げ
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    const question = set && cursor.active > 0 ? set.questions[cursor.active - 1] : null;
+    keyActions.current = {
+      onMove: cursor.move,
+      onPlay: question ? () => speak(question.question) : undefined,
+      onEnter: () => {
+        if (!set || handles.current[cursor.active]?.score()) return;
+        if (cursor.active < set.questions.length) {
+          cursor.setActive(cursor.active + 1);
+          scrollIntoViewIfNeeded(cursor.element(cursor.active + 1));
+        } else if (scored.setId === set.id) void load();
+      },
+      onEnd: answered ? session.end : undefined,
+    };
+  });
+  useQuizKeys(!loading && !!set && !session.finished, keyActions);
+
   const toggle = (key: string) => {
     if (set && !loggedRef.current) {
       loggedRef.current = true;
@@ -202,7 +230,12 @@ export default function Speaking() {
                 </ol>
               </section>
 
-              <section className="border border-slate-200 rounded-md p-4">
+              <section
+                ref={cursor.setElement(0)}
+                onFocusCapture={() => cursor.setActive(0)}
+                onPointerDownCapture={() => cursor.setActive(0)}
+                className={`border border-slate-200 rounded-md p-4 ${QUESTION_SCROLL_CLASS} ${cursor.active === 0 ? ACTIVE_QUESTION_CLASS : ""}`}
+              >
                 <h3 className="text-sm font-semibold text-slate-900 mb-3">No.1 ナレーション(2分)</h3>
                 <div className="flex items-center gap-3 mb-3">
                   <button
@@ -219,6 +252,10 @@ export default function Speaking() {
                 </div>
                 <PartPractice
                   key={`${set.id}-1`}
+                  ref={(handle) => {
+                    handles.current[0] = handle;
+                  }}
+                  active={cursor.active === 0 && !session.finished}
                   setId={set.id}
                   part={1}
                   maxSeconds={120}
@@ -236,8 +273,14 @@ export default function Speaking() {
                 )}
               </section>
 
-              {set.questions.map((q) => (
-                <section key={q.no} className="border border-slate-200 rounded-md p-4">
+              {set.questions.map((q, i) => (
+                <section
+                  key={q.no}
+                  ref={cursor.setElement(i + 1)}
+                  onFocusCapture={() => cursor.setActive(i + 1)}
+                  onPointerDownCapture={() => cursor.setActive(i + 1)}
+                  className={`border border-slate-200 rounded-md p-4 ${QUESTION_SCROLL_CLASS} ${cursor.active === i + 1 ? ACTIVE_QUESTION_CLASS : ""}`}
+                >
                   <h3 className="text-sm font-semibold text-slate-900 mb-2">No.{q.no}</h3>
                   <div className="flex items-start gap-2 mb-3">
                     <button
@@ -251,6 +294,10 @@ export default function Speaking() {
                   </div>
                   <PartPractice
                     key={`${set.id}-${q.no}`}
+                    ref={(handle) => {
+                      handles.current[i + 1] = handle;
+                    }}
+                    active={cursor.active === i + 1 && !session.finished}
                     setId={set.id}
                     part={q.no}
                     maxSeconds={60}
@@ -281,10 +328,10 @@ export default function Speaking() {
                 </section>
               )}
 
-              <div className="flex flex-wrap gap-3">
+              <ActionBar>
                 <NextButton onClick={load} />
                 {answered && <EndButton onClick={session.end} />}
-              </div>
+              </ActionBar>
             </div>
           )}
           </div>

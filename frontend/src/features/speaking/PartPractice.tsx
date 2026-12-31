@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useImperativeHandle, useRef, useState, type Ref } from "react";
 import { scoreSpeakingAnswer, type SpeakingScoreResult } from "../../api/client";
 import Recorder from "./Recorder";
 import { recordingToWavBase64 } from "./audioWav";
@@ -23,6 +23,14 @@ interface Props {
   initialTranscript?: string;
   /** 文字起こしが変わったとき(下書きの保存用) */
   onTranscriptChange?: (text: string) => void;
+  /** キー操作がこのパートに効いている(R で録音、Enter か Ctrl+Enter で採点) */
+  active?: boolean;
+  ref?: Ref<PartHandle>;
+}
+
+export interface PartHandle {
+  /** まだ採点していない文字起こしがあれば採点して true。することが無ければ false */
+  score: () => boolean;
 }
 
 /**
@@ -36,6 +44,8 @@ export default function PartPractice({
   onScored,
   initialTranscript = "",
   onTranscriptChange,
+  active = false,
+  ref,
 }: Props) {
   const [transcript, setTranscriptState] = useState(initialTranscript);
   const [seconds, setSeconds] = useState<number | undefined>(undefined);
@@ -77,9 +87,18 @@ export default function PartPractice({
     }
   };
 
+  const score = () => {
+    if (scoring) return true;
+    if (result || transcript.trim() === "") return false;
+    void handleScore();
+    return true;
+  };
+  useImperativeHandle(ref, () => ({ score }));
+
   return (
     <div>
       <Recorder
+        hotkey={active}
         maxSeconds={maxSeconds}
         onTranscript={(text) => {
           setTranscript(text);
@@ -98,6 +117,11 @@ export default function PartPractice({
         <textarea
           value={transcript}
           onChange={(e) => setTranscript(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key !== "Enter" || !(e.ctrlKey || e.metaKey) || e.nativeEvent.isComposing) return;
+            e.preventDefault();
+            score();
+          }}
           rows={4}
           placeholder={
             supported

@@ -19,6 +19,9 @@ import EndButton from "./EndButton";
 import { useSessionXp } from "../useSessionXp";
 import { messageOf } from "../errorMessage";
 import { clearQuizSnapshot, loadQuizSnapshot, saveQuizSnapshot } from "../quizResume";
+import ActionBar from "./ActionBar";
+import { useAutoNext } from "../autoNext";
+import { scrollToQuestionTop } from "../scroll";
 
 /** 画面に表示する選択肢。表示用の記号(label)と、採点に送る元の記号(original) */
 interface DisplayChoice {
@@ -74,6 +77,8 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
   const [finished, setFinished] = useState(false);
   const { gain: xpGain, measure: measureXp } = useSessionXp();
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 正解した採点の結果(自動で次へ進む設定のとき使う。教科書から戻って復元した結果では進まない) */
+  const [solved, setSolved] = useState<GrammarAnswerResult | null>(null);
   /** 単語帳へ追加した結果の表示(問題ごと) */
   const [wordbookNote, setWordbookNote] = useState<{ questionId: string; text: string; done: boolean } | null>(null);
   const [addingWord, setAddingWord] = useState(false);
@@ -102,6 +107,8 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
 
   const loadQuestion = async () => {
     clearQuizSnapshot();
+    scrollToQuestionTop();
+    setSolved(null);
     setLoading(true);
     setQuestion(null);
     setResult(null);
@@ -176,6 +183,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
       const seconds = timerRef.current?.stop() ?? 0;
       const data = await submitAnswer(question.id, choice.original, seconds);
       setResult(data);
+      if (data.correct) setSolved(data);
       prefetchRef.current = fetchQuestion(question.id).catch(() => null);
       setTally((t) => addToTally(t, { total: 1, correct: data.correct ? 1 : 0, seconds }));
     } catch {
@@ -233,15 +241,18 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
 
   const handleContinue = () => {
     setFinished(false);
+    setSolved(null);
     if (result) void loadQuestion();
   };
 
-  // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる。読み上げでも結果の次の操作が分かる)
+  // 解答したら「次の問題」にフォーカスを移す(読み上げでも結果の次の操作が分かる)。画面は動かさない
   useEffect(() => {
-    if (result) nextButtonRef.current?.focus();
+    if (result) nextButtonRef.current?.focus({ preventScroll: true });
   }, [result]);
 
-  // キーボード: 1〜4 / A〜D で選択、(次の問題にフォーカスが無いときは)Enter で次の問題
+  useAutoNext(finished ? null : solved, () => void loadQuestion());
+
+  // キーボード: 1〜4 / A〜D で選択、Enter で次の問題。解答後は E で終了、W で単語帳に追加
   const keyActions = useRef<QuizKeyActions>({});
   useEffect(() => {
     keyActions.current = {
@@ -252,6 +263,9 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
       onEnter: () => {
         if (result) void loadQuestion();
       },
+      onEnd: result ? handleEnd : undefined,
+      onAddWord:
+        result && addableWord && !addingWord && !noteForThisQuestion?.done ? () => void addToWordbook() : undefined,
     };
   });
   useQuizKeys(!loading && !finished && !!question && !submitting, keyActions);
@@ -386,16 +400,20 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                         className="text-[#2463a8] border border-slate-300 rounded px-3 py-1.5 hover:bg-slate-100 disabled:opacity-50"
                       >
                         単語帳に追加「{addableWord}」
+                        <span aria-hidden="true" className="hidden sm:inline ml-2 text-xs text-slate-400">W</span>
                       </button>
                       {noteForThisQuestion && <span className="text-slate-600">{noteForThisQuestion.text}</span>}
                     </div>
                   )}
 
-                  <div className="mt-5 flex flex-wrap gap-3">
-                    <NextButton buttonRef={nextButtonRef} onClick={loadQuestion} />
-                    <EndButton onClick={handleEnd} />
-                  </div>
                 </div>
+              )}
+
+              {result && (
+                <ActionBar>
+                  <NextButton buttonRef={nextButtonRef} onClick={loadQuestion} />
+                  <EndButton onClick={handleEnd} />
+                </ActionBar>
               )}
             </div>
             </WordCapture>

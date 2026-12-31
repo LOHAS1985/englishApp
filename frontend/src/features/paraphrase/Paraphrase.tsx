@@ -11,6 +11,9 @@ import SessionSummary from "../../shared/components/SessionSummary";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
+import ActionBar from "../../shared/components/ActionBar";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { RETRY_AFTER, kindLabel, pickParaphrase, promptOf, splitAtTarget } from "./paraphraseRules";
@@ -34,6 +37,8 @@ export default function Paraphrase() {
   const countRef = useRef(0);
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
+  /** 正解した解答(自動で次へ進む設定のとき使う) */
+  const [solved, setSolved] = useState<object | null>(null);
 
   // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
   useEffect(
@@ -59,6 +64,8 @@ export default function Paraphrase() {
     setCount(no);
     setQuestion(next);
     setPicked(null);
+    setSolved(null);
+    scrollToQuestionTop();
   };
 
   useEffect(() => {
@@ -78,8 +85,12 @@ export default function Paraphrase() {
 
   // 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)
   useEffect(() => {
-    if (picked) nextButtonRef.current?.focus();
+    if (picked) nextButtonRef.current?.focus({ preventScroll: true });
   }, [picked]);
+
+  useAutoNext(session.finished ? null : solved, () => {
+    if (questions) show(questions);
+  });
 
   /** 採点は画面で行い、記録は裏で送る */
   const submit = (label: string) => {
@@ -91,6 +102,7 @@ export default function Paraphrase() {
     // 間違えた問題は、何問か後にもう一度出す
     if (!correct) retriesRef.current = [...retriesRef.current, { id: question.id, dueNo: count + RETRY_AFTER }];
     setPicked(label);
+    if (correct) setSolved({ label });
   };
 
   // キーボード: 1〜4 / A〜D で選択、解答後は Enter で次の問題
@@ -104,6 +116,7 @@ export default function Paraphrase() {
       onEnter: () => {
         if (picked && questions) show(questions);
       },
+      onEnd: picked ? session.end : undefined,
     };
   });
   useQuizKeys(!!question && !error && !session.finished, keyActions);
@@ -232,10 +245,10 @@ function ResultPanel({
         <p className="text-slate-700 whitespace-pre-wrap">{question.explanation}</p>
         <p className="border-t border-slate-100 pt-2 text-slate-500">訳: {question.translation}</p>
       </section>
-      <div className="flex flex-wrap gap-3">
+      <ActionBar>
         <NextButton onClick={onNext} buttonRef={nextButtonRef} />
         <EndButton onClick={onEnd} />
-      </div>
+      </ActionBar>
     </div>
   );
 }

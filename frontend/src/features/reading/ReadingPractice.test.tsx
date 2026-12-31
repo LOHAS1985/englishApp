@@ -101,8 +101,8 @@ describe("読解: 画面の表示", () => {
     await screen.findByText("Q1. What is the notice about?");
     expect(screen.queryByText("和訳")).toBeNull();
 
+    // 設問が1問だけのセットは、選んだ時点で解答になる
     await userEvent.click(screen.getByRole("button", { name: /one/ }));
-    await userEvent.click(screen.getByRole("button", { name: "解答する" }));
 
     expect(await screen.findByText("和訳")).toBeTruthy();
     expect(screen.getByText("全社員は金曜日の会議に出席しなければならない。")).toBeTruthy();

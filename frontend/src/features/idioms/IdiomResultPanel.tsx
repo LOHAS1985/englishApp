@@ -2,6 +2,7 @@ import type { Ref } from "react";
 import type { Idiom, IdiomColor } from "../../api/client";
 import EndButton from "../../shared/components/EndButton";
 import NextButton from "../../shared/components/NextButton";
+import ActionBar from "../../shared/components/ActionBar";
 import ColorButtons from "../wordbook/ColorButtons";
 import PronounceButton from "../wordbook/PronounceButton";
 import IdiomExample from "./IdiomExample";
@@ -57,10 +58,10 @@ export default function IdiomResultPanel({ idiom, kind, correct, revealed, color
         <ColorButtons value={color} onChange={onColorChange} />
       </section>
 
-      <div className="flex flex-wrap gap-3">
+      <ActionBar>
         <NextButton buttonRef={nextButtonRef} onClick={onNext} />
         <EndButton onClick={onEnd} />
-      </div>
+      </ActionBar>
     </div>
   );
 }

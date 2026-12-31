@@ -37,10 +37,10 @@ public class ListeningController {
     this.ttsService = ttsService;
   }
 
-  /** 今日復習する設問を含むセットのID。画面は、このセットを復習として出す */
+  /** 今日復習する設問とそのセットのID。画面は、このセット(TOEIC Part 2 はその1問)を復習として出す */
   @GetMapping("/review")
   public Map<String, String> review(@RequestParam(required = false) String exclude) {
-    return Map.of("setId", practice.dueSetId(questionBank, "listening", exclude));
+    return practice.dueQuestion(questionBank, "listening", exclude);
   }
 
   /** セットの台本を音声化して URL を返す。同じ台本は2回目以降キャッシュから返る */
@@ -78,6 +78,18 @@ public class ListeningController {
 
   @PostMapping("/answer")
   public SetAnswerResult answer(@RequestBody SetAnswerRequest request) {
+    return practice.grade(questionBank, "listening", request);
+  }
+
+  /**
+   * セットの中の1問だけの解答(TOEIC Part 2)。/answer と分けているのは、画面が先に新しくなったときに、
+   * 古いサーバーが全問の解答と取り違えて記録しないように(404 なら画面は後で送り直す)
+   */
+  @PostMapping("/answer-question")
+  public SetAnswerResult answerQuestion(@RequestBody SetAnswerRequest request) {
+    if (request.questionNo() == null) {
+      throw new IllegalArgumentException("設問番号がありません");
+    }
     return practice.grade(questionBank, "listening", request);
   }
 }

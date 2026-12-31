@@ -1,8 +1,9 @@
-import { useState, type ReactNode } from "react";
+import { useState, type ReactNode, type Ref } from "react";
 import { Link } from "react-router-dom";
 import Header from "../../shared/components/Header";
 import { LETTERS } from "../../shared/shuffle";
 import ChoiceToggle from "../../shared/components/ChoiceToggle";
+import { ACTIVE_QUESTION_CLASS, QUESTION_SCROLL_CLASS } from "../../shared/useQuestionCursor";
 
 /** 模試の各画面の枠(ヘッダー・カード・ホームへの戻り) */
 export function MockPage({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
@@ -33,7 +34,12 @@ export function QuestionBlock({
   value,
   onChange,
   collapsible = false,
+  active = false,
+  blockRef,
 }: {
+  /** 数字キーが効いている設問 */
+  active?: boolean;
+  blockRef?: Ref<HTMLDivElement>;
   /** 長文読解の設問は、PC の幅で選択肢を開閉できる */
   collapsible?: boolean;
   no: number;
@@ -44,7 +50,10 @@ export function QuestionBlock({
 }) {
   const [open, setOpen] = useState(true);
   return (
-    <div className="border border-slate-200 rounded-md p-4">
+    <div
+      ref={blockRef}
+      className={`border border-slate-200 rounded-md p-4 ${QUESTION_SCROLL_CLASS} ${active ? ACTIVE_QUESTION_CLASS : ""}`}
+    >
       <div className="flex items-start justify-between gap-3 mb-3">
         <p className="text-sm font-semibold text-slate-900">
           {question ? `No. ${no}. ${question}` : `No. ${no}`}

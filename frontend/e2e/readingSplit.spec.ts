@@ -52,5 +52,7 @@ test.describe("長文読解の並べ方", () => {
     await page.goto(PATH);
     const { p, q } = await boxes(page);
     expect(q.y).toBeGreaterThanOrEqual(p.y + p.height);
+    // 本文を読んでいる間も、解答のボタンは画面の下端にある
+    await expect(page.getByRole("button", { name: "解答する" })).toBeInViewport({ ratio: 1 });
   });
 });

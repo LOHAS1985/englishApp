@@ -13,6 +13,11 @@ import {
 import ListeningPlayer from "../listening/ListeningPlayer";
 import { warmUpListeningAudio } from "../listening/audioPrepare";
 import { MockPage, QuestionBlock, WritingBlock } from "./MockParts";
+import { LETTERS } from "../../shared/shuffle";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { scrollIntoViewIfNeeded, scrollPassage, scrollToQuestionTop } from "../../shared/scroll";
+import { useQuestionCursor } from "../../shared/useQuestionCursor";
 import PassageSplit from "../../shared/components/PassageSplit";
 import MockResultView from "./MockResultView";
 import { formatClock, itemKey, MOCK_LABELS, numberOffsets, PART_TITLES, sectionLabel } from "./mockFormat";
@@ -222,6 +227,73 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
 
   const unansweredCount = Object.values(answers).reduce((n, list) => n + list.filter((a) => a === "").length, 0);
 
+  /** いま解いている画面の設問(リスニングは表示中のセット、筆記は全部)。数字キーが効く設問を cursor で持つ */
+  const keyQuestions: { item: MockItem; qi: number }[] = (
+    phase === "listening"
+      ? [exam?.sections.find((sec) => sec.skill === "listening")?.items[listeningIndex]]
+      : phase === "reading"
+        ? (exam?.sections.find((sec) => sec.skill === "reading")?.items ?? [])
+        : []
+  ).flatMap((item) =>
+    item && item.feature !== "writing" ? item.questions.map((_, qi) => ({ item, qi })) : [],
+  );
+  const cursor = useQuestionCursor(keyQuestions.length, `${phase}-${listeningIndex}`);
+  const answeredList = keyQuestions.map(({ item, qi }) => Boolean(answers[itemKey(item)]?.[qi]));
+  const chooseByKey = (index: number, letter: string) => {
+    const target = keyQuestions[index];
+    if (!target) return;
+    choose(target.item, target.qi, letter);
+    cursor.advance(index, answeredList);
+  };
+  const goToListeningSet = (next: number) => {
+    scrollToQuestionTop();
+    setListeningIndex(next);
+  };
+  const listeningCount = exam?.sections.find((sec) => sec.skill === "listening")?.items.length ?? 0;
+
+  // キーボード: 1〜4 で解答、↑↓で設問、J・K で本文、P で音声(リスニング)、Enter で次のセット・提出
+  // (区切りを終えるときは、押し間違いで進まないように確認を出す)
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (index) => {
+        const target = keyQuestions[cursor.active];
+        if (target && index < target.item.questions[target.qi]!.choices.length) chooseByKey(cursor.active, LETTERS[index]!);
+      },
+      onMove: keyQuestions.length > 1 ? cursor.move : undefined,
+      onScroll: (delta) =>
+        scrollPassage(delta, cursor.element(cursor.active)?.closest("[data-mock-item]")?.querySelector<HTMLElement>("[data-passage]")),
+      onEnter: () => {
+        if (phase === "intro") {
+          // 中断した模試があるときは、破棄してしまわないようにボタンで選ぶ
+          if (!saved) void start();
+          return;
+        }
+        if (phase === "failed") {
+          void submit();
+          return;
+        }
+        // 未解答があれば、まずその設問へ移る。そこでもう一度 Enter を押せば、未解答のまま進める
+        const open = answeredList.indexOf(false);
+        if (open !== -1 && open !== cursor.active) {
+          cursor.setActive(open);
+          scrollIntoViewIfNeeded(cursor.element(open));
+          return;
+        }
+        if (phase === "listening") {
+          if (listeningIndex < listeningCount - 1) goToListeningSet(listeningIndex + 1);
+          else if (window.confirm("リスニングを終えますか?(戻れません)")) finishSection("listening");
+        } else if (phase === "reading") {
+          if (window.confirm("この区切りを終えますか?(戻れません)")) {
+            scrollToQuestionTop();
+            finishSection("reading");
+          }
+        }
+      },
+    };
+  });
+  useQuizKeys(phase === "intro" || phase === "listening" || phase === "reading" || phase === "failed", keyActions);
+
   if (phase === "intro" || phase === "loading") {
     return (
       <MockPage>
@@ -352,7 +424,7 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
             className="w-full max-w-md mx-auto rounded border border-slate-200 mb-4"
           />
         )}
-        <ListeningPlayer key={item.id} setId={item.id} allowReplay={false} />
+        <ListeningPlayer key={item.id} setId={item.id} allowReplay={false} autoPlay hotkey />
         <div className="space-y-5 mt-6">
           {item.questions.map((q, qi) => (
             <QuestionBlock
@@ -361,19 +433,21 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
               question={q.question}
               choices={q.choices}
               value={answers[itemKey(item)]?.[qi] ?? ""}
-              onChange={(letter) => choose(item, qi, letter)}
+              onChange={(letter) => chooseByKey(qi, letter)}
+              active={item.questions.length > 1 && cursor.active === qi}
+              blockRef={cursor.setElement(qi)}
             />
           ))}
         </div>
-        <div className="flex items-center justify-between mt-8">
+        <ActionBar className="mt-8 justify-between">
           <p className="text-xs text-slate-500">未解答 {unansweredCount} 問(全体)</p>
           <button
-            onClick={() => (isLast ? finishSection("listening") : setListeningIndex((i) => i + 1))}
+            onClick={() => (isLast ? finishSection("listening") : goToListeningSet(listeningIndex + 1))}
             className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
           >
             {isLast ? (lastSection === "listening" ? "リスニングを終えて提出する" : "リスニングを終える") : "次のセット"}
           </button>
-        </div>
+        </ActionBar>
       </MockPage>
     );
   }
@@ -428,6 +502,8 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
               {item.graphic}
             </pre>
           );
+          /** この区切りの中で、この項目の最初の設問が何番目か(キー操作の対象) */
+          const firstIndex = keyQuestions.findIndex((k) => k.item === item);
           const questions = (
             <div className="space-y-4">
               {item.questions.map((q, qi) => (
@@ -438,13 +514,15 @@ export default function Mock({ kind = "toeic" }: { kind?: MockKind }) {
                   question={q.question}
                   choices={q.choices}
                   value={answers[itemKey(item)]?.[qi] ?? ""}
-                  onChange={(letter) => choose(item, qi, letter)}
+                  onChange={(letter) => chooseByKey(firstIndex + qi, letter)}
+                  active={cursor.active === firstIndex + qi}
+                  blockRef={cursor.setElement(firstIndex + qi)}
                 />
               ))}
             </div>
           );
           return (
-            <div key={itemKey(item)} className={split ? undefined : "lg:mx-auto lg:max-w-[43.5rem]"}>
+            <div key={itemKey(item)} data-mock-item className={split ? undefined : "lg:mx-auto lg:max-w-[43.5rem]"}>
               {heading && <h2 className="font-bold text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">{heading}</h2>}
               {item.feature === "writing" ? (
                 <WritingBlock

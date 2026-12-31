@@ -10,6 +10,10 @@ import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import EndButton from "../../shared/components/EndButton";
 import Header from "../../shared/components/Header";
 import NextButton from "../../shared/components/NextButton";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { useAutoNext } from "../../shared/autoNext";
+import { scrollToQuestionTop } from "../../shared/scroll";
 import Otter from "../../shared/components/Otter";
 import SessionSummary from "../../shared/components/SessionSummary";
 import { TYPE_LABELS } from "../../shared/exams";
@@ -152,7 +156,7 @@ export default function Dictation() {
   // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
   useEffect(() => {
     if (graded) {
-      nextButtonRef.current?.focus();
+      nextButtonRef.current?.focus({ preventScroll: true });
     } else if (set) {
       const input = inputRef.current;
       input?.focus();
@@ -174,6 +178,7 @@ export default function Dictation() {
 
   const next = () => {
     if (!set) return;
+    scrollToQuestionTop();
     if (setDone) {
       startSet();
       return;
@@ -181,6 +186,32 @@ export default function Dictation() {
     setIndex(index + 1);
     startSentence(set, index + 1);
   };
+
+  // 全部書き取れたら自動で次の文へ(設定がオンのとき)
+  useAutoNext(!session.finished && graded && isAllCorrect(graded) ? graded : null, next);
+
+  // キーボード(入力欄の外): 始める前は数字で形式、Enter で答え合わせ・次の文、P で聞き直し、E で終了
+  const keyActions = useRef<QuizKeyActions>({});
+  useEffect(() => {
+    keyActions.current = set
+      ? {
+          onEnter: () => {
+            if (graded) next();
+            else submit();
+          },
+          onPlay: playSentence,
+          onEnd: graded ? session.end : undefined,
+        }
+      : {
+          onChoice: (index) => {
+            const g = DICTATION_GROUPS[index];
+            if (!g) return;
+            setGroup(g.key);
+            startSet(g.key);
+          },
+        };
+  });
+  useQuizKeys(!!sets && !error && !session.finished, keyActions);
 
   return (
     <div className="min-h-screen bg-[#f0f2f5]">
@@ -259,7 +290,7 @@ export default function Dictation() {
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
                 <span className="basis-full text-xs text-slate-500">
-                  入力欄で Tab キーを押してももう一度聞けます。Enter で答え合わせ、Shift+Enter で改行します。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
+                  入力欄で Tab キーを押してももう一度聞けます(答え合わせの後は P キー)。Enter で答え合わせ、Shift+Enter で改行します。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
                 </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
@@ -287,13 +318,15 @@ export default function Dictation() {
                   className="w-full rounded border border-slate-300 px-3 py-3 font-serif text-base text-slate-900 resize-none disabled:opacity-70"
                 />
                 {!graded && (
-                  <button
-                    type="submit"
-                    disabled={nothingTyped}
-                    className="mt-3 text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:opacity-50 transition-colors"
-                  >
-                    答え合わせ
-                  </button>
+                  <ActionBar>
+                    <button
+                      type="submit"
+                      disabled={nothingTyped}
+                      className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:opacity-50 transition-colors"
+                    >
+                      答え合わせ
+                    </button>
+                  </ActionBar>
                 )}
               </form>
 
@@ -340,12 +373,12 @@ export default function Dictation() {
                     )}
                   </section>
                   {setDone && <SetSummary results={setResults} />}
-                  <div className="flex flex-wrap gap-3">
+                  <ActionBar>
                     <NextButton onClick={next} buttonRef={nextButtonRef}>
                       {setDone ? "次のセット" : "次の文"}
                     </NextButton>
                     <EndButton onClick={session.end} />
-                  </div>
+                  </ActionBar>
                 </div>
               )}
             </div>

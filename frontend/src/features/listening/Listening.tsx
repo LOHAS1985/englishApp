@@ -13,9 +13,9 @@ export default function Listening() {
       feature="listening"
       types={TYPES}
       showTitle={false}
-      // 練習では音声を何度でも聞き直せる(利用者の要望。本番と同じ1回だけの条件は模試で練習する)。
+      // 練習では音声を何度でも聞き直せる(利用者の要望。本番と同じ1回だけの条件は模試で練習する)。問題が出たら自動で流す。
       // 英検 Part 1・2 は本番では設問も放送で読まれるが、音声(台本)に設問が入っていないので、設問文は最初から画面に出す
-      renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} />}
+      renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} autoPlay hotkey />}
       // 解答した時点で次のセットの音声を読み込んでおき、「次の問題」の後すぐ再生できるようにする
       onNextPicked={(next) => warmUpListeningAudio(next.id)}
       // TOEIC Part 2 は選択肢が音声だけなので、解答後は問いかけと応答の英文を、選択肢の位置に出す

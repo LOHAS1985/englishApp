@@ -52,7 +52,8 @@ function readQuestionCounts() {
         .filter((f) => f.endsWith(".json"))
         .map((f) => [
           f.replace(/\.json$/, ""),
-          what === "sets"
+          // TOEIC Part 2 は画面で1問ずつ出すので、セットの数は設問の数と同じ
+          what === "sets" && f !== "toeic-part2.json"
             ? read(`questions/${feature}/${f}`).length
             : (read(`questions/${feature}/${f}`) as { questions: unknown[] }[]).reduce((n, set) => n + set.questions.length, 0),
         ]),

@@ -90,7 +90,7 @@ describe("イディオムの4択(読み上げとキー操作)", () => {
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
     await user.keyboard("3");
     expect(screen.getByRole("button", { name: "黄(あいまい)" }).getAttribute("aria-pressed")).toBe("true");
-    await user.keyboard("e"); // 文字のキーは色に使わない
+    await user.keyboard("x"); // 文字のキーは色に使わない
     expect(vi.mocked(api.recordIdiomChoice)).toHaveBeenCalledTimes(1);
     await user.keyboard("{Enter}");
     expect(screen.queryByRole("status")).toBeNull();

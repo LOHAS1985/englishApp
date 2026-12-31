@@ -18,6 +18,11 @@ import { messageOf } from "../../shared/errorMessage";
 import { LETTERS } from "../../shared/shuffle";
 import PronounceButton from "../wordbook/PronounceButton";
 import WordCapture from "../wordbook/WordCapture";
+import { pronounce } from "../wordbook/pronounce";
+import ActionBar from "../../shared/components/ActionBar";
+import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
+import { isOnScreen, scrollIntoViewIfNeeded, scrollPassage, scrollToQuestionTop } from "../../shared/scroll";
+import { ACTIVE_QUESTION_CLASS, QUESTION_SCROLL_CLASS, useQuestionCursor } from "../../shared/useQuestionCursor";
 import StoryPage from "./StoryPage";
 import { progressOf, withBookmark, withCompletion } from "./storyRules";
 
@@ -89,6 +94,88 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
     document.getElementById(`para-${bookmarkHere}`)?.scrollIntoView({ block: "start" });
   }, [current, bookmarkHere]);
 
+  const nextPartNo = story?.parts.find((p) => p.no === partNo + 1)?.no ?? null;
+  const questionCount = current?.questions.length ?? 0;
+
+  const send = async (picks: string[]) => {
+    setSaveState("saving");
+    setSaveError("");
+    try {
+      const seconds = Math.round((Date.now() - startedAt.current) / 1000);
+      await completeStoryPart(storyId, partNo, picks, seconds, requestId.current);
+      setSaveState("saved");
+    } catch (e) {
+      setSaveError(messageOf(e, "記録を保存できませんでした"));
+      setSaveState("failed");
+    }
+  };
+
+  const submit = () => {
+    if (!current) return;
+    const picks = current.questions.map((_, i) => answers[i] ?? "");
+    const results = current.questions.map((q, i) => ({ selected: picks[i], answer: q.answer }));
+    const score = results.filter((r) => r.selected === r.answer).length;
+    setGraded({ score, total: results.length, picks: results });
+    session.record(score === results.length, Math.round((Date.now() - startedAt.current) / 1000));
+    const next = withCompletion(progressRef.current, storyId, partNo, nextPartNo, new Date().toISOString());
+    setProgress(next);
+    saveStoryProgressCache(next);
+    void send(picks);
+  };
+
+  /** 数字キーが効く設問。↑↓で移り、選んだら次へ進む */
+  const cursor = useQuestionCursor(questionCount);
+  const keyActions = useRef<QuizKeyActions>({});
+  const choose = (qi: number, letter: string) => {
+    if (graded) return;
+    setAnswers((prev) => Object.assign([...prev], { [qi]: letter }));
+    cursor.advance(
+      qi,
+      Array.from({ length: questionCount }, (_, i) => Boolean(answers[i])),
+    );
+  };
+  // キーボード: 1〜4 で解答、↑↓で設問、Enter で解答する・次の話へ、P で段落の読み上げ、J・K でスクロール、E で終了。
+  // 本文を読んでいて設問が画面の外にあるときは、数字キーは設問へ移るだけにし、↑↓はページのスクロールに任せる
+  useEffect(() => {
+    keyActions.current = {
+      onChoice: (index) => {
+        const q = current?.questions[cursor.active];
+        if (graded || !q || index >= q.choices.length) return;
+        const element = cursor.element(cursor.active);
+        if (isOnScreen(element)) choose(cursor.active, LETTERS[index]!);
+        else scrollIntoViewIfNeeded(element);
+      },
+      onMove: (delta) => {
+        if (!isOnScreen(cursor.element(cursor.active))) return false;
+        cursor.move(delta);
+      },
+      onScroll: (delta) => scrollPassage(delta),
+      onEnter: () => {
+        if (!current) return;
+        if (graded) {
+          scrollToQuestionTop();
+          navigate(nextPartNo !== null ? `/stories/${storyId}/${nextPartNo}` : "/stories");
+          return;
+        }
+        const open = current.questions.findIndex((_, i) => !answers[i]);
+        if (open === -1) submit();
+        else {
+          cursor.setActive(open);
+          scrollIntoViewIfNeeded(cursor.element(open));
+        }
+      },
+      onPlay: () => {
+        const paragraphs = current?.paragraphs ?? [];
+        // 画面に見えている最初の段落を読み上げる
+        const index = paragraphs.findIndex((_, i) => isOnScreen(document.getElementById(`para-${i}`)));
+        const paragraph = paragraphs[Math.max(0, index)];
+        if (paragraph) void pronounce(paragraph.en);
+      },
+      onEnd: graded ? session.end : undefined,
+    };
+  });
+  useQuizKeys(!!current && !session.finished, keyActions);
+
   if (error) {
     return (
       <StoryPage back={{ to: "/stories", label: "物語の一覧" }}>
@@ -112,7 +199,6 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
   }
 
   const allJa = current.paragraphs.every((_, i) => shownJa[i]);
-  const nextPart = story.parts.find((p) => p.no === partNo + 1)?.no ?? null;
 
   const setBookmark = (paragraph: number) => {
     movedBookmark.current = true;
@@ -121,31 +207,6 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
     saveStoryProgressCache(next);
     // 保存に失敗しても読み進められる(画面と保存済みの値には残っている)
     saveStoryBookmark(storyId, partNo, paragraph).catch(() => {});
-  };
-
-  const send = async (picks: string[]) => {
-    setSaveState("saving");
-    setSaveError("");
-    try {
-      const seconds = Math.round((Date.now() - startedAt.current) / 1000);
-      await completeStoryPart(storyId, partNo, picks, seconds, requestId.current);
-      setSaveState("saved");
-    } catch (e) {
-      setSaveError(messageOf(e, "記録を保存できませんでした"));
-      setSaveState("failed");
-    }
-  };
-
-  const submit = () => {
-    const picks = current.questions.map((_, i) => answers[i] ?? "");
-    const results = current.questions.map((q, i) => ({ selected: picks[i], answer: q.answer }));
-    const score = results.filter((r) => r.selected === r.answer).length;
-    setGraded({ score, total: results.length, picks: results });
-    session.record(score === results.length, Math.round((Date.now() - startedAt.current) / 1000));
-    const next = withCompletion(progressRef.current, storyId, partNo, nextPart, new Date().toISOString());
-    setProgress(next);
-    saveStoryProgressCache(next);
-    void send(picks);
   };
 
   if (session.finished) {
@@ -223,7 +284,13 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
         <h2 className="font-bold text-lg text-slate-900 mb-4 border-b border-slate-200 pb-2">理解確認</h2>
         <div className="space-y-5">
           {current.questions.map((q, qi) => (
-            <div key={qi} className="border border-slate-200 rounded-md p-4">
+            <div
+              key={qi}
+              ref={cursor.setElement(qi)}
+              className={`border border-slate-200 rounded-md p-4 ${QUESTION_SCROLL_CLASS} ${
+                !graded && questionCount > 1 && cursor.active === qi ? ACTIVE_QUESTION_CLASS : ""
+              }`}
+            >
               <p className="text-sm font-semibold text-slate-900 mb-3">
                 {qi + 1}. {q.question}
               </p>
@@ -236,7 +303,7 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
                   return (
                     <button
                       key={letter}
-                      onClick={() => !graded && setAnswers((prev) => Object.assign([...prev], { [qi]: letter }))}
+                      onClick={() => choose(qi, letter)}
                       disabled={graded !== null}
                       aria-pressed={selected}
                       className={`w-full text-left border rounded px-3 py-2.5 text-sm transition-colors ${
@@ -263,14 +330,14 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
         </div>
 
         {!graded ? (
-          <div className="mt-6 flex flex-wrap items-center gap-3">
+          <ActionBar>
             <button
               onClick={submit}
               className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] transition-colors"
             >
               解答する
             </button>
-          </div>
+          </ActionBar>
         ) : (
           <div className="mt-6">
             <p className="text-sm text-slate-900">
@@ -287,13 +354,13 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
                 </button>
               </p>
             )}
-            <div className="mt-4 flex flex-wrap gap-3">
-              {nextPart !== null && (
+            <ActionBar>
+              {nextPartNo !== null && (
                 <Link
-                  to={`/stories/${storyId}/${nextPart}`}
+                  to={`/stories/${storyId}/${nextPartNo}`}
                   className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
                 >
-                  次の話へ(第{nextPart}話)
+                  次の話へ(第{nextPartNo}話)
                 </Link>
               )}
               <Link
@@ -303,7 +370,7 @@ function PartView({ storyId, partNo }: { storyId: string; partNo: number }) {
                 物語の一覧へ
               </Link>
               <EndButton onClick={session.end} />
-            </div>
+            </ActionBar>
           </div>
         )}
       </section>
