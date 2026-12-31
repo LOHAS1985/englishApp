@@ -37,6 +37,8 @@ $env:PATH = "$($jdk.FullName)\bin;$env:PATH"
 $env:GEMINI_API_KEY = "dummy"
 $env:ACCESS_LOG_KEY = "dummy-access-log-key-0123456789"
 $env:PYTHONIOENCODING = "utf-8"
+# 1セットの中の行を同時に読み上げる数(backend が呼ぶ generate_tts.py に引き継がれる)。Microsoft に止められるときは 1 にする
+if (-not $env:TTS_CONCURRENCY) { $env:TTS_CONCURRENCY = "4" }
 
 function Test-Backend {
   try { return (Invoke-WebRequest "http://localhost:8080/health" -UseBasicParsing -TimeoutSec 3).StatusCode -eq 200 } catch { return $false }

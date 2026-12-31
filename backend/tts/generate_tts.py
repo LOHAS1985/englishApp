@@ -31,6 +31,27 @@ def make_silence(seconds: float, out_path: str) -> bool:
 TTS_RATE = os.environ.get('TTS_RATE', '-10%')
 
 
+def tts_concurrency() -> int:
+    """1本の台本の中で、同時に読み上げる行の数。既定は1(Render の小さいサーバーでは ffmpeg を並べない)。
+    音声の一括作成(run-pregenerate.ps1)は、環境変数 TTS_CONCURRENCY で増やす"""
+    try:
+        return max(1, min(8, int(os.environ.get('TTS_CONCURRENCY', '1'))))
+    except ValueError:
+        return 1
+
+
+def make_silences(silences) -> None:
+    """(秒数, 出力先) の無音を作る。同じ長さは1回だけ ffmpeg で作り、残りは写す(Part 2 は1セットに20個以上ある)"""
+    made = {}
+    for seconds, out_path in silences:
+        if seconds in made:
+            shutil.copyfile(made[seconds], out_path)
+        elif make_silence(seconds, out_path):
+            made[seconds] = out_path
+        else:
+            print(f'[TTS TASK] skip silence (ffmpeg unavailable) -> {out_path}')
+
+
 async def synth(text: str, voice: str, out_path: str):
     try:
         import edge_tts
@@ -38,7 +59,7 @@ async def synth(text: str, voice: str, out_path: str):
         raise RuntimeError('edge-tts not installed. Run: pip install edge-tts')
     communicate = edge_tts.Communicate(text, voice, rate=TTS_RATE)
     await communicate.save(out_path)
-    trim_edge_silence(out_path)
+    await asyncio.to_thread(trim_edge_silence, out_path)
 
 
 # edge-tts は各行の前に約0.2秒、後に約0.9秒の無音を入れる。残すと行間が設定値より約1秒長くなり、
@@ -245,23 +266,28 @@ def main():
         tasks.append((content, voice, out_path))
 
     async def run_all():
-        for (content, voice, out_path) in tasks:
-            if content is None:
-                if not dry_run and not make_silence(voice, out_path):
-                    print(f'[TTS TASK] skip silence (ffmpeg unavailable) -> {out_path}')
-                continue
-            print(f'[TTS TASK] -> {out_path} ({voice})')
-            print(f'[TTS TASK] content preview: "{content[:140]}"')
-            if dry_run:
-                # in dry-run mode, do not call TTS; just create a tiny marker file so the flow can be inspected
-                try:
-                    with open(out_path + '.txt', 'w', encoding='utf-8') as f:
-                        f.write(f'VOICE: {voice}\n')
-                        f.write(content)
-                except Exception:
-                    pass
-            else:
-                await synth(content, voice, out_path)
+        if not dry_run:
+            make_silences([(voice, out_path) for content, voice, out_path in tasks if content is None])
+
+        limit = asyncio.Semaphore(tts_concurrency())
+
+        async def run_line(content, voice, out_path):
+            async with limit:
+                print(f'[TTS TASK] -> {out_path} ({voice})')
+                print(f'[TTS TASK] content preview: "{content[:140]}"')
+                if dry_run:
+                    # in dry-run mode, do not call TTS; just create a tiny marker file so the flow can be inspected
+                    try:
+                        with open(out_path + '.txt', 'w', encoding='utf-8') as f:
+                            f.write(f'VOICE: {voice}\n')
+                            f.write(content)
+                    except Exception:
+                        pass
+                else:
+                    await synth(content, voice, out_path)
+
+        # 1行でも失敗したら例外にする(残りの行は asyncio.run が取り消す)
+        await asyncio.gather(*(run_line(*task) for task in tasks if task[0] is not None))
 
     asyncio.run(run_all())
 
