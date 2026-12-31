@@ -2,8 +2,9 @@ import PracticeSetPage from "../../shared/components/PracticeSetPage";
 import WordCapture from "../wordbook/WordCapture";
 import ListeningPlayer from "./ListeningPlayer";
 import { warmUpListeningAudio } from "./audioPrepare";
+import { autoPlayProps } from "./autoPlay";
 import { parsePart2Block, splitPart2Script } from "./part2Script";
-import { PART2_AUTO_PLAY_DELAY_MS, PART2_TYPE } from "./part2Units";
+import { PART2_TYPE } from "./part2Units";
 
 const TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 
@@ -13,17 +14,9 @@ export default function Listening() {
       feature="listening"
       types={TYPES}
       showTitle={false}
-      // 練習では音声を何度でも聞き直せる(利用者の要望。本番と同じ1回だけの条件は模試で練習する)。問題が出たら自動で流す。
+      // 練習では音声を何度でも聞き直せる(利用者の要望。本番と同じ1回だけの条件は模試で練習する)。問題が出たら自動で流す(TOEIC Part 3・4 は再生ボタンを押すまで流さない)。
       // 英検 Part 1・2 は本番では設問も放送で読まれるが、音声(台本)に設問が入っていないので、設問文は最初から画面に出す
-      renderMaterial={(set) => (
-        <ListeningPlayer
-          key={set.id}
-          setId={set.id}
-          autoPlay
-          autoPlayDelayMs={set.type === PART2_TYPE ? PART2_AUTO_PLAY_DELAY_MS : 0}
-          hotkey
-        />
-      )}
+      renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} {...autoPlayProps(set.type)} hotkey />}
       // 解答した時点で次のセットの音声を読み込んでおき、「次の問題」の後すぐ再生できるようにする
       onNextPicked={(next) => warmUpListeningAudio(next.id)}
       // TOEIC Part 2 は選択肢が音声だけなので、解答後は問いかけと応答の英文を、選択肢の位置に出す

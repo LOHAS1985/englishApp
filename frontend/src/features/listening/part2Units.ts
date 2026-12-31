@@ -7,7 +7,7 @@ import timings from "./part2Timings.json";
 
 export const PART2_TYPE = "toeic-part2";
 
-/** 問題が切り替わってから、音声を自動で流すまでの間(利用者の要望)。練習と模試で同じにする */
+/** 問題が切り替わってから、音声を自動で流すまでの間(利用者の要望) */
 export const PART2_AUTO_PLAY_DELAY_MS = 1000;
 
 export interface Part2Unit {

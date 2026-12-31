@@ -205,9 +205,7 @@ export default function ListeningPlayer({
             ? "停止"
             : replayBlocked
               ? "再生済み"
-              : played
-                ? "▶ もう一度聞く"
-                : "▶ 音声を再生"}
+              : "▶ 再生"}
       </button>
       {hotkey && <span className="hidden sm:inline text-xs text-slate-400">P キー</span>}
       {status === "error" && (

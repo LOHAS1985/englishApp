@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fetchListeningScript } from "../../api/client";
@@ -27,10 +27,10 @@ describe("ListeningPlayer: 再生に失敗したとき", () => {
     vi.mocked(fetchListeningScript).mockRejectedValue(new Error("offline"));
 
     render(<ListeningPlayer setId="l1" />);
-    await userEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await userEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
 
     expect(await screen.findByText("音声を再生できませんでした")).toBeTruthy();
-    const button = screen.getByRole("button", { name: "▶ 音声を再生" }) as HTMLButtonElement;
+    const button = screen.getByRole("button", { name: "▶ 再生" }) as HTMLButtonElement;
     expect(button.disabled).toBe(false);
   });
 
@@ -39,11 +39,11 @@ describe("ListeningPlayer: 再生に失敗したとき", () => {
     vi.mocked(fetchListeningScript).mockRejectedValue(new Error("offline"));
 
     render(<ListeningPlayer setId="l1" allowReplay={false} />);
-    await userEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await userEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
 
     await screen.findByText("音声を再生できませんでした");
     expect(screen.queryByText(/再生済み/)).toBeNull();
-    expect((screen.getByRole("button", { name: "▶ 音声を再生" }) as HTMLButtonElement).disabled).toBe(false);
+    expect((screen.getByRole("button", { name: "▶ 再生" }) as HTMLButtonElement).disabled).toBe(false);
   });
 
   it("音声ファイルの再生が拒否されたときも、エラーを出して聞き直せる", async () => {
@@ -60,7 +60,7 @@ describe("ListeningPlayer: 再生に失敗したとき", () => {
     vi.stubGlobal("Audio", RejectingAudio);
 
     render(<ListeningPlayer setId="l1" allowReplay={false} />);
-    await userEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await userEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
 
     expect(await screen.findByText("音声を再生できませんでした")).toBeTruthy();
     expect(screen.queryByText(/再生済み/)).toBeNull();
@@ -69,26 +69,29 @@ describe("ListeningPlayer: 再生に失敗したとき", () => {
 
 describe("ListeningPlayer: 聞き直し", () => {
   /** 再生するとすぐ終わる音声 */
+  const play = vi.fn();
   class EndingAudio {
     currentTime = 0;
     onended: (() => void) | null = null;
     onerror: (() => void) | null = null;
     play() {
+      play();
       setTimeout(() => this.onended?.(), 0);
       return Promise.resolve();
     }
     pause() {}
   }
 
-  it("練習(既定)では、聞き終えたあと「もう一度聞く」で聞き直せる", async () => {
+  it("練習(既定)では、聞き終えたあとも「再生」で聞き直せる", async () => {
+    play.mockClear();
     prepared({ kind: "audio", urls: ["https://example.test/a.mp3"], first: null });
     vi.stubGlobal("Audio", EndingAudio);
 
     render(<ListeningPlayer setId="l1" />);
-    await userEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await userEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
+    await userEvent.click(await screen.findByRole("button", { name: "▶ 再生" }));
 
-    const again = (await screen.findByRole("button", { name: "▶ もう一度聞く" })) as HTMLButtonElement;
-    expect(again.disabled).toBe(false);
+    await waitFor(() => expect(play).toHaveBeenCalledTimes(2));
     expect(screen.queryByText(/再生済み/)).toBeNull();
   });
 
@@ -97,7 +100,7 @@ describe("ListeningPlayer: 聞き直し", () => {
     vi.stubGlobal("Audio", EndingAudio);
 
     render(<ListeningPlayer setId="l1" allowReplay={false} />);
-    await userEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    await userEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
 
     const done = (await screen.findByRole("button", { name: /再生済み/ })) as HTMLButtonElement;
     expect(done.disabled).toBe(true);
@@ -135,7 +138,7 @@ describe("ListeningPlayer: 間を置いた自動再生(TOEIC Part 2)", () => {
   it("待つ間に再生ボタンを押したら、すぐ流して、あとから重ねて流さない", async () => {
     render(player());
     await wait(500);
-    fireEvent.click(screen.getByRole("button", { name: "▶ 音声を再生" }));
+    fireEvent.click(screen.getByRole("button", { name: "▶ 再生" }));
     await wait(0);
     expect(play).toHaveBeenCalledTimes(1);
     await wait(2000);

@@ -20,8 +20,8 @@ vi.mock("../../api/client", () => ({
 }));
 // 音声の再生そのものは ListeningPlayer のテストで見る。ここでは、どのセットのプレーヤーを出したかだけを見る
 vi.mock("./ListeningPlayer", () => ({
-  default: ({ setId, autoPlayDelayMs }: { setId: string; autoPlayDelayMs?: number }) => (
-    <div data-testid="listening-player" data-delay={autoPlayDelayMs}>
+  default: ({ setId, autoPlay, autoPlayDelayMs }: { setId: string; autoPlay?: boolean; autoPlayDelayMs?: number }) => (
+    <div data-testid="listening-player" data-auto={String(autoPlay)} data-delay={autoPlayDelayMs}>
       {setId}
     </div>
   ),
@@ -201,15 +201,19 @@ describe("リスニング: 次のセットの音声の準備", () => {
   });
 });
 
-describe("リスニング: 音声を自動で流すまでの間", () => {
-  for (const [type, delay] of [
-    ["toeic-part2", "1000"],
-    ["toeic-part3", "0"],
+describe("リスニング: 音声の自動再生", () => {
+  for (const [type, auto, delay] of [
+    ["toeic-part1", "true", "0"],
+    ["toeic-part2", "true", "1000"],
+    ["toeic-part3", "false", "0"],
+    ["toeic-part4", "false", "0"],
+    ["eiken-part1", "true", "0"],
   ] as const) {
-    it(`${type} は ${delay} ミリ秒`, async () => {
+    it(`${type}: 自動再生 ${auto}、間は ${delay} ミリ秒`, async () => {
       firstSet(listeningSet({ type }));
       renderAt(`/listening?type=${type}`);
-      expect((await screen.findByTestId("listening-player")).getAttribute("data-delay")).toBe(delay);
+      const player = await screen.findByTestId("listening-player");
+      expect([player.getAttribute("data-auto"), player.getAttribute("data-delay")]).toEqual([auto, delay]);
     });
   }
 });
