@@ -1,8 +1,22 @@
-/** 画面を動かすのは、利用者の操作に合わせるときだけにする(解答した直後は動かさない) */
+/** 画面を動かすのは、利用者の操作に合わせるときだけにする(解答した直後は動かさない。単語帳の4択とイディオムは例外で、正解の欄へ送る) */
 
 /** 次の問題へ進んだときに、問題の先頭が画面の上に隠れていたら、ページの先頭へ戻す */
 export function scrollToQuestionTop() {
-  if (window.scrollY > 0) window.scrollTo(0, 0);
+  // 正解の欄へ送っている最中(始まる前を含む)に次へ進んだら、その移動も止める
+  if (window.scrollY > 0 || movingToResult) window.scrollTo(0, 0);
+  // なめらかな移動はすぐには止まらないことがあるので、次の問題を描いた後にもう一度戻す
+  if (movingToResult) requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, 0)));
+  movingToResult = false;
+}
+
+/** 正解の欄へ送り始めてから、次の問題へ進むまで */
+let movingToResult = false;
+
+/** 解答を終えたら、正解の欄を画面の上端へ送る(正解と語の色を、手で送らずに見られるように。単語帳の4択とイディオム) */
+export function scrollToResult(element: Element | null | undefined) {
+  if (!element?.scrollIntoView) return;
+  movingToResult = true;
+  element.scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
 /** 次の設問が画面に入っていなければ、見える位置まで送る(下端に固定したボタンの分は、要素の scroll-margin で空ける) */

@@ -1,4 +1,5 @@
-import type { Ref } from "react";
+import { useEffect, useRef, type Ref } from "react";
+import { scrollToResult } from "../../shared/scroll";
 import type { WordbookAnswerResult, WordbookColor } from "../../api/client";
 import ColorButtons from "./ColorButtons";
 import EndButton from "../../shared/components/EndButton";
@@ -27,8 +28,14 @@ const CORRECT_MARK = "rounded border border-[#6a8a3e] bg-[#f1f7e8] px-2 font-sem
 
 /** 単語帳の解答後の表示。単語の領域に正誤と正解を出し、例文・色・次の問題を続ける */
 export default function AnswerResultPanel({ result, kind, revealed, color, onColorChange, onNext, onEnd, nextButtonRef }: Props) {
+  // 4択は、解答したら正解の欄(と、その下の色の切り替え)が見える位置へ送る
+  const panelRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (kind === "choice") scrollToResult(panelRef.current);
+  }, [kind]);
+
   return (
-    <div className="mt-6 space-y-3 text-sm leading-relaxed">
+    <div ref={panelRef} className="mt-6 scroll-mt-3 space-y-3 text-sm leading-relaxed">
       {/* 単語: 正誤、語・訳(正解を強調)、品詞ごとの意味 */}
       <section className="rounded border border-slate-200 bg-white p-4">
         {!revealed && (

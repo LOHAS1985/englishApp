@@ -1,4 +1,5 @@
-import type { Ref } from "react";
+import { useEffect, useRef, type Ref } from "react";
+import { scrollToResult } from "../../shared/scroll";
 import type { Idiom, IdiomColor } from "../../api/client";
 import EndButton from "../../shared/components/EndButton";
 import NextButton from "../../shared/components/NextButton";
@@ -28,8 +29,14 @@ const CORRECT_MARK = "rounded border border-[#6a8a3e] bg-[#f1f7e8] px-2 font-sem
 
 /** イディオムの解答後の表示。単語帳の AnswerResultPanel と同じ並び(語句・訳 → 例文 → 色 → 次の問題) */
 export default function IdiomResultPanel({ idiom, kind, correct, revealed, color, onColorChange, onNext, onEnd, nextButtonRef }: Props) {
+  // 解答したら正解の欄(と、その下の色の切り替え)が見える位置へ送る
+  const panelRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    scrollToResult(panelRef.current);
+  }, []);
+
   return (
-    <div role="status" className="mt-6 space-y-3 text-sm leading-relaxed">
+    <div ref={panelRef} role="status" className="mt-6 scroll-mt-3 space-y-3 text-sm leading-relaxed">
       <section className="rounded border border-slate-200 bg-white p-4">
         {!revealed && (
           <p className={`font-semibold ${correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>{correct ? "✓ 正解" : "✗ 不正解"}</p>
