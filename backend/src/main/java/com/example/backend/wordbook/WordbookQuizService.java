@@ -62,7 +62,8 @@ public class WordbookQuizService {
   public ChoiceQuestionView choiceQuestion(Set<Long> exclude) {
     List<WordbookWord> ready = wordService.ownedWords().stream().filter(WordbookWord::canAskChoice).toList();
     WordbookWord target = WordbookPicker.pick(ready, exclude, today(), random);
-    List<String> choices = new ArrayList<>(WordbookPicker.distractors(target, ready, WRONG_CHOICES, random));
+    List<String> choices = new ArrayList<>(WordbookPicker.distractors(target, ready, WRONG_CHOICES, random,
+        w -> wordService.sensesOf(w).stream().map(BundledWordBank.Sense::meaningJa).toList()));
     String answer = WordbookPicker.choiceText(target.getMeaningJa());
     choices.add(answer);
     Collections.shuffle(choices, random);

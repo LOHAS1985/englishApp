@@ -4,9 +4,14 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Random;
 import java.util.Set;
+import java.util.function.Function;
 import java.util.function.ToIntFunction;
 
 /**
@@ -91,29 +96,31 @@ final class WordbookPicker {
     return words.get(words.size() - 1);
   }
 
+  /** 品詞ごとの意味(senses)を持たないときの {@link #distractors} */
+  static List<String> distractors(WordbookWord correct, List<WordbookWord> others, int count, Random random) {
+    return distractors(correct, others, count, random, w -> List.of());
+  }
+
   /**
    * 4択の誤答。正解と同じ訳、同じ語の訳は避け、重複しない訳を count 個選ぶ。
    * 品詞が分かる語は、同じ品詞(動詞は「を〜」の有無まで)の語の訳を優先する
-   * (訳の形だけで選択肢を絞れないようにする)。正解と訳の一部が重なる語(類義語)の訳は、足りる限り避ける。
+   * (訳の形だけで選択肢を絞れないようにする)。正解とほかの誤答に意味が重なる訳({@link #conflicts})は、
+   * 足りる限り避ける。
+   * @param senses 語の品詞ごとの意味。出題に使っていない意味と重なる訳も、正解が2つに読めるので避ける
    * @throws IllegalArgumentException 候補が足りないとき
    */
-  static List<String> distractors(WordbookWord correct, List<WordbookWord> others, int count, Random random) {
+  static List<String> distractors(WordbookWord correct, List<WordbookWord> others, int count, Random random,
+      Function<WordbookWord, List<String>> senses) {
     // 単語帳は約6,000語あり、Render の無料プラン(CPU 0.1)では出題のたびの計算が数秒になるので、
-    // 正解側の値は1回だけ求め、ほかの語は安い条件(訳の有無)から順に調べる
+    // 正解側の値は1回だけ求め、ほかの語は安い条件(訳の有無)から順に調べる。
+    // 意味の重なりは、選ぼうとした語についてだけ調べる
     String correctText = choiceText(correct.getMeaningJa());
-    java.util.Set<String> correctKeys = meaningKeys(correct.getMeaningJa());
     List<WordbookWord> candidates = others.stream()
         .filter(w -> w.getMeaningJa() != null && !w.getMeaningJa().isBlank())
         .filter(w -> !choiceText(w.getMeaningJa()).equals(correctText))
         .filter(w -> !WordForms.sameWord(w.getWord(), correct.getWord()))
         .toList();
-    // 類義語の訳を避けた候補だけで足りればそれを使い、足りなければ(単語帳が小さいとき)重なりを許す
-    List<WordbookWord> distinctMeaning = candidates.stream()
-        .filter(w -> java.util.Collections.disjoint(meaningKeys(w.getMeaningJa()), correctKeys)).toList();
-    List<String> picked = pickMeanings(correct, distinctMeaning, count, random);
-    if (picked.size() < count) {
-      picked = pickMeanings(correct, candidates, count, random);
-    }
+    List<String> picked = pickMeanings(correct, candidates, count, random, senses);
     if (picked.size() < count) {
       throw new IllegalArgumentException("4択の選択肢に必要な単語が足りません");
     }
@@ -125,34 +132,73 @@ final class WordbookPicker {
    * その次にほかの品詞の訳の順に、重複なしで count 個まで選ぶ。
    * かっこ書き(例:「を(on で)〜に倣って作る」)は正解にも誤答にも同じ割合で入れ、
    * 見た目だけで正解を当てられないようにする(登録した語の訳は Gemini が書き、同梱語と書き方が違うため)。
+   * 選んだ選択肢と意味が重なる訳は飛ばし、それで足りないとき(単語帳が小さいとき)だけ使う。
    */
   private static List<String> pickMeanings(WordbookWord correct, List<WordbookWord> candidates, int count,
-      Random random) {
+      Random random, Function<WordbookWord, List<String>> senses) {
     String group = group(correct);
     int style = style(correct.getMeaningJa());
     // 0: 同じ品詞・同じ書き方、1: 同じ品詞・別の書き方、2: ほかの品詞・同じ書き方、3: ほかの品詞・別の書き方
-    // 重複の確認は集合で行う(リストの contains だと語数の2乗の時間がかかる)
-    List<java.util.Set<String>> tiers = List.of(new java.util.LinkedHashSet<>(), new java.util.LinkedHashSet<>(),
-        new java.util.LinkedHashSet<>(), new java.util.LinkedHashSet<>());
+    // 重複の確認は対応表で行う(リストの contains だと語数の2乗の時間がかかる)
+    List<Map<String, WordbookWord>> tiers = List.of(new LinkedHashMap<>(), new LinkedHashMap<>(),
+        new LinkedHashMap<>(), new LinkedHashMap<>());
     for (WordbookWord w : candidates) {
       boolean sameGroup = group != null && group.equals(group(w));
       boolean sameStyle = style == style(w.getMeaningJa());
-      tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1)).add(choiceText(w.getMeaningJa()));
+      tiers.get((sameGroup ? 0 : 2) + (sameStyle ? 0 : 1)).putIfAbsent(choiceText(w.getMeaningJa()), w);
     }
     List<String> picked = new ArrayList<>();
-    for (java.util.Set<String> set : tiers) {
-      List<String> tier = new ArrayList<>(set);
-      Collections.shuffle(tier, random);
-      for (String meaning : tier) {
+    List<ChoiceKeys> chosen = new ArrayList<>(List.of(ChoiceKeys.of(correct, senses)));
+    Set<String> overlapping = new LinkedHashSet<>();
+    for (Map<String, WordbookWord> tier : tiers) {
+      List<String> texts = new ArrayList<>(tier.keySet());
+      Collections.shuffle(texts, random);
+      for (String text : texts) {
         if (picked.size() >= count) {
           break;
         }
-        if (!picked.contains(meaning)) {
-          picked.add(meaning);
+        if (picked.contains(text)) {
+          continue;
+        }
+        ChoiceKeys keys = ChoiceKeys.of(tier.get(text), senses);
+        if (chosen.stream().anyMatch(keys::conflictsWith)) {
+          overlapping.add(text);
+        } else {
+          picked.add(text);
+          chosen.add(keys);
         }
       }
     }
+    for (String text : overlapping) {
+      if (picked.size() >= count) {
+        break;
+      }
+      if (!picked.contains(text)) {
+        picked.add(text);
+      }
+    }
     return List.copyOf(picked);
+  }
+
+  /**
+   * 1つの選択肢の意味のまとまり。
+   *
+   * @param shown 選択肢に出す訳の言い方
+   * @param all   出す訳に、その語のほかの意味を足したもの
+   */
+  private record ChoiceKeys(Set<String> shown, Set<String> all) {
+
+    static ChoiceKeys of(WordbookWord w, Function<WordbookWord, List<String>> senses) {
+      Set<String> shown = meaningKeys(w.getMeaningJa());
+      Set<String> all = new HashSet<>(shown);
+      senses.apply(w).forEach(sense -> all.addAll(meaningKeys(sense)));
+      return new ChoiceKeys(shown, all);
+    }
+
+    /** どちらかの出す訳が、もう一方の語の意味と重なる */
+    boolean conflictsWith(ChoiceKeys other) {
+      return conflicts(shown, other.all) || conflicts(all, other.shown);
+    }
   }
 
   private static final java.util.regex.Pattern ENGLISH_PARENTHESIS =
@@ -162,6 +208,9 @@ final class WordbookPicker {
   private static final java.util.regex.Pattern SPACES = java.util.regex.Pattern.compile("\\s{2,}");
   private static final java.util.regex.Pattern PARENTHESIS = java.util.regex.Pattern.compile("[(（]([^)）]*)[)）]");
   private static final java.util.regex.Pattern ANY_PARENTHESIS = java.util.regex.Pattern.compile("[(（].*?[)）]");
+  private static final java.util.regex.Pattern WAVE = java.util.regex.Pattern.compile("[〜～]");
+  private static final java.util.regex.Pattern KANJI = java.util.regex.Pattern.compile("[一-鿿々]");
+  private static final java.util.regex.Pattern KANJI_PAIR = java.util.regex.Pattern.compile("[一-鿿々]{2}");
 
   /**
    * 4択の選択肢に出す訳。英字を含むかっこ書き(例:「（spectacles で）眼鏡」「(rely on で)」)を外す。
@@ -205,24 +254,49 @@ final class WordbookPicker {
     return transitive ? "v:を" : w.getPos();
   }
 
-  /** 2つの訳が、同じ意味の言い方を含むか(「、」区切りの言い方のどれかが、先頭の「を」「に」を除いて一致する) */
+  /** 2つの訳を同時に選択肢に出すと、正解が2つに読めるか */
   static boolean overlaps(String a, String b) {
-    java.util.Set<String> keys = meaningKeys(a);
-    for (String key : meaningKeys(b)) {
-      if (keys.contains(key)) {
+    return conflicts(meaningKeys(a), meaningKeys(b));
+  }
+
+  /**
+   * 「、」区切りの言い方どうしが重なるか。同じ言い方、片方がもう片方を含む言い方(「キャスター」と
+   * 「男性キャスター」のような上位の語と下位の語。1文字なら漢字だけ)、同じ漢字2文字の語を含む言い方のどれか。
+   * 重ならない語を重なると見ても、同梱語は約6,000語あるので誤答は足りる。
+   */
+  private static boolean conflicts(Set<String> a, Set<String> b) {
+    for (String x : a) {
+      for (String y : b) {
+        String shorter = x.length() <= y.length() ? x : y;
+        String longer = shorter.equals(x) ? y : x;
+        if (longer.equals(shorter)
+            || ((shorter.length() >= 2 || KANJI.matcher(shorter).matches()) && longer.contains(shorter))
+            || sharesKanjiWord(shorter, longer)) {
+          return true;
+        }
+      }
+    }
+    return false;
+  }
+
+  private static boolean sharesKanjiWord(String a, String b) {
+    for (int i = 0; i + 1 < a.length(); i++) {
+      String pair = a.substring(i, i + 2);
+      if (KANJI_PAIR.matcher(pair).matches() && b.contains(pair)) {
         return true;
       }
     }
     return false;
   }
 
-  private static java.util.Set<String> meaningKeys(String meaning) {
-    java.util.Set<String> keys = new java.util.HashSet<>();
+  /** 訳の言い方の一覧。かっこ書き・「〜」・先頭の「を」「に」を除く */
+  private static Set<String> meaningKeys(String meaning) {
+    Set<String> keys = new HashSet<>();
     if (meaning == null) {
       return keys;
     }
-    for (String part : meaning.split("、")) {
-      String key = ANY_PARENTHESIS.matcher(part).replaceAll("").trim();
+    for (String part : ANY_PARENTHESIS.matcher(meaning).replaceAll("").split("、")) {
+      String key = WAVE.matcher(part).replaceAll("").trim();
       if (key.startsWith("を") || key.startsWith("に")) {
         key = key.substring(1);
       }

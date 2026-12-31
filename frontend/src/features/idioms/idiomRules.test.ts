@@ -137,6 +137,20 @@ describe("近い意味の訳は誤答に入れない", () => {
     expect(similarMeaning("まるで～のように", "～のような")).toBe(false);
   });
 
+  it("片方がもう片方を含む訳(上位の語と下位の語)は、近い意味とみなす", () => {
+    expect(similarMeaning("キャスター", "（ニュース番組の）男性キャスター")).toBe(true);
+    expect(similarMeaning("さらに", "〜をさらに追う")).toBe(true);
+  });
+
+  it("誤答どうしにも、近い意味の訳を並べない", () => {
+    const list = [mk("answer", "〜を延期する"), mk("w", "キャスター"), mk("m", "男性キャスター"), mk("a", "〜を担当している"), mk("b", "〜を我慢する")];
+    for (let n = 0; n < 30; n++) {
+      const ids = buildChoiceOptions(list, list[0]).map((o) => o.id);
+      expect(ids.includes("w") && ids.includes("m")).toBe(false);
+      expect(ids).toHaveLength(4);
+    }
+  });
+
   it("近い意味の訳があっても、ほかに候補があれば誤答には使わない", () => {
     const list = [
       mk("answer", "〜を中止する"),
@@ -162,7 +176,9 @@ describe("近い意味の訳は誤答に入れない", () => {
     for (const i of REAL) {
       const options = buildChoiceOptions(REAL, i);
       expect(options).toHaveLength(4);
-      for (const o of options) if (o.id !== i.id) expect(similarMeaning(o.meaningJa, i.meaningJa)).toBe(false);
+      for (const o of options) {
+        for (const p of options) if (o.id !== p.id) expect(similarMeaning(o.meaningJa, p.meaningJa)).toBe(false);
+      }
     }
     // 全語句(900語句あまり)の4択を作るので、CI では既定の5秒を超えることがある
   }, 30_000);

@@ -83,52 +83,58 @@ function kanjiBigrams(text: string): Set<string> {
   return out;
 }
 
-/** 訳を「、」で区切った言い方の一覧。かっこ書きと「〜」「～」を除く(「〜に関して、〜について」→「に関して」「について」) */
-function meaningParts(text: string): Set<string> {
-  return new Set(
-    text
-      .replace(/[(（][^)）]*[)）]/g, "")
-      .split("、")
-      .map((p) => p.replace(/[〜～]/g, "").trim())
-      .filter((p) => p !== ""),
-  );
+/** 訳を「、」で区切った言い方の一覧。かっこ書きと「〜」「～」、先頭の「を」「に」を除く(「〜に関して、〜について」→「関して」「ついて」) */
+function meaningParts(text: string): string[] {
+  return text
+    .replace(/[(（][^)）]*[)）]/g, "")
+    .split("、")
+    .map((p) => p.replace(/[〜～]/g, "").trim().replace(/^[をに]/, ""))
+    .filter((p) => p !== "");
+}
+
+/** 片方の言い方がもう片方に含まれる(「キャスター」と「男性キャスター」のような上位の語と下位の語)。1文字なら漢字だけ */
+function includesPart(a: string, b: string): boolean {
+  const [shorter, longer] = a.length <= b.length ? [a, b] : [b, a];
+  return shorter === longer || ((shorter.length >= 2 || /^[一-鿿々]$/.test(shorter)) && longer.includes(shorter));
 }
 
 /**
- * 2つの訳が近い意味か。同じ漢字の語(2文字以上)を含むか、「、」で区切った言い方のどれかが同じなら近いとみなす
- * (例: as if と as though は「まるで～のように」、so that と in order that は「～するために」。かなだけの訳は漢字で見分けられないため)
+ * 2つの訳が近い意味か。同じ漢字の語(2文字以上)を含むか、「、」で区切った言い方のどれかが同じ・片方がもう片方を含むなら
+ * 近いとみなす(例: as if と as though は「まるで～のように」、so that と in order that は「～するために」。
+ * かなだけの訳は漢字で見分けられないため)
  */
 export function similarMeaning(a: string, b: string): boolean {
   const x = kanjiBigrams(a);
   for (const g of kanjiBigrams(b)) if (x.has(g)) return true;
   const parts = meaningParts(a);
-  for (const p of meaningParts(b)) if (parts.has(p)) return true;
-  return false;
+  return meaningParts(b).some((p) => parts.some((q) => includesPart(p, q)));
 }
 
 /**
  * 4択(日本語訳を選ぶ)の選択肢。正解の訳 + 別のイディオムの訳を3つ、並びを混ぜて返す。
- * 誤答は、訳が同じ・意味が近いもの(同じ漢字の語を含む。例: 「〜を中止する」と「〜を中止にする」)を避け(正解が2つになるため)、
- * そのうえで同じ種類のものを先に選ぶ。避けていると3つ集まらないときだけ、意味の近いものも使う
+ * 誤答は、正解ともほかの誤答とも、訳が同じ・意味が近いもの(例: 「〜を中止する」と「〜を中止にする」)を避け
+ * (正解が2つになる・上位の語と下位の語が並ぶため)、そのうえで同じ種類のものを先に選ぶ。
+ * 避けていると3つ集まらないときだけ、意味の近いものも使う
  */
 export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => number = Math.random): Idiom[] {
   const usable = (i: Idiom) => i.id !== answer.id && i.meaningJa !== answer.meaningJa;
   const shuffle = <T,>(a: T[]) => [...a].sort(() => random() - 0.5);
-  const apart = (i: Idiom) => !similarMeaning(i.meaningJa, answer.meaningJa);
   const candidates = list.filter(usable);
   const ordered = [
-    ...shuffle(candidates.filter((i) => apart(i) && i.category === answer.category)),
-    ...shuffle(candidates.filter((i) => apart(i) && i.category !== answer.category)),
-    ...shuffle(candidates.filter((i) => !apart(i))),
+    ...shuffle(candidates.filter((i) => i.category === answer.category)),
+    ...shuffle(candidates.filter((i) => i.category !== answer.category)),
   ];
   const wrong: Idiom[] = [];
+  for (const i of ordered) {
+    if (wrong.length === 3) break;
+    if (![answer, ...wrong].some((c) => similarMeaning(c.meaningJa, i.meaningJa))) wrong.push(i);
+  }
   for (const i of ordered) {
     if (wrong.length === 3) break;
     if (!wrong.some((w) => w.meaningJa === i.meaningJa)) wrong.push(i);
   }
   return shuffle([answer, ...wrong]);
 }
-
 
 /** 一覧の絞り込み。色のほか、今日の復習(復習日が来たもの)と未学習(まだ一度も出していないもの)。単語帳と同じ */
 export type IdiomFilter = IdiomColor | "ALL" | "DUE" | "UNSEEN";

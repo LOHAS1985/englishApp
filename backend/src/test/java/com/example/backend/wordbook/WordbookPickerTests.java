@@ -2,6 +2,7 @@ package com.example.backend.wordbook;
 
 import com.example.backend.wordbook.WordbookWord.Source;
 import org.junit.jupiter.api.Test;
+import tools.jackson.databind.json.JsonMapper;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -185,6 +186,70 @@ class WordbookPickerTests {
 
     // 同じ語の変化形(ran)と、正解と同じ訳(bank)は誤答にしない
     assertThat(wrong).containsExactlyInAnyOrder("ア", "イ", "ウ");
+  }
+
+  @Test
+  void choicesNeverContainOneAnother() {
+    // 利用者の指摘: 「キャスター」と「男性キャスター」のように、片方がもう片方を含む選択肢を並べない
+    WordbookWord correct = word(1, "anchorman", WordbookColor.NONE, "（ニュース番組の）男性キャスター");
+    List<WordbookWord> pool = List.of(
+        correct,
+        word(2, "anchorperson", WordbookColor.NONE, "（ニュース番組の）キャスター"),
+        word(3, "newscaster", WordbookColor.NONE, "ニュースキャスター"),
+        word(4, "p", WordbookColor.NONE, "鳥"),
+        word(5, "q", WordbookColor.NONE, "水鳥"), // 誤答どうしでも含む形は並べない
+        word(6, "r", WordbookColor.NONE, "偏見"),
+        word(7, "s", WordbookColor.NONE, "倉庫"));
+    for (long seed = 0; seed < 50; seed++) {
+      List<String> wrong = WordbookPicker.distractors(correct, pool, 3, new Random(seed));
+      assertThat(wrong).contains("偏見", "倉庫").containsAnyOf("鳥", "水鳥")
+          .doesNotContain("（ニュース番組の）キャスター", "ニュースキャスター");
+    }
+  }
+
+  @Test
+  void choicesAvoidOtherMeaningsOfTheAskedWord() {
+    // 出題に使っていない意味(senses)の訳を誤答にすると、正解が2つになる
+    WordbookWord correct = word(1, "anchor", WordbookColor.NONE, "錨");
+    List<WordbookWord> pool = List.of(correct,
+        word(2, "host", WordbookColor.NONE, "司会者"),
+        word(3, "p", WordbookColor.NONE, "偏見"),
+        word(4, "q", WordbookColor.NONE, "倉庫"),
+        word(5, "r", WordbookColor.NONE, "植物"));
+    for (long seed = 0; seed < 30; seed++) {
+      assertThat(WordbookPicker.distractors(correct, pool, 3, new Random(seed),
+          w -> w == correct ? List.of("錨、司会者") : List.of()))
+          .containsExactlyInAnyOrder("偏見", "倉庫", "植物");
+    }
+  }
+
+  @Test
+  void bundledWordsNeverGetOverlappingChoices() {
+    BundledWordBank bank = new BundledWordBank(JsonMapper.builder().build());
+    List<WordbookWord> words = new java.util.ArrayList<>();
+    for (BundledWordBank.BundledWord b : bank.all()) {
+      words.add(withPos(words.size() + 1, b.word(), b.pos(), b.meaningJa()));
+    }
+    java.util.function.Function<WordbookWord, List<String>> senses =
+        w -> bank.sensesOf(null, w.getWord()).stream().map(BundledWordBank.Sense::meaningJa).toList();
+    Random random = new Random(1);
+    // 全語だと時間がかかるので間引いて調べる(指摘のあった anchorman の組は必ず調べる)
+    for (int i = 0; i < words.size(); i++) {
+      WordbookWord target = words.get(i);
+      if (i % 25 != 0 && !target.getWord().startsWith("anchor")) {
+        continue;
+      }
+      List<String> choices = new java.util.ArrayList<>(
+          WordbookPicker.distractors(target, words, 3, random, senses));
+      choices.add(WordbookPicker.choiceText(target.getMeaningJa()));
+      for (int a = 0; a < choices.size(); a++) {
+        for (int b = a + 1; b < choices.size(); b++) {
+          assertThat(WordbookPicker.overlaps(choices.get(a), choices.get(b)))
+              .as("%s: %s", target.getWord(), choices)
+              .isFalse();
+        }
+      }
+    }
   }
 
   @Test
