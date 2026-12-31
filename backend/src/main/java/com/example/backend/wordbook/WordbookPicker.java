@@ -211,6 +211,7 @@ final class WordbookPicker {
   private static final java.util.regex.Pattern WAVE = java.util.regex.Pattern.compile("[〜～]");
   private static final java.util.regex.Pattern KANJI = java.util.regex.Pattern.compile("[一-鿿々]");
   private static final java.util.regex.Pattern KANJI_PAIR = java.util.regex.Pattern.compile("[一-鿿々]{2}");
+  private static final java.util.regex.Pattern KATAKANA_WORD = java.util.regex.Pattern.compile("[ァ-ヶー]{4}");
 
   /**
    * 4択の選択肢に出す訳。英字を含むかっこ書き(例:「（spectacles で）眼鏡」「(rely on で)」)を外す。
@@ -261,7 +262,8 @@ final class WordbookPicker {
 
   /**
    * 「、」区切りの言い方どうしが重なるか。同じ言い方、片方がもう片方を含む言い方(「キャスター」と
-   * 「男性キャスター」のような上位の語と下位の語。1文字なら漢字だけ)、同じ漢字2文字の語を含む言い方のどれか。
+   * 「男性キャスター」のような上位の語と下位の語。1文字なら漢字だけ)、同じ漢字2文字の語を含む言い方、
+   * 同じカタカナ4文字以上を含む言い方(「ニュースキャスター」と「男性キャスター」)のどれか。
    * 重ならない語を重なると見ても、同梱語は約6,000語あるので誤答は足りる。
    */
   private static boolean conflicts(Set<String> a, Set<String> b) {
@@ -271,7 +273,8 @@ final class WordbookPicker {
         String longer = shorter.equals(x) ? y : x;
         if (longer.equals(shorter)
             || ((shorter.length() >= 2 || KANJI.matcher(shorter).matches()) && longer.contains(shorter))
-            || sharesKanjiWord(shorter, longer)) {
+            || sharesPart(shorter, longer, KANJI_PAIR, 2)
+            || sharesPart(shorter, longer, KATAKANA_WORD, 4)) {
           return true;
         }
       }
@@ -279,10 +282,11 @@ final class WordbookPicker {
     return false;
   }
 
-  private static boolean sharesKanjiWord(String a, String b) {
-    for (int i = 0; i + 1 < a.length(); i++) {
-      String pair = a.substring(i, i + 2);
-      if (KANJI_PAIR.matcher(pair).matches() && b.contains(pair)) {
+  /** 2つの言い方が、word の形に合う length 文字の並びを両方に含むか */
+  private static boolean sharesPart(String a, String b, java.util.regex.Pattern word, int length) {
+    for (int i = 0; i + length <= a.length(); i++) {
+      String part = a.substring(i, i + length);
+      if (word.matcher(part).matches() && b.contains(part)) {
         return true;
       }
     }

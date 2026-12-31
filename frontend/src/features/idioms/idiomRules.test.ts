@@ -140,6 +140,7 @@ describe("近い意味の訳は誤答に入れない", () => {
   it("片方がもう片方を含む訳(上位の語と下位の語)は、近い意味とみなす", () => {
     expect(similarMeaning("キャスター", "（ニュース番組の）男性キャスター")).toBe(true);
     expect(similarMeaning("さらに", "〜をさらに追う")).toBe(true);
+    expect(similarMeaning("ニュースキャスター", "男性キャスター")).toBe(true);
   });
 
   it("誤答どうしにも、近い意味の訳を並べない", () => {

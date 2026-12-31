@@ -92,10 +92,16 @@ function meaningParts(text: string): string[] {
     .filter((p) => p !== "");
 }
 
-/** 片方の言い方がもう片方に含まれる(「キャスター」と「男性キャスター」のような上位の語と下位の語)。1文字なら漢字だけ */
+/**
+ * 片方の言い方がもう片方に含まれる(「キャスター」と「男性キャスター」のような上位の語と下位の語。1文字なら漢字だけ)か、
+ * 同じカタカナ4文字以上を含む(「ニュースキャスター」と「男性キャスター」)。サーバーの WordbookPicker と揃える
+ */
 function includesPart(a: string, b: string): boolean {
   const [shorter, longer] = a.length <= b.length ? [a, b] : [b, a];
-  return shorter === longer || ((shorter.length >= 2 || /^[一-鿿々]$/.test(shorter)) && longer.includes(shorter));
+  if (shorter === longer || ((shorter.length >= 2 || /^[一-鿿々]$/.test(shorter)) && longer.includes(shorter))) return true;
+  return (shorter.match(/[ァ-ヶー]{4,}/g) ?? []).some((run) =>
+    Array.from({ length: run.length - 3 }, (_, i) => run.slice(i, i + 4)).some((part) => longer.includes(part)),
+  );
 }
 
 /**

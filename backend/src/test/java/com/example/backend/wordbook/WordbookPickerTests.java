@@ -208,6 +208,12 @@ class WordbookPickerTests {
   }
 
   @Test
+  void sharedKatakanaHeadCountsAsOverlap() {
+    assertThat(WordbookPicker.overlaps("ニュースキャスター", "（ニュース番組の）男性キャスター")).isTrue();
+    assertThat(WordbookPicker.overlaps("コーヒー", "コート")).isFalse();
+  }
+
+  @Test
   void choicesAvoidOtherMeaningsOfTheAskedWord() {
     // 出題に使っていない意味(senses)の訳を誤答にすると、正解が2つになる
     WordbookWord correct = word(1, "anchor", WordbookColor.NONE, "錨");
