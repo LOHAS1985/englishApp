@@ -22,28 +22,44 @@ const SPEAKER_STYLE: Record<string, { pitch: number; rate: number }> = {
  * allowReplay=false のときは1回聞いたら聞き直せない(模試の本番と同じ条件)。
  * autoPlay のときは、問題が出たら自動で流す(ブラウザが自動再生を止めたら、何も出さずに再生ボタンで待つ)。
  * autoPlayDelayMs は、問題が出てから自動で流すまでの間。待つ間に再生ボタンか P を押したら、すぐ流して自動の分は取り消す。
+ * playDelayMs は、再生ボタン(P)を押してから流すまでの間。待つ間にもう一度押すと取り消す。
  * hotkey のときは、P キーで再生・停止・もう一度(1画面に1つのプレーヤーだけに付ける)。
  */
+/**
+ * iPhone は、ボタンを押した処理の中で一度 play() した要素でないと、あとから流すのを止めることがある。
+ * 間を置いて流すときは、押した時点で無音のまま再生してすぐ止め、その要素を使えるようにしておく
+ */
+function unlockAudio(audio: HTMLAudioElement) {
+  audio.muted = true;
+  void audio.play().catch(() => {});
+  audio.pause();
+  audio.muted = false;
+}
+
 export default function ListeningPlayer({
   setId,
   allowReplay = true,
   autoPlay = false,
   autoPlayDelayMs = 0,
+  playDelayMs = 0,
   hotkey = false,
 }: {
   setId: string;
   allowReplay?: boolean;
   autoPlay?: boolean;
   autoPlayDelayMs?: number;
+  playDelayMs?: number;
   hotkey?: boolean;
 }) {
-  const [status, setStatus] = useState<"idle" | "loading" | "playing" | "browser" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "waiting" | "loading" | "playing" | "browser" | "error">("idle");
   const [played, setPlayed] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   /** 再生の世代。停止・別の問題・再生し直しで進め、古い再生の続きを動かさない */
   const generationRef = useRef(0);
   /** 問題を出した時点で始めた、音声の準備(先読み) */
   const preparedRef = useRef<Promise<Prepared> | null>(null);
+  /** 読み込みが終わった音声の要素(押した処理の中ですぐ使う) */
+  const readyAudioRef = useRef<HTMLAudioElement | null>(null);
   /** 自動で流すのを待つタイマー */
   const autoTimerRef = useRef<number | undefined>(undefined);
 
@@ -134,6 +150,13 @@ export default function ListeningPlayer({
     // 待っている間に押して流したときに、あとから自動の再生が重ならないようにする
     window.clearTimeout(autoTimerRef.current);
     const generation = ++generationRef.current;
+    if (!auto && playDelayMs > 0) {
+      if (readyAudioRef.current) unlockAudio(readyAudioRef.current);
+      setStatus("waiting");
+      await new Promise((resolve) => window.setTimeout(resolve, playDelayMs));
+      // 待つ間に停止した・別の問題に切り替わったら再生しない(まだ聞いていないので、再生済みにもしない)
+      if (generation !== generationRef.current) return;
+    }
     setPlayed(true);
     setStatus("loading");
     try {
@@ -158,9 +181,15 @@ export default function ListeningPlayer({
   // 問題が出たら音声の準備を始め(autoPlay なら流し)、別の問題に切り替わったら再生を止める
   useEffect(() => {
     preparedRef.current = takePreparedAudio(setId);
+    readyAudioRef.current = null;
+    let current = true;
+    void preparedRef.current.then((prepared) => {
+      if (current && prepared.kind === "audio") readyAudioRef.current = prepared.first;
+    });
     // 表示の更新が終わってから流す(エフェクトの中で直接 state を変えない)
     autoTimerRef.current = autoPlay ? window.setTimeout(() => void handlePlay(true), autoPlayDelayMs) : undefined;
     return () => {
+      current = false;
       window.clearTimeout(autoTimerRef.current);
       // eslint-disable-next-line react-hooks/exhaustive-deps
       generationRef.current++;
@@ -178,7 +207,7 @@ export default function ListeningPlayer({
     setStatus("idle");
   };
 
-  const busy = status === "loading" || status === "playing" || status === "browser";
+  const busy = status === "waiting" || status === "loading" || status === "playing" || status === "browser";
   const replayBlocked = played && !allowReplay;
 
   const keyActions = useRef<QuizKeyActions>({});

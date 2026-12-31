@@ -153,3 +153,64 @@ describe("ListeningPlayer: 間を置いた自動再生(TOEIC Part 2)", () => {
     expect(play).not.toHaveBeenCalled();
   });
 });
+
+describe("ListeningPlayer: ボタンを押して1秒後の再生(TOEIC Part 3・4)", () => {
+  /** play() したときに無音だったかを残す */
+  const plays: boolean[] = [];
+  class MutableAudio {
+    currentTime = 0;
+    muted = false;
+    onended: (() => void) | null = null;
+    onerror: (() => void) | null = null;
+    play() {
+      plays.push(this.muted);
+      return Promise.resolve();
+    }
+    pause() {}
+  }
+  const wait = (ms: number) => act(() => vi.advanceTimersByTimeAsync(ms));
+  const press = async (name: string) => {
+    fireEvent.click(screen.getByRole("button", { name }));
+    await wait(0);
+  };
+
+  beforeEach(() => {
+    vi.useFakeTimers();
+    plays.length = 0;
+    const first = new MutableAudio() as unknown as HTMLAudioElement;
+    prepared({ kind: "audio", urls: ["https://example.test/a.mp3"], first });
+  });
+  afterEach(() => vi.useRealTimers());
+
+  it("押した時点では無音で要素を使えるようにするだけで、1秒後に音を出して流す", async () => {
+    render(<ListeningPlayer setId="l1" playDelayMs={1000} />);
+    await wait(0);
+    expect(plays).toEqual([]);
+    await press("▶ 再生");
+    expect(plays).toEqual([true]);
+    await wait(999);
+    expect(plays).toEqual([true]);
+    await wait(1);
+    expect(plays).toEqual([true, false]);
+  });
+
+  it("聞き直せない設定で、待つ間に停止したら流さず、再生済みにもしない", async () => {
+    render(<ListeningPlayer setId="l1" allowReplay={false} playDelayMs={1000} />);
+    await wait(0);
+    await press("▶ 再生");
+    await wait(500);
+    await press("停止");
+    await wait(2000);
+    expect(plays).toEqual([true]);
+    expect((screen.getByRole("button", { name: "▶ 再生" }) as HTMLButtonElement).disabled).toBe(false);
+  });
+
+  it("待つ間に次の問題へ移ったら流さない", async () => {
+    const view = render(<ListeningPlayer setId="l1" playDelayMs={1000} />);
+    await wait(0);
+    await press("▶ 再生");
+    view.unmount();
+    await wait(2000);
+    expect(plays).toEqual([true]);
+  });
+});
