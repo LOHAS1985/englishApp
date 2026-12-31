@@ -1,6 +1,8 @@
 import type { Example, Item, Section, Table } from "../../content/grammarBook/types";
 import PronounceButton from "../wordbook/PronounceButton";
 import RichText, { Inline } from "./RichText";
+import { setSaved, useSavedItems } from "./savedItems";
+import type { SavedItemRef } from "../../api/grammarBook";
 
 function ExampleView({ example }: { example: Example }) {
   return (
@@ -51,10 +53,32 @@ function TableView({ table }: { table: Table }) {
   );
 }
 
-function ItemView({ item, no }: { item: Item; no: number }) {
+/** 項目を保存する・外すボタン。押すとすぐ切り替わる */
+export function SaveButton({ item }: { item: SavedItemRef }) {
+  const { isSaved } = useSavedItems();
+  const saved = isSaved(item);
+  return (
+    <button
+      type="button"
+      aria-pressed={saved}
+      aria-label={`「${item.heading}」を保存`}
+      onClick={() => void setSaved(item, !saved)}
+      className={`shrink-0 rounded border px-3 py-1.5 text-xs font-semibold transition-colors ${
+        saved ? "border-[#e6b800] bg-[#fff6cc] text-slate-900" : "border-slate-300 bg-white text-slate-600 hover:bg-slate-100"
+      }`}
+    >
+      {saved ? "★ 保存済み" : "☆ 保存"}
+    </button>
+  );
+}
+
+export function ItemView({ item, label, saveRef }: { item: Item; label: string; saveRef: SavedItemRef }) {
   return (
     <article className="rounded-lg border border-slate-200 bg-white p-5">
-      <p className="text-xs font-semibold text-[#2463a8]">項目 {no}</p>
+      <div className="flex items-start justify-between gap-3">
+        <p className="text-xs font-semibold text-[#2463a8]">{label}</p>
+        <SaveButton item={saveRef} />
+      </div>
       <h3 className="mt-0.5 text-base font-semibold text-slate-900">{item.heading}</h3>
       <RichText text={item.explanation} className="mt-2 text-sm text-slate-700" />
       {item.table && <TableView table={item.table} />}
@@ -85,6 +109,7 @@ function ItemView({ item, no }: { item: Item; no: number }) {
  * 続きのページには、どの節の続きかが分かるように題名を「(続き)」付きで出す。
  */
 export function SectionPage({
+  chapterId,
   section,
   items,
   showIntro,
@@ -92,6 +117,7 @@ export function SectionPage({
   continued,
   startNo,
 }: {
+  chapterId: string;
   section: Section;
   items: Item[];
   showIntro: boolean;
@@ -108,7 +134,12 @@ export function SectionPage({
       </h2>
       {showIntro && <RichText text={section.intro} className="text-sm text-slate-600" />}
       {items.map((item, i) => (
-        <ItemView key={i} item={item} no={startNo + i + 1} />
+        <ItemView
+          key={item.heading}
+          item={item}
+          label={`項目 ${startNo + i + 1}`}
+          saveRef={{ chapterId, sectionId: section.id, heading: item.heading }}
+        />
       ))}
       {showExamNote && section.examNote && (
         <div className="rounded-md border border-[#8fae4e] bg-[#f2f7ea] px-4 py-3">

@@ -8,6 +8,10 @@ import GrammarBook from "./GrammarBook";
 import { loadChapter } from "./loadChapter";
 
 vi.mock("../../shared/components/Header", () => ({ default: () => null }));
+vi.mock("../../api/grammarBook", () => ({
+  fetchSavedItems: vi.fn(async () => []),
+  putSavedItem: vi.fn(async () => {}),
+}));
 vi.mock("./loadChapter", () => ({
   loadChapter: vi.fn(async () => null),
   hasChapter: (id: string) => id === "relative" || id === "tense",
@@ -49,7 +53,7 @@ describe("文法の教科書の目次", () => {
     renderBook();
 
     expect(screen.getAllByRole("listitem")).toHaveLength(24);
-    const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href")).filter((h) => h?.startsWith("/grammar-book/"));
+    const hrefs = screen.getAllByRole("link").map((a) => a.getAttribute("href")).filter((h) => h?.startsWith("/grammar-book/") && h !== "/grammar-book/saved");
     // 先頭は「次に読む章」の帯(いちばん若い、読める章 = 時制)。そのあと目次の行
     expect(hrefs).toEqual(["/grammar-book/tense", "/grammar-book/tense", "/grammar-book/relative"]);
     // 目次の最初は「品詞と語形」、「文」は第2章

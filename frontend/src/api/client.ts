@@ -18,3 +18,4 @@ export * from "./minimalPairs";
 export * from "./dictation";
 export * from "./shadowing";
 export * from "./paraphrase";
+export * from "./grammarBook";
