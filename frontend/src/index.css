@@ -71,6 +71,10 @@ html[data-theme="dark"] .bg-amber-50 {
 html[data-theme="dark"] .border-amber-200 {
   border-color: #6b5a1e;
 }
+/* 教科書の「★ 保存済み」 */
+html[data-theme="dark"] .bg-\[\#fff6cc\] {
+  background-color: #3a3215;
+}
 /* 正解(緑)・不正解(赤)・選択中の薄い色 */
 html[data-theme="dark"] .bg-\[\#f2f7ea\],
 html[data-theme="dark"] .bg-\[\#f1f7e8\] {
