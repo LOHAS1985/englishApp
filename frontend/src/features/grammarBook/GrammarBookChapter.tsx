@@ -1,10 +1,11 @@
 import { useEffect, useState, type ReactNode } from "react";
 import Otter from "../../shared/components/Otter";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useParams, useSearchParams } from "react-router-dom";
 import { CHAPTERS, chapterById } from "../../content/grammarBook/chapters";
 import type { Chapter } from "../../content/grammarBook/types";
 import Header from "../../shared/components/Header";
 import { SectionPage } from "./BookParts";
+import { bookReturnState, readBookReturn, type BookReturn } from "./bookReturn";
 import ChapterQuiz from "./ChapterQuiz";
 import { loadProgress, setRead, toggleBookmark } from "./bookProgress";
 import { loadChapter } from "./loadChapter";
@@ -22,6 +23,8 @@ interface SearchTarget {
 export default function GrammarBookChapter() {
   const { chapterId = "" } = useParams();
   const [searchParams] = useSearchParams();
+  // 問題の解答後のリンクで来たときは、その問題へ戻るリンクを出す(章を移っても引き継ぐ)
+  const bookReturn = readBookReturn(useLocation().state);
   // 問題の解答後のリンクは ?point=(文法項目)を付ける。該当する節のページから開く
   const point = searchParams.get("point");
   // 検索結果のリンクは ?section=&item= を付ける。その項目のページから開く
@@ -68,6 +71,7 @@ export default function GrammarBookChapter() {
       chapter={chapter}
       point={point}
       target={target}
+      bookReturn={bookReturn}
       progress={progress}
       setProgress={setProgress}
       moved={moved}
@@ -90,6 +94,20 @@ function Shell({ children }: { children: ReactNode }) {
   );
 }
 
+/** 問題の解答後に来たとき、読み終えたらその問題へ戻るためのリンク(同じ問題・結果のまま続けられる) */
+function ReturnToQuestion({ bookReturn, className }: { bookReturn: BookReturn; className: string }) {
+  return (
+    <div className={className}>
+      <Link
+        to={bookReturn.path}
+        className="inline-block rounded border border-[#2463a8] bg-white px-4 py-2 text-sm font-semibold text-[#2463a8] hover:bg-slate-100"
+      >
+        ← {bookReturn.label}
+      </Link>
+    </div>
+  );
+}
+
 /** 検索結果から開いたときのページ。項目が分かればその項目のページ、無ければ節の最初のページ。該当が無ければ null */
 function searchTargetPage(pages: Page[], chapter: Chapter, target: SearchTarget): number | null {
   if (target.section === null) return null;
@@ -106,6 +124,7 @@ function ChapterReader({
   chapter,
   point,
   target,
+  bookReturn,
   progress,
   setProgress,
   moved,
@@ -114,12 +133,15 @@ function ChapterReader({
   chapter: Chapter;
   point: string | null;
   target: SearchTarget;
+  bookReturn: BookReturn | null;
   progress: ReturnType<typeof loadProgress>;
   setProgress: (p: ReturnType<typeof loadProgress>) => void;
   moved: { chapterId: string; index: number } | null;
   setMoved: (m: { chapterId: string; index: number }) => void;
 }) {
   const pages = buildPages(chapter);
+  // 別の章へ移っても、元の問題へ戻るリンクを残す
+  const carryReturn = bookReturn ? bookReturnState(bookReturn.path, bookReturn.label) : undefined;
   const highlightId = sectionForPoint(chapter, point);
   const highlightIndex = highlightId === null ? null : chapter.sections.findIndex((s) => s.id === highlightId);
   const bookmark = progress[chapter.id]?.bookmark;
@@ -152,6 +174,7 @@ function ChapterReader({
         <Link to="/grammar-book" className="text-sm text-[#2463a8] hover:underline">
           ← 文法の教科書へ戻る
         </Link>
+        {bookReturn && <ReturnToQuestion bookReturn={bookReturn} className="mt-3" />}
 
         <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2">
           <h1 className="font-bold text-2xl text-slate-900">
@@ -249,7 +272,7 @@ function ChapterReader({
                   {chapter.related.map((id, i) => (
                     <span key={id}>
                       {i > 0 && "、"}
-                      <Link to={`/grammar-book/${id}`} className="text-[#2463a8] hover:underline">
+                      <Link to={`/grammar-book/${id}`} state={carryReturn} className="text-[#2463a8] hover:underline">
                         {chapterById(id)?.title ?? id}
                       </Link>
                     </span>
@@ -300,17 +323,19 @@ function ChapterReader({
           </button>
         </nav>
 
+        {bookReturn && <ReturnToQuestion bookReturn={bookReturn} className="mt-6" />}
+
         {page.kind === "end" && (prevChapter || nextChapter) && (
           <div className="mt-8 flex justify-between gap-4 text-sm">
             {prevChapter ? (
-              <Link to={`/grammar-book/${prevChapter.id}`} className="text-[#2463a8] hover:underline">
+              <Link to={`/grammar-book/${prevChapter.id}`} state={carryReturn} className="text-[#2463a8] hover:underline">
                 ← 第{prevChapter.no}章 {prevChapter.title}
               </Link>
             ) : (
               <span />
             )}
             {nextChapter && (
-              <Link to={`/grammar-book/${nextChapter.id}`} className="text-right text-[#2463a8] hover:underline">
+              <Link to={`/grammar-book/${nextChapter.id}`} state={carryReturn} className="text-right text-[#2463a8] hover:underline">
                 第{nextChapter.no}章 {nextChapter.title} →
               </Link>
             )}

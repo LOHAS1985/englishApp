@@ -241,7 +241,8 @@ CLAUDE.md の要点の詳細。学習の方針を変えるときに読む。
   - 章は「導入 → 節ごと(項目は3つまでで1ページ)→ まとめ・確認問題」のページに分ける(`features/grammarBook/pages.ts`)。
   - 「ここまで読んだ(しおりを挟む)」でそのページにしおりを挟むと、次に開くとそこから始まり、目次の一覧に「しおり 4/12」と出す。
   - 読了・しおり・確認問題の最高得点は端末ごとにブラウザへ保存する(`features/grammarBook/bookProgress.ts`)。
-  - 文法の問題を解いたあと「この項目の解説を読む」で、問題の `point` に対応する章と節を開く(`content/grammarBook/pointRules.json` が point → 章を決める。語彙の問題・弱点分析の語彙は出さない)。
+  - 文法の問題を解いたあと「この項目の解説を読む」で、問題の `point` に対応する章と節を開く(`content/grammarBook/pointRules.json` が point → 章を決める。語彙の問題・弱点分析の語彙は出さない。ただし「語彙(動詞・語法)」のように語彙の名で付いていても、中身が語法・不可算・複合名詞・前置詞との結びつきの問題は、章に結びつける)。
+  - 教科書へ移ったら、章のページの上と下に「Part 5 の問題に戻る」を出す(`features/grammarBook/bookReturn.ts`。リンクの state で戻り先を渡し、章を移っても引き継ぐ)。戻ると、保存しておいた同じ問題・結果のまま続けられる(`shared/quizResume.ts`。30分以内)。
   - 内容の検査は `content/grammarBook/content.test.ts`(書き方の決まり・point の網羅・記号の偏り)。
   - 章を足すときは `chapters.ts` の一覧にも足す。内容の誤りを直したら版は PATCH を上げる。
 - **入力途中の下書きを残す**: ライティングの答案とスピーキングの文字起こしは、入力のたびにブラウザへ保存し(`shared/draft.ts`。機能ごとに1つ、3日で期限切れ)、次に開いたときに同じお題を出し直して続きから書けるようにする(`GET /api/writing/question` と `GET /api/speaking/question` の `resumeId`。出題の記録は前回に付いているので付け直さない)。採点して結果が出たら消す。

@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Chapter, Item } from "../../content/grammarBook/types";
+import { readBookReturn } from "./bookReturn";
 import GrammarBookChapter from "./GrammarBookChapter";
 import { resetSavedItemsForTest } from "./savedItems";
 
@@ -73,14 +74,20 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
-function renderAt(path: string) {
+function renderAt(path: string, state?: unknown) {
   render(
-    <MemoryRouter initialEntries={[path]}>
+    <MemoryRouter initialEntries={[{ pathname: path.split("?")[0], search: path.includes("?") ? "?" + path.split("?")[1] : "", state }]}>
       <Routes>
         <Route path="/grammar-book/:chapterId" element={<GrammarBookChapter />} />
       </Routes>
     </MemoryRouter>,
   );
+}
+
+/** 移り先の画面が受け取った戻り先(リンクが state を運んだかの確認用) */
+function CarriedState() {
+  const bookReturn = readBookReturn(useLocation().state);
+  return <p data-testid="carried">{bookReturn ? `${bookReturn.path}|${bookReturn.label}` : "none"}</p>;
 }
 
 const pageLabel = () => screen.getByLabelText("ページ").textContent;
@@ -266,5 +273,41 @@ describe("項目の保存", () => {
 
     await userEvent.click(button);
     expect(button.getAttribute("aria-pressed")).toBe("false");
+  });
+});
+
+describe("問題の解答後に来たとき、元の問題へ戻れる", () => {
+  it("戻り先を渡されると、ページの上と下に「Part 5 の問題に戻る」を出す", async () => {
+    renderAt("/grammar-book/relative", { bookReturn: { path: "/grammar?level=2", label: "Part 5 の問題に戻る" } });
+    await screen.findByRole("heading", { name: "第19章 関係詞" });
+
+    const links = screen.getAllByRole("link", { name: "← Part 5 の問題に戻る" });
+    expect(links).toHaveLength(2);
+    expect(links[0].getAttribute("href")).toBe("/grammar?level=2");
+  });
+
+  it("教科書から直接開いたとき(戻り先が無いとき)は出さない", async () => {
+    renderAt("/grammar-book/relative");
+    await screen.findByRole("heading", { name: "第19章 関係詞" });
+    expect(screen.queryByRole("link", { name: /問題に戻る/ })).toBeNull();
+  });
+
+  it("関連する章へ移っても、戻るリンクが残る", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter
+        initialEntries={[{ pathname: "/grammar-book/relative", state: { bookReturn: { path: "/grammar", label: "Part 5 の問題に戻る" } } }]}
+      >
+        <Routes>
+          <Route path="/grammar-book/preposition" element={<CarriedState />} />
+          <Route path="/grammar-book/:chapterId" element={<GrammarBookChapter />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    await screen.findByRole("heading", { name: "第19章 関係詞" });
+    await user.click(screen.getByRole("button", { name: "まとめ・確認問題(1問)" }));
+    await user.click(screen.getByRole("link", { name: "前置詞" }));
+    // 移り先の章の画面が受け取る state に、戻り先が入っている
+    expect(screen.getByTestId("carried").textContent).toBe("/grammar|Part 5 の問題に戻る");
   });
 });

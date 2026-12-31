@@ -14,5 +14,5 @@ export default function Grammar() {
     (exclude?: string | null) => fetchGrammarQuestion(exclude, review, level),
     [review, level],
   );
-  return <ChoiceQuiz fetchQuestion={fetchQuestion} submitAnswer={submitGrammarAnswer} bookLink />;
+  return <ChoiceQuiz fetchQuestion={fetchQuestion} submitAnswer={submitGrammarAnswer} bookLink returnLabel="Part 5 の問題に戻る" />;
 }

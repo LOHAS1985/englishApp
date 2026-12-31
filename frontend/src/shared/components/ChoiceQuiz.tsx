@@ -4,6 +4,7 @@ import { otterMoodFor } from "../otterMood";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { registerReadingWord, type GrammarQuestion, type GrammarAnswerResult } from "../../api/client";
 import { bookPath, chapterOf } from "../../content/grammarBook/chapterOf";
+import { bookReturnState } from "../../features/grammarBook/bookReturn";
 import { writtenChapterId } from "../../features/grammarBook/loadChapter";
 import { LETTERS, shuffle } from "../shuffle";
 import WordCapture from "../../features/wordbook/WordCapture";
@@ -51,10 +52,18 @@ interface ChoiceQuizProps {
   wordbookAdd?: boolean;
   /** 解答後に、文法の教科書の該当する節へのリンクを出す(文法の問題。語彙の point は品詞なので出さない) */
   bookLink?: boolean;
+  /** 教科書の画面に出す、この問題へ戻るリンクの文言(bookLink のときだけ使う) */
+  returnLabel?: string;
 }
 
 /** 短文の空所に4択で答える問題(文法・語彙)の共通画面。問題文と選択肢だけを表示する */
-export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = false, bookLink = false }: ChoiceQuizProps) {
+export default function ChoiceQuiz({
+  fetchQuestion,
+  submitAnswer,
+  wordbookAdd = false,
+  bookLink = false,
+  returnLabel = "問題に戻る",
+}: ChoiceQuizProps) {
   const navigate = useNavigate();
   const location = useLocation();
   /** 教科書から戻ったときに続きから出すための識別(画面の種類+?review・?level) */
@@ -136,6 +145,8 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
       // 教科書を見に行って戻ってきたときは、新しい問題を出さず、同じ問題(解答済みなら結果つき)から続ける
       const saved = bookLink ? loadQuizSnapshot(resumeKey) : null;
       if (saved) {
+        // 教科書のページで下まで読んでいても、戻ったら問題の先頭から見せる
+        scrollToQuestionTop();
         setCount(saved.count);
         setTally(saved.tally);
         setQuestion(saved.question);
@@ -385,6 +396,7 @@ export default function ChoiceQuiz({ fetchQuestion, submitAnswer, wordbookAdd = 
                     <p className="mt-3 text-sm">
                       <Link
                         to={bookPath(bookChapter, question.point)}
+                        state={bookReturnState(resumeKey, returnLabel)}
                         className="text-[#2463a8] hover:underline">
                         この項目の解説を読む →
                       </Link>

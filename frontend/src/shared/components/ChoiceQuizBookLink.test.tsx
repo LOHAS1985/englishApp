@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { GrammarAnswerResult, GrammarQuestion } from "../../api/client";
+import { readBookReturn } from "../../features/grammarBook/bookReturn";
 import ChoiceQuiz from "./ChoiceQuiz";
 
 vi.mock("./Header", () => ({ default: () => null }));
@@ -98,5 +99,38 @@ describe("教科書に移って戻ったとき", () => {
     expect(fetchQuestion).toHaveBeenCalledTimes(3); // 最初の出題・解答後の先読み・戻ったあとの先読み(表示は保存した同じ問題)
     expect(screen.getByText(/The man ____ called/)).toBeTruthy();
     sessionStorage.clear();
+  });
+});
+
+describe("教科書のリンクに、元の問題へ戻る情報を持たせる", () => {
+  it("リンクを押すと、教科書の画面へ今の問題画面(?level= つき)と戻るリンクの文言を渡す", async () => {
+    sessionStorage.clear();
+    function Book() {
+      const bookReturn = readBookReturn(useLocation().state);
+      return <p data-testid="book">{bookReturn ? `${bookReturn.path}|${bookReturn.label}` : "none"}</p>;
+    }
+    render(
+      <MemoryRouter initialEntries={["/grammar?level=2"]}>
+        <Routes>
+          <Route
+            path="/grammar"
+            element={
+              <ChoiceQuiz
+                fetchQuestion={async () => question("関係代名詞(主格・人)")}
+                submitAnswer={async () => result}
+                bookLink
+                returnLabel="Part 5 の問題に戻る"
+              />
+            }
+          />
+          <Route path="/grammar-book/:chapterId" element={<Book />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    await screen.findByText(/The man ____ called/);
+    const user = userEvent.setup();
+    await user.keyboard("1");
+    await user.click(await screen.findByRole("link", { name: "この項目の解説を読む →" }));
+    expect(screen.getByTestId("book").textContent).toBe("/grammar?level=2|Part 5 の問題に戻る");
   });
 });

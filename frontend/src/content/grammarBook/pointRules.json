@@ -1,9 +1,15 @@
 {
-  "_doc": "問題の point(文法項目)から教科書の章を決める規則。上から順に、point に keyword が含まれる最初の規則を使う。chapter が null の項目は、教科書の範囲外(語彙)でリンクを出さない。章の ID は chapters.ts。",
+  "_doc": "問題の point(文法項目)から教科書の章を決める規則。上から順に、point に keyword が含まれる最初の規則を使う。chapter が null の項目は、教科書の範囲外(語彙)でリンクを出さない。「語彙(動詞・語法)」のように語彙の名で付いていても、中身が文法の語法・不可算・複合名詞などのものは、「語彙」より前の規則で章に結びつける。章の ID は chapters.ts。",
   "rules": [
     { "keyword": "前置詞と接続詞", "chapter": "conjunction" },
     { "keyword": "紛らわしい", "chapter": "parts-of-speech" },
     { "keyword": "品詞", "chapter": "parts-of-speech" },
+    { "keyword": "動詞・語法", "chapter": "verb" },
+    { "keyword": "動詞・自動詞と他動詞", "chapter": "verb" },
+    { "keyword": "名詞・不可算", "chapter": "noun" },
+    { "keyword": "名詞・複合名詞", "chapter": "noun" },
+    { "keyword": "形容詞・語法", "chapter": "adjective" },
+    { "keyword": "形容詞・前置詞との結びつき", "chapter": "adjective" },
     { "keyword": "語彙", "chapter": null },
     { "keyword": "コロケーション", "chapter": null },
     { "keyword": "群動詞", "chapter": null },

@@ -33,6 +33,15 @@ describe("問題の point から教科書の章を決める", () => {
     expect(chapterOf("動詞の形(受動態)")).toBe("voice");
   });
 
+  it("語彙の名で付いていても、中身が文法(語法・不可算・複合名詞・前置詞との結びつき)のものは章に結びつく", () => {
+    expect(chapterOf("語彙(動詞・語法)")).toBe("verb");
+    expect(chapterOf("語彙(動詞・自動詞と他動詞)")).toBe("verb");
+    expect(chapterOf("語彙(名詞・不可算)")).toBe("noun");
+    expect(chapterOf("語彙(名詞・複合名詞)")).toBe("noun");
+    expect(chapterOf("語彙(形容詞・語法)")).toBe("adjective");
+    expect(chapterOf("語彙(形容詞・前置詞との結びつき)")).toBe("adjective");
+  });
+
   it("語彙の問題や point が無い問題は、章を持たない", () => {
     expect(chapterOf("語彙(動詞)")).toBeNull();
     expect(chapterOf("名詞(コロケーション at short notice)")).toBeNull();
