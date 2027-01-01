@@ -17,6 +17,14 @@ SPEAKER_CHANGE_GAP_SECONDS = 0.45
 # TOEIC Part 2 の「Number N.」の前に置く解答時間
 ANSWER_GAP_SECONDS = 4.0
 NUMBER_LINE = re.compile(r"^Number \d+\.$")
+# Part 1・2 の応答の行「(A) ...」。文字と文を別に読み上げる。1行で読むと、後に続く語によって A が冠詞の「ア」になり、
+# 文字と文の間も約0.2秒しか空かない(2027-01-01 に利用者が指摘)
+LETTER_LINE = re.compile(r"^\(([A-D])\)\s+(.+)$")
+LETTER_ONLY = re.compile(r"^[A-D]\.$")
+# 文字の後に入れる無音。前後の読み上げに残る余白と合わせて、聞こえる間は約0.5秒になる
+LETTER_GAP_SECONDS = 0.4
+# 次の文字の前の無音。文字の後の間より長くしないと、文字が前の文に続いて聞こえる
+CHOICE_GAP_SECONDS = 0.7
 # TtsService は圧縮し直さずにつなぐので、mp3 の1ファイルごとの余白がそのまま残り、行の間が長くなる。
 # そのぶん(実測で1か所あたり約0.11秒)、無音を短く作る
 CONCAT_PADDING_SECONDS = 0.11
@@ -63,11 +71,11 @@ RETRY_WAITS = (1.0, 4.0)
 
 
 def line_cache_path(text: str, voice: str):
-    """どのセットにもある「Number N.」の音声を使い回すための置き場所。使い回さない行と、
+    """どのセットにもある「Number N.」と「A.」などの音声を使い回すための置き場所。使い回さない行と、
     環境変数 TTS_LINE_CACHE(置き場所のフォルダ。run-pregenerate.ps1 が実行ごとに作る)が無いときは None。
     本文の行は使い回さない(欠けた音声を作り直すときに、同じものが返らないように)"""
     folder = os.environ.get('TTS_LINE_CACHE')
-    if not folder or not NUMBER_LINE.match(text):
+    if not folder or not (NUMBER_LINE.match(text) or LETTER_ONLY.match(text)):
         return None
     key = hashlib.sha1(f'{voice}|{TTS_RATE}|{text}'.encode('utf-8')).hexdigest()
     return pathlib.Path(folder) / f'{key}.mp3'
@@ -320,6 +328,8 @@ def main():
         if tasks:
             if NUMBER_LINE.match(content):
                 gap = ANSWER_GAP_SECONDS
+            elif LETTER_LINE.match(content):
+                gap = CHOICE_GAP_SECONDS
             elif speaker is not None and speaker == prev_speaker:
                 gap = SAME_SPEAKER_GAP_SECONDS
             else:
@@ -328,11 +338,12 @@ def main():
             idx += 1
         prev_speaker = speaker
 
-        # TtsService がファイル名順に結合するので、桁をそろえる(_10 が _2 より前に来ないように)
-        out_name = f"{base_name}_{idx:03d}.mp3"
-        out_path = str(out_dir / out_name)
-        idx += 1
-        tasks.append((content, voice, out_path))
+        letter = LETTER_LINE.match(content)
+        pieces = [(f"{letter[1]}.", voice), (None, LETTER_GAP_SECONDS), (letter[2], voice)] if letter else [(content, voice)]
+        for piece, value in pieces:
+            # TtsService がファイル名順に結合するので、桁をそろえる(_10 が _2 より前に来ないように)
+            tasks.append((piece, value, str(out_dir / f"{base_name}_{idx:03d}.mp3")))
+            idx += 1
 
     async def run_all():
         if not dry_run:

@@ -3,12 +3,14 @@
 # 失敗したセットがあれば、置いていない分だけ続きから作り直す(最大3回)。
 # 結果は build/audio/run-<日時>.log と build/audio/LAST_RESULT.txt に残る。
 #
-# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload] [-Ids l1732] [-Workers 6]
+# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload] [-Ids l1732] [-Types toeic-part1,toeic-part2] [-Workers 6]
 # -Ids は指定したセットの音声を作り直して置き換える(音声の欠けなどを直すとき)
+# -Types は指定した種類の全セットを作り直して置き換える(読み上げ方を変えたとき)
 param(
   [int]$Limit = 0,
   [int]$Workers = 6,
   [string[]]$Ids = @(),
+  [string[]]$Types = @(),
   [switch]$NoUpload
 )
 $ErrorActionPreference = "Stop"
@@ -80,6 +82,7 @@ for ($pass = 1; $pass -le 3 -and $code -ne 0; $pass++) {
   if ($Limit -gt 0) { $pyArgs += @("--limit", $Limit) }
   if ($NoUpload) { $pyArgs += "--no-upload" }
   if ($Ids.Count -gt 0) { $pyArgs += @("--ids", ($Ids -join ","), "--force") }
+  if ($Types.Count -gt 0) { $pyArgs += @("--types", ($Types -join ","), "--force") }
   & python @pyArgs *> $null
   $code = $LASTEXITCODE
   if ($code -ne 0 -and $pass -lt 3) { Log "失敗があったので 2 分待って続きから作り直す"; Start-Sleep -Seconds 120 }

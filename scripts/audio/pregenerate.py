@@ -64,11 +64,12 @@ def release_tag(set_id):
     return f"audio-{n // 1000 + 1}"
 
 
-def all_set_ids():
+def all_set_ids(types=()):
     ids = []
     for f in sorted(QUESTIONS.glob("*.json")):
         for s in json.loads(f.read_text(encoding="utf-8")):
-            ids.append(s["id"])
+            if not types or s.get("type") in types:
+                ids.append(s["id"])
     return ids
 
 
@@ -174,6 +175,7 @@ def main():
     ap.add_argument("--workers", type=int, default=3, help="同時に作る数(多いと Microsoft に止められやすい)")
     ap.add_argument("--limit", type=int, default=0, help="先頭からこの数のセットだけ処理する(0 は全部)")
     ap.add_argument("--ids", default="", help="処理するセット ID をカンマ区切りで指定する")
+    ap.add_argument("--types", default="", help="処理する種類をカンマ区切りで指定する(例: toeic-part1,toeic-part2)")
     ap.add_argument("--no-upload", action="store_true", help="作るだけで、アップロードしない")
     ap.add_argument("--force", action="store_true", help="アップロード済みでも作り直して置き換える")
     ap.add_argument("--log-file", default="", help="ログをこのファイルにも追記する(UTF-8)")
@@ -181,7 +183,7 @@ def main():
     global LOG_FILE
     LOG_FILE = args.log_file or None
 
-    ids = [i for i in args.ids.split(",") if i] or all_set_ids()
+    ids = [i for i in args.ids.split(",") if i] or all_set_ids([t for t in args.types.split(",") if t])
     if args.limit:
         ids = ids[: args.limit]
     state = load_state()

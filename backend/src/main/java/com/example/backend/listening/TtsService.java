@@ -40,8 +40,8 @@ public class TtsService {
   private final Counter ttsFailures;
   private final Timer ttsPollTimer;
 
-  /** 音声のキャッシュのキーに含める声の設定。generate_tts.py の TTS_RATE(既定 -10%)を変えたら、ここも変える */
-  static final String VOICE_PROFILE = "\n#voice:rate-10";
+  /** 音声のキャッシュのキーに含める声の設定。generate_tts.py の TTS_RATE(既定 -10%)や読み上げ方を変えたら、ここも変える */
+  static final String VOICE_PROFILE = "\n#voice:rate-10;letter-gap";
 
   /** 音声を作るスクリプトを待つ上限。edge-tts が応答しなくても、作成用のスレッドをいつまでも塞がない */
   static final Duration SCRIPT_TIMEOUT = Duration.ofSeconds(120);
