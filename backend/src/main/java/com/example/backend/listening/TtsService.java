@@ -266,7 +266,8 @@ public class TtsService {
       Files.writeString(listFile, sb.toString(), StandardOpenOption.TRUNCATE_EXISTING);
 
       ProcessBuilder ff = new ProcessBuilder("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", listFile.toString(),
-          "-c:a", "libmp3lame", "-q:a", "2", tempCombined.toString());
+          // 行も無音も同じ形式(24kHz モノラル 48kbps の mp3)なので、圧縮し直さずにつなぐ(速く、音も劣化しない)
+          "-c:a", "copy", tempCombined.toString());
       ff.directory(new File("."));
       ProcessResult ffResult;
       try {
