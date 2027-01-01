@@ -5,6 +5,7 @@ import asyncio
 import pathlib
 import re
 import argparse
+import hashlib
 import shutil
 import subprocess
 
@@ -35,7 +36,7 @@ def tts_concurrency() -> int:
     """1本の台本の中で、同時に読み上げる行の数。既定は1(Render の小さいサーバーでは ffmpeg を並べない)。
     音声の一括作成(run-pregenerate.ps1)は、環境変数 TTS_CONCURRENCY で増やす"""
     try:
-        return max(1, min(8, int(os.environ.get('TTS_CONCURRENCY', '1'))))
+        return max(1, min(12, int(os.environ.get('TTS_CONCURRENCY', '1'))))
     except ValueError:
         return 1
 
@@ -52,14 +53,50 @@ def make_silences(silences) -> None:
             print(f'[TTS TASK] skip silence (ffmpeg unavailable) -> {out_path}')
 
 
+# 1行の読み上げに失敗したときに、もう一度頼むまでの待ち時間(秒)。同時に頼む数が多いと、一時的に断られることがある。
+# セット全体を作り直すより速い
+RETRY_WAITS = (1.0, 4.0)
+
+
+def line_cache_path(text: str, voice: str):
+    """どのセットにもある「Number N.」の音声を使い回すための置き場所。使い回さない行と、
+    環境変数 TTS_LINE_CACHE(置き場所のフォルダ。run-pregenerate.ps1 が実行ごとに作る)が無いときは None。
+    本文の行は使い回さない(欠けた音声を作り直すときに、同じものが返らないように)"""
+    folder = os.environ.get('TTS_LINE_CACHE')
+    if not folder or not NUMBER_LINE.match(text):
+        return None
+    key = hashlib.sha1(f'{voice}|{TTS_RATE}|{text}'.encode('utf-8')).hexdigest()
+    return pathlib.Path(folder) / f'{key}.mp3'
+
+
 async def synth(text: str, voice: str, out_path: str):
+    cached = line_cache_path(text, voice)
+    if cached and cached.exists():
+        shutil.copyfile(cached, out_path)
+        return
     try:
         import edge_tts
     except Exception:
         raise RuntimeError('edge-tts not installed. Run: pip install edge-tts')
-    communicate = edge_tts.Communicate(text, voice, rate=TTS_RATE)
-    await communicate.save(out_path)
+    for wait in (*RETRY_WAITS, None):
+        try:
+            await edge_tts.Communicate(text, voice, rate=TTS_RATE).save(out_path)
+            break
+        except Exception as e:
+            if wait is None:
+                raise
+            print(f'[TTS TASK] retry in {wait}s: {e}')
+            await asyncio.sleep(wait)
     await asyncio.to_thread(trim_edge_silence, out_path)
+    if cached:
+        # 同時に動くほかの処理が、書きかけを読まないように、書き終えてから名前を変える
+        cached.parent.mkdir(parents=True, exist_ok=True)
+        partial = cached.with_name(f'{cached.stem}.{os.getpid()}.tmp')
+        shutil.copyfile(out_path, partial)
+        try:
+            os.replace(partial, cached)
+        except OSError:
+            partial.unlink(missing_ok=True)
 
 
 # edge-tts は各行の前に約0.2秒、後に約0.9秒の無音を入れる。残すと行間が設定値より約1秒長くなり、

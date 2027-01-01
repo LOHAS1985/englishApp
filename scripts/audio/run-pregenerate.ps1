@@ -3,10 +3,11 @@
 # 失敗したセットがあれば、置いていない分だけ続きから作り直す(最大3回)。
 # 結果は build/audio/run-<日時>.log と build/audio/LAST_RESULT.txt に残る。
 #
-# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload] [-Ids l1732]
+# 使い方: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audio/run-pregenerate.ps1 [-Limit 3] [-NoUpload] [-Ids l1732] [-Workers 6]
 # -Ids は指定したセットの音声を作り直して置き換える(音声の欠けなどを直すとき)
 param(
   [int]$Limit = 0,
+  [int]$Workers = 6,
   [string[]]$Ids = @(),
   [switch]$NoUpload
 )
@@ -38,7 +39,11 @@ $env:GEMINI_API_KEY = "dummy"
 $env:ACCESS_LOG_KEY = "dummy-access-log-key-0123456789"
 $env:PYTHONIOENCODING = "utf-8"
 # 1セットの中の行を同時に読み上げる数(backend が呼ぶ generate_tts.py に引き継がれる)。Microsoft に止められるときは 1 にする
-if (-not $env:TTS_CONCURRENCY) { $env:TTS_CONCURRENCY = "4" }
+if (-not $env:TTS_CONCURRENCY) { $env:TTS_CONCURRENCY = "6" }
+# 同時に作るセットの数(backend 側の上限も合わせる)。Microsoft に止められるときは -Workers 3 のように減らす
+$env:TTS_WORKERS = "$Workers"
+# 「Number N.」の音声は、この実行の中で使い回す
+$env:TTS_LINE_CACHE = Join-Path $workDir ("lines-" + (Get-Date -Format "yyyyMMdd-HHmmss"))
 
 function Test-Backend {
   try { return (Invoke-WebRequest "http://localhost:8080/health" -UseBasicParsing -TimeoutSec 3).StatusCode -eq 200 } catch { return $false }
@@ -69,7 +74,9 @@ $code = 1
 for ($pass = 1; $pass -le 3 -and $code -ne 0; $pass++) {
   Log "作成 $pass 回目"
   # Python は自分でログファイル(UTF-8)に書く。出力を PowerShell に通すと文字化けするので、画面には出さない
-  $pyArgs = @("scripts/audio/pregenerate.py", "--log-file", $log)
+  # 失敗があった後の作り直しは、同時に作る数を減らす
+  $passWorkers = if ($pass -eq 1) { $Workers } else { [Math]::Min($Workers, 2) }
+  $pyArgs = @("scripts/audio/pregenerate.py", "--log-file", $log, "--workers", $passWorkers)
   if ($Limit -gt 0) { $pyArgs += @("--limit", $Limit) }
   if ($NoUpload) { $pyArgs += "--no-upload" }
   if ($Ids.Count -gt 0) { $pyArgs += @("--ids", ($Ids -join ","), "--force") }
@@ -79,6 +86,7 @@ for ($pass = 1; $pass -le 3 -and $code -ne 0; $pass++) {
 }
 
 if ($backend) { taskkill /PID $backend.Id /T /F | Out-Null; Log "バックエンドを止めた" }
+if (Test-Path $env:TTS_LINE_CACHE) { Remove-Item -Recurse -Force $env:TTS_LINE_CACHE -ErrorAction SilentlyContinue }
 
 $report = Join-Path $workDir "report.json"
 $summary = if (Test-Path $report) { Get-Content $report -Raw -Encoding UTF8 } else { "(report.json なし)" }
