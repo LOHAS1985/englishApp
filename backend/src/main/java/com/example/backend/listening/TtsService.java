@@ -52,8 +52,16 @@ public class TtsService {
   private final Map<String, CompletableFuture<Map<String, Object>>> inFlight = new ConcurrentHashMap<>();
 
   // Executor for offloading blocking TTS work so request threads are not blocked.
-  private final ExecutorService ttsExecutor = Executors
-      .newFixedThreadPool(Math.max(2, Runtime.getRuntime().availableProcessors() / 2));
+  private final ExecutorService ttsExecutor = Executors.newFixedThreadPool(
+      threadCount(System.getenv("TTS_WORKERS"), Runtime.getRuntime().availableProcessors()));
+
+  /** 同時に作る音声の数。既定はコア数の半分(2以上)。音声の一括作成(run-pregenerate.ps1)は環境変数 TTS_WORKERS で増やす */
+  static int threadCount(String configured, int processors) {
+    if (configured != null && configured.matches("[1-9]\\d?")) {
+      return Integer.parseInt(configured);
+    }
+    return Math.max(2, processors / 2);
+  }
 
   public TtsService(MeterRegistry meterRegistry) {
     this.meterRegistry = meterRegistry;
