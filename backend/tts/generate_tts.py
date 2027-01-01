@@ -17,12 +17,16 @@ SPEAKER_CHANGE_GAP_SECONDS = 0.45
 # TOEIC Part 2 の「Number N.」の前に置く解答時間
 ANSWER_GAP_SECONDS = 4.0
 NUMBER_LINE = re.compile(r"^Number \d+\.$")
+# TtsService は圧縮し直さずにつなぐので、mp3 の1ファイルごとの余白がそのまま残り、行の間が長くなる。
+# そのぶん(実測で1か所あたり約0.11秒)、無音を短く作る
+CONCAT_PADDING_SECONDS = 0.11
 
 
 def make_silence(seconds: float, out_path: str) -> bool:
     if not shutil.which('ffmpeg'):
         return False
-    rc = subprocess.run(['ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono', '-t', str(seconds),
+    rc = subprocess.run(['ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono',
+                         '-t', str(round(max(0.02, seconds - CONCAT_PADDING_SECONDS), 3)),
                          '-c:a', 'libmp3lame', '-b:a', '48k', out_path],
                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode
     return rc == 0
@@ -69,11 +73,12 @@ def line_cache_path(text: str, voice: str):
     return pathlib.Path(folder) / f'{key}.mp3'
 
 
-async def synth(text: str, voice: str, out_path: str):
+async def synth(text: str, voice: str, out_path: str) -> bool:
+    """1行を読み上げる。前後の無音をまだ切っていないときは True を返す(使い回した音声は切り落とし済み)"""
     cached = line_cache_path(text, voice)
     if cached and cached.exists():
         shutil.copyfile(cached, out_path)
-        return
+        return False
     try:
         import edge_tts
     except Exception:
@@ -87,16 +92,21 @@ async def synth(text: str, voice: str, out_path: str):
                 raise
             print(f'[TTS TASK] retry in {wait}s: {e}')
             await asyncio.sleep(wait)
-    await asyncio.to_thread(trim_edge_silence, out_path)
-    if cached:
-        # 同時に動くほかの処理が、書きかけを読まないように、書き終えてから名前を変える
-        cached.parent.mkdir(parents=True, exist_ok=True)
-        partial = cached.with_name(f'{cached.stem}.{os.getpid()}.tmp')
-        shutil.copyfile(out_path, partial)
-        try:
-            os.replace(partial, cached)
-        except OSError:
-            partial.unlink(missing_ok=True)
+    return True
+
+
+def store_line_cache(text: str, voice: str, out_path: str) -> None:
+    cached = line_cache_path(text, voice)
+    if not cached:
+        return
+    # 同時に動くほかの処理が、書きかけを読まないように、書き終えてから名前を変える
+    cached.parent.mkdir(parents=True, exist_ok=True)
+    partial = cached.with_name(f'{cached.stem}.{os.getpid()}.tmp')
+    shutil.copyfile(out_path, partial)
+    try:
+        os.replace(partial, cached)
+    except OSError:
+        partial.unlink(missing_ok=True)
 
 
 # edge-tts は各行の前に約0.2秒、後に約0.9秒の無音を入れる。残すと行間が設定値より約1秒長くなり、
@@ -106,9 +116,12 @@ EDGE_KEEP_SECONDS = 0.05
 SILENCE_THRESHOLD = '-50dB'
 
 
-def trim_edge_silence(path: str) -> None:
-    if not shutil.which('ffmpeg'):
-        return
+# ffmpeg 1回で切り落とす行の数。行ごとに ffmpeg を起動するより速い。増やしすぎると、Windows の
+# コマンドの長さの上限(約3万文字)を超える
+TRIM_BATCH = 10
+
+
+def trim_filter() -> str:
     trim = (f'silenceremove=start_periods=1:start_threshold={SILENCE_THRESHOLD}'
             f':start_silence={EDGE_KEEP_SECONDS}')
     # edge-tts は1行の中の文と文の間にも約1秒の無音を入れる。同じ話者の続きなので、行をまたぐ
@@ -117,16 +130,35 @@ def trim_edge_silence(path: str) -> None:
     cap = (f'silenceremove=stop_periods=-1:stop_threshold={SILENCE_THRESHOLD}'
            f':stop_duration={SAME_SPEAKER_GAP_SECONDS}:stop_silence={EDGE_KEEP_SECONDS}')
     # 末尾は逆再生して先頭として切る
-    af = f'{trim},areverse,{trim},areverse,{cap}'
-    tmp_path = path + '.trim.mp3'
-    rc = subprocess.run(['ffmpeg', '-y', '-i', path, '-af', af, '-ar', '24000', '-ac', '1',
-                         '-c:a', 'libmp3lame', '-b:a', '48k', tmp_path],
-                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode
-    if rc == 0 and os.path.getsize(tmp_path) > 0:
-        os.replace(tmp_path, path)
-    elif os.path.exists(tmp_path):
-        # 切り落としに失敗しても、元の音声はそのまま使う
-        os.remove(tmp_path)
+    return f'{trim},areverse,{trim},areverse,{cap}'
+
+
+def trim_edge_silences(paths) -> None:
+    """複数の行の前後の無音を、ffmpeg 1回でまとめて切り落とす(結果は1行ずつ切ったときと同じ)"""
+    if not paths or not shutil.which('ffmpeg'):
+        return
+    af = trim_filter()
+    command = ['ffmpeg', '-y']
+    for path in paths:
+        command += ['-i', path]
+    command += ['-filter_complex', ';'.join(f'[{i}:a]{af}[out{i}]' for i in range(len(paths)))]
+    for i, path in enumerate(paths):
+        command += ['-map', f'[out{i}]', '-ar', '24000', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k',
+                    path + '.trim.mp3']
+    rc = subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode
+    done = [os.path.exists(p + '.trim.mp3') and os.path.getsize(p + '.trim.mp3') > 0 for p in paths]
+    if rc == 0 and all(done):
+        for path in paths:
+            os.replace(path + '.trim.mp3', path)
+        return
+    for path in paths:
+        if os.path.exists(path + '.trim.mp3'):
+            os.remove(path + '.trim.mp3')
+    # まとめて切るのに失敗したら、1行ずつ切る(1行の不具合で、ほかの行まで切れないままにしない)
+    if len(paths) > 1:
+        for path in paths:
+            trim_edge_silences([path])
+    # 1行でも切れなければ、元の音声はそのまま使う
 
 
 def sanitize_filename(name: str) -> str:
@@ -308,6 +340,8 @@ def main():
 
         limit = asyncio.Semaphore(tts_concurrency())
 
+        untrimmed = []
+
         async def run_line(content, voice, out_path):
             async with limit:
                 print(f'[TTS TASK] -> {out_path} ({voice})')
@@ -321,10 +355,19 @@ def main():
                     except Exception:
                         pass
                 else:
-                    await synth(content, voice, out_path)
+                    if await synth(content, voice, out_path):
+                        untrimmed.append((content, voice, out_path))
 
         # 1行でも失敗したら例外にする(残りの行は asyncio.run が取り消す)
         await asyncio.gather(*(run_line(*task) for task in tasks if task[0] is not None))
+
+        async def run_trim(batch):
+            async with limit:
+                await asyncio.to_thread(trim_edge_silences, [out_path for _, _, out_path in batch])
+            for content, voice, out_path in batch:
+                store_line_cache(content, voice, out_path)
+
+        await asyncio.gather(*(run_trim(untrimmed[i:i + TRIM_BATCH]) for i in range(0, len(untrimmed), TRIM_BATCH)))
 
     asyncio.run(run_all())
 
