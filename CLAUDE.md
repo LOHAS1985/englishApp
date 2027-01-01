@@ -114,6 +114,7 @@
 - 外部API呼び出しは `XxxApiClient` に分離し、Controller から直接 HTTP を叩かない。
 - Controller は薄く保つ(入力受け取り・レスポンス整形のみ)。プロンプト組み立て・パース・保存は Service に置く(例: `ListeningService` / `TtsService`)。
 - **出題する問題は、リポジトリ内の問題集(`backend/src/main/resources/questions/<機能>/*.json`)に置くのを基本とする。** 実行時に AI で生成しない(出題が遅い・無料枠を消費する・再起動で消えるため)。AI をその場で使うのは、ライティング採点のように答えが毎回異なるものに限る。
+- **イディオムを足す作業(夜間の「イディオムの追加」を含む)は、先に利用者の追加候補 `data/idiom-candidates.txt` を処理する**([docs/idiom-candidates.md](docs/idiom-candidates.md))。
 - 問題集を追加したら、形式チェックのテスト(例: `GrammarQuestionBankTests`)も用意し、ID の重複・選択肢数・正解記号の偏りを CI で検出する。
 - API パスは `/api/<feature>/...`。履歴取得は `GET /api/<feature>/history` に統一する。
 

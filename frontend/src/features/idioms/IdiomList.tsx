@@ -5,6 +5,7 @@ import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
 import PronounceButton from "../wordbook/PronounceButton";
 import { COLOR_LABELS, COLOR_ORDER, FILTER_LABELS, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
+import IdiomCandidates from "./IdiomCandidates";
 import IdiomExample from "./IdiomExample";
 import { applyColor, colorOf, todayJst, type ProgressMap } from "./idiomProgress";
 import {
@@ -40,6 +41,7 @@ export default function IdiomList() {
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [progress, setProgress] = useState<ProgressMap>(new Map());
   const [notice, setNotice] = useState("");
+  const [showCandidates, setShowCandidates] = useState(false);
 
   const today = useMemo(() => todayJst(), []);
 
@@ -97,6 +99,23 @@ export default function IdiomList() {
 
   return (
     <FeatureShell title="イディオム一覧" back={{ to: "/idioms", label: "イディオム" }}>
+
+        {/* 開いたときだけサーバーから候補を読む */}
+        <div className="mb-4">
+          <button
+            type="button"
+            onClick={() => setShowCandidates((v) => !v)}
+            aria-expanded={showCandidates}
+            className="rounded border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 transition-colors"
+          >
+            追加候補 {showCandidates ? "▲" : "▼"}
+          </button>
+          {showCandidates && (
+            <div className="mt-2 rounded-lg border border-slate-200 bg-white p-4">
+              <IdiomCandidates />
+            </div>
+          )}
+        </div>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {FILTERS.map((f) => (

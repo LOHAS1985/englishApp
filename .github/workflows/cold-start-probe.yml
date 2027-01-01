@@ -1,5 +1,7 @@
 name: Measure cold start
 
+# 2027-01-01 から、測ったあと(サーバーが起きている間)にイディオムの追加候補も集める(docs/idiom-candidates.md)。
+
 # Render 無料プランが寝ている深夜に /health を1回だけ叩き、起きて応答するまでの待ち時間を記録する。
 # keep-alive は日本時間 6:00〜23:00 だけ動くので、23:15 ごろから朝まではサーバーが寝ている。
 # 1晩に1回、起こしてから約15分で再び寝るので、Render の無料枠(月750時間)の使用は月8時間ほど。
@@ -57,3 +59,36 @@ jobs:
           echo "$line"
           echo "$line" >> "$GITHUB_STEP_SUMMARY"
           [ "$code" = "200" ]
+
+  # 利用者が画面で入れた追加候補を data/idiom-candidates.txt に書き出す。4:20 ごろの「イディオムの追加」が読んで確かめる
+  collect-idiom-candidates:
+    needs: probe
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Write pending candidates
+        env:
+          API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
+          ACCESS_LOG_KEY: ${{ secrets.ACCESS_LOG_KEY }}
+        run: |
+          if [ -z "$API_BASE_URL" ] || [ -z "$ACCESS_LOG_KEY" ]; then
+            echo "secret VITE_API_BASE_URL か ACCESS_LOG_KEY が未設定"; exit 1
+          fi
+          curl -fsS --max-time 120 --retry 3 --retry-delay 20 --retry-all-errors \
+            -H "X-Access-Log-Key: $ACCESS_LOG_KEY" "${API_BASE_URL%/}/api/idiom-candidates/export" -o /tmp/candidates.json
+          mkdir -p data
+          jq -r '.[]' /tmp/candidates.json > data/idiom-candidates.txt
+      - name: Commit if changed
+        run: |
+          git add data/idiom-candidates.txt
+          if git diff --cached --quiet; then echo "変化なし"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$(TZ=Asia/Tokyo date +%Y%m%d) - chore(idioms): 追加候補を書き出す"
+          git push origin HEAD:main

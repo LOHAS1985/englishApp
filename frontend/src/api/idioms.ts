@@ -1,7 +1,7 @@
 /** イディオムの一覧。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
 import { fetchHistory } from "./common";
-import { getJson, jsonBody } from "./http";
+import { getJson, jsonBody, postJson, send } from "./http";
 import { enqueueAnswer } from "./outbox";
 
 // 一覧は画面に同梱している(src/generated/idioms.json。IdiomExportTests が書き出す)。4択の練習は語彙問題で行い、穴埋めは例文の **…** を空欄にする。
@@ -47,6 +47,23 @@ export function recordIdiomFill(idiomId: string, answer: string, durationSeconds
 /** 4択(日本語訳を選ぶ)の解答を記録する。answer は選んだ訳を持つイディオムの ID。送り方は穴埋めと同じ */
 export function recordIdiomChoice(idiomId: string, answer: string, durationSeconds: number) {
   enqueueAnswer("vocab", "/api/idioms/choice/answer", { idiomId, answer, durationSeconds }, []);
+}
+
+/** 追加候補(英語だけ)。夜間の作業が確かめて一覧に足す */
+export interface IdiomCandidate {
+  id: number;
+  phrase: string;
+  status: "PENDING" | "ADDED" | "REJECTED";
+  note: string | null;
+}
+
+export const fetchIdiomCandidates = () => getJson<IdiomCandidate[]>("/api/idiom-candidates", "追加候補の取得に失敗しました");
+
+export const addIdiomCandidate = (phrase: string) =>
+  postJson<IdiomCandidate>("/api/idiom-candidates", { phrase }, "候補の追加に失敗しました");
+
+export async function deleteIdiomCandidate(id: number) {
+  await send(`/api/idiom-candidates/${id}`, "削除に失敗しました", { method: "DELETE" });
 }
 
 export type IdiomColor = "NONE" | "RED" | "YELLOW" | "BLUE";

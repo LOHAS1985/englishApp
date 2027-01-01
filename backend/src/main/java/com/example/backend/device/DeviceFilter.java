@@ -40,6 +40,8 @@ public class DeviceFilter extends OncePerRequestFilter {
         || path.startsWith("/api/access-logs")
         || path.startsWith("/api/backup")
         || path.equals("/api/devices/register")
+        // 夜間に GitHub Actions が読む。端末の鍵ではなく ACCESS_LOG_KEY で守る(IdiomCandidateController)
+        || path.equals("/api/idiom-candidates/export")
         || !deviceService.enabled();
   }
 

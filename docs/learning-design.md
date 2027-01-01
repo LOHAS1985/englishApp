@@ -164,6 +164,7 @@ CLAUDE.md の要点の詳細。学習の方針を変えるときに読む。
   - サーバーも同じ規則で採点し直し、学習ログ(技能 vocab・形式 `idiom-fill`。経験値は単語帳の穴埋めと同じ 8)に残す。
   - `practice_records` と復習(間隔反復)には入れない。
   - 単語帳(`/wordbook`)とは別で、単語帳には登録しない。
+  - **利用者の追加候補(2027-01-01)**: イディオムを足す作業(夜間の「イディオムの追加」を含む)は、新しい語句を作る前に、`data/idiom-candidates.txt` の候補を [idiom-candidates.md](idiom-candidates.md) の手順で処理する。
   - イディオムを足すときは、一覧(`idioms-NNN.json`。水準 `difficulty` と、例文の `**…**` を忘れずに)だけに足す。文字どおりの意味の複合名詞(climate change・credit card のように、a・the を付けて一つの物や事を指す名詞)は単語帳で扱うので、イディオムには足さない。比喩の名詞句(a red herring・the bottom line など)はイディオムに足してよい。決めきれない語句は足さない(決まりは question-authoring.md の「単語帳とイディオムの分け方」)。4択・穴埋めは一覧から画面で作るので、`questions/vocab` に4択を足さない(2026-12-07 に削除済み。足すと通常の語彙問題に混ざる)。
   - 形式は `IdiomBankTests` が検査する
 - **物語(読書)**: `/stories`(`features/stories/`、サーバーは `story/`)。
