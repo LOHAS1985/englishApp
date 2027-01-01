@@ -1,5 +1,5 @@
 {
- "id": "r0480",
+ "id": "r0766",
  "paragraphs": [
   [
    {
@@ -59,36 +59,6 @@
       "label": "間接疑問文",
       "text": "how + S + V の語順",
       "chapter": "interrogative"
-     }
-    ]
-   },
-   {
-    "en": "Businesses, researchers, and charities likewise rely upon the results when they estimate demand or plan their activities.",
-    "pattern": "第1文型(SV)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Businesses, researchers, and charities likewise",
-      "ja": "企業・研究者・団体も同様に"
-     },
-     {
-      "role": "V",
-      "en": "rely",
-      "ja": "頼る"
-     },
-     {
-      "role": "M",
-      "en": "upon the results when they estimate demand or plan their activities.",
-      "ja": "需要推定や計画の時に結果に"
-     }
-    ],
-    "structure": "likewise は「同様に」。when 節。",
-    "ja": "企業や研究者や慈善団体も同じように、需要を見積もったり活動を計画したりするときにその結果に頼る。",
-    "points": [
-     {
-      "label": "rely upon",
-      "text": "「〜に頼る」。rely on より硬い",
-      "chapter": "preposition"
      }
     ]
    },
@@ -503,36 +473,6 @@
       "label": "why + S + V",
       "text": "「なぜ〜か」",
       "chapter": "interrogative"
-     }
-    ]
-   },
-   {
-    "en": "Strict guarantees that individual answers will not be passed to other agencies are equally important.",
-    "pattern": "第2文型(SVC)",
-    "chunks": [
-     {
-      "role": "S",
-      "en": "Strict guarantees that individual answers will not be passed to other agencies",
-      "ja": "回答が他機関に渡らないという保証も"
-     },
-     {
-      "role": "V",
-      "en": "are",
-      "ja": "〜である"
-     },
-     {
-      "role": "C",
-      "en": "equally important.",
-      "ja": "同じく重要"
-     }
-    ],
-    "structure": "that 節は guarantees の中身。equally important が補語。",
-    "ja": "個人の回答がほかの機関に渡らないという厳格な保証も同じく重要だ。",
-    "points": [
-     {
-      "label": "同格の that",
-      "text": "guarantees that …「〜という保証」",
-      "chapter": "conjunction"
      }
     ]
    },
