@@ -16,6 +16,7 @@ vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   loadIdioms: vi.fn(),
   fetchIdiomProgress: vi.fn(),
+  fetchMyIdioms: vi.fn(async () => []),
   fetchIdiomHistory: vi.fn(),
 }));
 

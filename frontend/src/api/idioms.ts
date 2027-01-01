@@ -1,7 +1,7 @@
-/** イディオムの一覧。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
+/** イディオムの一覧と、利用者が追加した語句の API。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
 import { fetchHistory } from "./common";
-import { getJson, jsonBody } from "./http";
+import { getJson, jsonBody, postJson, send } from "./http";
 import { enqueueAnswer } from "./outbox";
 
 // 一覧は画面に同梱している(src/generated/idioms.json。IdiomExportTests が書き出す)。4択の練習は語彙問題で行い、穴埋めは例文の **…** を空欄にする。
@@ -47,6 +47,24 @@ export function recordIdiomFill(idiomId: string, answer: string, durationSeconds
 /** 4択(日本語訳を選ぶ)の解答を記録する。answer は選んだ訳を持つイディオムの ID。送り方は穴埋めと同じ */
 export function recordIdiomChoice(idiomId: string, answer: string, durationSeconds: number) {
   enqueueAnswer("vocab", "/api/idioms/choice/answer", { idiomId, answer, durationSeconds }, []);
+}
+
+/** 利用者が追加する語句。example は、空欄にする部分を **…** で囲む(例文なしは空文字) */
+export interface NewIdiom {
+  phrase: string;
+  meaningJa: string;
+  example: string;
+  exampleJa: string;
+}
+
+/** 利用者が追加した語句(追加した順)。同梱の一覧とは別に、サーバーから取る */
+export const fetchMyIdioms = () =>
+  getJson<Idiom[]>("/api/idioms/mine", "追加したイディオムの取得に失敗しました", undefined, undefined, { background: true });
+
+export const addMyIdiom = (idiom: NewIdiom) => postJson<Idiom>("/api/idioms/mine", idiom, "イディオムの追加に失敗しました");
+
+export async function deleteMyIdiom(id: string) {
+  await send(`/api/idioms/mine/${id}`, "削除に失敗しました", { method: "DELETE" });
 }
 
 export type IdiomColor = "NONE" | "RED" | "YELLOW" | "BLUE";

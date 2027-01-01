@@ -1,4 +1,5 @@
 import type { Idiom, IdiomColor, IdiomProgress } from "../../api/client";
+import { isOwnIdiom } from "./idiomRules";
 
 export type ProgressMap = ReadonlyMap<string, IdiomProgress>;
 
@@ -86,7 +87,8 @@ function weighted<T>(items: T[], weight: (t: T) => number, random: () => number)
 }
 
 /**
- * 次に出すイディオム。選び方は単語帳(サーバーの WordbookPicker)と同じ:
+ * 次に出すイディオム。追加した語句でまだ出していないものがあれば、それを先に出す(同梱の千語以上に埋もれないように)。
+ * ほかの選び方は単語帳(サーバーの WordbookPicker)と同じ:
  * 無色のものと、復習日が来た色付きのものの両方があれば 9:1 で無色を先に(無色の中では未出題を一様に、無ければ最後に出したのが古い順)。
  * 片方だけならその方。無ければ色付きの未出題(青は後回し)、それも無ければ色の重みで選ぶ。
  * ホームに戻るまでに出したもの(seen)は出さない。出せるものが無ければ null
@@ -100,6 +102,8 @@ export function pickIdiom(
 ): Idiom | null {
   const pool = list.filter((i) => !seen.has(i.id));
   if (pool.length === 0) return null;
+  const added = pool.filter((i) => isOwnIdiom(i) && isUnseen(progress.get(i.id)));
+  if (added.length > 0) return added[Math.floor(random() * added.length)];
   const color = (i: Idiom) => colorOf(progress, i.id);
   const uncolored = pool.filter((i) => color(i) === "NONE");
   const dueColored = pool.filter((i) => color(i) !== "NONE" && isDue(progress.get(i.id), today));

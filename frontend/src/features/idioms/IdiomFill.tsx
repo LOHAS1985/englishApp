@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { loadIdioms, recordIdiomFill, type Idiom } from "../../api/client";
+import { recordIdiomFill, type Idiom } from "../../api/client";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
@@ -13,9 +13,10 @@ import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { COLOR_ORDER, LEVEL_LABELS } from "../wordbook/wordbookRules";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import IdiomResultPanel from "./IdiomResultPanel";
+import { loadWithMine } from "./loadWithMine";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
-import { blankOf, fillHint, isFillCorrect, splitAtBlank } from "./idiomRules";
+import { blankOf, fillHint, hasBlank, isFillCorrect, splitAtBlank } from "./idiomRules";
 import { useAutoNext } from "../../shared/autoNext";
 import { scrollToQuestionTop } from "../../shared/scroll";
 import { pronounce } from "../wordbook/pronounce";
@@ -74,9 +75,11 @@ export default function IdiomFill() {
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([loadIdioms(), idiomProgress.load()])
-      .then(([list]) => {
+    Promise.all([loadWithMine(), idiomProgress.load()])
+      .then(([all]) => {
         if (cancelled) return;
+        // 例文の無い語句(追加した語句)は穴埋めにできない
+        const list = all.filter(hasBlank);
         setIdioms(list);
         show(list);
       })

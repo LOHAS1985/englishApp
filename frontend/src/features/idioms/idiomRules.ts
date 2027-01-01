@@ -1,6 +1,10 @@
 import type { Idiom, IdiomColor, IdiomProgress } from "../../api/client";
+import { irregularBases, regularBases } from "../dictionary/forms";
 
 export const ALL = "all";
+
+/** 利用者が追加した語句か(ID の頭が u。同梱の一覧は i) */
+export const isOwnIdiom = (idiom: Idiom) => idiom.id.startsWith("u");
 
 /** 語句・意味・例文のどれかに検索語(前後の空白を除き、大文字小文字は区別しない)を含むか */
 function matchesQuery(idiom: Idiom, query: string): boolean {
@@ -55,6 +59,32 @@ export function splitAtBlank(example: string): { before: string; after: string }
   const m = /\*\*(.+?)\*\*/.exec(example);
   if (!m) return { before: example, after: "" };
   return { before: example.slice(0, m.index), after: example.slice(m.index + m[0].length) };
+}
+
+/** 穴埋めに出せるか(例文に空欄の印がある。追加した語句は例文が無いことがある) */
+export const hasBlank = (idiom: Idiom) => /\*\*(.+?)\*\*/.test(idiom.example);
+
+/**
+ * 入力した例文の中から語句(came up with のような活用した形も)を探して、**…** で囲む。
+ * すでに囲んであればそのまま、例文が空なら空文字。見つからなければ null
+ */
+export function markPhrase(example: string, phrase: string): string | null {
+  const text = example.trim();
+  if (!text || /\*\*(.+?)\*\*/.test(text)) return text;
+  const target = normalizeAnswer(phrase);
+  const length = target.split(" ").length;
+  const words = [...text.matchAll(/[A-Za-z'’-]+/g)];
+  for (let i = 0; i + length <= words.length; i++) {
+    const last = words[i + length - 1]!;
+    const start = words[i]!.index;
+    const end = last.index + last[0].length;
+    const span = text.slice(start, end);
+    const term = normalizeAnswer(span);
+    if (term === target || irregularBases(term).includes(target) || regularBases(term).includes(target)) {
+      return `${text.slice(0, start)}**${span}**${text.slice(end)}`;
+    }
+  }
+  return null;
 }
 
 /** 答えの比べ方。大文字小文字・余分な空白・アポストロフィの種類は区別しない(サーバーの Idiom.normalize と同じ) */
@@ -126,10 +156,13 @@ export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => n
   const usable = (i: Idiom) => i.id !== answer.id && i.meaningJa !== answer.meaningJa;
   const shuffle = <T,>(a: T[]) => [...a].sort(() => random() - 0.5);
   const candidates = list.filter(usable);
-  const ordered = [
-    ...shuffle(candidates.filter((i) => i.category === answer.category)),
-    ...shuffle(candidates.filter((i) => i.category !== answer.category)),
-  ];
+  // 追加した語句は種類が無い(「自分で追加」どうしを誤答に並べると、毎回同じ顔ぶれになる)ので、全体から選ぶ
+  const ordered = isOwnIdiom(answer)
+    ? shuffle(candidates)
+    : [
+        ...shuffle(candidates.filter((i) => i.category === answer.category)),
+        ...shuffle(candidates.filter((i) => i.category !== answer.category)),
+      ];
   const wrong: Idiom[] = [];
   for (const i of ordered) {
     if (wrong.length === 3) break;

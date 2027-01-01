@@ -1,10 +1,19 @@
 import { useEffect, useMemo, useState } from "react";
-import { fetchIdiomProgress, loadIdioms, setIdiomColor, type Idiom, type IdiomColor } from "../../api/client";
+import {
+  deleteMyIdiom,
+  fetchIdiomProgress,
+  fetchMyIdioms,
+  loadIdioms,
+  setIdiomColor,
+  type Idiom,
+  type IdiomColor,
+} from "../../api/client";
 import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
 import PronounceButton from "../wordbook/PronounceButton";
 import { COLOR_LABELS, COLOR_ORDER, FILTER_LABELS, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
+import IdiomAddForm from "./IdiomAddForm";
 import IdiomExample from "./IdiomExample";
 import { applyColor, colorOf, todayJst, type ProgressMap } from "./idiomProgress";
 import {
@@ -12,6 +21,7 @@ import {
   DIFFICULTIES,
   distinct,
   filterIdioms,
+  isOwnIdiom,
   matchesIdiomFilter,
   plainExample,
   sortIdioms,
@@ -29,7 +39,9 @@ const filterLabel = (f: IdiomFilter) => (f === "ALL" || f === "DUE" || f === "UN
  * 試験・場面、種類、水準の絞り込み、並べ替え、色の付け替えができる。50個ずつ出す。
  */
 export default function IdiomList() {
-  const [idioms, setIdioms] = useState<Idiom[] | null>(null);
+  const [bundled, setBundled] = useState<Idiom[] | null>(null);
+  const [mine, setMine] = useState<Idiom[]>([]);
+  const [adding, setAdding] = useState(false);
   const [error, setError] = useState("");
   const [filter, setFilter] = useState<IdiomFilter>("ALL");
   const [query, setQuery] = useState("");
@@ -57,12 +69,50 @@ export default function IdiomList() {
   useEffect(() => {
     let cancelled = false;
     loadIdioms()
-      .then((list) => !cancelled && setIdioms(list))
+      .then((list) => !cancelled && setBundled(list))
       .catch((e) => !cancelled && setError(messageOf(e, "イディオムの一覧を読み込めませんでした")));
     return () => {
       cancelled = true;
     };
   }, []);
+
+  // 追加した語句は後から足す(サーバーが起動中でも、同梱の一覧はすぐ出す)
+  useEffect(() => {
+    let cancelled = false;
+    fetchMyIdioms()
+      .then((list) => !cancelled && setMine((added) => [...list, ...added.filter((a) => !list.some((i) => i.id === a.id))]))
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const idioms = useMemo(() => (bundled ? [...bundled, ...mine] : null), [bundled, mine]);
+
+  const added = (idiom: Idiom) => {
+    setMine((list) => [...list, idiom]);
+    setAdding(false);
+    // 追加した語句が見えるように、追加分だけに絞る
+    setFilter("ALL");
+    setQuery("");
+    setLevel(ALL);
+    setDifficulty(ALL);
+    setCategory(idiom.category);
+    setVisible(PAGE_SIZE);
+    setNotice(`「${idiom.phrase}」を追加しました`);
+  };
+
+  const remove = (idiom: Idiom) => {
+    if (!window.confirm(`「${idiom.phrase}」を削除しますか?`)) return;
+    deleteMyIdiom(idiom.id)
+      .then(() => {
+        setMine((list) => list.filter((i) => i.id !== idiom.id));
+        // 最後の1つを消すと「自分で追加」の選択肢が無くなるので、絞り込みを戻す
+        if (mine.length <= 1) setCategory(ALL);
+        setNotice(`「${idiom.phrase}」を削除しました`);
+      })
+      .catch((e) => setNotice(messageOf(e, "削除に失敗しました")));
+  };
 
   const changeColor = (id: string, next: IdiomColor) => {
     const previous = colorOf(progress, id);
@@ -97,6 +147,22 @@ export default function IdiomList() {
 
   return (
     <FeatureShell title="イディオム一覧" back={{ to: "/idioms", label: "イディオム" }}>
+
+        <div className="mb-4">
+          {adding ? (
+            <div className="rounded-lg border border-slate-200 bg-white p-4">
+              <IdiomAddForm onAdded={added} onCancel={() => setAdding(false)} />
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setAdding(true)}
+              className="rounded bg-[#16233d] px-4 py-2 text-sm font-semibold text-white hover:bg-[#23365c] transition-colors"
+            >
+              イディオムを追加
+            </button>
+          )}
+        </div>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {FILTERS.map((f) => (
@@ -205,6 +271,7 @@ export default function IdiomList() {
               progress={progress}
               today={today}
               onChangeColor={(c) => changeColor(idiom.id, c)}
+              onDelete={isOwnIdiom(idiom) ? () => remove(idiom) : undefined}
             />
           ))}
         </ul>
@@ -227,11 +294,14 @@ function IdiomRow({
   progress,
   today,
   onChangeColor,
+  onDelete,
 }: {
   idiom: Idiom;
   progress: ProgressMap;
   today: string;
   onChangeColor: (color: IdiomColor) => void;
+  /** 追加した語句だけに付く */
+  onDelete?: () => void;
 }) {
   const p = progress.get(idiom.id);
   const asked = p?.timesAsked ?? 0;
@@ -245,15 +315,17 @@ function IdiomRow({
             <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
           </p>
           <p className="text-sm text-slate-700">{idiom.meaningJa}</p>
-          <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
-            <div className="flex-1">
-              <IdiomExample example={idiom.example} />
-              <p className="text-slate-400">{idiom.exampleJa}</p>
+          {idiom.example && (
+            <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
+              <div className="flex-1">
+                <IdiomExample example={idiom.example} />
+                <p className="text-slate-400">{idiom.exampleJa}</p>
+              </div>
+              <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
             </div>
-            <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
-          </div>
+          )}
           <p className="text-xs text-slate-400 mt-1">
-            {idiom.category}・{idiom.level}
+            {onDelete ? idiom.category : `${idiom.category}・${idiom.level}`}
           </p>
           <p className="text-xs text-slate-400 mt-2">
             {asked === 0
@@ -261,7 +333,14 @@ function IdiomRow({
               : `出題 ${asked}回・正解 ${p?.timesCorrect ?? 0}回・次の復習 ${dueLabel(p?.nextDueDate ?? null, today)}`}
           </p>
         </div>
-        <ColorButtons value={colorOf(progress, idiom.id)} onChange={onChangeColor} />
+        <div className="flex flex-col items-end gap-2">
+          <ColorButtons value={colorOf(progress, idiom.id)} onChange={onChangeColor} />
+          {onDelete && (
+            <button type="button" onClick={onDelete} className="text-xs text-[#c0392b] hover:underline">
+              削除
+            </button>
+          )}
+        </div>
       </div>
     </li>
   );

@@ -16,13 +16,13 @@ public class IdiomHistoryService {
   static final List<String> ITEM_TYPES = List.of(IdiomController.ITEM_TYPE, "idiom-choice");
 
   private final StudyLogRepository studyLogRepository;
-  private final IdiomBank idiomBank;
+  private final UserIdiomService userIdiomService;
   private final CurrentUserProvider currentUserProvider;
 
-  public IdiomHistoryService(StudyLogRepository studyLogRepository, IdiomBank idiomBank,
+  public IdiomHistoryService(StudyLogRepository studyLogRepository, UserIdiomService userIdiomService,
       CurrentUserProvider currentUserProvider) {
     this.studyLogRepository = studyLogRepository;
-    this.idiomBank = idiomBank;
+    this.userIdiomService = userIdiomService;
     this.currentUserProvider = currentUserProvider;
   }
 
@@ -30,7 +30,7 @@ public class IdiomHistoryService {
   public List<IdiomHistoryItem> recent() {
     return studyLogRepository
         .findTop10ByUserIdAndItemTypeInOrderByIdDesc(currentUserProvider.getCurrentUserId(), ITEM_TYPES).stream()
-        .flatMap(log -> idiomBank.findById(log.getItemId() == null ? "" : log.getItemId()).stream()
+        .flatMap(log -> userIdiomService.findById(log.getItemId()).stream()
             .map(idiom -> new IdiomHistoryItem(idiom.id(), idiom.phrase(), log.getCorrectCount() != null && log.getCorrectCount() > 0,
                 log.getCreatedAt())))
         .toList();

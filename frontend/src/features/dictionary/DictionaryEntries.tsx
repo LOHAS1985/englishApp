@@ -3,7 +3,7 @@ import PronounceButton from "../wordbook/PronounceButton";
 import { lookupTerm, type DictionaryEntry } from "./lookup";
 
 /** 語の意味の一覧。term が変わるたびに引き直す */
-export default function DictionaryEntries({ term }: { term: string }) {
+export default function DictionaryEntries({ term, hideMissing = false }: { term: string; hideMissing?: boolean }) {
   const [result, setResult] = useState<{ term: string; entries: DictionaryEntry[] | null } | null>(null);
 
   useEffect(() => {
@@ -22,7 +22,8 @@ export default function DictionaryEntries({ term }: { term: string }) {
   if (result.entries === null) {
     return <p className="text-sm text-[#c0392b]">辞書を読み込めませんでした。通信できる状態でもう一度お試しください</p>;
   }
-  if (result.entries.length === 0) return <p className="text-sm text-slate-500">「{term}」は辞書にありません</p>;
+  // 別の欄(イディオム)に意味を出しているときは、「辞書にありません」を出さない
+  if (result.entries.length === 0) return hideMissing ? null : <p className="text-sm text-slate-500">「{term}」は辞書にありません</p>;
 
   return (
     <ul className="space-y-3">

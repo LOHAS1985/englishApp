@@ -52,13 +52,15 @@ export default function IdiomResultPanel({ idiom, kind, correct, revealed, color
         </p>
       </section>
 
-      <section className="rounded border border-slate-200 bg-white p-4">
-        <div className="text-slate-600 flex items-start gap-2">
-          <IdiomExample example={idiom.example} className="flex-1" />
-          <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
-        </div>
-        <p className="text-slate-500 mt-1">{idiom.exampleJa}</p>
-      </section>
+      {idiom.example && (
+        <section className="rounded border border-slate-200 bg-white p-4">
+          <div className="text-slate-600 flex items-start gap-2">
+            <IdiomExample example={idiom.example} className="flex-1" />
+            <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
+          </div>
+          <p className="text-slate-500 mt-1">{idiom.exampleJa}</p>
+        </section>
+      )}
 
       <section className="rounded border border-slate-200 bg-white p-4">
         <p className="text-xs text-slate-500 mb-2">このイディオムの色</p>

@@ -14,6 +14,7 @@ import {
   similarMeaning,
   splitAtBlank,
   splitEmphasis,
+  markPhrase,
 } from "./idiomRules";
 
 const idiom = (id: string, phrase: string, extra: Partial<Idiom> = {}): Idiom => ({
@@ -183,4 +184,14 @@ describe("近い意味の訳は誤答に入れない", () => {
     }
     // 全語句(900語句あまり)の4択を作るので、CI では既定の5秒を超えることがある
   }, 30_000);
+});
+
+describe("追加した語句の例文", () => {
+  it("活用した形も見つけて **…** で囲む。無ければ null", () => {
+    expect(markPhrase("He came up with a plan.", "come up with")).toBe("He **came up with** a plan.");
+    expect(markPhrase("She follows up on every order.", "follow up on")).toBe("She **follows up on** every order.");
+    expect(markPhrase("Put it **off** today.", "put off")).toBe("Put it **off** today.");
+    expect(markPhrase("", "put off")).toBe("");
+    expect(markPhrase("Nothing here.", "put off")).toBeNull();
+  });
 });

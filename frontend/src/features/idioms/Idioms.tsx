@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { fetchIdiomHistory, fetchIdiomProgress, loadIdioms, type Idiom, type IdiomHistoryItem } from "../../api/client";
+import { fetchIdiomHistory, fetchIdiomProgress, type Idiom, type IdiomHistoryItem } from "../../api/client";
 import FeatureShell from "../../shared/components/FeatureShell";
 import { summarize, todayJst, type ProgressMap } from "./idiomProgress";
+import { loadWithMine } from "./loadWithMine";
 
 const MENU = [
   { label: "4択", path: "/idioms/choice" },
@@ -19,7 +20,7 @@ export default function Idioms() {
 
   useEffect(() => {
     let cancelled = false;
-    loadIdioms()
+    loadWithMine()
       .then((list) => !cancelled && setIdioms(list))
       .catch(() => undefined);
     fetchIdiomProgress()

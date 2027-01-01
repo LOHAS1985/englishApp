@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { loadIdioms, recordIdiomChoice, type Idiom } from "../../api/client";
+import { recordIdiomChoice, type Idiom } from "../../api/client";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import Header from "../../shared/components/Header";
 import Otter from "../../shared/components/Otter";
@@ -15,6 +15,7 @@ import { pronounce } from "../wordbook/pronounce";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import { COLOR_ORDER, LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomResultPanel from "./IdiomResultPanel";
+import { loadWithMine } from "./loadWithMine";
 import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
 import { useIdiomProgress } from "./useIdiomProgress";
 import { buildChoiceOptions } from "./idiomRules";
@@ -77,7 +78,7 @@ export default function IdiomChoice() {
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([loadIdioms(), idiomProgress.load()])
+    Promise.all([loadWithMine(), idiomProgress.load()])
       .then(([list]) => {
         if (cancelled) return;
         setIdioms(list);

@@ -33,6 +33,7 @@ public class BackupService {
       "wordbook_bundled_deleted",
       "story_progress",
       "grammar_book_saved_items",
+      "user_idioms",
       "app_state");
 
   private final JdbcTemplate jdbc;
