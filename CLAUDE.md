@@ -68,7 +68,7 @@
 | 共通(試験横断) | 試験までの日数 | Home(`pages/ExamCountdown.tsx`, `shared/examDates.ts`) | 対応済み |
 | 英検準1級 | 二次 面接の通し模試 | Speaking(`/speaking/mock`, `features/speaking/InterviewMock.tsx`) | 対応済み(本番の順番・時間で通して録音し、最後にまとめて AI 採点) |
 | 共通(試験横断) | 間違えた問題の一覧 | Mistakes(`/mistakes`, `features/mistakes/`) | 対応済み |
-| 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`) | 対応済み(補助) |
+| 共通(試験横断) | イディオム(句動詞・慣用句・ビジネス語句) | Idioms(`/idioms`, `features/idioms/`, `questions/idioms`) | 対応済み(補助。辞書と一覧から追加候補を英語だけで入れると、夜間に確かめて一覧に足す) |
 | 共通(試験横断) | 物語(読書) | Stories(`/stories`, `features/stories/`, `story/`, `questions/stories`) | 対応済み(補助。今日のメニューには入れない) |
 | TOEIC・英検 | Part 1・2 の聞き違い対策(音が似た2語を音声だけで聞き分ける) | MinimalPairs(`/minimal-pairs`, `features/minimalPairs/`, `minimalpair/`, `questions/minimalpairs`) | 対応済み(補助。82ペア。発音記号つき。今日のメニューには入れない) |
 | TOEIC・英検 | ディクテーション(1文ずつの書き取り。Part 3・4、英検リスニングの細部の聞き取り) | Dictation(`/dictation`, `features/dictation/`, `dictation/`, `questions/dictation`) | 対応済み(リスニングの事前生成音声を文ごとの区間で再生。今日のメニューには入れない) |
@@ -114,6 +114,7 @@
 - 外部API呼び出しは `XxxApiClient` に分離し、Controller から直接 HTTP を叩かない。
 - Controller は薄く保つ(入力受け取り・レスポンス整形のみ)。プロンプト組み立て・パース・保存は Service に置く(例: `ListeningService` / `TtsService`)。
 - **出題する問題は、リポジトリ内の問題集(`backend/src/main/resources/questions/<機能>/*.json`)に置くのを基本とする。** 実行時に AI で生成しない(出題が遅い・無料枠を消費する・再起動で消えるため)。AI をその場で使うのは、ライティング採点のように答えが毎回異なるものに限る。
+- **イディオムを足す作業(夜間の「イディオムの追加」を含む)は、先に利用者の追加候補 `data/idiom-candidates.txt` を処理する**([docs/idiom-candidates.md](docs/idiom-candidates.md))。
 - 問題集を追加したら、形式チェックのテスト(例: `GrammarQuestionBankTests`)も用意し、ID の重複・選択肢数・正解記号の偏りを CI で検出する。
 - API パスは `/api/<feature>/...`。履歴取得は `GET /api/<feature>/history` に統一する。
 
