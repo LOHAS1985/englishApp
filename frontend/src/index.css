@@ -207,6 +207,13 @@ html[data-theme="dark"] .hover\:border-slate-400:hover {
 html[data-theme="dark"] .border-\[\#c0392b\] {
   border-color: #ff8a7a;
 }
+/* 書いている空欄(ディクテーション)。ライトの薄い青のままだと、明るい文字が読めない */
+html[data-theme="dark"] .focus\:bg-\[\#eef4fb\]:focus {
+  background-color: #24304a;
+}
+html[data-theme="dark"] .focus\:border-\[\#2463a8\]:focus {
+  border-color: #7ab3ff;
+}
 
 /* 入力欄(スタイルを付けていないものは、ブラウザの白のままになるので揃える) */
 html[data-theme="dark"] input,
