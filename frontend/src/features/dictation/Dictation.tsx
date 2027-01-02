@@ -325,9 +325,6 @@ export default function Dictation() {
                 >
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
-                <span className="text-sm font-semibold text-slate-800">
-                  全{slots.length}語(空欄{blanks.length}つ)
-                </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
                   ゆっくり(0.75倍)
