@@ -120,4 +120,28 @@ describe("どの画面でも引ける辞書", () => {
     renderAt("/dictionary");
     expect(screen.queryByRole("button")).toBeNull();
   });
+
+  it("開いているときに「/」をもう一度押すと閉じる(検索欄でも。画面のほかの入力欄では文字として入る)", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter initialEntries={["/grammar"]}>
+        <input aria-label="ほかの入力欄" />
+        <DictionaryDock />
+      </MemoryRouter>,
+    );
+
+    await user.keyboard("/");
+    await user.type(screen.getByRole("searchbox"), "ab");
+    await user.keyboard("/");
+    expect(screen.queryByRole("dialog")).toBeNull();
+
+    // 次に開くと空欄(「/」は検索欄に入らない)
+    await user.keyboard("/");
+    expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("");
+
+    const other = screen.getByRole<HTMLInputElement>("textbox", { name: "ほかの入力欄" });
+    await user.type(other, "a/b");
+    expect(other.value).toBe("a/b");
+    expect(screen.getByRole("dialog")).toBeTruthy();
+  });
 });

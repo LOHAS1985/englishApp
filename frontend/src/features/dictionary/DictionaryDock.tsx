@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { isTypingTarget } from "../../shared/quizKeys";
 import { toHeadword } from "../wordbook/wordbookRules";
@@ -17,6 +17,7 @@ export default function DictionaryDock() {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const locked = useExamLocked();
+  const panelRef = useRef<HTMLDivElement>(null);
 
   const close = () => {
     setOpen(false);
@@ -26,7 +27,12 @@ export default function DictionaryDock() {
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
+      if (e.key === "Escape") return close();
+      if (e.key !== "/" || e.repeat || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+      // 開くキーをもう一度押すと閉じる(利用者の要望)。辞書の検索欄でも閉じ、画面のほかの入力欄では文字として入れる
+      if (isTypingTarget(e.target) && !panelRef.current?.contains(e.target as Node)) return;
+      e.preventDefault();
+      close();
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
@@ -34,11 +40,11 @@ export default function DictionaryDock() {
 
   const hidden = locked || HIDDEN_PATHS.includes(pathname);
 
-  // 「/」で開く(語を選んでいれば検索欄に入れる)。入力中は文字として入る
+  // 「/」で開く(語を選んでいれば検索欄に入れる)。画面の入力欄で入力中は文字として入る
   useEffect(() => {
     if (open || hidden) return;
     const onSlash = (e: KeyboardEvent) => {
-      if (e.key !== "/" || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || isTypingTarget(e.target)) return;
+      if (e.key !== "/" || e.repeat || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || isTypingTarget(e.target)) return;
       e.preventDefault();
       const selected = toHeadword(window.getSelection()?.toString() ?? "");
       if (selected) setQuery(selected);
@@ -56,6 +62,7 @@ export default function DictionaryDock() {
       <div className="h-16 bg-[#f0f2f5]" aria-hidden />
       {open ? (
         <div
+          ref={panelRef}
           role="dialog"
           aria-label="辞書"
           className="fixed inset-x-0 bottom-0 z-45 flex max-h-[55vh] flex-col rounded-t-xl border border-slate-300 bg-white shadow-lg sm:inset-x-auto sm:right-3 sm:bottom-3 sm:max-h-[70vh] sm:w-96 sm:rounded-xl"
