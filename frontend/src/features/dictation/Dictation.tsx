@@ -23,14 +23,12 @@ import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { pregeneratedAudioUrl } from "../listening/audioUrl";
 import {
-  DICTATION_GROUPS,
   grade,
   isAllCorrect,
   joinBlanks,
   missedWords,
   pickSet,
   slots as slotsOf,
-  type DictationGroupKey,
   type Graded,
 } from "./dictationGrade";
 import { useSegmentAudio } from "./useSegmentAudio";
@@ -47,7 +45,6 @@ export default function Dictation() {
   const navigate = useNavigate();
   const session = useQuizSession("/");
   const [sets, setSets] = useState<DictationSet[] | null>(null);
-  const [group, setGroup] = useState<DictationGroupKey>("toeic");
   const [set, setSet] = useState<DictationSet | null>(null);
   const [index, setIndex] = useState(0);
   /** 空欄に入れた語。英文の語の枠(slots)と同じ並び */
@@ -108,9 +105,9 @@ export default function Dictation() {
     setPlays(1);
   };
 
-  const startSet = (g: DictationGroupKey = group) => {
+  const startSet = () => {
     if (!sets) return;
-    const next = pickSet(sets, g, seenIn(SEEN_SCOPE));
+    const next = pickSet(sets, "all", seenIn(SEEN_SCOPE));
     if (!next) {
       setSet(null);
       setError(ALL_SEEN_MESSAGE);
@@ -238,14 +235,7 @@ export default function Dictation() {
           onPlay: playSentence,
           onEnd: graded ? session.end : undefined,
         }
-      : {
-          onChoice: (index) => {
-            const g = DICTATION_GROUPS[index];
-            if (!g) return;
-            setGroup(g.key);
-            startSet(g.key);
-          },
-        };
+      : { onEnter: startSet };
   });
   useQuizKeys(!!sets && !error && !session.finished, keyActions);
 
@@ -292,21 +282,13 @@ export default function Dictation() {
               <p className="text-slate-700 leading-relaxed">
                 リスニング問題の音声を1文ずつ聞き、聞こえた語を空欄に入れます。大文字・小文字と句読点、数字の書き方(twelve と 12)は区別しません。
               </p>
-              <div className="flex flex-wrap gap-3" role="group" aria-label="出題する形式">
-                {DICTATION_GROUPS.map((g) => (
-                  <button
-                    key={g.key}
-                    type="button"
-                    onClick={() => {
-                      setGroup(g.key);
-                      startSet(g.key);
-                    }}
-                    className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
-                  >
-                    {g.label}で始める
-                  </button>
-                ))}
-              </div>
+              <button
+                type="button"
+                onClick={startSet}
+                className="text-sm font-semibold text-white bg-[#16233d] rounded px-5 py-3 hover:bg-[#23365c] transition-colors"
+              >
+                始める
+              </button>
               <MissedWords missed={missed} />
             </div>
           )}

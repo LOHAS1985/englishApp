@@ -62,7 +62,7 @@ describe("ホーム", () => {
         .slice(1);
     expect(names("試験対策").join()).toMatch(/TOEIC.*英検/);
     expect(names("語彙・文法")).toEqual(["単語帳", "イディオム", "文法の教科書"]);
-    expect(names("復習・トレーニング")).toEqual(["間違えた問題", "トレーニング"]);
+    expect(names("復習・トレーニング")).toEqual(["トレーニング", "間違えた問題"]);
     // 補助の練習はホームに並べず、トレーニングの画面に入れる
     for (const label of ["音の聞き分け", "ディクテーション", "シャドーイング", "言い換えドリル", "物語"]) {
       expect(screen.queryByRole("button", { name: label })).toBeNull();

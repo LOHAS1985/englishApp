@@ -98,3 +98,14 @@ describe("missedWords", () => {
     expect(missedWords([item]).map((m) => m.word).sort()).toEqual(["daniel", "hi"]);
   });
 });
+
+describe("pickSet(形式を分けない)", () => {
+  const set = (setId: string, type: string): DictationSet => ({ setId, type, difficulty: 3, title: null, sentences: [] });
+
+  it("all は TOEIC も英検もまとめて、まだ出していないセットから選ぶ", () => {
+    const sets = [set("l1", "toeic-part3"), set("l2", "eiken-part1")];
+    expect(pickSet(sets, "all", new Set(["l1"]), () => 0)?.setId).toBe("l2");
+    expect(pickSet(sets, "all", new Set(), () => 0.9)?.setId).toBe("l2");
+    expect(pickSet(sets, "all", new Set(["l1", "l2"]))).toBeNull();
+  });
+});

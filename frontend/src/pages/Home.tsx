@@ -130,8 +130,8 @@ export default function Home() {
                 <LinkCard label="文法の教科書" onClick={() => navigate("/grammar-book")} />
               </HomeSection>
               <HomeSection title="復習・トレーニング">
-                <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
                 <LinkCard label="トレーニング" onClick={() => navigate("/training")} />
+                <LinkCard label="間違えた問題" onClick={() => navigate("/mistakes")} />
               </HomeSection>
             </HomeGroup>
           )}

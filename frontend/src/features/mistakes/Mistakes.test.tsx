@@ -81,6 +81,13 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("間違えた問題の一覧", () => {
+  it("開いたときは、画面の一番上を出す(前の画面で下へ送った位置のままにしない)", () => {
+    const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    renderPage();
+    expect(scrollTo).toHaveBeenCalledWith(0, 0);
+    scrollTo.mockRestore();
+  });
+
   it("技能ごとの件数を出し、最後に間違えた問題を答えと解説つきで出す", async () => {
     renderPage();
     expect(screen.getByRole("tab", { name: "文法 1" })).toBeTruthy();

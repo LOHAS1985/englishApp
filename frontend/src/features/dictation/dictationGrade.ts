@@ -144,7 +144,7 @@ export function grade(expectedText: string, typedText: string, names: readonly s
 export const isAllCorrect = (g: Pick<Graded, "correctWords" | "totalWords">) =>
   g.totalWords > 0 && g.correctWords === g.totalWords;
 
-/** 出題する形式のまとまり。TOEIC を先に置く(TOEIC までは TOEIC を優先するため) */
+/** 出題する形式のまとまり(シャドーイングで選ぶ。ディクテーションは分けずに全部から出す)。TOEIC を先に置く(TOEIC までは TOEIC を優先するため) */
 export const DICTATION_GROUPS = [
   { key: "toeic", label: "TOEIC Part 3・4", types: ["toeic-part3", "toeic-part4"] },
   { key: "eiken", label: "英検 リスニング", types: ["eiken-part1", "eiken-part2", "eiken-part3"] },
@@ -155,12 +155,13 @@ export type DictationGroupKey = (typeof DICTATION_GROUPS)[number]["key"];
 /** まだ出していないセットから1つ選ぶ。無ければ null */
 export function pickSet(
   sets: DictationSet[],
-  group: DictationGroupKey,
+  /** "all" は形式を分けない */
+  group: DictationGroupKey | "all",
   seen: ReadonlySet<string>,
   random: () => number = Math.random,
 ): DictationSet | null {
   const types: readonly string[] = DICTATION_GROUPS.find((g) => g.key === group)?.types ?? [];
-  const candidates = sets.filter((s) => types.includes(s.type) && !seen.has(s.setId));
+  const candidates = sets.filter((s) => (group === "all" || types.includes(s.type)) && !seen.has(s.setId));
   if (candidates.length === 0) return null;
   return candidates[Math.floor(random() * candidates.length)];
 }

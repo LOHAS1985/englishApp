@@ -6,17 +6,17 @@ import FeatureShell from "../shared/components/FeatureShell";
  * 今日のメニューには入れない練習なので、ホームには入口を1つだけ置く。補助の練習を足すときは、ここに足す
  */
 const TRAININGS: { label: string; path: string; note: string }[] = [
-  { label: "音の聞き分け", path: "/minimal-pairs", note: "似た2語を音だけで聞き分ける(Part 1・2の聞き違い対策)" },
-  { label: "ディクテーション", path: "/dictation", note: "1文ずつ聞いて書き取る(Part 3・4、英検リスニングの細部)" },
-  { label: "シャドーイング", path: "/shadowing", note: "原音のあとについて声に出す(聞き取りと英検二次の発話)" },
-  { label: "言い換えドリル", path: "/paraphrase", note: "本文と選択肢の言い換えを結びつける(Part 7、英検の長文)" },
-  { label: "物語", path: "/stories", note: "物語を読んで読解に慣れる(読書)" },
+  { label: "音の聞き分け", path: "/minimal-pairs", note: "似た2語を音だけで聞き分ける" },
+  { label: "ディクテーション", path: "/dictation", note: "1文ずつ聞いて書き取る" },
+  { label: "シャドーイング", path: "/shadowing", note: "原音のあとについて声に出す" },
+  { label: "言い換えドリル", path: "/paraphrase", note: "本文と選択肢の言い換えを結びつける" },
+  { label: "物語", path: "/stories", note: "物語を読んで読解に慣れる" },
 ];
 
 export default function Training() {
   const navigate = useNavigate();
   return (
-    <FeatureShell title="トレーニング" summary="本編の合間の補助の練習">
+    <FeatureShell title="トレーニング">
       <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {TRAININGS.map((t) => (
           <li key={t.path} className="flex">

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchListeningReveal, type ListeningReveal } from "../../api/client";
 import { findChoiceQuestion, findQuestionSet, type LocalChoiceQuestion, type LocalQuestionSet } from "../../api/localQuestions";
@@ -223,6 +223,11 @@ export default function Mistakes() {
       return next;
     });
   };
+
+  // ホームを下へ送った位置のまま開かないよう、最初に画面の一番上を出す
+  useLayoutEffect(() => {
+    window.scrollTo?.(0, 0);
+  }, []);
 
   useEffect(() => {
     let cancelled = false;

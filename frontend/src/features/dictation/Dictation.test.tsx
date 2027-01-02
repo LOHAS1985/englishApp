@@ -61,7 +61,7 @@ describe("Dictation", () => {
     // 始める前に、最近聞き取れなかった語を出す
     expect(await screen.findByText("can't")).toBeTruthy();
 
-    await user.click(screen.getByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    await user.click(screen.getByRole("button", { name: "始める" }));
     expect(play).toHaveBeenLastCalledWith(expect.stringContaining("l0001.mp3"), 0, 1.25, 1, "Hi, Daniel.");
     expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
 
@@ -107,7 +107,7 @@ describe("Dictation", () => {
   /** 2文目(6語すべて空欄)まで進める */
   const openSecondSentence = async (user: ReturnType<typeof userEvent.setup>) => {
     renderPage();
-    await user.click(await screen.findByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    await user.click(await screen.findByRole("button", { name: "始める" }));
     await user.keyboard("hi{Enter}");
     await user.click(screen.getByRole("button", { name: "次の文" }));
   };
@@ -147,7 +147,7 @@ describe("Dictation", () => {
   it("日本語入力の変換を確定する Enter では、答え合わせをしない", async () => {
     const user = userEvent.setup();
     renderPage();
-    await user.click(await screen.findByRole("button", { name: "TOEIC Part 3・4で始める" }));
+    await user.click(await screen.findByRole("button", { name: "始める" }));
     await user.keyboard("hi");
     fireEvent.keyDown(blank(1), { key: "Enter", isComposing: true });
     expect(api.recordDictation).not.toHaveBeenCalled();
