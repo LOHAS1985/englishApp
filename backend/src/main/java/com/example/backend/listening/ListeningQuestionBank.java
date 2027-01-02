@@ -51,8 +51,9 @@ public class ListeningQuestionBank extends QuestionSetBank {
       return set;
     }
     SetQuestion q = set.questions().get(0);
-    // 問いかけと応答で声を変え、セットの番号で男女を入れ替える
-    boolean womanAsks = Integer.parseInt(set.id().substring(1)) % 2 == 0;
+    // 問いかけと応答で声を変える。男女の並びは 5問1セットだったときと同じ順(l2356 から5問ごとに 女・男・女・男・女)。
+    // 置いてある音声から切り出して使う問題(scripts/audio/part2_reuse.json)の声と、台本の表示を合わせるため
+    boolean womanAsks = Math.floorMod(Integer.parseInt(set.id().substring(1)) - 2356, 5) % 2 == 0;
     StringBuilder script = new StringBuilder(womanAsks ? "Woman" : "Man").append(": ").append(q.question());
     String responder = womanAsks ? "Man" : "Woman";
     for (int c = 0; c < q.choices().size(); c++) {
