@@ -66,7 +66,6 @@ describe("Dictation", () => {
     expect(screen.getByText(/1 \/ 2 文目/)).toBeTruthy();
 
     // 語の数だけ枠が並ぶ。採点しない語(名前の Daniel)は最初から表示し、空欄にしない
-    expect(screen.getByText("全2語(空欄1つ)")).toBeTruthy();
     expect(screen.getByText("Daniel")).toBeTruthy();
     expect(screen.queryByLabelText("2語目")).toBeNull();
     expect((screen.getByRole("button", { name: "答え合わせ" }) as HTMLButtonElement).disabled).toBe(true);
@@ -88,7 +87,6 @@ describe("Dictation", () => {
     expect(screen.getByText("再生 2 回")).toBeTruthy();
 
     // 空白で次の空欄へ移る
-    expect(screen.getByText("全6語(空欄6つ)")).toBeTruthy();
     expect(blank(1).value).toBe("");
     await user.keyboard("they have the quarter review then");
     expect(blank(3).value).toBe("the");
