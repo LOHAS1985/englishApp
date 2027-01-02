@@ -10,6 +10,7 @@ import java.util.Set;
 /**
  * ディクテーションの採点。英文と書き取った文を語に分け、順番を保って一致する語の数(最長共通部分列)を数える。
  * 大文字・小文字、句読点、数字の書き方(twelve と 12)は区別しない。
+ * 空欄で答えた文字列(語を | でつないだもの)は、空欄の位置ごとに比べる。
  * 画面の features/dictation/dictationGrade.ts と同じ規則にする(画面で採点して表示し、サーバーは記録のために採点し直す)。
  */
 public final class DictationGrader {
@@ -34,6 +35,9 @@ public final class DictationGrader {
       Map.entry("thirty", "30"), Map.entry("forty", "40"), Map.entry("fifty", "50"), Map.entry("sixty", "60"),
       Map.entry("seventy", "70"), Map.entry("eighty", "80"), Map.entry("ninety", "90"),
       Map.entry("hundred", "100"), Map.entry("thousand", "1000"));
+
+  /** 空欄で答えたときの区切り。画面の BLANK_SEPARATOR と同じ */
+  private static final char BLANK_SEPARATOR = '|';
 
   /** 比べるための語の並び。小文字にし、句読点を除き、数を表す語は数字にする */
   public static List<String> words(String text) {
@@ -61,6 +65,9 @@ public final class DictationGrader {
   /** names は採点しない語(DictationNames。小文字)。英文からも書き取った文からも除いて数える */
   public static Score grade(String expected, String typed, Collection<String> names) {
     Set<String> skip = Set.copyOf(names);
+    if (typed != null && typed.indexOf(BLANK_SEPARATOR) >= 0) {
+      return gradeBlanks(words(expected), typed, skip);
+    }
     List<String> a = words(expected).stream().filter(w -> !DictationNames.isSkipped(w, skip)).toList();
     List<String> b = words(typed).stream().filter(w -> !DictationNames.isSkipped(w, skip)).toList();
     int[][] dp = new int[a.size() + 1][b.size() + 1];
@@ -70,5 +77,23 @@ public final class DictationGrader {
       }
     }
     return new Score(dp[0][0], a.size());
+  }
+
+  /** 枠の位置どうしで比べる(別の空欄に入れた語は正解にしない) */
+  private static Score gradeBlanks(List<String> expected, String typed, Set<String> skip) {
+    String[] parts = typed.split("\\|", -1);
+    int correct = 0;
+    int total = 0;
+    for (int i = 0; i < expected.size(); i++) {
+      String word = expected.get(i);
+      if (DictationNames.isSkipped(word, skip)) {
+        continue;
+      }
+      total++;
+      if (i < parts.length && words(parts[i]).equals(List.of(word))) {
+        correct++;
+      }
+    }
+    return new Score(correct, total);
   }
 }

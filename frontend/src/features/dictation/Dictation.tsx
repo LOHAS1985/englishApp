@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   fetchDictationHistory,
@@ -26,9 +26,10 @@ import {
   DICTATION_GROUPS,
   grade,
   isAllCorrect,
+  joinBlanks,
   missedWords,
   pickSet,
-  skippedPrefill,
+  slots as slotsOf,
   type DictationGroupKey,
   type Graded,
 } from "./dictationGrade";
@@ -39,8 +40,8 @@ const SEEN_SCOPE = "dictation";
 const SLOW_RATE = 0.75;
 
 /**
- * ディクテーション。リスニング問題の音声を1文ずつ聞き、聞いた英文をそのまま書く。
- * 1語ずつ比べて、聞き取れなかった語・違う語を見せる(TOEIC Part 3・4、英検リスニングの細部の聞き取り)。
+ * ディクテーション。リスニング問題の音声を1文ずつ聞き、英文の語の数だけ並んだ空欄を埋める。
+ * 空欄ごとに比べて、聞き取れなかった語・違う語を見せる(TOEIC Part 3・4、英検リスニングの細部の聞き取り)。
  */
 export default function Dictation() {
   const navigate = useNavigate();
@@ -49,7 +50,8 @@ export default function Dictation() {
   const [group, setGroup] = useState<DictationGroupKey>("toeic");
   const [set, setSet] = useState<DictationSet | null>(null);
   const [index, setIndex] = useState(0);
-  const [typed, setTyped] = useState("");
+  /** 空欄に入れた語。英文の語の枠(slots)と同じ並び */
+  const [values, setValues] = useState<string[]>([]);
   const [plays, setPlays] = useState(0);
   const [slow, setSlow] = useState(false);
   const [graded, setGraded] = useState<Graded | null>(null);
@@ -58,14 +60,18 @@ export default function Dictation() {
   const [missed, setMissed] = useState<{ word: string; count: number }[]>([]);
   const [error, setError] = useState("");
   const timerRef = useRef<AnswerTimer | null>(null);
-  const inputRef = useRef<HTMLTextAreaElement>(null);
+  /** 空欄の入力欄(枠の番号ごと) */
+  const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
+  /** 最後に書いていた空欄(聞き直した後に戻る) */
+  const lastBlankRef = useRef<number | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
   const { play } = useSegmentAudio();
 
   const sentence = set?.sentences[index] ?? null;
-  /** 採点しない語は、回答欄に最初から入れてある。それだけでは、書き取ったことにしない */
-  const prefill = set && sentence ? skippedPrefill(sentence.text, set.names) : "";
-  const nothingTyped = !typed.trim() || typed.trim() === prefill.trim();
+  /** 英文の語の枠。採点しない語は最初から表示し、ほかは空欄にする */
+  const slots = set && sentence ? slotsOf(sentence.text, set.names) : [];
+  const blanks = slots.flatMap((s, i) => (s.skipped ? [] : [i]));
+  const nothingTyped = blanks.length > 0 && blanks.every((i) => !values[i]?.trim());
   const setDone = !!set && !!graded && index === set.sentences.length - 1;
 
   useEffect(
@@ -95,7 +101,8 @@ export default function Dictation() {
     timerRef.current?.stop();
     timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
     const target = s.sentences[i];
-    setTyped(skippedPrefill(target.text, s.names));
+    setValues([]);
+    lastBlankRef.current = null;
     setGraded(null);
     play(pregeneratedAudioUrl(s.setId), target.start, target.end, slow ? SLOW_RATE : 1, target.text);
     setPlays(1);
@@ -117,60 +124,89 @@ export default function Dictation() {
     startSentence(next, 0);
   };
 
+  /** 空欄に移り、カーソルを末尾に置く */
+  const focusBlank = (i: number | undefined) => {
+    const input = i === undefined ? null : inputRefs.current[i];
+    input?.focus();
+    input?.setSelectionRange(input.value.length, input.value.length);
+  };
+
   const playSentence = () => {
     if (!set || !sentence) return;
     play(pregeneratedAudioUrl(set.setId), sentence.start, sentence.end, slow ? SLOW_RATE : 1, sentence.text);
     setPlays((n) => n + 1);
-    if (!graded) inputRef.current?.focus();
+    if (!graded) focusBlank(lastBlankRef.current ?? blanks[0]);
   };
 
   /**
-   * 入力欄のキー操作。
-   * - Tab: フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る
-   * - Enter: 答え合わせ(日本語入力の変換を確定する Enter は除く)。Shift+Enter は改行
+   * 空欄の入力。空白とハイフンは語の区切りなので、次の空欄へ移る(まとめて貼り付けた語は順に入れる)。
+   * スマホのキーボードはキーの種類が取れないので、キーではなく入った文字で見分ける。
    */
-  const onInputKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
-    if (e.shiftKey || e.nativeEvent.isComposing || graded) return;
+  const onBlankChange = (i: number, raw: string, composing: boolean) => {
+    const parts = composing ? [raw] : raw.split(/[\s-]+/);
+    const words = parts.filter(Boolean);
+    const at = blanks.indexOf(i);
+    setValues((current) => {
+      const filled = [...current];
+      filled[i] = parts.length === 1 ? raw : (words[0] ?? "");
+      words.slice(1).forEach((word, n) => {
+        const target = blanks[at + 1 + n];
+        if (target !== undefined) filled[target] = word;
+      });
+      return filled;
+    });
+    if (parts.length > 1) focusBlank(blanks[Math.min(at + parts.length - 1, blanks.length - 1)]);
+  };
+
+  /**
+   * 空欄のキー操作(空白で次の空欄へ移るのは onBlankChange)。
+   * - Tab: フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る
+   * - Enter: 答え合わせ(日本語入力の変換を確定する Enter は除く)
+   * - 空の空欄で Backspace、先頭で ←: 前の空欄へ。末尾で →: 次の空欄へ
+   */
+  const onBlankKeyDown = (i: number, e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.nativeEvent.isComposing || graded) return;
+    if (e.key === "Enter") {
+      e.preventDefault();
+      if (!e.repeat) submit();
+      return;
+    }
+    if (e.shiftKey) return;
+    const { selectionStart, selectionEnd, value } = e.currentTarget;
+    const at = blanks.indexOf(i);
+    const previous =
+      (e.key === "Backspace" && value === "") || (e.key === "ArrowLeft" && selectionStart === 0 && selectionEnd === 0);
+    const next = e.key === "ArrowRight" && selectionStart === value.length;
     if (e.key === "Tab") {
       e.preventDefault();
       playSentence();
-    } else if (e.key === "Enter") {
+    } else if (previous && at > 0) {
       e.preventDefault();
-      if (!e.repeat) submit();
+      focusBlank(blanks[at - 1]);
+    } else if (next && at < blanks.length - 1) {
+      e.preventDefault();
+      focusBlank(blanks[at + 1]);
     }
   };
 
-  // 入力欄は、書いた分だけ縦に伸ばす(長い文でも全部見えるように)。画面の幅が変わったら折り返しが変わるので測り直す
-  useLayoutEffect(() => {
-    const fit = () => {
-      const el = inputRef.current;
-      if (!el) return;
-      el.style.height = "auto";
-      el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`;
-    };
-    fit();
-    window.addEventListener("resize", fit);
-    return () => window.removeEventListener("resize", fit);
-  }, [typed, set, index]);
-
-  // 文が出たら入力欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
+  // 文が出たら最初の空欄に、答え合わせをしたら「次の文」にフォーカスを移す(キーボードだけで続けられる)
   useEffect(() => {
     if (graded) {
       nextButtonRef.current?.focus({ preventScroll: true });
     } else if (set) {
-      const input = inputRef.current;
-      input?.focus();
-      // 最初から入れてある語の後ろから書き始められるよう、カーソルを末尾に置く
-      input?.setSelectionRange(input.value.length, input.value.length);
+      focusBlank(blanks[0]);
     }
+    // blanks と focusBlank は毎回作り直すので、依存に入れない(文が変わったときだけ移す)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [graded, set, index]);
 
   const submit = (e?: FormEvent) => {
     e?.preventDefault();
     if (!set || !sentence || graded || nothingTyped) return;
+    const typed = joinBlanks(slots, values);
     const g = grade(sentence.text, typed, set.names);
     const seconds = timerRef.current?.stop() ?? 0;
-    recordDictation(set.setId, index, typed.trim(), plays, seconds);
+    recordDictation(set.setId, index, typed, plays, seconds);
     session.record(isAllCorrect(g), seconds);
     setGraded(g);
     setSetResults((r) => [...r, g]);
@@ -254,7 +290,7 @@ export default function Dictation() {
           {!session.finished && sets && !set && !error && (
             <div className="space-y-5 text-sm">
               <p className="text-slate-700 leading-relaxed">
-                リスニング問題の音声を1文ずつ聞き、聞こえた英文をそのまま書きます。大文字・小文字と句読点、数字の書き方(twelve と 12)は区別しません。
+                リスニング問題の音声を1文ずつ聞き、聞こえた語を空欄に入れます。大文字・小文字と句読点、数字の書き方(twelve と 12)は区別しません。
               </p>
               <div className="flex flex-wrap gap-3" role="group" aria-label="出題する形式">
                 {DICTATION_GROUPS.map((g) => (
@@ -289,8 +325,8 @@ export default function Dictation() {
                 >
                   ▶ {plays === 0 ? "聞く" : "もう一度聞く"}
                 </button>
-                <span className="basis-full text-xs text-slate-500">
-                  入力欄で Tab キーを押してももう一度聞けます(答え合わせの後は P キー)。Enter で答え合わせ、Shift+Enter で改行します。人名・会社名・地名・数字・略語・言いよどみ(Hmm など)は採点せず、入力欄に最初から入れてあります。残りの語を続けて書いてください。
+                <span className="text-sm font-semibold text-slate-800">
+                  全{slots.length}語(空欄{blanks.length}つ)
                 </span>
                 <label className="flex items-center gap-2 text-sm text-slate-700">
                   <input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} />
@@ -300,23 +336,39 @@ export default function Dictation() {
               </div>
 
               <form onSubmit={submit} className="mb-4">
-                <label htmlFor="dictation-input" className="block text-xs text-slate-500 mb-1">
-                  聞こえた英文
-                </label>
-                <textarea
-                  id="dictation-input"
-                  ref={inputRef}
-                  rows={2}
-                  value={typed}
-                  onChange={(e) => setTyped(e.target.value)}
-                  onKeyDown={onInputKeyDown}
-                  disabled={!!graded}
-                  autoComplete="off"
-                  autoCapitalize="off"
-                  autoCorrect="off"
-                  spellCheck={false}
-                  className="w-full rounded border border-slate-300 px-3 py-3 font-serif text-base text-slate-900 resize-none disabled:opacity-70"
-                />
+                {!graded && (
+                  <div role="group" aria-label="聞こえた英文" className="mb-4 flex flex-wrap items-end gap-x-2 gap-y-3 font-serif text-base">
+                    {slots.map((slot, i) =>
+                      slot.skipped ? (
+                        <span key={i} className="leading-8 text-slate-500">
+                          {slot.token.display}
+                        </span>
+                      ) : (
+                        <input
+                          key={`${set.setId}:${index}:${i}`}
+                          ref={(el) => {
+                            inputRefs.current[i] = el;
+                          }}
+                          type="text"
+                          aria-label={`${i + 1}語目`}
+                          value={values[i] ?? ""}
+                          onChange={(e) => onBlankChange(i, e.target.value, (e.nativeEvent as InputEvent).isComposing === true)}
+                          onKeyDown={(e) => onBlankKeyDown(i, e)}
+                          onFocus={() => {
+                            lastBlankRef.current = i;
+                          }}
+                          autoComplete="off"
+                          autoCapitalize="off"
+                          autoCorrect="off"
+                          spellCheck={false}
+                          // 幅は語の長さを教えないように同じにし、長い語を書いたときだけ広げる
+                          style={{ width: `max(4.5rem, ${(values[i]?.length ?? 0) + 2}ch)` }}
+                          className="h-8 max-w-full border-b-2 border-slate-300 bg-transparent px-1 text-center text-slate-900 outline-none focus:border-[#2463a8] focus:bg-[#eef4fb]"
+                        />
+                      ),
+                    )}
+                  </div>
+                )}
                 {!graded && (
                   <ActionBar>
                     <button
@@ -338,33 +390,30 @@ export default function Dictation() {
                       : `${graded.totalWords} 語のうち ${graded.correctWords} 語を書き取れました`}
                   </p>
                   <section className="rounded border border-slate-200 bg-white p-4 space-y-2">
-                    <p className="text-xs font-semibold text-slate-500">
-                      英文(赤は書き取れなかった語{graded.expected.some((e) => e.skipped) ? "、灰色の点線は採点しない語" : ""})
-                    </p>
-                    <p className="font-serif text-base">
+                    <ul aria-label="空欄ごとの結果" className="flex flex-wrap items-start gap-x-2 gap-y-3 font-serif text-base">
                       {graded.expected.map((e, i) => (
-                        <span
-                          key={i}
-                          className={
-                            e.skipped
-                              ? "text-slate-500 underline decoration-dotted"
-                              : e.ok
-                                ? "text-slate-900"
-                                : "rounded bg-[#fbeceb] px-0.5 font-semibold text-[#c0392b]"
-                          }
-                        >
-                          {e.token.display}{" "}
-                        </span>
+                        <li key={i} className="flex flex-col items-center">
+                          {e.skipped ? (
+                            <span className="leading-8 text-slate-500">{e.token.display}</span>
+                          ) : e.ok ? (
+                            <span className="min-w-[4.5rem] border-b-2 border-[#6a8a3e] px-1 text-center leading-8 text-[#6a8a3e]">
+                              {values[i]}
+                            </span>
+                          ) : (
+                            <>
+                              <span className="min-w-[4.5rem] border-b-2 border-[#c0392b] px-1 text-center leading-8 text-[#c0392b]">
+                                <span className="sr-only">あなたの答え: </span>
+                                {values[i]?.trim() || "未入力"}
+                              </span>
+                              <span className="text-sm font-semibold text-slate-900">
+                                <span className="sr-only">正しい語: </span>
+                                {e.token.display}
+                              </span>
+                            </>
+                          )}
+                        </li>
                       ))}
-                    </p>
-                    <p className="border-t border-slate-100 pt-2 text-xs font-semibold text-slate-500">あなたの答え(取り消し線は合わなかった語)</p>
-                    <p className="font-serif text-base">
-                      {graded.typed.map((t, i) => (
-                        <span key={i} className={t.skipped ? "text-slate-500" : t.ok ? "text-slate-700" : "text-slate-400 line-through"}>
-                          {t.token.display}{" "}
-                        </span>
-                      ))}
-                    </p>
+                    </ul>
                     {sentence.ja && (
                       <>
                         <p className="border-t border-slate-100 pt-2 text-xs font-semibold text-slate-500">日本語訳</p>
