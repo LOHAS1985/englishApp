@@ -66,6 +66,14 @@ describe("どの画面でも引ける辞書", () => {
     expect(await screen.findByText("イディオム", { selector: "dt" }, { timeout: 5000 })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "イディオムの候補に入れる" })).toBeNull();
 
+    // 一覧にあるイディオムは「イディオムに追加」になり、ボタンでも Enter でも単語帳には入れない
+    vi.mocked(addWordbookWord).mockReset();
+    expect(screen.queryByRole("button", { name: "単語帳に追加" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "イディオムに追加" }));
+    expect(await screen.findByText("「give up」はすでにイディオムにあります")).toBeTruthy();
+    await user.type(box, "{Enter}");
+    expect(addWordbookWord).not.toHaveBeenCalled();
+
     await user.clear(box);
     await user.type(box, "test the waters");
     await user.click(screen.getByRole("button", { name: "イディオムの候補に入れる" }));

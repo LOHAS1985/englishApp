@@ -71,10 +71,17 @@ export default function DictionarySearch({
     };
   }, [query]);
 
+  /** 追加する。イディオムの一覧にある語句はイディオム(一覧に入っている)で、単語帳には入れない */
   const save = async () => {
     if (!headword) return;
     setSaving(true);
     try {
+      // 一覧の読み込みを待たずに押されても、イディオムを単語帳に入れないように、ここで読む
+      const matches = findIdioms(await loadIdioms().catch(() => []), query);
+      if (matches.length > 0) {
+        setNotice({ query, ok: true, text: `「${matches[0]!.phrase}」はすでにイディオムにあります` });
+        return;
+      }
       const result = await addWordbookWord(headword);
       const text = result.added ? "を単語帳に追加しました" : "はすでに単語帳にあります";
       setNotice({ query, ok: true, text: `「${result.word.word}」${text}` });
@@ -109,7 +116,7 @@ export default function DictionarySearch({
     }
   };
 
-  // Enter で単語帳に追加、Ctrl(⌘)+Enter で重要語句にする。日本語の変換を確定する Enter では動かさない
+  // Enter で追加(単語帳かイディオム)、Ctrl(⌘)+Enter で重要語句にする。日本語の変換を確定する Enter では動かさない
   const onKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
     e.preventDefault();
@@ -171,7 +178,7 @@ export default function DictionarySearch({
             disabled={saving}
             className="rounded bg-[#16233d] px-3 py-2 text-sm font-semibold text-white hover:bg-[#23365c] disabled:opacity-50 transition-colors"
           >
-            {saving ? "追加中…" : "単語帳に追加"}
+            {saving ? "追加中…" : idioms.length > 0 ? "イディオムに追加" : "単語帳に追加"}
           </button>
           <button
             type="button"
