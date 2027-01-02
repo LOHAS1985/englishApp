@@ -25,4 +25,13 @@ class DictationGraderTests {
     assertThat(DictationGrader.grade("a b c", "c b a").correctWords()).isEqualTo(1);
     assertThat(DictationGrader.grade("Not great.", "").correctWords()).isZero();
   }
+
+  @Test
+  void comparesBlanksByPosition() {
+    assertThat(DictationGrader.grade("I have a job.", "I|have|a|job")).isEqualTo(new DictationGrader.Score(4, 4));
+    assertThat(DictationGrader.grade("I have a job.", "I|a||job")).isEqualTo(new DictationGrader.Score(2, 4));
+    assertThat(DictationGrader.grade("the cat the dog", "cat|the|dog|").correctWords()).isZero();
+    assertThat(DictationGrader.grade("Hi, Daniel.", "hi|Daniel", java.util.Set.of("daniel")))
+        .isEqualTo(new DictationGrader.Score(1, 1));
+  }
 }

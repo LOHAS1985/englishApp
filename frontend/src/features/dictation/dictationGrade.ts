@@ -63,25 +63,50 @@ function isSkipped(token: Token, names: ReadonlySet<string>): boolean {
 }
 
 /**
- * 回答欄に最初から入れておく文字列。英文のうち採点しない語(人名・会社名・地名・数・略語・言いよどみなど)を、
- * 英文の順に空白で並べ、最後に空白を足す(続けて書き取れるように)。採点しない語が無ければ空。
- * 採点は採点しない語を英文からも答えからも除くので、語の位置は点に影響しない。
+ * 空欄で答えたときの区切り。送る文字列は、英文の語の順に1語ずつこの記号でつなぐ(空の空欄は空のまま)。
+ * 自由に書いた文(以前の記録・シャドーイングの音声認識)には現れないので、採点の仕方を見分けられる。
  */
-export function skippedPrefill(expectedText: string, names: readonly string[] = []): string {
+const BLANK_SEPARATOR = "|";
+
+/** 英文の語ごとの枠。skipped は採点しない語(最初から表示する)、それ以外は空欄 */
+export function slots(expectedText: string, names: readonly string[] = []): { token: Token; skipped: boolean }[] {
   const skip = new Set(names);
-  const words = tokens(expectedText)
-    .filter((t) => isSkipped(t, skip))
-    .map((t) => t.display);
-  return words.length > 0 ? `${words.join(" ")} ` : "";
+  return tokens(expectedText).map((token) => ({ token, skipped: isSkipped(token, skip) }));
+}
+
+/** 空欄に入れた語(枠と同じ並び)を、記録・採点に使う1つの文字列にする */
+export function joinBlanks(list: readonly { token: Token; skipped: boolean }[], values: readonly string[]): string {
+  return list
+    .map((s, i) => (s.skipped ? s.token.display : (values[i] ?? "").split(BLANK_SEPARATOR).join("").trim()))
+    .join(BLANK_SEPARATOR);
+}
+
+/** 空欄で答えた文の採点。枠の位置どうしで比べる(別の空欄に入れた語は正解にしない) */
+function gradeBlanks(allA: Token[], typedText: string, skip: ReadonlySet<string>): Graded {
+  const parts = typedText.split(BLANK_SEPARATOR);
+  const expected = allA.map((token, i) => {
+    if (isSkipped(token, skip)) return { token, ok: true, skipped: true };
+    const written = tokens(parts[i] ?? "");
+    return { token, ok: written.length === 1 && written[0].key === token.key };
+  });
+  const graded = expected.filter((e) => !e.skipped);
+  return {
+    expected,
+    typed: expected.flatMap((e, i) => tokens(parts[i] ?? "").map((token) => ({ token, ok: e.ok, skipped: e.skipped }))),
+    correctWords: graded.filter((e) => e.ok).length,
+    totalWords: graded.length,
+  };
 }
 
 /**
  * 英文と書き取った文を比べる。names(採点しない語。人名・会社名・地名)は、英文からも書き取った文からも除いて数える。
+ * 空欄で答えた文字列(BLANK_SEPARATOR 区切り)は、空欄の位置ごとに比べる。
  * バックエンドの DictationGrader と同じ規則。
  */
 export function grade(expectedText: string, typedText: string, names: readonly string[] = []): Graded {
   const skip = new Set(names);
   const allA = tokens(expectedText);
+  if (typedText.includes(BLANK_SEPARATOR)) return gradeBlanks(allA, typedText, skip);
   const allB = tokens(typedText);
   const a = allA.filter((t) => !isSkipped(t, skip));
   const b = allB.filter((t) => !isSkipped(t, skip));

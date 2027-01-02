@@ -74,7 +74,7 @@ english-app/
 | GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す。`important=true` なら重要語句だけから出す |
 | POST     | `/api/wordbook/quiz/choice/answer`(`/fill/answer`) | 解答を採点し、練習記録と学習ログを保存する。結果に品詞ごとの主な意味 `senses` を付ける |
 | POST | `/api/minimal-pairs/answer` | 聞き分け(音が似た2語を音声だけで選ぶ)の解答を学習ログ(技能 listening・形式 `minimal-pair`)に保存し、採点結果を返す(`spoken` と `answer` が同じなら正解)。出題・採点は画面が同梱のペア(`generated/minimalPairs.json`)で行う |
-| POST | `/api/dictation/answer` | ディクテーション(1文の書き取り)の解答を `dictation_records` と学習ログ(技能 listening・形式 `dictation`。全語が合えば正解)に保存し、一致した語の数を返す。出題・採点は画面が同梱のデータ(`generated/dictation.json`)で行い、サーバーは同じ規則(`DictationGrader`)で採点し直す |
+| POST | `/api/dictation/answer` | ディクテーション(1文の書き取り)の解答(空欄の語を `|` でつないだ文字列。空欄の位置ごとに採点する)を `dictation_records` と学習ログ(技能 listening・形式 `dictation`。全語が合えば正解)に保存し、一致した語の数を返す。出題・採点は画面が同梱のデータ(`generated/dictation.json`)で行い、サーバーは同じ規則(`DictationGrader`)で採点し直す |
 | GET | `/api/dictation/history` | ディクテーションの最近の解答(新しい順・100件)。画面は聞き取れなかった語の一覧に使う |
 | POST | `/api/shadowing/answer` | シャドーイング(1文を声に出す練習)の記録。ブラウザの音声認識の文字起こし(`spoken`)を `DictationGrader` で英文と比べて `shadowing_records` と学習ログ(技能 speaking・形式 `shadowing`。語の8割以上が合えば正解)に保存し、一致した語の数を返す。文は `DictationBank` のもの。画面の送信待ちの列が送る |
 | POST | `/api/shadowing/feedback` | 録音(`audioWavBase64`。16kHz・モノラルの WAV の base64)を Gemini に聞かせ、発音・リズムの目安(`score` 0〜4・`unclearWords`・`feedback`・`tip`)を返す。録音は保存しない。利用者が押したときだけ呼ぶ |

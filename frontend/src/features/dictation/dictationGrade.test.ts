@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { DictationHistoryItem, DictationSet } from "../../api/dictation";
-import { grade, isAllCorrect, missedWords, pickSet, skippedPrefill, tokens } from "./dictationGrade";
+import { grade, isAllCorrect, joinBlanks, missedWords, pickSet, slots, tokens } from "./dictationGrade";
 
 // バックエンドの DictationGraderTests と同じ例
 describe("grade", () => {
@@ -49,6 +49,26 @@ describe("grade", () => {
   });
 });
 
+describe("空欄の答え", () => {
+  const names = ["daniel"];
+
+  it("採点しない語(名前・数など)は枠に最初から入り、ほかは空欄になる", () => {
+    expect(slots("Hmm, call Daniel at 3 p.m. today.", names).map((s) => [s.token.display, s.skipped])).toEqual([
+      ["Hmm", true], ["call", false], ["Daniel", true], ["at", false], ["3", true], ["p.m", true], ["today", false],
+    ]);
+    expect(joinBlanks(slots("Hi, Daniel.", names), ["hi"])).toBe("hi|Daniel");
+  });
+
+  // バックエンドの DictationGraderTests と同じ例
+  it("空欄の位置どうしで比べ、別の空欄に入れた語は正解にしない", () => {
+    expect(grade("I have a job.", "I|have|a|job")).toMatchObject({ correctWords: 4, totalWords: 4 });
+    const g = grade("I have a job.", "I|a||job");
+    expect(g.expected.map((e) => e.ok)).toEqual([true, false, false, true]);
+    expect(grade("the cat the dog", "cat|the|dog|").correctWords).toBe(0);
+    expect(grade("Hi, Daniel.", "hi|Daniel", names)).toMatchObject({ correctWords: 1, totalWords: 1 });
+  });
+});
+
 describe("pickSet", () => {
   const set = (setId: string, type: string): DictationSet => ({ setId, type, difficulty: 3, title: null, sentences: [] });
   const sets = [set("l1", "toeic-part3"), set("l2", "eiken-part1"), set("l3", "toeic-part4")];
@@ -68,17 +88,6 @@ describe("missedWords", () => {
     const list = missedWords([h("I can't go.", "I go"), h("We can't stay.", "we stay"), h("Go now.", "go")]);
     expect(list[0]).toEqual({ word: "can't", count: 2 });
     expect(list).toContainEqual({ word: "now", count: 1 });
-  });
-
-  it("採点しない語は、英文の順に回答欄へ入れておく文字列にする(無ければ空)", () => {
-    // 名前・数・略語・言いよどみ・1文字を、英文の語の形のまま並べる。最後に空白を足す
-    expect(skippedPrefill("Hi, Daniel.", ["daniel"])).toBe("Daniel ");
-    expect(skippedPrefill("Hmm, call Daniel at 3 p.m. in Room B.", ["daniel"])).toBe("Hmm Daniel 3 p.m B ");
-    expect(skippedPrefill("They have their quarterly review then.", ["daniel"])).toBe("");
-    // 入れた語は採点しない(回答欄に入っていても、英文の語の数にも正答にも数えない)
-    const g = grade("Hi, Daniel.", `${skippedPrefill("Hi, Daniel.", ["daniel"])}hi`, ["daniel"]);
-    expect(g).toMatchObject({ correctWords: 1, totalWords: 1 });
-    expect(isAllCorrect(g)).toBe(true);
   });
 
   it("採点しない語(名前)は数えない", () => {
