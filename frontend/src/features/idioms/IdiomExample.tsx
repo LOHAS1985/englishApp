@@ -6,7 +6,7 @@ export default function IdiomExample({ example, className = "" }: { example: str
     <p className={className}>
       {splitEmphasis(example).map((part, i) =>
         part.bold ? (
-          <strong key={i} className="font-semibold text-slate-900">
+          <strong key={i} className="font-semibold text-[#2463a8]">
             {part.text}
           </strong>
         ) : (

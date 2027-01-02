@@ -4,6 +4,7 @@ import type { Connect, Plugin } from "vite";
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { pronunciationOf } from "./src/features/dictionary/ejdict.ts";
 
 /**
  * ビルドした時点のコミット(短いハッシュ)と、その日時。画面の版としてヘッダーに出す(src/shared/buildInfo.ts)。
@@ -70,28 +71,55 @@ function readQuestionCounts() {
 }
 
 /**
- * 辞書で先に出す、単語帳の同梱語の意味(virtual:wordbook-meanings)。
+ * 辞書で先に出す、単語帳の同梱語の意味と例文(virtual:wordbook-meanings)と、
+ * 単語帳の語の発音記号(virtual:wordbook-pronunciations。辞書のデータから単語帳の語の分だけ取り出す)。
  * 問題集(backend)を直に読むので、語を足しても書き出し直さずに反映される
  */
 function wordbookMeanings(): Plugin {
-  const id = "virtual:wordbook-meanings";
+  const meaningsId = "virtual:wordbook-meanings";
+  const pronunciationsId = "virtual:wordbook-pronunciations";
   const dir = new URL("../backend/src/main/resources/questions/wordbook/", import.meta.url);
+  const dictionaryDir = new URL("./src/generated/dictionary/", import.meta.url);
+  type Word = {
+    word: string;
+    meaningJa: string;
+    senses?: unknown;
+    example?: { en: string; ja: string; answer: string };
+  };
+  const readJson = <T>(context: { addWatchFile: (path: string) => void }, base: URL): T[] =>
+    readdirSync(base)
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => {
+        const path = new URL(f, base);
+        context.addWatchFile(path.pathname);
+        return JSON.parse(readFileSync(path, "utf-8")) as T;
+      });
+  const moduleOf = (value: unknown) => `export default JSON.parse(${JSON.stringify(JSON.stringify(value))});`;
   return {
     name: "wordbook-meanings",
-    resolveId: (source) => (source === id ? `\0${id}` : undefined),
+    resolveId: (source) => (source === meaningsId || source === pronunciationsId ? `\0${source}` : undefined),
     load(resolved) {
-      if (resolved !== `\0${id}`) return;
-      const words = readdirSync(dir)
-        .filter((f) => f.endsWith(".json"))
-        .flatMap((f) => {
-          const path = new URL(f, dir);
-          this.addWatchFile(path.pathname);
-          return JSON.parse(readFileSync(path, "utf-8")) as { word: string; meaningJa: string; senses?: unknown }[];
-        });
-      const meanings = Object.fromEntries(
-        words.map((w) => [w.word.toLowerCase(), { meaningJa: w.meaningJa, senses: w.senses }]),
+      if (resolved !== `\0${meaningsId}` && resolved !== `\0${pronunciationsId}`) return;
+      const words = readJson<Word[]>(this, dir).flat();
+      if (resolved === `\0${meaningsId}`) {
+        return moduleOf(
+          Object.fromEntries(
+            words.map((w) => [
+              w.word.toLowerCase(),
+              { meaningJa: w.meaningJa, senses: w.senses, example: w.example },
+            ]),
+          ),
+        );
+      }
+      const dictionary = Object.assign({}, ...readJson<Record<string, string>>(this, dictionaryDir)) as Record<string, string>;
+      return moduleOf(
+        Object.fromEntries(
+          words.map((w) => {
+            const term = w.word.toLowerCase();
+            return [term, Object.hasOwn(dictionary, term) ? (pronunciationOf(dictionary[term]) ?? "") : ""];
+          }),
+        ),
       );
-      return `export default JSON.parse(${JSON.stringify(JSON.stringify(meanings))});`;
     },
   };
 }

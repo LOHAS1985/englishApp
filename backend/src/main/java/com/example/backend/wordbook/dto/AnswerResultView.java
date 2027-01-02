@@ -18,5 +18,7 @@ public record AnswerResultView(
     String color,
     List<Sense> senses,
     /** 重要語句に指定しているか */
-    boolean important) {
+    boolean important,
+    /** 例文の中の出題語の形(画面で強調して出す)。例文が無ければ null */
+    String exampleAnswer) {
 }

@@ -254,7 +254,7 @@ describe("イディオムの4択: 重要語句", () => {
     await user.click(screen.getByRole("button", { name: "〜を延期する" }));
     await user.keyboard(" ");
 
-    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "重要語句" }).getAttribute("aria-pressed")).toBe("false");
     await vi.waitFor(() => expect(api.setIdiomImportant).toHaveBeenCalledWith("i2", false));
   });
 

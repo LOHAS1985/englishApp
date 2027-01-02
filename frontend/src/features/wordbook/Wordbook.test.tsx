@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { fetchWordbookHistory, fetchWordbookSummary } from "../../api/client";
@@ -32,9 +33,11 @@ describe("単語帳のメニュー", () => {
     );
 
     expect(await screen.findByText("12")).toBeTruthy();
+    expect(screen.getByText("登録 500 語")).toBeTruthy();
     expect(screen.getByText("431")).toBeTruthy();
     expect(screen.getByText(/今日の復習/)).toBeTruthy();
-    expect(screen.getByText("7 語")).toBeTruthy();
-    expect(screen.getByRole<HTMLButtonElement>("button", { name: "重要語句の4択" }).disabled).toBe(false);
+    // 「★ 重要語句」に切り替えると、4択・穴埋めは重要語句だけの出題になる
+    await userEvent.click(screen.getByRole("button", { name: "★ 重要語句 7" }));
+    expect(screen.getByRole<HTMLButtonElement>("button", { name: "4択" }).disabled).toBe(false);
   });
 });

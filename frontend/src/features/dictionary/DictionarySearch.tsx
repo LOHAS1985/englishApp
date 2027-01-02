@@ -11,6 +11,7 @@ import { flushOutbox } from "../../api/outbox";
 import PronounceButton from "../wordbook/PronounceButton";
 import { messageOf } from "../../shared/errorMessage";
 import { toHeadword } from "../wordbook/wordbookRules";
+import SenseList from "../wordbook/SenseList";
 import DictionaryEntries from "./DictionaryEntries";
 import { findIdioms, suggestIdioms } from "./idiomLookup";
 import { suggestTerms } from "./lookup";
@@ -152,25 +153,23 @@ export default function DictionarySearch({
       )}
       {idioms.map((idiom) => (
         <div key={idiom.id}>
-          <p className="flex items-center gap-2">
-            <span className="font-bold text-slate-900">{idiom.phrase}</span>
+          <p className="flex flex-wrap items-center gap-2">
+            <span className="text-xl font-bold text-slate-900">{idiom.phrase}</span>
             <PronounceButton word={idiom.phrase} />
           </p>
-          <p className="mt-1 text-sm text-slate-800">
-            <span className="mr-2 rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-600">イディオムの意味</span>
-            {idiom.meaningJa}
-          </p>
-          <p className="text-sm text-slate-600">{idiom.example.replace(/\*\*/g, "")}</p>
+          <SenseList senses={[{ pos: "イディオム", meaningJa: idiom.meaningJa }]} large className="mt-2" />
+          <p className="mt-2 text-sm text-slate-600">{idiom.example.replace(/\*\*/g, "")}</p>
         </div>
       ))}
       <DictionaryEntries term={query} hideMissing={idioms.length > 0} />
+      {/* 追加のボタンは最下部に置き、意味が長くても隠れないように下端に貼り付ける(利用者の要望) */}
       {headword && (
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="sticky bottom-0 z-10 grid grid-cols-2 gap-2 border-t border-slate-200 bg-white py-3">
           <button
             type="button"
             onClick={save}
             disabled={saving}
-            className="rounded bg-[#16233d] px-4 py-2 text-sm font-semibold text-white hover:bg-[#23365c] disabled:opacity-50 transition-colors"
+            className="rounded bg-[#16233d] px-3 py-2 text-sm font-semibold text-white hover:bg-[#23365c] disabled:opacity-50 transition-colors"
           >
             {saving ? "追加中…" : "単語帳に追加"}
           </button>
@@ -178,7 +177,7 @@ export default function DictionarySearch({
             type="button"
             onClick={markImportant}
             disabled={saving}
-            className="rounded border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 disabled:opacity-50 transition-colors"
+            className="rounded border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 disabled:opacity-50 transition-colors"
           >
             ★ 重要語句にする
           </button>
@@ -187,13 +186,13 @@ export default function DictionarySearch({
               type="button"
               onClick={addCandidate}
               disabled={saving}
-              className="rounded border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 disabled:opacity-50 transition-colors"
+              className="col-span-2 rounded border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 disabled:opacity-50 transition-colors"
             >
               イディオムの候補に入れる
             </button>
           )}
           {notice?.query === query && (
-            <span className={`text-sm ${notice.ok ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>{notice.text}</span>
+            <span className={`col-span-2 text-sm ${notice.ok ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>{notice.text}</span>
           )}
         </div>
       )}

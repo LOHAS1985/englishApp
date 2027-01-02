@@ -3,6 +3,7 @@ import type { WordbookColor, WordbookWord } from "../../api/client";
 import ColorButtons from "./ColorButtons";
 import ImportantStar from "./ImportantStar";
 import PronounceButton from "./PronounceButton";
+import Ipa from "../dictionary/Ipa";
 import SenseList from "./SenseList";
 import { LEVEL_LABELS, dueLabel } from "./wordbookRules";
 
@@ -40,22 +41,44 @@ export default function WordbookWordRow({
   const [meaningDraft, setMeaningDraft] = useState("");
   const [editingExample, setEditingExample] = useState(false);
   const [exampleDraft, setExampleDraft] = useState<ExampleDraft>({ en: "", answer: "", ja: "" });
+  /** 例文や修正の欄は、行を押して開く */
+  const [open, setOpen] = useState(false);
 
   return (
-    <li className="rounded-lg bg-white border border-slate-200 p-4">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1">
-            <ImportantStar value={word.important === true} onChange={onChangeImportant} />
-            <p className="font-semibold flex items-center gap-2">
-              {word.word}
-              <PronounceButton word={word.word} />
-              {word.level != null && LEVEL_LABELS[word.level] && (
-                <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[word.level]}</span>
-              )}
-            </p>
+    <li className="rounded-lg bg-white border border-slate-200 px-3 py-2">
+      <div className="flex items-center gap-2">
+        <ImportantStar value={word.important === true} onChange={onChangeImportant} />
+        {/* 行を押しても開く。キーボードと読み上げには「詳細」のボタンがある */}
+        <div className="min-w-0 flex-1 cursor-pointer" onClick={() => setOpen((v) => !v)}>
+          <div className="flex flex-wrap items-center gap-x-2">
+            <p className="font-semibold">{word.word}</p>
+            <Ipa word={word.word} />
+            <PronounceButton word={word.word} />
+            <button
+              type="button"
+              aria-expanded={open}
+              aria-label={`「${word.word}」の詳細`}
+              onClick={(e) => {
+                e.stopPropagation();
+                setOpen((v) => !v);
+              }}
+              className="px-1 text-slate-500"
+            >
+              {open ? "▴" : "▾"}
+            </button>
           </div>
-          {editingMeaning ? (
+          <p className="text-sm text-slate-700">
+            {word.meaningJa ?? <span className="text-slate-400">{translationNote(word)}</span>}
+          </p>
+        </div>
+        <ColorButtons value={word.color} onChange={onChangeColor} small />
+      </div>
+      {open && (
+        <div className="mt-2 border-t border-slate-200 pt-2">
+          {word.level != null && LEVEL_LABELS[word.level] && (
+            <span className="text-xs text-slate-500">{LEVEL_LABELS[word.level]}</span>
+          )}
+          {editingMeaning && (
             <div className="flex gap-2 mt-2">
               <input
                 aria-label="訳"
@@ -75,10 +98,6 @@ export default function WordbookWordRow({
                 キャンセル
               </button>
             </div>
-          ) : (
-            <p className="text-sm text-slate-700">
-              {word.meaningJa ?? <span className="text-slate-400">{translationNote(word)}</span>}
-            </p>
           )}
           <SenseList senses={word.senses} className="mt-1" />
           {editingExample ? (
@@ -136,9 +155,6 @@ export default function WordbookWordRow({
               ? "まだ出していません"
               : `出題 ${word.timesAsked}回・正解 ${word.timesCorrect}回・次の復習 ${dueLabel(word.nextDueDate, today)}`}
           </p>
-        </div>
-        <div className="flex flex-col items-end gap-2">
-          <ColorButtons value={word.color} onChange={onChangeColor} />
           <div className="flex gap-3 text-sm">
             <button
               onClick={() => {
@@ -167,7 +183,7 @@ export default function WordbookWordRow({
             </button>
           </div>
         </div>
-      </div>
+      )}
     </li>
   );
 }

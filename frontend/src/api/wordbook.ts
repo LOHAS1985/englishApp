@@ -83,6 +83,8 @@ export interface WordbookAnswerResult {
   correctAnswer: string;
   exampleEn: string | null;
   exampleJa: string | null;
+  /** 例文の中の出題語の形(強調して出す。古いサーバーの応答には無い) */
+  exampleAnswer?: string | null;
   color: WordbookColor;
   /** 品詞ごとの主な意味。出題の意味のほかにも使い方があると分かるように出す */
   senses?: WordbookSense[];

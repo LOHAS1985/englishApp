@@ -59,7 +59,8 @@ describe("単語一覧: 例文を直す", () => {
       </MemoryRouter>,
     );
 
-    await userEvent.click(await screen.findByRole("button", { name: "例文を直す" }));
+    await openRow("abandon");
+    await userEvent.click(screen.getByRole("button", { name: "例文を直す" }));
     const en = screen.getByLabelText("例文(英語)");
     await userEvent.clear(en);
     await userEvent.type(en, "They had to abandon the plan.");
@@ -86,13 +87,18 @@ describe("単語一覧: 例文を直す", () => {
       </MemoryRouter>,
     );
 
-    await userEvent.click(await screen.findByRole("button", { name: "例文を直す" }));
+    await openRow("abandon");
+    await userEvent.click(screen.getByRole("button", { name: "例文を直す" }));
     await userEvent.click(screen.getByRole("button", { name: "保存" }));
 
     expect(await screen.findByText("空欄にする語が例文の中に見つかりません")).toBeTruthy();
     expect(screen.getByLabelText("例文(英語)")).toBeTruthy();
   });
 });
+
+/** 行の詳細(例文・出題の状況・修正)を開く */
+const openRow = async (word: string) =>
+  userEvent.click(await screen.findByRole("button", { name: `「${word}」の詳細` }));
 
 const many = (count: number): WordbookWord[] =>
   Array.from({ length: count }, (_, i) =>
@@ -178,7 +184,9 @@ describe("単語一覧: 50語ずつの表示・絞り込み・並べ替え・検
     ]);
     renderList();
 
-    expect(await screen.findByText("まだ出していません")).toBeTruthy();
+    await openRow("fresh");
+    await openRow("asked");
+    expect(screen.getByText("まだ出していません")).toBeTruthy();
     expect(screen.getByText(/出題 3回・正解 2回・次の復習 1\/1/)).toBeTruthy();
   });
 });
@@ -194,7 +202,9 @@ describe("水準", () => {
         <WordbookList />
       </MemoryRouter>,
     );
-    expect(await screen.findByText("600点", { selector: "span" })).toBeTruthy();
+    await openRow("agenda");
+    await openRow("cajole");
+    expect(screen.getByText("600点", { selector: "span" })).toBeTruthy();
     expect(screen.getByText("930点", { selector: "span" })).toBeTruthy();
 
     await userEvent.selectOptions(screen.getByLabelText("レベル"), "4");
@@ -213,7 +223,8 @@ describe("単語一覧: 訳を直す", () => {
       </MemoryRouter>,
     );
 
-    await userEvent.click(await screen.findByRole("button", { name: "訳を直す" }));
+    await openRow("abandon");
+    await userEvent.click(screen.getByRole("button", { name: "訳を直す" }));
     const meaning = screen.getByLabelText("訳");
     expect((meaning as HTMLInputElement).value).toBe("を捨てる");
     await userEvent.clear(meaning);
@@ -233,7 +244,8 @@ describe("単語一覧: 訳を直す", () => {
       </MemoryRouter>,
     );
 
-    await userEvent.click(await screen.findByRole("button", { name: "訳を直す" }));
+    await openRow("abandon");
+    await userEvent.click(screen.getByRole("button", { name: "訳を直す" }));
     await userEvent.click(screen.getByRole("button", { name: "保存" }));
 
     expect(await screen.findByText("通信エラー")).not.toBeNull();

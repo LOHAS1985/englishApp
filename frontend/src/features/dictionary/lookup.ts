@@ -5,6 +5,7 @@ import { irregularBases, normalizeTerm, regularBases } from "./forms";
 export interface WordbookMeaning {
   meaningJa: string;
   senses?: WordbookSense[];
+  example?: { en: string; ja: string; answer: string };
 }
 
 export interface DictionaryEntry {
@@ -19,7 +20,7 @@ type Bucket = Record<string, string>;
 
 const buckets = import.meta.glob<Bucket>("../../generated/dictionary/*.json", { import: "default" });
 
-async function loadBucket(term: string): Promise<Bucket> {
+export async function loadBucket(term: string): Promise<Bucket> {
   const load = buckets[`../../generated/dictionary/${term[0]}.json`];
   return load ? load() : {};
 }

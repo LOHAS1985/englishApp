@@ -178,6 +178,6 @@ public class WordbookQuizService {
   private AnswerResultView result(WordbookWord word, boolean correct, String correctAnswer) {
     return new AnswerResultView(correct, word.getWord(), word.getMeaningJa(), correctAnswer,
         word.getExampleEn(), word.getExampleJa(), word.getColor().name(), wordService.sensesOf(word),
-        word.isImportant());
+        word.isImportant(), word.getExampleAnswer());
   }
 }

@@ -50,6 +50,9 @@ describe("イディオムの一覧(単語帳の一覧と同じ作り)", () => {
   it("語句・訳・例文と出題の状況を出し、まだ出していないものはそう表示する", async () => {
     open();
     expect(await screen.findByText("follow up on", { selector: "p" })).toBeTruthy();
+    // 例文と出題の状況は、行を開くと出る
+    await userEvent.click(screen.getByRole("button", { name: "「follow up on」の詳細" }));
+    await userEvent.click(screen.getByRole("button", { name: "「put up with」の詳細" }));
     expect(screen.getByText("follow up on", { selector: "strong" })).toBeTruthy();
     expect(screen.getByText("注文の件を追って確認します。")).toBeTruthy();
     expect(screen.getByText("まだ出していません")).toBeTruthy();

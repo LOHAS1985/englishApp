@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
+import HighlightedExample from "../wordbook/HighlightedExample";
 import PronounceButton from "../wordbook/PronounceButton";
+import SenseList from "../wordbook/SenseList";
+import { groupByPos, pronunciationOf } from "./ejdict";
 import { lookupTerm, type DictionaryEntry } from "./lookup";
 
 /** 語の意味の一覧。term が変わるたびに引き直す */
@@ -26,33 +29,50 @@ export default function DictionaryEntries({ term, hideMissing = false }: { term:
   if (result.entries.length === 0) return hideMissing ? null : <p className="text-sm text-slate-500">「{term}」は辞書にありません</p>;
 
   return (
-    <ul className="space-y-3">
+    <ul className="space-y-5">
       {result.entries.map((entry) => (
-        <li key={entry.headword}>
-          <p className="flex items-center gap-2">
-            <span className="font-bold text-slate-900">{entry.headword}</span>
-            <PronounceButton word={entry.headword} />
-          </p>
-          {entry.wordbook && (
-            <div className="mt-1 text-sm text-slate-800">
-              <span className="mr-2 rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-600">単語帳の意味</span>
-              {entry.wordbook.meaningJa}
-              {entry.wordbook.senses?.map((sense) => (
-                <p key={sense.pos} className="text-slate-600">
-                  【{sense.pos}】{sense.meaningJa}
-                </p>
-              ))}
-            </div>
-          )}
-          {entry.meanings && (
-            <ul className="mt-1 list-disc pl-5 text-sm leading-6 text-slate-700">
-              {entry.meanings.map((meaning, i) => (
-                <li key={i}>{meaning}</li>
-              ))}
-            </ul>
-          )}
-        </li>
+        <EntryView key={entry.headword} entry={entry} />
       ))}
     </ul>
+  );
+}
+
+/**
+ * 1語の表示。発音記号、品詞ごとの意味(単語帳の語はその意味、それ以外は辞書の記号から分ける)、
+ * 単語帳の例文を出し、辞書の意味の全部は畳んでおく
+ */
+function EntryView({ entry }: { entry: DictionaryEntry }) {
+  const ipa = entry.meanings ? pronunciationOf(entry.meanings.join(" / ")) : null;
+  const own = entry.wordbook;
+  const senses = own?.senses?.length
+    ? own.senses
+    : own
+      ? [{ pos: null, meaningJa: own.meaningJa }]
+      : groupByPos(entry.meanings ?? []);
+  return (
+    <li>
+      <p className="flex flex-wrap items-center gap-2">
+        <span className="text-xl font-bold text-slate-900">{entry.headword}</span>
+        {ipa && <span className="text-sm text-slate-500">[{ipa}]</span>}
+        <PronounceButton word={entry.headword} />
+      </p>
+      <SenseList senses={senses} large className="mt-2" />
+      {own?.example && (
+        <div className="mt-3 border-t border-slate-200 pt-2">
+          <HighlightedExample text={own.example.en} word={own.example.answer} className="text-sm text-slate-700" />
+          <p className="text-sm text-slate-500">{own.example.ja}</p>
+        </div>
+      )}
+      {entry.meanings && (
+        <details className="mt-2">
+          <summary className="cursor-pointer text-sm text-[#2463a8]">辞書の意味をすべて見る</summary>
+          <ul className="mt-1 list-disc pl-5 text-sm leading-6 text-slate-700">
+            {entry.meanings.map((meaning, i) => (
+              <li key={i}>{meaning}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </li>
   );
 }

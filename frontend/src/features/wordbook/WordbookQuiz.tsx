@@ -17,6 +17,7 @@ import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import AnswerResultPanel from "./AnswerResultPanel";
 import { type Kind, type Question, fetchQuestion } from "./wordbookQuestion";
 import PronounceButton from "./PronounceButton";
+import Ipa from "../dictionary/Ipa";
 import { pronounce } from "./pronounce";
 import { COLOR_ORDER, LEVEL_LABELS } from "./wordbookRules";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
@@ -346,6 +347,7 @@ export default function WordbookQuiz() {
             <div>
               <div className="flex items-center gap-3 mb-6">
                 <p className="font-serif text-3xl text-slate-900">{question.data.word}</p>
+                <Ipa word={question.data.word} />
                 {/* 4択は英単語を見せる問題なので、解答前から読み方を聞ける(穴埋めは答えが分かるので解答後だけ) */}
                 <PronounceButton word={question.data.word} />
               </div>

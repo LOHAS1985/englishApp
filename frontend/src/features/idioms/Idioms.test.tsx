@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import * as api from "../../api/client";
@@ -70,19 +71,20 @@ const open = () =>
 describe("イディオムのメニュー(単語帳のメニューと同じ作り)", () => {
   it("登録数と色ごとの個数、今日の復習・まだ出していない個数を出す", async () => {
     open();
-    expect(await screen.findByText("登録")).toBeTruthy();
-    const stat = (label: string) => screen.getByText(label).nextElementSibling?.textContent;
-    expect(stat("登録")).toBe("3");
-    expect(stat("無色")).toBe("1");
-    expect(stat("青")).toBe("1");
-    expect(stat("黄")).toBe("0");
-    expect(stat("赤")).toBe("1");
-    expect(document.body.textContent).toContain("今日の復習 1 個・まだ出していないイディオム 1 個");
+    expect(await screen.findByText("登録 3 個")).toBeTruthy();
+    const color = (label: string) => screen.getByText(label).parentElement?.textContent;
+    expect(color("無色")).toBe("無色1");
+    expect(color("青")).toBe("青1");
+    expect(color("黄")).toBe("黄0");
+    expect(color("赤")).toBe("赤1");
+    const tile = (label: string) => screen.getByText(label).previousElementSibling?.textContent;
+    expect(tile("今日の復習")).toBe("1");
+    expect(tile("未学習")).toBe("1");
   });
 
   it("4択・穴埋め・一覧へ進め、最近の解答を新しい順に○×つきで出す", async () => {
     open();
-    await screen.findByText("登録");
+    await screen.findByText("登録 3 個");
     const buttons = screen.getAllByRole("button");
     for (const [label, path] of [
       ["4択", "/idioms/choice"],
@@ -92,7 +94,12 @@ describe("イディオムのメニュー(単語帳のメニューと同じ作り
       buttons.find((b) => b.textContent?.startsWith(label))?.click();
       expect(navigate).toHaveBeenLastCalledWith(path);
     }
-    const rows = screen.getAllByRole("listitem").map((li) => li.textContent ?? "");
+    // 最近の解答は畳んである
+    await userEvent.click(screen.getByRole("button", { name: /^最近の解答/ }));
+    const rows = screen
+      .getAllByRole("listitem")
+      .filter((li) => /[○×]/.test(li.textContent ?? ""))
+      .map((li) => li.textContent ?? "");
     expect(rows[0]).toContain("×put up with");
     expect(rows[1]).toContain("○follow up on");
   });
@@ -101,8 +108,9 @@ describe("イディオムのメニュー(単語帳のメニューと同じ作り
     vi.mocked(api.fetchIdiomProgress).mockRejectedValue(new Error("x"));
     vi.mocked(api.fetchIdiomHistory).mockRejectedValue(new Error("x"));
     open();
+    await userEvent.click(screen.getByRole("button", { name: /^最近の解答/ }));
     expect(await screen.findByText("まだ記録がありません。")).toBeTruthy();
-    expect(screen.queryByText("登録")).toBeNull();
+    expect(screen.queryByText(/^登録/)).toBeNull();
     expect(screen.getAllByRole("button").some((b) => b.textContent?.startsWith("一覧"))).toBe(true);
   });
 });

@@ -12,12 +12,11 @@ import {
 } from "../../api/client";
 import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
+import FilterChips from "./FilterChips";
 import WordbookWordRow from "./WordbookWordRow";
 import type { ExampleDraft } from "./WordbookWordRow";
 import {
-  COLOR_LABELS,
   COLOR_ORDER,
-  FILTER_LABELS,
   PAGE_SIZE,
   SORT_LABELS,
   matchesFilter,
@@ -36,9 +35,6 @@ import {
 const FILTERS: WordFilter[] = ["ALL", "IMPORTANT", "DUE", "UNSEEN", ...COLOR_ORDER];
 const SORTS = Object.keys(SORT_LABELS) as WordSort[];
 
-const filterLabel = (f: WordFilter) =>
-  f === "ALL" || f === "IMPORTANT" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f];
-
 /**
  * 単語帳の一覧。重要語句・色・今日の復習・未学習・水準で絞り込み、検索(語・訳・例文)、並べ替え、色の付け替え、
  * 重要語句の指定、訳と例文の修正、手動追加、削除ができる。語が多いので50語ずつ出す。
@@ -54,6 +50,7 @@ export default function WordbookList() {
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [newWord, setNewWord] = useState("");
   const [notice, setNotice] = useState("");
+  const [adding, setAdding] = useState(false);
 
   const today = useMemo(() => todayJst(), []);
 
@@ -180,44 +177,7 @@ export default function WordbookList() {
   return (
     <FeatureShell title="単語一覧" back={{ to: "/wordbook", label: "単語帳" }}>
 
-        <div className="rounded-lg bg-white border border-slate-200 p-4 mb-6">
-          <p className="text-sm font-semibold text-slate-700 mb-2">単語を追加</p>
-          <div className="flex gap-3">
-            <input
-              aria-label="追加する単語"
-              value={newWord}
-              onChange={(e) => setNewWord(e.target.value)}
-              placeholder="英単語・語句(due to など)"
-              className="flex-1 border border-slate-300 rounded px-3 py-2 text-sm"
-            />
-            <button
-              onClick={add}
-              className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
-            >
-              追加
-            </button>
-          </div>
-          {notice && <p className="text-sm text-slate-600 mt-2">{notice}</p>}
-        </div>
-
-        <div className="flex flex-wrap gap-2 mb-4">
-          {FILTERS.map((f) => (
-            <button
-              key={f}
-              onClick={() => {
-                setFilter(f);
-                resetPage();
-              }}
-              aria-pressed={filter === f}
-              className={`text-sm rounded-full border px-3 py-1 transition-colors ${
-                filter === f ? "border-slate-900 bg-slate-900 text-white" : "border-slate-300 hover:bg-slate-100"
-              }`}
-            >
-              {filterLabel(f)} {countOf(f)}
-            </button>
-          ))}
-        </div>
-        <div className="flex flex-col sm:flex-row gap-3 mb-6">
+        <div className="flex gap-2 mb-3">
           <input
             aria-label="検索"
             value={query}
@@ -226,8 +186,47 @@ export default function WordbookList() {
               resetPage();
             }}
             placeholder="英単語・訳・例文で検索"
-            className="flex-1 border border-slate-300 rounded px-3 py-2 text-sm"
+            className="min-w-0 flex-1 border border-slate-300 rounded px-3 py-2 text-sm bg-white"
           />
+          <button
+            type="button"
+            onClick={() => setAdding((v) => !v)}
+            aria-expanded={adding}
+            className="shrink-0 rounded border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100"
+          >
+            ＋ 追加
+          </button>
+        </div>
+        {adding && (
+          <div className="flex gap-3 mb-3">
+            <input
+              aria-label="追加する単語"
+              value={newWord}
+              autoFocus
+              onChange={(e) => setNewWord(e.target.value)}
+              placeholder="英単語・語句(due to など)"
+              className="min-w-0 flex-1 border border-slate-300 rounded px-3 py-2 text-sm"
+            />
+            <button
+              onClick={add}
+              className="text-sm font-semibold text-white bg-[#16233d] rounded px-4 py-2 hover:bg-[#23365c] transition-colors"
+            >
+              追加
+            </button>
+          </div>
+        )}
+        {notice && <p className="text-sm text-slate-600 mb-3">{notice}</p>}
+
+        <FilterChips
+          filters={FILTERS}
+          value={filter}
+          onChange={(f) => {
+            setFilter(f);
+            resetPage();
+          }}
+          countOf={countOf}
+        />
+        <div className="flex flex-wrap gap-3 mb-4">
           <select
             aria-label="レベル"
             value={String(level)}
@@ -264,7 +263,7 @@ export default function WordbookList() {
         {error && <p className="text-sm text-[#c0392b]">{error}</p>}
         {!loading && !error && matched.length === 0 && <p className="text-sm text-slate-500">該当する単語がありません。</p>}
 
-        <ul className="space-y-3">
+        <ul className="space-y-2">
           {shown.map((word) => (
             <WordbookWordRow
               key={word.id}

@@ -34,7 +34,9 @@ describe("どの画面でも引ける辞書", () => {
 
     await user.click(screen.getByRole("button", { name: /辞書/ }));
     await user.type(screen.getByRole("searchbox", { name: "辞書で調べる語" }), "abandon");
-    expect(await screen.findByText("単語帳の意味", {}, { timeout: 5000 })).toBeTruthy();
+    // 単語帳の語は、品詞ごとの意味と例文を出す
+    expect(await screen.findByLabelText("品詞ごとの主な意味", {}, { timeout: 5000 })).toBeTruthy();
+    expect(screen.getByText("辞書の意味をすべて見る")).toBeTruthy();
 
     await user.click(screen.getByRole("button", { name: "単語帳に追加" }));
     expect(addWordbookWord).toHaveBeenCalledWith("abandon");
@@ -61,7 +63,7 @@ describe("どの画面でも引ける辞書", () => {
 
     await user.clear(box);
     await user.type(box, "gave up");
-    expect(await screen.findByText("イディオムの意味", {}, { timeout: 5000 })).toBeTruthy();
+    expect(await screen.findByText("イディオム", { selector: "dt" }, { timeout: 5000 })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "イディオムの候補に入れる" })).toBeNull();
 
     await user.clear(box);

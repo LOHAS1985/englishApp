@@ -331,7 +331,7 @@ describe("単語帳: 答えを見る", () => {
     await userEvent.click(screen.getByRole("button", { name: "答えを見る" }));
 
     expect(vi.mocked(submitWordbookFill).mock.calls[0]?.slice(0, 2)).toEqual([3, ""]);
-    expect(await screen.findByText("mandatory", { selector: "span.font-semibold" })).toBeTruthy();
+    expect(await screen.findByText("mandatory", { selector: "span.font-bold" })).toBeTruthy();
     // 自分で答えたわけではないので「不正解」とは出さない
     expect(screen.queryByText("✗ 不正解")).toBeNull();
     expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
@@ -463,7 +463,9 @@ describe("単語帳: 終了する", () => {
     await userEvent.click(screen.getByRole("button", { name: "延期する" }));
 
     const end = await screen.findByRole("button", { name: "終了する" });
-    expect(end.parentElement).toBe(screen.getByRole("button", { name: "次の問題" }).parentElement);
+    // 同じ下端の帯に、「次の問題」(広め)と並べる
+    const next = screen.getByRole("button", { name: "次の問題" });
+    expect(end.parentElement?.parentElement).toBe(next.parentElement?.parentElement);
   });
 });
 
@@ -513,11 +515,12 @@ describe("単語帳の出題: 重要語句だけ", () => {
     expect(vi.mocked(fetchWordbookChoice).mock.calls[1]?.[2]).toBe(true);
 
     await userEvent.click(screen.getByRole("button", { name: "延期する" }));
-    const button = await screen.findByRole("button", { name: "★ 重要語句" });
+    const button = await screen.findByRole("button", { name: "重要語句" });
+    expect(button.getAttribute("aria-pressed")).toBe("true");
     await userEvent.click(button);
 
     expect(setWordbookImportant).toHaveBeenCalledWith(1, false);
-    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "重要語句" }).getAttribute("aria-pressed")).toBe("false");
   });
 
   it("指定の保存に失敗したら、元の表示に戻して理由を出す", async () => {
@@ -529,10 +532,10 @@ describe("単語帳の出題: 重要語句だけ", () => {
     renderImportant();
     await screen.findByText("defer");
     await userEvent.click(screen.getByRole("button", { name: "延期する" }));
-    await userEvent.click(await screen.findByRole("button", { name: "☆ 重要語句にする" }));
+    await userEvent.click(await screen.findByRole("button", { name: "重要語句" }));
 
     expect(await screen.findByText("重要語句の変更に失敗しました")).toBeTruthy();
-    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "重要語句" }).getAttribute("aria-pressed")).toBe("false");
   });
 
   it("解答後は Space で指定と解除ができる。「次の問題」にフォーカスがあっても次へは進まない", async () => {
@@ -549,7 +552,7 @@ describe("単語帳の出題: 重要語句だけ", () => {
 
     await userEvent.keyboard(" ");
     expect(setWordbookImportant).toHaveBeenLastCalledWith(1, true);
-    expect(screen.getByRole("button", { name: "★ 重要語句" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "重要語句" }).getAttribute("aria-pressed")).toBe("true");
     await userEvent.keyboard(" ");
     expect(setWordbookImportant).toHaveBeenLastCalledWith(1, false);
     expect(screen.getByText("1問目")).toBeTruthy();

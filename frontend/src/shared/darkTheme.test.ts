@@ -97,6 +97,8 @@ const CHECKED_WITHOUT_OVERRIDE = new Set([
   "text-slate-300",
   // 「済 ✓」の緑の文字(ダークの背景に対して比 4.5 以上)
   "text-[#5b9a3c]",
+  // 重要語句の星の黄色(暗い背景でも読める)
+  "text-[#e6b800]",
 ]);
 
 describe("ダークモードの色の置き換え", () => {

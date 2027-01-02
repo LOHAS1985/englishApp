@@ -66,7 +66,8 @@ export default function DictionaryDock() {
               閉じる
             </button>
           </div>
-          <div className="overflow-y-auto px-4 py-3">
+          {/* 下の余白は付けない(下端に貼り付ける追加のボタンが持つ) */}
+          <div className="overflow-y-auto px-4 pt-3">
             <DictionarySearch query={query} onQueryChange={setQuery} autoFocus />
           </div>
         </div>

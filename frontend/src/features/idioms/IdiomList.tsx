@@ -10,9 +10,10 @@ import {
 import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
+import FilterChips from "../wordbook/FilterChips";
 import ImportantStar from "../wordbook/ImportantStar";
 import PronounceButton from "../wordbook/PronounceButton";
-import { COLOR_LABELS, COLOR_ORDER, FILTER_LABELS, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
+import { COLOR_ORDER, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
 import IdiomCandidates from "./IdiomCandidates";
 import IdiomExample from "./IdiomExample";
 import { applyColor, applyImportant, colorOf, isImportant, todayJst, type ProgressMap } from "./idiomProgress";
@@ -30,9 +31,6 @@ import {
 
 const FILTERS: IdiomFilter[] = ["ALL", "IMPORTANT", "DUE", "UNSEEN", ...COLOR_ORDER];
 const SORTS = Object.keys(SORT_LABELS) as IdiomSort[];
-
-const filterLabel = (f: IdiomFilter) =>
-  f === "ALL" || f === "IMPORTANT" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f];
 
 /**
  * イディオムの一覧(単語帳の一覧と同じ作り)。重要語句・色・今日の復習・未学習で絞り込み、検索(語句・意味・例文)、
@@ -134,23 +132,15 @@ export default function IdiomList() {
           )}
         </div>
 
-        <div className="flex flex-wrap gap-2 mb-4">
-          {FILTERS.map((f) => (
-            <button
-              key={f}
-              onClick={() => {
-                setFilter(f);
-                resetPage();
-              }}
-              aria-pressed={filter === f}
-              className={`text-sm rounded-full border px-3 py-1 transition-colors ${
-                filter === f ? "border-slate-900 bg-slate-900 text-white" : "border-slate-300 hover:bg-slate-100"
-              }`}
-            >
-              {filterLabel(f)} {countOf(f)}
-            </button>
-          ))}
-        </div>
+        <FilterChips
+          filters={FILTERS}
+          value={filter}
+          onChange={(f) => {
+            setFilter(f);
+            resetPage();
+          }}
+          countOf={countOf}
+        />
         <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 mb-6">
           <input
             type="search"
@@ -233,7 +223,7 @@ export default function IdiomList() {
         {error && <p className="text-sm text-[#c0392b]">{error}</p>}
         {idioms && matched.length === 0 && <p className="text-sm text-slate-500">条件に合うイディオムがありません。</p>}
 
-        <ul className="space-y-3">
+        <ul className="space-y-2">
           {shown.map((idiom) => (
             <IdiomRow
               key={idiom.id}
@@ -274,26 +264,44 @@ function IdiomRow({
 }) {
   const p = progress.get(idiom.id);
   const asked = p?.timesAsked ?? 0;
+  /** 例文と出題の状況は、行を押して開く */
+  const [open, setOpen] = useState(false);
   return (
-    <li className="rounded-lg bg-white border border-slate-200 p-4">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1">
-            <ImportantStar value={isImportant(progress, idiom.id)} onChange={onChangeImportant} />
-            <p className="font-semibold flex items-center gap-2">
-              {idiom.phrase}
-              <PronounceButton word={idiom.phrase} />
-              <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
-            </p>
+    <li className="rounded-lg bg-white border border-slate-200 px-3 py-2">
+      <div className="flex items-center gap-2">
+        <ImportantStar value={isImportant(progress, idiom.id)} onChange={onChangeImportant} />
+        {/* 行を押しても開く。キーボードと読み上げには「詳細」のボタンがある */}
+        <div className="min-w-0 flex-1 cursor-pointer" onClick={() => setOpen((v) => !v)}>
+          <div className="flex flex-wrap items-center gap-x-2">
+            <p className="font-semibold">{idiom.phrase}</p>
+            <PronounceButton word={idiom.phrase} />
+            <button
+              type="button"
+              aria-expanded={open}
+              aria-label={`「${idiom.phrase}」の詳細`}
+              onClick={(e) => {
+                e.stopPropagation();
+                setOpen((v) => !v);
+              }}
+              className="px-1 text-slate-500"
+            >
+              {open ? "▴" : "▾"}
+            </button>
           </div>
           <p className="text-sm text-slate-700">{idiom.meaningJa}</p>
-          <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
+        </div>
+        <ColorButtons value={colorOf(progress, idiom.id)} onChange={onChangeColor} small />
+      </div>
+      {open && (
+        <div className="mt-2 border-t border-slate-200 pt-2">
+          <div className="text-sm text-slate-500 flex items-start gap-2">
             <div className="flex-1">
               <IdiomExample example={idiom.example} />
               <p className="text-slate-400">{idiom.exampleJa}</p>
             </div>
             <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
           </div>
+          <span className="text-xs text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
           <p className="text-xs text-slate-400 mt-1">
             {idiom.category}・{idiom.level}
           </p>
@@ -303,8 +311,7 @@ function IdiomRow({
               : `出題 ${asked}回・正解 ${p?.timesCorrect ?? 0}回・次の復習 ${dueLabel(p?.nextDueDate ?? null, today)}`}
           </p>
         </div>
-        <ColorButtons value={colorOf(progress, idiom.id)} onChange={onChangeColor} />
-      </div>
+      )}
     </li>
   );
 }
