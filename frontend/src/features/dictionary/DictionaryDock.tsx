@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
+import { isTypingTarget } from "../../shared/quizKeys";
 import { toHeadword } from "../wordbook/wordbookRules";
 import DictionarySearch from "./DictionarySearch";
 import { useExamLocked } from "./examLock";
@@ -31,7 +32,23 @@ export default function DictionaryDock() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [open]);
 
-  if (locked || HIDDEN_PATHS.includes(pathname)) return null;
+  const hidden = locked || HIDDEN_PATHS.includes(pathname);
+
+  // 「/」で開く(語を選んでいれば検索欄に入れる)。入力中は文字として入る
+  useEffect(() => {
+    if (open || hidden) return;
+    const onSlash = (e: KeyboardEvent) => {
+      if (e.key !== "/" || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || isTypingTarget(e.target)) return;
+      e.preventDefault();
+      const selected = toHeadword(window.getSelection()?.toString() ?? "");
+      if (selected) setQuery(selected);
+      setOpen(true);
+    };
+    document.addEventListener("keydown", onSlash);
+    return () => document.removeEventListener("keydown", onSlash);
+  }, [open, hidden]);
+
+  if (hidden) return null;
 
   return (
     <>

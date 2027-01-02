@@ -13,6 +13,7 @@ vi.mock("../../api/client", async (importOriginal) => ({
   loadIdioms: vi.fn(),
   fetchIdiomProgress: vi.fn(),
   setIdiomColor: vi.fn(),
+  setIdiomImportant: vi.fn(),
 }));
 
 const list: Idiom[] = [
@@ -109,5 +110,21 @@ describe("イディオムの一覧(単語帳の一覧と同じ作り)", () => {
     await user.click(within(first).getByRole("button", { name: "黄(あいまい)" }));
     expect(await screen.findByText(/色の変更に失敗しました|失敗/)).toBeTruthy();
     expect(within(first).getByRole("button", { name: "青(覚えた)" }).getAttribute("aria-pressed")).toBe("true");
+  });
+});
+
+describe("イディオムの一覧: 重要語句", () => {
+  it("語句の左の星で指定して、「重要語句」で絞り込める", async () => {
+    vi.mocked(api.setIdiomImportant).mockReset().mockResolvedValue(progress({ important: true }));
+    open();
+    await screen.findByText("put up with");
+
+    const star = screen.getAllByRole("button", { name: "重要語句" })[1]!;
+    await userEvent.click(star);
+    expect(api.setIdiomImportant).toHaveBeenCalledWith("i002", true);
+
+    await userEvent.click(screen.getByRole("button", { name: "★ 重要語句 1" }));
+    expect(screen.getByText("put up with")).toBeTruthy();
+    expect(screen.queryByText("follow up on")).toBeNull();
   });
 });

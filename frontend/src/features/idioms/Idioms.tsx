@@ -2,12 +2,18 @@ import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchIdiomHistory, fetchIdiomProgress, loadIdioms, type Idiom, type IdiomHistoryItem } from "../../api/client";
 import FeatureShell from "../../shared/components/FeatureShell";
+import ImportantMenu from "../wordbook/ImportantMenu";
 import { summarize, todayJst, type ProgressMap } from "./idiomProgress";
 
 const MENU = [
   { label: "4択", path: "/idioms/choice" },
   { label: "穴埋め", path: "/idioms/fill" },
   { label: "一覧", path: "/idioms/list" },
+];
+
+const IMPORTANT_MENU = [
+  { label: "4択", path: "/idioms/choice?only=important" },
+  { label: "穴埋め", path: "/idioms/fill?only=important" },
 ];
 
 /** イディオムのメニュー(単語帳のメニューと同じ作り)。集計・今日の復習・練習・一覧・最近の解答 */
@@ -70,6 +76,8 @@ export default function Idioms() {
             </button>
           ))}
         </div>
+
+        <ImportantMenu count={summary?.important ?? 0} items={IMPORTANT_MENU} noun="個" />
 
         <section>
           <h2 className="font-bold text-lg mb-3">最近の解答</h2>

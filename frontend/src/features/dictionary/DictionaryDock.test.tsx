@@ -3,13 +3,15 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { addIdiomCandidate, addWordbookWord } from "../../api/client";
+import { addIdiomCandidate, addWordbookWord, setIdiomImportant, setWordbookImportant } from "../../api/client";
 import DictionaryDock from "./DictionaryDock";
 import { useExamLock } from "./examLock";
 
 vi.mock("../../api/client", () => ({
   addWordbookWord: vi.fn(),
   addIdiomCandidate: vi.fn(),
+  setIdiomImportant: vi.fn(),
+  setWordbookImportant: vi.fn(),
   loadIdioms: vi.fn(async () => [
     { id: "i001", phrase: "give up", meaningJa: "〜をあきらめる", example: "Don't **give up**.", exampleJa: "", category: "句動詞", level: "TOEIC", difficulty: 2 },
   ]),
@@ -67,6 +69,38 @@ describe("どの画面でも引ける辞書", () => {
     await user.click(screen.getByRole("button", { name: "イディオムの候補に入れる" }));
     expect(addIdiomCandidate).toHaveBeenCalledWith("test the waters");
     expect(await screen.findByText("「test the waters」をイディオムの追加候補に入れました")).toBeTruthy();
+  });
+
+  it("「/」で開き、Enter で単語帳に追加、Ctrl+Enter で追加して重要語句にする", async () => {
+    vi.mocked(addWordbookWord).mockReset().mockResolvedValue({ added: true, word: { id: 7, word: "abandon" } } as never);
+    vi.mocked(setWordbookImportant).mockReset().mockResolvedValue({} as never);
+    const user = userEvent.setup();
+    renderAt("/grammar");
+
+    await user.keyboard("/");
+    const box = screen.getByRole<HTMLInputElement>("searchbox");
+    expect(box.value).toBe("");
+    await user.type(box, "abandon{Enter}");
+    expect(await screen.findByText("「abandon」を単語帳に追加しました")).toBeTruthy();
+    expect(setWordbookImportant).not.toHaveBeenCalled();
+
+    await user.keyboard("{Control>}{Enter}{/Control}");
+    expect(await screen.findByText("「abandon」を単語帳に追加して、重要語句にしました")).toBeTruthy();
+    expect(setWordbookImportant).toHaveBeenCalledWith(7, true);
+  });
+
+  it("イディオムの一覧にある語句で Ctrl+Enter を押すと、単語帳に入れずにイディオムを重要語句にする", async () => {
+    vi.mocked(addWordbookWord).mockReset();
+    vi.mocked(setIdiomImportant).mockReset().mockResolvedValue({} as never);
+    const user = userEvent.setup();
+    renderAt("/grammar");
+
+    await user.keyboard("/");
+    await user.type(screen.getByRole("searchbox"), "give up");
+    await user.keyboard("{Control>}{Enter}{/Control}");
+    expect(await screen.findByText("イディオム「give up」を重要語句にしました")).toBeTruthy();
+    expect(setIdiomImportant).toHaveBeenCalledWith("i001", true);
+    expect(addWordbookWord).not.toHaveBeenCalled();
   });
 
   it("模試の実施中はボタンを出さず、終わると戻る", () => {

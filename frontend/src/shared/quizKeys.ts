@@ -5,6 +5,7 @@ import { useEffect, type RefObject } from "react";
  * - 1〜9 / a〜z で選択肢を選ぶ(1 = A、2 = B …。選択肢の数を超えるキーは無視する)
  * - Enter で「解答する」「答え合わせ」「答えを見る」「次へ」。ボタンにフォーカスがあっても、この操作を優先する
  *   (再生ボタンを押した後の Enter が、再生ボタンに効いてしまわないように)。ボタンをキーで押すときは Space
+ * - Space は解答後の重要語句の指定・解除(単語帳・イディオム。渡した画面だけ。ほかはボタンを押すキーのまま)
  * - P 音声 / R 録音 / E 終了する / W 単語帳に追加 / ↑↓ 設問の移動 / J・K 本文のスクロール
  * - 数字キーを選択肢より先に受け取る処理(onNumber)。単語帳・イディオムの解答後の色の切り替えに使う
  * 渡していない操作のキーには、何もしない(ブラウザの動きのまま)。
@@ -29,6 +30,12 @@ export function isTypingTarget(target: EventTarget | null): boolean {
   return target.isContentEditable || ["TEXTAREA", "SELECT"].includes(target.tagName);
 }
 
+/** Space をそのまま使う場所(文字の入力中、チェックボックス・ラジオ、問題の外) */
+function keepsSpace(target: EventTarget | null): boolean {
+  if (isTypingTarget(target) || isOutsideQuiz(target)) return true;
+  return target instanceof HTMLInputElement && (target.type === "checkbox" || target.type === "radio");
+}
+
 /** ヘッダーのメニューや辞書・ヘルプの中の操作は、問題の操作にしない */
 function isOutsideQuiz(target: EventTarget | null): boolean {
   return target instanceof Element && target.closest('header, [role="dialog"]') !== null;
@@ -44,6 +51,8 @@ export interface QuizKeyActions {
   onEnter?: () => boolean | void;
   /** 1〜9 の数字キー。true を返したら処理済みとして、onChoice には渡さない */
   onNumber?: (n: number) => boolean;
+  /** Space。ボタンにフォーカスがあっても、この操作を優先する(解答後は「次の問題」にフォーカスがあるため) */
+  onSpace?: () => void;
   /** P: 音声を再生する・止める・聞き直す */
   onPlay?: () => void;
   /** R: 録音を始める・止める */
@@ -112,6 +121,12 @@ export function useQuizKeys(enabled: boolean, actions: RefObject<QuizKeyActions>
         if (onEnter() !== false) e.preventDefault();
         return;
       }
+      const onSpace = actions.current.onSpace;
+      if (e.key === " " && onSpace && !keepsSpace(e.target)) {
+        e.preventDefault();
+        if (!e.repeat) onSpace();
+        return;
+      }
       const onNumber = actions.current.onNumber;
       if (onNumber && /^[1-9]$/.test(e.key) && onNumber(Number(e.key))) {
         e.preventDefault();
@@ -132,7 +147,15 @@ export function useQuizKeys(enabled: boolean, actions: RefObject<QuizKeyActions>
         handler(index);
       }
     };
+    // ブラウザによっては、Space を離したときにボタンが押されるので、そちらも止める
+    const onKeyUp = (e: KeyboardEvent) => {
+      if (e.key === " " && actions.current.onSpace && !keepsSpace(e.target)) e.preventDefault();
+    };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener("keyup", onKeyUp);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("keyup", onKeyUp);
+    };
   }, [enabled, actions]);
 }

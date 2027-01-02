@@ -79,6 +79,8 @@ export interface IdiomProgress {
   /** 次の復習日(yyyy-MM-dd) */
   nextDueDate: string | null;
   lastAskedAt: string | null;
+  /** 重要語句に指定したか(古いサーバーの応答には無い) */
+  important?: boolean;
 }
 
 /** イディオムの最近の解答(新しい順。学習ログから引く) */
@@ -93,6 +95,17 @@ export const fetchIdiomHistory = () => fetchHistory<IdiomHistoryItem>("idioms", 
 
 export function fetchIdiomProgress() {
   return getJson<IdiomProgress[]>("/api/idioms/progress", "イディオムの色の取得に失敗しました");
+}
+
+/** 重要語句の指定・解除。色と同じく裏の通信として扱う */
+export function setIdiomImportant(idiomId: string, important: boolean) {
+  return getJson<IdiomProgress>(
+    `/api/idioms/${idiomId}/important`,
+    "重要語句の変更に失敗しました",
+    jsonBody("PUT", { important }),
+    undefined,
+    { background: true },
+  );
 }
 
 export function setIdiomColor(idiomId: string, color: IdiomColor) {

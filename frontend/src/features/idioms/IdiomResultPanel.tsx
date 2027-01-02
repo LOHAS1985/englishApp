@@ -5,6 +5,7 @@ import EndButton from "../../shared/components/EndButton";
 import NextButton from "../../shared/components/NextButton";
 import ActionBar from "../../shared/components/ActionBar";
 import ColorButtons from "../wordbook/ColorButtons";
+import ImportantButton from "../wordbook/ImportantButton";
 import PronounceButton from "../wordbook/PronounceButton";
 import IdiomExample from "./IdiomExample";
 import { plainExample } from "./idiomRules";
@@ -18,6 +19,8 @@ interface Props {
   revealed: boolean;
   color: IdiomColor;
   onColorChange: (color: IdiomColor) => void;
+  important: boolean;
+  onImportantChange: (important: boolean) => void;
   onNext: () => void;
   onEnd: () => void;
   /** 解答したら「次の問題」にフォーカスを移す(Enter で続けられる)ため */
@@ -28,7 +31,7 @@ interface Props {
 const CORRECT_MARK = "rounded border border-[#6a8a3e] bg-[#f1f7e8] px-2 font-semibold text-slate-900";
 
 /** イディオムの解答後の表示。単語帳の AnswerResultPanel と同じ並び(語句・訳 → 例文 → 色 → 次の問題) */
-export default function IdiomResultPanel({ idiom, kind, correct, revealed, color, onColorChange, onNext, onEnd, nextButtonRef }: Props) {
+export default function IdiomResultPanel({ idiom, kind, correct, revealed, color, onColorChange, important, onImportantChange, onNext, onEnd, nextButtonRef }: Props) {
   // 解答したら正解の欄(と、その下の色の切り替え)が見える位置へ送る
   const panelRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -62,7 +65,10 @@ export default function IdiomResultPanel({ idiom, kind, correct, revealed, color
 
       <section className="rounded border border-slate-200 bg-white p-4">
         <p className="text-xs text-slate-500 mb-2">このイディオムの色</p>
-        <ColorButtons value={color} onChange={onColorChange} />
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <ColorButtons value={color} onChange={onColorChange} />
+          <ImportantButton value={important} onChange={onImportantChange} />
+        </div>
       </section>
 
       <ActionBar>

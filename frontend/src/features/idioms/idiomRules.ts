@@ -142,13 +142,15 @@ export function buildChoiceOptions(list: Idiom[], answer: Idiom, random: () => n
   return shuffle([answer, ...wrong]);
 }
 
-/** 一覧の絞り込み。色のほか、今日の復習(復習日が来たもの)と未学習(まだ一度も出していないもの)。単語帳と同じ */
-export type IdiomFilter = IdiomColor | "ALL" | "DUE" | "UNSEEN";
+/** 一覧の絞り込み。色のほか、重要語句に指定したもの、今日の復習(復習日が来たもの)と未学習(まだ一度も出していないもの)。単語帳と同じ */
+export type IdiomFilter = IdiomColor | "ALL" | "IMPORTANT" | "DUE" | "UNSEEN";
 
 export function matchesIdiomFilter(p: IdiomProgress | undefined, filter: IdiomFilter, today: string): boolean {
   switch (filter) {
     case "ALL":
       return true;
+    case "IMPORTANT":
+      return p?.important === true;
     case "DUE":
       return !!p?.nextDueDate && p.nextDueDate <= today;
     case "UNSEEN":

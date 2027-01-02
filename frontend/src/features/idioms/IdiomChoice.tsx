@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { loadIdioms, recordIdiomChoice, type Idiom } from "../../api/client";
 import QuestionNumber from "../../shared/components/QuestionNumber";
 import Header from "../../shared/components/Header";
@@ -9,13 +9,13 @@ import SessionSummary from "../../shared/components/SessionSummary";
 import { useQuizSession } from "../../shared/useQuizSession";
 import { messageOf } from "../../shared/errorMessage";
 import { otterMoodFor } from "../../shared/otterMood";
-import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import PronounceButton from "../wordbook/PronounceButton";
 import { pronounce } from "../wordbook/pronounce";
 import { useQuizKeys, type QuizKeyActions } from "../../shared/quizKeys";
 import { COLOR_ORDER, LEVEL_LABELS } from "../wordbook/wordbookRules";
 import IdiomResultPanel from "./IdiomResultPanel";
-import { colorOf, pickIdiom, todayJst } from "./idiomProgress";
+import { colorOf, isImportant, todayJst } from "./idiomProgress";
+import { IMPORTANT_LOAD_MESSAGE, nextIdiom } from "./nextIdiom";
 import { useIdiomProgress } from "./useIdiomProgress";
 import { buildChoiceOptions } from "./idiomRules";
 import { useAutoNext } from "../../shared/autoNext";
@@ -35,6 +35,9 @@ interface Result {
 /** イディオムの4択。英語の語句を見て、日本語訳を4つから選ぶ */
 export default function IdiomChoice() {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  /** ?only=important で、重要語句に指定したものだけを出す */
+  const importantOnly = searchParams.get("only") === "important";
   const session = useQuizSession("/idioms");
   const idiomProgress = useIdiomProgress();
   const [idioms, setIdioms] = useState<Idiom[] | null>(null);
@@ -58,13 +61,13 @@ export default function IdiomChoice() {
   );
 
   const show = (list: Idiom[]) => {
-    const next = pickIdiom(list, idiomProgress.progressRef.current, seenIn(SEEN_SCOPE), todayJst());
-    if (!next) {
+    const picked = nextIdiom(list, idiomProgress.progressRef.current, SEEN_SCOPE, importantOnly, todayJst());
+    if ("message" in picked) {
       setCurrent(null);
-      setError(ALL_SEEN_MESSAGE);
+      setError(picked.message);
       return;
     }
-    markSeen(SEEN_SCOPE, next.id);
+    const next = picked.idiom;
     timerRef.current?.stop();
     timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
     setCurrent(next);
@@ -78,9 +81,14 @@ export default function IdiomChoice() {
   useEffect(() => {
     let cancelled = false;
     Promise.all([loadIdioms(), idiomProgress.load()])
-      .then(([list]) => {
+      .then(([list, loaded]) => {
         if (cancelled) return;
         setIdioms(list);
+        // 指定が読めないと「指定がありません」と誤って出るので、理由を分ける
+        if (importantOnly && !loaded) {
+          setError(IMPORTANT_LOAD_MESSAGE);
+          return;
+        }
         show(list);
       })
       .catch((e) => !cancelled && setError(messageOf(e, "イディオムを読み込めませんでした")));
@@ -140,6 +148,11 @@ export default function IdiomChoice() {
         idiomProgress.changeColor(current.id, next);
         return true;
       },
+      // 解答後の Space は重要語句の指定・解除
+      onSpace:
+        result && current
+          ? () => idiomProgress.changeImportant(current.id, !isImportant(idiomProgress.progressRef.current, current.id))
+          : undefined,
       onPlay: current ? () => void pronounce(current.phrase) : undefined,
       onEnd: result ? session.end : undefined,
     };
@@ -156,6 +169,7 @@ export default function IdiomChoice() {
               ← イディオムへ戻る
             </button>
           </div>
+          {importantOnly && !session.finished && <p className="mb-2 text-xs text-slate-500">★ 重要語句だけを出題中</p>}
           {count > 0 && !session.finished && (
             // 水準(単語帳と同じ。問題を見て、どの水準の語句かが分かるように)
             <QuestionNumber n={count} note={current ? LEVEL_LABELS[current.difficulty] : null} />
@@ -242,6 +256,8 @@ export default function IdiomChoice() {
                   revealed={result.revealed}
                   color={colorOf(idiomProgress.progress, current.id)}
                   onColorChange={(color) => idiomProgress.changeColor(current.id, color)}
+                  important={isImportant(idiomProgress.progress, current.id)}
+                  onImportantChange={(important) => idiomProgress.changeImportant(current.id, important)}
                   onNext={() => idioms && show(idioms)}
                   onEnd={session.end}
                   nextButtonRef={nextButtonRef}

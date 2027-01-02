@@ -268,8 +268,11 @@ describe("単語一覧: 重要語句", () => {
     renderList();
     await screen.findByText("beta");
 
-    await userEvent.click(screen.getAllByRole("button", { name: "☆ 重要語句にする" })[1]!);
+    const star = screen.getAllByRole("button", { name: "重要語句" })[1]!;
+    expect(star.textContent).toBe("☆");
+    await userEvent.click(star);
     expect(setWordbookImportant).toHaveBeenCalledWith(2, true);
+    expect(screen.getAllByRole("button", { name: "重要語句" })[1]!.textContent).toBe("★");
 
     await userEvent.click(screen.getByRole("button", { name: "★ 重要語句 1" }));
     expect(screen.getByText("beta")).toBeTruthy();

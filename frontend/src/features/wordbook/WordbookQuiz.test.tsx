@@ -534,4 +534,24 @@ describe("単語帳の出題: 重要語句だけ", () => {
     expect(await screen.findByText("重要語句の変更に失敗しました")).toBeTruthy();
     expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
   });
+
+  it("解答後は Space で指定と解除ができる。「次の問題」にフォーカスがあっても次へは進まない", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce(question(1, "defer"))
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(setWordbookImportant).mockReset().mockResolvedValue({} as never);
+
+    renderImportant();
+    await screen.findByText("defer");
+    await userEvent.click(screen.getByRole("button", { name: "延期する" }));
+    const next = await screen.findByRole("button", { name: "次の問題" });
+    await waitFor(() => expect(document.activeElement).toBe(next));
+
+    await userEvent.keyboard(" ");
+    expect(setWordbookImportant).toHaveBeenLastCalledWith(1, true);
+    expect(screen.getByRole("button", { name: "★ 重要語句" })).toBeTruthy();
+    await userEvent.keyboard(" ");
+    expect(setWordbookImportant).toHaveBeenLastCalledWith(1, false);
+    expect(screen.getByText("1問目")).toBeTruthy();
+  });
 });

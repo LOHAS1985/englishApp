@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { WordbookColor, WordbookWord } from "../../api/client";
 import ColorButtons from "./ColorButtons";
-import ImportantButton from "./ImportantButton";
+import ImportantStar from "./ImportantStar";
 import PronounceButton from "./PronounceButton";
 import SenseList from "./SenseList";
 import { LEVEL_LABELS, dueLabel } from "./wordbookRules";
@@ -45,13 +45,16 @@ export default function WordbookWordRow({
     <li className="rounded-lg bg-white border border-slate-200 p-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
-          <p className="font-semibold flex items-center gap-2">
-            {word.word}
-            <PronounceButton word={word.word} />
-            {word.level != null && LEVEL_LABELS[word.level] && (
-              <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[word.level]}</span>
-            )}
-          </p>
+          <div className="flex items-center gap-1">
+            <ImportantStar value={word.important === true} onChange={onChangeImportant} />
+            <p className="font-semibold flex items-center gap-2">
+              {word.word}
+              <PronounceButton word={word.word} />
+              {word.level != null && LEVEL_LABELS[word.level] && (
+                <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[word.level]}</span>
+              )}
+            </p>
+          </div>
           {editingMeaning ? (
             <div className="flex gap-2 mt-2">
               <input
@@ -136,7 +139,6 @@ export default function WordbookWordRow({
         </div>
         <div className="flex flex-col items-end gap-2">
           <ColorButtons value={word.color} onChange={onChangeColor} />
-          <ImportantButton value={word.important === true} onChange={onChangeImportant} />
           <div className="flex gap-3 text-sm">
             <button
               onClick={() => {

@@ -1,7 +1,7 @@
 import { useCallback, useRef, useState } from "react";
 import { flushOutbox } from "../../api/outbox";
-import { fetchIdiomProgress, setIdiomColor, type IdiomColor } from "../../api/client";
-import { applyAnswer, applyColor, todayJst, type ProgressMap } from "./idiomProgress";
+import { fetchIdiomProgress, setIdiomColor, setIdiomImportant, type IdiomColor } from "../../api/client";
+import { applyAnswer, applyColor, applyImportant, todayJst, type ProgressMap } from "./idiomProgress";
 
 /**
  * イディオムの色と復習の状態を、練習中の画面で持つ。取得に失敗しても練習は続けられる(全部無色として出す)。
@@ -16,13 +16,15 @@ export function useIdiomProgress() {
     setProgress(next);
   }, []);
 
-  /** 最初の出題の前に呼ぶ。取れなければ空のまま */
+  /** 最初の出題の前に呼ぶ。取れなければ空のまま(戻り値は取れたか) */
   const load = useCallback(async () => {
     try {
       const rows = await fetchIdiomProgress();
       set(new Map(rows.map((r) => [r.idiomId, r])));
+      return true;
     } catch {
       // サーバーが止まっていても練習は始められる
+      return false;
     }
   }, [set]);
 
@@ -39,5 +41,16 @@ export function useIdiomProgress() {
     [set],
   );
 
-  return { progress, progressRef: ref, load, answered, changeColor };
+  const changeImportant = useCallback(
+    (id: string, important: boolean) => {
+      set(applyImportant(ref.current, id, important));
+      // 色と同じく、送信待ちの解答を先に送る(同じイディオムの行を同時に作らないように)
+      flushOutbox()
+        .then(() => setIdiomImportant(id, important))
+        .catch(() => undefined);
+    },
+    [set],
+  );
+
+  return { progress, progressRef: ref, load, answered, changeColor, changeImportant };
 }

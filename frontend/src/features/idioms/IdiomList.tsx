@@ -1,13 +1,21 @@
 import { useEffect, useMemo, useState } from "react";
-import { fetchIdiomProgress, loadIdioms, setIdiomColor, type Idiom, type IdiomColor } from "../../api/client";
+import {
+  fetchIdiomProgress,
+  loadIdioms,
+  setIdiomColor,
+  setIdiomImportant,
+  type Idiom,
+  type IdiomColor,
+} from "../../api/client";
 import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
+import ImportantStar from "../wordbook/ImportantStar";
 import PronounceButton from "../wordbook/PronounceButton";
 import { COLOR_LABELS, COLOR_ORDER, FILTER_LABELS, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
 import IdiomCandidates from "./IdiomCandidates";
 import IdiomExample from "./IdiomExample";
-import { applyColor, colorOf, todayJst, type ProgressMap } from "./idiomProgress";
+import { applyColor, applyImportant, colorOf, isImportant, todayJst, type ProgressMap } from "./idiomProgress";
 import {
   ALL,
   DIFFICULTIES,
@@ -20,13 +28,14 @@ import {
   type IdiomSort,
 } from "./idiomRules";
 
-const FILTERS: IdiomFilter[] = ["ALL", "DUE", "UNSEEN", ...COLOR_ORDER];
+const FILTERS: IdiomFilter[] = ["ALL", "IMPORTANT", "DUE", "UNSEEN", ...COLOR_ORDER];
 const SORTS = Object.keys(SORT_LABELS) as IdiomSort[];
 
-const filterLabel = (f: IdiomFilter) => (f === "ALL" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f]);
+const filterLabel = (f: IdiomFilter) =>
+  f === "ALL" || f === "IMPORTANT" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f];
 
 /**
- * イディオムの一覧(単語帳の一覧と同じ作り)。色・今日の復習・未学習で絞り込み、検索(語句・意味・例文)、
+ * イディオムの一覧(単語帳の一覧と同じ作り)。重要語句・色・今日の復習・未学習で絞り込み、検索(語句・意味・例文)、
  * 試験・場面、種類、水準の絞り込み、並べ替え、色の付け替えができる。50個ずつ出す。
  */
 export default function IdiomList() {
@@ -74,6 +83,14 @@ export default function IdiomList() {
     setIdiomColor(id, next).catch((e) => {
       setProgress((p) => applyColor(p, id, previous));
       setNotice(messageOf(e, "色の変更に失敗しました"));
+    });
+  };
+
+  const changeImportant = (id: string, important: boolean) => {
+    setProgress((p) => applyImportant(p, id, important));
+    setIdiomImportant(id, important).catch((e) => {
+      setProgress((p) => applyImportant(p, id, !important));
+      setNotice(messageOf(e, "重要語句の変更に失敗しました"));
     });
   };
 
@@ -224,6 +241,7 @@ export default function IdiomList() {
               progress={progress}
               today={today}
               onChangeColor={(c) => changeColor(idiom.id, c)}
+              onChangeImportant={(important) => changeImportant(idiom.id, important)}
             />
           ))}
         </ul>
@@ -246,11 +264,13 @@ function IdiomRow({
   progress,
   today,
   onChangeColor,
+  onChangeImportant,
 }: {
   idiom: Idiom;
   progress: ProgressMap;
   today: string;
   onChangeColor: (color: IdiomColor) => void;
+  onChangeImportant: (important: boolean) => void;
 }) {
   const p = progress.get(idiom.id);
   const asked = p?.timesAsked ?? 0;
@@ -258,11 +278,14 @@ function IdiomRow({
     <li className="rounded-lg bg-white border border-slate-200 p-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
-          <p className="font-semibold flex items-center gap-2">
-            {idiom.phrase}
-            <PronounceButton word={idiom.phrase} />
-            <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
-          </p>
+          <div className="flex items-center gap-1">
+            <ImportantStar value={isImportant(progress, idiom.id)} onChange={onChangeImportant} />
+            <p className="font-semibold flex items-center gap-2">
+              {idiom.phrase}
+              <PronounceButton word={idiom.phrase} />
+              <span className="text-xs font-normal text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
+            </p>
+          </div>
           <p className="text-sm text-slate-700">{idiom.meaningJa}</p>
           <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
             <div className="flex-1">

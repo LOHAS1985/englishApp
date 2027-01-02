@@ -42,4 +42,20 @@ class IdiomProgressTests {
     mvc.perform(put("/api/idioms/i000/color").contentType(MediaType.APPLICATION_JSON).content("{\"color\":\"RED\"}"))
         .andExpect(status().isNotFound());
   }
+
+  @Test
+  void anIdiomCanBeMarkedImportantAndKeepsTheMarkAfterAnAnswer() throws Exception {
+    mvc.perform(put("/api/idioms/i030/important").contentType(MediaType.APPLICATION_JSON).content("{\"important\":true}"))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.important").value(true));
+    mvc.perform(post("/api/idioms/choice/answer").contentType(MediaType.APPLICATION_JSON)
+        .content("{\"idiomId\":\"i030\",\"answer\":\"i031\",\"durationSeconds\":3,\"clientRequestId\":\"idiom-important-1\"}"))
+        .andExpect(status().isOk());
+    mvc.perform(get("/api/idioms/progress"))
+        .andExpect(jsonPath("$[?(@.idiomId=='i030')].important").value(true));
+    mvc.perform(put("/api/idioms/i030/important").contentType(MediaType.APPLICATION_JSON).content("{\"important\":false}"))
+        .andExpect(jsonPath("$.important").value(false));
+    mvc.perform(put("/api/idioms/i000/important").contentType(MediaType.APPLICATION_JSON).content("{\"important\":true}"))
+        .andExpect(status().isNotFound());
+  }
 }

@@ -17,6 +17,7 @@ vi.mock("../../api/client", async (importOriginal) => ({
   recordIdiomChoice: vi.fn(),
   fetchIdiomProgress: vi.fn(),
   setIdiomColor: vi.fn(),
+  setIdiomImportant: vi.fn(),
 }));
 
 const mk = (id: string, phrase: string, meaningJa: string): Idiom => ({
@@ -231,4 +232,34 @@ describe("イディオムの4択(画面の動き)", () => {
     });
   });
 
+});
+
+describe("イディオムの4択: 重要語句", () => {
+  const openImportant = () =>
+    render(
+      <MemoryRouter initialEntries={["/idioms/choice?only=important"]}>
+        <IdiomChoice />
+      </MemoryRouter>,
+    );
+  const marked = { idiomId: "i2", color: "NONE" as const, timesAsked: 0, timesCorrect: 0, reviewStage: null, nextDueDate: null, lastAskedAt: null, important: true };
+
+  it("指定したものだけを出し、解答後に Space で解除できる", async () => {
+    vi.mocked(api.fetchIdiomProgress).mockResolvedValue([marked]);
+    vi.mocked(api.setIdiomImportant).mockReset().mockResolvedValue(marked);
+    const user = userEvent.setup();
+    openImportant();
+
+    expect(await screen.findByText("★ 重要語句だけを出題中")).toBeTruthy();
+    expect(screen.getByText("put off")).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "〜を延期する" }));
+    await user.keyboard(" ");
+
+    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
+    await vi.waitFor(() => expect(api.setIdiomImportant).toHaveBeenCalledWith("i2", false));
+  });
+
+  it("指定が無ければ、その旨を出す", async () => {
+    openImportant();
+    expect(await screen.findByText(/重要語句に指定したイディオムがありません/)).toBeTruthy();
+  });
 });

@@ -282,6 +282,8 @@ export default function WordbookQuiz() {
         void changeColor(next);
         return true;
       },
+      // Space: 解答後は重要語句の指定・解除
+      onSpace: result ? () => void changeImportant(!important) : undefined,
       // P: 単語の読み上げ(穴埋めは答えが分かるので解答後だけ)
       onPlay: result
         ? () => void pronounce(result.word)

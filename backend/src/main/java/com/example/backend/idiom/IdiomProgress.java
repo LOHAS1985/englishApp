@@ -39,6 +39,10 @@ public class IdiomProgress {
   @Column(nullable = false, length = 10)
   private WordbookColor color = WordbookColor.NONE;
 
+  /** 利用者が重要語句に指定したもの。色(覚え具合)とは別の印 */
+  @Column(nullable = false)
+  private boolean important;
+
   @Column(name = "times_asked", nullable = false)
   private int timesAsked;
 
@@ -93,6 +97,13 @@ public class IdiomProgress {
     this.color = color;
     this.updatedAt = now;
   }
+
+  public void setImportant(boolean important, LocalDateTime now) {
+    this.important = important;
+    this.updatedAt = now;
+  }
+
+  public boolean isImportant() { return important; }
 
   public String getIdiomId() { return idiomId; }
 

@@ -6,6 +6,7 @@ import com.example.backend.idiom.dto.IdiomColorRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerRequest;
 import com.example.backend.idiom.dto.IdiomFillAnswerResult;
 import com.example.backend.idiom.dto.IdiomHistoryItem;
+import com.example.backend.idiom.dto.IdiomImportantRequest;
 import com.example.backend.stats.StudyLogService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;
@@ -85,6 +86,15 @@ public class IdiomController {
   @GetMapping("/progress")
   public ResponseEntity<?> progress() {
     return ResponseEntity.ok(progressService.list());
+  }
+
+  /** 重要語句の指定・解除 */
+  @PutMapping("/{id}/important")
+  public ResponseEntity<?> setImportant(@PathVariable String id, @RequestBody IdiomImportantRequest request) {
+    if (idiomBank.findById(id).isEmpty()) {
+      return ResponseEntity.status(404).body(Map.of("error", "イディオムが見つかりません。"));
+    }
+    return ResponseEntity.ok(progressService.setImportant(id, request.important()));
   }
 
   @PutMapping("/{id}/color")

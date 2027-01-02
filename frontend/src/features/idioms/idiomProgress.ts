@@ -75,6 +75,14 @@ export function applyColor(progress: ProgressMap, id: string, color: IdiomColor)
   return next;
 }
 
+export function applyImportant(progress: ProgressMap, id: string, important: boolean): Map<string, IdiomProgress> {
+  const next = new Map(progress);
+  next.set(id, { ...EMPTY_PROGRESS, ...next.get(id), idiomId: id, important });
+  return next;
+}
+
+export const isImportant = (progress: ProgressMap, id: string): boolean => progress.get(id)?.important === true;
+
 function weighted<T>(items: T[], weight: (t: T) => number, random: () => number): T {
   const total = items.reduce((s, t) => s + weight(t), 0);
   let roll = random() * total;
@@ -126,10 +134,12 @@ export interface IdiomSummary {
   red: number;
   due: number;
   unseen: number;
+  /** 重要語句に指定した数 */
+  important: number;
 }
 
 export function summarize(list: Idiom[], progress: ProgressMap, today: string): IdiomSummary {
-  const s: IdiomSummary = { total: list.length, none: 0, blue: 0, yellow: 0, red: 0, due: 0, unseen: 0 };
+  const s: IdiomSummary = { total: list.length, none: 0, blue: 0, yellow: 0, red: 0, due: 0, unseen: 0, important: 0 };
   for (const idiom of list) {
     const p = progress.get(idiom.id);
     const color = p?.color ?? "NONE";
@@ -139,6 +149,7 @@ export function summarize(list: Idiom[], progress: ProgressMap, today: string): 
     else s.none += 1;
     if (isDue(p, today)) s.due += 1;
     if (isUnseen(p)) s.unseen += 1;
+    if (p?.important) s.important += 1;
   }
   return s;
 }

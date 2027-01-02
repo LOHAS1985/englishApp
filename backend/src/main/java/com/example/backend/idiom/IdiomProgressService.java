@@ -50,6 +50,14 @@ public class IdiomProgressService {
     return view(repository.save(progress));
   }
 
+  @Transactional
+  public IdiomProgressView setImportant(String idiomId, boolean important) {
+    LocalDateTime now = LocalDateTime.now(StudyLogService.JST);
+    IdiomProgress progress = findOrCreate(idiomId, now);
+    progress.setImportant(important, now);
+    return view(repository.save(progress));
+  }
+
   private IdiomProgress findOrCreate(String idiomId, LocalDateTime now) {
     Long userId = currentUserProvider.getCurrentUserId();
     return repository.findByUserIdAndIdiomId(userId, idiomId).orElseGet(() -> new IdiomProgress(userId, idiomId, now));
@@ -57,6 +65,6 @@ public class IdiomProgressService {
 
   private static IdiomProgressView view(IdiomProgress p) {
     return new IdiomProgressView(p.getIdiomId(), p.getColor().name(), p.getTimesAsked(), p.getTimesCorrect(),
-        p.getReviewStage(), p.getNextDueDate(), p.getLastAskedAt());
+        p.getReviewStage(), p.getNextDueDate(), p.getLastAskedAt(), p.isImportant());
   }
 }

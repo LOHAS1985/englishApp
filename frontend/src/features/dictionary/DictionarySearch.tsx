@@ -1,5 +1,13 @@
-import { useEffect, useState } from "react";
-import { addIdiomCandidate, addWordbookWord, loadIdioms, type Idiom } from "../../api/client";
+import { useEffect, useState, type KeyboardEvent } from "react";
+import {
+  addIdiomCandidate,
+  addWordbookWord,
+  loadIdioms,
+  setIdiomImportant,
+  setWordbookImportant,
+  type Idiom,
+} from "../../api/client";
+import { flushOutbox } from "../../api/outbox";
 import PronounceButton from "../wordbook/PronounceButton";
 import { messageOf } from "../../shared/errorMessage";
 import { toHeadword } from "../wordbook/wordbookRules";
@@ -76,6 +84,38 @@ export default function DictionarySearch({
     }
   };
 
+  /** 重要語句にする。イディオムの一覧にある語句はイディオムを指定し、それ以外は単語帳に入れて指定する */
+  const markImportant = async () => {
+    if (!headword) return;
+    setSaving(true);
+    try {
+      // 一覧の読み込みを待たずに押されても、イディオムを単語帳に入れないように、ここで読む
+      const matches = findIdioms(await loadIdioms().catch(() => []), query);
+      if (matches.length > 0) {
+        await flushOutbox().catch(() => undefined);
+        for (const idiom of matches) await setIdiomImportant(idiom.id, true);
+        setNotice({ query, ok: true, text: `イディオム「${matches[0]!.phrase}」を重要語句にしました` });
+        return;
+      }
+      const result = await addWordbookWord(headword);
+      await setWordbookImportant(result.word.id, true);
+      const text = result.added ? "を単語帳に追加して、重要語句にしました" : "を重要語句にしました";
+      setNotice({ query, ok: true, text: `「${result.word.word}」${text}` });
+    } catch (e) {
+      setNotice({ query, ok: false, text: messageOf(e, "重要語句の指定に失敗しました") });
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  // Enter で単語帳に追加、Ctrl(⌘)+Enter で重要語句にする。日本語の変換を確定する Enter では動かさない
+  const onKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
+    e.preventDefault();
+    if (e.repeat || saving) return;
+    void (e.ctrlKey || e.metaKey ? markImportant() : save());
+  };
+
   // 候補は、イディオムの語句を先に出して、辞書の見出し語を続ける
   const words = [
     ...new Set([...suggestIdioms(bundled, query), ...(suggestions.query === query ? suggestions.words : [])]),
@@ -89,6 +129,7 @@ export default function DictionarySearch({
         placeholder="英単語・熟語を入力"
         value={query}
         onChange={(e) => onQueryChange(e.target.value)}
+        onKeyDown={onKeyDown}
         autoFocus={autoFocus}
         autoCapitalize="none"
         autoCorrect="off"
@@ -132,6 +173,14 @@ export default function DictionarySearch({
             className="rounded bg-[#16233d] px-4 py-2 text-sm font-semibold text-white hover:bg-[#23365c] disabled:opacity-50 transition-colors"
           >
             {saving ? "追加中…" : "単語帳に追加"}
+          </button>
+          <button
+            type="button"
+            onClick={markImportant}
+            disabled={saving}
+            className="rounded border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100 disabled:opacity-50 transition-colors"
+          >
+            ★ 重要語句にする
           </button>
           {headword.includes(" ") && idioms.length === 0 && (
             <button
