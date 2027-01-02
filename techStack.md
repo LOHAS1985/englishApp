@@ -57,7 +57,7 @@ english-app/
 | GET      | `/api/speaking/history` | スピーキングの AI 採点の履歴(新しい順に最大30件。MyPage) |
 | GET      | `/api/stats/summary`    | 学習ログ(`study_logs`)を技能別・形式別・日別に集計する(MyPage) |
 | GET      | `/api/stats/history`    | 全技能の最近の学習50件                                         |
-| GET      | `/api/practice/history?feature=` | 文法・語彙・読解・リスニングと、言い換え(`paraphrase`)・聞き分け(`minimal-pairs`)の解答履歴(画面側で出題するため。画面がブラウザに保存する) |
+| GET      | `/api/practice/history?feature=` | 文法・語彙・読解・リスニングと、言い換え(`paraphrase`)・聞き分け(`minimal-pairs`)・ディクテーション(`dictation`)・シャドーイング(`shadowing`)の解答履歴(画面側で出題するため。画面がブラウザに保存する) |
 | POST     | `/api/devices/register` | 合言葉でこの端末を登録し、端末専用の鍵を発行する(最大5台) |
 | GET / DELETE | `/api/devices`(`/{id}`) | 登録済み端末の一覧・削除(管理画面) |
 | GET      | `/api/level`            | 学習ログから経験値・レベル・期限(2027年3月末に Lv.100)までのペースを計算する |

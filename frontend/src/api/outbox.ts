@@ -6,8 +6,8 @@ import type { AnswerRow } from "./picker";
  * (サーバーが停止中でも画面を待たせないため)。ブラウザに保存するので、送れないまま画面を閉じても次回に再送する。
  */
 export type PracticeFeature = "grammar" | "vocab" | "reading" | "listening";
-/** 解答履歴を出題の選び方に使うもの。言い換え・聞き分けは補助ドリル */
-export type HistoryFeature = PracticeFeature | "paraphrase" | "minimal-pairs";
+/** 解答履歴を出題の選び方に使うもの。言い換え・聞き分け・ディクテーション・シャドーイングは補助ドリル */
+export type HistoryFeature = PracticeFeature | "paraphrase" | "minimal-pairs" | "dictation" | "shadowing";
 
 interface OutboxEntry {
   id: string;

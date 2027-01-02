@@ -25,7 +25,7 @@ CLAUDE.md の要点の詳細。学習の方針を変えるときに読む。
 - **言い換えドリル**: `/paraphrase`(`features/paraphrase/`、`backend/.../paraphrase/`、問題集 `questions/paraphrase/*.json`。2026-12-19。補助の練習で、今日のメニューには入れない)。
   - TOEIC Part 7 の「closest in meaning to」、正解が本文の言い換えになっている設問、英検の長文の内容一致に効く。本文の表現と選択肢の表現を結びつける練習。
   - 2種類の4択: 語句の言い換え(`kind: word`。英文の語句に下線を引き、最も近い意味を選ぶ。`target` は英文に1回だけ現れる)と、文の言い換え(`kind: sentence`。同じ内容を表す文を選ぶ)。
-  - 出題・採点は画面(`paraphraseRules.ts`。出題は一巡・重複なし)。前回間違えた問題は、未出題がある間は約3%、無ければ約15%の確率で出し直す(音の聞き分けと同じ。`picker.ts` の `pickDrill`。直近3回に解いたものは除く。以前の「4問後に必ず出し直す」はやめた。2027-01-02)。解答履歴は `GET /api/practice/history?feature=paraphrase`(聞き分けは `minimal-pairs`)で学習ログから返す。記録は `POST /api/paraphrase/answer`(送信待ちの列)で、学習ログの技能は reading。経験値は1問8(語彙と同じ)。
+  - 出題・採点は画面(`paraphraseRules.ts`。出題は一巡・重複なし)。前回間違えた問題は、未出題がある間は約3%、無ければ約15%の確率で出し直す(音の聞き分けと同じ。`picker.ts` の `pickDrill`。直近3回に解いたものは除く。以前の「4問後に必ず出し直す」はやめた。2027-01-02)。解答履歴は `GET /api/practice/history?feature=paraphrase`(聞き分けは `minimal-pairs`)で学習ログから返す。ディクテーションとシャドーイングも同じ規則で、文ごとの最後の解答に間違い(シャドーイングは「言えた」でない)があるセットを出し直す(`dictation`・`shadowing`。ホームに戻るまでに出したセットは出し直さない)。記録は `POST /api/paraphrase/answer`(送信待ちの列)で、学習ログの技能は reading。経験値は1問8(語彙と同じ)。
   - 問題は Claude が作る(`docs/question-authoring.md`)。誤答は「別の句動詞」「逆の意味」「前置詞だけが同じ」など、取り違えやすいものにして、正解が2つ取れないようにする。正解が一番長い設問の割合は 40% まで(`ParaphraseTests`)。
 - **間違えた問題の一覧**: `/mistakes`(`features/mistakes/`。ホームの「見直し」から開く。2026-12-05)。
   - 文法・語彙・読解・リスニングで、最後に解いたときに間違えた問題(設問)を新しい順に出す(`mistakeRules.ts` の `latestMistakes`。あとで正解した設問は出さない)。

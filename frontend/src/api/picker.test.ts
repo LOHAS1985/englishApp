@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { attemptsFromRows, difficultyTarget, pick, pickDrill, type AnswerRow } from "./picker";
+import { attemptsFromRows, difficultyTarget, pick, pickDrill, setAttemptsFromSentences, type AnswerRow } from "./picker";
 
 /** 呼ぶたびに決まった順の値を返す乱数(テストを決定的にする) */
 function sequence(...values: number[]) {
@@ -226,5 +226,15 @@ describe("pickDrill(言い換え・聞き分け)", () => {
     expect(pickDrill(items, new Set(), attempts, () => 0.14)?.id).toBe("a");
     expect(pickDrill(items, new Set(), attempts, () => 0.15)?.id).not.toBe("a");
     expect(pickDrill(items, new Set(["a", "b", "c", "d", "e"]), attempts, () => 0.9)?.id).toBe("a");
+  });
+});
+
+describe("setAttemptsFromSentences(ディクテーション・シャドーイング)", () => {
+  it("文ごとの最後の解答に間違いがあるセットを間違いにし、新しく解いた順に返す", () => {
+    const rows = [row("l2:0", true), row("l1:1", false), row("l1:0", true), row("l2:0", false), row("l1:1", true)];
+    expect(setAttemptsFromSentences(rows)).toEqual([
+      { itemId: "l2", correct: true },
+      { itemId: "l1", correct: false },
+    ]);
   });
 });

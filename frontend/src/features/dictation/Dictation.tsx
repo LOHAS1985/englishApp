@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
+  dictationAttempts,
   fetchDictationHistory,
   loadDictationSets,
   recordDictation,
@@ -90,7 +91,7 @@ export default function Dictation() {
 
   useEffect(() => {
     let cancelled = false;
-    loadDictationSets()
+    loadDictationSets("dictation")
       .then((list) => !cancelled && setSets(list))
       .catch((e) => !cancelled && setError(messageOf(e, "ディクテーションの問題を読み込めませんでした")));
     // 聞き取れなかった語は参考の表示なので、取れなくても出題は続ける
@@ -119,7 +120,7 @@ export default function Dictation() {
 
   const startSet = () => {
     if (!sets) return;
-    const next = pickSet(sets, "all", seenIn(SEEN_SCOPE));
+    const next = pickSet(sets, "all", seenIn(SEEN_SCOPE), Math.random, dictationAttempts());
     if (!next) {
       setSet(null);
       setError(ALL_SEEN_MESSAGE);
@@ -226,7 +227,7 @@ export default function Dictation() {
     const g = grade(sentence.text, typed, set.names);
     if (!first) {
       const seconds = timerRef.current?.stop() ?? 0;
-      recordDictation(set.setId, index, typed, plays, seconds);
+      recordDictation(set.setId, index, typed, plays, seconds, isAllCorrect(g));
       session.record(isAllCorrect(g), seconds);
       setFirst(g);
       setSetResults((r) => [...r, g]);

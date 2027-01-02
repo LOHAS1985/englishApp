@@ -109,3 +109,21 @@ describe("pickSet(形式を分けない)", () => {
     expect(pickSet(sets, "all", new Set(["l1", "l2"]))).toBeNull();
   });
 });
+
+describe("pickSet(前回間違えたセットの出し直し)", () => {
+  const sets = ["a", "b", "c", "d", "e"].map((setId) => ({
+    setId,
+    type: "toeic-part3",
+    difficulty: null,
+    title: null,
+    sentences: [],
+  }));
+  const done = (itemId: string, correct: boolean) => ({ itemId, correct });
+  const attempts = [done("b", true), done("c", true), done("d", true), done("a", false)];
+
+  it("未解答がある間は約3%で出し直し、ホームに戻るまでに出したものは出し直さない", () => {
+    expect(pickSet(sets, "all", new Set(), () => 0.029, attempts)?.setId).toBe("a");
+    expect(pickSet(sets, "all", new Set(), () => 0.03, attempts)?.setId).not.toBe("a");
+    expect(pickSet(sets, "all", new Set(["a"]), () => 0, attempts)?.setId).not.toBe("a");
+  });
+});

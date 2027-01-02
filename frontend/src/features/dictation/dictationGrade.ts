@@ -4,6 +4,7 @@
  * 大文字・小文字、句読点、数字の書き方(twelve と 12)は区別せず、順番を保って一致する語の数(最長共通部分列)を数える。
  */
 import type { DictationHistoryItem, DictationSet } from "../../api/dictation";
+import { pickDrill, type Attempt } from "../../api/picker";
 
 const NUMBERS: Record<string, string> = {
   zero: "0", one: "1", two: "2", three: "3", four: "4", five: "5", six: "6", seven: "7", eight: "8", nine: "9",
@@ -152,18 +153,23 @@ export const DICTATION_GROUPS = [
 
 export type DictationGroupKey = (typeof DICTATION_GROUPS)[number]["key"];
 
-/** まだ出していないセットから1つ選ぶ。無ければ null */
+/**
+ * まだ出していないセットから1つ選ぶ。無ければ null。
+ * 前回間違えたセットは、未解答がある間は約3%、無ければ約15%の確率で出し直す(api/picker.ts の pickDrill)
+ */
 export function pickSet(
   sets: DictationSet[],
   /** "all" は形式を分けない */
   group: DictationGroupKey | "all",
   seen: ReadonlySet<string>,
   random: () => number = Math.random,
+  attempts: Attempt[] = [],
 ): DictationSet | null {
   const types: readonly string[] = DICTATION_GROUPS.find((g) => g.key === group)?.types ?? [];
   const candidates = sets.filter((s) => (group === "all" || types.includes(s.type)) && !seen.has(s.setId));
-  if (candidates.length === 0) return null;
-  return candidates[Math.floor(random() * candidates.length)];
+  // ホームに戻るまでに出したセットは出し直さないので、候補から先に除く
+  const picked = pickDrill(candidates.map((s) => ({ id: s.setId, set: s })), new Set(), attempts, random);
+  return picked?.set ?? null;
 }
 
 /** 最近の解答から、聞き取れなかった語を多い順に数える(冠詞などの短い機能語も、聞き落としやすいので含める) */

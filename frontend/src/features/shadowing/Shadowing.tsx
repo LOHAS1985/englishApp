@@ -4,6 +4,7 @@ import {
   fetchShadowingFeedback,
   loadDictationSets,
   recordShadowing,
+  shadowingAttempts,
   type DictationSet,
   type ShadowingFeedback,
 } from "../../api/client";
@@ -75,7 +76,7 @@ export default function Shadowing() {
 
   useEffect(() => {
     let cancelled = false;
-    loadDictationSets()
+    loadDictationSets("shadowing")
       .then((list) => !cancelled && setSets(list))
       .catch((e) => !cancelled && setError(messageOf(e, "シャドーイングの問題を読み込めませんでした")));
     return () => {
@@ -102,7 +103,7 @@ export default function Shadowing() {
 
   const startSet = (g: DictationGroupKey = group) => {
     if (!sets) return;
-    const next = pickSet(sets, g, seenIn(SEEN_SCOPE));
+    const next = pickSet(sets, g, seenIn(SEEN_SCOPE), Math.random, shadowingAttempts());
     if (!next) {
       setSet(null);
       setError(ALL_SEEN_MESSAGE);
@@ -127,7 +128,7 @@ export default function Shadowing() {
     if (!set || !sentence || result || !transcript.trim()) return;
     const g = grade(sentence.text, transcript);
     const seconds = timerRef.current?.stop() ?? 0;
-    recordShadowing(set.setId, index, transcript.trim(), plays, seconds);
+    recordShadowing(set.setId, index, transcript.trim(), plays, seconds, isPassed(g));
     session.record(isPassed(g), seconds);
     setResult(g);
     setSetResults((r) => [...r, g]);

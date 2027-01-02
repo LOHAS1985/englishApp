@@ -72,7 +72,7 @@ describe("Dictation", () => {
     expect(document.activeElement).toBe(blank(1));
     await user.keyboard("hi{Enter}");
     expect(screen.getByText("✓ 全部書き取れました")).toBeTruthy();
-    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi|Daniel", 1, expect.any(Number));
+    expect(api.recordDictation).toHaveBeenCalledWith("l0001", 0, "hi|Daniel", 1, expect.any(Number), expect.any(Boolean));
     // 答え合わせのあとに、その文の日本語訳を出す(答える前は出さない)
     expect(screen.getByText("こんにちは、ダニエル。")).toBeTruthy();
     expect(screen.queryByText("その時間に四半期の報告会があります。")).toBeNull();
@@ -105,7 +105,7 @@ describe("Dictation", () => {
     expect(screen.getByText("their")).toBeTruthy();
     expect(screen.getByText("quarterly")).toBeTruthy();
     expect(screen.getByText("このセットは 2 文中 1 文を全部書き取れました(語の正答率 71%)。")).toBeTruthy();
-    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they|have|the|quarter|review|then", 2, expect.any(Number));
+    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they|have|the|quarter|review|then", 2, expect.any(Number), expect.any(Boolean));
 
     // セットを出し切ったら、ホームに戻るまで出さない
     await user.click(screen.getByRole("button", { name: "次のセット" }));
@@ -141,7 +141,7 @@ describe("Dictation", () => {
     expect(screen.getByRole("button", { name: "次のセット" })).toBeTruthy();
     // 記録は1文につき1回(1回目の答え)
     expect(api.recordDictation).toHaveBeenCalledTimes(2);
-    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they|have|the|quarter|review|then", 1, expect.any(Number));
+    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they|have|the|quarter|review|then", 1, expect.any(Number), expect.any(Boolean));
   });
 
   it("空欄で Tab を押すと、もう一度聞く(フォーカスは動かさない)。Shift+Tab は聞き直さない", async () => {

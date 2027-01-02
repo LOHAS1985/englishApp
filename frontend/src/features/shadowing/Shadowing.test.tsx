@@ -84,7 +84,7 @@ describe("シャドーイング", () => {
     await userEvent.click(screen.getByRole("button", { name: "結果を見る" }));
 
     expect(screen.getByRole("status").textContent).toContain("2 語のうち 1 語を言えました");
-    expect(api.recordShadowing).toHaveBeenCalledWith("l0001", 0, "hi", 1, expect.any(Number));
+    expect(api.recordShadowing).toHaveBeenCalledWith("l0001", 0, "hi", 1, expect.any(Number), expect.any(Boolean));
     // 言えなかった語(Daniel)が赤く出る
     expect(screen.getByText("Daniel").className).toContain("c0392b");
     expect(screen.getByRole("button", { name: "次の文" })).toBeTruthy();

@@ -57,7 +57,7 @@ public class QuestionSelector {
 
   /** 解答を学習ログにだけ残す補助ドリル(画面の呼び名 → 学習ログの item_type) */
   private static final Map<String, String> DRILL_ITEM_TYPES = Map.of("paraphrase", "paraphrase", "minimal-pairs",
-      "minimal-pair");
+      "minimal-pair", "dictation", "dictation", "shadowing", "shadowing");
 
   /**
    * 画面側の出題(QuestionPicker の移植)に使う解答履歴。画面はこれをブラウザに保存しておき、
@@ -66,7 +66,7 @@ public class QuestionSelector {
   public List<AnswerRow> answerRows(String feature) {
     String itemType = DRILL_ITEM_TYPES.get(feature);
     if (itemType != null) {
-      return drillRows(studyLogRepository
+      return drillRows(feature, studyLogRepository
           .findByUserIdAndItemTypeOrderByIdDesc(currentUserProvider.getCurrentUserId(), itemType));
     }
     if (!CLIENT_PICK_FEATURES.contains(feature)) {
@@ -84,11 +84,15 @@ public class QuestionSelector {
         .toList();
   }
 
-  /** 聞き分けの項目は「ペア:読み上げた側」で記録しているので、ペアの ID にする */
-  static List<AnswerRow> drillRows(List<StudyLog> logsNewestFirst) {
+  /**
+   * 聞き分けの項目は「ペア:読み上げた側」で記録しているので、ペアの ID にする。
+   * ディクテーション・シャドーイングの「セット:文の番号」はそのまま返し、画面がセットごとにまとめる
+   */
+  static List<AnswerRow> drillRows(String feature, List<StudyLog> logsNewestFirst) {
     return logsNewestFirst.stream()
         .filter(l -> l.getItemId() != null && l.getCorrectCount() != null)
-        .map(l -> new AnswerRow(l.getItemId().split(":", 2)[0], 1, l.getCorrectCount() > 0))
+        .map(l -> new AnswerRow("minimal-pairs".equals(feature) ? l.getItemId().split(":", 2)[0] : l.getItemId(), 1,
+            l.getCorrectCount() > 0))
         .toList();
   }
 

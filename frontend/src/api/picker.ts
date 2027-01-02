@@ -126,11 +126,11 @@ export function pick(
   return randomOf(pool, random);
 }
 
-/** 補助ドリル(言い換え・聞き分け)で、間違えたものを出し直すまでに、あいだに挟む解答の数 */
+/** 補助ドリル(言い換え・聞き分け・ディクテーション・シャドーイング)で、間違えたものを出し直すまでに、あいだに挟む解答の数 */
 const DRILL_GAP = 3;
 
 /**
- * 補助ドリル(言い換え・聞き分け)の次の1問。ホームに戻るまでに出していないものから無作為に選び、
+ * 補助ドリル(言い換え・聞き分け・ディクテーション・シャドーイング)の次の1問。ホームに戻るまでに出していないものから無作為に選び、
  * 前回間違えたものは {@link reviewRate} の確率で出し直す(この画面で出したものも出し直すが、直近
  * {@link DRILL_GAP} 回に解いたものは除く)。出せるものが無ければ null
  */
@@ -152,4 +152,20 @@ export function pickDrill<T extends { id: string }>(
     return review[Math.floor(random() * review.length)];
   }
   return others.length > 0 ? others[Math.floor(random() * others.length)] : null;
+}
+
+/**
+ * 文ごとの解答(新しい順。itemId は「セットID:文の番号」)を、セットごとの解答にまとめる(ディクテーション・シャドーイング)。
+ * 文ごとの最後の解答に1つでも間違いがあれば、そのセットは間違い。新しく解いたセットから順に返す
+ */
+export function setAttemptsFromSentences(rowsNewestFirst: AnswerRow[]): Attempt[] {
+  const done = new Set<string>();
+  const sets = new Map<string, boolean>();
+  for (const r of rowsNewestFirst) {
+    if (r.correct === null || done.has(r.itemId)) continue;
+    done.add(r.itemId);
+    const setId = r.itemId.split(":")[0];
+    sets.set(setId, (sets.get(setId) ?? true) && r.correct);
+  }
+  return [...sets].map(([itemId, correct]) => ({ itemId, correct }));
 }
