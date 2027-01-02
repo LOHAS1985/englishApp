@@ -1,10 +1,9 @@
 import { synthesizeListeningAudio, toAbsoluteApiUrl } from "../../api/client";
 import { preloadAudio, pregeneratedAudioUrl } from "./audioUrl";
-import { parsePart2Unit, part2Segment } from "./part2Units";
 
 /** 再生の準備の結果。音声ファイル(読み込み済みの要素つき)か、ブラウザの読み上げ */
 export type Prepared =
-  | { kind: "audio"; urls: string[]; first: HTMLAudioElement | null; segment?: [number, number] }
+  | { kind: "audio"; urls: string[]; first: HTMLAudioElement | null }
   | { kind: "browser" };
 
 /**
@@ -12,15 +11,6 @@ export type Prepared =
  * 再生ボタンを押す前(問題を出した時点)に始めて、押したときの待ちをなくす。
  */
 export async function prepareAudio(setId: string): Promise<Prepared> {
-  // TOEIC Part 2 の1問は、置いてあるセットの音声の該当する区間だけを再生する。区間か音声が無ければ、その問題だけを読み上げる
-  // (サーバーで作る音声は、区間の時刻が合う保証が無いので使わない)
-  const unit = parsePart2Unit(setId);
-  if (unit) {
-    const segment = part2Segment(unit);
-    const url = segment && pregeneratedAudioUrl(unit.setId);
-    const audio = url ? await preloadAudio(url) : null;
-    return segment && url && audio ? { kind: "audio", urls: [url], first: audio, segment } : { kind: "browser" };
-  }
   const prepared = pregeneratedAudioUrl(setId);
   if (prepared) {
     const audio = await preloadAudio(prepared);

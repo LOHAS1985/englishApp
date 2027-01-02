@@ -1,6 +1,6 @@
 /**
- * TOEIC Part 2 の台本を問題ごとに分ける。台本は問題ごとに「Narrator: Number N.」の行で始まる
- * (ListeningQuestionBank.withPart2Script が組み立てる)。番号の行は問題番号と重なるので外す。
+ * TOEIC Part 2 の台本(ListeningQuestionBank.withPart2Script が組み立てる)を扱う。1セット1問なので通常は1ブロックだけ。
+ * 「Narrator: Number N.」の行がある台本(古いサーバー)は、その行で分けて番号の行を外す。
  */
 const NUMBER_LINE = /^Narrator: Number \d+\.$/;
 

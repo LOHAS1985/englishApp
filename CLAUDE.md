@@ -50,7 +50,7 @@
 | 試験 | パート | アプリ側の機能 | 状態 |
 | --- | --- | --- | --- |
 | TOEIC | Part 1(写真描写) | Listening(`toeic-part1`。写真は CC0、`frontend/public/listening/part1/`) | 対応済み |
-| TOEIC | Part 2(応答問題) | Listening(`toeic-part2`) | 対応済み(1問ずつ出題) |
+| TOEIC | Part 2(応答問題) | Listening(`toeic-part2`) | 対応済み(1セット1問) |
 | TOEIC | Part 3・4(会話・説明文) | Listening(`questions/listening`) | 対応済み |
 | TOEIC | Part 5(短文穴埋め) | Grammar(`questions/grammar`) | 対応済み |
 | TOEIC | Part 6(長文穴埋め) | Reading 読解問題(`questions/reading`, `toeic-part6`) | 対応済み |

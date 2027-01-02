@@ -63,34 +63,19 @@ export default function ListeningPlayer({
   /** 自動で流すのを待つタイマー */
   const autoTimerRef = useRef<number | undefined>(undefined);
 
-  /** 区間の指定(TOEIC Part 2 の1問)があれば、その間だけ鳴らす。終わりは requestAnimationFrame で見る */
-  const playOne = (audio: HTMLAudioElement, segment: [number, number] | undefined, generation: number) =>
+  const playOne = (audio: HTMLAudioElement) =>
     new Promise<"ok" | "blocked" | "failed">((resolve) => {
-      audio.currentTime = segment ? segment[0] : 0;
+      audio.currentTime = 0;
       audioRef.current = audio;
       audio.onended = () => resolve("ok");
       audio.onerror = () => resolve("failed");
-      const watch = () => {
-        if (generation !== generationRef.current) return resolve("ok");
-        if (!segment || audio.currentTime >= segment[1]) {
-          audio.pause();
-          return resolve("ok");
-        }
-        requestAnimationFrame(watch);
-      };
-      audio.play().then(
-        () => {
-          if (segment) requestAnimationFrame(watch);
-        },
-        (e: unknown) => resolve(e instanceof DOMException && e.name === "NotAllowedError" ? "blocked" : "failed"),
-      );
+      audio.play().catch((e: unknown) => resolve(e instanceof DOMException && e.name === "NotAllowedError" ? "blocked" : "failed"));
     });
 
   /** 1つも再生できなかったときは false(再生済みの扱いにしないため)。途中で止まったときは true */
   const playUrls = async (
     list: string[],
     first: HTMLAudioElement | null,
-    segment: [number, number] | undefined,
     auto: boolean,
     generation: number,
   ): Promise<boolean> => {
@@ -100,7 +85,7 @@ export default function ListeningPlayer({
       if (generation !== generationRef.current) return true;
       // 先頭は読み込み済みの要素を使う(聞き直すときは頭から)
       const audio = i === 0 && first ? first : new Audio(src);
-      const outcome = await playOne(audio, segment, generation);
+      const outcome = await playOne(audio);
       if (generation !== generationRef.current) return true;
       if (outcome !== "ok") {
         // 自動で流そうとして止められただけなら、エラーは出さない(再生ボタンか P で聞ける)
@@ -166,7 +151,7 @@ export default function ListeningPlayer({
       if (generation !== generationRef.current) return;
       if (prepared.kind === "audio") {
         // 1つも再生できなかったときは、模試でも聞き直せるよう「再生済み」に戻す
-        if (!(await playUrls(prepared.urls, prepared.first, prepared.segment, auto, generation))) setPlayed(false);
+        if (!(await playUrls(prepared.urls, prepared.first, auto, generation))) setPlayed(false);
       } else {
         await playWithBrowser(generation);
       }

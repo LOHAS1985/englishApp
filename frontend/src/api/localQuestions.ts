@@ -3,7 +3,6 @@ import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
 import { attemptsFromRows, difficultyTarget, pick, type AnswerRow } from "./picker";
 import { getJson } from "./http";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../shared/sessionSeen";
-import { PART2_TYPE, parsePart2Unit, part2UnitId } from "../features/listening/part2Units";
 
 /**
  * 画面に同梱した問題集(src/generated/questions/*.json。QuestionExportTests が書き出す)からの出題と採点。
@@ -200,11 +199,9 @@ function chooseId<T extends { id: string; difficulty: number }>(
   candidates: T[],
   exclude: string | null | undefined,
   level: number | undefined,
-  /** 解答履歴を、候補の単位に読み替える(TOEIC Part 2 は設問ごとが1問) */
-  toUnitRows: (rows: AnswerRow[]) => AnswerRow[] = (rows) => rows,
 ) {
   void refreshHistory(feature);
-  const rows = toUnitRows(historyRows(feature));
+  const rows = historyRows(feature);
   const pool = level ? candidates.filter((q) => q.difficulty === level) : candidates;
   if (pool.length === 0) throw new Error("この難易度の問題はまだ登録されていません");
   const difficultyOf = new Map(pool.map((q) => [q.id, q.difficulty]));
@@ -269,46 +266,19 @@ export async function countSetTypes(feature: SetFeature) {
   return counts;
 }
 
-/** TOEIC Part 2 の履歴は、セットIDと設問番号の行を、1問ごとの ID の行に読み替える(5問1セットで解いた記録も同じ扱い) */
-const part2Rows = (rows: AnswerRow[]): AnswerRow[] =>
-  rows.map((r) => ({ itemId: part2UnitId(r.itemId, r.questionNo), questionNo: 1, correct: r.correct }));
-
-/** TOEIC Part 2 の問題集を1問ずつに分ける。難易度は設問ごとに付いている */
-function part2Units(sets: PublicQuestionSet[]): PublicQuestionSet[] {
-  return sets.flatMap((set) =>
-    set.questions.map((q, i) => ({
-      ...set,
-      id: part2UnitId(set.id, i + 1),
-      difficulty: (q as { difficulty?: number }).difficulty ?? set.difficulty,
-      questions: [q],
-    })),
-  );
-}
-
-/** 間違えたことがある設問のうち、最後の解答が不正解のもの(復習で、サーバーが設問番号を返さないときに使う) */
-function wrongQuestionNo(setId: string): number {
-  const latest = new Map<number, boolean | null>();
-  for (const r of historyRows("listening")) {
-    if (r.itemId === setId && !latest.has(r.questionNo)) latest.set(r.questionNo, r.correct);
-  }
-  return [...latest].find(([, correct]) => correct === false)?.[0] ?? 1;
-}
-
 /**
  * 復習のセット(今日復習する設問を含むセット)。どのセットかはサーバーが決め(間違えた設問の復習日で決まる)、
  * 中身は画面に同梱した問題集から出す
  */
 async function pickReviewSet(feature: SetFeature, exclude?: string | null): Promise<PublicQuestionSet> {
   const query = exclude ? `?exclude=${encodeURIComponent(exclude)}` : "";
-  const { setId, questionNo } = await getJson<{ setId: string; questionNo?: string }>(
+  const { setId } = await getJson<{ setId: string }>(
     `/api/${feature}/practice/review${query}`,
     "今日の復習の取得に失敗しました",
   );
   const set = await findPublicSet(feature, setId);
   if (!set) throw new Error("問題が見つかりません");
-  if (set.type !== PART2_TYPE) return set;
-  const no = Number(questionNo) || wrongQuestionNo(setId);
-  return part2Units([set])[no - 1] ?? part2Units([set])[0]!;
+  return set;
 }
 
 export async function pickQuestionSet(
@@ -323,16 +293,10 @@ export async function pickQuestionSet(
     set = await pickReviewSet(feature, exclude);
   } else {
     const bank = await loadSetBank(feature, type);
-    if (type === PART2_TYPE) {
-      const units = part2Units(bank.all);
-      const id = chooseId(feature, units, exclude, level, part2Rows);
-      set = units.find((u) => u.id === id);
-    } else {
-      set = bank.byId.get(chooseId(feature, bank.all, exclude, level));
-    }
+    set = bank.byId.get(chooseId(feature, bank.all, exclude, level));
   }
   if (!set) throw new Error("問題が見つかりません");
-  typeOfSet.set(parsePart2Unit(set.id)?.setId ?? set.id, set.type);
+  typeOfSet.set(set.id, set.type);
   const answersType = set.type;
   prefetch(() => loadSetAnswers(feature, answersType));
   const audioOnly = AUDIO_ONLY_TYPES.has(set.type);
@@ -360,22 +324,17 @@ export async function gradeQuestionSet(
   answers: string[],
   durationSeconds?: number,
 ) {
-  const unit = parsePart2Unit(setId);
-  const baseId = unit?.setId ?? setId;
-  const set = await findSet(feature, baseId);
+  const set = await findSet(feature, setId);
   if (!set) throw new Error("問題が見つかりません。再度出題してください。");
-  const questions = unit ? set.questions.slice(unit.questionNo - 1, unit.questionNo) : set.questions;
-  const results = questions.map((q, i) => {
+  const results = set.questions.map((q, i) => {
     const selected = (answers[i] ?? "").trim().toUpperCase();
     return { correct: q.answer === selected, selected, answer: q.answer, explanation: q.explanation };
   });
   // サーバーは設問1から順に保存するので、履歴(新しい順)には最後の設問から入れる
   const rows: AnswerRow[] = results
-    .map((r, i) => ({ itemId: baseId, questionNo: unit?.questionNo ?? i + 1, correct: r.correct }))
+    .map((r, i) => ({ itemId: setId, questionNo: i + 1, correct: r.correct }))
     .reverse();
-  // Part 2 の1問は、設問番号を付けて送る(サーバーはその設問だけを採点して記録する)
-  const body = { setId: baseId, answers, durationSeconds, ...(unit ? { questionNo: unit.questionNo } : {}) };
-  enqueueAnswer(feature, `/api/${feature}/practice/${unit ? "answer-question" : "answer"}`, body, rows);
+  enqueueAnswer(feature, `/api/${feature}/practice/answer`, { setId, answers, durationSeconds }, rows);
   return {
     score: results.filter((r) => r.correct).length,
     total: results.length,
@@ -398,6 +357,5 @@ export async function findQuestionSet(feature: SetFeature, setId: string) {
 /** ブラウザの読み上げ機能で再生するための台本 */
 export async function localScript(setId: string) {
   // 台本は同梱していない(null)ことが多い。形式が引けなくても、呼び出し側がサーバーから取るので null を返す
-  // (Part 2 の1問の ID は問題集に無いので null になり、呼び出し側がセットの台本を取って切り出す)
   return (await findPublicSet("listening", setId).catch(() => undefined))?.script ?? null;
 }

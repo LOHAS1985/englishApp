@@ -97,8 +97,8 @@ class ListeningApiTests {
   @Test
   void aSingleQuestionOfASetIsScoredAndRecordedAlone() throws Exception {
     QuestionSet s = setOfType("toeic-part2");
-    String answer = s.questions().get(2).answer();
-    String body = "{\"setId\":\"" + s.id() + "\",\"answers\":[\"" + answer + "\"],\"questionNo\":3"
+    String answer = s.questions().get(0).answer();
+    String body = "{\"setId\":\"" + s.id() + "\",\"answers\":[\"" + answer + "\"],\"questionNo\":1"
         + ",\"clientRequestId\":\"listening-api-" + UUID.randomUUID() + "\"}";
     long before = records.count();
 
@@ -167,7 +167,7 @@ class ListeningApiTests {
     QuestionSet part2 = setOfType(ListeningQuestionBank.TOEIC_PART2);
     mvc.perform(get("/api/listening/practice/" + part2.id() + "/script"))
         .andExpect(status().isOk())
-        .andExpect(jsonPath("$.script").value(containsString("Narrator: Number 1.")))
+        .andExpect(jsonPath("$.script").value(containsString("(A) " + part2.questions().get(0).choices().get(0))))
         .andExpect(jsonPath("$.script").value(containsString(part2.questions().get(0).question())));
   }
 

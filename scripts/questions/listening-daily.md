@@ -47,6 +47,7 @@ node scripts/questions/plan.js today 10   # 毎回実行し直す(前の回の p
 表示された「形式 レベルN ×k」のとおりに新しいセットを作る(ID・ファイルの振り方、difficulty、正解を A に書くことは 2 と同じ)。
 
 - レベル1・2 も作る。基準は docs/question-authoring.md の 4.2「レベル1・2 の作り方」に従う。特に、**レベル1 は正解を本文と同じ語で書く(言い換えない)**、**TOEIC Part 2 のレベル1・2 は問いかけに直接答える応答を正解にする**。
+- **TOEIC Part 2 は1セット1問**(`questions` は1つ。ファイルは10セット単位でよい)。
 - **TOEIC Part 2 は、正解の3割前後に問いかけと同じ語を使う**(誤答だけに同じ語を入れない)。詳しくは docs/question-authoring.md の「TOEIC Part 2」の項と `Part2WordOverlapTests`。
 - **TOEIC Part 2 は、正解・誤答の型を書き分ける**:誤答2つは別の型(同じ語・似た音・連想・別の疑問詞への答え・時制のずれ・期間・疑問詞への Yes/No・遠回しに見えて噛み合わない・Yes/No の後が噛み合わない)にし、語・音のひっかけは誤答1つまでを基本にする。「分からない」「〜に聞いて」、質問で返す形、時を含む応答は、正解にも誤答にも使う。詳しくは docs/question-authoring.md の「正解・誤答の型を書き分ける」と `Part2PatternTests`。
 - **TOEIC Part 3・4、英検 Part 1〜3 は、正解だけを長くしない**:正解が一番長い設問は3割まで、正解が一番長い誤答より2割以上長い設問は作らない。2番目に長いのも3割まで、正解が一番短い設問を2割以上にする。誤答を1つだけ長くせず、正解より長い誤答を2つ以上書くか、正解を短くする(本文の別の情報を使う)。詳しくは docs/question-authoring.md の「選択肢の長さ(TOEIC Part 3・4、英検 Part 1〜3)」と `QuestionBanksTests`。
