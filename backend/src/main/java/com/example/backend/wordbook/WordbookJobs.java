@@ -31,6 +31,7 @@ public class WordbookJobs {
   private final BundledWordSeeder seeder;
   private final WordbookScheduleBackfill scheduleBackfill;
   private final WordbookExampleRepair exampleRepair;
+  private final WordbookIdiomMove idiomMove;
   private final WordbookEnrichmentService enrichment;
   private final WordbookTranslationService translationService;
   private final AppStateRepository states;
@@ -38,11 +39,13 @@ public class WordbookJobs {
   // 起動時(ポートが開く前)に作られるので、DB を使う部品はすべて @Lazy にして、使うとき(起動の処理・定期処理)まで作らない。
   // DB の接続・Flyway・Hibernate の準備をポートが開いた後に回し、Render の起動を速くする
   public WordbookJobs(@Lazy BundledWordSeeder seeder, @Lazy WordbookScheduleBackfill scheduleBackfill,
-      @Lazy WordbookExampleRepair exampleRepair, @Lazy WordbookEnrichmentService enrichment,
+      @Lazy WordbookExampleRepair exampleRepair, @Lazy WordbookIdiomMove idiomMove,
+      @Lazy WordbookEnrichmentService enrichment,
       @Lazy WordbookTranslationService translationService, @Lazy AppStateRepository states) {
     this.seeder = seeder;
     this.scheduleBackfill = scheduleBackfill;
     this.exampleRepair = exampleRepair;
+    this.idiomMove = idiomMove;
     this.enrichment = enrichment;
     this.translationService = translationService;
     this.states = states;
@@ -52,6 +55,7 @@ public class WordbookJobs {
   public void onStartup() {
     seeder.seedIfNeeded();
     scheduleBackfill.runIfNeeded();
+    idiomMove.runIfNeeded();
     int repaired = exampleRepair.run();
     // 外部 API(DeepL)の応答が遅くても、起動の処理を止めない(語ごとの待ちの上限は DeepLApiClient.REQUEST_TIMEOUT)
     CompletableFuture.runAsync(() -> {

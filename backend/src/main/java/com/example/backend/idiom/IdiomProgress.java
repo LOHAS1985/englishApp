@@ -103,6 +103,23 @@ public class IdiomProgress {
     this.updatedAt = now;
   }
 
+  /** 単語帳にあったこの語句の色・重要語句・出題の記録を引き継ぐ。イディオム側に色や出題の記録があれば、そちらを残す */
+  public void takeOver(WordbookColor wordColor, boolean wordImportant, int asked, int correct, Integer stage,
+      LocalDate due, LocalDateTime lastAsked, LocalDateTime now) {
+    if (color == WordbookColor.NONE) {
+      color = wordColor;
+    }
+    important = important || wordImportant;
+    if (timesAsked == 0) {
+      timesAsked = asked;
+      timesCorrect = correct;
+      reviewStage = stage;
+      nextDueDate = due;
+      lastAskedAt = lastAsked;
+    }
+    updatedAt = now;
+  }
+
   public boolean isImportant() { return important; }
 
   public String getIdiomId() { return idiomId; }
