@@ -11,6 +11,8 @@ vi.mock("./Header", () => ({ default: () => null }));
 vi.mock("../../api/client", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../api/client")>()),
   registerReadingWord: vi.fn(),
+  // 2語以上の語はイディオムの一覧を調べてから追加する。大きい一覧の読み込みを待たせない
+  loadIdioms: vi.fn(async () => []),
 }));
 // 選択肢の並びは毎回ランダムなので、テストでは並べ替えない(A〜D が問題集の並びのままになる)
 vi.mock("../shuffle", async (importOriginal) => ({
@@ -196,9 +198,12 @@ describe("ChoiceQuiz: 単語帳に追加(語彙の問題)", () => {
 
     await user.click(await screen.findByRole("button", { name: "単語帳に追加「give up on」" }));
 
-    expect(registerReadingWord).toHaveBeenCalledWith(
-      "give up on",
-      "The firm had to give up on the project after the funding was cut.",
+    // イディオムの一覧を調べた後に追加する
+    await vi.waitFor(() =>
+      expect(registerReadingWord).toHaveBeenCalledWith(
+        "give up on",
+        "The firm had to give up on the project after the funding was cut.",
+      ),
     );
   });
 
