@@ -489,7 +489,7 @@ export default function PracticeSetPage({
                                   {r.correct ? "正解" : `不正解(正解: ${toDisplay(r.answer)})`}
                                 </p>
                               )}
-                              <p className="text-slate-600 mt-1">{r.explanation}</p>
+                              <p className="text-slate-600 mt-1 whitespace-pre-wrap">{r.explanation}</p>
                             </div>
                           )}
                           {result && renderQuestionNote?.(set, result, qi)}
