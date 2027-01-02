@@ -34,7 +34,7 @@ describe("単語帳のメニュー", () => {
     expect(await screen.findByText("12")).toBeTruthy();
     expect(screen.getByText("431")).toBeTruthy();
     expect(screen.getByText(/今日の復習/)).toBeTruthy();
-    expect(screen.getByText("指定した重要語句 7 語から出題します")).toBeTruthy();
+    expect(screen.getByText("7 語")).toBeTruthy();
     expect(screen.getByRole<HTMLButtonElement>("button", { name: "重要語句の4択" }).disabled).toBe(false);
   });
 });

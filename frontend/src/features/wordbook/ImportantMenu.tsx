@@ -18,9 +18,7 @@ export default function ImportantMenu({
         ★ 重要語句だけを解く
       </h2>
       <p className="text-sm text-slate-500 mb-3">
-        {count > 0
-          ? `指定した重要語句 ${count} ${noun}から出題します`
-          : "一覧か解答後の画面で重要語句に指定すると、ここで解けます"}
+        {count > 0 ? `${count} ${noun}` : "まだ指定がありません"}
       </p>
       <div className="grid grid-cols-2 gap-3">
         {items.map((item) => (
