@@ -190,6 +190,47 @@ describe("リスニング: 解答後の台本・和訳", () => {
   });
 });
 
+describe("リスニング: TOEIC Part 2 は、選ばずに答えを見られる", () => {
+  const part2 = () => listeningSet({ type: "toeic-part2", questions: [{ question: "", choices: ["", "", ""] }] });
+  const revealed = () =>
+    graded({
+      score: 0,
+      results: [{ correct: false, selected: "", answer: "B", explanation: "解説の文" }],
+      script: ["Narrator: Number 1.", "Woman: Where is the station?", "Man: (A) Yes.", "Man: (B) Over there.", "Man: (C) At nine."].join("\n"),
+    });
+
+  for (const [name, press] of [
+    ["「答えを見る」を押す", () => userEvent.click(screen.getByRole("button", { name: "答えを見る" }))],
+    ["Enter を押す", () => userEvent.keyboard("{Enter}")],
+  ] as const) {
+    it(`${name}と、空の解答を送り、「不正解」とは出さずに答えと台本を出す`, async () => {
+      firstSet(part2());
+      vi.mocked(submitPracticeAnswers).mockResolvedValue(revealed());
+      renderAt("/listening?type=toeic-part2");
+      await screen.findByText("No. 1");
+
+      await press();
+
+      expect(await screen.findByText("答え: B")).toBeTruthy();
+      expect(vi.mocked(submitPracticeAnswers).mock.calls[0]?.[2]).toEqual([""]);
+      expect(screen.getByText("解説の文")).toBeTruthy();
+      expect(screen.getByText(/Woman: Where is the station\?/)).toBeTruthy();
+      expect(screen.queryByText(/不正解/)).toBeNull();
+      expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
+      expect(screen.getByRole("button", { name: /次の問題/ })).toBeTruthy();
+    });
+  }
+
+  it("ほかの形式には「答えを見る」を出さず、Enter でも解答しない", async () => {
+    firstSet(listeningSet());
+    renderAt("/listening?type=toeic-part3");
+    await screen.findByText("Q1. What does the man want?");
+    expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
+    await userEvent.keyboard("{Enter}");
+    expect(submitPracticeAnswers).not.toHaveBeenCalled();
+  });
+});
+
 describe("リスニング: 次のセットの音声の準備", () => {
   it("解答した時点で、先に選んだ次のセットの音声の準備を始める", async () => {
     vi.mocked(fetchPracticeSet)

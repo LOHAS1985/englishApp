@@ -66,6 +66,11 @@ interface PracticeSetPageProps {
   revealText?: (set: QuestionSetView, result: SetAnswerResult, qi: number) => { question?: string; choices?: string[] } | null;
   /** 解答後に、設問の後ろに表示する教材(台本・和訳など) */
   renderAfterAnswer?: (set: QuestionSetView, result: SetAnswerResult) => ReactNode;
+  /**
+   * 選択肢を選ばずに「答えを見る」を出すセット(TOEIC Part 2。利用者の要望)。設問が1問のセットだけに効く
+   * (複数のセットは、空のまま「解答する」を押せる)
+   */
+  canReveal?: (set: QuestionSetView) => boolean;
   /** 次のセットを先に選んだとき(解答した時点)に呼ぶ。リスニングは、ここで次の音声の準備を始める */
   onNextPicked?: (next: QuestionSetView) => void;
 }
@@ -84,6 +89,7 @@ export default function PracticeSetPage({
   renderQuestionNote,
   revealText,
   renderAfterAnswer,
+  canReveal,
   onNextPicked,
 }: PracticeSetPageProps) {
   const navigate = useNavigate();
@@ -238,6 +244,10 @@ export default function PracticeSetPage({
 
   const allAnswered = answers.length > 0 && answers.every((a) => a !== "");
 
+  /** 選ばずに答えを見られるセットか。空の解答を送るので、不正解として記録し復習に回る */
+  const revealable = set !== null && questionCount === 1 && (canReveal?.(set) ?? false);
+  const showReveal = revealable && answers[0] === "";
+
   /** 設問 qi の選択肢を選ぶ。設問が1問のセットはそのまま解答し、複数なら次の未解答の設問へ移る */
   const choose = (qi: number, original: string) => {
     if (result || submitting) return;
@@ -274,7 +284,7 @@ export default function PracticeSetPage({
       },
       onEnter: () => {
         if (result) void loadNext();
-        else if (allAnswered && !submitting) void handleSubmit();
+        else if ((allAnswered || showReveal) && !submitting) void handleSubmit();
       },
       onEnd: result ? handleEnd : undefined,
       onMove: questionCount > 1 ? cursor.move : undefined,
@@ -471,9 +481,14 @@ export default function PracticeSetPage({
                           </div>
                           {r && (
                             <div className="mt-3 text-sm leading-relaxed" role="status" aria-live="polite">
-                              <p className={`font-semibold ${r.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
-                                {r.correct ? "正解" : `不正解(正解: ${toDisplay(r.answer)})`}
-                              </p>
+                              {/* 選ばずに答えを見たときは「不正解」と出さず、答えだけを出す(単語帳・イディオムと同じ) */}
+                              {revealable && r.selected === "" ? (
+                                <p className="font-semibold text-slate-700">答え: {toDisplay(r.answer)}</p>
+                              ) : (
+                                <p className={`font-semibold ${r.correct ? "text-[#6a8a3e]" : "text-[#c0392b]"}`}>
+                                  {r.correct ? "正解" : `不正解(正解: ${toDisplay(r.answer)})`}
+                                </p>
+                              )}
                               <p className="text-slate-600 mt-1">{r.explanation}</p>
                             </div>
                           )}
@@ -493,6 +508,19 @@ export default function PracticeSetPage({
                                    hover:bg-[#23365c] disabled:bg-slate-400 disabled:cursor-default transition-colors"
                       >
                         {submitting ? "採点中…" : "解答する"}
+                      </button>
+                    </ActionBar>
+                  )}
+
+                  {!result && showReveal && (
+                    <ActionBar stickyOnWide={splitOnWide} className={barClass}>
+                      <button
+                        type="button"
+                        onClick={() => void handleSubmit()}
+                        disabled={submitting}
+                        className="text-sm text-slate-600 border border-slate-300 rounded px-4 py-3 hover:bg-slate-100 disabled:opacity-50 transition-colors"
+                      >
+                        答えを見る
                       </button>
                     </ActionBar>
                   )}

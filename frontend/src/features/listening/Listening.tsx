@@ -19,6 +19,8 @@ export default function Listening() {
       renderMaterial={(set) => <ListeningPlayer key={set.id} setId={set.id} {...autoPlayProps(set.type)} hotkey />}
       // 解答した時点で次のセットの音声を読み込んでおき、「次の問題」の後すぐ再生できるようにする
       onNextPicked={(next) => warmUpListeningAudio(next.id)}
+      // TOEIC Part 2 は、分からないときは選ばずに答え(と台本)を見られる(利用者の要望)
+      canReveal={(set) => set.type === PART2_TYPE}
       // TOEIC Part 2 は選択肢が音声だけなので、解答後は問いかけと応答の英文を、選択肢の位置に出す
       revealText={(set, result, qi) => {
         if (set.type !== PART2_TYPE || !result.script) return null;
