@@ -63,6 +63,17 @@ describe("pickIdiom", () => {
     expect(pickIdiom(list, p, new Set(), TODAY, () => 0.95)?.id).toBe("a");
   });
 
+  it("前回間違えたものは、未出題がある間は約3%、すべて出した後は約15%で出し直す", () => {
+    const missed = row("a", { color: "RED", reviewStage: 0 });
+    const withUnseen = map(missed);
+    expect(pickIdiom(list, withUnseen, new Set(), TODAY, () => 0.029)?.id).toBe("a");
+    expect(pickIdiom(list, withUnseen, new Set(), TODAY, () => 0.03)?.id).not.toBe("a");
+    const allSeen = map(missed, row("b", {}), row("c", {}));
+    expect(pickIdiom(list, allSeen, new Set(), TODAY, () => 0.14)?.id).toBe("a");
+    expect(pickIdiom(list, allSeen, new Set(), TODAY, () => 0.15)?.id).not.toBe("a");
+    expect(pickIdiom(list, allSeen, new Set(["b", "c"]), TODAY, () => 0.9)?.id).toBe("a");
+  });
+
   it("無色が無ければ、復習日が来た色付きを出す(赤は青より重い)", () => {
     const p = map(
       row("a", { color: "BLUE", nextDueDate: "2026-12-05" }),

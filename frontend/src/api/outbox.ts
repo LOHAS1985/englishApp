@@ -6,10 +6,12 @@ import type { AnswerRow } from "./picker";
  * (サーバーが停止中でも画面を待たせないため)。ブラウザに保存するので、送れないまま画面を閉じても次回に再送する。
  */
 export type PracticeFeature = "grammar" | "vocab" | "reading" | "listening";
+/** 解答履歴を出題の選び方に使うもの。言い換え・聞き分けは補助ドリル */
+export type HistoryFeature = PracticeFeature | "paraphrase" | "minimal-pairs";
 
 interface OutboxEntry {
   id: string;
-  feature: PracticeFeature;
+  feature: HistoryFeature;
   path: string;
   /** 送る内容。clientRequestId(この列の id)と answeredAt(解いた時刻)を含む。サーバーが再送を見分けるのに使う */
   body: unknown;
@@ -20,7 +22,7 @@ interface OutboxEntry {
 }
 
 const OUTBOX_KEY = "englishApp.outbox";
-const HISTORY_KEY = (feature: PracticeFeature) => `englishApp.history.${feature}`;
+const HISTORY_KEY = (feature: HistoryFeature) => `englishApp.history.${feature}`;
 /** 履歴は出題の選び方にしか使わないので、古い分は捨てて保存容量を抑える */
 const HISTORY_LIMIT = 5000;
 /**
@@ -32,7 +34,7 @@ const NOT_FOUND_RETRY_MS = 24 * 60 * 60 * 1000;
 // localStorage が使えない環境(プライベートモード・容量超過)でも動くよう、書き込みに失敗したら以後はメモリの値を正とする
 let storageUnusable = false;
 let memoryOutbox: OutboxEntry[] = [];
-const memoryHistory = new Map<PracticeFeature, AnswerRow[]>();
+const memoryHistory = new Map<HistoryFeature, AnswerRow[]>();
 
 /** 保存した配列を読む。壊れていて配列でなければ空として扱う(出題が丸ごと止まらないように) */
 function readArray<T>(key: string): T[] {
@@ -123,19 +125,19 @@ function saveOutbox(entries: OutboxEntry[]) {
   outboxListeners.forEach((listener) => listener());
 }
 
-function cachedHistory(feature: PracticeFeature): AnswerRow[] {
+function cachedHistory(feature: HistoryFeature): AnswerRow[] {
   if (!memoryHistory.has(feature)) memoryHistory.set(feature, readArray<AnswerRow>(HISTORY_KEY(feature)));
   return memoryHistory.get(feature) ?? [];
 }
 
-function saveHistory(feature: PracticeFeature, rows: AnswerRow[]) {
+function saveHistory(feature: HistoryFeature, rows: AnswerRow[]) {
   const trimmed = rows.slice(0, HISTORY_LIMIT);
   memoryHistory.set(feature, trimmed);
   writeJson(HISTORY_KEY(feature), trimmed);
 }
 
 /** 出題に使う解答履歴(新しい順)。まだ送れていない解答を先頭に足す */
-export function historyRows(feature: PracticeFeature): AnswerRow[] {
+export function historyRows(feature: HistoryFeature): AnswerRow[] {
   const pending = loadOutbox()
     .filter((e) => e.feature === feature)
     .reverse()
@@ -143,7 +145,7 @@ export function historyRows(feature: PracticeFeature): AnswerRow[] {
   return [...pending, ...cachedHistory(feature)];
 }
 
-const refreshing = new Map<PracticeFeature, Promise<void>>();
+const refreshing = new Map<HistoryFeature, Promise<void>>();
 
 /** 送信待ちの記録が送れた回数。履歴の取得中に送れた分があれば、その取得結果は古いので保存しない */
 let sentCount = 0;
@@ -153,7 +155,7 @@ let sentCount = 0;
  * 送信待ちの解答がある間は取り直さない(サーバーの履歴に入る前に上書きすると、解いた問題がまた出るため)。
  * 取得の途中で解答が送れたときも、取得結果にその分が入っていないことがあるので保存しない。
  */
-export function refreshHistory(feature: PracticeFeature): Promise<void> {
+export function refreshHistory(feature: HistoryFeature): Promise<void> {
   const running = refreshing.get(feature);
   if (running) return running;
   if (loadOutbox().some((e) => e.feature === feature)) return Promise.resolve();
@@ -174,7 +176,7 @@ export function refreshHistory(feature: PracticeFeature): Promise<void> {
   return task;
 }
 
-export function enqueueAnswer(feature: PracticeFeature, path: string, body: unknown, rows: AnswerRow[]) {
+export function enqueueAnswer(feature: HistoryFeature, path: string, body: unknown, rows: AnswerRow[]) {
   const createdAt = Date.now();
   const id = `${createdAt}-${Math.random().toString(36).slice(2)}`;
   // 送信が遅れても解いた日に数えられ、再送しても二重に記録されないよう、時刻と ID を付けて送る

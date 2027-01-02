@@ -16,6 +16,10 @@ const WEIGHTS: Record<IdiomColor, { due: number; fresh: number; other: number }>
 /** 無色の語と復習日が来た色付きの語の両方があるとき、無色の語を出す確率(単語帳と同じ) */
 export const UNCOLORED_RATE = 0.9;
 
+/** 前回間違えたものを出し直す確率と、まだ一度も出していないものがある間の確率(単語帳の WordbookPicker と同じ) */
+export const REVIEW_RATE = 0.15;
+export const REVIEW_RATE_WHILE_UNSEEN = 0.03;
+
 export const EMPTY_PROGRESS: IdiomProgress = {
   idiomId: "",
   color: "NONE",
@@ -41,6 +45,8 @@ export const colorOf = (progress: ProgressMap, id: string): IdiomColor => progre
 
 const isDue = (p: IdiomProgress | undefined, today: string) => !!p?.nextDueDate && p.nextDueDate <= today;
 const isUnseen = (p: IdiomProgress | undefined) => !p || p.reviewStage === null;
+/** 前回間違えたもの。間違えると段階が 0 になり、翌日以降に正解するまで 0 のまま */
+const isLastWrong = (p: IdiomProgress | undefined) => p?.reviewStage === 0;
 
 /**
  * 解答を画面の状態に反映する(サーバーの IdiomProgress.recordAnswer と同じ規則)。
@@ -95,6 +101,8 @@ function weighted<T>(items: T[], weight: (t: T) => number, random: () => number)
 
 /**
  * 次に出すイディオム。選び方は単語帳(サーバーの WordbookPicker)と同じ:
+ * 最初に、前回間違えたものを約15%(まだ一度も出していないものがある間は約3%)の確率で出し直す。
+ * 当たらなければ、前回間違えたものを除いた残り(残りが無ければ前回間違えたもの)から次のように選ぶ。
  * 無色のものと、復習日が来た色付きのものの両方があれば 9:1 で無色を先に(無色の中では未出題を一様に、無ければ最後に出したのが古い順)。
  * 片方だけならその方。無ければ色付きの未出題(青は後回し)、それも無ければ色の重みで選ぶ。
  * ホームに戻るまでに出したもの(seen)は出さない。出せるものが無ければ null
@@ -106,8 +114,15 @@ export function pickIdiom(
   today: string,
   random: () => number = Math.random,
 ): Idiom | null {
-  const pool = list.filter((i) => !seen.has(i.id));
+  let pool = list.filter((i) => !seen.has(i.id));
   if (pool.length === 0) return null;
+  const wrong = pool.filter((i) => isLastWrong(progress.get(i.id)));
+  if (wrong.length > 0) {
+    const others = pool.filter((i) => !isLastWrong(progress.get(i.id)));
+    const rate = others.some((i) => isUnseen(progress.get(i.id))) ? REVIEW_RATE_WHILE_UNSEEN : REVIEW_RATE;
+    if (others.length === 0 || random() < rate) return wrong[Math.floor(random() * wrong.length)];
+    pool = others;
+  }
   const color = (i: Idiom) => colorOf(progress, i.id);
   const uncolored = pool.filter((i) => color(i) === "NONE");
   const dueColored = pool.filter((i) => color(i) !== "NONE" && isDue(progress.get(i.id), today));

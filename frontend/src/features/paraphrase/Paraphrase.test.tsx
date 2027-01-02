@@ -78,7 +78,7 @@ describe("言い換えドリル", () => {
     await screen.findByText("refrain from");
     await userEvent.click(screen.getByRole("button", { name: /B\s*avoid/ }));
 
-    expect(api.recordParaphrase).toHaveBeenCalledWith("pp001", "B", expect.any(Number));
+    expect(api.recordParaphrase).toHaveBeenCalledWith("pp001", "B", expect.any(Number), true);
     expect(screen.getByRole("status").textContent).toContain("✓ 正解");
     expect(screen.getByText(/refrain from は「~を控える」/)).toBeTruthy();
     expect(screen.getByText(/部長は、私用の電話/)).toBeTruthy();

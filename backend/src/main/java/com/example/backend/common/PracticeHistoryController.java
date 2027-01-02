@@ -23,7 +23,7 @@ public class PracticeHistoryController {
     this.questionSelector = questionSelector;
   }
 
-  /** @param feature grammar / vocab / reading / listening */
+  /** @param feature grammar / vocab / reading / listening / paraphrase / minimal-pairs */
   @GetMapping("/history")
   public List<AnswerRow> history(@RequestParam String feature) {
     return questionSelector.answerRows(feature);

@@ -1,6 +1,7 @@
 /** 言い換えドリル。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
-import { enqueueAnswer } from "./outbox";
+import { enqueueAnswer, historyRows, refreshHistory } from "./outbox";
+import { attemptsFromRows } from "./picker";
 
 // 問題は画面に同梱している(src/generated/paraphrase.json。ParaphraseExportTests が書き出す)。
 
@@ -27,6 +28,8 @@ const loaders = import.meta.glob<ParaphraseQuestion[]>("../generated/paraphrase.
 export async function loadParaphraseQuestions(): Promise<ParaphraseQuestion[]> {
   const loader = loaders["../generated/paraphrase.json"];
   if (!loader) throw new Error("言い換えの問題が見つかりません");
+  // 別の端末で解いた分も出し直しに反映できるよう、履歴を裏で取り直す(出題は待たない)
+  void refreshHistory("paraphrase");
   try {
     return await loader();
   } catch (e) {
@@ -36,6 +39,11 @@ export async function loadParaphraseQuestions(): Promise<ParaphraseQuestion[]> {
 }
 
 /** 解答を記録する。採点は画面で済ませているので、記録は送信待ちの列に入れて裏で送る(サーバーも同じ規則で採点し直す) */
-export function recordParaphrase(questionId: string, answer: string, durationSeconds: number) {
-  enqueueAnswer("reading", "/api/paraphrase/answer", { questionId, answer, durationSeconds }, []);
+export function recordParaphrase(questionId: string, answer: string, durationSeconds: number, correct: boolean) {
+  enqueueAnswer("paraphrase", "/api/paraphrase/answer", { questionId, answer, durationSeconds }, [
+    { itemId: questionId, questionNo: 1, correct },
+  ]);
 }
+
+/** 出し直しの判定に使う解答(新しい順) */
+export const paraphraseAttempts = () => attemptsFromRows(historyRows("paraphrase"));
