@@ -39,6 +39,7 @@ const SLOW_RATE = 0.75;
 
 /**
  * ディクテーション。リスニング問題の音声を1文ずつ聞き、英文の語の数だけ並んだ空欄を埋める。
+ * 答え合わせでは正解の語を見せず、違う空欄だけを全部合うまで解き直す(記録と正答率は1回目の結果)。
  * 空欄ごとに比べて、聞き取れなかった語・違う語を見せる(TOEIC Part 3・4、英検リスニングの細部の聞き取り)。
  */
 export default function Dictation() {
@@ -51,7 +52,12 @@ export default function Dictation() {
   const [values, setValues] = useState<string[]>([]);
   const [plays, setPlays] = useState(0);
   const [slow, setSlow] = useState(false);
-  const [graded, setGraded] = useState<Graded | null>(null);
+  /** 1回目の答え合わせの結果。記録・正答率・聞き取れなかった語はこれで数える */
+  const [first, setFirst] = useState<Graded | null>(null);
+  /** 直近の答え合わせ。枠ごとの正誤と、そのとき入っていた語 */
+  const [check, setCheck] = useState<{ ok: boolean[]; values: string[] } | null>(null);
+  /** 正解を表示したか(全部合った・「答えを見る」を押した) */
+  const [shown, setShown] = useState(false);
   /** このセットで解いた文の結果(セットの終わりのまとめ用) */
   const [setResults, setSetResults] = useState<Graded[]>([]);
   const [missed, setMissed] = useState<{ word: string; count: number }[]>([]);
@@ -67,7 +73,11 @@ export default function Dictation() {
   const sentence = set?.sentences[index] ?? null;
   /** 英文の語の枠。採点しない語は最初から表示し、ほかは空欄にする */
   const slots = set && sentence ? slotsOf(sentence.text, set.names) : [];
-  const blanks = slots.flatMap((s, i) => (s.skipped ? [] : [i]));
+  /** これから書く空欄。答え合わせで合った空欄は固定して、書き直さない */
+  const blanks = slots.flatMap((s, i) => (s.skipped || check?.ok[i] ? [] : [i]));
+  /** 直近の答え合わせで違っていて、まだ書き直していない空欄 */
+  const isWrong = (i: number) => !!check && !check.ok[i] && (values[i] ?? "") === (check.values[i] ?? "");
+  const graded = shown ? first : null;
   const nothingTyped = blanks.length > 0 && blanks.every((i) => !values[i]?.trim());
   const setDone = !!set && !!graded && index === set.sentences.length - 1;
 
@@ -100,7 +110,9 @@ export default function Dictation() {
     const target = s.sentences[i];
     setValues([]);
     lastBlankRef.current = null;
-    setGraded(null);
+    setFirst(null);
+    setCheck(null);
+    setShown(false);
     play(pregeneratedAudioUrl(s.setId), target.start, target.end, slow ? SLOW_RATE : 1, target.text);
     setPlays(1);
   };
@@ -121,18 +133,20 @@ export default function Dictation() {
     startSentence(next, 0);
   };
 
-  /** 空欄に移り、カーソルを末尾に置く */
+  /** 空欄に移り、カーソルを末尾に置く。違っていた語は、打てばそのまま置き換わるように全体を選ぶ */
   const focusBlank = (i: number | undefined) => {
     const input = i === undefined ? null : inputRefs.current[i];
-    input?.focus();
-    input?.setSelectionRange(input.value.length, input.value.length);
+    if (i === undefined || !input) return;
+    input.focus();
+    input.setSelectionRange(isWrong(i) ? 0 : input.value.length, input.value.length);
   };
 
   const playSentence = () => {
     if (!set || !sentence) return;
     play(pregeneratedAudioUrl(set.setId), sentence.start, sentence.end, slow ? SLOW_RATE : 1, sentence.text);
     setPlays((n) => n + 1);
-    if (!graded) focusBlank(lastBlankRef.current ?? blanks[0]);
+    const last = lastBlankRef.current;
+    if (!graded) focusBlank(last !== null && blanks.includes(last) ? last : blanks[0]);
   };
 
   /**
@@ -158,12 +172,13 @@ export default function Dictation() {
   /**
    * 空欄のキー操作(空白で次の空欄へ移るのは onBlankChange)。
    * - Tab: フォーカスを動かさずにもう一度聞く(タイピングの手を止めないため)。Shift+Tab は今までどおり前へ戻る
-   * - Enter: 答え合わせ(日本語入力の変換を確定する Enter は除く)
+   * - Enter: 答え合わせ(日本語入力の変換を確定する Enter は除く)。Ctrl(⌘)+Enter の「答えを見る」は form で受ける
    * - 空の空欄で Backspace、先頭で ←: 前の空欄へ。末尾で →: 次の空欄へ
    */
   const onBlankKeyDown = (i: number, e: KeyboardEvent<HTMLInputElement>) => {
     if (e.nativeEvent.isComposing || graded) return;
     if (e.key === "Enter") {
+      if (e.ctrlKey || e.metaKey) return;
       e.preventDefault();
       if (!e.repeat) submit();
       return;
@@ -197,16 +212,35 @@ export default function Dictation() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [graded, set, index]);
 
+  // 違う空欄が残ったら、その最初に移る(キーボードだけで解き直せる)
+  useEffect(() => {
+    if (check && !shown) focusBlank(blanks[0]);
+    // blanks と focusBlank は毎回作り直すので、依存に入れない(答え合わせをしたときだけ移す)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [check]);
+
   const submit = (e?: FormEvent) => {
     e?.preventDefault();
-    if (!set || !sentence || graded || nothingTyped) return;
+    if (!set || !sentence || shown || (!first && nothingTyped)) return;
     const typed = joinBlanks(slots, values);
     const g = grade(sentence.text, typed, set.names);
-    const seconds = timerRef.current?.stop() ?? 0;
-    recordDictation(set.setId, index, typed, plays, seconds);
-    session.record(isAllCorrect(g), seconds);
-    setGraded(g);
-    setSetResults((r) => [...r, g]);
+    if (!first) {
+      const seconds = timerRef.current?.stop() ?? 0;
+      recordDictation(set.setId, index, typed, plays, seconds);
+      session.record(isAllCorrect(g), seconds);
+      setFirst(g);
+      setSetResults((r) => [...r, g]);
+    }
+    setCheck({ ok: g.expected.map((e) => e.ok), values });
+    if (g.correctWords === g.totalWords) setShown(true);
+  };
+
+  /** 解き直しをやめて正解を見る(1回目の答え合わせの後だけ) */
+  const reveal = () => {
+    if (!set || !sentence || !first || shown) return;
+    const g = grade(sentence.text, joinBlanks(slots, values), set.names);
+    setCheck({ ok: g.expected.map((e) => e.ok), values });
+    setShown(true);
   };
 
   const next = () => {
@@ -314,13 +348,25 @@ export default function Dictation() {
                 <span className="text-xs text-slate-500">再生 {plays} 回</span>
               </div>
 
-              <form onSubmit={submit} className="mb-4">
+              <form
+                onSubmit={submit}
+                onKeyDown={(e) => {
+                  if (e.key !== "Enter" || !(e.ctrlKey || e.metaKey) || e.nativeEvent.isComposing) return;
+                  e.preventDefault();
+                  reveal();
+                }}
+                className="mb-4"
+              >
                 {!graded && (
                   <div role="group" aria-label="聞こえた英文" className="mb-4 flex flex-wrap items-end gap-x-2 gap-y-3 font-serif text-base">
                     {slots.map((slot, i) =>
                       slot.skipped ? (
                         <span key={i} className="leading-8 text-slate-500">
                           {slot.token.display}
+                        </span>
+                      ) : check?.ok[i] ? (
+                        <span key={i} className="min-w-[4.5rem] border-b-2 border-[#6a8a3e] px-1 text-center leading-8 text-[#6a8a3e]">
+                          {values[i]}
                         </span>
                       ) : (
                         <input
@@ -330,6 +376,7 @@ export default function Dictation() {
                           }}
                           type="text"
                           aria-label={`${i + 1}語目`}
+                          aria-invalid={isWrong(i)}
                           value={values[i] ?? ""}
                           onChange={(e) => onBlankChange(i, e.target.value, (e.nativeEvent as InputEvent).isComposing === true)}
                           onKeyDown={(e) => onBlankKeyDown(i, e)}
@@ -342,21 +389,37 @@ export default function Dictation() {
                           spellCheck={false}
                           // 幅は語の長さを教えないように同じにし、長い語を書いたときだけ広げる
                           style={{ width: `max(4.5rem, ${(values[i]?.length ?? 0) + 2}ch)` }}
-                          className="h-8 max-w-full border-b-2 border-slate-300 bg-transparent px-1 text-center text-slate-900 outline-none focus:border-[#2463a8] focus:bg-[#eef4fb]"
+                          className={`h-8 max-w-full border-b-2 bg-transparent px-1 text-center outline-none focus:border-[#2463a8] focus:bg-[#eef4fb] ${
+                            isWrong(i) ? "border-[#c0392b] text-[#c0392b]" : "border-slate-300 text-slate-900"
+                          }`}
                         />
                       ),
                     )}
                   </div>
                 )}
+                {!graded && check && (
+                  <p role="status" className="sr-only">
+                    {blanks.length}語が違います
+                  </p>
+                )}
                 {!graded && (
                   <ActionBar>
                     <button
                       type="submit"
-                      disabled={nothingTyped}
+                      disabled={!first && nothingTyped}
                       className="text-sm font-semibold text-white bg-[#8fae4e] rounded px-5 py-3 hover:bg-[#7a9843] disabled:opacity-50 transition-colors"
                     >
                       答え合わせ
                     </button>
+                    {first && (
+                      <button
+                        type="button"
+                        onClick={reveal}
+                        className="text-sm font-semibold text-slate-800 border border-slate-300 rounded px-5 py-3 hover:bg-slate-50 transition-colors"
+                      >
+                        答えを見る
+                      </button>
+                    )}
                   </ActionBar>
                 )}
               </form>
@@ -374,8 +437,14 @@ export default function Dictation() {
                         <li key={i} className="flex flex-col items-center">
                           {e.skipped ? (
                             <span className="leading-8 text-slate-500">{e.token.display}</span>
-                          ) : e.ok ? (
-                            <span className="min-w-[4.5rem] border-b-2 border-[#6a8a3e] px-1 text-center leading-8 text-[#6a8a3e]">
+                          ) : check?.ok[i] ? (
+                            // 解き直して合った語は、1回目に違ったことが分かるように下線だけ赤くする
+                            <span
+                              className={`min-w-[4.5rem] border-b-2 px-1 text-center leading-8 ${
+                                e.ok ? "border-[#6a8a3e] text-[#6a8a3e]" : "border-[#c0392b] text-slate-900"
+                              }`}
+                            >
+                              {!e.ok && <span className="sr-only">1回目は違いました: </span>}
                               {values[i]}
                             </span>
                           ) : (

@@ -92,6 +92,14 @@ describe("Dictation", () => {
     expect(blank(3).value).toBe("the");
     expect(document.activeElement).toBe(blank(6));
     await user.click(screen.getByRole("button", { name: "答え合わせ" }));
+    // 正解は見せずに、違う2語だけを書き直せるようにする
+    expect(screen.queryByText("quarterly")).toBeNull();
+    expect(screen.queryByText("その時間に四半期の報告会があります。")).toBeNull();
+    expect(screen.getByText("2語が違います")).toBeTruthy();
+    expect(screen.queryByLabelText("1語目")).toBeNull();
+    expect(blank(3).getAttribute("aria-invalid")).toBe("true");
+    expect(document.activeElement).toBe(blank(3));
+    await user.keyboard("{Control>}{Enter}{/Control}");
     expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();
     // 違う空欄の下に正しい語を出す
     expect(screen.getByText("their")).toBeTruthy();
@@ -111,6 +119,30 @@ describe("Dictation", () => {
     await user.keyboard("hi{Enter}");
     await user.click(screen.getByRole("button", { name: "次の文" }));
   };
+
+  it("違う空欄を全部合うまで解き直す。記録と正答率は1回目の結果", async () => {
+    const user = userEvent.setup();
+    await openSecondSentence(user);
+    expect(screen.queryByRole("button", { name: "答えを見る" })).toBeNull();
+    await user.keyboard("{Control>}{Enter}{/Control}");
+    expect(screen.queryByText("その時間に四半期の報告会があります。")).toBeNull();
+
+    await user.keyboard("they have the quarter review then{Enter}");
+    expect(screen.getByRole("button", { name: "答えを見る" })).toBeTruthy();
+    // 違っていた語は全体が選ばれていて、打てば置き換わる。空白で次の違う空欄へ移る
+    await user.keyboard("their quarter{Enter}");
+    expect(screen.getByText("1語が違います")).toBeTruthy();
+    expect(document.activeElement).toBe(blank(4));
+    await user.keyboard("quarterly{Enter}");
+
+    expect(screen.getByText("6 語のうち 4 語を書き取れました")).toBeTruthy();
+    expect(screen.getByText("その時間に四半期の報告会があります。")).toBeTruthy();
+    expect(screen.getByText("quarterly")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "次のセット" })).toBeTruthy();
+    // 記録は1文につき1回(1回目の答え)
+    expect(api.recordDictation).toHaveBeenCalledTimes(2);
+    expect(api.recordDictation).toHaveBeenLastCalledWith("l0001", 1, "they|have|the|quarter|review|then", 1, expect.any(Number));
+  });
 
   it("空欄で Tab を押すと、もう一度聞く(フォーカスは動かさない)。Shift+Tab は聞き直さない", async () => {
     const user = userEvent.setup();
