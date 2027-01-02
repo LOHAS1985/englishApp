@@ -24,9 +24,9 @@ const WORDBOOK = {
 };
 
 const SCREENS = [
-  { name: "単語帳の4択", path: "/wordbook/quiz?type=choice", color: "この単語の色" },
-  { name: "イディオムの4択", path: "/idioms/choice", color: "このイディオムの色" },
-  { name: "イディオムの穴埋め", path: "/idioms/fill", color: "このイディオムの色" },
+  { name: "単語帳の4択", path: "/wordbook/quiz?type=choice" },
+  { name: "イディオムの4択", path: "/idioms/choice" },
+  { name: "イディオムの穴埋め", path: "/idioms/fill" },
 ];
 
 for (const [device, viewport] of Object.entries(SIZES)) {
@@ -40,9 +40,10 @@ for (const [device, viewport] of Object.entries(SIZES)) {
         await expect(page.getByRole("button", { name: "答えを見る" })).toBeVisible();
 
         await page.getByRole("button", { name: "答えを見る" }).click();
-        await expect(page.getByText(screen.color)).toBeInViewport({ ratio: 1 });
+        // 色の丸(最後の青まで)が画面の中にある
+        await expect(page.getByRole("button", { name: /^青/ })).toBeInViewport({ ratio: 1 });
         // 正解の欄(緑の囲み)も画面の中にある
-        await expect(page.locator("span.font-semibold.border").first()).toBeInViewport({ ratio: 1 });
+        await expect(page.locator("span.rounded.border").first()).toBeInViewport({ ratio: 1 });
 
         await page.keyboard.press("Enter");
         await expect(page.getByRole("button", { name: "答えを見る" })).toBeInViewport();
