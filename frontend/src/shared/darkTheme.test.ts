@@ -99,6 +99,8 @@ const CHECKED_WITHOUT_OVERRIDE = new Set([
   "text-[#5b9a3c]",
   // 重要語句の星の黄色(暗い背景でも読める)
   "text-[#e6b800]",
+  // 一覧の正解率の帯の緑(文字ではない)
+  "bg-[#6a8a3e]",
 ]);
 
 describe("ダークモードの色の置き換え", () => {

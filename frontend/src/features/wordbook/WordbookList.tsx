@@ -268,7 +268,6 @@ export default function WordbookList() {
             <WordbookWordRow
               key={word.id}
               word={word}
-              today={today}
               onChangeColor={(color) => changeColor(word, color)}
               onChangeImportant={(important) => changeImportant(word, important)}
               onSaveMeaning={(meaning) => saveMeaning(word, meaning)}

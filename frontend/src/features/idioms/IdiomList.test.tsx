@@ -56,7 +56,10 @@ describe("イディオムの一覧(単語帳の一覧と同じ作り)", () => {
     expect(screen.getByText("follow up on", { selector: "strong" })).toBeTruthy();
     expect(screen.getByText("注文の件を追って確認します。")).toBeTruthy();
     expect(screen.getByText("まだ出していません")).toBeTruthy();
-    expect(screen.getByText("出題 2回・正解 1回・次の復習 今日")).toBeTruthy();
+    // 正解の割合を帯で出す。次の復習日は出さない
+    expect(screen.getByText("正解率 50%")).toBeTruthy();
+    expect(screen.getByText("1 / 2回")).toBeTruthy();
+    expect(screen.queryByText(/次の復習/)).toBeNull();
     // 種類・試験と、水準(単語帳と同じ点数の目安)
     expect(screen.getByText("ビジネス・TOEIC")).toBeTruthy();
     expect(screen.getByText("730点", { selector: "span" })).toBeTruthy();

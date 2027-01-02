@@ -2,10 +2,13 @@ import { useState } from "react";
 import type { WordbookColor, WordbookWord } from "../../api/client";
 import ColorButtons from "./ColorButtons";
 import ImportantStar from "./ImportantStar";
+import HighlightedExample from "./HighlightedExample";
+import LevelBadge from "./LevelBadge";
 import PronounceButton from "./PronounceButton";
+import { AccuracyBar, ExampleBox } from "./RowDetail";
 import Ipa from "../dictionary/Ipa";
 import SenseList from "./SenseList";
-import { LEVEL_LABELS, dueLabel } from "./wordbookRules";
+import { LEVEL_LABELS } from "./wordbookRules";
 
 /** 例文の修正欄の内容 */
 export type ExampleDraft = { en: string; answer: string; ja: string };
@@ -22,7 +25,6 @@ function translationNote(word: WordbookWord): string | null {
  */
 export default function WordbookWordRow({
   word,
-  today,
   onChangeColor,
   onChangeImportant,
   onSaveMeaning,
@@ -30,7 +32,6 @@ export default function WordbookWordRow({
   onRemove,
 }: {
   word: WordbookWord;
-  today: string;
   onChangeColor: (color: WordbookColor) => void;
   onChangeImportant: (important: boolean) => void;
   onSaveMeaning: (meaning: string) => Promise<boolean>;
@@ -53,6 +54,7 @@ export default function WordbookWordRow({
           <div className="flex flex-wrap items-center gap-x-2">
             <p className="font-semibold">{word.word}</p>
             <Ipa word={word.word} />
+            {word.level != null && LEVEL_LABELS[word.level] && <LevelBadge label={LEVEL_LABELS[word.level]} />}
             <PronounceButton word={word.word} />
             <button
               type="button"
@@ -75,9 +77,6 @@ export default function WordbookWordRow({
       </div>
       {open && (
         <div className="mt-2 border-t border-slate-200 pt-2">
-          {word.level != null && LEVEL_LABELS[word.level] && (
-            <span className="text-xs text-slate-500">{LEVEL_LABELS[word.level]}</span>
-          )}
           {editingMeaning && (
             <div className="flex gap-2 mt-2">
               <input
@@ -138,30 +137,27 @@ export default function WordbookWordRow({
             </div>
           ) : (
             word.exampleEn && (
-              <div className="text-sm text-slate-500 mt-1 flex items-start gap-2">
-                <p className="flex-1">
-                  {word.exampleEn}
-                  {word.exampleJa && <span className="block text-slate-400">{word.exampleJa}</span>}
-                </p>
-                <PronounceButton word={word.exampleEn} label="例文を再生" />
-              </div>
+              <ExampleBox text={word.exampleEn}>
+                <HighlightedExample
+                  text={word.exampleEn}
+                  word={word.exampleAnswer}
+                  className="text-base text-slate-800"
+                />
+                {word.exampleJa && <p className="mt-1 text-sm text-slate-500">{word.exampleJa}</p>}
+              </ExampleBox>
             )
           )}
           {word.meaningJa && translationNote(word) && (
             <p className="text-xs text-slate-400 mt-1">{translationNote(word)}</p>
           )}
-          <p className="text-xs text-slate-400 mt-2">
-            {word.timesAsked === 0
-              ? "まだ出していません"
-              : `出題 ${word.timesAsked}回・正解 ${word.timesCorrect}回・次の復習 ${dueLabel(word.nextDueDate, today)}`}
-          </p>
-          <div className="flex gap-3 text-sm">
+          <AccuracyBar asked={word.timesAsked} correct={word.timesCorrect} />
+          <div className="mt-3 flex items-center gap-2 border-t border-slate-200 pt-2 text-sm">
             <button
               onClick={() => {
                 setEditingMeaning(true);
                 setMeaningDraft(word.meaningJa ?? "");
               }}
-              className="text-slate-600 hover:underline"
+              className="rounded border border-slate-300 px-3 py-1 text-slate-700 hover:bg-slate-100"
             >
               訳を直す
             </button>
@@ -174,11 +170,11 @@ export default function WordbookWordRow({
                   ja: word.exampleJa ?? "",
                 });
               }}
-              className="text-slate-600 hover:underline"
+              className="rounded border border-slate-300 px-3 py-1 text-slate-700 hover:bg-slate-100"
             >
               例文を直す
             </button>
-            <button onClick={onRemove} className="text-[#c0392b] hover:underline">
+            <button onClick={onRemove} className="ml-auto text-[#c0392b] hover:underline">
               削除
             </button>
           </div>

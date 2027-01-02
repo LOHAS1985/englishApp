@@ -75,7 +75,10 @@ describe("単語一覧: 例文を直す", () => {
       "abandon",
       "彼らは計画を断念した。",
     );
-    expect(await screen.findByText("They had to abandon the plan.")).toBeTruthy();
+    // 例文は出題語を強調して出すので、段落の文字全体で探す
+    expect(
+      await screen.findByText((_, el) => el?.tagName === "P" && el.textContent === "They had to abandon the plan."),
+    ).toBeTruthy();
     expect(screen.queryByLabelText("例文(英語)")).toBeNull();
   });
 
@@ -187,7 +190,10 @@ describe("単語一覧: 50語ずつの表示・絞り込み・並べ替え・検
     await openRow("fresh");
     await openRow("asked");
     expect(screen.getByText("まだ出していません")).toBeTruthy();
-    expect(screen.getByText(/出題 3回・正解 2回・次の復習 1\/1/)).toBeTruthy();
+    // 正解の割合を帯で出す。次の復習日は出さない
+    expect(screen.getByText("正解率 67%")).toBeTruthy();
+    expect(screen.getByText("2 / 3回")).toBeTruthy();
+    expect(screen.queryByText(/次の復習/)).toBeNull();
   });
 });
 

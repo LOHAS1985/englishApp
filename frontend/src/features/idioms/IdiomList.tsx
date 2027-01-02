@@ -11,9 +11,11 @@ import FeatureShell from "../../shared/components/FeatureShell";
 import { messageOf } from "../../shared/errorMessage";
 import ColorButtons from "../wordbook/ColorButtons";
 import FilterChips from "../wordbook/FilterChips";
+import LevelBadge from "../wordbook/LevelBadge";
+import { AccuracyBar, ExampleBox } from "../wordbook/RowDetail";
 import ImportantStar from "../wordbook/ImportantStar";
 import PronounceButton from "../wordbook/PronounceButton";
-import { COLOR_ORDER, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS, dueLabel } from "../wordbook/wordbookRules";
+import { COLOR_ORDER, LEVEL_LABELS, PAGE_SIZE, SORT_LABELS } from "../wordbook/wordbookRules";
 import IdiomCandidates from "./IdiomCandidates";
 import IdiomExample from "./IdiomExample";
 import { applyColor, applyImportant, colorOf, isImportant, todayJst, type ProgressMap } from "./idiomProgress";
@@ -229,7 +231,6 @@ export default function IdiomList() {
               key={idiom.id}
               idiom={idiom}
               progress={progress}
-              today={today}
               onChangeColor={(c) => changeColor(idiom.id, c)}
               onChangeImportant={(important) => changeImportant(idiom.id, important)}
             />
@@ -252,13 +253,11 @@ export default function IdiomList() {
 function IdiomRow({
   idiom,
   progress,
-  today,
   onChangeColor,
   onChangeImportant,
 }: {
   idiom: Idiom;
   progress: ProgressMap;
-  today: string;
   onChangeColor: (color: IdiomColor) => void;
   onChangeImportant: (important: boolean) => void;
 }) {
@@ -274,6 +273,7 @@ function IdiomRow({
         <div className="min-w-0 flex-1 cursor-pointer" onClick={() => setOpen((v) => !v)}>
           <div className="flex flex-wrap items-center gap-x-2">
             <p className="font-semibold">{idiom.phrase}</p>
+            <LevelBadge label={LEVEL_LABELS[idiom.difficulty]} />
             <PronounceButton word={idiom.phrase} />
             <button
               type="button"
@@ -294,22 +294,14 @@ function IdiomRow({
       </div>
       {open && (
         <div className="mt-2 border-t border-slate-200 pt-2">
-          <div className="text-sm text-slate-500 flex items-start gap-2">
-            <div className="flex-1">
-              <IdiomExample example={idiom.example} />
-              <p className="text-slate-400">{idiom.exampleJa}</p>
-            </div>
-            <PronounceButton word={plainExample(idiom.example)} label="例文を再生" />
-          </div>
-          <span className="text-xs text-slate-500">{LEVEL_LABELS[idiom.difficulty]}</span>
-          <p className="text-xs text-slate-400 mt-1">
+          <ExampleBox text={plainExample(idiom.example)}>
+            <IdiomExample example={idiom.example} className="text-base text-slate-800" />
+            <p className="mt-1 text-sm text-slate-500">{idiom.exampleJa}</p>
+          </ExampleBox>
+          <p className="mt-2 text-xs text-slate-500">
             {idiom.category}・{idiom.level}
           </p>
-          <p className="text-xs text-slate-400 mt-2">
-            {asked === 0
-              ? "まだ出していません"
-              : `出題 ${asked}回・正解 ${p?.timesCorrect ?? 0}回・次の復習 ${dueLabel(p?.nextDueDate ?? null, today)}`}
-          </p>
+          <AccuracyBar asked={asked} correct={p?.timesCorrect ?? 0} />
         </div>
       )}
     </li>
