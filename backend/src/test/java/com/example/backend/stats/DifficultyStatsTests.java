@@ -32,21 +32,21 @@ class DifficultyStatsTests {
 
   @Test
   void countsAnswersByTheDifficultyOfEachQuestion() {
-    // Part 2 はセットと設問で難易度が違うので、設問の値で数えることを確かめられる
+    // Part 3 はセットと設問で難易度が違うことがあるので、設問の値で数えることを確かめられる
     QuestionSet set = listeningBank.all().stream()
-        .filter(s -> "toeic-part2".equals(s.type()))
+        .filter(s -> "toeic-part3".equals(s.type()))
         .filter(s -> s.questions().get(0).difficulty() != null
             && s.questions().get(0).difficulty() != listeningBank.difficulty(s.id()))
         .findFirst().orElseThrow();
     int level = set.questions().get(0).difficulty();
-    DifficultyItem.Level before = level("toeic-part2", level);
-    DifficultyItem.Level beforeSet = level("toeic-part2", listeningBank.difficulty(set.id()));
+    DifficultyItem.Level before = level("toeic-part3", level);
+    DifficultyItem.Level beforeSet = level("toeic-part3", listeningBank.difficulty(set.id()));
 
     records.save(new PracticeRecord(currentUserProvider.getCurrentUserId(), "listening", set.id(), 1, "A", true));
 
-    assertThat(level("toeic-part2", level).answered()).isEqualTo(before.answered() + 1);
-    assertThat(level("toeic-part2", level).correct()).isEqualTo(before.correct() + 1);
-    assertThat(level("toeic-part2", listeningBank.difficulty(set.id())).answered()).isEqualTo(beforeSet.answered());
+    assertThat(level("toeic-part3", level).answered()).isEqualTo(before.answered() + 1);
+    assertThat(level("toeic-part3", level).correct()).isEqualTo(before.correct() + 1);
+    assertThat(level("toeic-part3", listeningBank.difficulty(set.id())).answered()).isEqualTo(beforeSet.answered());
   }
 
   @Test

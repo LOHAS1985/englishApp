@@ -42,31 +42,25 @@ public class ListeningQuestionBank extends QuestionSetBank {
   }
 
   /**
-   * TOEIC Part 2 は問いかけと3つの応答をすべて音声で流すので、台本を設問から組み立てる。
+   * TOEIC Part 2 は問いかけと3つの応答をすべて音声で流すので、台本を設問から組み立てる(1セット1問)。
    * JSON に台本を書かないのは、balance.py で選択肢を並べ替えても台本の (A)〜(C) とずれないようにするため。
+   * 1問だけなので「Number N.」は読まない。
    */
   static QuestionSet withPart2Script(QuestionSet set) {
-    if (!TOEIC_PART2.equals(set.type()) || set.questions() == null) {
+    if (!TOEIC_PART2.equals(set.type()) || set.questions() == null || set.questions().isEmpty()) {
       return set;
     }
-    StringBuilder script = new StringBuilder();
-    List<SetQuestion> questions = set.questions();
-    for (int i = 0; i < questions.size(); i++) {
-      SetQuestion q = questions.get(i);
-      // 問いかけと応答で声を変え、問題ごとに男女を入れ替える
-      String asker = i % 2 == 0 ? "Woman" : "Man";
-      String responder = i % 2 == 0 ? "Man" : "Woman";
-      if (i > 0) {
-        script.append('\n');
-      }
-      script.append("Narrator: Number ").append(i + 1).append(".\n");
-      script.append(asker).append(": ").append(q.question());
-      for (int c = 0; c < q.choices().size(); c++) {
-        script.append('\n').append(responder).append(": (").append((char) ('A' + c)).append(") ")
-            .append(q.choices().get(c));
-      }
+    SetQuestion q = set.questions().get(0);
+    // 問いかけと応答で声を変える。男女の並びは 5問1セットだったときと同じ順(l2356 から5問ごとに 女・男・女・男・女)。
+    // 置いてある音声から切り出して使う問題(scripts/audio/part2_reuse.json)の声と、台本の表示を合わせるため
+    boolean womanAsks = Math.floorMod(Integer.parseInt(set.id().substring(1)) - 2356, 5) % 2 == 0;
+    StringBuilder script = new StringBuilder(womanAsks ? "Woman" : "Man").append(": ").append(q.question());
+    String responder = womanAsks ? "Man" : "Woman";
+    for (int c = 0; c < q.choices().size(); c++) {
+      script.append('\n').append(responder).append(": (").append((char) ('A' + c)).append(") ")
+          .append(q.choices().get(c));
     }
     return new QuestionSet(set.id(), set.type(), set.title(), set.passage(), script.toString(), set.situation(),
-        set.graphic(), set.translation(), questions, set.difficulty(), set.theme(), set.image());
+        set.graphic(), set.translation(), set.questions(), set.difficulty(), set.theme(), set.image());
   }
 }

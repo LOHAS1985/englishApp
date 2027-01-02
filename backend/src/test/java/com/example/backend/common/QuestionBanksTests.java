@@ -98,8 +98,8 @@ class QuestionBanksTests {
         assertThat(s.situation()).as(s.id() + " situation").isNotBlank();
       }
       if (s.type().equals("toeic-part2")) {
-        // 本番と同じ3択。台本は設問から組み立てる(ListeningQuestionBank)ので、解説は記号でなく語句で書く
-        assertThat(s.questions()).as(s.id()).hasSize(5);
+        // 1セット1問。本番と同じ3択。台本は設問から組み立てる(ListeningQuestionBank)ので、解説は記号でなく語句で書く
+        assertThat(s.questions()).as(s.id()).hasSize(1);
         assertQuestions(s, 3);
         for (SetQuestion q : s.questions()) {
           assertThat(s.script()).as(s.id() + " script").contains(q.question())

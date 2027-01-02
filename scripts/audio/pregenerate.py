@@ -16,16 +16,21 @@
   python scripts/audio/pregenerate.py --limit 3       # 先頭の3セットだけ(試すとき)
   python scripts/audio/pregenerate.py --ids l0467     # 指定したセットだけ(台本を直したあとの作り直しにも使う)
   python scripts/audio/pregenerate.py --no-upload     # 作るだけ(アップロードしない)
+Part 2 を5問1セットから1問1セットに分けたとき(2027-01-02)に変わらなかった問題は、読み上げ直さずに、
+置いてある5問ぶんの mp3 から該当する区間を切り出す(`part2_reuse.json`。問いかけか選択肢を直した問題と、--ids・--types・--force の作り直しは読み上げる)。
+
 途中で止まっても、同じコマンドをもう一度実行すれば、リリースに置いていない分だけ続きから作る(別のPCで置いた分も飛ばす。台本を直したセットは --ids か --force で作り直す)。
 """
 import argparse
 import concurrent.futures
+import hashlib
 import json
 import os
 import re
 import shutil
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -38,6 +43,10 @@ QUESTIONS = ROOT / "backend" / "src" / "main" / "resources" / "questions" / "lis
 GENERATED = ROOT / "backend" / "static" / "audio" / "generated"
 WORK = ROOT / "build" / "audio"
 STATE = WORK / "state.json"
+
+# Part 2 の切り出し元。 { "<新しいセットID>": ["<元のセットID>", 開始秒, 終了秒, "<問いかけと選択肢のハッシュ>"] }
+REUSE = Path(__file__).resolve().parent / "part2_reuse.json"
+RELEASE_BASE = "https://github.com/LOHAS1985/englishApp/releases/download"
 
 # 1ファイルが小さすぎるときは、作成に失敗したとみなす(正常なら 10 秒でも 100KB 前後ある)
 MIN_BYTES = 20_000
@@ -71,6 +80,55 @@ def all_set_ids(types=()):
             if not types or s.get("type") in types:
                 ids.append(s["id"])
     return ids
+
+
+def question_hash(question):
+    text = json.dumps([question["question"], question["choices"]], ensure_ascii=False)
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
+def reuse_sources():
+    """切り出して使えるセット。問いかけか選択肢がその後に直されたものは外す(読み上げ直す)"""
+    if not REUSE.exists():
+        return {}
+    entries = json.loads(REUSE.read_text(encoding="utf-8"))
+    result = {}
+    for f in sorted(QUESTIONS.glob("*.json")):
+        for s in json.loads(f.read_text(encoding="utf-8")):
+            entry = entries.get(s["id"])
+            if entry and s.get("type") == "toeic-part2" and entry[3] == question_hash(s["questions"][0]):
+                result[s["id"]] = entry[:3]
+    return result
+
+
+_source_locks = {}
+_source_guard = threading.Lock()
+
+
+def source_audio(set_id):
+    """切り出し元の mp3 を取ってくる(1回の実行で1回だけ)"""
+    with _source_guard:
+        lock = _source_locks.setdefault(set_id, threading.Lock())
+    path = WORK / "source" / f"{set_id}.mp3"
+    with lock:
+        if not path.exists():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            part = path.with_suffix(".part")
+            with urllib.request.urlopen(f"{RELEASE_BASE}/{release_tag(set_id)}/{set_id}.mp3", timeout=120) as res:
+                part.write_bytes(res.read())
+            part.replace(path)
+    return path
+
+
+def cut(source, start, end, dst):
+    # 切れ目がずれないように作り直して切る。形式は読み上げの mp3(24kHz モノラル 48k)に合わせる
+    subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-i", str(source), "-ss", str(start), "-to", str(end),
+         "-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k", str(dst)],
+        check=True, capture_output=True, timeout=120,
+    )
+    if dst.stat().st_size < MIN_BYTES:
+        raise RuntimeError(f"切り出したファイルが小さすぎる: {dst.name}")
 
 
 def load_state():
@@ -218,9 +276,21 @@ def main():
             log(f"  {tag} に {len(items)} ファイルをアップロード")
             pending_upload[tag] = []
 
+    # 作り直しを指定していないときだけ、置いてある音声を切り出して使う
+    reuse = {} if (args.ids or args.types or args.force) else reuse_sources()
+    if reuse:
+        log(f"置いてある音声から切り出すセット {sum(i in reuse for i in ids)} / 読み上げるセット {sum(i not in reuse for i in ids)}")
+
     def work(set_id):
-        path, key = synthesize(args.backend, set_id)
         dst = WORK / f"{set_id}.mp3"
+        if set_id in reuse:
+            source_id, start, end = reuse[set_id]
+            try:
+                cut(source_audio(source_id), start, end, dst)
+                return set_id, f"cut:{source_id}:{start}", dst
+            except Exception as e:  # noqa: BLE001 - 切り出せなければ読み上げる
+                log(f"  {set_id}: 切り出せないので読み上げる({str(e)[:120]})")
+        path, key = synthesize(args.backend, set_id)
         shutil.copyfile(path, dst)
         return set_id, key, dst
 

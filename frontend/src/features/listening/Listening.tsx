@@ -4,7 +4,7 @@ import ListeningPlayer from "./ListeningPlayer";
 import { warmUpListeningAudio } from "./audioPrepare";
 import { autoPlayProps } from "./autoPlay";
 import { parsePart2Block, splitPart2Script } from "./part2Script";
-import { PART2_TYPE } from "./part2Units";
+import { PART2_TYPE } from "./part2";
 
 const TYPES = ["toeic-part1", "toeic-part2", "toeic-part3", "toeic-part4", "eiken-part1", "eiken-part2", "eiken-part3"];
 

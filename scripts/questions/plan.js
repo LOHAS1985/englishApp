@@ -1,8 +1,8 @@
-// リスニングの問題集を、難易度 1〜5 = 10/20/30/20/20% のまま総数 1000 セットにするための計画を出す。
+// リスニングの問題集を、難易度 1〜5 = 10/20/30/20/20% のまま目標の総数(TYPE_TOTALS の合計)にするための計画を出す。
 // 作業は2段階で進める(docs/question-authoring.md の 1.1)。
 //   1. 書き直し:レベル1・2の余っているセット(未解答・解答の少ないもの)を、新しい ID で不足しているレベルに書き直し、
 //      元のセットは問題集から外す。対象は scripts/questions/listening-rewrite.json に固定してある
-//   2. 追加:書き直しが終わったら、形式ごと・レベルごとの不足に比例して、総数 1000 になるまで新しいセットを足す
+//   2. 追加:書き直しが終わったら、形式ごと・レベルごとの不足に比例して、目標の総数になるまで新しいセットを足す
 //
 // usage(リポジトリのルートで実行):
 //   node scripts/questions/plan.js                 形式ごとの現状・目標・不足数
@@ -23,11 +23,12 @@ const BANK_DIR = path.join(ROOT, "backend/src/main/resources/questions/listening
 const REWRITE_FILE = path.join(__dirname, "listening-rewrite.json");
 const LEVELS = [1, 2, 3, 4, 5];
 const RATIO = { 1: 0.1, 2: 0.2, 3: 0.3, 4: 0.2, 5: 0.2 };
-// 最終的な形式ごとのセット数(合計 1000)。2026-11-08 時点の形式ごとの比率(計 580 セット)を 1000 に広げたもの
+// 最終的な形式ごとのセット数(合計 1569)。2026-11-08 時点の形式ごとの比率(計 580 セット)を 1000 に広げたもの。
+// TOEIC Part 2 は 2027-01-02 に1セット1問へ分け、700問(700セット)にした
 const TYPE_TOTALS = {
   "toeic-part3": 210,
   "toeic-part4": 171,
-  "toeic-part2": 131,
+  "toeic-part2": 700,
   "eiken-part1": 172,
   "eiken-part2": 148,
   "eiken-part3": 168,
@@ -71,7 +72,7 @@ function apportion(weights, n) {
 
 // 本番の形式だとレベル5に届かない形式は、4を最高にして5の分を1〜4に元の比で配る(docs/difficulty-criteria.md の 4)
 const MAX4_RATIO = { 1: 22, 2: 43, 3: 64, 4: 43, 5: 0 };
-const MAX4_TYPES = ["eiken-part1"];
+const MAX4_TYPES = ["eiken-part1", "toeic-part2"];
 
 /** 形式ごとの、レベル別の目標数(総数 total を比率で配る) */
 const levelTargets = (type, total) => apportion(MAX4_TYPES.includes(type) ? MAX4_RATIO : RATIO, total);

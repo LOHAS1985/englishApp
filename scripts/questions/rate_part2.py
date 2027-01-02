@@ -135,7 +135,7 @@ def main(args):
             rows.append({"id": s["id"], "no": i + 1, "set": s["difficulty"], "score": sc, "level": lv, "items": items, "qt": qt, "q": q})
     dist = collections.Counter(r["level"] for r in rows)
     n = len(rows)
-    print(f"設問 {n} 問(131セット)  難易度の分布: " + " ".join(f"L{l}:{dist[l]}({100 * dist[l] / n:.0f}%)" for l in range(1, 6)))
+    print(f"設問 {n} 問({len({r['id'] for r in rows})}セット)  難易度の分布: " + " ".join(f"L{l}:{dist[l]}({100 * dist[l] / n:.0f}%)" for l in range(1, 6)))
     by_set = collections.defaultdict(list)
     for r in rows:
         by_set[r["id"]].append(r["level"])
