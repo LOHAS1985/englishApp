@@ -58,7 +58,7 @@ function renderPage() {
 
 beforeEach(() => {
   localStorage.clear();
-  vi.mocked(historyRows).mockImplementation((feature) => ROWS[feature]);
+  vi.mocked(historyRows).mockImplementation((feature) => ROWS[feature as PracticeFeature]);
   vi.mocked(refreshHistory).mockResolvedValue();
   vi.mocked(findChoiceQuestion).mockResolvedValue({
     id: "g0001",
