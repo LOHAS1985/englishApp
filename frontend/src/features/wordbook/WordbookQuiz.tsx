@@ -4,6 +4,7 @@ import { otterMoodFor } from "../../shared/otterMood";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   setWordbookColor,
+  setWordbookImportant,
   submitWordbookChoice,
   submitWordbookFill,
   waitWithNotice,
@@ -29,14 +30,22 @@ import { useQuizSession } from "../../shared/useQuizSession";
 /** ホームに戻るまでに出した語を覚える範囲(4択・穴埋めで共通。同じ語は、ホームに戻るまでどちらにも出さない) */
 const SEEN_SCOPE = "wordbook";
 
-/** ホームに戻るまでに出した語(サーバーに exclude として渡し、出し直さない) */
-const shownIds = () => [...seenIn(SEEN_SCOPE)].map(Number);
+/**
+ * 重要語句だけの出題で出した語。通常の出題とは別に覚える(通常の出題で出した語も、重要語句の練習では出せるように。
+ * 重要語句は数が少ないので、同じ範囲にするとすぐ出せる語が無くなる)
+ */
+const IMPORTANT_SEEN_SCOPE = "wordbook-important";
 
-/** 単語帳の4択・穴埋め。?type=choice(既定)か ?type=fill。問題と結果だけを出す */
+/** ホームに戻るまでに出した語(サーバーに exclude として渡し、出し直さない) */
+const shownIds = (importantOnly: boolean) =>
+  [...seenIn(importantOnly ? IMPORTANT_SEEN_SCOPE : SEEN_SCOPE)].map(Number);
+
+/** 単語帳の4択・穴埋め。?type=choice(既定)か ?type=fill、&only=important で重要語句だけ。問題と結果だけを出す */
 export default function WordbookQuiz() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const kind: Kind = searchParams.get("type") === "fill" ? "fill" : "choice";
+  const importantOnly = searchParams.get("only") === "important";
 
   const session = useQuizSession("/wordbook");
   const [question, setQuestion] = useState<Question | null>(null);
@@ -54,6 +63,7 @@ export default function WordbookQuiz() {
   /** 正解した解答(自動で次へ進む設定のとき使う) */
   const [solved, setSolved] = useState<WordbookAnswerResult | null>(null);
   const [color, setColor] = useState<WordbookColor>("NONE");
+  const [important, setImportant] = useState(false);
   /** 表示中の問題の解答時間。出題のたびに作り直し、解答したときに秒数を受け取る(学習時間の記録用) */
   const timerRef = useRef<AnswerTimer | null>(null);
 
@@ -61,7 +71,7 @@ export default function WordbookQuiz() {
    * 次の問題の先読み。問題を出した時点で取りに行き、「次の問題」を押したら待たずに出す
    * (1問ごとにサーバーの応答を待っていたため)。形式が変わったら使わない
    */
-  const prefetchRef = useRef<{ kind: Kind; promise: Promise<Question | null> } | null>(null);
+  const prefetchRef = useRef<{ kind: Kind; importantOnly: boolean; promise: Promise<Question | null> } | null>(null);
 
   /** 問題を出し、その次の問題を先読みする */
   // 画面を離れるときに計測を止める(タブの表示状態を見る監視を外すため)
@@ -69,8 +79,9 @@ export default function WordbookQuiz() {
     timerRef.current?.stop();
   }, []);
 
-  const show = (next: Question) => {
+  const show = (next: Question, importantOnly: boolean) => {
     markSeen(SEEN_SCOPE, next.data.wordId);
+    if (importantOnly) markSeen(IMPORTANT_SEEN_SCOPE, next.data.wordId);
     // 問題を表示した時点から解答時間を数え直す(前の問題の計測は止める)
     timerRef.current?.stop();
     timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
@@ -80,7 +91,8 @@ export default function WordbookQuiz() {
     // 先読みは裏の通信なので、遅くても起動中の通知を出さない(答えを読んでいる間に出て、待たされているように見えるため)
     prefetchRef.current = {
       kind: next.kind,
-      promise: fetchQuestion(next.kind, shownIds(), { background: true }).catch(() => null),
+      importantOnly,
+      promise: fetchQuestion(next.kind, shownIds(importantOnly), { background: true }, importantOnly).catch(() => null),
     };
   };
 
@@ -94,9 +106,9 @@ export default function WordbookQuiz() {
       setError("");
       setResult(null);
       try {
-        const next = await fetchQuestion(kind, shownIds());
+        const next = await fetchQuestion(kind, shownIds(importantOnly), undefined, importantOnly);
         if (cancelled) return;
-        show(next);
+        show(next, importantOnly);
       } catch (e) {
         if (cancelled) return;
         setQuestion(null);
@@ -109,7 +121,7 @@ export default function WordbookQuiz() {
     return () => {
       cancelled = true;
     };
-  }, [kind]);
+  }, [kind, importantOnly]);
 
   const nextQuestion = async () => {
     scrollToQuestionTop();
@@ -120,13 +132,18 @@ export default function WordbookQuiz() {
     setSelected(null);
     setTyped("");
     setRevealed(false);
-    const prefetched = prefetchRef.current?.kind === kind ? prefetchRef.current.promise : null;
+    const ahead = prefetchRef.current;
+    const prefetched = ahead?.kind === kind && ahead.importantOnly === importantOnly ? ahead.promise : null;
     prefetchRef.current = null;
     setLoading(true);
     try {
       // 先読みが失敗していたら(null)、その場で取り直す
       // 先読みがまだ終わっていなければ、ここから待つことになるので、待たせている間だけ通知を出す
-      show((prefetched ? await waitWithNotice(prefetched) : null) ?? (await fetchQuestion(kind, shownIds())));
+      show(
+        (prefetched ? await waitWithNotice(prefetched) : null) ??
+          (await fetchQuestion(kind, shownIds(importantOnly), undefined, importantOnly)),
+        importantOnly,
+      );
     } catch (e) {
       setQuestion(null);
       setError(messageOf(e, "出題に失敗しました"));
@@ -156,6 +173,7 @@ export default function WordbookQuiz() {
       setResult(data);
       if (data.correct) setSolved(data);
       setColor(data.color);
+      setImportant(data.important === true);
     } catch (e) {
       // 4択は選び直せるよう選択を外す。穴埋めは入力した答えを残す
       setSelected(null);
@@ -226,6 +244,23 @@ export default function WordbookQuiz() {
     }
   };
 
+  /** 重要語句の指定を保存している途中か。保存が終わるまで、続けて変えない */
+  const importantPendingRef = useRef(false);
+
+  const changeImportant = async (next: boolean) => {
+    if (!question || importantPendingRef.current) return;
+    importantPendingRef.current = true;
+    setImportant(next);
+    try {
+      await setWordbookImportant(question.data.wordId, next);
+    } catch (e) {
+      setImportant(!next);
+      setActionError(messageOf(e, "重要語句の変更に失敗しました"));
+    } finally {
+      importantPendingRef.current = false;
+    }
+  };
+
   // キーボード: 4択は 1〜4 / A〜D で選択(穴埋めは入力欄があるので使わない)。Enter は答えを見る(解答前)・次の問題(解答後)。解答後は 1〜4 で色
   const keyActions = useRef<QuizKeyActions>({});
   useEffect(() => {
@@ -268,6 +303,7 @@ export default function WordbookQuiz() {
               ← 単語帳へ戻る
             </button>
           </div>
+          {importantOnly && !session.finished && <p className="mb-2 text-xs text-slate-500">★ 重要語句だけを出題中</p>}
           {count > 0 && !session.finished && (
             // 水準(登録した語には無い)
             <QuestionNumber n={count} note={question?.data.level != null ? LEVEL_LABELS[question.data.level] : null} />
@@ -383,6 +419,8 @@ export default function WordbookQuiz() {
               revealed={revealed}
               color={color}
               onColorChange={changeColor}
+              important={important}
+              onImportantChange={changeImportant}
               onNext={nextQuestion}
               onEnd={session.end}
               nextButtonRef={nextButtonRef}

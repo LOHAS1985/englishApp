@@ -21,6 +21,7 @@ describe("単語帳のメニュー", () => {
       pendingTranslation: 0,
       due: 12,
       unseen: 431,
+      important: 7,
     });
     vi.mocked(fetchWordbookHistory).mockResolvedValue([]);
 
@@ -33,5 +34,7 @@ describe("単語帳のメニュー", () => {
     expect(await screen.findByText("12")).toBeTruthy();
     expect(screen.getByText("431")).toBeTruthy();
     expect(screen.getByText(/今日の復習/)).toBeTruthy();
+    expect(screen.getByText("指定した重要語句 7 語から出題します")).toBeTruthy();
+    expect(screen.getByRole<HTMLButtonElement>("button", { name: "重要語句の4択" }).disabled).toBe(false);
   });
 });

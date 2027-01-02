@@ -9,7 +9,7 @@ const HIDDEN_PATHS = ["/dictionary", "/admin"];
 
 /**
  * どの画面からでも辞書を引けるようにする、右下のボタンとパネル。
- * パネルは画面を覆わないので、本文や選択肢を見ながら調べられる。閉じても入力は残る。模試の実施中は出さない。
+ * パネルは画面を覆わないので、本文や選択肢を見ながら調べられる。閉じると入力は消す(利用者の要望)。模試の実施中は出さない。
  */
 export default function DictionaryDock() {
   const { pathname } = useLocation();
@@ -17,10 +17,15 @@ export default function DictionaryDock() {
   const [query, setQuery] = useState("");
   const locked = useExamLocked();
 
+  const close = () => {
+    setOpen(false);
+    setQuery("");
+  };
+
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") close();
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
@@ -40,7 +45,7 @@ export default function DictionaryDock() {
         >
           <div className="flex items-center justify-between border-b border-slate-200 px-4 py-2">
             <h2 className="text-sm font-bold text-slate-900">辞書</h2>
-            <button type="button" onClick={() => setOpen(false)} className="text-sm text-slate-500 hover:text-slate-900">
+            <button type="button" onClick={close} className="text-sm text-slate-500 hover:text-slate-900">
               閉じる
             </button>
           </div>

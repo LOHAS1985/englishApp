@@ -7,6 +7,7 @@ import {
   fetchWordbookWords,
   setWordbookColor,
   setWordbookExample,
+  setWordbookImportant,
   setWordbookMeaning,
   type WordbookWord,
 } from "../../api/client";
@@ -20,6 +21,7 @@ vi.mock("../../api/client", () => ({
   deleteWordbookWord: vi.fn(),
   setWordbookColor: vi.fn(),
   setWordbookMeaning: vi.fn(),
+  setWordbookImportant: vi.fn(),
 }));
 
 const word = (overrides: Partial<WordbookWord> = {}): WordbookWord => ({
@@ -256,5 +258,21 @@ describe("単語一覧: 色を変える", () => {
     reject(new Error("通信できませんでした"));
     await screen.findByText("通信できませんでした");
     expect(screen.getByRole("button", { name: "赤(苦手)" }).getAttribute("aria-pressed")).toBe("false");
+  });
+});
+
+describe("単語一覧: 重要語句", () => {
+  it("指定して、「重要語句」で絞り込める", async () => {
+    vi.mocked(fetchWordbookWords).mockResolvedValue([word({ id: 1, word: "alpha" }), word({ id: 2, word: "beta" })]);
+    vi.mocked(setWordbookImportant).mockResolvedValue(word({ id: 2, word: "beta", important: true }));
+    renderList();
+    await screen.findByText("beta");
+
+    await userEvent.click(screen.getAllByRole("button", { name: "☆ 重要語句にする" })[1]!);
+    expect(setWordbookImportant).toHaveBeenCalledWith(2, true);
+
+    await userEvent.click(screen.getByRole("button", { name: "★ 重要語句 1" }));
+    expect(screen.getByText("beta")).toBeTruthy();
+    expect(screen.queryByText("alpha")).toBeNull();
   });
 });

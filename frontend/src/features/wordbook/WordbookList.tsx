@@ -5,6 +5,7 @@ import {
   fetchWordbookWords,
   setWordbookColor,
   setWordbookExample,
+  setWordbookImportant,
   setWordbookMeaning,
   type WordbookColor,
   type WordbookWord,
@@ -32,14 +33,15 @@ import {
   type WordSort,
 } from "./wordbookRules";
 
-const FILTERS: WordFilter[] = ["ALL", "DUE", "UNSEEN", ...COLOR_ORDER];
+const FILTERS: WordFilter[] = ["ALL", "IMPORTANT", "DUE", "UNSEEN", ...COLOR_ORDER];
 const SORTS = Object.keys(SORT_LABELS) as WordSort[];
 
-const filterLabel = (f: WordFilter) => (f === "ALL" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f]);
+const filterLabel = (f: WordFilter) =>
+  f === "ALL" || f === "IMPORTANT" || f === "DUE" || f === "UNSEEN" ? FILTER_LABELS[f] : COLOR_LABELS[f];
 
 /**
- * 単語帳の一覧。色・今日の復習・未学習・水準で絞り込み、検索(語・訳・例文)、並べ替え、色の付け替え、
- * 訳と例文の修正、手動追加、削除ができる。語が多いので50語ずつ出す。
+ * 単語帳の一覧。重要語句・色・今日の復習・未学習・水準で絞り込み、検索(語・訳・例文)、並べ替え、色の付け替え、
+ * 重要語句の指定、訳と例文の修正、手動追加、削除ができる。語が多いので50語ずつ出す。
  */
 export default function WordbookList() {
   const [words, setWords] = useState<WordbookWord[]>([]);
@@ -118,6 +120,25 @@ export default function WordbookList() {
       setNotice(messageOf(e, "色の変更に失敗しました"));
     } finally {
       colorPendingRef.current.delete(word.id);
+    }
+  };
+
+  /** 重要語句の指定を保存している単語の ID */
+  const importantPendingRef = useRef(new Set<number>());
+
+  const changeImportant = async (word: WordbookWord, important: boolean) => {
+    if (importantPendingRef.current.has(word.id)) return;
+    importantPendingRef.current.add(word.id);
+    // 保存の応答を待たず、先に画面の表示を変える
+    setWords((current) => current.map((w) => (w.id === word.id ? { ...w, important } : w)));
+    try {
+      const updated = await setWordbookImportant(word.id, important);
+      setWords((current) => current.map((w) => (w.id === updated.id ? updated : w)));
+    } catch (e) {
+      setWords((current) => current.map((w) => (w.id === word.id ? { ...w, important: !important } : w)));
+      setNotice(messageOf(e, "重要語句の変更に失敗しました"));
+    } finally {
+      importantPendingRef.current.delete(word.id);
     }
   };
 
@@ -250,6 +271,7 @@ export default function WordbookList() {
               word={word}
               today={today}
               onChangeColor={(color) => changeColor(word, color)}
+              onChangeImportant={(important) => changeImportant(word, important)}
               onSaveMeaning={(meaning) => saveMeaning(word, meaning)}
               onSaveExample={(draft) => saveExample(word, draft)}
               onRemove={() => remove(word)}

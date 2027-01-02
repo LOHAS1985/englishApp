@@ -176,7 +176,8 @@ public class WordbookService {
         count(words, WordbookColor.RED),
         words.size() - ready.size(),
         ready.stream().filter(w -> w.isDue(today)).count(),
-        ready.stream().filter(WordbookWord::isUnseen).count());
+        ready.stream().filter(WordbookWord::isUnseen).count(),
+        words.stream().filter(WordbookWord::isImportant).count());
   }
 
   public WordbookWord save(WordbookWord word) {
@@ -237,6 +238,13 @@ public class WordbookService {
   public WordView setColor(Long id, String color) {
     WordbookWord word = owned(id);
     word.setColor(parseColor(color), LocalDateTime.now(JST));
+    return view(repository.save(word));
+  }
+
+  @Transactional
+  public WordView setImportant(Long id, boolean important) {
+    WordbookWord word = owned(id);
+    word.setImportant(important, LocalDateTime.now(JST));
     return view(repository.save(word));
   }
 

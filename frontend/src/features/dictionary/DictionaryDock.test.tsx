@@ -25,7 +25,7 @@ const renderAt = (path: string) =>
   );
 
 describe("どの画面でも引ける辞書", () => {
-  it("開いて調べ、単語帳に追加できる。閉じても入力は残る", async () => {
+  it("開いて調べ、単語帳に追加できる。閉じると入力は消える", async () => {
     vi.mocked(addWordbookWord).mockResolvedValue({ added: true, word: { word: "abandon" } } as never);
     const user = userEvent.setup();
     renderAt("/grammar");
@@ -41,7 +41,13 @@ describe("どの画面でも引ける辞書", () => {
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("dialog")).toBeNull();
     await user.click(screen.getByRole("button", { name: /辞書/ }));
-    expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("abandon");
+    expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("");
+
+    // 「閉じる」を押しても同じ
+    await user.type(screen.getByRole("searchbox"), "abandon");
+    await user.click(screen.getByRole("button", { name: "閉じる" }));
+    await user.click(screen.getByRole("button", { name: /辞書/ }));
+    expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("");
   });
 
   it("イディオムを引けて、一覧に無い語句は候補に入れられる", async () => {

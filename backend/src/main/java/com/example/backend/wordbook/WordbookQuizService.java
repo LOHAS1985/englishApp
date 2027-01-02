@@ -59,9 +59,10 @@ public class WordbookQuizService {
     this.bundledWords = bundledWords;
   }
 
-  public ChoiceQuestionView choiceQuestion(Set<Long> exclude) {
+  /** @param importantOnly 重要語句に指定した語だけから出す(誤答は単語帳の全体から選ぶ) */
+  public ChoiceQuestionView choiceQuestion(Set<Long> exclude, boolean importantOnly) {
     List<WordbookWord> ready = wordService.ownedWords().stream().filter(WordbookWord::canAskChoice).toList();
-    WordbookWord target = WordbookPicker.pick(ready, exclude, today(), random);
+    WordbookWord target = WordbookPicker.pick(targets(ready, importantOnly), exclude, today(), random);
     List<String> choices = new ArrayList<>(WordbookPicker.distractors(target, ready, WRONG_CHOICES, random,
         w -> wordService.sensesOf(w).stream().map(BundledWordBank.Sense::meaningJa).toList()));
     String answer = WordbookPicker.choiceText(target.getMeaningJa());
@@ -84,9 +85,9 @@ public class WordbookQuizService {
     return result(word, correct, answer);
   }
 
-  public FillQuestionView fillQuestion(Set<Long> exclude) {
+  public FillQuestionView fillQuestion(Set<Long> exclude, boolean importantOnly) {
     List<WordbookWord> ready = wordService.ownedWords().stream().filter(WordbookWord::canAskFill).toList();
-    WordbookWord target = WordbookPicker.pick(ready, exclude, today(), random);
+    WordbookWord target = WordbookPicker.pick(targets(ready, importantOnly), exclude, today(), random);
     return new FillQuestionView(target.getId(),
         WordbookSentences.blank(target.getExampleEn(), target.getExampleAnswer()), target.getExampleJa(),
         WordbookSentences.hint(target.getExampleAnswer()), target.getLevel());
@@ -102,6 +103,18 @@ public class WordbookQuizService {
         || acceptedAnswers(word).stream().anyMatch(a -> WordForms.normalize(a).equals(WordForms.normalize(request.typed())));
     record("wordbook-fill", word, correct, request.durationSeconds());
     return result(word, correct, word.getExampleAnswer());
+  }
+
+  /** 出題の候補。重要語句だけのときは指定した語に絞り、1語も無ければ理由を伝える */
+  private static List<WordbookWord> targets(List<WordbookWord> ready, boolean importantOnly) {
+    if (!importantOnly) {
+      return ready;
+    }
+    List<WordbookWord> important = ready.stream().filter(WordbookWord::isImportant).toList();
+    if (important.isEmpty()) {
+      throw new IllegalArgumentException("この形式で出せる重要語句がありません。一覧か解答後の画面で、重要語句を指定してください");
+    }
+    return important;
   }
 
   /** 同梱語の例文の別解。利用者が例文を直した語は、同梱の例文と違うので使わない */
@@ -164,6 +177,7 @@ public class WordbookQuizService {
 
   private AnswerResultView result(WordbookWord word, boolean correct, String correctAnswer) {
     return new AnswerResultView(correct, word.getWord(), word.getMeaningJa(), correctAnswer,
-        word.getExampleEn(), word.getExampleJa(), word.getColor().name(), wordService.sensesOf(word));
+        word.getExampleEn(), word.getExampleJa(), word.getColor().name(), wordService.sensesOf(word),
+        word.isImportant());
   }
 }

@@ -10,6 +10,7 @@ import com.example.backend.wordbook.dto.ExampleRequest;
 import com.example.backend.wordbook.dto.FillAnswerRequest;
 import com.example.backend.wordbook.dto.FillQuestionView;
 import com.example.backend.wordbook.dto.HistoryItem;
+import com.example.backend.wordbook.dto.ImportantRequest;
 import com.example.backend.wordbook.dto.MeaningRequest;
 import com.example.backend.wordbook.dto.StatsView;
 import com.example.backend.wordbook.dto.SummaryView;
@@ -57,6 +58,11 @@ public class WordbookController {
     return wordService.setColor(id, request.color());
   }
 
+  @PutMapping("/words/{id}/important")
+  public WordView setImportant(@PathVariable Long id, @RequestBody ImportantRequest request) {
+    return wordService.setImportant(id, request.important());
+  }
+
   @PutMapping("/words/{id}")
   public WordView setMeaning(@PathVariable Long id, @RequestBody MeaningRequest request) {
     return wordService.setMeaning(id, request.meaningJa());
@@ -74,8 +80,9 @@ public class WordbookController {
   }
 
   @GetMapping("/quiz/choice")
-  public ChoiceQuestionView choiceQuestion(@RequestParam(required = false) String exclude) {
-    return quizService.choiceQuestion(parseIds(exclude));
+  public ChoiceQuestionView choiceQuestion(@RequestParam(required = false) String exclude,
+      @RequestParam(defaultValue = "false") boolean important) {
+    return quizService.choiceQuestion(parseIds(exclude), important);
   }
 
   @PostMapping("/quiz/choice/answer")
@@ -84,8 +91,9 @@ public class WordbookController {
   }
 
   @GetMapping("/quiz/fill")
-  public FillQuestionView fillQuestion(@RequestParam(required = false) String exclude) {
-    return quizService.fillQuestion(parseIds(exclude));
+  public FillQuestionView fillQuestion(@RequestParam(required = false) String exclude,
+      @RequestParam(defaultValue = "false") boolean important) {
+    return quizService.fillQuestion(parseIds(exclude), important);
   }
 
   @PostMapping("/quiz/fill/answer")

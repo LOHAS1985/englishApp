@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { WordbookColor, WordbookWord } from "../../api/client";
 import ColorButtons from "./ColorButtons";
+import ImportantButton from "./ImportantButton";
 import PronounceButton from "./PronounceButton";
 import SenseList from "./SenseList";
 import { LEVEL_LABELS, dueLabel } from "./wordbookRules";
@@ -22,6 +23,7 @@ export default function WordbookWordRow({
   word,
   today,
   onChangeColor,
+  onChangeImportant,
   onSaveMeaning,
   onSaveExample,
   onRemove,
@@ -29,6 +31,7 @@ export default function WordbookWordRow({
   word: WordbookWord;
   today: string;
   onChangeColor: (color: WordbookColor) => void;
+  onChangeImportant: (important: boolean) => void;
   onSaveMeaning: (meaning: string) => Promise<boolean>;
   onSaveExample: (draft: ExampleDraft) => Promise<boolean>;
   onRemove: () => void;
@@ -133,6 +136,7 @@ export default function WordbookWordRow({
         </div>
         <div className="flex flex-col items-end gap-2">
           <ColorButtons value={word.color} onChange={onChangeColor} />
+          <ImportantButton value={word.important === true} onChange={onChangeImportant} />
           <div className="flex gap-3 text-sm">
             <button
               onClick={() => {

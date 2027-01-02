@@ -12,5 +12,7 @@ public record SummaryView(
     long red,
     long pendingTranslation,
     long due,
-    long unseen) {
+    long unseen,
+    /** 重要語句に指定した語数 */
+    long important) {
 }

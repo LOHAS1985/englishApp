@@ -2,6 +2,7 @@ import { useEffect, useRef, type Ref } from "react";
 import { scrollToResult } from "../../shared/scroll";
 import type { WordbookAnswerResult, WordbookColor } from "../../api/client";
 import ColorButtons from "./ColorButtons";
+import ImportantButton from "./ImportantButton";
 import EndButton from "../../shared/components/EndButton";
 import NextButton from "../../shared/components/NextButton";
 import ActionBar from "../../shared/components/ActionBar";
@@ -16,6 +17,8 @@ interface Props {
   revealed: boolean;
   color: WordbookColor;
   onColorChange: (color: WordbookColor) => void;
+  important: boolean;
+  onImportantChange: (important: boolean) => void;
   onNext: () => void;
   /** 「終了する」(解答後だけ出す) */
   onEnd: () => void;
@@ -27,7 +30,18 @@ interface Props {
 const CORRECT_MARK = "rounded border border-[#6a8a3e] bg-[#f1f7e8] px-2 font-semibold text-slate-900";
 
 /** 単語帳の解答後の表示。単語の領域に正誤と正解を出し、例文・色・次の問題を続ける */
-export default function AnswerResultPanel({ result, kind, revealed, color, onColorChange, onNext, onEnd, nextButtonRef }: Props) {
+export default function AnswerResultPanel({
+  result,
+  kind,
+  revealed,
+  color,
+  onColorChange,
+  important,
+  onImportantChange,
+  onNext,
+  onEnd,
+  nextButtonRef,
+}: Props) {
   // 4択は、解答したら正解の欄(と、その下の色の切り替え)が見える位置へ送る
   const panelRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -75,10 +89,13 @@ export default function AnswerResultPanel({ result, kind, revealed, color, onCol
         </section>
       )}
 
-      {/* この単語の扱い: 色(切り替え方は今のまま) */}
+      {/* この単語の扱い: 色(切り替え方は今のまま)と重要語句の指定 */}
       <section className="rounded border border-slate-200 bg-white p-4">
         <p className="text-xs text-slate-500 mb-2">この単語の色</p>
-        <ColorButtons value={color} onChange={onColorChange} />
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <ColorButtons value={color} onChange={onColorChange} />
+          <ImportantButton value={important} onChange={onImportantChange} />
+        </div>
       </section>
 
       <ActionBar>

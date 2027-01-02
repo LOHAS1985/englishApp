@@ -26,6 +26,8 @@ export interface WordbookWord {
   senses?: WordbookSense[];
   /** 水準(同梱語だけ。1=600点・2=730点・3=860点・4=930点。登録した語・古いサーバーの応答では null か無し) */
   level?: number | null;
+  /** 重要語句に指定したか(古いサーバーの応答には無い) */
+  important?: boolean;
 }
 
 /** 品詞(動詞・名詞・形容詞・副詞)ごとの主な意味 */
@@ -44,6 +46,8 @@ export interface WordbookSummary {
   /** 今日復習する語(復習日が来た語)と、まだ一度も出していない語(どちらも出題できる語だけ) */
   due: number;
   unseen: number;
+  /** 重要語句に指定した語数(古いサーバーの応答には無い) */
+  important?: number;
 }
 
 interface WordbookAddResult {
@@ -82,6 +86,8 @@ export interface WordbookAnswerResult {
   color: WordbookColor;
   /** 品詞ごとの主な意味。出題の意味のほかにも使い方があると分かるように出す */
   senses?: WordbookSense[];
+  /** 重要語句に指定しているか(古いサーバーの応答には無い) */
+  important?: boolean;
 }
 
 export interface WordbookHistoryItem {
@@ -92,7 +98,8 @@ export interface WordbookHistoryItem {
 }
 
 /** 直近に出した語の ID を exclude で渡し、同じ語が続けて出ないようにする */
-const wordbookExclude = (ids: number[]) => (ids.length ? `exclude=${ids.join(",")}` : "");
+const wordbookQuizQuery = (ids: number[], importantOnly: boolean) =>
+  [ids.length ? `exclude=${ids.join(",")}` : "", importantOnly ? "important=true" : ""].filter(Boolean).join("&");
 
 export async function fetchWordbookSummary() {
   return getJson<WordbookSummary>("/api/wordbook/summary", "単語帳の取得に失敗しました");
@@ -127,6 +134,17 @@ export async function setWordbookColor(id: number, color: WordbookColor) {
   });
 }
 
+/** 重要語句の指定を切り替える。色と同じく、画面は保存を待たずに表示を変える */
+export async function setWordbookImportant(id: number, important: boolean) {
+  return getJson<WordbookWord>(
+    `/api/wordbook/words/${id}/important`,
+    "重要語句の変更に失敗しました",
+    jsonBody("PUT", { important }),
+    undefined,
+    { background: true },
+  );
+}
+
 export async function setWordbookMeaning(id: number, meaningJa: string) {
   return getJson<WordbookWord>(`/api/wordbook/words/${id}`, "訳の変更に失敗しました", jsonBody("PUT", { meaningJa }));
 }
@@ -144,9 +162,10 @@ export async function deleteWordbookWord(id: number) {
   await send(`/api/wordbook/words/${id}`, "削除に失敗しました", { method: "DELETE" });
 }
 
-export async function fetchWordbookChoice(exclude: number[], options?: SendOptions) {
+/** importantOnly は重要語句に指定した語だけから出す */
+export async function fetchWordbookChoice(exclude: number[], options?: SendOptions, importantOnly = false) {
   return getJson<WordbookChoiceQuestion>(
-    `/api/wordbook/quiz/choice?${wordbookExclude(exclude)}`,
+    `/api/wordbook/quiz/choice?${wordbookQuizQuery(exclude, importantOnly)}`,
     "問題の取得に失敗しました",
     undefined,
     undefined,
@@ -162,9 +181,10 @@ export async function submitWordbookChoice(wordId: number, selectedMeaning: stri
   );
 }
 
-export async function fetchWordbookFill(exclude: number[], options?: SendOptions) {
+/** importantOnly は重要語句に指定した語だけから出す */
+export async function fetchWordbookFill(exclude: number[], options?: SendOptions, importantOnly = false) {
   return getJson<WordbookFillQuestion>(
-    `/api/wordbook/quiz/fill?${wordbookExclude(exclude)}`,
+    `/api/wordbook/quiz/fill?${wordbookQuizQuery(exclude, importantOnly)}`,
     "問題の取得に失敗しました",
     undefined,
     undefined,

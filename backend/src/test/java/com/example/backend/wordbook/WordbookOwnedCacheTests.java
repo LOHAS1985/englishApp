@@ -50,7 +50,7 @@ class WordbookOwnedCacheTests {
 
   @Test
   void answerIsCountedInTheNextQuestionPool() {
-    var question = quizService.choiceQuestion(java.util.Set.of());
+    var question = quizService.choiceQuestion(java.util.Set.of(), false);
     int askedBefore = asked(question.wordId());
 
     quizService.answerChoice(new com.example.backend.wordbook.dto.ChoiceAnswerRequest(question.wordId(),
@@ -62,7 +62,7 @@ class WordbookOwnedCacheTests {
   @Test
   void onlyChangedWordsAreReloaded() {
     List<WordbookWord> before = wordService.ownedWords();
-    var question = quizService.choiceQuestion(java.util.Set.of());
+    var question = quizService.choiceQuestion(java.util.Set.of(), false);
 
     quizService.answerChoice(new com.example.backend.wordbook.dto.ChoiceAnswerRequest(question.wordId(),
         question.answer(), 3));

@@ -14,6 +14,11 @@ const MENU = [
   { label: "一覧", path: "/wordbook/list" },
 ];
 
+const IMPORTANT_MENU = [
+  { label: "4択", path: "/wordbook/quiz?type=choice&only=important" },
+  { label: "穴埋め", path: "/wordbook/quiz?type=fill&only=important" },
+];
+
 /** 単語帳のメニュー。どの試験にも属さない独立した機能 */
 export default function Wordbook() {
   const navigate = useNavigate();
@@ -63,6 +68,30 @@ export default function Wordbook() {
             </button>
           ))}
         </div>
+
+        <section className="mb-8" aria-labelledby="important-heading">
+          <h2 id="important-heading" className="font-bold text-lg mb-1">
+            ★ 重要語句だけを解く
+          </h2>
+          <p className="text-sm text-slate-500 mb-3">
+            {(summary?.important ?? 0) > 0
+              ? `指定した重要語句 ${summary?.important} 語から出題します`
+              : "一覧か解答後の画面で「重要語句にする」を押すと、ここで解けます"}
+          </p>
+          <div className="grid grid-cols-2 gap-3">
+            {IMPORTANT_MENU.map((item) => (
+              <button
+                key={item.path}
+                aria-label={`重要語句の${item.label}`}
+                disabled={(summary?.important ?? 0) === 0}
+                onClick={() => navigate(item.path)}
+                className="rounded-lg bg-white border border-slate-200 shadow-sm p-4 font-semibold text-slate-900 hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none transition-colors"
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+        </section>
 
         <section>
           <h2 className="font-bold text-lg mb-3">最近の解答</h2>

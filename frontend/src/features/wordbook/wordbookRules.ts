@@ -46,11 +46,12 @@ export function sentenceAround(text: string, start: number, end: number): string
   return text.slice(begin, finish).trim();
 }
 
-/** 一覧の絞り込み。色のほか、今日の復習(復習日が来た語)と未学習(まだ一度も出していない語) */
-export type WordFilter = WordbookColor | "ALL" | "DUE" | "UNSEEN";
+/** 一覧の絞り込み。色のほか、重要語句に指定した語、今日の復習(復習日が来た語)と未学習(まだ一度も出していない語) */
+export type WordFilter = WordbookColor | "ALL" | "IMPORTANT" | "DUE" | "UNSEEN";
 
 export const FILTER_LABELS: Record<Exclude<WordFilter, WordbookColor>, string> = {
   ALL: "すべて",
+  IMPORTANT: "★ 重要語句",
   DUE: "今日の復習",
   UNSEEN: "未学習",
 };
@@ -92,6 +93,8 @@ export function matchesFilter(word: WordbookWord, filter: WordFilter, today: str
   switch (filter) {
     case "ALL":
       return true;
+    case "IMPORTANT":
+      return word.important === true;
     case "DUE":
       return word.nextDueDate !== null && word.nextDueDate <= today;
     case "UNSEEN":

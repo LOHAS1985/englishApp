@@ -97,6 +97,10 @@ public class WordbookWord {
   @Column(name = "unlocked", nullable = false)
   private boolean unlocked = true;
 
+  /** 利用者が重要語句に指定した語。色(覚え具合)とは別で、同梱の内容の更新でも変えない */
+  @Column(nullable = false)
+  private boolean important;
+
   @Column(name = "created_at", nullable = false)
   private LocalDateTime createdAt;
 
@@ -180,6 +184,11 @@ public class WordbookWord {
 
   public void setColor(WordbookColor color, LocalDateTime now) {
     this.color = color;
+    this.updatedAt = now;
+  }
+
+  public void setImportant(boolean important, LocalDateTime now) {
+    this.important = important;
     this.updatedAt = now;
   }
 
@@ -350,6 +359,7 @@ public class WordbookWord {
   public String getExampleJa() { return exampleJa; }
   public Source getSource() { return source; }
   public WordbookColor getColor() { return color; }
+  public boolean isImportant() { return important; }
   public TranslationStatus getTranslationStatus() { return translationStatus; }
   public String getPos() { return pos; }
   public Integer getLevel() { return level; }

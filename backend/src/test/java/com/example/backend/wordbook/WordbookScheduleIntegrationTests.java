@@ -19,6 +19,7 @@ import java.time.LocalDateTime;
 import java.util.Set;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** 4択に答えると、語の出題回数・復習日・色が更新され、今日のメニューの数(復習・新規)に反映される */
 @SpringBootTest
@@ -46,7 +47,7 @@ class WordbookScheduleIntegrationTests {
   @Test
   void wrongAnswerUpdatesTheScheduleTurnsTheWordRedAndMovesItOutOfNew() {
     SummaryView before = wordService.summary();
-    ChoiceQuestionView question = quiz.choiceQuestion(Set.of());
+    ChoiceQuestionView question = quiz.choiceQuestion(Set.of(), false);
     WordView target = find(question.wordId());
     assertThat(target.timesAsked()).isZero();
     assertThat(target.nextDueDate()).isNull();
@@ -70,7 +71,7 @@ class WordbookScheduleIntegrationTests {
 
   @Test
   void correctAnswerSchedulesThreeDaysLaterWithoutChangingTheColor() {
-    ChoiceQuestionView question = quiz.choiceQuestion(Set.of());
+    ChoiceQuestionView question = quiz.choiceQuestion(Set.of(), false);
     WordbookWord word = words.findById(question.wordId()).orElseThrow();
     WordbookColor colorBefore = word.getColor();
 
@@ -115,7 +116,7 @@ class WordbookScheduleIntegrationTests {
   @Test
   void statsShowTheDistributionRecentAccuracyAndWeakWords() {
     StatsView before = quiz.stats();
-    ChoiceQuestionView question = quiz.choiceQuestion(Set.of());
+    ChoiceQuestionView question = quiz.choiceQuestion(Set.of(), false);
 
     quiz.answerChoice(new ChoiceAnswerRequest(question.wordId(), "どれでもない訳", 5));
     quiz.answerChoice(new ChoiceAnswerRequest(question.wordId(), "どれでもない訳", 5));
@@ -134,5 +135,31 @@ class WordbookScheduleIntegrationTests {
       assertThat(w.timesAsked()).isEqualTo(2);
       assertThat(w.timesCorrect()).isZero();
     });
+  }
+
+  @Test
+  void importantOnlyQuestionsComeFromTheWordsMarkedAsImportant() {
+    // 指定した語が無いときは、理由を伝える
+    words.findByUserIdOrderByIdAsc(currentUserProvider.getCurrentUserId()).stream()
+        .filter(WordbookWord::isImportant)
+        .forEach(w -> wordService.setImportant(w.getId(), false));
+    assertThatThrownBy(() -> quiz.choiceQuestion(Set.of(), true)).hasMessageContaining("重要語句");
+    assertThatThrownBy(() -> quiz.fillQuestion(Set.of(), true)).hasMessageContaining("重要語句");
+    long before = wordService.summary().important();
+
+    WordView target = wordService.list(null, null).stream()
+        .filter(w -> w.exampleJa() != null && w.meaningJa() != null).reduce((a, b) -> b).orElseThrow();
+    assertThat(wordService.setImportant(target.id(), true).important()).isTrue();
+
+    assertThat(wordService.summary().important()).isEqualTo(before + 1);
+    ChoiceQuestionView choice = quiz.choiceQuestion(Set.of(), true);
+    assertThat(choice.wordId()).isEqualTo(target.id());
+    // 誤答は単語帳の全体から選ぶので、指定が1語でも4択になる
+    assertThat(choice.choices()).hasSize(4);
+    assertThat(quiz.fillQuestion(Set.of(), true).wordId()).isEqualTo(target.id());
+    assertThat(quiz.answerChoice(new ChoiceAnswerRequest(target.id(), "どれでもない訳", 5)).important()).isTrue();
+
+    wordService.setImportant(target.id(), false);
+    assertThat(find(target.id()).important()).isFalse();
   }
 }

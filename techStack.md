@@ -69,7 +69,8 @@ english-app/
 | GET      | `/api/wordbook/summary` | 単語帳の語数・色ごとの数・訳の調査が残っている数                 |
 | GET / POST | `/api/wordbook/words` | 単語の一覧(`?color=`・`?q=`)・登録(読解からは `exampleEn` と `exampleAnswer` を付ける。同じ語・変化形があれば追加しない)。各語に品詞ごとの主な意味 `senses` を付ける(同梱語にある語だけ)と、同梱語の水準 `level`(1=600点〜4=930点) |
 | PUT / DELETE | `/api/wordbook/words/{id}`(`/color`) | 訳の修正・色の変更(手動)・削除                       |
-| GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す |
+| PUT      | `/api/wordbook/words/{id}/important` | 重要語句の指定・解除(`{"important": true}`) |
+| GET      | `/api/wordbook/quiz/choice`(`/fill`) | 単語帳の4択(英単語→日本語)・穴埋め(日本語訳を見て英単語を入力)の出題。`exclude` に直近の語の ID を渡す。`important=true` なら重要語句だけから出す |
 | POST     | `/api/wordbook/quiz/choice/answer`(`/fill/answer`) | 解答を採点し、練習記録と学習ログを保存する。結果に品詞ごとの主な意味 `senses` を付ける |
 | POST | `/api/minimal-pairs/answer` | 聞き分け(音が似た2語を音声だけで選ぶ)の解答を学習ログ(技能 listening・形式 `minimal-pair`)に保存し、採点結果を返す(`spoken` と `answer` が同じなら正解)。出題・採点は画面が同梱のペア(`generated/minimalPairs.json`)で行う |
 | POST | `/api/dictation/answer` | ディクテーション(1文の書き取り)の解答を `dictation_records` と学習ログ(技能 listening・形式 `dictation`。全語が合えば正解)に保存し、一致した語の数を返す。出題・採点は画面が同梱のデータ(`generated/dictation.json`)で行い、サーバーは同じ規則(`DictationGrader`)で採点し直す |

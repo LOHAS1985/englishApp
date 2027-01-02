@@ -9,6 +9,7 @@ import {
   submitWordbookChoice,
   submitWordbookFill,
   setWordbookColor,
+  setWordbookImportant,
   type WordbookAnswerResult,
   type WordbookChoiceQuestion,
 } from "../../api/client";
@@ -23,6 +24,7 @@ vi.mock("../../api/client", () => ({
   submitWordbookChoice: vi.fn(),
   submitWordbookFill: vi.fn(),
   setWordbookColor: vi.fn(),
+  setWordbookImportant: vi.fn(),
   waitWithNotice: <T,>(promise: Promise<T>) => promise,
 }));
 
@@ -485,5 +487,51 @@ describe("単語帳の4択: 数字キーで色を切り替える", () => {
     await user.keyboard("2");
     await waitFor(() => expect(setWordbookColor).toHaveBeenLastCalledWith(1, "RED"));
     expect(submitWordbookChoice).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("単語帳の出題: 重要語句だけ", () => {
+  const renderImportant = () =>
+    render(
+      <MemoryRouter initialEntries={["/wordbook/quiz?type=choice&only=important"]}>
+        <WordbookQuiz />
+      </MemoryRouter>,
+    );
+
+  it("重要語句だけを取りに行き、解答後の画面で指定を外せる", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce(question(1, "defer"))
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(submitWordbookChoice).mockResolvedValue({ ...RESULT, important: true });
+    vi.mocked(setWordbookImportant).mockReset().mockResolvedValue({} as never);
+
+    renderImportant();
+    await screen.findByText("defer");
+    expect(screen.getByText("★ 重要語句だけを出題中")).toBeTruthy();
+    expect(vi.mocked(fetchWordbookChoice).mock.calls[0]?.[2]).toBe(true);
+    await waitFor(() => expect(fetchWordbookChoice).toHaveBeenCalledTimes(2));
+    expect(vi.mocked(fetchWordbookChoice).mock.calls[1]?.[2]).toBe(true);
+
+    await userEvent.click(screen.getByRole("button", { name: "延期する" }));
+    const button = await screen.findByRole("button", { name: "★ 重要語句" });
+    await userEvent.click(button);
+
+    expect(setWordbookImportant).toHaveBeenCalledWith(1, false);
+    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
+  });
+
+  it("指定の保存に失敗したら、元の表示に戻して理由を出す", async () => {
+    vi.mocked(fetchWordbookChoice)
+      .mockResolvedValueOnce(question(1, "defer"))
+      .mockReturnValue(new Promise(() => {}));
+    vi.mocked(setWordbookImportant).mockReset().mockRejectedValue(new Error("重要語句の変更に失敗しました"));
+
+    renderImportant();
+    await screen.findByText("defer");
+    await userEvent.click(screen.getByRole("button", { name: "延期する" }));
+    await userEvent.click(await screen.findByRole("button", { name: "☆ 重要語句にする" }));
+
+    expect(await screen.findByText("重要語句の変更に失敗しました")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "☆ 重要語句にする" })).toBeTruthy();
   });
 });

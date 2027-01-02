@@ -16,5 +16,7 @@ public record AnswerResultView(
     String exampleEn,
     String exampleJa,
     String color,
-    List<Sense> senses) {
+    List<Sense> senses,
+    /** 重要語句に指定しているか */
+    boolean important) {
 }

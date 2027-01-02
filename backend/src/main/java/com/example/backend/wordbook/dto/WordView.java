@@ -26,12 +26,14 @@ public record WordView(
     /** 品詞ごとの主な意味(同梱語にある語だけ。無ければ空) */
     List<Sense> senses,
     /** 水準(同梱語だけ。1=600点・2=730点・3=860点・4=930点/英検準1級。手動・読解から登録した語は null) */
-    Integer level) {
+    Integer level,
+    /** 重要語句に指定したか */
+    boolean important) {
 
   public static WordView of(WordbookWord w, List<Sense> senses) {
     return new WordView(w.getId(), w.getWord(), w.getMeaningJa(), w.getExampleEn(), w.getExampleAnswer(),
         w.getExampleJa(), w.getSource().name(), w.getColor().name(), w.getTranslationStatus().name(),
         w.getCreatedAt(), w.getTimesAsked(), w.getTimesCorrect(), w.getNextDueDate(), senses,
-        w.getBundledId() == null ? null : w.getLevel());
+        w.getBundledId() == null ? null : w.getLevel(), w.isImportant());
   }
 }
