@@ -67,6 +67,32 @@ class WordbookPickerTests {
     assertThat(counts[1]).isBetween(800, 1200);
   }
 
+  /** 前回間違えた語(赤になり、段階は 0) */
+  private static WordbookWord missed(long id, String text) {
+    WordbookWord w = word(id, text, WordbookColor.NONE, "訳" + id);
+    w.recordAnswer(false, NOW.minusDays(1));
+    return w;
+  }
+
+  @Test
+  void missedWordsComeBackThreePercentWhileUnseenWordsRemain() {
+    List<WordbookWord> words = List.of(missed(1, "missed"), word(2, "fresh", WordbookColor.NONE, "新"));
+    int[] counts = countPicks(words, 10_000, 5);
+    assertThat(counts[1]).isBetween(200, 420);
+  }
+
+  @Test
+  void missedWordsComeBackFifteenPercentOnceEveryWordIsSeen() {
+    List<WordbookWord> words = List.of(missed(1, "missed"), answeredDaysAgo(2, "seen", WordbookColor.BLUE, 1));
+    int[] counts = countPicks(words, 10_000, 5);
+    assertThat(counts[1]).isBetween(1350, 1650);
+  }
+
+  @Test
+  void missedWordsAreChosenWhenNothingElseIsLeft() {
+    assertThat(countPicks(List.of(missed(1, "missed")), 20, 5)[1]).isEqualTo(20);
+  }
+
   @Test
   void onlyUncoloredWordsAreChosenWhenNothingIsDue() {
     List<WordbookWord> words = List.of(

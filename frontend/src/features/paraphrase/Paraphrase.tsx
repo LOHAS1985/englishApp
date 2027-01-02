@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type Ref } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { loadParaphraseQuestions, recordParaphrase, type ParaphraseQuestion } from "../../api/client";
+import { loadParaphraseQuestions, paraphraseAttempts, recordParaphrase, type ParaphraseQuestion } from "../../api/client";
+import { pickDrill } from "../../api/picker";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import EndButton from "../../shared/components/EndButton";
 import Header from "../../shared/components/Header";
@@ -16,7 +17,7 @@ import { scrollToQuestionTop } from "../../shared/scroll";
 import ActionBar from "../../shared/components/ActionBar";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { useQuizSession } from "../../shared/useQuizSession";
-import { RETRY_AFTER, kindLabel, pickParaphrase, promptOf, splitAtTarget } from "./paraphraseRules";
+import { kindLabel, promptOf, splitAtTarget } from "./paraphraseRules";
 
 const SEEN_SCOPE = "paraphrase";
 
@@ -32,8 +33,6 @@ export default function Paraphrase() {
   const [error, setError] = useState("");
   const [count, setCount] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
-  /** 間違えた問題の出し直しの予約(何問目から出してよいか) */
-  const retriesRef = useRef<{ id: string; dueNo: number }[]>([]);
   const countRef = useRef(0);
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
@@ -50,13 +49,12 @@ export default function Paraphrase() {
 
   const show = (list: ParaphraseQuestion[]) => {
     const no = countRef.current + 1;
-    const next = pickParaphrase(list, seenIn(SEEN_SCOPE), retriesRef.current, no);
+    const next = pickDrill(list, seenIn(SEEN_SCOPE), paraphraseAttempts());
     if (!next) {
       setQuestion(null);
       setError(ALL_SEEN_MESSAGE);
       return;
     }
-    retriesRef.current = retriesRef.current.filter((r) => r.id !== next.id);
     markSeen(SEEN_SCOPE, next.id);
     timerRef.current?.stop();
     timerRef.current = new AnswerTimer({ limitSeconds: CHOICE_SECONDS_LIMIT });
@@ -97,10 +95,8 @@ export default function Paraphrase() {
     if (!question || picked) return;
     const correct = label === question.answer;
     const seconds = timerRef.current?.stop() ?? 0;
-    recordParaphrase(question.id, label, seconds);
+    recordParaphrase(question.id, label, seconds, correct);
     session.record(correct, seconds);
-    // 間違えた問題は、何問か後にもう一度出す
-    if (!correct) retriesRef.current = [...retriesRef.current, { id: question.id, dueNo: count + RETRY_AFTER }];
     setPicked(label);
     if (correct) setSolved({ label });
   };

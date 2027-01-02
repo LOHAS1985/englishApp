@@ -24,6 +24,9 @@ public interface StudyLogRepository extends JpaRepository<StudyLog, Long> {
   /** 直近の解答(新しい順)。形式(item_type)で絞る。イディオムの「最近の解答」用 */
   List<StudyLog> findTop10ByUserIdAndItemTypeInOrderByIdDesc(Long userId, Collection<String> itemTypes);
 
+  /** 補助ドリル(言い換え・聞き分け)の出し直し用。形式の全期間を新しい順に */
+  List<StudyLog> findByUserIdAndItemTypeOrderByIdDesc(Long userId, String itemType);
+
   /** レベル(経験値)の計算用。全期間を古い順に */
   List<StudyLog> findByUserIdOrderByIdAsc(Long userId);
 

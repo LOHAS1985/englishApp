@@ -52,8 +52,27 @@ class QuestionPickerTests {
         review++;
       }
     }
-    // 復習として約15%、残りは未出題の12問から選ばれる
-    assertThat(review).isBetween(110, 190);
+    // 未出題の12問があるので、復習は約3%
+    assertThat(review).isBetween(15, 50);
+  }
+
+  @Test
+  void wrongAnswersComeBackMoreOftenAfterEveryQuestionIsAnswered() {
+    // q1 を間違え、そのあと残りの19問をすべて解いた状態
+    List<Attempt> history = new ArrayList<>();
+    for (int i = 2; i <= 20; i++) {
+      history.add(0, new Attempt("q" + i, true));
+    }
+    history.add(new Attempt("q1", false));
+    Random random = new Random(3);
+    int review = 0;
+    for (int i = 0; i < 1000; i++) {
+      if (QuestionPicker.pick(IDS, history, null, random).equals("q1")) {
+        review++;
+      }
+    }
+    // 復習として約15%。残りは直近5問以外から選ぶので、q1 がもう少し増える
+    assertThat(review).isBetween(160, 260);
   }
 
   @Test

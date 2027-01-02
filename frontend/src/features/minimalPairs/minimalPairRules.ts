@@ -8,9 +8,6 @@ export interface PairQuestion {
   order: [PairSide, PairSide];
 }
 
-/** 間違えたペアを、このあと何問目に出し直すか */
-export const RETRY_AFTER = 4;
-
 /** 乱数。テストで差し替えられるよう、引数で受ける */
 export type Random = () => number;
 
@@ -30,27 +27,4 @@ export function buildQuestion(pair: MinimalPair, random: Random = Math.random): 
   const spoken: PairSide = random() < 0.5 ? "a" : "b";
   const order: [PairSide, PairSide] = random() < 0.5 ? ["a", "b"] : ["b", "a"];
   return { pair, spoken, order };
-}
-
-/**
- * 次に出すペアを選ぶ。出し直しの予約(間違えたペア)が出番なら、それを先に出す。
- * なければ、まだ出していないペアから無作為に選ぶ(出し切ったら null)。
- * @param questionNo これから出す問題が何問目か(1 始まり)
- * @param retries 出し直しの予約。pairId と、何問目から出してよいか
- */
-export function pickPair(
-  pairs: readonly MinimalPair[],
-  seen: ReadonlySet<string>,
-  retries: readonly { pairId: string; dueNo: number }[],
-  questionNo: number,
-  random: Random = Math.random,
-): MinimalPair | null {
-  const due = retries.find((r) => r.dueNo <= questionNo);
-  if (due) {
-    const retry = pairs.find((p) => p.id === due.pairId);
-    if (retry) return retry;
-  }
-  const unseen = pairs.filter((p) => !seen.has(p.id));
-  if (unseen.length === 0) return null;
-  return unseen[Math.floor(random() * unseen.length)];
 }

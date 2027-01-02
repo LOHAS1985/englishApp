@@ -3,7 +3,7 @@
  * もとはサーバーの QuestionPicker の移植で、サーバー側の通常の出題は削除した(サーバーは復習の出題だけ)。
  * ライティング・スピーキングのお題選びはサーバーの QuestionPicker のままなので、下の最初の3つの規則は揃える。
  * - 一巡するまで重複なし(解答回数が最も少ない問題から選ぶ)
- * - 最後に間違えた問題を約15%の確率で出し直す
+ * - 最後に間違えた問題を約15%の確率で、難易度に関係なく出し直す。まだ解いたことのない問題が候補にある間は約3%
  * - 直近に解いた問題と、表示中の問題(exclude)は続けて出さない
  * - 難易度の目標があれば、未出題の候補のうち目標に最も近い難易度から選ぶ
  */
@@ -15,12 +15,15 @@ export interface AnswerRow {
   correct: boolean | null;
 }
 
-interface Attempt {
+export interface Attempt {
   itemId: string;
   correct: boolean | null;
 }
 
-const REVIEW_RATE = 0.15;
+/** 最後に間違えた問題を出し直す確率。候補の問題をすべて一度は解いた後に使う */
+export const REVIEW_RATE = 0.15;
+/** まだ解いたことのない問題が候補にある間の、出し直しの確率(未出題を先に進めるため低くする) */
+export const REVIEW_RATE_WHILE_UNSOLVED = 0.03;
 const RECENT_LIMIT = 5;
 const RECENT_ANSWERS = 30;
 const MIN_ANSWERS = 8;
@@ -79,6 +82,9 @@ function leastAnswered(candidates: string[], counts: Map<string, number>, blocke
   return pool;
 }
 
+/** 出し直しの確率。まだ解いたことのない問題が候補にあるかで決める */
+export const reviewRate = (hasUnsolved: boolean) => (hasUnsolved ? REVIEW_RATE_WHILE_UNSOLVED : REVIEW_RATE);
+
 const randomOf = <T,>(list: T[], random: () => number) => list[Math.floor(random() * list.length)];
 
 export function pick(
@@ -106,7 +112,9 @@ export function pick(
   if (exclude) blocked.add(exclude);
 
   const review = candidates.filter((id) => latest.get(id) === false && !blocked.has(id));
-  if (review.length > 0 && random() < REVIEW_RATE) return randomOf(review, random);
+  // 表示中の問題は解いている途中なので、未出題には数えない
+  const hasUnsolved = candidates.some((id) => !counts.has(id) && id !== exclude);
+  if (review.length > 0 && random() < reviewRate(hasUnsolved)) return randomOf(review, random);
 
   let pool = leastAnswered(candidates, counts, blocked);
   if (pool.length === 0) pool = leastAnswered(candidates, counts, new Set(exclude ? [exclude] : []));
@@ -116,4 +124,32 @@ export function pick(
     pool = pool.filter((id) => Math.abs(difficulty(id) - target) === best);
   }
   return randomOf(pool, random);
+}
+
+/** 補助ドリル(言い換え・聞き分け)で、間違えたものを出し直すまでに、あいだに挟む解答の数 */
+const DRILL_GAP = 3;
+
+/**
+ * 補助ドリル(言い換え・聞き分け)の次の1問。ホームに戻るまでに出していないものから無作為に選び、
+ * 前回間違えたものは {@link reviewRate} の確率で出し直す(この画面で出したものも出し直すが、直近
+ * {@link DRILL_GAP} 回に解いたものは除く)。出せるものが無ければ null
+ */
+export function pickDrill<T extends { id: string }>(
+  items: readonly T[],
+  seen: ReadonlySet<string>,
+  attemptsNewestFirst: Attempt[],
+  random: () => number = Math.random,
+): T | null {
+  const latest = new Map<string, boolean | null>();
+  for (const a of attemptsNewestFirst) {
+    if (!latest.has(a.itemId)) latest.set(a.itemId, a.correct);
+  }
+  const recent = new Set(attemptsNewestFirst.slice(0, DRILL_GAP).map((a) => a.itemId));
+  const review = items.filter((i) => latest.get(i.id) === false && !recent.has(i.id));
+  const others = items.filter((i) => !seen.has(i.id) && latest.get(i.id) !== false);
+  const hasUnsolved = others.some((i) => !latest.has(i.id));
+  if (review.length > 0 && (others.length === 0 || random() < reviewRate(hasUnsolved))) {
+    return review[Math.floor(random() * review.length)];
+  }
+  return others.length > 0 ? others[Math.floor(random() * others.length)] : null;
 }

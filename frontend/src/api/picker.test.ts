@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { attemptsFromRows, difficultyTarget, pick, type AnswerRow } from "./picker";
+import { attemptsFromRows, difficultyTarget, pick, pickDrill, type AnswerRow } from "./picker";
 
 /** 呼ぶたびに決まった順の値を返す乱数(テストを決定的にする) */
 function sequence(...values: number[]) {
@@ -60,14 +60,28 @@ describe("pick", () => {
     }
   });
 
-  it("間違えた問題は約15%の確率で出し直す", () => {
+  it("まだ解いたことのない問題がある間は、間違えた問題を約3%の確率で出し直す", () => {
     const candidates = ids(10);
+    const attempts = [
+      { itemId: "q2", correct: true },
+      { itemId: "q3", correct: true },
+      { itemId: "q4", correct: true },
+      { itemId: "q5", correct: false },
+    ];
+    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.029)).toBe("q5");
+    expect(pick(candidates, attempts, null, undefined, undefined, () => 0.03)).not.toBe("q5");
+  });
+
+  it("候補をすべて解いた後は、間違えた問題を約15%の確率で出し直す", () => {
+    const candidates = ids(6);
     // 最後の解答が不正解の q5 は、直近3問(q2〜q4)に入っていないので見直し対象になる
     const attempts = [
       { itemId: "q2", correct: true },
       { itemId: "q3", correct: true },
       { itemId: "q4", correct: true },
       { itemId: "q5", correct: false },
+      { itemId: "q0", correct: true },
+      { itemId: "q1", correct: true },
     ];
     expect(pick(candidates, attempts, null, undefined, undefined, () => 0.14)).toBe("q5");
     expect(pick(candidates, attempts, null, undefined, undefined, () => 0.15)).not.toBe("q5");
@@ -186,5 +200,31 @@ describe("difficultyTarget", () => {
   it("候補外の問題と正誤のない設問は数えない", () => {
     const rows = [...results("a", 8, 8), ...results("other", 20, 0), ...results("a", 5, 0).map((r) => ({ ...r, correct: null }))];
     expect(difficultyTarget(rows, new Set(["a"]), level)).toBe(3);
+  });
+});
+
+describe("pickDrill(言い換え・聞き分け)", () => {
+  const items = ["a", "b", "c", "d", "e"].map((id) => ({ id }));
+  const done = (itemId: string, correct: boolean) => ({ itemId, correct });
+
+  it("まだ出していないものから選び、出し切ったら null", () => {
+    expect(pickDrill(items, new Set(["a", "b", "c", "d"]), [], () => 0.5)?.id).toBe("e");
+    expect(pickDrill(items, new Set(["a", "b", "c", "d", "e"]), [], () => 0.5)).toBeNull();
+  });
+
+  it("未出題がある間は約3%で、直近3回に解いたものを除いて、間違えたものを出し直す", () => {
+    const attempts = [done("b", true), done("c", true), done("d", true), done("a", false)];
+    const seen = new Set(["a", "b", "c", "d"]);
+    expect(pickDrill(items, seen, attempts, () => 0.029)?.id).toBe("a");
+    expect(pickDrill(items, seen, attempts, () => 0.03)?.id).toBe("e");
+    // 間違えた直後は出し直さない
+    expect(pickDrill(items, seen, [done("a", false)], () => 0)?.id).toBe("e");
+  });
+
+  it("残りに未出題が無ければ約15%、出せるものが他に無ければ必ず出し直す", () => {
+    const attempts = [done("b", true), done("c", true), done("d", true), done("a", false), done("e", true)];
+    expect(pickDrill(items, new Set(), attempts, () => 0.14)?.id).toBe("a");
+    expect(pickDrill(items, new Set(), attempts, () => 0.15)?.id).not.toBe("a");
+    expect(pickDrill(items, new Set(["a", "b", "c", "d", "e"]), attempts, () => 0.9)?.id).toBe("a");
   });
 });

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type Ref } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { loadMinimalPairs, recordMinimalPair, type MinimalPair, type PairSide } from "../../api/client";
+import { loadMinimalPairs, minimalPairAttempts, recordMinimalPair, type MinimalPair, type PairSide } from "../../api/client";
+import { pickDrill } from "../../api/picker";
 import { AnswerTimer, CHOICE_SECONDS_LIMIT } from "../../shared/answerTimer";
 import EndButton from "../../shared/components/EndButton";
 import Header from "../../shared/components/Header";
@@ -17,14 +18,12 @@ import ActionBar from "../../shared/components/ActionBar";
 import { ALL_SEEN_MESSAGE, markSeen, seenIn } from "../../shared/sessionSeen";
 import { useQuizSession } from "../../shared/useQuizSession";
 import {
-  RETRY_AFTER,
   audioUrl,
   buildQuestion,
   exampleJaOf,
   exampleOf,
   ipaOf,
   otherSide,
-  pickPair,
   wordOf,
   type PairQuestion,
 } from "./minimalPairRules";
@@ -47,8 +46,6 @@ export default function MinimalPairs() {
   const [error, setError] = useState("");
   const [count, setCount] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
-  /** 間違えたペアの出し直しの予約(何問目から出してよいか) */
-  const retriesRef = useRef<{ pairId: string; dueNo: number }[]>([]);
   const countRef = useRef(0);
   const timerRef = useRef<AnswerTimer | null>(null);
   const nextButtonRef = useRef<HTMLButtonElement>(null);
@@ -65,13 +62,12 @@ export default function MinimalPairs() {
 
   const show = (list: MinimalPair[]) => {
     const no = countRef.current + 1;
-    const pair = pickPair(list, seenIn(SEEN_SCOPE), retriesRef.current, no);
+    const pair = pickDrill(list, seenIn(SEEN_SCOPE), minimalPairAttempts());
     if (!pair) {
       setQuestion(null);
       setError(ALL_SEEN_MESSAGE);
       return;
     }
-    retriesRef.current = retriesRef.current.filter((r) => r.pairId !== pair.id);
     markSeen(SEEN_SCOPE, pair.id);
     const next = buildQuestion(pair);
     timerRef.current?.stop();
@@ -125,8 +121,6 @@ export default function MinimalPairs() {
     const seconds = timerRef.current?.stop() ?? 0;
     recordMinimalPair(question.pair.id, question.spoken, picked, seconds);
     session.record(correct, seconds);
-    // 間違えたペアは、何問か後にもう一度出す
-    if (!correct) retriesRef.current = [...retriesRef.current, { pairId: question.pair.id, dueNo: count + RETRY_AFTER }];
     setResult({ correct, picked });
     if (correct) setSolved({ correct, picked });
   };

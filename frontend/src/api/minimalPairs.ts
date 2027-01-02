@@ -1,6 +1,7 @@
 /** 聞き分け(音が似た2語)。client.ts から再エクスポートしているので、呼び出し側の import は変えなくてよい */
 import { isChunkLoadError, reloadForStaleChunk } from "../shared/staleChunk";
-import { enqueueAnswer } from "./outbox";
+import { enqueueAnswer, historyRows, refreshHistory } from "./outbox";
+import { attemptsFromRows } from "./picker";
 
 // ペアは画面に同梱している(src/generated/minimalPairs.json。MinimalPairExportTests が書き出す)。音声は public/minimal-pairs/。
 
@@ -30,6 +31,8 @@ const loaders = import.meta.glob<MinimalPair[]>("../generated/minimalPairs.json"
 export async function loadMinimalPairs(): Promise<MinimalPair[]> {
   const loader = loaders["../generated/minimalPairs.json"];
   if (!loader) throw new Error("聞き分けの問題が見つかりません");
+  // 別の端末で解いた分も出し直しに反映できるよう、履歴を裏で取り直す(出題は待たない)
+  void refreshHistory("minimal-pairs");
   try {
     return await loader();
   } catch (e) {
@@ -40,5 +43,10 @@ export async function loadMinimalPairs(): Promise<MinimalPair[]> {
 
 /** 解答を記録する。採点は画面で済ませているので、記録は送信待ちの列に入れて裏で送る(サーバーも同じ規則で採点し直す) */
 export function recordMinimalPair(pairId: string, spoken: PairSide, answer: PairSide, durationSeconds: number) {
-  enqueueAnswer("listening", "/api/minimal-pairs/answer", { pairId, spoken, answer, durationSeconds }, []);
+  enqueueAnswer("minimal-pairs", "/api/minimal-pairs/answer", { pairId, spoken, answer, durationSeconds }, [
+    { itemId: pairId, questionNo: 1, correct: spoken === answer },
+  ]);
 }
+
+/** 出し直しの判定に使う解答(新しい順)。ペア単位で、読み上げた側は区別しない */
+export const minimalPairAttempts = () => attemptsFromRows(historyRows("minimal-pairs"));

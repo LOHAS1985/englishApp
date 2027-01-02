@@ -3,11 +3,14 @@ package com.example.backend.common;
 import com.example.backend.common.QuestionPicker.Attempt;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.grammar.GrammarRecordRepository;
+import com.example.backend.stats.StudyLog;
+import com.example.backend.stats.StudyLogRepository;
 import com.example.backend.writing.WritingRecordRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ThreadLocalRandom;
 
@@ -21,15 +24,18 @@ public class QuestionSelector {
   private final PracticeRecordRepository practiceRecordRepository;
   private final GrammarRecordRepository grammarRecordRepository;
   private final WritingRecordRepository writingRecordRepository;
+  private final StudyLogRepository studyLogRepository;
   private final CurrentUserProvider currentUserProvider;
 
   public QuestionSelector(PracticeRecordRepository practiceRecordRepository,
       GrammarRecordRepository grammarRecordRepository,
       WritingRecordRepository writingRecordRepository,
+      StudyLogRepository studyLogRepository,
       CurrentUserProvider currentUserProvider) {
     this.practiceRecordRepository = practiceRecordRepository;
     this.grammarRecordRepository = grammarRecordRepository;
     this.writingRecordRepository = writingRecordRepository;
+    this.studyLogRepository = studyLogRepository;
     this.currentUserProvider = currentUserProvider;
   }
 
@@ -49,11 +55,20 @@ public class QuestionSelector {
   /** 画面側で出題を選ぶ機能(問題集を画面に同梱しているもの) */
   static final Set<String> CLIENT_PICK_FEATURES = Set.of("grammar", "vocab", "reading", "listening");
 
+  /** 解答を学習ログにだけ残す補助ドリル(画面の呼び名 → 学習ログの item_type) */
+  private static final Map<String, String> DRILL_ITEM_TYPES = Map.of("paraphrase", "paraphrase", "minimal-pairs",
+      "minimal-pair");
+
   /**
    * 画面側の出題(QuestionPicker の移植)に使う解答履歴。画面はこれをブラウザに保存しておき、
    * サーバーの起動を待たずに次の問題を選ぶ。
    */
   public List<AnswerRow> answerRows(String feature) {
+    String itemType = DRILL_ITEM_TYPES.get(feature);
+    if (itemType != null) {
+      return drillRows(studyLogRepository
+          .findByUserIdAndItemTypeOrderByIdDesc(currentUserProvider.getCurrentUserId(), itemType));
+    }
     if (!CLIENT_PICK_FEATURES.contains(feature)) {
       throw new IllegalArgumentException("この機能の履歴は取得できません: " + feature);
     }
@@ -66,6 +81,14 @@ public class QuestionSelector {
     }
     return practiceRecordRepository.findByUserIdAndFeatureOrderByIdDesc(userId, feature).stream()
         .map(r -> new AnswerRow(r.getItemId(), r.getQuestionNo(), r.getCorrect()))
+        .toList();
+  }
+
+  /** 聞き分けの項目は「ペア:読み上げた側」で記録しているので、ペアの ID にする */
+  static List<AnswerRow> drillRows(List<StudyLog> logsNewestFirst) {
+    return logsNewestFirst.stream()
+        .filter(l -> l.getItemId() != null && l.getCorrectCount() != null)
+        .map(l -> new AnswerRow(l.getItemId().split(":", 2)[0], 1, l.getCorrectCount() > 0))
         .toList();
   }
 

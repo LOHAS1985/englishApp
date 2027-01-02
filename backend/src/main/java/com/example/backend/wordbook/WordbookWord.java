@@ -177,6 +177,14 @@ public class WordbookWord {
     return reviewStage == null;
   }
 
+  /**
+   * 前回間違えた語。間違えると段階が 0 になり、翌日以降に正解するまで 0 のまま
+   * (同じ日に解き直して正解しても、まだ覚え直したとはみなさない)
+   */
+  public boolean isLastWrong() {
+    return reviewStage != null && reviewStage == 0;
+  }
+
   /** 復習日が来ている(過ぎている)語 */
   public boolean isDue(LocalDate today) {
     return nextDueDate != null && !nextDueDate.isAfter(today);

@@ -16,6 +16,9 @@ import java.util.function.ToIntFunction;
 
 /**
  * 単語帳の出題の選び方(利用者の要望で、まず全部の語に色を付けられるよう、無色の語を最優先にする)。
+ * 最初に、前回間違えた語({@link WordbookWord#isLastWrong})を {@link #REVIEW_RATE}(約15%)の確率で出し直す。
+ * まだ一度も出していない語がある間は {@link #REVIEW_RATE_WHILE_UNSEEN}(約3%)。出し直しに当たらなければ、
+ * 前回間違えた語を除いた残り(残りが無ければ前回間違えた語)から次の順で選ぶ。
  * <ol>
  * <li>無色の語(色をまだ決めていない語)と、復習日が来た色付きの語の両方があれば、{@link #UNCOLORED_RATE}(9割)の確率で
  *     無色の語、残りで復習日が来た語を出す(無色だけにすると、間違えた語の復習が何週間も止まるため1割は残す)。
@@ -36,6 +39,10 @@ final class WordbookPicker {
 
   /** 無色の語と、復習日が来た色付きの語の両方があるとき、無色の語を出す確率 */
   static final double UNCOLORED_RATE = 0.9;
+  /** 前回間違えた語を出し直す確率(問題の出し直し {@code QuestionPicker} と揃える) */
+  static final double REVIEW_RATE = 0.15;
+  /** まだ一度も出していない語がある間の、出し直しの確率 */
+  static final double REVIEW_RATE_WHILE_UNSEEN = 0.03;
 
   private WordbookPicker() {
   }
@@ -53,6 +60,20 @@ final class WordbookPicker {
     if (pool.isEmpty()) {
       throw new IllegalArgumentException(ALL_SHOWN_MESSAGE);
     }
+    List<WordbookWord> wrong = pool.stream().filter(WordbookWord::isLastWrong).toList();
+    if (!wrong.isEmpty()) {
+      List<WordbookWord> others = pool.stream().filter(w -> !w.isLastWrong()).toList();
+      double rate = others.stream().anyMatch(WordbookWord::isUnseen) ? REVIEW_RATE_WHILE_UNSEEN : REVIEW_RATE;
+      if (others.isEmpty() || random.nextDouble() < rate) {
+        return wrong.get(random.nextInt(wrong.size()));
+      }
+      pool = others;
+    }
+    return pickFrom(pool, today, random);
+  }
+
+  /** 出し直し以外の選び方(色と復習日による。クラスの説明の順) */
+  private static WordbookWord pickFrom(List<WordbookWord> pool, LocalDate today, Random random) {
     List<WordbookWord> uncolored = pool.stream().filter(w -> w.getColor() == WordbookColor.NONE).toList();
     List<WordbookWord> dueColored = pool.stream()
         .filter(w -> w.getColor() != WordbookColor.NONE && w.isDue(today)).toList();
