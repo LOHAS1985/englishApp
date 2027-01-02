@@ -8,6 +8,7 @@ import { bookReturnState } from "../../features/grammarBook/bookReturn";
 import { writtenChapterId } from "../../features/grammarBook/loadChapter";
 import { LETTERS, shuffle } from "../shuffle";
 import WordCapture from "../../features/wordbook/WordCapture";
+import { idiomPhraseOf, useIdiomMatch } from "../../features/dictionary/useIdiomMatch";
 import { toHeadword } from "../../features/wordbook/wordbookRules";
 import { useQuizKeys, type QuizKeyActions } from "../quizKeys";
 import { addToTally, EMPTY_TALLY, type Tally } from "../sessionTally";
@@ -212,12 +213,19 @@ export default function ChoiceQuiz({
   // 正解の語(英単語か5語までの語句のときだけ単語帳に追加できる。空所を正解で埋めた文を例文にする)
   const correctText = result ? choices.find((c) => c.original === result.correctChoice)?.text.trim() : undefined;
   const addableWord = wordbookAdd && correctText && toHeadword(correctText) === correctText ? correctText : null;
+  const addableIdiom = useIdiomMatch(addableWord ?? "");
   const noteForThisQuestion = wordbookNote && question && wordbookNote.questionId === question.id ? wordbookNote : null;
 
   const addToWordbook = async () => {
     if (!question || !addableWord) return;
     setAddingWord(true);
     try {
+      // イディオムの一覧にある語句は、単語帳に入れない
+      const phrase = await idiomPhraseOf(addableWord);
+      if (phrase) {
+        setWordbookNote({ questionId: question.id, text: `「${phrase}」はすでにイディオムにあります`, done: true });
+        return;
+      }
       const sentence = question.sentence.replace(/-{3,}|_{3,}/, addableWord);
       const added = await registerReadingWord(addableWord.toLowerCase(), sentence);
       setWordbookNote({
@@ -411,7 +419,7 @@ export default function ChoiceQuiz({
                         disabled={addingWord || noteForThisQuestion?.done === true}
                         className="text-[#2463a8] border border-slate-300 rounded px-3 py-1.5 hover:bg-slate-100 disabled:opacity-50"
                       >
-                        単語帳に追加「{addableWord}」
+                        {addableIdiom ? "イディオムに追加" : "単語帳に追加"}「{addableWord}」
                         <span aria-hidden="true" className="hidden sm:inline ml-2 text-xs text-slate-400">W</span>
                       </button>
                       {noteForThisQuestion && <span className="text-slate-600">{noteForThisQuestion.text}</span>}

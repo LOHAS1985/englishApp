@@ -29,7 +29,8 @@ class WordbookEditTests {
   private final CurrentUserProvider user = mock(CurrentUserProvider.class);
   private final WordbookService service = new WordbookService(repository, deleted,
       org.mockito.Mockito.mock(WordbookUnlockService.class), user, new BundledWordBank(List.of()),
-      org.mockito.Mockito.mock(WordbookEnrichmentService.class));
+      org.mockito.Mockito.mock(WordbookEnrichmentService.class),
+      org.mockito.Mockito.mock(com.example.backend.idiom.IdiomBank.class));
   private WordbookWord word;
 
   @BeforeEach

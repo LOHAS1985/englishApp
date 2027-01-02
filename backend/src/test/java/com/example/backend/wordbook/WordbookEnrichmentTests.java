@@ -148,7 +148,8 @@ class WordbookEnrichmentTests {
   @Test
   void enrichedSensesAreShownForWordsNotInTheBundle() {
     WordbookService words = new WordbookService(repository, mock(DeletedBundledWordRepository.class),
-        mock(WordbookUnlockService.class), user, new BundledWordBank(List.of()), service);
+        mock(WordbookUnlockService.class), user, new BundledWordBank(List.of()), service,
+        mock(com.example.backend.idiom.IdiomBank.class));
     WordbookWord word = manual("defer");
     word.applyEnrichment(WordbookEnrichmentService.validate("defer", GOOD), NOW);
 

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { registerReadingWord } from "../../api/client";
 import { sentenceAround, toHeadword } from "./wordbookRules";
 import { messageOf } from "../../shared/errorMessage";
+import { idiomPhraseOf, useIdiomMatch } from "../dictionary/useIdiomMatch";
 
 interface Pending {
   word: string;
@@ -27,6 +28,7 @@ export default function WordCapture({ children }: { children: ReactNode }) {
   const [saving, setSaving] = useState(false);
   const barRef = useRef<HTMLDivElement>(null);
   const barOpen = pending !== null;
+  const idiom = useIdiomMatch(wordInput);
 
   // 下のバーの高さを CSS 変数に出す。左右に並べた本文(PassageSplit)が、その分だけ高さを縮めるため
   useEffect(() => {
@@ -81,6 +83,12 @@ export default function WordCapture({ children }: { children: ReactNode }) {
     }
     setSaving(true);
     try {
+      // イディオムの一覧にある語句は、単語帳に入れない
+      const phrase = await idiomPhraseOf(word);
+      if (phrase) {
+        setNotice({ ok: true, text: `「${phrase}」はすでにイディオムにあります` });
+        return;
+      }
       const result = await registerReadingWord(word, pending.sentence);
       setNotice(
         result.added
@@ -100,7 +108,7 @@ export default function WordCapture({ children }: { children: ReactNode }) {
       {pending && (
         <div ref={barRef} className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-300 bg-white px-4 py-3 shadow-lg">
           <div className="max-w-[840px] mx-auto flex flex-wrap items-center gap-3">
-            <span className="text-sm text-slate-600">単語帳に追加</span>
+            <span className="text-sm text-slate-600">{idiom ? "イディオムに追加" : "単語帳に追加"}</span>
             <input
               aria-label="単語"
               value={wordInput}

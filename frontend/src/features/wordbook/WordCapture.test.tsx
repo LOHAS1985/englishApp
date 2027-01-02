@@ -6,7 +6,10 @@ import { registerReadingWord } from "../../api/client";
 import DictionaryEntries from "../dictionary/DictionaryEntries";
 import WordCapture from "./WordCapture";
 
-vi.mock("../../api/client", () => ({ registerReadingWord: vi.fn() }));
+vi.mock("../../api/client", () => ({
+  registerReadingWord: vi.fn(),
+  loadIdioms: vi.fn(async () => [{ id: "i001", phrase: "give up", meaningJa: "〜をあきらめる" }]),
+}));
 // 辞書の表示部品。語を選んだだけで描画されたら、辞書を引いたことになる
 vi.mock("../dictionary/DictionaryEntries", () => ({ default: vi.fn(() => null) }));
 
@@ -61,5 +64,23 @@ describe("本文で語を選んだとき", () => {
 
     expect(registerReadingWord).toHaveBeenCalledWith("abandon", SENTENCE);
     expect(await screen.findByText("「abandon」を単語帳に追加しました")).toBeTruthy();
+  });
+
+  it("イディオムの一覧にある語句は「イディオムに追加」と出し、単語帳に入れない", async () => {
+    const user = userEvent.setup();
+    render(
+      <WordCapture>
+        <p>{SENTENCE}</p>
+      </WordCapture>,
+    );
+    select("abandon");
+    const box = screen.getByRole("textbox", { name: "単語" });
+    await user.clear(box);
+    await user.type(box, "gave up");
+
+    expect(await screen.findByText("イディオムに追加")).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "追加" }));
+    expect(await screen.findByText("「give up」はすでにイディオムにあります")).toBeTruthy();
+    expect(registerReadingWord).not.toHaveBeenCalled();
   });
 });

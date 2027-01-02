@@ -1,5 +1,6 @@
 package com.example.backend.wordbook;
 
+import com.example.backend.idiom.IdiomBank;
 import com.example.backend.config.CurrentUserProvider;
 import com.example.backend.wordbook.BundledWordBank.Sense;
 import com.example.backend.wordbook.WordbookWord.Source;
@@ -32,6 +33,7 @@ public class WordbookService {
   private final CurrentUserProvider currentUserProvider;
   private final BundledWordBank bundledWords;
   private final WordbookEnrichmentService enrichment;
+  private final IdiomBank idioms;
   /** 一度に読み直す語の上限。これより多く変わったときは全語を読む */
   private static final int MAX_PARTIAL_RELOAD = 1_000;
 
@@ -55,13 +57,14 @@ public class WordbookService {
 
   public WordbookService(WordbookWordRepository repository, DeletedBundledWordRepository deletedBundled,
       WordbookUnlockService unlocks, CurrentUserProvider currentUserProvider, BundledWordBank bundledWords,
-      WordbookEnrichmentService enrichment) {
+      WordbookEnrichmentService enrichment, IdiomBank idioms) {
     this.repository = repository;
     this.deletedBundled = deletedBundled;
     this.unlocks = unlocks;
     this.currentUserProvider = currentUserProvider;
     this.bundledWords = bundledWords;
     this.enrichment = enrichment;
+    this.idioms = idioms;
   }
 
   /**
@@ -201,6 +204,14 @@ public class WordbookService {
     for (WordbookWord existing : words) {
       if (WordForms.sameWord(existing.getWord(), word)) {
         return new AddWordResponse(false, view(existing));
+      }
+    }
+    // イディオムの一覧にある語句は、どこから追加しても単語帳に入れない(利用者の要望。2027-01-02)
+    if (word.indexOf(' ') > 0) {
+      for (IdiomBank.Idiom idiom : idioms.all()) {
+        if (WordForms.sameWord(idiom.phrase(), word)) {
+          throw new IllegalArgumentException("「" + idiom.phrase() + "」はすでにイディオムにあります");
+        }
       }
     }
 

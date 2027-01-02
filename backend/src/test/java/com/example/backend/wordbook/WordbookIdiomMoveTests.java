@@ -13,6 +13,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import java.time.LocalDateTime;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** 単語帳に入ったイディオムを、色と重要語句を引き継いでイディオムに移す */
 @SpringBootTest
@@ -22,6 +23,8 @@ class WordbookIdiomMoveTests {
   private WordbookIdiomMove move;
   @Autowired
   private WordbookWordRepository words;
+  @Autowired
+  private WordbookService wordService;
   @Autowired
   private WordbookMovedWordRepository moved;
   @Autowired
@@ -66,5 +69,15 @@ class WordbookIdiomMoveTests {
     words.delete(later);
     words.delete(other);
     progresses.delete(progress);
+  }
+
+  @Test
+  void refusesToAddAnIdiomToTheWordbook() {
+    long before = words.count();
+
+    assertThatThrownBy(() -> wordService.add("gave up", "He gave up smoking last year.", "gave up"))
+        .isInstanceOf(IllegalArgumentException.class)
+        .hasMessage("「give up」はすでにイディオムにあります");
+    assertThat(words.count()).isEqualTo(before);
   }
 }
